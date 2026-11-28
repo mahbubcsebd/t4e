@@ -56,6 +56,8 @@ export default function StoreButtons({
 
   const isLight = variant === "light";
   const isBlue = variant === "blue";
+  // Three badges in one row: on phones stack icon over name so all three fit side by side.
+  const isStacked = isBlue && !showOnly;
 
   // Same rectangle badge as the Apps page; "blue" swaps the black fill for brand blue.
   const buttonBaseClass = cn(
@@ -64,13 +66,25 @@ export default function StoreButtons({
       ? "w-full sm:w-full h-[50px] py-0 sm:py-0 md:py-0 bg-[#093cad] text-white border border-transparent shadow-sm shadow-[#093cad]/20 hover:bg-[#093cad]/90 hover:shadow-md hover:shadow-[#093cad]/30"
       : isLight
       ? "sm:justify-start bg-white text-[#0B1B3A] border border-border shadow-sm sm:shadow-md hover:shadow-lg hover:-translate-y-0.5 hover:border-primary/40"
-      : "sm:justify-start bg-[#0B1B3A] text-white border border-white/10 shadow-md sm:shadow-lg hover:shadow-xl hover:-translate-y-0.5 hover:border-white/30 hover:bg-[#10244C]"
+      : "sm:justify-start bg-[#0B1B3A] text-white border border-white/10 shadow-md sm:shadow-lg hover:shadow-xl hover:-translate-y-0.5 hover:border-white/30 hover:bg-[#10244C]",
+    isStacked && "max-sm:flex-col max-sm:h-auto max-sm:gap-1 max-sm:px-1 max-sm:py-2.5"
+  );
+  const textWrapClass = cn("text-left leading-tight min-w-0", isStacked && "max-sm:text-center");
+  const smallLabelClass = () =>
+    cn(
+      "block text-[8.5px] sm:text-[9.5px] md:text-[10.5px] font-medium tracking-wide uppercase truncate",
+      isLight ? "text-muted-foreground" : "text-white/70",
+      isStacked && "max-sm:hidden"
+    );
+  const storeNameClass = cn(
+    "block text-[11px] sm:text-[13px] md:text-[14.5px] font-bold tracking-tight whitespace-nowrap",
+    isStacked && "max-sm:text-[10.5px]"
   );
 
   const containerClass = isBlue && showOnly
     ? cn("flex w-full", className)
     : isBlue
-    ? cn("grid grid-cols-1 sm:grid-cols-3 gap-2.5 sm:gap-3 w-full", className)
+    ? cn("grid grid-cols-3 gap-2 sm:gap-3 w-full", className)
     : showOnly
     ? cn("flex items-center w-full sm:w-auto", className)
     : cn(
@@ -88,16 +102,11 @@ export default function StoreButtons({
           className={buttonBaseClass}
         >
           <MicrosoftStoreIcon className="w-4.5 h-4.5 sm:w-5.5 sm:h-5.5 md:w-6 md:h-6 shrink-0 transition-transform group-hover:scale-105" />
-          <div className="text-left leading-tight min-w-0">
-            <span
-              className={cn(
-                "block text-[8.5px] sm:text-[9.5px] md:text-[10.5px] font-medium tracking-wide uppercase truncate",
-                isLight ? "text-muted-foreground" : "text-white/70"
-              )}
-            >
+          <div className={textWrapClass}>
+            <span className={smallLabelClass()}>
               {t("appsPage.hero.getOnStore", "Get it from")}
             </span>
-            <span className={"block text-[11px] sm:text-[13px] md:text-[14.5px] font-bold tracking-tight whitespace-nowrap"}>
+            <span className={storeNameClass}>
               {t("appsPage.hero.microsoftStore", "Microsoft Store")}
             </span>
           </div>
@@ -112,16 +121,11 @@ export default function StoreButtons({
           className={buttonBaseClass}
         >
           <GooglePlayIcon className="w-4.5 h-4.5 sm:w-5.5 sm:h-5.5 md:w-6 md:h-6 shrink-0 transition-transform group-hover:scale-105" />
-          <div className="text-left leading-tight min-w-0">
-            <span
-              className={cn(
-                "block text-[8.5px] sm:text-[9.5px] md:text-[10.5px] font-medium tracking-wide uppercase truncate",
-                isLight ? "text-muted-foreground" : "text-white/70"
-              )}
-            >
+          <div className={textWrapClass}>
+            <span className={smallLabelClass()}>
               {t("appsPage.hero.getOnPlay", "Get it on")}
             </span>
-            <span className={"block text-[11px] sm:text-[13px] md:text-[14.5px] font-bold tracking-tight whitespace-nowrap"}>
+            <span className={storeNameClass}>
               {t("appsPage.hero.googlePlay", "Google Play")}
             </span>
           </div>
@@ -136,16 +140,11 @@ export default function StoreButtons({
           className={buttonBaseClass}
         >
           <AppleIcon className="w-4.5 h-4.5 sm:w-5.5 sm:h-5.5 md:w-6 md:h-6 shrink-0 transition-transform group-hover:scale-105" />
-          <div className="text-left leading-tight min-w-0">
-            <span
-              className={cn(
-                "block text-[8.5px] sm:text-[9.5px] md:text-[10.5px] font-medium tracking-wide uppercase truncate",
-                isLight ? "text-muted-foreground" : "text-white/70"
-              )}
-            >
+          <div className={textWrapClass}>
+            <span className={smallLabelClass()}>
               {t("appsPage.hero.getOnAppStore", "Download on the")}
             </span>
-            <span className={"block text-[11px] sm:text-[13px] md:text-[14.5px] font-bold tracking-tight whitespace-nowrap"}>
+            <span className={storeNameClass}>
               {t("appsPage.hero.appStore", "App Store")}
             </span>
           </div>
