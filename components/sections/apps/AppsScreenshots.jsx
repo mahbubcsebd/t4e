@@ -7,17 +7,18 @@ import SectionCard from "@/components/layout/SectionCard";
 import Container from "@/components/layout/Container";
 import SectionHeading from "@/components/layout/SectionHeading";
 import { ChevronLeft, ChevronRight, X, ZoomIn } from "lucide-react";
-import { MicrosoftStoreIcon, GooglePlayIcon } from "./StoreButtons";
+import { MicrosoftStoreIcon, GooglePlayIcon, AppleIcon } from "./StoreButtons";
 
 export default function AppsScreenshots() {
   const { t } = useLanguage();
-  const [activeTab, setActiveTab] = useState("windows"); // "windows" | "android"
+  const [activeTab, setActiveTab] = useState("windows"); // "windows" | "android" | "ios"
   const [zoomImage, setZoomImage] = useState(null);
 
   const scrollRef = useRef(null);
 
   const rawWin = t("appsPage.screenshots.windows");
   const rawAndroid = t("appsPage.screenshots.android");
+  const rawIos = t("appsPage.screenshots.ios");
 
   const winShots = Array.isArray(rawWin)
     ? rawWin
@@ -43,7 +44,22 @@ export default function AppsScreenshots() {
         { src: "/images/apps/android-tablet-3.png", title: "Concept, on a tablet", type: "wide" },
       ];
 
-  const currentShots = activeTab === "windows" ? winShots : androidShots;
+  const iosShots = Array.isArray(rawIos)
+    ? rawIos
+    : [
+        { src: "/images/apps/ios-phone-1.jpg", title: "Sign in", type: "tall" },
+        { src: "/images/apps/ios-phone-2.jpg", title: "Concept map", type: "tall" },
+        { src: "/images/apps/ios-phone-3.jpg", title: "Functional architecture", type: "tall" },
+        { src: "/images/apps/ios-phone-4.jpg", title: "Business flows", type: "tall" },
+        { src: "/images/apps/ios-phone-5.jpg", title: "UI designs", type: "tall" },
+        { src: "/images/apps/ios-phone-6.jpg", title: "Data objects", type: "tall" },
+        { src: "/images/apps/ios-phone-7.jpg", title: "Technical diagrams", type: "tall" },
+        { src: "/images/apps/ios-phone-8.jpg", title: "Security architecture", type: "tall" },
+        { src: "/images/apps/ios-phone-9.jpg", title: "Marketplace", type: "tall" },
+      ];
+
+  const shotsByTab = { windows: winShots, android: androidShots, ios: iosShots };
+  const currentShots = shotsByTab[activeTab];
 
   const scroll = (direction) => {
     if (scrollRef.current) {
@@ -75,7 +91,7 @@ export default function AppsScreenshots() {
                   setActiveTab("windows");
                   if (scrollRef.current) scrollRef.current.scrollLeft = 0;
                 }}
-                className={`inline-flex items-center gap-2 px-4 sm:px-5 py-2.5 rounded-xl font-bold text-xs sm:text-sm transition-all duration-200 cursor-pointer ${
+                className={`inline-flex items-center gap-1.5 sm:gap-2 px-2.5 sm:px-5 py-2.5 rounded-xl font-bold text-xs sm:text-sm transition-all duration-200 cursor-pointer ${
                   activeTab === "windows"
                     ? "bg-white text-foreground shadow-sm"
                     : "text-muted-foreground hover:text-foreground"
@@ -94,7 +110,7 @@ export default function AppsScreenshots() {
                   setActiveTab("android");
                   if (scrollRef.current) scrollRef.current.scrollLeft = 0;
                 }}
-                className={`inline-flex items-center gap-2 px-4 sm:px-5 py-2.5 rounded-xl font-bold text-xs sm:text-sm transition-all duration-200 cursor-pointer ${
+                className={`inline-flex items-center gap-1.5 sm:gap-2 px-2.5 sm:px-5 py-2.5 rounded-xl font-bold text-xs sm:text-sm transition-all duration-200 cursor-pointer ${
                   activeTab === "android"
                     ? "bg-white text-foreground shadow-sm"
                     : "text-muted-foreground hover:text-foreground"
@@ -105,6 +121,25 @@ export default function AppsScreenshots() {
                 <span>{t("appsPage.screenshots.androidTitle", "Android")}</span>
                 <span className="text-[11px] font-semibold px-2 py-0.5 rounded-full bg-emerald-500/10 text-emerald-600">
                   {androidShots.length}
+                </span>
+              </button>
+
+              <button
+                onClick={() => {
+                  setActiveTab("ios");
+                  if (scrollRef.current) scrollRef.current.scrollLeft = 0;
+                }}
+                className={`inline-flex items-center gap-1.5 sm:gap-2 px-2.5 sm:px-5 py-2.5 rounded-xl font-bold text-xs sm:text-sm transition-all duration-200 cursor-pointer ${
+                  activeTab === "ios"
+                    ? "bg-white text-foreground shadow-sm"
+                    : "text-muted-foreground hover:text-foreground"
+                }`}
+                aria-pressed={activeTab === "ios"}
+              >
+                <AppleIcon className="w-4 h-4" />
+                <span>{t("appsPage.screenshots.iosTitle", "iOS")}</span>
+                <span className="text-[11px] font-semibold px-2 py-0.5 rounded-full bg-slate-500/10 text-slate-700">
+                  {iosShots.length}
                 </span>
               </button>
             </div>
@@ -136,6 +171,7 @@ export default function AppsScreenshots() {
           >
             {currentShots.map((shot, idx) => {
               const isTall = shot.type === "tall";
+              const isTablet = shot.type === "tablet";
 
               return (
                 <figure
@@ -147,6 +183,8 @@ export default function AppsScreenshots() {
                     className={`relative rounded-2xl overflow-hidden border border-border/90 bg-slate-900 shadow-md group-hover:shadow-2xl group-hover:border-primary/50 transition-all duration-300 ${
                       isTall
                         ? "w-[200px] sm:w-[220px] md:w-[240px] h-[360px] sm:h-[400px] md:h-[440px]"
+                        : isTablet
+                        ? "w-[270px] sm:w-[300px] md:w-[330px] h-[360px] sm:h-[400px] md:h-[440px]"
                         : "w-[340px] sm:w-[460px] md:w-[540px] h-[240px] sm:h-[300px] md:h-[340px]"
                     }`}
                   >
@@ -154,7 +192,7 @@ export default function AppsScreenshots() {
                       src={shot.src}
                       alt={shot.title}
                       fill
-                      sizes={isTall ? "240px" : "(max-width: 768px) 460px, 540px"}
+                      sizes={isTall ? "240px" : isTablet ? "330px" : "(max-width: 768px) 460px, 540px"}
                       className="object-cover object-top transition-transform duration-300 group-hover:scale-[1.02]"
                       loading="lazy"
                     />

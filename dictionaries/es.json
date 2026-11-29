@@ -1590,6 +1590,7 @@
       "subtitle": "Desplázate horizontalmente por cada fila para ver más.",
       "windowsTitle": "Windows",
       "androidTitle": "Android",
+      "iosTitle": "iOS",
       "windows": [
         {
           "src": "/images/apps/win-2.png",
@@ -1656,6 +1657,53 @@
           "src": "/images/apps/android-tablet-3.png",
           "title": "Conceptos en tableta",
           "type": "wide"
+        }
+      ],
+      "ios": [
+        {
+          "src": "/images/apps/ios-phone-1.jpg",
+          "title": "Iniciar sesión",
+          "type": "tall"
+        },
+        {
+          "src": "/images/apps/ios-phone-2.jpg",
+          "title": "Mapa de conceptos",
+          "type": "tall"
+        },
+        {
+          "src": "/images/apps/ios-phone-3.jpg",
+          "title": "Arquitectura funcional",
+          "type": "tall"
+        },
+        {
+          "src": "/images/apps/ios-phone-4.jpg",
+          "title": "Flujos de negocio",
+          "type": "tall"
+        },
+        {
+          "src": "/images/apps/ios-phone-5.jpg",
+          "title": "Diseños de interfaz",
+          "type": "tall"
+        },
+        {
+          "src": "/images/apps/ios-phone-6.jpg",
+          "title": "Objetos de datos",
+          "type": "tall"
+        },
+        {
+          "src": "/images/apps/ios-phone-7.jpg",
+          "title": "Diagramas técnicos",
+          "type": "tall"
+        },
+        {
+          "src": "/images/apps/ios-phone-8.jpg",
+          "title": "Arquitectura de seguridad",
+          "type": "tall"
+        },
+        {
+          "src": "/images/apps/ios-phone-9.jpg",
+          "title": "Marketplace",
+          "type": "tall"
         }
       ]
     },
@@ -1742,8 +1790,26 @@
           ]
         },
         {
-          "question": "¿Hay alguna aplicación para iPhone y iPad?",
-          "answer": "Sí. La aplicación de Think4Ever para iOS ya está disponible en la App Store. También puedes usar Think4Ever en tu navegador en portal.think4ever.com."
+          "question": "¿Cuáles son los requisitos del sistema para iPhone y iPad?",
+          "type": "table",
+          "rows": [
+            {
+              "label": "Sistema operativo",
+              "value": "iOS 15.0 o superior, iPadOS 15.0 o superior"
+            },
+            {
+              "label": "Dispositivos",
+              "value": "iPhone y iPad"
+            },
+            {
+              "label": "Tamaño de descarga",
+              "value": "Unos 32 MB"
+            },
+            {
+              "label": "Idioma",
+              "value": "Inglés"
+            }
+          ]
         }
       ]
     },

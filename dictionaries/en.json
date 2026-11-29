@@ -1461,6 +1461,7 @@
       "subtitle": "Scroll through each row to see more.",
       "windowsTitle": "Windows",
       "androidTitle": "Android",
+      "iosTitle": "iOS",
       "windows": [
         {
           "src": "/images/apps/win-2.png",
@@ -1527,6 +1528,53 @@
           "src": "/images/apps/android-tablet-3.png",
           "title": "Concept, on a tablet",
           "type": "wide"
+        }
+      ],
+      "ios": [
+        {
+          "src": "/images/apps/ios-phone-1.jpg",
+          "title": "Sign in",
+          "type": "tall"
+        },
+        {
+          "src": "/images/apps/ios-phone-2.jpg",
+          "title": "Concept map",
+          "type": "tall"
+        },
+        {
+          "src": "/images/apps/ios-phone-3.jpg",
+          "title": "Functional architecture",
+          "type": "tall"
+        },
+        {
+          "src": "/images/apps/ios-phone-4.jpg",
+          "title": "Business flows",
+          "type": "tall"
+        },
+        {
+          "src": "/images/apps/ios-phone-5.jpg",
+          "title": "UI designs",
+          "type": "tall"
+        },
+        {
+          "src": "/images/apps/ios-phone-6.jpg",
+          "title": "Data objects",
+          "type": "tall"
+        },
+        {
+          "src": "/images/apps/ios-phone-7.jpg",
+          "title": "Technical diagrams",
+          "type": "tall"
+        },
+        {
+          "src": "/images/apps/ios-phone-8.jpg",
+          "title": "Security architecture",
+          "type": "tall"
+        },
+        {
+          "src": "/images/apps/ios-phone-9.jpg",
+          "title": "Marketplace",
+          "type": "tall"
         }
       ]
     },
@@ -1613,8 +1661,26 @@
           ]
         },
         {
-          "question": "Is there an app for iPhone and iPad?",
-          "answer": "Yes. The Think4Ever iOS app is available on the App Store. You can also use Think4Ever in your browser at portal.think4ever.com."
+          "question": "What are the system requirements for iPhone and iPad?",
+          "type": "table",
+          "rows": [
+            {
+              "label": "Operating system",
+              "value": "iOS 15.0 or later, iPadOS 15.0 or later"
+            },
+            {
+              "label": "Devices",
+              "value": "iPhone and iPad"
+            },
+            {
+              "label": "Download size",
+              "value": "About 32 MB"
+            },
+            {
+              "label": "Language",
+              "value": "English"
+            }
+          ]
         }
       ]
     },

@@ -993,6 +993,7 @@
       "subtitle": "Scroll door elke rij voor meer.",
       "windowsTitle": "Windows",
       "androidTitle": "Android",
+      "iosTitle": "iOS",
       "windows": [
         {
           "src": "/images/apps/win-2.png",
@@ -1059,6 +1060,53 @@
           "src": "/images/apps/android-tablet-3.png",
           "title": "Concept op tablet",
           "type": "wide"
+        }
+      ],
+      "ios": [
+        {
+          "src": "/images/apps/ios-phone-1.jpg",
+          "title": "Inloggen",
+          "type": "tall"
+        },
+        {
+          "src": "/images/apps/ios-phone-2.jpg",
+          "title": "Conceptkaart",
+          "type": "tall"
+        },
+        {
+          "src": "/images/apps/ios-phone-3.jpg",
+          "title": "Functionele architectuur",
+          "type": "tall"
+        },
+        {
+          "src": "/images/apps/ios-phone-4.jpg",
+          "title": "Bedrijfsprocessen",
+          "type": "tall"
+        },
+        {
+          "src": "/images/apps/ios-phone-5.jpg",
+          "title": "UI-ontwerpen",
+          "type": "tall"
+        },
+        {
+          "src": "/images/apps/ios-phone-6.jpg",
+          "title": "Data-objecten",
+          "type": "tall"
+        },
+        {
+          "src": "/images/apps/ios-phone-7.jpg",
+          "title": "Technische diagrammen",
+          "type": "tall"
+        },
+        {
+          "src": "/images/apps/ios-phone-8.jpg",
+          "title": "Beveiligingsarchitectuur",
+          "type": "tall"
+        },
+        {
+          "src": "/images/apps/ios-phone-9.jpg",
+          "title": "Marketplace",
+          "type": "tall"
         }
       ]
     },
@@ -1145,8 +1193,26 @@
           ]
         },
         {
-          "question": "Is er een app voor iPhone en iPad?",
-          "answer": "Ja. De Think4Ever iOS-app is beschikbaar in de App Store. Je kunt Think4Ever ook in je browser gebruiken op portal.think4ever.com."
+          "question": "Wat zijn de systeemvereisten voor iPhone en iPad?",
+          "type": "table",
+          "rows": [
+            {
+              "label": "Besturingssysteem",
+              "value": "iOS 15.0 of hoger, iPadOS 15.0 of hoger"
+            },
+            {
+              "label": "Apparaten",
+              "value": "iPhone en iPad"
+            },
+            {
+              "label": "Downloadgrootte",
+              "value": "Ongeveer 32 MB"
+            },
+            {
+              "label": "Taal",
+              "value": "Engels"
+            }
+          ]
         }
       ]
     },
