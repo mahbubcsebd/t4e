@@ -30,6 +30,9 @@ ErrorDocument 404 /404.html
   RewriteRule ^pricing/?$ /price/ [R=301,L]
   RewriteRule ^es/pricing/?$ /es/price/ [R=301,L]
 
+  # 2b2. Old docs .html copies duplicate the folder pages
+  RewriteRule ^docs/(onboarding|production_hardening)\.html$ /docs/$1/ [R=301,L]
+
   # 2c. Dutch site retired: /nl/... -> English equivalent
   RewriteRule ^nl/pricing/?$ /price/ [R=301,L]
   RewriteRule ^nl/?$ / [R=301,L]

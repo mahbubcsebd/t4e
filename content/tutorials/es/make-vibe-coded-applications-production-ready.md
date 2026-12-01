@@ -32,7 +32,7 @@ hideThumbnail: true
 
 <p class="mt-4"><strong>Think4Ever Production Hardening</strong> cierra esa brecha. Audita cualquier base de código, ya sea de Lovable, Emergent, un agente de programación o un equipo tradicional, frente a una lista de verificación de preparación para producción. Obtienes una puntuación, evidencia citada para cada hallazgo y soluciones que apruebas antes de que se realice cualquier cambio.</p>
 
-<p class="mt-4">Lectura complementaria: <a href="/blog/from-prototype-to-production-think4ever-hardening/" class="text-blue-600 hover:underline">Del prototipo a la producción</a> y la <a href="/docs/production_hardening.html" class="text-blue-600 hover:underline">documentación de Production Hardening</a>.</p>
+<p class="mt-4">Lectura complementaria: <a href="/blog/from-prototype-to-production-think4ever-hardening/" class="text-blue-600 hover:underline">Del prototipo a la producción</a> y la <a href="/docs/production_hardening/" class="text-blue-600 hover:underline">documentación de Production Hardening</a>.</p>
 </section>
 
 <div class="h-px bg-gray-100 my-8"></div>

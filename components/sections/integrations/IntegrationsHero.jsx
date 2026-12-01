@@ -38,7 +38,7 @@ export default function IntegrationsHero() {
             {t("nav.startFree")}
           </Button>
           {/* <a
-            href="https://think4ever.com/docs/onboarding.html"
+            href="https://think4ever.com/docs/onboarding/"
             target="_blank"
             rel="noopener noreferrer"
             className="btn-alt text-sm py-3 px-6"

@@ -57,7 +57,8 @@ export default function RootLayout({ children }) {
         />
       </head>
       <body className="min-h-full flex flex-col font-sans bg-background text-foreground transition-colors duration-300">
-        <Script src="/t4e-analytics.js" strategy="lazyOnload" />
+        {/* Same file as the portal. .htaccess caches .js for a year: bump ?v when it changes. */}
+        <Script src="/t4e-analytics.js?v=2" strategy="lazyOnload" />
         <ThemeProvider
           attribute="class"
           defaultTheme="light"

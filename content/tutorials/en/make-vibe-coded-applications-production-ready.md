@@ -32,7 +32,7 @@ hideThumbnail: true
 
 <p class="mt-4"><strong>Think4Ever Production Hardening</strong> closes that gap. It audits any codebase, whether from Lovable, Emergent, a coding agent or a traditional team, against a production-readiness checklist. You get a score, cited evidence for every finding, and fixes you approve before anything changes.</p>
 
-<p class="mt-4">Further reading: <a href="/blog/from-prototype-to-production-think4ever-hardening/" class="text-blue-600 hover:underline">From prototype to production</a> and the <a href="/docs/production_hardening.html" class="text-blue-600 hover:underline">Production Hardening documentation</a>.</p>
+<p class="mt-4">Further reading: <a href="/blog/from-prototype-to-production-think4ever-hardening/" class="text-blue-600 hover:underline">From prototype to production</a> and the <a href="/docs/production_hardening/" class="text-blue-600 hover:underline">Production Hardening documentation</a>.</p>
 </section>
 
 <div class="h-px bg-gray-100 my-8"></div>

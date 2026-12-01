@@ -83,7 +83,7 @@ hideThumbnail: true
 
 <section>
 <h2 class="text-2xl font-bold text-gray-900 mb-4">Paso 2: Entregue el diseño a Cursor</h2>
-<p>Con el diseño aprobado, dejamos que Cursor escribiera el código. Cursor lee el diseño directamente desde think4ever mediante MCP, así que no se pierde nada en una especificación copiada y pegada. Nuestra <a href="https://think4ever.com/docs/think_mcp" target="_blank" rel="noopener noreferrer" class="text-[#1b30a7] hover:underline font-medium">documentación de Think MCP</a> explica cómo conectar Claude, Codex y Cursor.</p>
+<p>Con el diseño aprobado, dejamos que Cursor escribiera el código. Cursor lee el diseño directamente desde think4ever mediante MCP, así que no se pierde nada en una especificación copiada y pegada. Nuestra <a href="https://think4ever.com/docs/think_mcp/" target="_blank" rel="noopener noreferrer" class="text-[#1b30a7] hover:underline font-medium">documentación de Think MCP</a> explica cómo conectar Claude, Codex y Cursor.</p>
 <p class="mt-4"><strong>Conecte Cursor una sola vez.</strong> En el proyecto, abra MCP &amp; Tools y cree un token de acceso. Añada el servidor de think4ever a la configuración MCP de Cursor, reinicie Cursor y compruebe que se cargan las herramientas de think4ever. Los pasos son los mismos que en nuestro tutorial <a href="/tutorials/design-in-think-code-in-codex/" class="text-[#1b30a7] hover:underline font-medium">Design in Think, Code in Codex</a>.</p>
 <figure class="my-8">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">

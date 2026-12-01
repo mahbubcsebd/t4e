@@ -322,7 +322,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 <ul class="list-disc pl-5 space-y-3 mt-4">
 <li><strong><a href="https://portal.think4ever.com" class="text-primary hover:underline">Get Early Access</a></strong> – Free trial and monthly subscription.</li>
 <li><strong><a href="/" class="text-primary hover:underline">Think4Ever Homepage</a></strong> – Company overview and platform introduction.</li>
-<li><strong><a href="https://think4ever.com/docs" class="text-primary hover:underline">Documentation</a></strong> – Product documentation and implementation resources.</li>
+<li><strong><a href="https://think4ever.com/docs/" class="text-primary hover:underline">Documentation</a></strong> – Product documentation and implementation resources.</li>
 <li><strong><a href="/faq" class="text-primary hover:underline">FAQ</a></strong> – Answers to common product and platform questions.</li>
 <li><strong><a href="/contact-us" class="text-primary hover:underline">Contact Us</a></strong> – Connect with the Think4Ever team for product inquiries and discussions.</li>
 </ul>

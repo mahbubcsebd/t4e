@@ -1,0 +1,26 @@
+name: Site health
+
+# Runs every Monday once this file is on the default branch. A failed run emails
+# the repository owner; the full report is on the run's summary page.
+on:
+  schedule:
+    - cron: "0 3 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  seo-check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Check live site
+        run: node scripts/seo-check.mjs
+      - name: Publish report
+        if: always()
+        run: if [ -f reports/seo-report.md ]; then cat reports/seo-report.md >> "$GITHUB_STEP_SUMMARY"; fi

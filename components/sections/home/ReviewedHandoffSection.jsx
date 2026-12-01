@@ -24,7 +24,7 @@ const steps = [
     title: "Production hardening",
     desc: "Import your codebase, map the system, then let reviewer agents audit it against a production-readiness checklist: security, configuration, reliability, data, observability, deploy and more.",
     link: "Harden a project",
-    href: "/blog/from-prototype-to-production-think4ever-hardening",
+    href: "/blog/from-prototype-to-production-think4ever-hardening/",
   },
   {
     icon: <GitFork className="w-5 h-5 text-[#314865]" />,
