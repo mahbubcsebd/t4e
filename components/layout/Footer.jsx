@@ -168,7 +168,7 @@ export default function Footer() {
                 Put the Blueprint to Work
               </a>
               {/* <a
-                href="https://think4ever.com/docs/onboarding.html"
+                href="https://think4ever.com/docs/onboarding/"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="text-foreground/70 dark:text-foreground/80 hover:text-primary transition-colors duration-200"

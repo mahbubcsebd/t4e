@@ -174,6 +174,13 @@ export default function AuthModal({
     }
   }, [modalStep]);
 
+  // Sign-ups started here never reach the portal's register route, so count them here.
+  useEffect(() => {
+    if (isOpen && authTab === "signup") {
+      window.T4EAnalytics?.capture("registration_started", { entry: "auth_modal" });
+    }
+  }, [isOpen, authTab]);
+
   // Helper to clear errors for a field
   const clearError = (field) => {
     if (errors[field]) {
@@ -243,7 +250,7 @@ export default function AuthModal({
         setErrors({});
         setModalStep("code");
       } else {
-        handleDoneSuccess(res.data);
+        handleDoneSuccess(res.data, emailVal);
       }
     } else if (res.status === 409) {
       // Email already exists: offer sign in
@@ -345,7 +352,7 @@ export default function AuthModal({
     setLoading(false);
 
     if (res.ok) {
-      handleDoneSuccess(res.data);
+      handleDoneSuccess(res.data, emailVal);
     } else if (res.status === 401 && res.data?.code === "NO_PASSWORD") {
       // Passwordless account: request code
       handleRequestSignInCode();
@@ -399,7 +406,7 @@ export default function AuthModal({
     setLoading(false);
 
     if (res.ok) {
-      handleDoneSuccess(res.data);
+      handleDoneSuccess(res.data, codeEmail.trim());
     } else if (res.status === 409) {
       setAuthTab("signin");
       setSiEmail(codeEmail);
@@ -437,7 +444,9 @@ export default function AuthModal({
   };
 
   // Final Success & Portal Redirect
-  const handleDoneSuccess = (data) => {
+  const handleDoneSuccess = (data, email) => {
+    // Link this visitor's earlier page views to the verified account.
+    window.T4EAnalytics?.identifyUser(data?.user, email);
     const intent = data?.intent;
     const modeLabel = intent?.build_mode || modalData?.mode?.title;
     setDoneText(

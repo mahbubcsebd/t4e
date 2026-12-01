@@ -1,4 +1,5 @@
 import { SITE_URL } from "@/lib/authors";
+import { DOCS_ROUTES } from "@/lib/docsRoutes";
 import { toIsoDate } from "@/lib/jsonLd";
 import { getAllPosts } from "@/lib/markdown";
 import { getAllTutorials } from "@/lib/tutorials";
@@ -59,6 +60,9 @@ export default function sitemap() {
       entries.push(entry(lang, `tutorials/${tutorial.slug}`, toIsoDate(tutorial.date)));
     }
   }
+
+  // Docs dates are unknown here, so no lastModified.
+  for (const path of DOCS_ROUTES) entries.push({ url: `${SITE_URL}${path}` });
 
   return entries;
 }

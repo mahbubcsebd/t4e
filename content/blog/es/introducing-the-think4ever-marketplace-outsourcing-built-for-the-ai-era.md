@@ -322,7 +322,7 @@ image: "/images/blog/think4ever-marketplace-thumbnail.jpg"
 </details>
 </div>
 
-<p class="mt-4">Encontrarás más respuestas en la <a href="https://think4ever.com/marketplaces/" class="text-[#1b30a7] hover:underline font-bold">página del Marketplace</a> y en la <a href="https://think4ever.com/docs/portal/marketplace" class="text-[#1b30a7] hover:underline font-bold">documentación del Marketplace</a>.</p>
+<p class="mt-4">Encontrarás más respuestas en la <a href="https://think4ever.com/marketplaces/" class="text-[#1b30a7] hover:underline font-bold">página del Marketplace</a> y en la <a href="https://think4ever.com/docs/portal/marketplace/" class="text-[#1b30a7] hover:underline font-bold">documentación del Marketplace</a>.</p>
 </section>
 
 <div class="h-px bg-gray-100 my-8"></div>

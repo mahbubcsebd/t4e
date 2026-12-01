@@ -26,16 +26,27 @@
   var TOKEN = 'phc_6TIvIiJ2nkLVFcWBPM3mOBfViOhwQtPF9MNiP9PGEy9';
   var API_HOST = 'https://us.i.posthog.com';
   var QA_FLAG_KEY = 't4e-qa-traffic';
+  var FORCE_FLAG_KEY = 't4e-force-send';
 
   // ---- QA / employee opt-out flag (persistent per browser) -----------------
+  // ?t4e_send=1 is the opposite: a dev override that forces sending even from
+  // localhost, for end-to-end testing. Those events still carry the localhost
+  // Host, so the project's internal-test-user filter keeps them out of
+  // production dashboards. ?t4e_send=0 clears it.
   try {
     var q = new URLSearchParams(window.location.search || '');
     if (q.get('t4e_qa') === '1') localStorage.setItem(QA_FLAG_KEY, '1');
     if (q.get('t4e_qa') === '0') localStorage.removeItem(QA_FLAG_KEY);
+    if (q.get('t4e_send') === '1') localStorage.setItem(FORCE_FLAG_KEY, '1');
+    if (q.get('t4e_send') === '0') localStorage.removeItem(FORCE_FLAG_KEY);
   } catch (e) { /* storage unavailable — treat as normal traffic */ }
 
   function isQaBrowser() {
     try { return localStorage.getItem(QA_FLAG_KEY) === '1'; } catch (e) { return false; }
+  }
+
+  function isForcedSend() {
+    try { return localStorage.getItem(FORCE_FLAG_KEY) === '1'; } catch (e) { return false; }
   }
 
   // ---- Production-environment gate ----------------------------------------
@@ -56,7 +67,7 @@
   // loads; hostname is the fallback for the marketing-site deployment.
   var IS_PORTAL = window.__T4E_SURFACE === 'portal' || host.indexOf('portal.') === 0;
   var SURFACE = IS_PORTAL ? 'portal' : 'marketing';
-  var ENABLED = isProductionHost() && !isQaBrowser();
+  var ENABLED = (isProductionHost() || isForcedSend()) && !isQaBrowser();
 
   // ---- Helpers -------------------------------------------------------------
   function pageName() {
@@ -106,31 +117,56 @@
   var T4E = {
     enabled: ENABLED,
     surface: SURFACE,
-    capture: function (name, props) {
+    capture: function (name, props, opts) {
       var merged = Object.assign(baseProps(), props || {});
       if (!ENABLED) {
         try { console.debug('[t4e-analytics off]', name, merged); } catch (e) {}
         return;
       }
-      try { window.posthog.capture(name, merged); } catch (e) {}
+      try { window.posthog.capture(name, merged, opts); } catch (e) {}
     },
     // Merge the anonymous person into a real profile. Email (lowercased) is the
     // canonical distinct id across ALL Think4Ever surfaces — keep it that way.
     identifyUser: function (user, fallbackEmail) {
       var email = ((user && user.email) || fallbackEmail || '').trim().toLowerCase();
       if (!email) return;
-      if (!ENABLED) {
-        try { console.debug('[t4e-analytics off] identify', email); } catch (e) {}
+      var first = user ? (user.first_name || user.firstName || '') : '';
+      var last = user ? (user.last_name || user.lastName || '') : '';
+      var props = {
+        email: email,
+        name: user ? ((first + ' ' + last).trim() || user.name || null) : null,
+        company: (user && (user.company_name || user.companyName)) || null,
+        portal_user_id: (user && user.id) || null,
+        plan: (user && user.tier && user.tier.code) || null,
+        program: (user && user.program) || null,
+        signup_source: (user && (user.signupSource || user.signup_source)) || null
+      };
+      // first-touch utm_* as $set_once
+      // A test account (users.is_test) flags this browser as QA so nothing is sent from here either.
+      if (user && (user.isTest === true || user.is_test === 1)) {
+        try { localStorage.setItem(QA_FLAG_KEY, '1'); } catch (e) {}
         return;
       }
-      try {
-        window.posthog.identify(email, {
-          email: email,
-          name: user ? (((user.first_name || '') + ' ' + (user.last_name || '')).trim() || user.name || null) : null,
-          company: (user && (user.company_name || user.companyName)) || null,
-          portal_user_id: (user && user.id) || null
-        });
-      } catch (e) {}
+      var utm = {};
+      try { utm = (window.T4ESignupIntent && window.T4ESignupIntent.utm()) || {}; } catch (e) { utm = {}; }
+      // no landing cookie / deep link: fall back to the utm_* stored at sign-up (/api/auth/me)
+      var stored = (user && user.utm) || {};
+      var hasAny = false;
+      for (var k in utm) { if (utm[k]) { hasAny = true; break; } }
+      if (!hasAny) utm = stored;
+      var once = {
+        utm_source_first: utm.utm_source || null,
+        utm_medium_first: utm.utm_medium || null,
+        utm_campaign_first: utm.utm_campaign || null,
+        utm_term_first: utm.utm_term || null,
+        utm_content_first: utm.utm_content || null,
+        landing_url_first: utm.landing_url || null
+      };
+      if (!ENABLED) {
+        try { console.debug('[t4e-analytics off] identify', email, props, once); } catch (e) {}
+        return;
+      }
+      try { window.posthog.identify(email, props, once); } catch (e) {}
     },
     reset: function () {
       if (!ENABLED) return;
@@ -207,6 +243,6 @@
       cta_location: ctaLocation(a),
       cta_text: (a.textContent || a.getAttribute('aria-label') || '').trim().slice(0, 120) || null,
       destination: href || null
-    });
+    }, { transport: 'sendBeacon' }); // beacon survives the outbound navigation
   }, true); // capture phase — fires before navigation starts
 })();
