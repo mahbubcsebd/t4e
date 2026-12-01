@@ -1,5 +1,12 @@
 {
   "buildCommand": "npm run build",
+  "headers": [
+    {
+      "source": "/(.*)",
+      "has": [{ "type": "host", "value": "t4e-pi.vercel.app" }],
+      "headers": [{ "key": "X-Robots-Tag", "value": "noindex" }]
+    }
+  ],
   "redirects": [
     { "source": "/pricing", "destination": "/price/", "permanent": true },
     { "source": "/pricing/", "destination": "/price/", "permanent": true },

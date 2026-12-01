@@ -10,6 +10,17 @@ ErrorDocument 404 /404.html
     Header set X-Accel-Buffering "no"
   </IfModule>
 
+  # 1b. Direct /index.html requests -> clean URL (also drops a leading /en/).
+  # THE_REQUEST skips Apache's internal DirectoryIndex lookup (avoids a loop).
+  RewriteCond %{THE_REQUEST} \s/+([^?\s]*/)?index\.html[?\s] [NC]
+  RewriteRule ^(en/)?(.*/)?index\.html$ /$2 [NC,R=301,L]
+
+  # 1c. /en/... duplicates the root English pages -> root URL.
+  # Paths containing a dot (assets, .txt Flight data) are left alone.
+  RewriteRule ^en/pricing/?$ /price/ [R=301,L]
+  RewriteRule ^en/?$ / [R=301,L]
+  RewriteRule ^en/([^.]*[^./])/?$ /$1/ [R=301,L]
+
   # 2. Redirect directory paths missing trailing slash to include trailing slash
   # Example: /pricing -> /pricing/ (matches trailingSlash: true)
   RewriteCond %{REQUEST_FILENAME} -d
