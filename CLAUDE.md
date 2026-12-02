@@ -29,3 +29,4 @@ Next.js 16.3.1 (App Router), React 19, JavaScript (jsconfig), Tailwind v4, shadc
 @AGENTS.md
 
 <!-- claude-kit:setup v1 -->
+- Showcase (/showcase/, en+es): apps in lib/showcase/apps.js (add a record + screenshot in public/images/showcase/), copy in lib/i18n/showcaseTranslations.js, settings in lib/showcase/config.js. Sitemap picks new apps up automatically; add to public/llms.txt by hand.

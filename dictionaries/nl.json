@@ -19,6 +19,8 @@
     "recommendedTutorials": "Aanbevolen Tutorials",
     "pricing": "Prijzen",
     "customers": "Klanten",
+    "more": "Meer",
+    "showcase": "Showcase",
     "signIn": "Inloggen",
     "startFree": "Gratis starten",
     "docsMenu": {
@@ -47,7 +49,9 @@
       "vscodeTitle": "VS Code Plugin",
       "vscodeDesc": "13 - Toegang tot T4E in VS Code.",
       "gapAnalysisTitle": "Gap Analysis",
-      "gapAnalysisDesc": "10 - Zie wat is gebouwd en wat ontbreekt."
+      "gapAnalysisDesc": "10 - Zie wat is gebouwd en wat ontbreekt.",
+      "versionControlTitle": "Versiebeheer",
+      "versionControlDesc": "14 - Koppel een repository en werk met branches."
     },
     "tutorialsMenu": {
       "title": "Tutorials",
@@ -1221,6 +1225,10 @@
       "title": "Begrijp het systeem. Wijzig met vertrouwen.",
       "desc": "Download de native app voor Windows, Android of iOS en breng vandaag nog je eerste project in kaart."
     }
+  },
+  "showcasePage": {
+    "metaTitle": "Gebouwd met Think4Ever: apps van onze community | Think4Ever",
+    "metaDesc": "Ontdek apps die mensen met Think4Ever hebben gebouwd: gezondheid, onderwijs, zakelijk en meer. Probeer ze live, zie hoe ze zijn gemaakt en dien je eigen app in."
   },
   "customersPage": {
     "metaTitle": "Klantverhalen | Think4Ever",

@@ -166,9 +166,9 @@ button:focus-visible,
 }
 
 /* WCAG AA: brand orange (#FF7A1A) fails contrast as text on light surfaces.
-   Use a darker orange for text; keep brand orange on dark surfaces. */
+   Product decision: use brand orange everywhere, including on light surfaces. */
 :root {
-  --primary-text: #B84A00;
+  --primary-text: #FF7A1A;
 }
 .text-primary {
   color: var(--primary-text);

@@ -10,6 +10,7 @@ import {
   ChevronDown,
   Code,
   FolderPlus,
+  GitBranch,
   Globe,
   Menu,
   Palette,
@@ -238,6 +239,15 @@ export default function Header() {
       desc: t('nav.docsMenu.vscodeDesc', '13 - Access T4E inside VS Code.'),
       href: 'https://think4ever.com/docs/dev/vs_code_integration/',
       icon: <Code className="w-4 h-4 text-foreground" />,
+    },
+    {
+      title: t('nav.docsMenu.versionControlTitle', 'Version Control'),
+      desc: t(
+        'nav.docsMenu.versionControlDesc',
+        '14 - Connect a repository and work with branches.',
+      ),
+      href: 'https://think4ever.com/docs/version_control/',
+      icon: <GitBranch className="w-4 h-4 text-foreground" />,
     },
   ];
 
@@ -471,13 +481,13 @@ export default function Header() {
           </Link>
           <Link
             href={localizeHref('/integrations')}
-            className="hover:text-white transition-colors whitespace-nowrap"
+            className="hidden min-[1700px]:inline hover:text-white transition-colors whitespace-nowrap"
           >
             {t('nav.integrations')}
           </Link>
           <Link
             href={localizeHref('/apps')}
-            className="hover:text-white transition-colors whitespace-nowrap"
+            className="hidden min-[1700px]:inline hover:text-white transition-colors whitespace-nowrap"
           >
             {t('nav.apps', 'Apps')}
           </Link>
@@ -620,10 +630,42 @@ export default function Header() {
           </Link>
           <Link
             href={localizeHref('/customers')}
-            className="hover:text-white transition-colors whitespace-nowrap"
+            className="hidden min-[1700px]:inline hover:text-white transition-colors whitespace-nowrap"
           >
             {t('nav.customers', 'Customers')}
           </Link>
+          <Link
+            href={localizeHref('/showcase')}
+            className="hidden min-[1700px]:inline hover:text-white transition-colors whitespace-nowrap"
+          >
+            {t('nav.showcase', 'Showcase')}
+          </Link>
+          {/* More dropdown (below 1700px) */}
+          <div className="relative group min-[1700px]:hidden">
+            <button
+              className="flex items-center gap-1 hover:text-white transition-colors py-2 whitespace-nowrap"
+              aria-haspopup="true"
+            >
+              <span>{t('nav.more', 'More')}</span>
+              <ChevronDown className="w-3.5 h-3.5 xl:w-4 xl:h-4 text-white/80 group-hover:text-white group-hover:rotate-180 transition-transform" />
+            </button>
+            <div className="absolute top-full right-0 w-[200px] bg-card rounded-2xl shadow-2xl border border-border p-2 z-50 flex flex-col opacity-0 invisible -translate-y-2 group-hover:opacity-100 group-hover:visible group-hover:translate-y-0 group-focus-within:opacity-100 group-focus-within:visible group-focus-within:translate-y-0 transition-all duration-200">
+              {[
+                ['/integrations', t('nav.integrations')],
+                ['/apps', t('nav.apps', 'Apps')],
+                ['/customers', t('nav.customers', 'Customers')],
+                ['/showcase', t('nav.showcase', 'Showcase')],
+              ].map(([href, label]) => (
+                <Link
+                  key={href}
+                  href={localizeHref(href)}
+                  className="px-3 py-2 rounded-xl text-sm font-semibold text-[#09090d] hover:bg-muted hover:text-primary transition-colors"
+                >
+                  {label}
+                </Link>
+              ))}
+            </div>
+          </div>
         </nav>
 
         {/* Right Action Items */}
@@ -940,6 +982,13 @@ export default function Header() {
                 className="text-[15px] font-semibold text-[#314865] hover:text-primary transition-colors block py-1.5"
               >
                 Customers
+              </Link>
+              <Link
+                href={localizeHref('/showcase')}
+                onClick={() => setMobileMenuOpen(false)}
+                className="text-[15px] font-semibold text-[#314865] hover:text-primary transition-colors block py-1.5"
+              >
+                {t('nav.showcase', 'Showcase')}
               </Link>
             </div>
 

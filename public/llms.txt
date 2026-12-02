@@ -23,6 +23,13 @@ Works with Claude Code, Codex, Cursor and other MCP-compatible coding agents thr
 - [Blog index](https://think4ever.com/blog/)
 - [Customers](https://think4ever.com/customers/)
 
+## Showcase
+- [Built with Think4Ever](https://think4ever.com/showcase/): apps people have built on Think4Ever, with live links
+- [Plazo](https://think4ever.com/showcase/plazo/): tracks health insurer deadlines in Colombia
+- [Ruta del trámite](https://think4ever.com/showcase/ruta-del-tramite/): guide for a stalled health procedure
+- [Luden](https://think4ever.com/showcase/luden/): turns a class whiteboard into a four-level learning race
+- [HumanTwin](https://think4ever.com/showcase/humantwin/): virtual heart and circulation lab
+
 ## Optional
 - [Spanish site](https://think4ever.com/es/)
 - [Sitemap](https://think4ever.com/sitemap.xml)
