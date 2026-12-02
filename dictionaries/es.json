@@ -100,6 +100,8 @@
     "recommendedTutorials": "Tutoriales Recomendados",
     "pricing": "Precios",
     "customers": "Clientes",
+    "more": "Más",
+    "showcase": "Galería",
     "signIn": "Iniciar sesión",
     "startFree": "Comenzar gratis",
     "docsMenu": {
@@ -128,7 +130,9 @@
       "vscodeTitle": "Plugin VS Code",
       "vscodeDesc": "13 - Acceda a T4E desde VS Code.",
       "gapAnalysisTitle": "Análisis de brechas",
-      "gapAnalysisDesc": "10 - Vea qué está construido y qué falta."
+      "gapAnalysisDesc": "10 - Vea qué está construido y qué falta.",
+      "versionControlTitle": "Control de versiones",
+      "versionControlDesc": "14 - Conecte un repositorio y use ramas."
     },
     "tutorialsMenu": {
       "title": "Tutoriales",
@@ -1818,6 +1822,10 @@
       "title": "Comprende el sistema. Modifícalo con total confianza.",
       "desc": "Obtén la aplicación nativa para Windows, Android o iOS y comienza a mapear tu primer proyecto hoy mismo."
     }
+  },
+  "showcasePage": {
+    "metaTitle": "Hecho con Think4Ever: apps creadas por nuestra comunidad | Think4Ever",
+    "metaDesc": "Descubra apps creadas en Think4Ever: salud, educación, negocios y más. Pruébelas en vivo, vea cómo se hicieron y envíe la suya."
   },
   "customersPage": {
     "metaTitle": "Historias de clientes | Think4Ever",

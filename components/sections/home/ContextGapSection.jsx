@@ -76,7 +76,7 @@ export default function ContextGapSection() {
               </th>
               <td className={`border-t border-slate-200 px-[18px] py-4 align-top text-[15px] text-slate-600 max-md:border-0 max-md:px-4 max-md:py-1.5 ${isCompareOpen ? "max-md:block" : "max-md:hidden"}`}>
                 <span className="flex items-start gap-2">
-                  <X className="mt-[3px] h-[18px] w-[18px] shrink-0 text-[#C2570C]" strokeWidth={2.4} aria-hidden="true" />
+                  <X className="mt-[3px] h-[18px] w-[18px] shrink-0 text-[#FF7A1A]" strokeWidth={2.4} aria-hidden="true" />
                   <span>
                     <b className="font-bold text-[#9A3D00] md:hidden">{withoutLabel}: </b>
                     {t(`contextGap.rows.${key}.without`)}

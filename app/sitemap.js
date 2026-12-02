@@ -4,6 +4,7 @@ import { toIsoDate } from "@/lib/jsonLd";
 import { getAllPosts } from "@/lib/markdown";
 import { getAllTutorials } from "@/lib/tutorials";
 import { hasTranslation } from "@/lib/contentSeo";
+import { SHOWCASE_APPS } from "@/lib/showcase/apps";
 
 export const dynamic = "force-static";
 
@@ -15,6 +16,7 @@ const STATIC_ROUTES = [
   "blog",
   "price",
   "customers",
+  "showcase",
   "how-it-works",
   "integrations",
   "marketplaces",
@@ -49,6 +51,9 @@ export default function sitemap() {
 
   for (const lang of LANGS) {
     for (const route of STATIC_ROUTES) entries.push(entry(lang, route));
+    for (const app of SHOWCASE_APPS) {
+      entries.push(entry(lang, `showcase/${app.slug}`, app.added));
+    }
 
     for (const post of enPosts) {
       const realSlug = post.canonicalSlug || post.slug;

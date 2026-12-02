@@ -143,6 +143,12 @@ export default function Footer() {
               >
                 Customer stories
               </Link>
+              <Link
+                href={localizeHref('/showcase')}
+                className="text-foreground/70 dark:text-foreground/80 hover:text-primary transition-colors duration-200"
+              >
+                {t('nav.showcase', 'Showcase')}
+              </Link>
               <a
                 href={localizeHref('/blog')}
                 className="text-foreground/70 dark:text-foreground/80 hover:text-primary transition-colors duration-200"
