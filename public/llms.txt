@@ -15,6 +15,7 @@ Works with Claude Code, Codex, Cursor and other MCP-compatible coding agents thr
 - [FAQ](https://think4ever.com/faq/)
 
 ## Guides
+- [Move your Rocket app to Think4Ever](https://think4ever.com/tutorials/move-your-rocket-app-to-think4ever/): export from Rocket, publish with HTTPS, keep your Supabase data
 - [Turn existing code into a living blueprint](https://think4ever.com/tutorials/turn-existing-code-into-a-living-blueprint/)
 - [Make vibe-coded applications production ready](https://think4ever.com/tutorials/make-vibe-coded-applications-production-ready/)
 

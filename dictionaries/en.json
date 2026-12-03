@@ -165,6 +165,10 @@
       "designArtifactsGuide": {
         "title": "Put the Blueprint to Work",
         "desc": "How to use Think4Ever design artifacts across the SDLC"
+      },
+      "moveRocketApp": {
+        "title": "Move Your Rocket App to Think4Ever",
+        "desc": "Bring your Rocket code and publish it before Dec 31"
       }
     },
     "apps": "Apps",
