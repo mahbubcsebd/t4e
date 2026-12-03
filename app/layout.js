@@ -59,6 +59,12 @@ export default function RootLayout({ children }) {
       <body className="min-h-full flex flex-col font-sans bg-background text-foreground transition-colors duration-300">
         {/* Same file as the portal. .htaccess caches .js for a year: bump ?v when it changes. */}
         <Script src="/t4e-analytics.js?v=2" strategy="lazyOnload" />
+        {/* LiveAgent chat button (button 43). Vendor snippet, loaded after the page so it doesn't slow first paint. */}
+        <Script id="liveagent-chat" strategy="lazyOnload">
+          {`(function(d, src, c) { var t=d.scripts[d.scripts.length - 1],s=d.createElement('script');s.id='la_x2s6df8d';s.defer=true;s.src=src;s.onload=s.onreadystatechange=function(){var rs=this.readyState;if(rs&&(rs!='complete')&&(rs!='loaded')){return;}c(this);};t.parentElement.insertBefore(s,t.nextSibling);})(document,
+'https://think4everinc.ladesk.com/scripts/track.js',
+function(e){ LiveAgent.createButton('tww4jn6g', e); });`}
+        </Script>
         <ThemeProvider
           attribute="class"
           defaultTheme="light"
