@@ -82,6 +82,10 @@
       "designArtifactsGuide": {
         "title": "Zet de blauwdruk aan het werk",
         "desc": "Hoe Think4Ever-ontwerpartifacten te gebruiken in de SDLC"
+      },
+      "moveRocketApp": {
+        "title": "Verhuis je Rocket-app naar Think4Ever",
+        "desc": "Neem je Rocket-code mee en publiceer vóór 31 december"
       }
     },
     "codeToDesignDesc": "Code reverse-engineeren naar visuals",

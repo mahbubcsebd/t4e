@@ -342,6 +342,18 @@ export default function Header() {
       href: '/tutorials/design-artifacts-guide/',
       icon: <BookOpen className="w-4 h-4 text-foreground" />,
     },
+    {
+      title: t(
+        'nav.tutorialsMenu.moveRocketApp.title',
+        'Move Your Rocket App to Think4Ever',
+      ),
+      desc: t(
+        'nav.tutorialsMenu.moveRocketApp.desc',
+        'Bring your Rocket code and publish it before Dec 31',
+      ),
+      href: '/tutorials/move-your-rocket-app-to-think4ever/',
+      icon: <Code className="w-4 h-4 text-foreground" />,
+    },
   ];
 
   return (

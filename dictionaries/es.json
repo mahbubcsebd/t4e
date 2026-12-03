@@ -163,6 +163,10 @@
       "designArtifactsGuide": {
         "title": "Poner el Blueprint a trabajar",
         "desc": "Cómo usar los artefactos de diseño de Think4Ever en el SDLC"
+      },
+      "moveRocketApp": {
+        "title": "Mover su app de Rocket a Think4Ever",
+        "desc": "Traiga su código de Rocket y publíquelo antes del 31 de diciembre"
       }
     },
     "productVideos": "Videos de productos",
