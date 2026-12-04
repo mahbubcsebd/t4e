@@ -1,6 +1,6 @@
 ---
-title: 'Cómo: Mover su aplicación de Lovable a Think4Ever'
-seoTitle: 'Cómo mover su app de Lovable a Think4Ever, con alojamiento incluido'
+title: 'Cómo: Mover su aplicación de Lovable a Think4Ever y generar un informe de Production Hardening'
+seoTitle: 'Cómo mover su app de Lovable a Think4Ever y generar un informe de Production Hardening'
 date: '2026-12-04'
 description: 'Traiga su app de Lovable a Think4Ever. Publíquela con HTTPS, con o sin base de datos, funciones de servidor e IA, y siga cambiándola aquí.'
 author: 'Sunil'

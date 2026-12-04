@@ -1,6 +1,6 @@
 ---
-title: 'How to: Move Your Lovable App to Think4Ever'
-seoTitle: 'How to Move Your Lovable App to Think4Ever, With Hosting Included'
+title: 'How to: Move Your Lovable App to Think4Ever and generate a Production Hardening report'
+seoTitle: 'How to Move Your Lovable App to Think4Ever and generate a Production Hardening report'
 date: '2026-12-04'
 description: 'Bring your Lovable app to Think4Ever. Publish it with HTTPS, with or without a database, server functions and AI, then keep changing it here.'
 author: 'Sunil'
