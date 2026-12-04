@@ -354,6 +354,18 @@ export default function Header() {
       href: '/tutorials/move-your-rocket-app-to-think4ever/',
       icon: <Code className="w-4 h-4 text-foreground" />,
     },
+    {
+      title: t(
+        'nav.tutorialsMenu.moveLovableApp.title',
+        'Move Your Lovable App to Think4Ever',
+      ),
+      desc: t(
+        'nav.tutorialsMenu.moveLovableApp.desc',
+        'Bring your Lovable project over, hosting included',
+      ),
+      href: '/tutorials/move-your-lovable-app-to-think4ever/',
+      icon: <Code className="w-4 h-4 text-foreground" />,
+    },
   ];
 
   return (

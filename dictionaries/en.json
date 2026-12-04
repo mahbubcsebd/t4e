@@ -169,6 +169,10 @@
       "moveRocketApp": {
         "title": "Move Your Rocket App to Think4Ever",
         "desc": "Bring your Rocket code and publish it before Dec 31"
+      },
+      "moveLovableApp": {
+        "title": "Move Your Lovable App to Think4Ever",
+        "desc": "Bring your Lovable project over, hosting included"
       }
     },
     "apps": "Apps",
