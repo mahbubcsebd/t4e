@@ -357,7 +357,7 @@ export default function Header() {
     {
       title: t(
         'nav.tutorialsMenu.moveLovableApp.title',
-        'Move Your Lovable App to Think4Ever',
+        'Move Your Lovable App to Think4Ever and generate a Production Hardening report',
       ),
       desc: t(
         'nav.tutorialsMenu.moveLovableApp.desc',

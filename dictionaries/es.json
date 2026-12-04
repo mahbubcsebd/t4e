@@ -169,7 +169,7 @@
         "desc": "Traiga su código de Rocket y publíquelo antes del 31 de diciembre"
       },
       "moveLovableApp": {
-        "title": "Mover su app de Lovable a Think4Ever",
+        "title": "Mover su app de Lovable a Think4Ever y generar un informe de Production Hardening",
         "desc": "Traiga su proyecto de Lovable, con alojamiento incluido"
       }
     },
