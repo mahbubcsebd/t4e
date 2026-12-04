@@ -2,7 +2,7 @@
 title: 'How to: Move Your Lovable App to Think4Ever'
 seoTitle: 'How to Move Your Lovable App to Think4Ever, With Hosting Included'
 date: '2026-12-04'
-description: 'Bring your Lovable project to Think4Ever. It sets everything up, hosts your app with HTTPS, and you keep changing it here. With or without a database, server functions and AI.'
+description: 'Bring your Lovable app to Think4Ever. Publish it with HTTPS, with or without a database, server functions and AI, then keep changing it here.'
 author: 'Sunil'
 category: 'Migration'
 readTime: '10 min read'
