@@ -366,6 +366,18 @@ export default function Header() {
       href: '/tutorials/move-your-lovable-app-to-think4ever/',
       icon: <Code className="w-4 h-4 text-foreground" />,
     },
+    {
+      title: t(
+        'nav.tutorialsMenu.postQuantumMigration.title',
+        'Post-Quantum Security Migration',
+      ),
+      desc: t(
+        'nav.tutorialsMenu.postQuantumMigration.desc',
+        'Find and replace quantum-vulnerable cryptography',
+      ),
+      href: '/tutorials/post-quantum-security-migration/',
+      icon: <Shield className="w-4 h-4 text-foreground" />,
+    },
   ];
 
   return (
