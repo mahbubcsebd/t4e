@@ -1248,8 +1248,8 @@
   },
   "whatsNewPage": {
     "metaTitle": "Wat is nieuw in think4ever | Think4Ever",
-    "metaDesc": "Alles wat think4ever sinds september 2025 heeft geleerd, maand voor maand: 177 nieuwe functies om software met AI te plannen, ontwerpen, bouwen en delen.",
-    "eyebrow": "September 2025 – November 2026",
+    "metaDesc": "Alles wat think4ever sinds september 2025 heeft geleerd, maand voor maand: 202 nieuwe functies om software met AI te plannen, ontwerpen, bouwen en delen.",
+    "eyebrow": "September 2025 – December 2026",
     "titleLine1": "Wat is nieuw",
     "titleLine2Prefix": "in ",
     "lead": "Think4ever eerder geprobeerd? Dit is alles wat het sindsdien heeft geleerd, maand voor maand, in gewone taal.",
@@ -1268,6 +1268,8 @@
     "emptyText": "Niets komt overeen met die zoekopdracht. Probeer een ander woord of",
     "showEverything": "toon alles",
     "categories": {
+      "Run": "Draaien",
+      "Security": "Beveiliging",
       "Build": "Bouwen",
       "Plan": "Plannen",
       "Design": "Ontwerp",

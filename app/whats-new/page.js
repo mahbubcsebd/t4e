@@ -8,7 +8,7 @@ export default function Page() {
 export const fallbackMetadata = {
   title: "What's new in think4ever | Think4Ever",
   description:
-    "Everything think4ever has learned since September 2025, month by month: 177 new features for planning, designing, building and sharing software with AI.",
+    "Everything think4ever has learned since September 2025, month by month: 202 new features for planning, designing, building and sharing software with AI.",
 };
 
 export async function generateMetadata() {

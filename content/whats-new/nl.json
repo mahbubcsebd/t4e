@@ -57,16 +57,137 @@
     "bMarket": "Blog: Introductie van de Marketplace",
     "bHarden": "Blog: Van prototype naar productie",
     "bCodeViz": "Blog: Codevisualisatie voor echte codebases",
-    "bOneSpec": "Blog: Eén specificatie, elke agent"
+    "bOneSpec": "Blog: Eén specificatie, elke agent",
+    "tLovable": "Tutorial: Verhuis je Lovable-app",
+    "tRocket": "Tutorial: Verhuis je Rocket-app",
+    "tQuantum": "Tutorial: Post-quantum beveiligingsmigratie"
   },
   "months": [
+    {
+      "id": "december-2026",
+      "month": "December",
+      "year": 2026,
+      "count": 17,
+      "title": "Zet het online. Bewaar elke versie.",
+      "summary": "Apps gaan online op hun eigen adres, ook de apps die met andere AI-bouwers zijn gemaakt. Elke versie van je bestanden wordt bewaard, de blueprint wordt voor je ogen geschreven en je code kan worden voorbereid op de post-quantumstandaarden.",
+      "features": [
+        {
+          "category": "Run",
+          "title": "Publish App",
+          "description": "Zet een webapp online op een eigen adres, jouwnaam.thinkapp.ai, rechtstreeks vanuit de werkruimte. Haal hem offline of publiceer hem opnieuw met één druk, of gebruik je eigen domein.",
+          "links": [
+            "publicAccess"
+          ]
+        },
+        {
+          "category": "Run",
+          "title": "Neem je app mee van Lovable, Rocket of Emergent",
+          "description": "Importeer een app die met een andere AI-bouwer is gemaakt. Het platform herkent hem, koppelt je eigen Supabase of MongoDB en zet hem in zijn geheel online, inclusief het servergedeelte.",
+          "links": [
+            "tLovable",
+            "tRocket"
+          ]
+        },
+        {
+          "category": "Build",
+          "title": "Elke versie van je bestanden wordt bewaard",
+          "description": "Na het werk van de agents en na elke publicatie wordt vanzelf een versie opgeslagen. Open Versions en ga terug naar een ervan; wat je nu hebt wordt eerst bewaard.",
+          "links": [
+            "vc"
+          ]
+        },
+        {
+          "category": "Security",
+          "title": "Post-quantum beveiligingsmigratie",
+          "description": "Vind elk gebruik van versleuteling in je code dat een quantumcomputer breekt, zie wat het vervangt volgens NIST of CNSA 2.0 en laat de agents de code aanpassen, met de reden voor elke wijziging.",
+          "links": [
+            "tQuantum"
+          ]
+        },
+        {
+          "category": "Plan",
+          "title": "Blueprint uit code in drie niveaus",
+          "description": "Kies Quick, Detailed of Deep voordat bestaande code in een blueprint wordt omgezet. Bij Deep wordt elk onderdeel tegen de code gecontroleerd en gecorrigeerd.",
+          "links": [
+            "analyze",
+            "tExisting"
+          ]
+        },
+        {
+          "category": "Plan",
+          "title": "Kijk mee terwijl de blueprint wordt geschreven",
+          "description": "Een live weergave toont elk scherm, elke flow en elke regel bij naam terwijl die wordt geschreven. Bij een wijziging via chat zie je wat wordt toegevoegd, aangepast en verwijderd.",
+          "links": [
+            "concept"
+          ]
+        },
+        {
+          "category": "Plan",
+          "title": "Menu's in de blueprint",
+          "description": "De menu's van je applicatie staan op het canvas met de schermen die ze openen. Geïmporteerde code neemt zijn echte menu's mee en de UI-build volgt ze precies.",
+          "links": [
+            "concept"
+          ]
+        },
+        {
+          "category": "Build",
+          "title": "Branch-tools: van DEV naar UAT naar PROD",
+          "description": "Wissel de branch van een project in één actie en zet wijzigingen van de ene branch over naar de andere, eerst met een preview. Beschermde branches vragen het voordat er iets gebeurt.",
+          "links": [
+            "vc"
+          ]
+        },
+        {
+          "category": "Plan",
+          "title": "Project Plan",
+          "description": "De blueprint wordt een plan op het takenbord: een taak per fase, een taak per onderdeel en gedetailleerde subtaken voor de eerste fase. Een plandocument is klaar om te printen.",
+          "links": [
+            "tasks"
+          ]
+        },
+        {
+          "category": "Plan",
+          "title": "Requirements getoetst aan de code",
+          "description": "Requirements Gap Analysis zoekt nu elke requirement ook op in de code, met bestanden en regels als bewijs. Je ziet wat gevraagd is, wat gepland is en wat echt gebouwd is.",
+          "links": [
+            "req"
+          ]
+        }
+      ],
+      "also": [
+        {
+          "text": "Serverfuncties en hun sleutels"
+        },
+        {
+          "text": "Een testagent voor gepubliceerde apps"
+        },
+        {
+          "text": "Waar elk blueprint-onderdeel vandaan komt"
+        },
+        {
+          "text": "Menu's en publiceren vanuit je codeertool",
+          "link": "mcp"
+        },
+        {
+          "text": "De hardening-review noemt zijn branch",
+          "link": "hard"
+        },
+        {
+          "text": "Claude Fable 5.2"
+        },
+        {
+          "text": "Een projectbestand importeren vanuit de projectlijst",
+          "link": "thinkp"
+        }
+      ]
+    },
     {
       "id": "november-2026",
       "month": "November",
       "year": 2026,
-      "count": 12,
+      "count": 20,
       "title": "Controleer het. Vergrendel het. Deel het.",
-      "summary": "Tools om het werk te controleren en te beschermen: zie hoeveel van het plan echt in de code zit, bevries een afgesproken ontwerp en deel een klikbare preview.",
+      "summary": "Tools om het werk te controleren en te beschermen: zie hoeveel van het plan echt in de code zit, vergelijk het plan met wat is gevraagd, bevries een afgesproken ontwerp en deel een klikbare preview.",
       "features": [
         {
           "category": "Build",
@@ -82,6 +203,22 @@
           "description": "Voer de analyse uit voor één fase of één taak, maak taken van wat er ontbreekt en vergelijk voor en nu na een oplossing.",
           "links": [
             "tasks"
+          ]
+        },
+        {
+          "category": "Plan",
+          "title": "Requirements Gap Analysis",
+          "description": "Voeg je requirementdocumenten toe en vergelijk ze met de blueprint. Je krijgt twee lijsten: wat gevraagd is en ontbreekt, en wat is toegevoegd zonder dat iemand erom vroeg.",
+          "links": [
+            "req"
+          ]
+        },
+        {
+          "category": "Design",
+          "title": "Screen Look Check",
+          "description": "Elk ontworpen scherm wordt vergeleken met hetzelfde scherm van de draaiende applicatie. Vink de verschillen aan die je opgelost wilt hebben en geef ze aan de Developer Agent.",
+          "links": [
+            "ui"
           ]
         },
         {
@@ -126,13 +263,45 @@
         {
           "category": "Share",
           "title": "Export bevat het hele ontwerp",
-          "description": "Een .thinkp-bestand bevat nu stijlen, menu’s, afbeeldingen en documenten en kan vanuit de startwizard als nieuw project worden geïmporteerd.",
+          "description": "Een .thinkp-bestand bevat nu stijlen, menu's, afbeeldingen en documenten, en kan als nieuw project worden geïmporteerd.",
           "links": [
             "thinkp"
+          ]
+        },
+        {
+          "category": "Team",
+          "title": "Negen teamrollen die overal gelden",
+          "description": "Van Administrator tot Viewer: een rol bepaalt nu wat iemand echt kan doen, in de werkruimte, in Developer Mode, via Sidekick en vanuit een codeertool. Elk team ziet alleen zijn eigen projecten.",
+          "links": [
+            "roles"
+          ]
+        },
+        {
+          "category": "Build",
+          "title": "Kies je branch; Commit verliest nooit werk",
+          "description": "Kies de branch waarop een project werkt, of maak een nieuwe. Update en Commit houden je niet-gecommitte werk veilig, ook als de repository intussen verder is.",
+          "links": [
+            "vc"
           ]
         }
       ],
       "also": [
+        {
+          "text": "Bevindingen van hardening worden taken",
+          "link": "hard"
+        },
+        {
+          "text": "Een percentage voor elke hardening-controle",
+          "link": "hard"
+        },
+        {
+          "text": "Een nieuw idee krijgt eerst een volledige analyse",
+          "link": "intent"
+        },
+        {
+          "text": "De Developer Agent kent de werkruimte",
+          "link": "dev"
+        },
         {
           "text": "Tokens beheren, toevoegen aan Cursor",
           "link": "mcpCursor"
