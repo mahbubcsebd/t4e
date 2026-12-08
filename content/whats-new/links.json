@@ -56,5 +56,8 @@
   "bMarket": "/blog/introducing-the-think4ever-marketplace-outsourcing-built-for-the-ai-era/",
   "bHarden": "/blog/from-prototype-to-production-think4ever-hardening/",
   "bCodeViz": "/blog/code-visualization-real-codebases/",
-  "bOneSpec": "/blog/one-spec-every-agent-unifying-the-agentic-developer-ecosystem-via-think4ever-and-mcp/"
+  "bOneSpec": "/blog/one-spec-every-agent-unifying-the-agentic-developer-ecosystem-via-think4ever-and-mcp/",
+  "tLovable": "/tutorials/move-your-lovable-app-to-think4ever/",
+  "tRocket": "/tutorials/move-your-rocket-app-to-think4ever/",
+  "tQuantum": "/tutorials/post-quantum-security-migration/"
 }

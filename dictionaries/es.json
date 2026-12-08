@@ -1881,8 +1881,8 @@
   },
   "whatsNewPage": {
     "metaTitle": "Novedades de think4ever | Think4Ever",
-    "metaDesc": "Todo lo que think4ever ha aprendido desde septiembre de 2025, mes a mes: 177 funciones nuevas para planificar, diseñar, crear y compartir software con IA.",
-    "eyebrow": "Septiembre 2025 – Noviembre 2026",
+    "metaDesc": "Todo lo que think4ever ha aprendido desde septiembre de 2025, mes a mes: 202 funciones nuevas para planificar, diseñar, crear y compartir software con IA.",
+    "eyebrow": "Septiembre 2025 – Diciembre 2026",
     "titleLine1": "Novedades",
     "titleLine2Prefix": "en ",
     "lead": "¿Ya probaste think4ever? Esto es todo lo que ha aprendido desde entonces, mes a mes y en palabras sencillas.",
@@ -1901,6 +1901,8 @@
     "emptyText": "Nada coincide con esa búsqueda. Prueba otra palabra o",
     "showEverything": "muestra todo",
     "categories": {
+      "Run": "Ejecutar",
+      "Security": "Seguridad",
       "Build": "Crear",
       "Plan": "Planificar",
       "Design": "Diseño",

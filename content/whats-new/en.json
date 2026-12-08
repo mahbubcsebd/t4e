@@ -57,16 +57,137 @@
     "bMarket": "Blog: Introducing the Marketplace",
     "bHarden": "Blog: From prototype to production",
     "bCodeViz": "Blog: Code visualization for real codebases",
-    "bOneSpec": "Blog: One spec, every agent"
+    "bOneSpec": "Blog: One spec, every agent",
+    "tLovable": "Tutorial: Move your Lovable app",
+    "tRocket": "Tutorial: Move your Rocket app",
+    "tQuantum": "Tutorial: Post-Quantum Security Migration"
   },
   "months": [
+    {
+      "id": "december-2026",
+      "month": "December",
+      "year": 2026,
+      "count": 17,
+      "title": "Put it online. Keep every version.",
+      "summary": "Apps go online at their own address, also the ones made in other AI builders. Every version of your files is kept, the blueprint is written in front of you, and your code can be prepared for the post-quantum standards.",
+      "features": [
+        {
+          "category": "Run",
+          "title": "Publish App",
+          "description": "Put a web app online at its own address, yourname.thinkapp.ai, straight from the workspace. Take it offline or publish it again with one press, or use your own domain.",
+          "links": [
+            "publicAccess"
+          ]
+        },
+        {
+          "category": "Run",
+          "title": "Bring your app from Lovable, Rocket or Emergent",
+          "description": "Import an app made in another AI builder. The platform recognises it, connects your own Supabase or MongoDB, and puts it online whole, server part included.",
+          "links": [
+            "tLovable",
+            "tRocket"
+          ]
+        },
+        {
+          "category": "Build",
+          "title": "Every version of your files is kept",
+          "description": "A version is saved by itself after the agents work and after every publish. Open Versions and return to any of them; what you have now is kept first.",
+          "links": [
+            "vc"
+          ]
+        },
+        {
+          "category": "Security",
+          "title": "Post-Quantum Security Migration",
+          "description": "Find every use of encryption in your code that a quantum computer breaks, see what replaces it under NIST or CNSA 2.0, and let the agents change the code, with the reason for every change.",
+          "links": [
+            "tQuantum"
+          ]
+        },
+        {
+          "category": "Plan",
+          "title": "Blueprint from code in three levels",
+          "description": "Choose Quick, Detailed or Deep before existing code is turned into a blueprint. In Deep every entry is checked against the code and corrected.",
+          "links": [
+            "analyze",
+            "tExisting"
+          ]
+        },
+        {
+          "category": "Plan",
+          "title": "Watch the blueprint being written",
+          "description": "A live view shows every screen, flow and rule by name while it is written. For a change by chat it shows what is being added, changed and removed.",
+          "links": [
+            "concept"
+          ]
+        },
+        {
+          "category": "Plan",
+          "title": "Menus in the blueprint",
+          "description": "The menus of your application are shown on the canvas with the screens they open. Imported code brings its real menus, and the UI build follows them exactly.",
+          "links": [
+            "concept"
+          ]
+        },
+        {
+          "category": "Build",
+          "title": "Branch tools: DEV to UAT to PROD",
+          "description": "Switch the branch of a project in one action and move changes from one branch into another with a preview first. Protected branches ask before anything is done.",
+          "links": [
+            "vc"
+          ]
+        },
+        {
+          "category": "Plan",
+          "title": "Project Plan",
+          "description": "The blueprint becomes a plan on the task board: a task per phase, a task per item, and sub-tasks in detail for the first phase. A plan document is ready to print.",
+          "links": [
+            "tasks"
+          ]
+        },
+        {
+          "category": "Plan",
+          "title": "Requirements checked against the code",
+          "description": "Requirements Gap Analysis now looks every requirement up in the code too, with files and lines as proof. You see what is asked for, what is planned and what is really built.",
+          "links": [
+            "req"
+          ]
+        }
+      ],
+      "also": [
+        {
+          "text": "Server functions and their keys"
+        },
+        {
+          "text": "A tester agent for published apps"
+        },
+        {
+          "text": "Where each blueprint item comes from"
+        },
+        {
+          "text": "Menus and publishing from your coding tool",
+          "link": "mcp"
+        },
+        {
+          "text": "Hardening review names its branch",
+          "link": "hard"
+        },
+        {
+          "text": "Claude Fable 5.2"
+        },
+        {
+          "text": "Import a project file from the project list",
+          "link": "thinkp"
+        }
+      ]
+    },
     {
       "id": "november-2026",
       "month": "November",
       "year": 2026,
-      "count": 12,
+      "count": 20,
       "title": "Check it. Lock it. Share it.",
-      "summary": "Tools for checking and protecting the work: see how much of the plan is really in the code, freeze an agreed design, and share a clickable preview.",
+      "summary": "Tools for checking and protecting the work: see how much of the plan is really in the code, compare the plan with what was asked for, freeze an agreed design, and share a clickable preview.",
       "features": [
         {
           "category": "Build",
@@ -82,6 +203,22 @@
           "description": "Run the analysis for one phase or one task, turn what is missing into tasks, and compare before and now after a fix.",
           "links": [
             "tasks"
+          ]
+        },
+        {
+          "category": "Plan",
+          "title": "Requirements Gap Analysis",
+          "description": "Add your requirement documents and compare them with the blueprint. Two lists come back: what was asked for and is missing, and what was added that nobody asked for.",
+          "links": [
+            "req"
+          ]
+        },
+        {
+          "category": "Design",
+          "title": "Screen Look Check",
+          "description": "Each designed screen is compared with the same screen of the running application. Tick the differences you want fixed and hand them to the Developer Agent.",
+          "links": [
+            "ui"
           ]
         },
         {
@@ -126,13 +263,45 @@
         {
           "category": "Share",
           "title": "Export carries the whole design",
-          "description": "A .thinkp file now includes styles, menus, images and documents, and can be imported as a new project from the start wizard.",
+          "description": "A .thinkp file now includes styles, menus, images and documents, and can be imported as a new project.",
           "links": [
             "thinkp"
+          ]
+        },
+        {
+          "category": "Team",
+          "title": "Nine team roles that hold everywhere",
+          "description": "From Administrator to Viewer: a role now decides what a person can really do, in the workspace, in Developer Mode, through Sidekick and from a coding tool. Each team sees only its own projects.",
+          "links": [
+            "roles"
+          ]
+        },
+        {
+          "category": "Build",
+          "title": "Choose your branch; Commit never loses work",
+          "description": "Pick the branch a project works on, or create a new one. Update and Commit keep your uncommitted work safe, also when the repository has moved on.",
+          "links": [
+            "vc"
           ]
         }
       ],
       "also": [
+        {
+          "text": "Hardening findings become tasks",
+          "link": "hard"
+        },
+        {
+          "text": "A percentage for every hardening check",
+          "link": "hard"
+        },
+        {
+          "text": "A new idea gets a full analysis first",
+          "link": "intent"
+        },
+        {
+          "text": "The Developer Agent knows the workspace",
+          "link": "dev"
+        },
         {
           "text": "Manage tokens, add to Cursor",
           "link": "mcpCursor"

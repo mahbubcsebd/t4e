@@ -1752,8 +1752,8 @@
   },
   "whatsNewPage": {
     "metaTitle": "What's new in think4ever | Think4Ever",
-    "metaDesc": "Everything think4ever has learned since September 2025, month by month: 177 new features for planning, designing, building and sharing software with AI.",
-    "eyebrow": "September 2025 – November 2026",
+    "metaDesc": "Everything think4ever has learned since September 2025, month by month: 202 new features for planning, designing, building and sharing software with AI.",
+    "eyebrow": "September 2025 – December 2026",
     "titleLine1": "What's new",
     "titleLine2Prefix": "in ",
     "lead": "Tried think4ever before? Here is everything it has learned since, month by month, in plain words.",
@@ -1772,6 +1772,8 @@
     "emptyText": "Nothing matches that search. Try another word, or",
     "showEverything": "show everything",
     "categories": {
+      "Run": "Run",
+      "Security": "Security",
       "Build": "Build",
       "Plan": "Plan",
       "Design": "Design",

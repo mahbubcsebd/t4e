@@ -57,16 +57,137 @@
     "bMarket": "Blog: Presentamos el Marketplace",
     "bHarden": "Blog: Del prototipo a producción",
     "bCodeViz": "Blog: Visualización de código para bases de código reales",
-    "bOneSpec": "Blog: Una especificación, todos los agentes"
+    "bOneSpec": "Blog: Una especificación, todos los agentes",
+    "tLovable": "Tutorial: Mueve tu aplicación de Lovable",
+    "tRocket": "Tutorial: Mueve tu aplicación de Rocket",
+    "tQuantum": "Tutorial: Migración de seguridad poscuántica"
   },
   "months": [
+    {
+      "id": "december-2026",
+      "month": "Diciembre",
+      "year": 2026,
+      "count": 17,
+      "title": "Ponlo en línea. Conserva cada versión.",
+      "summary": "Las aplicaciones se publican en su propia dirección, también las creadas con otros constructores de IA. Se conserva cada versión de tus archivos, el blueprint se escribe delante de ti y tu código puede prepararse para los estándares poscuánticos.",
+      "features": [
+        {
+          "category": "Run",
+          "title": "Publish App",
+          "description": "Publica una aplicación web en su propia dirección, tunombre.thinkapp.ai, directamente desde el espacio de trabajo. Retírala o vuelve a publicarla con una pulsación, o usa tu propio dominio.",
+          "links": [
+            "publicAccess"
+          ]
+        },
+        {
+          "category": "Run",
+          "title": "Trae tu aplicación de Lovable, Rocket o Emergent",
+          "description": "Importa una aplicación creada con otro constructor de IA. La plataforma la reconoce, conecta tu propio Supabase o MongoDB y la pone en línea entera, incluida la parte de servidor.",
+          "links": [
+            "tLovable",
+            "tRocket"
+          ]
+        },
+        {
+          "category": "Build",
+          "title": "Se conserva cada versión de tus archivos",
+          "description": "Se guarda una versión automáticamente después de que trabajen los agentes y tras cada publicación. Abre Versions y vuelve a cualquiera de ellas; lo que tienes ahora se guarda primero.",
+          "links": [
+            "vc"
+          ]
+        },
+        {
+          "category": "Security",
+          "title": "Migración de seguridad poscuántica",
+          "description": "Encuentra cada uso de cifrado en tu código que un ordenador cuántico rompe, mira qué lo sustituye según NIST o CNSA 2.0 y deja que los agentes cambien el código, con el motivo de cada cambio.",
+          "links": [
+            "tQuantum"
+          ]
+        },
+        {
+          "category": "Plan",
+          "title": "Blueprint desde el código en tres niveles",
+          "description": "Elige Quick, Detailed o Deep antes de convertir el código existente en un blueprint. En Deep cada entrada se comprueba contra el código y se corrige.",
+          "links": [
+            "analyze",
+            "tExisting"
+          ]
+        },
+        {
+          "category": "Plan",
+          "title": "Mira cómo se escribe el blueprint",
+          "description": "Una vista en directo muestra por su nombre cada pantalla, flujo y regla mientras se escribe. En un cambio por chat muestra lo que se añade, cambia y elimina.",
+          "links": [
+            "concept"
+          ]
+        },
+        {
+          "category": "Plan",
+          "title": "Menús en el blueprint",
+          "description": "Los menús de tu aplicación aparecen en el lienzo con las pantallas que abren. El código importado trae sus menús reales y la construcción de la interfaz los sigue exactamente.",
+          "links": [
+            "concept"
+          ]
+        },
+        {
+          "category": "Build",
+          "title": "Herramientas de ramas: de DEV a UAT y a PROD",
+          "description": "Cambia la rama de un proyecto en una sola acción y pasa cambios de una rama a otra con una vista previa antes. Las ramas protegidas preguntan antes de hacer nada.",
+          "links": [
+            "vc"
+          ]
+        },
+        {
+          "category": "Plan",
+          "title": "Project Plan",
+          "description": "El blueprint se convierte en un plan en el tablero de tareas: una tarea por fase, una por elemento y subtareas detalladas para la primera fase. Hay un documento del plan listo para imprimir.",
+          "links": [
+            "tasks"
+          ]
+        },
+        {
+          "category": "Plan",
+          "title": "Requisitos comprobados contra el código",
+          "description": "Requirements Gap Analysis ahora busca también cada requisito en el código, con archivos y líneas como prueba. Ves lo que se pide, lo que está planificado y lo que está construido de verdad.",
+          "links": [
+            "req"
+          ]
+        }
+      ],
+      "also": [
+        {
+          "text": "Funciones de servidor y sus claves"
+        },
+        {
+          "text": "Un agente de pruebas para aplicaciones publicadas"
+        },
+        {
+          "text": "De dónde viene cada elemento del blueprint"
+        },
+        {
+          "text": "Menús y publicación desde tu herramienta de código",
+          "link": "mcp"
+        },
+        {
+          "text": "La revisión de hardening indica su rama",
+          "link": "hard"
+        },
+        {
+          "text": "Claude Fable 5.2"
+        },
+        {
+          "text": "Importa un archivo de proyecto desde la lista de proyectos",
+          "link": "thinkp"
+        }
+      ]
+    },
     {
       "id": "november-2026",
       "month": "Noviembre",
       "year": 2026,
-      "count": 12,
+      "count": 20,
       "title": "Compruébalo. Bloquéalo. Compártelo.",
-      "summary": "Herramientas para comprobar y proteger el trabajo: mira cuánto del plan está realmente en el código, congela un diseño acordado y comparte una vista previa en la que se puede hacer clic.",
+      "summary": "Herramientas para comprobar y proteger el trabajo: mira cuánto del plan está realmente en el código, compara el plan con lo que se pidió, congela un diseño acordado y comparte una vista previa en la que se puede hacer clic.",
       "features": [
         {
           "category": "Build",
@@ -82,6 +203,22 @@
           "description": "Ejecuta el análisis para una fase o una tarea, convierte lo que falta en tareas y compara el antes y el ahora tras una corrección.",
           "links": [
             "tasks"
+          ]
+        },
+        {
+          "category": "Plan",
+          "title": "Requirements Gap Analysis",
+          "description": "Añade tus documentos de requisitos y compáralos con el blueprint. Recibes dos listas: lo que se pidió y falta, y lo que se añadió sin que nadie lo pidiera.",
+          "links": [
+            "req"
+          ]
+        },
+        {
+          "category": "Design",
+          "title": "Screen Look Check",
+          "description": "Cada pantalla diseñada se compara con la misma pantalla de la aplicación en ejecución. Marca las diferencias que quieres corregir y pásalas al Developer Agent.",
+          "links": [
+            "ui"
           ]
         },
         {
@@ -126,13 +263,45 @@
         {
           "category": "Share",
           "title": "La exportación incluye todo el diseño",
-          "description": "Un archivo .thinkp ahora incluye estilos, menús, imágenes y documentos, y se puede importar como proyecto nuevo desde el asistente de inicio.",
+          "description": "Un archivo .thinkp ahora incluye estilos, menús, imágenes y documentos, y puede importarse como proyecto nuevo.",
           "links": [
             "thinkp"
+          ]
+        },
+        {
+          "category": "Team",
+          "title": "Nueve roles de equipo que valen en todas partes",
+          "description": "De Administrator a Viewer: ahora un rol decide lo que una persona puede hacer de verdad, en el espacio de trabajo, en Developer Mode, a través de Sidekick y desde una herramienta de código. Cada equipo ve solo sus propios proyectos.",
+          "links": [
+            "roles"
+          ]
+        },
+        {
+          "category": "Build",
+          "title": "Elige tu rama; Commit nunca pierde trabajo",
+          "description": "Elige la rama en la que trabaja un proyecto o crea una nueva. Update y Commit mantienen a salvo tu trabajo sin confirmar, también cuando el repositorio ha avanzado.",
+          "links": [
+            "vc"
           ]
         }
       ],
       "also": [
+        {
+          "text": "Los hallazgos de hardening se convierten en tareas",
+          "link": "hard"
+        },
+        {
+          "text": "Un porcentaje para cada comprobación de hardening",
+          "link": "hard"
+        },
+        {
+          "text": "Una idea nueva recibe primero un análisis completo",
+          "link": "intent"
+        },
+        {
+          "text": "El Developer Agent conoce el espacio de trabajo",
+          "link": "dev"
+        },
         {
           "text": "Gestiona tokens, añade a Cursor",
           "link": "mcpCursor"
