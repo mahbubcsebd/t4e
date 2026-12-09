@@ -357,7 +357,7 @@ export default function Header() {
     {
       title: t(
         'nav.tutorialsMenu.moveEmergentApp.title',
-        'Move Your Emergent App to Think4Ever',
+        'Move Your Emergent App to Think4Ever and generate a Production Hardening report',
       ),
       desc: t(
         'nav.tutorialsMenu.moveEmergentApp.desc',

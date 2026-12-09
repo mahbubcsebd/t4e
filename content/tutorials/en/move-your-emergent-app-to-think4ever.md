@@ -1,11 +1,11 @@
 ---
-title: 'How to: Bring Your Emergent App to Think4Ever'
-seoTitle: 'How to Bring Your Emergent App to Think4Ever and Publish It with MongoDB'
+title: 'How to: Move Your Emergent App to Think4Ever and generate a Production Hardening report'
+seoTitle: 'How to Move Your Emergent App to Think4Ever and generate a Production Hardening report'
 date: '2026-12-09'
-description: 'Bring an app built with Emergent to Think4Ever. Connect your own MongoDB database, publish with HTTPS, then keep changing and testing it here.'
+description: 'Bring an app built with Emergent to Think4Ever. Connect your own MongoDB database, publish with HTTPS, then keep changing and testing it here. Run a Production Hardening review before real users arrive.'
 author: 'Sunil'
 category: 'Migration'
-readTime: '8 min read'
+readTime: '11 min read'
 hideThumbnail: true
 ---
 
@@ -367,6 +367,144 @@ hideThumbnail: true
 </ul>
 
 <p class="mt-4">A server part that carries very heavy libraries (machine learning, a browser) can be too large to run here. The window says so, with the size.</p>
+</section>
+
+<section>
+<h2 class="text-2xl font-bold text-gray-900 mb-4 mt-10">Step 10: Harden your app for production</h2>
+
+<p class="mt-4">Your app is online and you have tested it. Before you give the address to real users, check whether the code is ready for them. Emergent got you a working app quickly; Production Hardening tells you what it would take to run it safely and reliably.</p>
+
+<h3 class="text-xl font-bold text-gray-900 mb-3 mt-8">10.1 What Production Hardening does</h3>
+
+<p class="mt-4">It reviews your code against a production-readiness checklist covering nine pillars: Security; Configuration &amp; Environment; Reliability &amp; Error Handling; Data &amp; Database; Observability; Performance &amp; Scalability; Build, Deploy &amp; Operations; Testing &amp; Quality; and Privacy &amp; Compliance. You get three things back:</p>
+
+<ul class="list-disc pl-6 mt-4 space-y-2">
+<li>a Production Readiness Score and grade,</li>
+<li>a verdict for every check, with the evidence it found in your code,</li>
+<li>fix requests you can hand to Think4Ever's developer agent or your own coding agent.</li>
+</ul>
+
+<h3 class="text-xl font-bold text-gray-900 mb-3 mt-8">10.2 Start a review</h3>
+
+<ol class="list-decimal pl-6 mt-4 space-y-4">
+<li>On the Think4Ever onboarding screen, choose <strong>Production Hardening</strong>.</li>
+<li>Import the same code you moved in earlier: paste the public GitHub URL (you can pick a branch) or upload a ZIP. If the repository Emergent created for you is private, download it as a ZIP from GitHub (<strong>Code → Download ZIP</strong>) and upload that. Private repositories must be imported as a ZIP.</li>
+<li>Think4Ever detects the tech stack (for this app, a React web part with a Python server and MongoDB) and analyzes the code to map its business flows, roles and permissions, and data objects. The review starts once this map is ready.</li>
+<li>One reviewer agent per pillar works through its checks, and you can watch progress pillar by pillar. You can close the window; the review keeps running.</li>
+</ol>
+
+<h3 class="text-xl font-bold text-gray-900 mb-3 mt-8">What the reviewers look at</h3>
+
+<p class="mt-4">Each reviewer receives the concept summary, the technology profile, the workspace file tree, and key files such as dependency manifests, the Dockerfile, CI configuration, the README and entry points. It can ask for more files, up to three rounds of eight. Values in <code>.env</code> files are replaced with the variable names only, files over 400 KB are never read, and the whole repository is never sent to the model.</p>
+
+<p class="mt-4">The review works only on the copy of the code in your Think4Ever workspace. It never connects to your computer or to the original repository. The run summary and every verdict, with its evidence and recommendation, are stored with your project.</p>
+
+<blockquote class="border-l-4 border-[#314865] bg-[#314865]/5 py-2 px-6 rounded-r-lg text-gray-900 font-medium not-italic my-6">
+<p><strong>Your secrets stay out of the review.</strong> Your MongoDB connection string is never stored by Think4Ever, and any keys in <code>.env</code> files are reduced to their names before anything is sent to the model.</p>
+</blockquote>
+
+<h3 class="text-xl font-bold text-gray-900 mb-3 mt-8">10.3 Read the report</h3>
+
+<p class="mt-4">Every check ends in one of four statuses:</p>
+
+<div class="overflow-x-auto mt-6 mb-8 border border-gray-200 rounded-lg">
+<table class="w-full text-left border-collapse">
+<thead>
+<tr class="bg-gray-50 border-b border-gray-200">
+<th class="py-3 px-4 font-semibold text-gray-900 border-r border-gray-200 w-1/4"><strong>Status</strong></th>
+<th class="py-3 px-4 font-semibold text-gray-900"><strong>What it means</strong></th>
+</tr>
+</thead>
+<tbody class="divide-y divide-gray-200">
+<tr>
+<td class="py-3 px-4 text-gray-800 border-r border-gray-200"><strong>Passed</strong></td>
+<td class="py-3 px-4 text-gray-800">The reviewer found evidence the check is met.</td>
+</tr>
+<tr>
+<td class="py-3 px-4 text-gray-800 border-r border-gray-200"><strong>Warning</strong></td>
+<td class="py-3 px-4 text-gray-800">Partly met. Carries a severity that tells you how soon to deal with it.</td>
+</tr>
+<tr>
+<td class="py-3 px-4 text-gray-800 border-r border-gray-200"><strong>Failed</strong></td>
+<td class="py-3 px-4 text-gray-800">Not met. Carries a severity (a default for the check, which the reviewer can adjust for the specific finding).</td>
+</tr>
+<tr>
+<td class="py-3 px-4 text-gray-800 border-r border-gray-200"><strong>Not applicable</strong></td>
+<td class="py-3 px-4 text-gray-800">The check cannot apply to the detected stack, so it is skipped before any reviewer runs. A check that ends without a verdict is recorded as an error and also listed here.</td>
+</tr>
+</tbody>
+</table>
+</div>
+
+<p class="mt-4">Each result explains the reasoning and cites the exact files and line ranges it is based on, so you can open the code and see the problem for yourself. Use the filters above the checklist to show only failed, warning, passed or not-applicable checks. Start with <strong>Failed</strong>.</p>
+
+<p class="mt-4">The report header summarizes the run: score and grade, counts per status, a plain-language summary of the most urgent issues, when the run started and how long it took, the detected stack, the number of files scanned, and the model and number of model calls used.</p>
+
+<h3 class="text-xl font-bold text-gray-900 mb-3 mt-8">How the score is calculated</h3>
+
+<blockquote class="border-l-4 border-[#314865] bg-[#314865]/5 py-2 px-6 rounded-r-lg text-gray-900 font-medium not-italic my-6">
+<p>Score = 100 × (Passed + 0.5 × Warnings) ÷ (Passed + Warnings + Failed)</p>
+</blockquote>
+
+<p class="mt-4">The result is rounded to a whole number. Not-applicable checks and checks without a verdict are left out, so a small app is not penalized for features it does not have. Severity does not change the score; it only decides the order in which you fix things. For example, 25 passed, 6 warnings and 4 failed gives 100 × (25 + 3) ÷ 35 = 80.</p>
+
+<h3 class="text-xl font-bold text-gray-900 mb-3 mt-8">10.4 Fix the findings</h3>
+
+<p class="mt-4">You can fix everything at once or one finding at a time:</p>
+
+<ul class="list-disc pl-6 mt-4 space-y-2">
+<li><strong>Fix findings</strong> hands off all failed checks plus warnings of critical and high severity, up to 12 at a time.</li>
+<li><strong>Fix this check</strong>, next to any result, hands off just that one finding.</li>
+</ul>
+
+<p class="mt-4">Either way, you then choose who makes the fix.</p>
+
+<h3 class="text-xl font-bold text-gray-900 mb-3 mt-8">Option 1: Think4Ever's developer agent</h3>
+
+<ol class="list-decimal pl-6 mt-4 space-y-4">
+<li>The agent reads the files cited as evidence.</li>
+<li>Before changing anything, it shows a plan: every file it will create, update or delete, what each change does, and which checks the change addresses.</li>
+<li>Press <strong>Confirm &amp; Apply</strong> to go ahead, or <strong>Reject</strong> to discard the plan. Nothing changes until you confirm.</li>
+</ol>
+
+<p class="mt-4">This option uses platform credits. The agent writes directly to the files in your Think4Ever workspace and runs the project's existing tests or lint afterwards, if there are any. It does not open a pull request or commit for you; commit and push from the Version Control window (GitHub, GitLab or Bitbucket). Then press <strong>Update the app</strong> in the <strong>Publish App</strong> window (or ask the agent to put the change online) so the fixes reach your live address.</p>
+
+<h3 class="text-xl font-bold text-gray-900 mb-3 mt-8">Option 2: Your own coding agent (MCP)</h3>
+
+<p class="mt-4">Copy the fix request into Claude Code, Cursor or Codex. It contains the findings, the evidence, the recommended fixes, and the thinkMCP calls your tool can use to fetch the full results and grading rules. Your tool edits your local copy of the code under its own subscription, so no Think4Ever credits are used.</p>
+
+<blockquote class="border-l-4 border-[#314865] bg-[#314865]/5 py-2 px-6 rounded-r-lg text-gray-900 font-medium not-italic my-6">
+<p><strong>Important:</strong> the review always audits the copy of the code in your Think4Ever workspace. If you fix things locally, re-import the code or write it back through the files API before you run the review again. Otherwise the next run will grade the old code.</p>
+</blockquote>
+
+<h3 class="text-xl font-bold text-gray-900 mb-3 mt-8">10.5 Verify and keep it hardened</h3>
+
+<p class="mt-4">There is no separate verification step: the next review is the verification. Press <strong>Run again</strong> after each round of fixes and before every release. This catches regressions such as a secret that crept back into the code or an authorization check that was removed. Earlier runs stay in the review history so you can compare scores over time, and <strong>PDF</strong> exports any report to share with your team or a customer.</p>
+
+<p class="mt-4">Production Hardening reads the code but does not build, run or test the app. Two things complement it:</p>
+
+<ul class="list-disc pl-6 mt-4 space-y-2">
+<li>The tester agent (see Test the app) exercises the live app after the fixes are published.</li>
+<li>A penetration test before a major release, because a pen test attacks the running application, which a static review cannot do.</li>
+</ul>
+
+<h3 class="text-xl font-bold text-gray-900 mb-3 mt-8">What to look at closely in an Emergent app</h3>
+
+<p class="mt-4">Some parts of this move deserve extra attention when you read the report:</p>
+
+<ul class="list-disc pl-6 mt-4 space-y-2">
+<li><strong>The database.</strong> Your MongoDB network rule is open to <code>0.0.0.0/0</code>, so the database username and password are what protect it. Treat any finding about how the connection string or credentials are handled as urgent.</li>
+<li><strong>Sign-in.</strong> Emergent's sign-in page did not move with your app. If you asked the developer agent to add your own, the Security findings will show whether routes and data are actually protected by it.</li>
+<li><strong>Uploads and background work.</strong> Files saved to the server's disk are temporary, and timer-based jobs do not run (Step 9). Reliability and Data findings in these areas usually mean adding a storage service or moving the work.</li>
+</ul>
+
+<h3 class="text-xl font-bold text-gray-900 mb-3 mt-8">Good to know</h3>
+
+<ul class="list-disc pl-6 mt-4 space-y-2">
+<li>It doesn't replace your platform's own security scan. Keep using it; Production Hardening adds the other eight pillars and works on code from any source.</li>
+<li>The report is not a SOC 2 certification. It is evidence of what was checked and what was found. SOC 2 is an attestation from an independent auditor. Checks SEC-03, SEC-09, PRIV-01 and PRIV-02 cover controls that SOC 2 and GDPR reviews examine.</li>
+<li>Automate it. Start a run with <code>POST /v1/projects/{id}/hardening/run</code> using an access token with the <code>agents:submit</code> scope (reading a review needs <code>projects:read</code>). Tokens can be limited to specific projects. <code>get_hardening_checklist</code> with <code>include_instructions</code> returns the checklist and grading rules through the API or MCP.</li>
+</ul>
 </section>
 
 <section>
