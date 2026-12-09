@@ -168,6 +168,10 @@
         "title": "Mover su app de Rocket a Think4Ever",
         "desc": "Traiga su código de Rocket y publíquelo antes del 31 de diciembre"
       },
+      "moveEmergentApp": {
+        "title": "Mover su app de Emergent a Think4Ever",
+        "desc": "Traiga su código de Emergent a la plataforma Think4Ever"
+      },
       "postQuantumMigration": {
         "title": "Migración de seguridad poscuántica",
         "desc": "Encuentre y sustituya la criptografía vulnerable"
