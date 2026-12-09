@@ -356,6 +356,18 @@ export default function Header() {
     },
     {
       title: t(
+        'nav.tutorialsMenu.moveEmergentApp.title',
+        'Move Your Emergent App to Think4Ever',
+      ),
+      desc: t(
+        'nav.tutorialsMenu.moveEmergentApp.desc',
+        'Bring your Emergent code into the Think4Ever Platform',
+      ),
+      href: '/tutorials/move-your-emergent-app-to-think4ever/',
+      icon: <Code className="w-4 h-4 text-foreground" />,
+    },
+    {
+      title: t(
         'nav.tutorialsMenu.moveLovableApp.title',
         'Move Your Lovable App to Think4Ever and generate a Production Hardening report',
       ),

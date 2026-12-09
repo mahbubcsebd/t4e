@@ -17,6 +17,7 @@ Works with Claude Code, Codex, Cursor and other MCP-compatible coding agents thr
 ## Guides
 - [Move your Rocket app to Think4Ever](https://think4ever.com/tutorials/move-your-rocket-app-to-think4ever/): export from Rocket, publish with HTTPS, keep your Supabase data
 - [Move your Lovable app to Think4Ever and generate a Production Hardening report](https://think4ever.com/tutorials/move-your-lovable-app-to-think4ever/): bring a Lovable project with or without a database, server functions and AI; hosted on Think4Ever
+- [Move your Emergent app to Think4Ever](https://think4ever.com/tutorials/move-your-emergent-app-to-think4ever/): take an Emergent app (web part, Python server, MongoDB) from GitHub, connect your own MongoDB database and publish it with HTTPS, hosted on Think4Ever
 - [Post-Quantum Security Migration](https://think4ever.com/tutorials/post-quantum-security-migration/): find quantum-vulnerable cryptography in your code, plan the move to ML-KEM and ML-DSA, and review the converted code
 - [Turn existing code into a living blueprint](https://think4ever.com/tutorials/turn-existing-code-into-a-living-blueprint/)
 - [Make vibe-coded applications production ready](https://think4ever.com/tutorials/make-vibe-coded-applications-production-ready/)
