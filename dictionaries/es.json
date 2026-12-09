@@ -169,7 +169,7 @@
         "desc": "Traiga su código de Rocket y publíquelo antes del 31 de diciembre"
       },
       "moveEmergentApp": {
-        "title": "Mover su app de Emergent a Think4Ever",
+        "title": "Mover su app de Emergent a Think4Ever y generar un informe de Production Hardening",
         "desc": "Traiga su código de Emergent a la plataforma Think4Ever"
       },
       "postQuantumMigration": {

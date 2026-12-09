@@ -5,7 +5,7 @@ date: '2026-12-04'
 description: 'Traiga su app de Lovable a Think4Ever. Publíquela con HTTPS, con o sin base de datos, funciones de servidor e IA, y siga cambiándola aquí.'
 author: 'Sunil'
 category: 'Migración'
-readTime: '10 min de lectura'
+readTime: '13 min de lectura'
 hideThumbnail: true
 ---
 
@@ -459,6 +459,161 @@ hideThumbnail: true
 <h3 class="text-xl font-bold text-gray-900 mb-3 mt-8">Entienda su aplicación</h3>
 
 <p class="mt-4">Think4Ever puede leer el código que trajo y construir a partir de él el <strong>Living Blueprint (Blueprint vivo)</strong> de la aplicación: sus pantallas, flujos de negocio, datos, roles y reglas. Abra el proyecto y pulse <strong>Analyze my codebase</strong>. Consulte <a href="/tutorials/turn-existing-code-into-a-living-blueprint/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">Cómo: Convertir el código existente en un Blueprint vivo</a> para ver el recorrido completo.</p>
+</section>
+
+<section>
+<h2 class="text-2xl font-bold text-gray-900 mb-4 mt-10">Generar un informe de Production Hardening</h2>
+
+<p class="mt-4">Su app de Lovable ya está en línea en Think4Ever, y puede cambiarla y probarla desde una sola ventana. El último paso antes de invitar a usuarios reales es averiguar si el código está listo para producción. Para eso sirve el informe de Production Hardening.</p>
+
+<h3 class="text-xl font-bold text-gray-900 mb-3 mt-8">Qué hace Production Hardening</h3>
+
+<p class="mt-4">Revisa su código frente a una lista de comprobación de preparación para producción que abarca nueve pilares: Seguridad; Configuración y entorno; Fiabilidad y gestión de errores; Datos y base de datos; Observabilidad; Rendimiento y escalabilidad; Compilación, despliegue y operaciones; Pruebas y calidad; y Privacidad y cumplimiento. Funciona con código de cualquier origen: plataformas de vibe coding como Lovable, agentes de programación o equipos convencionales. Recibe tres cosas:</p>
+
+<ul class="list-disc pl-6 mt-4 space-y-2">
+<li>una puntuación de preparación para producción (Production Readiness Score) y una nota,</li>
+<li>un veredicto para cada comprobación, con la evidencia que se encontró en su código,</li>
+<li>solicitudes de corrección que puede entregar al agente desarrollador de Think4Ever o a su propio agente de programación.</li>
+</ul>
+
+<h3 class="text-xl font-bold text-gray-900 mb-3 mt-8">Inicie una revisión</h3>
+
+<ol class="list-decimal pl-6 mt-4 space-y-4">
+<li>En la pantalla de incorporación de Think4Ever, elija <strong>Production Hardening</strong>.</li>
+<li>Importe el mismo código que trasladó antes: pegue la URL pública de GitHub (puede elegir una rama) o suba un ZIP. Use el repositorio que Lovable creó en el Paso 1. Si es privado, descárguelo de GitHub como ZIP (<strong>Code → Download ZIP</strong>) y suba ese archivo. Los repositorios privados deben importarse como ZIP.</li>
+<li>Think4Ever detecta la pila tecnológica (por ejemplo, una app React, más Supabase en una app de la Ruta B) y analiza el código para mapear sus flujos de negocio, roles y permisos, y objetos de datos. La revisión empieza cuando este mapa está listo.</li>
+<li>Un agente revisor por pilar recorre sus comprobaciones, y puede seguir el avance pilar por pilar. Puede cerrar la ventana; la revisión sigue en marcha.</li>
+</ol>
+
+<h3 class="text-xl font-bold text-gray-900 mb-3 mt-8">Qué miran los revisores</h3>
+
+<p class="mt-4">Cada revisor recibe el resumen del concepto, el perfil tecnológico, el árbol de archivos del espacio de trabajo y archivos clave como los manifiestos de dependencias, el Dockerfile, la configuración de CI, el README y los puntos de entrada. Puede pedir más archivos, hasta tres rondas de ocho. Los valores de los archivos <code>.env</code> se sustituyen solo por los nombres de las variables, los archivos de más de 400 KB nunca se leen y el repositorio completo nunca se envía al modelo.</p>
+
+<p class="mt-4">La revisión trabaja solo sobre la copia del código de su espacio de trabajo de Think4Ever. Nunca se conecta a su ordenador ni al repositorio original. El resumen de la ejecución y cada veredicto, con su evidencia y su recomendación, se guardan con su proyecto.</p>
+
+<blockquote class="border-l-4 border-[#314865] bg-[#314865]/5 py-2 px-6 rounded-r-lg text-gray-900 font-medium not-italic my-6">
+<p><strong>Sus claves quedan fuera de la revisión.</strong> Las claves que introdujo para sus funciones de servidor fueron directamente a su proyecto de Supabase y Think4Ever no las guarda, y los valores de los archivos <code>.env</code> se reducen a sus nombres antes de enviar nada al modelo.</p>
+</blockquote>
+
+<h3 class="text-xl font-bold text-gray-900 mb-3 mt-8">Lea el informe</h3>
+
+<p class="mt-4">Cada comprobación termina en uno de cuatro estados:</p>
+
+<div class="overflow-x-auto mt-6 mb-8 border border-gray-200 rounded-lg">
+<table class="w-full text-left border-collapse">
+<thead>
+<tr class="bg-gray-50 border-b border-gray-200">
+<th class="py-3 px-4 font-semibold text-gray-900 border-r border-gray-200 w-1/4"><strong>Estado</strong></th>
+<th class="py-3 px-4 font-semibold text-gray-900"><strong>Qué significa</strong></th>
+</tr>
+</thead>
+<tbody class="divide-y divide-gray-200">
+<tr>
+<td class="py-3 px-4 text-gray-800 border-r border-gray-200"><strong>Passed</strong> (superada)</td>
+<td class="py-3 px-4 text-gray-800">El revisor encontró evidencia de que la comprobación se cumple.</td>
+</tr>
+<tr>
+<td class="py-3 px-4 text-gray-800 border-r border-gray-200"><strong>Warning</strong> (aviso)</td>
+<td class="py-3 px-4 text-gray-800">Se cumple en parte. Lleva una gravedad que indica con qué urgencia tratarla.</td>
+</tr>
+<tr>
+<td class="py-3 px-4 text-gray-800 border-r border-gray-200"><strong>Failed</strong> (fallida)</td>
+<td class="py-3 px-4 text-gray-800">No se cumple. Lleva una gravedad (un valor por defecto de la comprobación, que el revisor puede ajustar para el hallazgo concreto).</td>
+</tr>
+<tr>
+<td class="py-3 px-4 text-gray-800 border-r border-gray-200"><strong>Not applicable</strong> (no aplicable)</td>
+<td class="py-3 px-4 text-gray-800">La comprobación no puede aplicarse a la pila detectada, así que se omite antes de que actúe ningún revisor. Una comprobación que termina sin veredicto se registra como error y también se lista aquí.</td>
+</tr>
+</tbody>
+</table>
+</div>
+
+<p class="mt-4">Cada resultado explica su razonamiento y cita los archivos y rangos de líneas exactos en los que se basa, para que pueda abrir el código y ver el problema usted mismo. Use los filtros sobre la lista para mostrar solo las comprobaciones fallidas, con aviso, superadas o no aplicables. Empiece por <strong>Failed</strong>.</p>
+
+<p class="mt-4">El encabezado del informe resume la ejecución: puntuación y nota, recuento por estado, un resumen en lenguaje sencillo de los problemas más urgentes, cuándo empezó la ejecución y cuánto tardó, la pila detectada, el número de archivos analizados, y el modelo y el número de llamadas al modelo utilizadas.</p>
+
+<h3 class="text-xl font-bold text-gray-900 mb-3 mt-8">Cómo se calcula la puntuación</h3>
+
+<blockquote class="border-l-4 border-[#314865] bg-[#314865]/5 py-2 px-6 rounded-r-lg text-gray-900 font-medium not-italic my-6">
+<p>Puntuación = 100 × (Passed + 0,5 × Warnings) ÷ (Passed + Warnings + Failed)</p>
+</blockquote>
+
+<p class="mt-4">El resultado se redondea a un número entero. Las comprobaciones no aplicables y las que no tienen veredicto se dejan fuera, de modo que una app pequeña no se penaliza por funciones que no tiene. La gravedad no cambia la puntuación; solo decide el orden en que corrige las cosas. Por ejemplo, 25 superadas, 6 avisos y 4 fallidas dan 100 × (25 + 3) ÷ 35 = 80.</p>
+
+<h3 class="text-xl font-bold text-gray-900 mb-3 mt-8">Corrija los hallazgos</h3>
+
+<p class="mt-4">Puede corregirlo todo de una vez o hallazgo por hallazgo:</p>
+
+<ul class="list-disc pl-6 mt-4 space-y-2">
+<li><strong>Fix findings</strong> entrega todas las comprobaciones fallidas más los avisos de gravedad crítica y alta, hasta 12 a la vez.</li>
+<li><strong>Fix this check</strong>, junto a cualquier resultado, entrega solo ese hallazgo.</li>
+</ul>
+
+<p class="mt-4">En ambos casos, después elige quién hace la corrección.</p>
+
+<h3 class="text-xl font-bold text-gray-900 mb-3 mt-8">Opción 1: el agente desarrollador de Think4Ever</h3>
+
+<ol class="list-decimal pl-6 mt-4 space-y-4">
+<li>El agente lee los archivos citados como evidencia.</li>
+<li>Antes de cambiar nada, muestra un plan: cada archivo que creará, actualizará o eliminará, qué hace cada cambio y qué comprobaciones aborda.</li>
+<li>Pulse <strong>Confirm &amp; Apply</strong> para seguir adelante, o <strong>Reject</strong> para descartar el plan. No cambia nada hasta que usted confirme.</li>
+</ol>
+
+<p class="mt-4">Esta opción consume créditos de la plataforma. El agente escribe directamente en los archivos de su espacio de trabajo de Think4Ever y después ejecuta las pruebas o el lint existentes del proyecto, si los hay. No abre un pull request ni hace commit por usted; haga commit y push desde la ventana Version Control (GitHub, GitLab o Bitbucket). Después pulse <strong>Update the app</strong> (o pida al agente que ponga el cambio en línea) para que las correcciones lleguen a su dirección en vivo. En una app de la Ruta B, cualquier cambio de base de datos del plan se aplica durante la actualización, y todo lo que borraría datos se le muestra antes.</p>
+
+<h3 class="text-xl font-bold text-gray-900 mb-3 mt-8">Opción 2: su propio agente de programación (MCP)</h3>
+
+<p class="mt-4">Copie la solicitud de corrección en Claude Code, Cursor o Codex. Contiene los hallazgos, la evidencia, las correcciones recomendadas y las llamadas a thinkMCP que su herramienta puede usar para obtener los resultados completos y las reglas de calificación. Su herramienta edita su copia local del código con su propia suscripción, así que no se consumen créditos de Think4Ever.</p>
+
+<blockquote class="border-l-4 border-[#314865] bg-[#314865]/5 py-2 px-6 rounded-r-lg text-gray-900 font-medium not-italic my-6">
+<p><strong>Importante:</strong> la revisión siempre audita la copia del código de su espacio de trabajo de Think4Ever. Si corrige cosas en local, vuelva a importar el código o escríbalo de vuelta mediante la API de archivos antes de ejecutar la revisión otra vez. Si no, la siguiente ejecución calificará el código antiguo.</p>
+</blockquote>
+
+<h3 class="text-xl font-bold text-gray-900 mb-3 mt-8">Verifique y mantenga la app reforzada</h3>
+
+<p class="mt-4">No hay un paso de verificación aparte: la siguiente revisión es la verificación. Pulse <strong>Run again</strong> después de cada ronda de correcciones y antes de cada versión. Así se detectan regresiones, como un secreto que volvió al código o una comprobación de autorización que se eliminó. Las ejecuciones anteriores permanecen en el historial de revisiones para que pueda comparar las puntuaciones con el tiempo, y <strong>PDF</strong> exporta cualquier informe para compartirlo con su equipo o con un cliente.</p>
+
+<p class="mt-4">Production Hardening lee el código, pero no compila, ejecuta ni prueba la app. Dos cosas lo complementan:</p>
+
+<ul class="list-disc pl-6 mt-4 space-y-2">
+<li>El agente probador (vea Test the app) pone a prueba la app en vivo después de publicar las correcciones.</li>
+<li>Una prueba de penetración antes de una versión importante, porque una prueba de penetración ataca la aplicación en ejecución, algo que una revisión estática no puede hacer.</li>
+</ul>
+
+<h3 class="text-xl font-bold text-gray-900 mb-3 mt-8">Qué esperar en cada ruta</h3>
+
+<div class="overflow-x-auto mt-6 mb-8 border border-gray-200 rounded-lg">
+<table class="w-full text-left border-collapse">
+<thead>
+<tr class="bg-gray-50 border-b border-gray-200">
+<th class="py-3 px-4 font-semibold text-gray-900 border-r border-gray-200 w-1/3"><strong>Ruta</strong></th>
+<th class="py-3 px-4 font-semibold text-gray-900"><strong>En qué suele centrarse el informe</strong></th>
+</tr>
+</thead>
+<tbody class="divide-y divide-gray-200">
+<tr>
+<td class="py-3 px-4 text-gray-800 border-r border-gray-200"><strong>Ruta A</strong>: sin base de datos</td>
+<td class="py-3 px-4 text-gray-800">Las comprobaciones que necesitan una base de datos o un servidor, como Row Level Security, se marcan como No aplicables y se dejan fuera de la puntuación. Espere que el foco esté en la configuración, la compilación y el despliegue, el rendimiento y la seguridad del front-end.</td>
+</tr>
+<tr>
+<td class="py-3 px-4 text-gray-800 border-r border-gray-200"><strong>Ruta B</strong>: Supabase, funciones, IA</td>
+<td class="py-3 px-4 text-gray-800">Entra en juego la lista completa. Su app habla con Supabase desde el navegador, así que se aplican las comprobaciones sobre la base de datos expuesta al cliente, como Row Level Security. Lea primero los hallazgos de Seguridad y de Datos y base de datos, y fíjese bien en cómo el inicio de sesión protege cada tabla y cada función de servidor.</td>
+</tr>
+</tbody>
+</table>
+</div>
+
+<blockquote class="border-l-4 border-[#314865] bg-[#314865]/5 py-2 px-6 rounded-r-lg text-gray-900 font-medium not-italic my-6">
+<p><strong>Consejo:</strong> después de corregir los hallazgos relacionados con el inicio de sesión, confirme que también hizo el paso manual de <strong>Left for you to do</strong>: configurar las dos direcciones en Supabase <strong>Authentication → URL Configuration</strong>. La revisión lee su código, no su configuración de Supabase.</p>
+</blockquote>
+
+<h3 class="text-xl font-bold text-gray-900 mb-3 mt-8">Conviene saber</h3>
+
+<ul class="list-disc pl-6 mt-4 space-y-2">
+<li>No sustituye el análisis de seguridad propio de su plataforma. Siga usándolo; Production Hardening añade los otros ocho pilares y funciona con código de cualquier origen.</li>
+<li>El informe no es una certificación SOC 2. Es evidencia de lo que se comprobó y de lo que se encontró. SOC 2 es una atestación de un auditor independiente. Las comprobaciones SEC-03, SEC-09, PRIV-01 y PRIV-02 cubren controles que examinan las revisiones de SOC 2 y del RGPD.</li>
+<li>Automatícelo. Inicie una ejecución con <code>POST /v1/projects/{id}/hardening/run</code> usando un token de acceso con el ámbito <code>agents:submit</code> (leer una revisión requiere <code>projects:read</code>). Los tokens se pueden limitar a proyectos concretos. <code>get_hardening_checklist</code> con <code>include_instructions</code> devuelve la lista de comprobación y las reglas de calificación a través de la API o de MCP.</li>
+</ul>
 </section>
 
 <section>
