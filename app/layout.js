@@ -4,6 +4,7 @@ import { LanguageProvider } from "@/context/LanguageContext";
 import { AuthModalProvider } from "@/context/AuthModalContext";
 import { ThemeProvider } from "@/components/theme-provider";
 import Script from "next/script";
+import { NEWS_TICKER_STORAGE_KEY } from "@/lib/newsTicker";
 import ChunkErrorHandler from "@/components/chunk-error-handler";
 
 
@@ -53,6 +54,12 @@ export default function RootLayout({ children }) {
         <script
           dangerouslySetInnerHTML={{
             __html: "var m=location.pathname.match(/^\\/(es|nl)(\\/|$)/);if(m)document.documentElement.lang=m[1];",
+          }}
+        />
+        {/* A dismissed news bar is hidden before first paint, so it never flashes back in. */}
+        <script
+          dangerouslySetInnerHTML={{
+            __html: `try{if(localStorage.getItem(${JSON.stringify(NEWS_TICKER_STORAGE_KEY)}))document.documentElement.classList.add("news-dismissed")}catch(e){}`,
           }}
         />
       </head>

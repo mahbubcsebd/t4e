@@ -142,6 +142,7 @@ export default function NewsTicker() {
       );
       root.style.setProperty("--news-speed", `${seconds}s`);
       root.style.setProperty("--news-shift", `${-100 / copies}%`);
+      root.dataset.ready = "true";
     };
     fit();
     document.fonts?.ready?.then(fit);

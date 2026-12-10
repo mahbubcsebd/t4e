@@ -486,8 +486,13 @@ a.news-item:hover .news-text {
   display: flex;
   align-items: center;
   width: max-content;
+}
+/* Scrolling starts only once the loop is measured, so the speed never changes mid-run. */
+.news-ticker[data-ready] .news-rail {
   animation: news-x var(--news-speed) linear infinite;
 }
+/* Set by the inline script in app/layout.js when the visitor dismissed the bar. */
+html.news-dismissed .news-ticker { display: none; }
 @keyframes news-x { to { transform: translateX(var(--news-shift, -50%)); } }
 .news-ticker .news-item {
   display: inline-flex;
