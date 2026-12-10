@@ -7,7 +7,6 @@ import { Button } from "@/components/ui/button";
 import VideoModal from "@/components/ui/VideoModal";
 import { useAuthModal } from "@/context/AuthModalContext";
 import { callPortalApi } from "@/lib/portalApi";
-import HeroMascot from "@/components/sections/home/portal/HeroMascot";
 import PortalModes from "@/components/sections/home/portal/PortalModes";
 import ModeSelect from "@/components/sections/home/portal/ModeSelect";
 import {
@@ -208,16 +207,7 @@ export default function PortalStartSection() {
         }}
       />
 
-      <div className="mx-auto flex w-full max-w-[1100px] flex-1 flex-col items-center px-4 pb-0 pt-1 text-center sm:px-7 md:pb-10">
-        {/* Mascot: height follows the viewport; page scrolls on very short screens */}
-        <HeroMascot
-          sceneIndex={phraseIndex}
-          isListening={isFocused}
-          isTyping={isTyping}
-          isReducedMotion={isReducedMotion}
-          className="h-[clamp(72px,calc(100svh-600px),min(300px,calc((100vw-32px)*0.5625)))] w-auto max-w-full shrink-0 max-md:hidden md:h-[clamp(120px,24svh,280px)]"
-        />
-
+      <div className="mx-auto flex w-full max-w-[1100px] flex-1 flex-col items-center px-4 pb-0 pt-7 text-center sm:px-7 md:pb-10 md:pt-14">
         {/* SEO heading, hidden until the visible headline is approved */}
         <h1 className="sr-only">{t("portalStart.seoH1")}</h1>
         <p className="mt-0 text-balance text-[clamp(25px,min(8vw,5.8svh),52px)] font-extrabold leading-[1.08] tracking-[-0.03em] text-[#0f172a] md:text-[clamp(34px,5vw,54px)]">
