@@ -366,46 +366,8 @@ export default function Header() {
         'nav.tutorialsMenu.moveRocketApp.desc',
         'Bring your Rocket code and publish it before Dec 31',
       ),
+      highlightWord: 'Rocket',
       href: '/tutorials/move-your-rocket-app-to-think4ever/',
-      icon: <Code className="w-4 h-4 text-foreground" />,
-    },
-    {
-      title: t(
-        'nav.tutorialsMenu.moveEmergentApp.title',
-        'Move Your Emergent App to Think4Ever and generate a Production Hardening report',
-      ),
-      desc: t(
-        'nav.tutorialsMenu.moveEmergentApp.desc',
-        'Bring your Emergent code into the Think4Ever Platform',
-      ),
-      highlightWord: 'Emergent',
-      href: '/tutorials/move-your-emergent-app-to-think4ever/',
-      icon: <Code className="w-4 h-4 text-foreground" />,
-    },
-    {
-      title: t(
-        'nav.tutorialsMenu.moveAnythingApp.title',
-        'Move Your Anything App to Think4Ever',
-      ),
-      desc: t(
-        'nav.tutorialsMenu.moveAnythingApp.desc',
-        'Bring your Anything app and its Postgres records over',
-      ),
-      highlightWord: 'Anything',
-      href: '/tutorials/move-your-anything-app-to-think4ever/',
-      icon: <Code className="w-4 h-4 text-foreground" />,
-    },
-    {
-      title: t(
-        'nav.tutorialsMenu.moveLovableApp.title',
-        'Move Your Lovable App to Think4Ever and generate a Production Hardening report',
-      ),
-      desc: t(
-        'nav.tutorialsMenu.moveLovableApp.desc',
-        'Bring your Lovable project over, hosting included',
-      ),
-      highlightWord: 'Lovable',
-      href: '/tutorials/move-your-lovable-app-to-think4ever/',
       icon: <Code className="w-4 h-4 text-foreground" />,
     },
     {
@@ -424,7 +386,7 @@ export default function Header() {
 
   return (
     <>
-    <NewsTicker placement="header" />
+    <NewsTicker />
     <header
       className={`sticky top-0 z-40 transition-all duration-500 ease-[cubic-bezier(0.16,1,0.3,1)] border-b ${
         scrolled

@@ -170,21 +170,9 @@
         "title": "Move Your Rocket App to Think4Ever",
         "desc": "Bring your Rocket code and publish it before Dec 31"
       },
-      "moveEmergentApp": {
-        "title": "Move Your Emergent App to Think4Ever and generate a Production Hardening report",
-        "desc": "Bring your Emergent code into the Think4Ever Platform"
-      },
-      "moveAnythingApp": {
-        "title": "Move Your Anything App to Think4Ever",
-        "desc": "Bring your Anything app and its Postgres records over"
-      },
       "postQuantumMigration": {
         "title": "Post-Quantum Security Migration",
         "desc": "Find and replace quantum-vulnerable cryptography"
-      },
-      "moveLovableApp": {
-        "title": "Move Your Lovable App to Think4Ever and generate a Production Hardening report",
-        "desc": "Bring your Lovable project over, hosting included"
       }
     },
     "apps": "Apps",
@@ -1803,24 +1791,14 @@
     "ariaLabel": "Latest from Think4Ever",
     "items": [
       {
+        "tag": "Migrate",
+        "text": "Think4Ever now supports easy migration of **Rocket** apps",
+        "link": "/tutorials/move-your-rocket-app-to-think4ever/"
+      },
+      {
         "tag": "New",
         "text": "Think4Ever now supports Post-Quantum Cryptography security migration",
         "link": "/tutorials/post-quantum-security-migration/"
-      },
-      {
-        "tag": "Migrate",
-        "text": "Think4Ever now supports easy migration of **Lovable** apps",
-        "link": "/tutorials/move-your-lovable-app-to-think4ever/"
-      },
-      {
-        "tag": "Migrate",
-        "text": "Think4Ever now supports easy migration of **Anything** apps",
-        "link": "/tutorials/move-your-anything-app-to-think4ever/"
-      },
-      {
-        "tag": "Migrate",
-        "text": "Think4Ever now supports easy migration of **Emergent** apps",
-        "link": "/tutorials/move-your-emergent-app-to-think4ever/"
       }
     ]
   }

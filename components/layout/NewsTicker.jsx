@@ -1,6 +1,12 @@
 "use client";
 
-import { useEffect, useMemo, useRef, useSyncExternalStore } from "react";
+import {
+  useEffect,
+  useMemo,
+  useRef,
+  useState,
+  useSyncExternalStore,
+} from "react";
 import { X } from "lucide-react";
 import { useLanguage } from "@/context/LanguageContext";
 import {
@@ -8,6 +14,8 @@ import {
   NEWS_PIXELS_PER_SECOND,
   NEWS_TICKER_STORAGE_KEY,
 } from "@/lib/newsTicker";
+
+const MIN_COPIES = 2;
 
 // Splits "text with **bold** words" into plain and highlighted parts, so
 // dictionary copy can mark brand names without raw HTML.
@@ -27,40 +35,28 @@ function renderText(text) {
 
 // Dismissal is remembered in localStorage; useSyncExternalStore keeps server
 // and first client render identical (visible), then reads the stored flag.
-const dismissedThisSession = new Set();
+let isDismissedThisSession = false;
 const dismissListeners = new Set();
 const subscribeDismissed = (listener) => {
   dismissListeners.add(listener);
   return () => dismissListeners.delete(listener);
 };
-const storageKey = (variant) => `${NEWS_TICKER_STORAGE_KEY}-${variant}`;
-const readDismissed = (variant) => {
-  if (dismissedThisSession.has(variant)) return true;
+const readDismissed = () => {
+  if (isDismissedThisSession) return true;
   try {
-    return Boolean(localStorage.getItem(storageKey(variant)));
+    return Boolean(localStorage.getItem(NEWS_TICKER_STORAGE_KEY));
   } catch {
     return false;
   }
 };
-const writeDismissed = (variant) => {
-  dismissedThisSession.add(variant);
+const writeDismissed = () => {
+  isDismissedThisSession = true;
   try {
-    localStorage.setItem(storageKey(variant), "1");
+    localStorage.setItem(NEWS_TICKER_STORAGE_KEY, "1");
   } catch {
     // storage blocked: dismissal lasts until reload
   }
   dismissListeners.forEach((listener) => listener());
-};
-
-// Demo switch: /?news=row or /?news=stack overrides the default variant.
-const VARIANTS = ["row", "stack"];
-const subscribeUrl = (listener) => {
-  window.addEventListener("popstate", listener);
-  return () => window.removeEventListener("popstate", listener);
-};
-const readVariantParam = () => {
-  const value = new URLSearchParams(window.location.search).get("news");
-  return VARIANTS.includes(value) ? value : "";
 };
 
 function localizeLink(href, language) {
@@ -68,140 +64,126 @@ function localizeLink(href, language) {
   return language === "en" ? href : `/${language}${href}`;
 }
 
-function NewsItem({ item, variant, isHidden }) {
-  const content =
-    variant === "stack" ? (
-      <>
-        <span className="news-chip">{item.tag}</span>
-        <span className="news-text-clamp">{renderText(item.text)}</span>
-      </>
-    ) : (
-      <span className="news-text">{renderText(item.text)}</span>
-    );
-  const props = {
-    className: "news-item",
-    ...(isHidden ? { "aria-hidden": "true" } : {}),
-  };
-  if (item.link) {
+// Plain <a> (full page load), as for all blog and tutorial links.
+function NewsItem({ item, language, isHidden }) {
+  const link = localizeLink(item.link, language);
+  const content = <span className="news-text">{renderText(item.text)}</span>;
+  if (!link) {
     return (
-      <a href={item.link} tabIndex={isHidden ? -1 : undefined} {...props}>
+      <span className="news-item" aria-hidden={isHidden || undefined}>
         {content}
-        <span className="news-arrow" aria-hidden="true">
-          →
-        </span>
-      </a>
+      </span>
     );
   }
-  return <span {...props}>{content}</span>;
+  return (
+    <a
+      href={link}
+      className="news-item"
+      aria-hidden={isHidden || undefined}
+      tabIndex={isHidden ? -1 : undefined}
+    >
+      {content}
+      <span className="news-arrow" aria-hidden="true">
+        →
+      </span>
+    </a>
+  );
 }
 
-function NewsSet({ items, variant, isHidden }) {
+function NewsSet({ items, language, isHidden }) {
   return items.map((item, i) => (
     <span key={i} className="contents">
-      <NewsItem item={item} variant={variant} isHidden={isHidden} />
-      {variant === "row" && <span className="news-sep" aria-hidden="true" />}
+      <NewsItem item={item} language={language} isHidden={isHidden} />
+      <span className="news-sep" aria-hidden="true" />
     </span>
   ));
 }
 
-const PLACEMENT_VARIANT = { hero: "stack", header: "row" };
-
-// "stack" lives in the home hero, "row" is a slim bar above the header.
-export default function NewsTicker({ placement = "hero", className = "" }) {
+// Slim full-width bar above the header; headlines scroll sideways.
+export default function NewsTicker() {
   const { t, language } = useLanguage();
-  const variantParam = useSyncExternalStore(
-    subscribeUrl,
-    readVariantParam,
-    () => "",
-  );
-  // No ?news= param: both demos show at once. With it: only that variant.
-  const variant = PLACEMENT_VARIANT[placement];
-  const isActivePlacement = !variantParam || variantParam === variant;
-  const railRef = useRef(null);
   const rootRef = useRef(null);
+  const railRef = useRef(null);
+  const [copies, setCopies] = useState(MIN_COPIES);
   const isDismissed = useSyncExternalStore(
     subscribeDismissed,
-    () => readDismissed(variant),
+    readDismissed,
     () => false,
   );
   const rawItems = t("newsTicker.items", []);
   const items = useMemo(
-    () =>
-      Array.isArray(rawItems)
-        ? rawItems.map((item) => ({
-            ...item,
-            link: localizeLink(item.link, language),
-          }))
-        : [],
-    [rawItems, language],
+    () => (Array.isArray(rawItems) ? rawItems : []),
+    [rawItems],
   );
-  const hasItems = Array.isArray(items) && items.length > 0;
+  const hasItems = items.length > 0;
 
-  // Loop length follows content size so speed stays calm at any copy length.
+  // Repeat the headlines until one loop is wider than the bar (only a couple
+  // of headlines would otherwise leave a gap), and size the loop for a calm
+  // speed whatever the copy length.
   useEffect(() => {
-    const rail = railRef.current;
     const root = rootRef.current;
-    if (!rail || !root || isDismissed) return undefined;
+    const rail = railRef.current;
+    if (!root || !rail || isDismissed || !hasItems) return undefined;
     const fit = () => {
-      const half =
-        (variant === "row" ? rail.scrollWidth : rail.scrollHeight) / 2;
+      const setWidth = rail.scrollWidth / copies;
+      if (!setWidth) return;
+      const viewportWidth = rail.parentElement.clientWidth;
+      const needed = Math.max(
+        MIN_COPIES,
+        Math.ceil(viewportWidth / setWidth) + 1,
+      );
+      if (needed !== copies) {
+        setCopies(needed);
+        return;
+      }
       const seconds = Math.max(
-        half / NEWS_PIXELS_PER_SECOND[variant],
+        setWidth / NEWS_PIXELS_PER_SECOND,
         NEWS_MIN_LOOP_SECONDS,
       );
       root.style.setProperty("--news-speed", `${seconds}s`);
+      root.style.setProperty("--news-shift", `${-100 / copies}%`);
     };
     fit();
     document.fonts?.ready?.then(fit);
     window.addEventListener("resize", fit);
     return () => window.removeEventListener("resize", fit);
-  }, [variant, isDismissed, hasItems, items]);
+  }, [copies, isDismissed, hasItems, items, language]);
 
-  if (!hasItems || isDismissed || !isActivePlacement) {
-    return null;
-  }
-
-  const label = (
-    <div className="news-label">
-      <span className="news-dot" />
-      <span className={variant === "row" ? "max-[480px]:hidden" : ""}>
-        {t("newsTicker.label", "Latest")}
-      </span>
-    </div>
-  );
-  const closeButton = (
-    <button
-      type="button"
-      className="news-close"
-      aria-label={t("newsTicker.dismiss", "Dismiss news")}
-      onClick={() => writeDismissed(variant)}
-    >
-      <X className="h-3 w-3" aria-hidden="true" />
-    </button>
-  );
+  if (!hasItems || isDismissed) return null;
 
   return (
     <div
       ref={rootRef}
       role="region"
       aria-label={t("newsTicker.ariaLabel", "Latest from Think4Ever")}
-      className={`news-ticker news-ticker--${variant} ${className}`}
+      className="news-ticker"
     >
-      {variant === "stack" ? (
-        <div className="news-head">
-          {label}
-          {closeButton}
-        </div>
-      ) : (
-        label
-      )}
+      <div className="news-label">
+        <span className="news-dot" />
+        <span className="max-[480px]:hidden">
+          {t("newsTicker.label", "Latest")}
+        </span>
+      </div>
       <div className="news-viewport">
         <div ref={railRef} className="news-rail">
-          <NewsSet items={items} variant={variant} isHidden={false} />
-          <NewsSet items={items} variant={variant} isHidden />
+          {Array.from({ length: copies }, (_, copy) => (
+            <NewsSet
+              key={copy}
+              items={items}
+              language={language}
+              isHidden={copy > 0}
+            />
+          ))}
         </div>
       </div>
-      {variant === "row" && closeButton}
+      <button
+        type="button"
+        className="news-close"
+        aria-label={t("newsTicker.dismiss", "Dismiss news")}
+        onClick={writeDismissed}
+      >
+        <X className="h-3 w-3" aria-hidden="true" />
+      </button>
     </div>
   );
 }
