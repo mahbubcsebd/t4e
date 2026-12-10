@@ -21,6 +21,12 @@ ErrorDocument 404 /404.html
   RewriteRule ^en/?$ / [R=301,L]
   RewriteRule ^en/([^.]*[^./])/?$ /$1/ [R=301,L]
 
+  # 1d. Duplicate blog slugs -> canonical article (EN and ES)
+  RewriteRule ^(es/)?blog/context-is-not-intent/?$ /$1blog/the-living-blueprint-as-a-system-of-record-for-ai-built-software/ [R=301,L]
+  RewriteRule ^(es/)?blog/the-living-blueprint-system-of-record/?$ /$1blog/the-living-blueprint-as-a-system-of-record-for-ai-built-software/ [R=301,L]
+  RewriteRule ^(es/)?blog/one-spec-every-agent-think4ever-mcp/?$ /$1blog/one-spec-every-agent-unifying-the-agentic-developer-ecosystem-via-think4ever-and-mcp/ [R=301,L]
+  RewriteRule ^(es/)?blog/think-design-redefining-ai-coding-harness/?$ /$1blog/white-paper-think-design-redefining-the-ai-coding-harness-for-enterprise-software-development/ [R=301,L]
+
   # 2. Redirect directory paths missing trailing slash to include trailing slash
   # Example: /pricing -> /pricing/ (matches trailingSlash: true)
   RewriteCond %{REQUEST_FILENAME} -d

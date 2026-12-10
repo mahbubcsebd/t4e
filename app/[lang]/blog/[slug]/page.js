@@ -1,4 +1,4 @@
-import { getPostBySlug, getAllPosts, SLUG_ALIASES } from "@/lib/markdown";
+import { getPostBySlug, getAllPosts } from "@/lib/markdown";
 import { notFound } from "next/navigation";
 import { BlogDetailNav } from "@/components/sections/blog/BlogDetailNav";
 import { BlogArticle } from "@/components/sections/blog/BlogArticle";
@@ -59,7 +59,6 @@ export async function generateStaticParams() {
     const slugs = new Set([
       ...getAllPosts("en").map((post) => post.slug),
       ...getAllPosts(lang).map((post) => post.slug),
-      ...Object.keys(SLUG_ALIASES),
     ]);
     for (const slug of slugs) {
       params.push({ lang, slug });

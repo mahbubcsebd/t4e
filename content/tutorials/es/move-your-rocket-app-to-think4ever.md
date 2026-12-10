@@ -12,7 +12,7 @@ hideThumbnail: true
 <section>
 <h2 class="text-2xl font-bold text-gray-900 mb-4">Visión general</h2>
 
-<p class="mt-4">Rocket cierra el 31 de diciembre de 2026. Su creación con IA termina después del 5 de diciembre, y los sitios alojados, incluidos los que usan dominios propios, dejan de estar en línea cuando la plataforma cierre. Hasta el 31 de diciembre todavía puede exportar su código. Si creó una aplicación en Rocket, necesita un nuevo hogar antes de esa fecha.</p>
+<p class="mt-4">Rocket cierra el 31 de diciembre de 2026. Su creación con IA terminó el 5 de diciembre, y los sitios alojados, incluidos los que usan dominios propios, dejan de estar en línea cuando la plataforma cierre. Hasta el 31 de diciembre todavía puede exportar su código. Si creó una aplicación en Rocket, necesita un nuevo hogar antes de esa fecha.</p>
 
 <p class="mt-4">Think4Ever toma el código que ya tiene y lo vuelve a poner en línea, normalmente en uno o dos minutos. Nada se regenera desde cero: <strong>usted trae su código, pulsa Publish y su aplicación funciona en su nueva dirección con HTTPS</strong>. Si su aplicación guarda sus datos en Supabase, estos permanecen en su propio proyecto de Supabase y la aplicación sigue funcionando con los mismos datos.</p>
 
@@ -440,7 +440,7 @@ hideThumbnail: true
 </span>
 </summary>
 <div class="p-4 text-gray-600 border-t border-gray-100">
-<p>La creación con IA de Rocket termina después del 5 de diciembre, pero la descarga de código y la sincronización con GitHub siguen abiertas hasta el 31 de diciembre. Saque su código esta semana, aunque lo mueva más adelante.</p>
+<p>La creación con IA de Rocket terminó el 5 de diciembre, pero la descarga de código y la sincronización con GitHub siguen abiertas hasta el 31 de diciembre. Saque su código ya, aunque lo mueva más adelante.</p>
 </div>
 </details>
 

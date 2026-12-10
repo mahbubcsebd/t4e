@@ -10,6 +10,9 @@ export const dynamic = "force-static";
 
 const LANGS = ["en", "es"];
 
+// One folder per story under app/customers/.
+const CUSTOMER_SLUGS = ["ey", "insignian-homes", "security-incident-response", "yogifi"];
+
 // Public pages. register and onboarding are app flows, so they stay out.
 const STATIC_ROUTES = [
   "",
@@ -51,6 +54,7 @@ export default function sitemap() {
 
   for (const lang of LANGS) {
     for (const route of STATIC_ROUTES) entries.push(entry(lang, route));
+    for (const slug of CUSTOMER_SLUGS) entries.push(entry(lang, `customers/${slug}`));
     for (const app of SHOWCASE_APPS) {
       entries.push(entry(lang, `showcase/${app.slug}`, app.added));
     }

@@ -384,6 +384,14 @@ hideThumbnail: true
 <li>fix requests you can hand to Think4Ever's developer agent or your own coding agent.</li>
 </ul>
 
+<figure class="my-10">
+<div class="w-full md:max-w-[760px] mx-auto overflow-hidden rounded-xl border border-gray-100 shadow-sm">
+<img src="/images/tutorials/production-hardening-report.jpg" alt="The Production Hardening report: readiness score, detected technology and the first checks of the Security pillar" class="w-full h-auto" />
+</div>
+</figure>
+
+<p class="mt-4">Read more about the report, its pillars and its checks in the <a href="/docs/production_hardening/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">Production Hardening documentation</a>.</p>
+
 <h3 class="text-xl font-bold text-gray-900 mb-3 mt-8">10.2 Start a review</h3>
 
 <ol class="list-decimal pl-6 mt-4 space-y-4">

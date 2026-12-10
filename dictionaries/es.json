@@ -172,6 +172,10 @@
         "title": "Mover su app de Emergent a Think4Ever y generar un informe de Production Hardening",
         "desc": "Traiga su código de Emergent a la plataforma Think4Ever"
       },
+      "moveAnythingApp": {
+        "title": "Mover su app de Anything a Think4Ever",
+        "desc": "Traiga su app de Anything y sus registros de Postgres"
+      },
       "postQuantumMigration": {
         "title": "Migración de seguridad poscuántica",
         "desc": "Encuentre y sustituya la criptografía vulnerable"

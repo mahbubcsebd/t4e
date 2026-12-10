@@ -12,7 +12,7 @@ hideThumbnail: true
 <section>
 <h2 class="text-2xl font-bold text-gray-900 mb-4">Overview</h2>
 
-<p class="mt-4">Rocket is closing on Dec 31, 2026. Its AI building ends after Dec 5, and hosted sites, including sites on custom domains, go offline when the platform closes. Until Dec 31 you can still export your code. If you built an app on Rocket, it needs a new home before then.</p>
+<p class="mt-4">Rocket is closing on Dec 31, 2026. Its AI building ended on Dec 5, and hosted sites, including sites on custom domains, go offline when the platform closes. Until Dec 31 you can still export your code. If you built an app on Rocket, it needs a new home before then.</p>
 
 <p class="mt-4">Think4Ever takes the code you already have and puts it back online, usually in one to two minutes. Nothing is regenerated from scratch: <strong>you bring your code, press Publish, and your app runs at its new address with HTTPS</strong>. If your app keeps its data in Supabase, it stays in your own Supabase project and keeps working with the same data.</p>
 
@@ -440,7 +440,7 @@ hideThumbnail: true
 </span>
 </summary>
 <div class="p-4 text-gray-600 border-t border-gray-100">
-<p>Rocket's AI building ends after Dec 5, but code download and GitHub sync stay open until Dec 31. Get your code out this week, even if you move it later.</p>
+<p>Rocket's AI building ended on Dec 5, but code download and GitHub sync stay open until Dec 31. Get your code out now, even if you move it later.</p>
 </div>
 </details>
 

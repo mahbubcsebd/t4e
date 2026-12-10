@@ -368,6 +368,18 @@ export default function Header() {
     },
     {
       title: t(
+        'nav.tutorialsMenu.moveAnythingApp.title',
+        'Move Your Anything App to Think4Ever',
+      ),
+      desc: t(
+        'nav.tutorialsMenu.moveAnythingApp.desc',
+        'Bring your Anything app and its Postgres records over',
+      ),
+      href: '/tutorials/move-your-anything-app-to-think4ever/',
+      icon: <Code className="w-4 h-4 text-foreground" />,
+    },
+    {
+      title: t(
         'nav.tutorialsMenu.moveLovableApp.title',
         'Move Your Lovable App to Think4Ever and generate a Production Hardening report',
       ),

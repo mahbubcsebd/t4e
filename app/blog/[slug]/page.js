@@ -1,4 +1,4 @@
-import { getPostBySlug, getAllPosts, SLUG_ALIASES } from "@/lib/markdown";
+import { getPostBySlug, getAllPosts } from "@/lib/markdown";
 import { notFound } from "next/navigation";
 import { BlogDetailNav } from "@/components/sections/blog/BlogDetailNav";
 import { BlogArticle } from "@/components/sections/blog/BlogArticle";
@@ -53,9 +53,7 @@ export async function generateStaticParams() {
   const params = posts.map((post) => ({
     slug: post.slug,
   }));
-  for (const alias of Object.keys(SLUG_ALIASES)) {
-    params.push({ slug: alias });
-  }
+  // Alias slugs are not built: .htaccess 301s them to the canonical article.
   return params;
 }
 
