@@ -363,6 +363,7 @@ export default function Header() {
         'nav.tutorialsMenu.moveEmergentApp.desc',
         'Bring your Emergent code into the Think4Ever Platform',
       ),
+      isHighlighted: true,
       href: '/tutorials/move-your-emergent-app-to-think4ever/',
       icon: <Code className="w-4 h-4 text-foreground" />,
     },
@@ -387,6 +388,7 @@ export default function Header() {
         'nav.tutorialsMenu.moveLovableApp.desc',
         'Bring your Lovable project over, hosting included',
       ),
+      isHighlighted: true,
       href: '/tutorials/move-your-lovable-app-to-think4ever/',
       icon: <Code className="w-4 h-4 text-foreground" />,
     },
@@ -670,7 +672,13 @@ export default function Header() {
                     {tut.icon}
                   </div>
                   <div>
-                    <div className="text-xs font-bold text-foreground group-hover/item:text-primary flex items-center gap-1">
+                    <div
+                      className={`text-xs font-bold flex items-center gap-1 ${
+                        tut.isHighlighted
+                          ? 'text-primary group-hover/item:underline underline-offset-2'
+                          : 'text-foreground group-hover/item:text-primary'
+                      }`}
+                    >
                       <span>{tut.title}</span>
                     </div>
                     <p className="text-[10px] text-muted-foreground leading-snug mt-0.5">
@@ -1019,7 +1027,11 @@ export default function Header() {
                           key={idx}
                           href={localizeHref(tut.href)}
                           onClick={() => setMobileMenuOpen(false)}
-                          className="flex items-center justify-between text-[13px] font-medium text-muted-foreground hover:text-primary transition-colors"
+                          className={`flex items-center justify-between text-[13px] font-medium hover:text-primary transition-colors ${
+                            tut.isHighlighted
+                              ? 'text-primary hover:underline underline-offset-2'
+                              : 'text-muted-foreground'
+                          }`}
                         >
                           <span>{tut.title}</span>
                         </a>
