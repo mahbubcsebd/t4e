@@ -1925,5 +1925,32 @@
     },
     "results": "{count} resultados",
     "clearSearch": "Borrar búsqueda"
+  },
+  "newsTicker": {
+    "label": "Novedades",
+    "dismiss": "Cerrar novedades",
+    "ariaLabel": "Últimas novedades de Think4Ever",
+    "items": [
+      {
+        "tag": "Nuevo",
+        "text": "Think4Ever ahora admite la migración de seguridad a criptografía poscuántica",
+        "link": "/tutorials/post-quantum-security-migration/"
+      },
+      {
+        "tag": "Migrar",
+        "text": "Think4Ever ahora admite la migración sencilla de apps de **Lovable**",
+        "link": "/tutorials/move-your-lovable-app-to-think4ever/"
+      },
+      {
+        "tag": "Migrar",
+        "text": "Think4Ever ahora admite la migración sencilla de apps de **Anything**",
+        "link": "/tutorials/move-your-anything-app-to-think4ever/"
+      },
+      {
+        "tag": "Migrar",
+        "text": "Think4Ever ahora admite la migración sencilla de apps de **Emergent**",
+        "link": "/tutorials/move-your-emergent-app-to-think4ever/"
+      }
+    ]
   }
 }

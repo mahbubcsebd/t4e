@@ -1292,5 +1292,32 @@
     },
     "results": "{count} resultaten",
     "clearSearch": "Zoekopdracht wissen"
+  },
+  "newsTicker": {
+    "label": "Nieuw",
+    "dismiss": "Nieuws sluiten",
+    "ariaLabel": "Laatste nieuws van Think4Ever",
+    "items": [
+      {
+        "tag": "Nieuw",
+        "text": "Think4Ever ondersteunt nu de beveiligingsmigratie naar post-kwantumcryptografie",
+        "link": "/tutorials/post-quantum-security-migration/"
+      },
+      {
+        "tag": "Migreren",
+        "text": "Think4Ever ondersteunt nu eenvoudige migratie van **Lovable**-apps",
+        "link": "/tutorials/move-your-lovable-app-to-think4ever/"
+      },
+      {
+        "tag": "Migreren",
+        "text": "Think4Ever ondersteunt nu eenvoudige migratie van **Anything**-apps",
+        "link": "/tutorials/move-your-anything-app-to-think4ever/"
+      },
+      {
+        "tag": "Migreren",
+        "text": "Think4Ever ondersteunt nu eenvoudige migratie van **Emergent**-apps",
+        "link": "/tutorials/move-your-emergent-app-to-think4ever/"
+      }
+    ]
   }
 }
