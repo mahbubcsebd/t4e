@@ -7,7 +7,7 @@ import { Button } from "@/components/ui/button";
 import VideoModal from "@/components/ui/VideoModal";
 import { useAuthModal } from "@/context/AuthModalContext";
 import { callPortalApi } from "@/lib/portalApi";
-import NewsTicker from "@/components/layout/NewsTicker";
+import HeroMascot from "@/components/sections/home/portal/HeroMascot";
 import PortalModes from "@/components/sections/home/portal/PortalModes";
 import ModeSelect from "@/components/sections/home/portal/ModeSelect";
 import {
@@ -209,8 +209,14 @@ export default function PortalStartSection() {
       />
 
       <div className="mx-auto flex w-full max-w-[1100px] flex-1 flex-col items-center px-4 pb-0 pt-1 text-center sm:px-7 md:pb-10">
-        {/* News ticker: sits where the brain mascot used to be */}
-        <NewsTicker placement="hero" className="mt-4 mb-6 max-w-[680px] shrink-0 md:mt-7 md:mb-9 md:max-w-[760px]" />
+        {/* Mascot: height follows the viewport; page scrolls on very short screens */}
+        <HeroMascot
+          sceneIndex={phraseIndex}
+          isListening={isFocused}
+          isTyping={isTyping}
+          isReducedMotion={isReducedMotion}
+          className="h-[clamp(72px,calc(100svh-600px),min(300px,calc((100vw-32px)*0.5625)))] w-auto max-w-full shrink-0 max-md:hidden md:h-[clamp(120px,24svh,280px)]"
+        />
 
         {/* SEO heading, hidden until the visible headline is approved */}
         <h1 className="sr-only">{t("portalStart.seoH1")}</h1>

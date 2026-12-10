@@ -58,7 +58,6 @@
     "bHarden": "Blog: Van prototype naar productie",
     "bCodeViz": "Blog: Codevisualisatie voor echte codebases",
     "bOneSpec": "Blog: Eén specificatie, elke agent",
-    "tLovable": "Tutorial: Verhuis je Lovable-app",
     "tRocket": "Tutorial: Verhuis je Rocket-app",
     "tQuantum": "Tutorial: Post-quantum beveiligingsmigratie"
   },
@@ -84,7 +83,6 @@
           "title": "Neem je app mee van Lovable, Rocket of Emergent",
           "description": "Importeer een app die met een andere AI-bouwer is gemaakt. Het platform herkent hem, koppelt je eigen Supabase of MongoDB en zet hem in zijn geheel online, inclusief het servergedeelte.",
           "links": [
-            "tLovable",
             "tRocket"
           ]
         },

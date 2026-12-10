@@ -58,7 +58,6 @@
     "bHarden": "Blog: Del prototipo a producción",
     "bCodeViz": "Blog: Visualización de código para bases de código reales",
     "bOneSpec": "Blog: Una especificación, todos los agentes",
-    "tLovable": "Tutorial: Mueve tu aplicación de Lovable",
     "tRocket": "Tutorial: Mueve tu aplicación de Rocket",
     "tQuantum": "Tutorial: Migración de seguridad poscuántica"
   },
@@ -84,7 +83,6 @@
           "title": "Trae tu aplicación de Lovable, Rocket o Emergent",
           "description": "Importa una aplicación creada con otro constructor de IA. La plataforma la reconoce, conecta tu propio Supabase o MongoDB y la pone en línea entera, incluida la parte de servidor.",
           "links": [
-            "tLovable",
             "tRocket"
           ]
         },

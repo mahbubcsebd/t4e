@@ -58,7 +58,6 @@
     "bHarden": "Blog: From prototype to production",
     "bCodeViz": "Blog: Code visualization for real codebases",
     "bOneSpec": "Blog: One spec, every agent",
-    "tLovable": "Tutorial: Move your Lovable app",
     "tRocket": "Tutorial: Move your Rocket app",
     "tQuantum": "Tutorial: Post-Quantum Security Migration"
   },
@@ -84,7 +83,6 @@
           "title": "Bring your app from Lovable, Rocket or Emergent",
           "description": "Import an app made in another AI builder. The platform recognises it, connects your own Supabase or MongoDB, and puts it online whole, server part included.",
           "links": [
-            "tLovable",
             "tRocket"
           ]
         },

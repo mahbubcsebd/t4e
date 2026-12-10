@@ -28,6 +28,7 @@ export async function generateMetadata(props) {
   return {
     title,
     description,
+    ...(tutorial.unlisted && { robots: { index: false, follow: true } }),
     alternates: {
       canonical: `/tutorials/${slug}/`,
       languages: contentAlternates("tutorials", slug),
@@ -49,7 +50,7 @@ export async function generateMetadata(props) {
 export const dynamicParams = false;
 
 export async function generateStaticParams() {
-  const tutorials = getAllTutorials("en");
+  const tutorials = getAllTutorials("en", { includeUnlisted: true });
   return tutorials.map((tut) => ({
     slug: tut.slug,
   }));
