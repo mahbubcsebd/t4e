@@ -384,6 +384,14 @@ hideThumbnail: true
 <li>solicitudes de corrección que puede entregar al agente desarrollador de Think4Ever o a su propio agente de programación.</li>
 </ul>
 
+<figure class="my-10">
+<div class="w-full md:max-w-[760px] mx-auto overflow-hidden rounded-xl border border-gray-100 shadow-sm">
+<img src="/images/tutorials/production-hardening-report.jpg" alt="El informe de Production Hardening: puntuación de preparación, tecnología detectada y las primeras comprobaciones del pilar de Seguridad" class="w-full h-auto" />
+</div>
+</figure>
+
+<p class="mt-4">Encuentre más detalles sobre el informe, sus pilares y sus comprobaciones en la <a href="/docs/production_hardening/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">documentación de Production Hardening</a>.</p>
+
 <h3 class="text-xl font-bold text-gray-900 mb-3 mt-8">10.2 Inicie una revisión</h3>
 
 <ol class="list-decimal pl-6 mt-4 space-y-4">
