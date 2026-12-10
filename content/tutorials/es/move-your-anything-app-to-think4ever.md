@@ -120,7 +120,6 @@ hideThumbnail: true
 <section>
 <h2 class="text-2xl font-bold text-gray-900 mb-4 mt-10">Paso 3: Traiga la exportación</h2>
 
-<p class="mt-4">Ahora cargue la exportación en Think4Ever.</p>
 <ol class="list-decimal pl-6 mt-4 space-y-4">
 <li>En Think4Ever pulse <strong>Create New Project</strong>. En la primera pantalla elija <strong>Analyze existing code</strong>.</li>
 </ol>
@@ -339,9 +338,8 @@ hideThumbnail: true
 </section>
 
 <section>
-<h2 class="text-2xl font-bold text-gray-900 mb-4 mt-10">Siguiente paso: Production Hardening</h2>
+<h2 class="text-2xl font-bold text-gray-900 mb-4 mt-10">Production Hardening</h2>
 
-<p class="mt-4">Su aplicación está en línea y la ha probado. Antes de dar la dirección a usuarios reales, compruebe si el código está preparado para ellos. Production Hardening revisa su código con una lista de comprobación de preparación para producción que abarca nueve pilares, y le da una puntuación de preparación, un veredicto para cada comprobación y solicitudes de corrección que puede pasar al agente desarrollador.</p>
 <p class="mt-4">Lea cómo funciona en la <a href="/docs/production_hardening/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">documentación de Production Hardening</a>.</p>
 
 </section>

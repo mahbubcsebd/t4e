@@ -54,7 +54,7 @@ export default function sitemap() {
 
   for (const lang of LANGS) {
     for (const route of STATIC_ROUTES) entries.push(entry(lang, route));
-    for (const slug of CUSTOMER_SLUGS) entries.push(entry(lang, `customers/${slug}`));
+    for (const slug of CUSTOMER_SLUGS) entries.push({ url: localizedUrl(lang, `customers/${slug}`) });
     for (const app of SHOWCASE_APPS) {
       entries.push(entry(lang, `showcase/${app.slug}`, app.added));
     }

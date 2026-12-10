@@ -120,7 +120,6 @@ hideThumbnail: true
 <section>
 <h2 class="text-2xl font-bold text-gray-900 mb-4 mt-10">Step 3: Bring in the export</h2>
 
-<p class="mt-4">Now put the export into Think4Ever.</p>
 <ol class="list-decimal pl-6 mt-4 space-y-4">
 <li>In Think4Ever press <strong>Create New Project</strong>. On the first screen choose <strong>Analyze existing code</strong>.</li>
 </ol>
@@ -339,9 +338,8 @@ hideThumbnail: true
 </section>
 
 <section>
-<h2 class="text-2xl font-bold text-gray-900 mb-4 mt-10">Next step: Production Hardening</h2>
+<h2 class="text-2xl font-bold text-gray-900 mb-4 mt-10">Production Hardening</h2>
 
-<p class="mt-4">Your app is online and you have tested it. Before you give the address to real users, check whether the code is ready for them. Production Hardening reviews your code against a production-readiness checklist covering nine pillars, and gives you a readiness score, a verdict for every check and fix requests you can hand to the developer agent.</p>
 <p class="mt-4">Read how it works in the <a href="/docs/production_hardening/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">Production Hardening documentation</a>.</p>
 
 </section>
