@@ -372,6 +372,19 @@ export default function Header() {
     },
     {
       title: t(
+        'nav.tutorialsMenu.moveAnythingApp.title',
+        'Move Your Anything App to Think4Ever',
+      ),
+      desc: t(
+        'nav.tutorialsMenu.moveAnythingApp.desc',
+        'Bring your Anything app and its Postgres records over',
+      ),
+      highlightWord: 'Anything',
+      href: '/tutorials/move-your-anything-app-to-think4ever/',
+      icon: <Code className="w-4 h-4 text-foreground" />,
+    },
+    {
+      title: t(
         'nav.tutorialsMenu.postQuantumMigration.title',
         'Post-Quantum Security Migration',
       ),

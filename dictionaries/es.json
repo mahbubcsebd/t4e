@@ -168,6 +168,10 @@
         "title": "Mover su app de Rocket a Think4Ever",
         "desc": "Traiga su código de Rocket y publíquelo antes del 31 de diciembre"
       },
+      "moveAnythingApp": {
+        "title": "Mover su app de Anything a Think4Ever",
+        "desc": "Traiga su app de Anything y sus registros de Postgres"
+      },
       "postQuantumMigration": {
         "title": "Migración de seguridad poscuántica",
         "desc": "Encuentre y sustituya la criptografía vulnerable"
@@ -1919,6 +1923,11 @@
     "dismiss": "Cerrar novedades",
     "ariaLabel": "Últimas novedades de Think4Ever",
     "items": [
+      {
+        "tag": "Migrar",
+        "text": "Think4Ever ahora admite la migración sencilla de apps de **Anything**",
+        "link": "/tutorials/move-your-anything-app-to-think4ever/"
+      },
       {
         "tag": "Migrar",
         "text": "Think4Ever ahora admite la migración sencilla de apps de **Rocket**",
