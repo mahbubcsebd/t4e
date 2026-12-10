@@ -87,6 +87,10 @@
         "title": "Verhuis je Rocket-app naar Think4Ever",
         "desc": "Neem je Rocket-code mee en publiceer vóór 31 december"
       },
+      "moveAnythingApp": {
+        "title": "Verhuis je Anything-app naar Think4Ever",
+        "desc": "Neem je Anything-app en de Postgres-gegevens mee"
+      },
       "postQuantumMigration": {
         "title": "Post-quantum beveiligingsmigratie",
         "desc": "Vind en vervang kwetsbare cryptografie"
@@ -1286,6 +1290,11 @@
     "dismiss": "Nieuws sluiten",
     "ariaLabel": "Laatste nieuws van Think4Ever",
     "items": [
+      {
+        "tag": "Migreren",
+        "text": "Think4Ever ondersteunt nu eenvoudige migratie van **Anything**-apps",
+        "link": "/tutorials/move-your-anything-app-to-think4ever/"
+      },
       {
         "tag": "Migreren",
         "text": "Think4Ever ondersteunt nu eenvoudige migratie van **Rocket**-apps",
