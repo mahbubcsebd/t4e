@@ -1,5 +1,6 @@
 'use client';
 
+import NewsTicker from '@/components/layout/NewsTicker';
 import { Button } from '@/components/ui/button';
 import { useLanguage } from '@/context/LanguageContext';
 import { useAuthModal } from '@/context/AuthModalContext';
@@ -422,6 +423,8 @@ export default function Header() {
   ];
 
   return (
+    <>
+    <NewsTicker placement="header" />
     <header
       className={`sticky top-0 z-40 transition-all duration-500 ease-[cubic-bezier(0.16,1,0.3,1)] border-b ${
         scrolled
@@ -1137,5 +1140,6 @@ export default function Header() {
 </div>
 </Collapse>
     </header>
+    </>
   );
 }

@@ -1796,5 +1796,32 @@
     },
     "results": "{count} results",
     "clearSearch": "Clear search"
+  },
+  "newsTicker": {
+    "label": "Latest",
+    "dismiss": "Dismiss news",
+    "ariaLabel": "Latest from Think4Ever",
+    "items": [
+      {
+        "tag": "New",
+        "text": "Think4Ever now supports Post-Quantum Cryptography security migration",
+        "link": "/tutorials/post-quantum-security-migration/"
+      },
+      {
+        "tag": "Migrate",
+        "text": "Think4Ever now supports easy migration of **Lovable** apps",
+        "link": "/tutorials/move-your-lovable-app-to-think4ever/"
+      },
+      {
+        "tag": "Migrate",
+        "text": "Think4Ever now supports easy migration of **Anything** apps",
+        "link": "/tutorials/move-your-anything-app-to-think4ever/"
+      },
+      {
+        "tag": "Migrate",
+        "text": "Think4Ever now supports easy migration of **Emergent** apps",
+        "link": "/tutorials/move-your-emergent-app-to-think4ever/"
+      }
+    ]
   }
 }
