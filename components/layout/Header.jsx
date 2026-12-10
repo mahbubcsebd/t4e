@@ -30,6 +30,20 @@ import Link from '@/components/ui/AppLink';
 import { usePathname, useRouter } from 'next/navigation';
 import { useEffect, useRef, useState } from 'react';
 
+const HIGHLIGHT_COLOR = '#E8541A';
+
+function HighlightedTitle({ title, word }) {
+  const index = word ? title.indexOf(word) : -1;
+  if (index === -1) return title;
+  return (
+    <>
+      {title.slice(0, index)}
+      <span style={{ color: HIGHLIGHT_COLOR }}>{word}</span>
+      {title.slice(index + word.length)}
+    </>
+  );
+}
+
 export default function Header() {
   const { t, language, setLanguage, availableLanguages, getLocalizedPathname } =
     useLanguage();
@@ -363,7 +377,7 @@ export default function Header() {
         'nav.tutorialsMenu.moveEmergentApp.desc',
         'Bring your Emergent code into the Think4Ever Platform',
       ),
-      isHighlighted: true,
+      highlightWord: 'Emergent',
       href: '/tutorials/move-your-emergent-app-to-think4ever/',
       icon: <Code className="w-4 h-4 text-foreground" />,
     },
@@ -376,6 +390,7 @@ export default function Header() {
         'nav.tutorialsMenu.moveAnythingApp.desc',
         'Bring your Anything app and its Postgres records over',
       ),
+      highlightWord: 'Anything',
       href: '/tutorials/move-your-anything-app-to-think4ever/',
       icon: <Code className="w-4 h-4 text-foreground" />,
     },
@@ -388,7 +403,7 @@ export default function Header() {
         'nav.tutorialsMenu.moveLovableApp.desc',
         'Bring your Lovable project over, hosting included',
       ),
-      isHighlighted: true,
+      highlightWord: 'Lovable',
       href: '/tutorials/move-your-lovable-app-to-think4ever/',
       icon: <Code className="w-4 h-4 text-foreground" />,
     },
@@ -672,14 +687,8 @@ export default function Header() {
                     {tut.icon}
                   </div>
                   <div>
-                    <div
-                      className={`text-xs font-bold flex items-center gap-1 ${
-                        tut.isHighlighted
-                          ? 'text-primary group-hover/item:underline underline-offset-2'
-                          : 'text-foreground group-hover/item:text-primary'
-                      }`}
-                    >
-                      <span>{tut.title}</span>
+                    <div className="text-xs font-bold text-foreground group-hover/item:text-primary flex items-center gap-1">
+                      <span><HighlightedTitle title={tut.title} word={tut.highlightWord} /></span>
                     </div>
                     <p className="text-[10px] text-muted-foreground leading-snug mt-0.5">
                       {tut.desc}
@@ -1027,13 +1036,9 @@ export default function Header() {
                           key={idx}
                           href={localizeHref(tut.href)}
                           onClick={() => setMobileMenuOpen(false)}
-                          className={`flex items-center justify-between text-[13px] font-medium hover:text-primary transition-colors ${
-                            tut.isHighlighted
-                              ? 'text-primary hover:underline underline-offset-2'
-                              : 'text-muted-foreground'
-                          }`}
+                          className="flex items-center justify-between text-[13px] font-medium text-muted-foreground hover:text-primary transition-colors"
                         >
-                          <span>{tut.title}</span>
+                          <span><HighlightedTitle title={tut.title} word={tut.highlightWord} /></span>
                         </a>
                       ))}
                     </div>
