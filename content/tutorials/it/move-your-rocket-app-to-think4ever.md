@@ -568,3 +568,15 @@ hideThumbnail: true
 
 <p class="mt-8 text-gray-600"><strong>Pronto a spostare la sua app?</strong> Inizi gratuitamente su <a href="/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">think4ever.com</a>, scelga <strong>Analyze existing code</strong> e porti qui la sua app Rocket.new entro il 31 dicembre.</p>
 </section>
+
+<section data-faq>
+<h2 class="text-2xl font-bold text-gray-900 mb-4 mt-10">Domande frequenti</h2>
+<h3 class="text-lg font-bold text-gray-900 mb-2 mt-6">Quando chiude Rocket.new e cosa posso ancora fare?</h3>
+<p class="mt-2 text-gray-600">Rocket.new chiude il 31 dicembre 2026. La creazione con IA è terminata il 5 dicembre e i siti ospitati, compresi quelli su domini personalizzati, vanno offline alla chiusura della piattaforma. Fino al 31 dicembre può ancora esportare il suo codice.</p>
+<h3 class="text-lg font-bold text-gray-900 mb-2 mt-6">Come porto via il mio codice da Rocket.new?</h3>
+<p class="mt-2 text-gray-600">Scarichi uno ZIP dal suo progetto Rocket oppure usi la sincronizzazione GitHub e importi il repository, pubblico o privato. La sincronizzazione GitHub è la scelta più sicura, perché uno ZIP di Rocket può omettere parte della configurazione del database. Su Rocket, il download del codice e la sincronizzazione GitHub sono funzioni dei piani a pagamento; con il piano gratuito descriva invece la sua app (Percorso 3).</p>
+<h3 class="text-lg font-bold text-gray-900 mb-2 mt-6">Perdo i miei dati Supabase con il trasloco?</h3>
+<p class="mt-2 text-gray-600">No. Il database, i suoi utenti e i suoi file sono già nel suo progetto Supabase. L'app si ricollega da Think4Ever, quindi i dati non si spostano e continuano a funzionare come prima.</p>
+<h3 class="text-lg font-bold text-gray-900 mb-2 mt-6">Quanto dura il trasferimento e la mia app viene ricostruita?</h3>
+<p class="mt-2 text-gray-600">Di solito da uno a due minuti. Nulla viene rigenerato da zero: porta il suo codice, preme Pubblica e la sua app gira al nuovo indirizzo con HTTPS.</p>
+</section>

@@ -343,3 +343,15 @@ hideThumbnail: true
 <p class="mt-4">Lesen Sie in der <a href="/docs/production_hardening/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">Dokumentation zu Production Hardening</a>, wie es funktioniert.</p>
 
 </section>
+
+<section data-faq>
+<h2 class="text-2xl font-bold text-gray-900 mb-4 mt-10">Häufige Fragen</h2>
+<h3 class="text-lg font-bold text-gray-900 mb-2 mt-6">Wann stellt Anything den Betrieb ein?</h3>
+<p class="mt-2 text-gray-600">Anything (früher Create) schaltet sein Hosting am 4. Januar 2027 ab und entfernt am 4. März 2027, was nicht exportiert wurde. Exportieren Sie Ihre App vorher.</p>
+<h3 class="text-lg font-bold text-gray-900 mb-2 mt-6">Was brauche ich, um meine Anything-App umzuziehen?</h3>
+<p class="mt-2 text-gray-600">Den Export Ihrer App aus Anything (eine ZIP-Datei), eine eigene Postgres-Datenbank bei Neon (eine kostenlose genügt) und ein Think4Ever-Konto.</p>
+<h3 class="text-lg font-bold text-gray-900 mb-2 mt-6">Kommen meine Datensätze mit der App mit?</h3>
+<p class="mt-2 text-gray-600">Ja. Think4Ever legt die Datensätze Ihrer App aus dem Datenbank-Export von Anything in Ihrer eigenen Datenbank ab. Hat die App Konten, erstellt es auch die Tabellen für die Anmeldung.</p>
+<h3 class="text-lg font-bold text-gray-900 mb-2 mt-6">Wie lange dauert das Veröffentlichen einer Anything-App?</h3>
+<p class="mt-2 text-gray-600">Etwa eine Minute nach dem Klick auf Veröffentlichen. Think4Ever prüft zuerst die Adresse Ihrer Datenbank, baut die Seiten und Funktionen, gibt der App eine Adresse mit HTTPS und fragt die veröffentlichte App, ob sie gestartet ist und ob ihre Datenbank antwortet.</p>
+</section>

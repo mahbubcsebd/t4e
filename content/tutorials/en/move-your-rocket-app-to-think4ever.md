@@ -568,3 +568,15 @@ hideThumbnail: true
 
 <p class="mt-8 text-gray-600"><strong>Ready to move your app?</strong> Start free at <a href="/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">think4ever.com</a>, choose <strong>Analyze existing code</strong>, and bring your Rocket app over before Dec 31.</p>
 </section>
+
+<section data-faq>
+<h2 class="text-2xl font-bold text-gray-900 mb-4 mt-10">Frequently asked questions</h2>
+<h3 class="text-lg font-bold text-gray-900 mb-2 mt-6">When does Rocket.new close, and what can I still do?</h3>
+<p class="mt-2 text-gray-600">Rocket.new closes on Dec 31, 2026. Its AI building ended on Dec 5, and hosted sites, including sites on custom domains, go offline when the platform closes. Until Dec 31 you can still export your code.</p>
+<h3 class="text-lg font-bold text-gray-900 mb-2 mt-6">How do I get my code out of Rocket.new?</h3>
+<p class="mt-2 text-gray-600">Download a ZIP from your Rocket project, or use GitHub sync and import the repository, public or private. GitHub sync is the safer choice, because a ZIP from Rocket can miss part of the database setup. On Rocket, code download and GitHub sync are paid-plan features; on the free plan, describe your app instead (Path 3).</p>
+<h3 class="text-lg font-bold text-gray-900 mb-2 mt-6">Do I lose my Supabase data when I move?</h3>
+<p class="mt-2 text-gray-600">No. The database, your users and your files are already in your own Supabase project. The app connects to it again from Think4Ever, so your data does not move and keeps working with the same data.</p>
+<h3 class="text-lg font-bold text-gray-900 mb-2 mt-6">How long does the move take, and is my app rebuilt?</h3>
+<p class="mt-2 text-gray-600">Usually one to two minutes. Nothing is regenerated from scratch: you bring your code, press Publish, and your app runs at its new address with HTTPS.</p>
+</section>

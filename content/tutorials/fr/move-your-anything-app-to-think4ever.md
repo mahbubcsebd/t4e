@@ -343,3 +343,15 @@ hideThumbnail: true
 <p class="mt-4">Découvrez son fonctionnement dans la <a href="/docs/production_hardening/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">documentation Production Hardening</a>.</p>
 
 </section>
+
+<section data-faq>
+<h2 class="text-2xl font-bold text-gray-900 mb-4 mt-10">Questions fréquentes</h2>
+<h3 class="text-lg font-bold text-gray-900 mb-2 mt-6">Quand Anything s'arrête-t-il ?</h3>
+<p class="mt-2 text-gray-600">Anything (ex-Create) coupe son hébergement le 4 janvier 2027 et supprime ce qui n'a pas été exporté le 4 mars 2027. Exportez votre application avant.</p>
+<h3 class="text-lg font-bold text-gray-900 mb-2 mt-6">De quoi ai-je besoin pour transférer mon application Anything ?</h3>
+<p class="mt-2 text-gray-600">De l'export de votre application depuis Anything (un fichier ZIP), d'une base de données Postgres à vous chez Neon (une offre gratuite suffit) et d'un compte Think4Ever.</p>
+<h3 class="text-lg font-bold text-gray-900 mb-2 mt-6">Mes enregistrements suivent-ils l'application ?</h3>
+<p class="mt-2 text-gray-600">Oui. Think4Ever place les enregistrements de votre application dans votre propre base de données à partir de l'export de base de données d'Anything. Si l'application a des comptes, il crée aussi les tables de la connexion.</p>
+<h3 class="text-lg font-bold text-gray-900 mb-2 mt-6">Combien de temps faut-il pour publier une application Anything ?</h3>
+<p class="mt-2 text-gray-600">Environ une minute après avoir appuyé sur Publier. Think4Ever vérifie d'abord l'adresse de votre base de données, construit les pages et les fonctions, donne à l'application une adresse en HTTPS et demande à l'application publiée si elle a démarré et si sa base de données répond.</p>
+</section>

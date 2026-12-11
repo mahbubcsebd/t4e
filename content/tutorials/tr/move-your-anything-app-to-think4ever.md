@@ -343,3 +343,15 @@ hideThumbnail: true
 <p class="mt-4">Nasıl çalıştığını şurada okuyun: <a href="/docs/production_hardening/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">Production Hardening belgeleri</a>.</p>
 
 </section>
+
+<section data-faq>
+<h2 class="text-2xl font-bold text-gray-900 mb-4 mt-10">Sık sorulan sorular</h2>
+<h3 class="text-lg font-bold text-gray-900 mb-2 mt-6">Anything ne zaman kapanıyor?</h3>
+<p class="mt-2 text-gray-600">Anything (eski adıyla Create) barındırmayı 4 Ocak 2027'de kapatıyor ve dışa aktarılmayanları 4 Mart 2027'de siliyor. Uygulamanızı bundan önce dışa aktarın.</p>
+<h3 class="text-lg font-bold text-gray-900 mb-2 mt-6">Anything uygulamamı taşımak için neye ihtiyacım var?</h3>
+<p class="mt-2 text-gray-600">Anything'den uygulamanızın dışa aktarımına (tek bir ZIP dosyası), Neon'da size ait bir Postgres veritabanına (ücretsiz olan yeterli) ve bir Think4Ever hesabına.</p>
+<h3 class="text-lg font-bold text-gray-900 mb-2 mt-6">Kayıtlarım uygulamayla birlikte gelir mi?</h3>
+<p class="mt-2 text-gray-600">Evet. Think4Ever, uygulamanızın kayıtlarını Anything'in veritabanı dışa aktarımından kendi veritabanınıza yerleştirir. Uygulamada hesaplar varsa oturum açma tablolarını da oluşturur.</p>
+<h3 class="text-lg font-bold text-gray-900 mb-2 mt-6">Bir Anything uygulamasını yayınlamak ne kadar sürer?</h3>
+<p class="mt-2 text-gray-600">Yayınlayın düğmesine bastıktan yaklaşık bir dakika sonra. Think4Ever önce veritabanı adresinizi kontrol eder, sayfaları ve işlevleri derler, uygulamaya HTTPS'li bir adres verir ve yayınlanan uygulamaya başlayıp başlamadığını ve veritabanının yanıt verip vermediğini sorar.</p>
+</section>

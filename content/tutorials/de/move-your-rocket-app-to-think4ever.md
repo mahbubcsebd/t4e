@@ -568,3 +568,15 @@ hideThumbnail: true
 
 <p class="mt-8 text-gray-600"><strong>Bereit, Ihre App umzuziehen?</strong> Starten Sie kostenlos auf <a href="/de/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">think4ever.com</a>, wählen Sie <strong>Analyze existing code</strong> und bringen Sie Ihre Rocket-App noch vor dem 31. Dezember herüber.</p>
 </section>
+
+<section data-faq>
+<h2 class="text-2xl font-bold text-gray-900 mb-4 mt-10">Häufige Fragen</h2>
+<h3 class="text-lg font-bold text-gray-900 mb-2 mt-6">Wann schließt Rocket.new, und was kann ich noch tun?</h3>
+<p class="mt-2 text-gray-600">Rocket.new schließt am 31. Dezember 2026. Das KI-Erstellen endete am 5. Dezember, und gehostete Websites, auch mit eigener Domain, gehen offline, sobald die Plattform schließt. Bis zum 31. Dezember können Sie Ihren Code noch exportieren.</p>
+<h3 class="text-lg font-bold text-gray-900 mb-2 mt-6">Wie hole ich meinen Code aus Rocket.new?</h3>
+<p class="mt-2 text-gray-600">Laden Sie eine ZIP-Datei aus Ihrem Rocket-Projekt herunter oder nutzen Sie die GitHub-Synchronisierung und importieren Sie das Repository, öffentlich oder privat. Die GitHub-Synchronisierung ist die sicherere Wahl, weil einer ZIP-Datei von Rocket ein Teil der Datenbank-Einrichtung fehlen kann. Bei Rocket sind Code-Download und GitHub-Synchronisierung Funktionen bezahlter Tarife; im kostenlosen Tarif beschreiben Sie stattdessen Ihre App (Weg 3).</p>
+<h3 class="text-lg font-bold text-gray-900 mb-2 mt-6">Verliere ich meine Supabase-Daten beim Umzug?</h3>
+<p class="mt-2 text-gray-600">Nein. Datenbank, Nutzer und Dateien liegen bereits in Ihrem eigenen Supabase-Projekt. Die App verbindet sich von Think4Ever aus erneut damit, Ihre Daten bleiben also an Ort und Stelle und funktionieren unverändert.</p>
+<h3 class="text-lg font-bold text-gray-900 mb-2 mt-6">Wie lange dauert der Umzug, und wird meine App neu gebaut?</h3>
+<p class="mt-2 text-gray-600">Meist ein bis zwei Minuten. Nichts wird von Grund auf neu erzeugt: Sie bringen Ihren Code mit, klicken auf Veröffentlichen, und Ihre App läuft unter ihrer neuen Adresse mit HTTPS.</p>
+</section>

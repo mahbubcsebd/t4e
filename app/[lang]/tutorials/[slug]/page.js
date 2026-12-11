@@ -13,6 +13,7 @@ import SectionCard from "@/components/layout/SectionCard";
 import Container from "@/components/layout/Container";
 import JsonLd from "@/components/JsonLd";
 import { buildArticleLd, toIsoDate } from "@/lib/jsonLd";
+import { buildFaqLd, extractFaq } from "@/lib/faq";
 
 export async function generateMetadata(props) {
   const params = await props.params;
@@ -78,8 +79,11 @@ export default async function TranslatedTutorialDetailPage(props) {
     notFound();
   }
 
+  const faqLd = buildFaqLd(extractFaq(tutorial.content));
+
   return (
     <div className="min-h-screen flex flex-col bg-white">
+      {faqLd && <JsonLd data={faqLd} />}
       <JsonLd
         data={buildArticleLd({
           post: { ...tutorial, lang },

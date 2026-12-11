@@ -343,3 +343,15 @@ hideThumbnail: true
 <p class="mt-4">Baca cara kerjanya di <a href="/docs/production_hardening/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">dokumentasi Production Hardening</a>.</p>
 
 </section>
+
+<section data-faq>
+<h2 class="text-2xl font-bold text-gray-900 mb-4 mt-10">Pertanyaan yang sering diajukan</h2>
+<h3 class="text-lg font-bold text-gray-900 mb-2 mt-6">Kapan Anything berhenti beroperasi?</h3>
+<p class="mt-2 text-gray-600">Anything (sebelumnya Create) mematikan hosting-nya pada 4 Januari 2027 dan menghapus yang belum diekspor pada 4 Maret 2027. Ekspor aplikasi Anda sebelum itu.</p>
+<h3 class="text-lg font-bold text-gray-900 mb-2 mt-6">Apa yang saya perlukan untuk memindahkan aplikasi Anything?</h3>
+<p class="mt-2 text-gray-600">Ekspor aplikasi Anda dari Anything (satu file ZIP), database Postgres milik Anda sendiri di Neon (yang gratis sudah cukup), dan akun Think4Ever.</p>
+<h3 class="text-lg font-bold text-gray-900 mb-2 mt-6">Apakah data (record) saya ikut berpindah?</h3>
+<p class="mt-2 text-gray-600">Ya. Think4Ever memasukkan record aplikasi Anda ke database Anda sendiri dari ekspor database Anything. Jika aplikasi punya akun, tabel untuk proses masuk juga dibuat.</p>
+<h3 class="text-lg font-bold text-gray-900 mb-2 mt-6">Berapa lama mempublikasikan aplikasi Anything?</h3>
+<p class="mt-2 text-gray-600">Sekitar satu menit setelah Anda menekan Publikasikan. Think4Ever lebih dulu memeriksa alamat database Anda, membangun halaman dan fungsinya, memberi aplikasi alamat dengan HTTPS, lalu menanyakan kepada aplikasi yang terbit apakah sudah berjalan dan apakah databasenya menjawab.</p>
+</section>

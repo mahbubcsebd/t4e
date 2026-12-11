@@ -568,3 +568,15 @@ hideThumbnail: true
 
 <p class="mt-8 text-gray-600"><strong>Uygulamanızı taşımaya hazır mısınız?</strong> Şurada ücretsiz başlayın: <a href="/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">think4ever.com</a>, şunu seçin: <strong>Analyze existing code</strong>, ve Rocket uygulamanızı 31 Aralık'tan önce getirin.</p>
 </section>
+
+<section data-faq>
+<h2 class="text-2xl font-bold text-gray-900 mb-4 mt-10">Sık sorulan sorular</h2>
+<h3 class="text-lg font-bold text-gray-900 mb-2 mt-6">Rocket.new ne zaman kapanıyor ve hâlâ ne yapabilirim?</h3>
+<p class="mt-2 text-gray-600">Rocket.new 31 Aralık 2026'da kapanıyor. Yapay zekâyla oluşturma 5 Aralık'ta sona erdi; özel alan adlı siteler dahil barındırılan siteler platform kapanınca çevrimdışı olur. 31 Aralık'a kadar kodunuzu hâlâ dışa aktarabilirsiniz.</p>
+<h3 class="text-lg font-bold text-gray-900 mb-2 mt-6">Kodumu Rocket.new'den nasıl çıkarırım?</h3>
+<p class="mt-2 text-gray-600">Rocket projenizden bir ZIP indirin ya da GitHub eşitlemesini kullanıp depoyu içe aktarın; genel veya özel olabilir. GitHub eşitlemesi daha güvenli bir seçimdir, çünkü Rocket'ten gelen bir ZIP veritabanı kurulumunun bir bölümünü içermeyebilir. Rocket'te kod indirme ve GitHub eşitlemesi ücretli plan özellikleridir; ücretsiz planda bunun yerine uygulamanızı tarif edin (Yol 3).</p>
+<h3 class="text-lg font-bold text-gray-900 mb-2 mt-6">Taşınırken Supabase verilerimi kaybeder miyim?</h3>
+<p class="mt-2 text-gray-600">Hayır. Veritabanı, kullanıcılarınız ve dosyalarınız zaten kendi Supabase projenizde duruyor. Uygulama Think4Ever'dan oraya yeniden bağlanır; verileriniz yerinden oynamaz ve aynı verilerle çalışmaya devam eder.</p>
+<h3 class="text-lg font-bold text-gray-900 mb-2 mt-6">Taşıma ne kadar sürer ve uygulamam yeniden mi oluşturulur?</h3>
+<p class="mt-2 text-gray-600">Genellikle bir ila iki dakika. Hiçbir şey sıfırdan yeniden üretilmez: kodunuzu getirirsiniz, Yayınlayın düğmesine basarsınız ve uygulamanız yeni adresinde HTTPS ile çalışır.</p>
+</section>

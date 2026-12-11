@@ -568,3 +568,15 @@ hideThumbnail: true
 
 <p class="mt-8 text-gray-600"><strong>Prêt à transférer votre application ?</strong> Démarrez gratuitement sur <a href="/fr/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">think4ever.com</a>, choisissez <strong>Analyze existing code</strong> et importez votre application Rocket avant le 31 décembre.</p>
 </section>
+
+<section data-faq>
+<h2 class="text-2xl font-bold text-gray-900 mb-4 mt-10">Questions fréquentes</h2>
+<h3 class="text-lg font-bold text-gray-900 mb-2 mt-6">Quand Rocket.new ferme-t-il, et que puis-je encore faire ?</h3>
+<p class="mt-2 text-gray-600">Rocket.new ferme le 31 décembre 2026. La création par IA s'est arrêtée le 5 décembre, et les sites hébergés, y compris ceux sur domaine personnalisé, passent hors ligne à la fermeture de la plateforme. Jusqu'au 31 décembre, vous pouvez encore exporter votre code.</p>
+<h3 class="text-lg font-bold text-gray-900 mb-2 mt-6">Comment sortir mon code de Rocket.new ?</h3>
+<p class="mt-2 text-gray-600">Téléchargez un ZIP depuis votre projet Rocket, ou utilisez la synchronisation GitHub et importez le dépôt, public ou privé. La synchronisation GitHub est le choix le plus sûr, car un ZIP de Rocket peut omettre une partie de la configuration de la base de données. Sur Rocket, le téléchargement du code et la synchronisation GitHub sont réservés aux offres payantes ; avec l'offre gratuite, décrivez plutôt votre application (Parcours 3).</p>
+<h3 class="text-lg font-bold text-gray-900 mb-2 mt-6">Vais-je perdre mes données Supabase en déménageant ?</h3>
+<p class="mt-2 text-gray-600">Non. La base de données, vos utilisateurs et vos fichiers sont déjà dans votre propre projet Supabase. L'application s'y reconnecte depuis Think4Ever : vos données ne bougent pas et restent les mêmes.</p>
+<h3 class="text-lg font-bold text-gray-900 mb-2 mt-6">Combien de temps dure le transfert, et mon application est-elle reconstruite ?</h3>
+<p class="mt-2 text-gray-600">En général une à deux minutes. Rien n'est régénéré de zéro : vous apportez votre code, vous appuyez sur Publier, et votre application tourne à sa nouvelle adresse en HTTPS.</p>
+</section>
