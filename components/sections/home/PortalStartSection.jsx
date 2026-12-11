@@ -222,7 +222,7 @@ export default function PortalStartSection() {
           className="mt-0.5 flex h-[26px] items-center max-md:hidden justify-center whitespace-nowrap text-[clamp(16px,2.5svh,22px)] font-medium text-[#2563eb] md:mt-2 md:h-9 md:text-2xl"
         >
           <span>{typedText}</span>
-          <span className="hero-motion ml-[3px] h-[18px] w-0.5 bg-[#f97316] animate-[hero-caret-blink_1s_steps(1)_infinite] md:h-[26px]" />
+          <span className="hero-motion ms-[3px] h-[18px] w-0.5 bg-[#f97316] animate-[hero-caret-blink_1s_steps(1)_infinite] md:h-[26px]" />
         </p>
         <p className="mt-2 max-w-[320px] text-balance text-base leading-snug text-slate-600 md:sr-only">
           {t("portalStart.subMobile")}
@@ -233,7 +233,7 @@ export default function PortalStartSection() {
           <div
             onAnimationEnd={() => setIsShaking(false)}
             className={[
-              "mt-2 rounded-2xl border-[1.5px] bg-white text-left shadow-[0_10px_15px_-3px_rgba(0,0,0,.08),0_4px_6px_-4px_rgba(0,0,0,.05)] transition-[border-color,box-shadow] duration-200 md:mt-3",
+              "mt-2 rounded-2xl border-[1.5px] bg-white text-start shadow-[0_10px_15px_-3px_rgba(0,0,0,.08),0_4px_6px_-4px_rgba(0,0,0,.05)] transition-[border-color,box-shadow] duration-200 md:mt-3",
               promptError ? "border-rose-400" : "border-slate-200",
               isShaking ? "hero-motion animate-[hero-shake_.35s]" : "",
             ].join(" ")}

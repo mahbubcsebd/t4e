@@ -311,7 +311,7 @@ export default function ContactFormSection() {
                           key={i}
                           type="button"
                           onClick={() => toggleNeed(opt)}
-                          className={`p-3 rounded-xl border text-left text-xs font-medium transition-all flex items-center justify-between ${
+                          className={`p-3 rounded-xl border text-start text-xs font-medium transition-all flex items-center justify-between ${
                             isSelected
                               ? "border-[#093cad] bg-[#f2f7ff] text-[#093cad] font-bold"
                               : "border-border bg-card text-muted-foreground hover:border-[#093cad]"

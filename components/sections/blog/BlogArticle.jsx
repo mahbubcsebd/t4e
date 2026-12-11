@@ -3,8 +3,10 @@ import React, { useState, useEffect } from "react";
 import Image from "next/image";
 import { ZoomableImage } from "@/components/ZoomableImage";
 import { Dialog, DialogContent, DialogTitle } from "@/components/ui/dialog";
+import { useLanguage } from "@/context/LanguageContext";
 
 export const BlogArticle = ({ post, children }) => {
+  const { t } = useLanguage();
   const [zoomedImgSrc, setZoomedImgSrc] = useState(null);
 
   // Dynamically query all images rendered via ReactMarkdown
@@ -43,7 +45,7 @@ export const BlogArticle = ({ post, children }) => {
       <div className="relative z-10">
         <div
           style={{ "--delay": "0.1s" }}
-          className="animate-fade-up mb-10 text-center sm:text-left"
+          className="animate-fade-up mb-10 text-center sm:text-start"
         >
           <span className="inline-block px-3 py-1.5 bg-muted border border-border text-foreground text-[10px] font-extrabold tracking-widest rounded-full mb-6 uppercase shadow-sm">
             {post.category}
@@ -97,7 +99,7 @@ export const BlogArticle = ({ post, children }) => {
           showCloseButton={false}
           aria-describedby={undefined}
         >
-          <DialogTitle className="sr-only">Zoomed image preview</DialogTitle>
+          <DialogTitle className="sr-only">{t("blogPage.zoomedImage")}</DialogTitle>
           {zoomedImgSrc && (
             <div className="relative w-full h-[85vh] flex items-center justify-center">
               <Image

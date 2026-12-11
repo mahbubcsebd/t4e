@@ -1,8 +1,8 @@
 ---
-title: 'How to: Move Your Rocket App to Think4Ever'
-seoTitle: 'How to Move Your Rocket App to Think4Ever Before It Closes'
+title: 'How to: Move Your Rocket.new App to Think4Ever'
+seoTitle: 'Rocket.new Is Closing: How to Move Your Rocket.new App to Think4Ever'
 date: '2026-12-03'
-description: 'Rocket closes on Dec 31, 2026. Export your code, publish it on Think4Ever with HTTPS, keep your Supabase data, then change, test and run your app.'
+description: 'Rocket.new closes on Dec 31, 2026. Export your Rocket.new code, publish it on Think4Ever with HTTPS, keep your Supabase data, then change, test and run your app.'
 author: 'Sunil'
 category: 'Migration'
 readTime: '10 min read'
@@ -12,7 +12,7 @@ hideThumbnail: true
 <section>
 <h2 class="text-2xl font-bold text-gray-900 mb-4">Overview</h2>
 
-<p class="mt-4">Rocket is closing on Dec 31, 2026. Its AI building ended on Dec 5, and hosted sites, including sites on custom domains, go offline when the platform closes. Until Dec 31 you can still export your code. If you built an app on Rocket, it needs a new home before then.</p>
+<p class="mt-4">Rocket.new is closing on Dec 31, 2026. Its AI building ended on Dec 5, and hosted sites, including sites on custom domains, go offline when the platform closes. Until Dec 31 you can still export your code. If you built an app on Rocket, it needs a new home before then.</p>
 
 <p class="mt-4">Think4Ever takes the code you already have and puts it back online, usually in one to two minutes. Nothing is regenerated from scratch: <strong>you bring your code, press Publish, and your app runs at its new address with HTTPS</strong>. If your app keeps its data in Supabase, it stays in your own Supabase project and keeps working with the same data.</p>
 
@@ -41,7 +41,7 @@ hideThumbnail: true
 <li><strong>A GitHub repository</strong>, if you turned on GitHub sync in Rocket. A public or a private repository both work.</li>
 </ul>
 
-<p class="mt-4">Both stay available in Rocket until Dec 31. On Rocket, code download and GitHub sync are paid-plan features. If you were on Rocket's free plan and cannot export, follow <strong>Path 3</strong> and describe your app instead.</p>
+<p class="mt-4">Both stay available in Rocket until Dec 31. If you can, use GitHub sync: a ZIP from Rocket can miss part of the database setup, and the file you upload must be a .zip. If something is missing, Think4Ever tells you what and, when it can be fixed, suggests how. On Rocket, code download and GitHub sync are paid-plan features. If you were on Rocket's free plan and cannot export, follow <strong>Path 3</strong> and describe your app instead.</p>
 
 <p class="mt-4">If your app uses Supabase, you don't export anything from the database. The database, your users and your files are already in your own Supabase project, and the app connects to it again from Think4Ever.</p>
 
@@ -567,4 +567,54 @@ hideThumbnail: true
 </div>
 
 <p class="mt-8 text-gray-600"><strong>Ready to move your app?</strong> Start free at <a href="/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">think4ever.com</a>, choose <strong>Analyze existing code</strong>, and bring your Rocket app over before Dec 31.</p>
+</section>
+
+<section data-faq>
+<h2 class="text-2xl font-bold text-gray-900 mb-4 mt-10">Frequently asked questions</h2>
+<div class="space-y-4">
+<details class="group border border-gray-200 rounded-lg bg-white overflow-hidden">
+<summary class="flex justify-between items-center font-medium cursor-pointer list-none p-4 text-gray-900 hover:bg-gray-50 transition-colors">
+<span>When does Rocket.new close, and what can I still do?</span>
+<span class="transition group-open:rotate-180">
+<svg fill="none" height="24" shape-rendering="geometricPrecision" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24" width="24"><path d="M6 9l6 6 6-6"></path></svg>
+</span>
+</summary>
+<div class="p-4 text-gray-600 border-t border-gray-100">
+<p>Rocket.new closes on Dec 31, 2026. Its AI building ended on Dec 5, and hosted sites, including sites on custom domains, go offline when the platform closes. Until Dec 31 you can still export your code.</p>
+</div>
+</details>
+<details class="group border border-gray-200 rounded-lg bg-white overflow-hidden">
+<summary class="flex justify-between items-center font-medium cursor-pointer list-none p-4 text-gray-900 hover:bg-gray-50 transition-colors">
+<span>How do I get my code out of Rocket.new?</span>
+<span class="transition group-open:rotate-180">
+<svg fill="none" height="24" shape-rendering="geometricPrecision" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24" width="24"><path d="M6 9l6 6 6-6"></path></svg>
+</span>
+</summary>
+<div class="p-4 text-gray-600 border-t border-gray-100">
+<p>Download a ZIP from your Rocket project, or use GitHub sync and import the repository, public or private. GitHub sync is the safer choice, because a ZIP from Rocket can miss part of the database setup. On Rocket, code download and GitHub sync are paid-plan features; on the free plan, describe your app instead (Path 3).</p>
+</div>
+</details>
+<details class="group border border-gray-200 rounded-lg bg-white overflow-hidden">
+<summary class="flex justify-between items-center font-medium cursor-pointer list-none p-4 text-gray-900 hover:bg-gray-50 transition-colors">
+<span>Do I lose my Supabase data when I move?</span>
+<span class="transition group-open:rotate-180">
+<svg fill="none" height="24" shape-rendering="geometricPrecision" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24" width="24"><path d="M6 9l6 6 6-6"></path></svg>
+</span>
+</summary>
+<div class="p-4 text-gray-600 border-t border-gray-100">
+<p>No. The database, your users and your files are already in your own Supabase project. The app connects to it again from Think4Ever, so your data does not move and keeps working with the same data.</p>
+</div>
+</details>
+<details class="group border border-gray-200 rounded-lg bg-white overflow-hidden">
+<summary class="flex justify-between items-center font-medium cursor-pointer list-none p-4 text-gray-900 hover:bg-gray-50 transition-colors">
+<span>How long does the move take, and is my app rebuilt?</span>
+<span class="transition group-open:rotate-180">
+<svg fill="none" height="24" shape-rendering="geometricPrecision" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24" width="24"><path d="M6 9l6 6 6-6"></path></svg>
+</span>
+</summary>
+<div class="p-4 text-gray-600 border-t border-gray-100">
+<p>Usually one to two minutes. Nothing is regenerated from scratch: you bring your code, press Publish, and your app runs at its new address with HTTPS.</p>
+</div>
+</details>
+</div>
 </section>

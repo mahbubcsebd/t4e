@@ -10,8 +10,8 @@
   "redirects": [
     { "source": "/pricing", "destination": "/price/", "permanent": true },
     { "source": "/pricing/", "destination": "/price/", "permanent": true },
-    { "source": "/es/pricing", "destination": "/es/price/", "permanent": true },
-    { "source": "/es/pricing/", "destination": "/es/price/", "permanent": true },
+    { "source": "/:lang(es|fr|de|it|id|tr|vi|da|sv|fi|bg|ja|ko|ar)/pricing", "destination": "/:lang/price/", "permanent": true },
+    { "source": "/:lang(es|fr|de|it|id|tr|vi|da|sv|fi|bg|ja|ko|ar)/pricing/", "destination": "/:lang/price/", "permanent": true },
     { "source": "/nl/pricing", "destination": "/price/", "permanent": true },
     { "source": "/nl/pricing/", "destination": "/price/", "permanent": true },
     { "source": "/nl", "destination": "/", "permanent": true },

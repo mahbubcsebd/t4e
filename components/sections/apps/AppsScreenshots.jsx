@@ -207,7 +207,7 @@ export default function AppsScreenshots() {
                   </div>
 
                   {/* Caption */}
-                  <figcaption className="mt-3 text-xs sm:text-sm font-semibold text-foreground/80 group-hover:text-primary transition-colors text-left flex items-center gap-1.5">
+                  <figcaption className="mt-3 text-xs sm:text-sm font-semibold text-foreground/80 group-hover:text-primary transition-colors text-start flex items-center gap-1.5">
                     <span className="w-1.5 h-1.5 rounded-full bg-primary/60 shrink-0" />
                     <span>{shot.title}</span>
                   </figcaption>

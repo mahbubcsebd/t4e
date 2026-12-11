@@ -1,7 +1,7 @@
 import SectionCard from "@/components/layout/SectionCard";
 import Container from "@/components/layout/Container";
 import { Button } from "@/components/ui/button";
-import { fillTemplate } from "@/lib/i18n/showcaseTranslations";
+import { fillTemplate } from "@/lib/showcase/helpers";
 import {
   NEXT_EVENT,
   NEXT_EVENT_SIGNUP_URL,

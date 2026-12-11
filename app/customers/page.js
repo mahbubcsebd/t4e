@@ -1,5 +1,7 @@
 import { buildLanguageAlternates } from "@/lib/seo";
+import { ENABLED_LANGS } from "@/lib/i18n/config";
 import Header from "@/components/layout/Header";
+import { getCustomersCopy } from "@/lib/i18n/customers";
 import Footer from "@/components/layout/Footer";
 import CustomersIndexContent from "@/components/sections/customers/CustomersIndexContent";
 
@@ -9,7 +11,7 @@ export const metadata = {
     "How EY, YogiFi, Insignian Homes and security analyst Jake Williams use Think4Ever to design before they build.",
   alternates: {
     canonical: "/customers/",
-    languages: buildLanguageAlternates("/customers/", ["en", "es"]),
+    languages: buildLanguageAlternates("/customers/", ENABLED_LANGS),
   },
   openGraph: {
     title: "Customer stories | Think4Ever",
@@ -28,12 +30,14 @@ export const metadata = {
   },
 };
 
-export default function CustomersPage() {
+// Also rendered by app/[lang]/customers/page.js, which passes params.lang.
+export default async function CustomersPage({ params }) {
+  const { lang = "en" } = (await params) ?? {};
   return (
     <div className="min-h-screen flex flex-col bg-background">
       <Header />
       <main className="flex-grow">
-        <CustomersIndexContent />
+        <CustomersIndexContent copy={getCustomersCopy(lang)} />
       </main>
       <Footer />
     </div>

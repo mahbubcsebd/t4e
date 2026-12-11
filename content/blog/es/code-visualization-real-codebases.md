@@ -1,6 +1,6 @@
 ---
 title: "Visualización de Código para Bases de Código Reales"
-description: "Aprenda cómo los mapas de estructura, gráficos de dependencias, seguimientos en tiempo de ejecución y vistas de arquitectura ayudan a los equipos a comprender y cambiar bases de código reales de manera segura."
+description: "Mapas de estructura, grafos de dependencias, trazas en ejecución y vistas de arquitectura ayudan a los equipos a entender y cambiar bases de código reales con seguridad."
 date: "26 de agosto de 2026"
 readTime: "12 min de lectura"
 category: "Ingeniería y arquitectura"

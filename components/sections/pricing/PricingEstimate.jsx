@@ -5,6 +5,7 @@ import { useLanguage } from "@/context/LanguageContext";
 import Container from "@/components/layout/Container";
 import SectionHeading from "@/components/layout/SectionHeading";
 import SectionCard from "@/components/layout/SectionCard";
+import { dateLocale } from "@/lib/i18n/config";
 
 const FREE_CREDITS = 500;
 const FREE_PROJECTS = 1;
@@ -26,7 +27,7 @@ export default function PricingEstimate() {
   const projectsId = useId();
   const creditsId = useId();
 
-  const locale = language === "nl" ? "nl-NL" : "en-US";
+  const locale = dateLocale(language);
   const formatNumber = (n) => n.toLocaleString(locale);
   const formatMoney = (n) =>
     `$${n.toLocaleString(locale, {
@@ -180,7 +181,7 @@ export default function PricingEstimate() {
                 >
                   <span className="text-sm text-slate-300 leading-snug">{row.label}</span>
                   <span
-                    className={`text-right ${
+                    className={`text-end ${
                       row.muted
                         ? "text-sm font-semibold text-slate-300"
                         : "text-xl sm:text-2xl font-extrabold text-white whitespace-nowrap"

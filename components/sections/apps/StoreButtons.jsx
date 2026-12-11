@@ -69,7 +69,7 @@ export default function StoreButtons({
       : "sm:justify-start bg-[#0B1B3A] text-white border border-white/10 shadow-md sm:shadow-lg hover:shadow-xl hover:-translate-y-0.5 hover:border-white/30 hover:bg-[#10244C]",
     isStacked && "max-sm:flex-col max-sm:h-auto max-sm:gap-1 max-sm:px-1 max-sm:py-2.5"
   );
-  const textWrapClass = cn("text-left leading-tight min-w-0", isStacked && "max-sm:text-center");
+  const textWrapClass = cn("text-start leading-tight min-w-0", isStacked && "max-sm:text-center");
   const smallLabelClass = () =>
     cn(
       "block text-[8.5px] sm:text-[9.5px] md:text-[10.5px] font-medium tracking-wide uppercase truncate",

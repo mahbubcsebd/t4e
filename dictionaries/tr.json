@@ -1,0 +1,2067 @@
+{
+  "portalStart": {
+    "startHere": "BURADAN BAŞLAYIN",
+    "titleA": "Ne",
+    "titleB": "oluşturmak istiyorsunuz?",
+    "subMobile": "Anlatın. Biz tasarlayalım, sonra oluşturalım.",
+    "subDesktop": "Bir yol seçin, bize biraz bilgi verin ve kaydolun; çalışma alanınız o adımda, hazır olarak açılır.",
+    "signup": "Devam et ve kaydol",
+    "haveAccount": "Zaten hesabım var",
+    "haveAccountShort": "Zaten hesabınız var mı?",
+    "signIn": "Giriş yapın",
+    "installApp": "Ya da uygulamayı yükleyin",
+    "send": "Planımı oluştur",
+    "orSignUp": "ya da ücretsiz kaydolun:",
+    "google": "Google",
+    "email": "E-posta",
+    "finePre": "Devam ederek",
+    "terms": "Koşulları",
+    "finePost": "ve",
+    "privacy": "Gizlilik Politikasını",
+    "perk": "500 kredilik ücretsiz plan",
+    "compactLine": "500 kredilik ücretsiz plan · Kredi kartı gerekmez · EY, YogiFi ve Insignian Homes tarafından kullanılıyor",
+    "phrases": {
+      "p1": "Sisteminizi tasarlayın",
+      "p2": "UX/UI tasarımınızı üretin",
+      "p3": "Kodunuzu haritalayın",
+      "p4": "Canlı plan",
+      "p5": "Yapay zekânızla oluşturun",
+      "p6": "Kodunuzu denetleyin"
+    },
+    "modeLabel": "Oluşturma modu",
+    "modes": {
+      "design": {
+        "eyebrow": "Niyet → Sistem tasarımı",
+        "title": "Niyetten tasarlayın",
+        "description": "Oluşturmak istediğinizi anlatın. Think4Ever bunu roller, iş akışları, kurallar ve kabul ölçütlerinden oluşan gözden geçirilebilir bir plana dönüştürür, ardından uygulamayı oluşturur.",
+        "promptLabel": "Ne oluşturmak istiyorsunuz?",
+        "placeholder": "Teknisyenlerin iş aldığı, parça kaydettiği ve iş emirlerini kapattığı bir saha servisi uygulaması",
+        "preparing": "Harika, planınızı hazırlıyoruz. Kaydolun ve oluşturmaya başlayalım.",
+        "required": "Ne oluşturmak istediğinizi yazmanız gerekir."
+      },
+      "analyze": {
+        "eyebrow": "Kod → Anlama",
+        "title": "Mevcut kodu analiz edin",
+        "description": "Gerçek bir projeyi getirin: şimdi herkese açık bir GitHub URL'si, içeri girdikten sonra ise bir ZIP veya bağlı bir depo. Projeyi içe aktarır ve sistemi görsel, gözden geçirilebilir bir görünümde haritalarız.",
+        "promptLabel": "Projenin odak alanlarını veya depo URL'sini yazın",
+        "placeholder": "örn. https://github.com/owner/repository veya kod tabanının anlamak ve görselleştirmek istediğiniz bölümlerini anlatın...",
+        "preparing": "Harika, deponuzu haritalıyoruz. Kaydolun ve oluşturmaya başlayalım.",
+        "required": "Projenin odak alanları veya depo URL'si gereklidir."
+      },
+      "harden": {
+        "eyebrow": "Kod → Üretime hazır",
+        "title": "Üretim sağlamlaştırma",
+        "description": "Kod tabanınızı içe aktarın, sistemi haritalayın; ardından gözden geçirme ajanları onu bir üretim hazırlığı kontrol listesine göre denetler: güvenlik, yapılandırma, güvenilirlik, veri, gözlemlenebilirlik, dağıtım ve daha fazlası.",
+        "promptLabel": "Belirli güvenlik veya mimari kaygılarınızı anlatın",
+        "placeholder": "örn. Güvenlik, yapılandırma, güvenilirlik, veri, gözlemlenebilirlik ve dağıtım hazırlığı için denetim kontrol listesi...",
+        "preparing": "Harika, üretim incelemenizi hazırlıyoruz. Kaydolun ve oluşturmaya başlayalım.",
+        "required": "Güvenlik veya mimari kaygıları gereklidir."
+      },
+      "prototype": {
+        "eyebrow": "Fikir → Çalışan prototip",
+        "title": "Hızlı prototip",
+        "description": "Fikri anlatın ve doğrudan geliştirme tarafından üretilmiş çalışan bir prototip alın. Üretim sağlamlaştırma ve daha derin tasarım sonradan gelebilir.",
+        "promptLabel": "Prototip ne yapmalı?",
+        "placeholder": "Günlük seriler ve haftalık değerlendirme ekranı olan bir alışkanlık takipçisi",
+        "preparing": "Harika, prototipinizi hazırlıyoruz. Kaydolun ve oluşturmaya başlayalım.",
+        "required": "Prototipin ne yapacağını yazmanız gerekir."
+      }
+    },
+    "noCard": "Kredi kartı gerekmez",
+    "seoH1": "Think4Ever, fikrinizi veya kodunuzu canlı bir plana dönüştürür.",
+    "seeHowItWorks": "Nasıl çalıştığını görün",
+    "proofPre": "Think4Ever ile oluşturmadan önce tasarlayan ekipler:",
+    "proofAnd": "ve",
+    "proofPost": ".",
+    "proofLink": "Hikâyelerini okuyun"
+  },
+  "nav": {
+    "language": "Dil",
+    "product": "Ürün",
+    "marketplace": "Marketplace",
+    "howItWorks": "Nasıl çalışır",
+    "howItWorksDesc": "Bağlayın, gözden geçirin, değiştirin",
+    "codeToDesign": "Koddan tasarıma",
+    "codeToDesignDesc": "Kodu tersine mühendislikle görsele dönüştürün",
+    "designToCode": "Tasarımdan koda",
+    "designToCodeDesc": "Sistemleri gerçek koda dönüştürün",
+    "integrations": "Entegrasyonlar",
+    "resources": "Kaynaklar",
+    "resourceLibrary": "Kaynak kitaplığı",
+    "library": "Kaynak Kitaplığı",
+    "libraryDesc": "Kaynak koleksiyonumuzu keşfedin.",
+    "resourceLibraryDesc": "Kaynak koleksiyonumuzu keşfedin.",
+    "blog": "Blog",
+    "blogDesc": "En son haberleri ve makaleleri okuyun.",
+    "productVideos": "Ürün videoları",
+    "whitePapers": "Teknik raporlar ve kılavuzlar",
+    "docs": "Dokümanlar",
+    "faq": "SSS",
+    "faqDesc": "Sık sorulan sorular.",
+    "tutorialsBack": "Eğitimlere dön",
+    "recommendedTutorials": "Önerilen eğitimler",
+    "pricing": "Fiyatlandırma",
+    "customers": "Müşteriler",
+    "more": "Daha fazla",
+    "showcase": "Showcase",
+    "signIn": "Giriş yapın",
+    "startFree": "Ücretsiz başlayın",
+    "docsMenu": {
+      "onboardingTitle": "Müşteri Karşılama",
+      "onboardingDesc": "1 - Think4ever ile başlayın.",
+      "designerTitle": "Think4ever Designer",
+      "designerDesc": "7 - Sistemleri nasıl haritalayacağınızı öğrenin.",
+      "workspaceTitle": "Müşteri Çalışma Alanı",
+      "workspaceDesc": "2 - Çalışma alanınızı yönetin",
+      "developerTitle": "Think4ever Developer",
+      "developerDesc": "8 - Geliştiriciler için teknik kılavuz.",
+      "createProjectTitle": "Yeni Proje Oluşturun",
+      "createProjectDesc": "3 - Yeni projenizi oluşturun.",
+      "mcpTitle": "Think MCP",
+      "mcpDesc": "9 - Claude, Codex ve Cursor.",
+      "reverseEngTitle": "Mevcut Projeyi Tersine Mühendislikle Çözümleyin",
+      "reverseEngDesc": "4 - Mevcut kod tabanınızı içe aktarın.",
+      "apiTitle": "Think API",
+      "apiDesc": "11 - Token'ları programatik olarak yönetin.",
+      "productionHardeningTitle": "Üretim Sağlamlaştırma",
+      "productionHardeningDesc": "5 - Projenizin üretim hazırlığını değerlendirin.",
+      "portalTitle": "Think4ever Portal",
+      "portalDesc": "12 - Ekip panonuzu yönetin",
+      "marketplaceTitle": "Marketplace",
+      "marketplaceDesc": "6 - Serbest çalışanları bulun, işe alın veya işe alının.",
+      "vscodeTitle": "VS Code Eklentisi",
+      "vscodeDesc": "13 - T4E'ye VS Code içinden erişin.",
+      "gapAnalysisTitle": "Boşluk Analizi",
+      "gapAnalysisDesc": "10 - Nelerin oluşturulduğunu ve nelerin eksik olduğunu görün.",
+      "versionControlTitle": "Sürüm Kontrolü",
+      "versionControlDesc": "14 - Bir depo bağlayın ve dallarla çalışın."
+    },
+    "tutorialsMenu": {
+      "title": "Eğitimler",
+      "designInThink": {
+        "title": "Think'te Tasarlayın, Claude'da Kodlayın",
+        "desc": "Claude Code'u bağlayın ve projenizi oluşturun"
+      },
+      "designInThinkCodex": {
+        "title": "Think'te Tasarlayın, Codex'te Kodlayın",
+        "desc": "OpenAI Codex'i bağlayın ve projenizi oluşturun"
+      },
+      "vibeCodedProductionReady": {
+        "title": "\"Vibe-coded\" Uygulamaları Üretime Hazır Hale Getirin",
+        "desc": "Yapay zekâ üretimi kodu kurumsal kullanım için sağlamlaştırın ve denetleyin"
+      },
+      "addCoDevelopers": {
+        "title": "Ortak Geliştirici ve İş Ortakları Ekleyin",
+        "desc": "Ekip üyelerini şirket kullanıcısı olarak ekleyin"
+      },
+      "turnExistingCode": {
+        "title": "Mevcut Kodu Canlı Plana Dönüştürün",
+        "desc": "Deponuzu analiz edin ve tasarım çıktıları oluşturun"
+      },
+      "buildFromIntent": {
+        "title": "Niyetten Uygulama Oluşturun",
+        "desc": "Bir iş sonucundan yola çıkarak uygulama oluşturun"
+      },
+      "designArtifactsGuide": {
+        "title": "Planı İşe Koşun",
+        "desc": "Think4Ever tasarım çıktılarını yazılım geliştirme yaşam döngüsü boyunca nasıl kullanacağınız"
+      },
+      "moveRocketApp": {
+        "title": "Rocket Uygulamanızı Think4Ever'a Taşıyın",
+        "desc": "Rocket kodunuzu getirin ve 31 Aralık'tan önce yayınlayın"
+      },
+      "moveAnythingApp": {
+        "title": "Anything Uygulamanızı Think4Ever'a Taşıyın",
+        "desc": "Anything uygulamanızı ve Postgres kayıtlarını taşıyın"
+      },
+      "postQuantumMigration": {
+        "title": "Kuantum Sonrası Güvenlik Geçişi",
+        "desc": "Kuantuma açık kriptografiyi bulun ve değiştirin"
+      }
+    },
+    "apps": "Uygulamalar",
+    "whatsNew": "Yenilikler",
+    "whatsNewDesc": "Her yeni özellik, ay ay."
+  },
+  "hero": {
+    "eyebrow": "Eski kod veya yapay zekâ üretimi kod, kimsenin göremediği kör noktalar yaratır.",
+    "titlePrefix": "Sistemi anlayın. ",
+    "titleHighlight": "Güvenle değiştirin.",
+    "subtitle": "Bir kod tabanını dakikalar içinde ortak, gözden geçirilebilir bir sistem haritasına dönüştürün; ardından her değişikliği iş niyetiyle uyumlu tutun.",
+    "ctaPrimary": "Bir projeyi analiz edin →",
+    "ctaSecondary": "Demoyu izleyin ↗",
+    "micro": "Kredi kartı gerekmez · Mevcut kodlama araçlarınızı koruyun",
+    "cardOneBadge": "KODDAN TASARIMA",
+    "cardOneTitle": "Sisteminizi anlayın ve görselleştirin.",
+    "cardOneRepoTag": "MEVCUT PROJE",
+    "cardOneRepoName": "appointment-platform",
+    "cardOneBlueprintTag": "CANLI PLAN",
+    "cardOneBlueprintName": "Bağlantılı sistem",
+    "cardTwoBadge": "TASARIMDAN KODA",
+    "cardTwoTitle": "İş niyetine sadık sistemler oluşturun.",
+    "cardTwoIntentTag": "ONAYLANMIŞ HEDEF",
+    "cardTwoIntentName": "İadeler gözden geçirilebilir ve müşteri tarafından görülebilir kalır.",
+    "cardTwoImplTag": "UYGULAMA",
+    "cardTwoImplName": "Kural, iş akışı ve kabul ölçütleri",
+    "cardTwoStatus": "✓ hedef korundu",
+    "tabOne": "KODDAN TASARIMA",
+    "tabTwo": "TASARIMDAN KODA",
+    "cardOneFooter": "Canlı depo haritası gerçek zamanlı eşitlenir",
+    "cardTwoFooter": "Onaylanmış niyet, kod çalışmadan önce uygulanır",
+    "nodeBooking": "Rezervasyon",
+    "nodePayments": "Ödemeler",
+    "nodeRefundRule": "İade kuralı",
+    "nodeUI": "Arayüz",
+    "watchDemo": "Demoyu izleyin"
+  },
+  "problem": {
+    "eyebrow": "Bağlam boşluğu",
+    "title": "Yapay zekâ, ekibinizin anlayabileceğinden daha hızlı kod yazıyor. Her sprintte",
+    "card1Tag": "Bağlam sıfırlanır",
+    "card1Title": "Her görev parçalardan başlar",
+    "card1Desc": "Her ajan oturumu sistemin yalnızca bir bölümünü yeniden kurar.",
+    "card2Tag": "Ekipler farklı resimler görür",
+    "card2Title": "Bilgi farklı yerlerde durur",
+    "card2Desc": "Kod, iş akışları ve iş kararları birbirinden uzaklaşır.",
+    "card3Tag": "Etki geç ortaya çıkar",
+    "card3Title": "Yerel bir değişiklik sistem değişikliğine dönüşür",
+    "card3Desc": "Tek bir karar API'leri, veriyi, iş akışlarını, arayüzü ve testleri değiştirebilir.",
+    "titleHighlight": "boşluk büyür."
+  },
+  "productModel": {
+    "eyebrow": "Canlı plan",
+    "title": "Tek sistem.",
+    "subtitle": "Mühendislik için mimari. Operasyon için iş akışları. Ürün için iş kuralları. Altta tek bir bağlantılı model.",
+    "persp1Tag": "MÜHENDİSLİK",
+    "persp1Title": "Mimari ve bağımlılıklar",
+    "persp2Tag": "ÜRÜN",
+    "persp2Title": "Kullanıcı yolculukları ve iş kuralları",
+    "persp3Tag": "OPERASYON",
+    "persp3Title": "İş akışları ve istisnalar",
+    "persp4Tag": "MİMARİ VE VERİ",
+    "persp4Title": "Servisler, API'ler ve bilgi akışları",
+    "centerTag": "CANLI PLAN",
+    "centerTitle": "Sistemle birlikte duran ortak bağlam.",
+    "titleHighlight": "Her bakış açısı."
+  },
+  "values": {
+    "card1Tag": "Netlik",
+    "card1Title": "Tüm sistemin nasıl çalıştığını görün.",
+    "card1Desc": "Her role, aynı anlayış kaynağına bağlı, ihtiyaç duyduğu görünümü sunun.",
+    "card2Tag": "Tutarlılık",
+    "card2Title": "Her değişikliği niyete sadık tutun.",
+    "card2Desc": "Önerilen uygulamayı onaylanmış iş kurallarıyla karşılaştırın ve sistem genelindeki etkisini görün.",
+    "card3Tag": "Kontrol",
+    "card3Title": "İşin nasıl yapılacağını siz seçin.",
+    "card3Desc": "Gözden geçirilmiş bağlamı kodlama araçları, modeller ve çalışma ortamları arasında tutarlı tutun.",
+    "compatTitle": "Kodlama araçlarınızı koruyun.",
+    "compatDesc": "Aynı gözden geçirilmiş bağlamı Claude Code, Codex, Cursor, Windsurf ve diğer MCP istemcileriyle paylaşın."
+  },
+  "coherence": {
+    "eyebrow": "Uygulamada tutarlılık",
+    "titlePrefix": "Niyeti onaylayın. ",
+    "titleHighlight": "Etkiyi, uygulamadan önce görün.",
+    "subtitle": "Önerilen bir değişikliğin onaylanmış bir kuralla ne zaman çeliştiğini ve başka nelerin etkilendiğini görün.",
+    "approvedTag": "ONAYLANMIŞ İŞ NİYETİ",
+    "approvedTitle": "Siparişleri yalnızca ödeme onaylandıktan sonra gönderin.",
+    "approvedDesc": "",
+    "proposedTag": "ÖNERİLEN UYGULAMA",
+    "proposedTitle": "Ödeme tamamlanır tamamlanmaz siparişleri sevkiyata bırakın.",
+    "proposedDesc": "",
+    "alertTag": "TUTARLILIK KONTROLÜ",
+    "alertTitle": "Bu değişiklik onaylanmış niyetle çelişiyor.",
+    "alertDesc": "Uygulamadan önce kararı netleştirin.",
+    "impactTag": "DEĞİŞİKLİK ETKİSİ",
+    "impactTitle": "Bu değişiklikten etkilenenler",
+    "nodes": [
+      "İade politikası",
+      "Ödemeler API'si",
+      "Müşteri arayüzü",
+      "Bildirimler",
+      "Kabul testleri"
+    ]
+  },
+  "persistent": {
+    "eyebrow": "İnsanlar ve ajanlar için kalıcı bağlam",
+    "title": "Think4Ever'da anlayın. Her yerde kodlayın.",
+    "subtitle": "Her kodlama ajanına aynı gözden geçirilmiş sistem bağlamını verin."
+  },
+  "howItWorks": {
+    "eyebrow": "Nasıl çalışır",
+    "title": "Bağlayın. Gözden geçirin.",
+    "step1Num": "ADIM 1",
+    "step1Title": "Bağlayın",
+    "step1Desc": "Bir depo bağlayın veya bir proje yükleyin.",
+    "step2Num": "ADIM 2",
+    "step2Title": "Gözden geçirin",
+    "step2Desc": "Sistem haritasını onu bilen kişilerle doğrulayın.",
+    "step3Num": "ADIM 3",
+    "step3Title": "Değiştirin",
+    "step3Desc": "Think4Ever'da oluşturun veya onaylanmış bağlamı kodlama ajanınıza taşıyın.",
+    "titleHighlight": "Değiştirin."
+  },
+  "demo": {
+    "eyebrow": "Ürünü görün",
+    "title": "Think4Ever'ın çalışmasını izleyin:",
+    "subtitle": "Mevcut bir projenin incelenebilir bir sistem modeline dönüşmesini, ardından gözden geçirilmiş sistem niyetinin uygulamaya yön vermesini görün.",
+    "btnCodeToDesign": "Koddan tasarıma",
+    "btnDesignToCode": "Tasarımdan koda",
+    "titleHighlight": "her iki yönde."
+  },
+  "cta": {
+    "title": "Korktuğunuz kod tabanını yükleyin.",
+    "subtitle": "Dakikalar içinde gerçekte nasıl çalıştığını ve her değişikliğin nelere dokunacağını göreceksiniz.",
+    "btn": "Bir projeyi analiz edin →"
+  },
+  "footer": {
+    "privacy": "Gizlilik",
+    "terms": "Koşullar",
+    "contact": "İletişim",
+    "faq": "SSS",
+    "trust": "Güven ve Güvenlik",
+    "copyright": "© 2026 Think4Ever™"
+  },
+  "howItWorksPage": {
+    "heroEyebrow": "Nasıl çalışır",
+    "heroTitlePrefix": "Koddan ortak anlayışa, ",
+    "heroTitleHighlight": "oradan tutarlı değişikliğe.",
+    "heroSubtitle": "Mevcut bir projeyi bağlayın veya neyin oluşturulacağını tanımlayın. Tek bir sistem haritasını gözden geçirin, ardından ortak bağlamla değiştirin.",
+    "heroCtaPrimary": "Ücretsiz başlayın →",
+    "heroCtaSecondary": "Koddan tasarıma yolunu keşfedin",
+    "heroMicro": "Kredi kartı gerekmez · Editörünüzü, teknoloji yığınınızı ve kodlama araçlarınızı koruyun",
+    "twoWaysEyebrow": "İki giriş yolu",
+    "twoWaysTitle": "Koddan veya niyetten başlayın.",
+    "twoWaysSubtitle": "İki yol da tek bir canlı planda buluşur: insanlar ve kodlama ajanları için ortak bağlam.",
+    "explorePath1": "Koddan tasarıma yolunu keşfedin",
+    "explorePath2": "Tasarımdan koda yolunu keşfedin",
+    "path1Tag": "Koddan tasarıma",
+    "path1Title": "Mevcut projeyi analiz edin",
+    "path1Desc": "Bir depo bağlayın veya bir proje yükleyin. Think4Ever yapıyı, bağımlılıkları, iş akışlarını ve kuralları haritalar.",
+    "path1Pills": [
+      "mimari",
+      "bağımlılıklar",
+      "iş akışları"
+    ],
+    "path1BlogLink": "Bir kod tabanını değiştirmeden önce mühendislerin ihtiyaç duyduğu beş görünümü inceleyin",
+    "path2Tag": "Tasarımdan koda",
+    "path2Title": "Yeni bir sistem tanımlayın",
+    "path2Desc": "Koddan önce hedefleri, rolleri, iş akışlarını, kuralları ve kabul ölçütlerini belirleyin.",
+    "path2Pills": [
+      "iş niyeti",
+      "kararlar",
+      "kabul ölçütleri"
+    ],
+    "controlEyebrow": "Kontrol noktası",
+    "controlTitle": "Niyeti onaylayın. Etkiyi, uygulamadan önce görün.",
+    "controlSubtitle": "Önerilen uygulamayı onaylanmış kurallarla karşılaştırın ve değişiklikten başka nelerin etkilendiğini ortaya çıkarın.",
+    "controlList": [
+      "Gizli varsayımları görünür kılın",
+      "Niyet ile uygulama arasındaki çelişkileri çözün",
+      "Kodlama ajanlarına sağlam bağlam verin"
+    ],
+    "approvedTag": "Onaylanmış iş kuralı",
+    "approvedRule": "İadeler 24 saat içinde incelenmelidir",
+    "divergence": "Uygulama 48 saat öneriyor: inceleme gerekli",
+    "proofPills": [
+      "İnsan kararı",
+      "Güncellenmiş ölçütler",
+      "Ajan bağlamı"
+    ],
+    "ctaTitle": "Gerçek bir projeyle başlayın.",
+    "ctaSubtitle": "Bir ajandan kodu değiştirmesini istemeden önce kodun arkasındaki sistemi görün.",
+    "metaTitle": "Think4Ever Nasıl Çalışır: Koddan veya Niyetten Canlı Plana",
+    "metaDesc": "Think4Ever'ın kod ile tasarım arasında nasıl köprü kurduğunu görün: kod tabanından veya iş niyetinden başlayın, canlı plan oluşturun, yapay zekâyı yönlendirin."
+  },
+  "codeToDesignPage": {
+    "metaTitle": "Kod Tabanını Görselleştirin: Koddan Mimari Diyagramlar | Think4Ever",
+    "metaDesc": "Bir depoyu içe aktarın ve mimarisinin, bağımlılıklarının, iş akışlarının ve iş kurallarının her zaman güncel haritasını alın. Her kod tabanını dakikalar içinde anlayın.",
+    "heroEyebrow": "Koddan tasarıma",
+    "heroTitlePrefix": "Her kod tabanını ",
+    "heroTitleHighlight": "dakikalar içinde anlayın ve görselleştirin.",
+    "heroSubtitle": "Biri kodu değiştirmeden önce dosyaları ortak bir sistem haritasına dönüştürün: mimari, iş akışları, bağımlılıklar ve iş kuralları.",
+    "heroCtaPrimary": "Ücretsiz başlayın →",
+    "heroCtaSecondary": "Ürün demosunu izleyin ↗",
+    "seeSystemEyebrow": "Sistemi görün",
+    "seeSystemTitle": "Bir kod özeti daha değil, sistemin kendisini görün.",
+    "seeSystemSubtitle": "Think4Ever, depoya dağılmış yapıyı ve davranışı gözden geçirilebilir tek bir modelde birleştirir.",
+    "seeSystemLinkText": "Etkili bir kod tabanı görselleştirmesinin neleri göstermesi gerektiğini öğrenin",
+    "seeSystemList": [
+      "Mimari ve servis sınırları",
+      "Bağımlılıklar ve veri hareketi",
+      "İş akışları ve iş kuralları",
+      "Sistem genelinde değişiklik etkisi"
+    ],
+    "whereHelpsEyebrow": "Nerede işe yarar",
+    "whereHelpsTitle": "Bir değişikliğin etkisini, yapmadan önce anlayın.",
+    "card1Tag": "Uyum süreci",
+    "card1Title": "Daha hızlı yön bulun",
+    "card1Desc": "Mühendislere, depoda bir tur daha kazı yapmak yerine bir sistem haritası verin.",
+    "card2Tag": "Modernizasyon",
+    "card2Title": "Sistem genelindeki etkiyi ortaya çıkarın",
+    "card2Desc": "Önerilen bir değişikliğin dokunabileceği bağımlılıkları, iş akışlarını ve kuralları görün.",
+    "card3Tag": "Ajan hazırlığı",
+    "card3Title": "Ajanlara sistemi verin",
+    "card3Desc": "Gözden geçirilmiş sistem bağlamını ekibinizin zaten kullandığı kodlama ajanına taşıyın.",
+    "quote": "Üretilen anlayış, ekip onu inceleyip düzeltebildiğinde ve bir sonraki değişikliğe yön vermek için kullanabildiğinde faydalı hale gelir.",
+    "proofPills": [
+      "Depo erişimini gözden geçirin",
+      "İnsan incelemesi",
+      "Editörünüzü ve teknoloji yığınınızı koruyun"
+    ],
+    "ctaTitle": "Projenin nasıl çalıştığını tahmin etmeyi bırakın.",
+    "ctaSubtitle": "Gerçek bir projeyi bağlayın ve kodun arkasındaki sistemi gözden geçirin."
+  },
+  "designToCodePage": {
+    "metaTitle": "Claude Code, Codex ve Cursor için Spesifikasyon Odaklı Geliştirme",
+    "metaDesc": "Onaylanmış iş niyetini canlı bir spesifikasyona dönüştürün, ardından Think4Ever veya kendi kodlama ajanınızla Think MCP üzerinden oluşturun.",
+    "heroEyebrow": "Tasarımdan koda",
+    "heroTitlePrefix": "Onaylanmış niyeti ",
+    "heroTitleHighlight": "tutarlı bir uygulamaya dönüştürün.",
+    "heroSubtitle": "Neyin doğru olması gerektiğini tanımlayın, sahipleriyle birlikte gözden geçirin, ardından ortak bağlamla oluşturun.",
+    "heroCtaPrimary": "Ücretsiz başlayın →",
+    "heroCtaSecondary": "Ürün demosunu izleyin ↗",
+    "coherenceEyebrow": "Tutarlılık",
+    "coherenceTitle": "Ajanların bir istemden fazlasına ihtiyacı var.",
+    "coherenceSubtitle": "Uygulama başlamadan önce onlara onaylanmış kuralları, ilişkileri ve kabul ölçütlerini verin.",
+    "coherenceList": [
+      "Hedefleri ve iş kurallarını gözden geçirin",
+      "Mimari kararları açık hale getirin",
+      "Kabul ölçütlerini uygulamaya bağlayın",
+      "Sapmaları uygulamadan önce çözün"
+    ],
+    "handoffEyebrow": "Gözden geçirilmiş bir devir",
+    "handoffTitle": "Sistemi onaylayın. Seçtiğiniz araçta oluşturun.",
+    "step1Num": "01",
+    "step1Title": "Niyeti tanımlayın",
+    "step1Desc": "Hedefi, rolleri, iş akışlarını, kuralları ve kabul ölçütlerini belirleyin.",
+    "step2Num": "02",
+    "step2Title": "Sistemi gözden geçirin",
+    "step2Desc": "Kod tek gerçek haline gelmeden önce mühendislik ve iş sahiplerinin aynı sistemi onaylamasını sağlayın.",
+    "step3Num": "03",
+    "step3Title": "Bağlamla değiştirin",
+    "step3Desc": "Think4Ever'da oluşturun veya onaylanmış bağlamı MCP uyumlu bir kodlama ajanına taşıyın.",
+    "ctaTitle": "Kodlama ajanınıza tüm sistemi verin.",
+    "ctaSubtitle": "Hedeften başlayın. Planı gözden geçirin. Sonra oluşturun."
+  },
+  "integrationsPage": {
+    "metaTitle": "Entegrasyonlar: Think4Ever MCP, Kodlama Ajanları, Geliştirici Araçları",
+    "metaDesc": "Gözden geçirilmiş Think4Ever sistem bağlamını Claude Code, Codex, Cursor, Windsurf ve diğer MCP uyumlu araçlara taşıyın.",
+    "heroEyebrow": "Entegrasyonlar",
+    "heroTitlePrefix": "Her kodlama ajanına ",
+    "heroTitleHighlight": "aynı sistem bağlamını verin.",
+    "heroSubtitle": "Ajanlar, modeller ve editörler değişse de anlayışı sabit tutun.",
+    "heroCtaPrimary": "Ücretsiz başlayın →",
+    "heroCtaSecondary": "Entegrasyon kılavuzlarını görün ↗",
+    "chooseEyebrow": "Bağlantıyı seçin",
+    "chooseTitle": "Bağlam, ajan oturumundan uzun yaşamalı.",
+    "card1Tag": "Think MCP",
+    "card1Title": "MCP ile sistem bağlamı",
+    "card1Desc": "Gözden geçirilmiş planı, desteklenen MCP istemcilerine kod planlamadan veya değiştirmeden önce sunun.",
+    "card1List": [
+      "Claude Code",
+      "Codex",
+      "Cursor ve Windsurf"
+    ],
+    "card2Tag": "VS Code",
+    "card2Title": "Editörde anlayış",
+    "card2Desc": "Think4Ever eklentisiyle sistem haritasını geliştirme işine yaklaştırın.",
+    "card2List": [
+      "Mevcut editörünüzde kalın",
+      "Gözden geçirilmiş bağlamı kullanın",
+      "İş akışını değiştirmek zorunda kalmayın"
+    ],
+    "card3Tag": "Think API",
+    "card3Title": "İş akışınızı bağlayın",
+    "card3Desc": "Projeleri, araçları ve kurumsal süreçleri bağlamak için Think4Ever API'lerini ve entegrasyon noktalarını kullanın.",
+    "card3List": [
+      "Özel iş akışları",
+      "Proje sistemleri",
+      "Kurumsal entegrasyon"
+    ],
+    "modelsEyebrow": "Model seçimi",
+    "modelsTitle": "Sistemi kaybetmeden model seçin.",
+    "modelsSubtitle": "Gözden geçirilmiş bağlamı herhangi bir modelden veya çalışma ortamından bağımsız tutun; her birinin uygun olduğu yerde öncü veya açık ağırlıklı modelleri kullanın.",
+    "model1Tag": "Öncü",
+    "model1Title": "Derin akıl yürütme",
+    "model1Desc": "Belirsizliğin ve sistem düzeyinde muhakemenin önemli olduğu yerde uygulayın.",
+    "model2Tag": "Açık ağırlıklı",
+    "model2Title": "Tekrarlanabilir iş",
+    "model2Desc": "Görevin ve işletim kontrollerinin desteklediği yerde kullanın.",
+    "ctaTitle": "Araçlarınızı koruyun. Bağlamlarını iyileştirin.",
+    "ctaSubtitle": "Bir projeyi bağlayın, planı gözden geçirin ve kodlama iş akışınıza taşıyın."
+  },
+  "discoverRole": {
+    "eyebrow": "Kimler için",
+    "title": "Rolünüzü",
+    "highlight": "keşfedin",
+    "coverCount": "6",
+    "coverWord": "rol",
+    "coverText": "Think4Ever'a ihtiyaç duyuyor ama henüz bilmiyor.",
+    "coverCta": "Sizinkini bulun",
+    "roleLabel": "Rol",
+    "useLabel": "Think4Ever'ı nasıl kullanırlar",
+    "roles": [
+      {
+        "name": "Ürün Yöneticileri",
+        "who": "Ürün sahipleri, iş analistleri, teslimat yöneticileri",
+        "desc": "Niyeti onaylayın. Oluşturulduğunu bilin.",
+        "question": "“Yayına çıkan, onayladığımızla aynı olacak mı?”",
+        "openFirst": [
+          "Gereksinimler",
+          "İş akışları",
+          "İş kuralları",
+          "Arayüz tasarımları"
+        ],
+        "routine": [
+          "Gereksinimleri onaylayın, kapsam dışı olanların işaretini kaldırın.",
+          "Ana akışları gözden geçirin ve arayüz önizlemesinde paydaşlarla birlikte gezin.",
+          "Her kuralın önem derecesini ve ihlal durumundaki davranışını inceleyin, ardından geliştirme planını aşama aşama onaylayın."
+        ],
+        "outcome": "Yayına çıkan, onaylananla örtüşür; geç sürprizler azalır ve kuraldan koda izlenebilir bir hat oluşur.",
+        "caption": "Think4Ever'da gereksinim incelemesi: hedefler, kullanıcı rolleri ve epikler; her biri işaretlenebilir."
+      },
+      {
+        "name": "Geliştiriciler",
+        "who": "Claude Code, Cursor, Codex ve diğer ajanlarla çalışan mühendisler",
+        "desc": "Ürününüzü her ajana yeniden anlatmayı bırakın.",
+        "question": "“Bu ürünü neden her ajana yeniden anlatıyorum?”",
+        "openFirst": [
+          "Kavram haritası ve özetler",
+          "Veri nesneleri",
+          "İş kuralları",
+          "Arayüz tasarımları"
+        ],
+        "routine": [
+          "Claude Code, Cursor veya Codex'i projeye MCP üzerinden bir kez bağlayın.",
+          "Ajandan kod yazmadan önce kavramı, şemayı ve kuralları almasını isteyin.",
+          "Devralınan bir depoda önce blok özetlerini ve akışları okuyun."
+        ],
+        "outcome": "Daha az yeniden istem ve yeniden iş, şema uydurmayı bırakan ajanlar ve zaten kullandığınız editörde, yabancı koda satır satır okumadan alışma.",
+        "caption": "Planı VS Code, Cursor, Codex, Gemini CLI ve Claude Code'a sunan Think MCP Server."
+      },
+      {
+        "name": "Yazılım Mimarları",
+        "who": "Mimarlar ve teknik liderler",
+        "desc": "Mimariniz, her ajanda uygulanır.",
+        "question": "“On ajan kod yazarken tasarımı nasıl bozulmadan koruyabilirim?”",
+        "openFirst": [
+          "Teknik mimari",
+          "Veri nesneleri",
+          "Entegrasyon haritaları",
+          "Kavram haritası"
+        ],
+        "routine": [
+          "Geliştirme başlamadan önce mimariyi katman katman ve ERD'yi inceleyin.",
+          "Ekibin ajanlarını MCP üzerinden bağlayın; hepsi aynı sözleşmeleri okusun.",
+          "Bir değişikliği onaylamadan önce etkisini planda kontrol edin ve her sürümden önce sağlamlaştırma çalıştırın."
+        ],
+        "outcome": "Yalnızca belgelenmiş değil, uygulanan bir mimari; eski sistemlerde güvenli yeniden düzenleme ve modernizasyon.",
+        "caption": "Katmanlara göre teknik mimari; her blok kaynak dosyalarına bağlıdır."
+      },
+      {
+        "name": "İş Liderleri",
+        "who": "CEO, CIO, CTO, CFO",
+        "desc": "Yapay zekâ ile geliştirmeyi, nelerin oluşturulduğunun kontrolünü kaybetmeden ölçeklendirin.",
+        "question": "“Yapay zekâ geliştirmeye harcadığımızdan kontrol ve getiri elde ediyor muyuz?”",
+        "openFirst": [
+          "Üretim hazırlığı raporu",
+          "Gereksinim belgeleri",
+          "Yol haritası aşamaları"
+        ],
+        "routine": [
+          "Her sürüm adayında hazırlık puanını ve notunu kontrol edin.",
+          "Sponsor olduğunuz programların Kavram Özeti'ni okuyun.",
+          "Yol haritası aşamalarını bütçeden önce isteyin, sonra değil."
+        ],
+        "outcome": "Ekipler, tedarikçiler ve ajanlar arasında tek bir yönetilen kayıt, şirkette kalan bilgi ve denetçiler veya müşteriler sorduğunda hazır kanıt.",
+        "caption": "Hazırlık puanı 57 olan ve başarısız, uyarı ve geçen kontrolleri gösteren üretim hazırlığı raporu."
+      },
+      {
+        "name": "Danışmanlık Ortakları",
+        "who": "Sistem entegratörleri ve teslimat ortakları",
+        "desc": "Başlangıçtan teslime, bağlamı kaybetmeden.",
+        "question": "“Yönetilen bir sonucu nasıl teslim eder ve sorunsuz devrederim?”",
+        "openFirst": [
+          "İşlevsel mimari",
+          "Gereksinim belgeleri",
+          "Geliştirme planı"
+        ],
+        "routine": [
+          "İlk hafta müşterinin mevcut sistemini haritalayın.",
+          "Kapsamı ve aşamaları slaytlarda değil, plan üzerinde kararlaştırın.",
+          "Planı ve yeniden oluşturulan spesifikasyonları kodla birlikte teslim edin."
+        ],
+        "outcome": "Bir sonuç olarak satabileceğiniz tekrarlanabilir bir teslimat yöntemi: anlayın, kodlayın, oluşturun, yönetin. Bilgi, ekiple birlikte gitmek yerine müşteriye aktarılır.",
+        "caption": "Gözden geçirilebilir geliştirme planı: her adım, oluşturduğu sayfaları, API'leri ve verileri ile onu oluşturan ajanı belirtir."
+      },
+      {
+        "name": "Kalite Güvencesi (QA)",
+        "who": "QA, güvenlik, risk ve uyumluluk",
+        "desc": "Yalnızca kod değişikliklerini değil, sistemi inceleyin.",
+        "question": "“Bu ne yapmalıydı ve bunu yaptığını kanıtlayabilir miyim?”",
+        "openFirst": [
+          "İş akışları",
+          "İş kuralları",
+          "Roller ve izinler",
+          "Hazırlık raporu"
+        ],
+        "routine": [
+          "Akış hata yollarından ve kural ihlallerinden test senaryoları türetin.",
+          "Erişimi izin matrisine karşı her seferinde bir rol olarak test edin.",
+          "Veri akış diyagramlarını, güvenlik diyagramlarını ve sağlamlaştırma raporunu inceleme kanıtı olarak kullanın."
+        ],
+        "outcome": "Yazmadığınız kod için belgeler, veri akışları ve bağlı kurallar; bulgular, tarama günlüğünde kaybolmak yerine önem derecesine göre sıralanır.",
+        "caption": "Sade dille ve ifade olarak yazılmış iş kuralları; önem derecesi ve ihlalde ne olacağıyla birlikte."
+      }
+    ],
+    "sub": "Tek bir Canlı Plan, altı giriş yolu. Gereksinimler, akışlar, kurallar, veri, mimari ve ekranlar birbirine bağlı kalır; her rol kendi sorusunu yanıtlayan görünümden başlar.",
+    "coverBody": "Onay veren sponsordan kodu yazan ajana kadar herkes aynı gözden geçirilmiş kayıttan çalışır.",
+    "guideLink": "Okuyun: Planı İşe Koşmak",
+    "panelAlt": "Concept Ready özeti: tek paragraflık niyetten oluşturulan 75 plan öğesi",
+    "moreLabel": "İlk tıklamalarını görün",
+    "openFirstLabel": "Canlı Plan'da önce şunu açın",
+    "routineLabel": "Kısa bir rutin",
+    "outcomeLabel": "Elde ettikleri",
+    "startFree": "Ücretsiz başlayın",
+    "fullPlaybook": "Tam kılavuz",
+    "close": "Kapat"
+  },
+  "pricingPage": {
+    "metaTitle": "Think4Ever Fiyatlandırma: Abonelik Yok, Kullandığınız Kadar Ödeyin",
+    "metaDesc": "Think4Ever fiyatları: abonelik yok, ücretsiz başlayın. Tuttuğunuz her proje ve kullandığınız yapay zekâ için ayda 90 kredi. Think New tek kişi, Think Big 25 kişiye kadar.",
+    "heroEyebrow": "Fiyatlandırma",
+    "heroTitlePrefix": "Dokunmaktan korktuğunuz ",
+    "heroTitleHighlight": "projeyle başlayın",
+    "heroSubtitle": "Bir sistemi analiz edin, planı gözden geçirin ve değişikliğin etkisini görün. Ücretsiz başlayın, ardından ihtiyaç duydukça kredi satın alın. Think New ile tek başınıza oluşturun veya Think Big ile tüm ekibinizi tek bir çalışma alanında toplayın.",
+    "heroNoFee": "Abonelik yok. Tuttuğunuz projeler ve kullandığınız yapay zekâ için ödeyin.",
+    "heroCtaPrimary": "Ücretsiz başlayın →",
+    "heroMicro": "Ücretsiz plan için kredi kartı gerekmez",
+    "noFee": "Aylık abonelik ücreti yok",
+    "plan1Tag": "THINK FREE",
+    "plan1Name": "Think Free",
+    "plan1Price": "Ücretsiz",
+    "plan1Desc": "Tek kuruş harcamadan gerçek bir şeyi oluşturun, genişletin veya modernize edin.",
+    "plan1Limits": [
+      {
+        "val": "1",
+        "label": "Kullanıcı"
+      },
+      {
+        "val": "1",
+        "label": "Proje"
+      },
+      {
+        "val": "500",
+        "label": "Kredi"
+      }
+    ],
+    "plan1List": [
+      "500 orkestrasyon kredisi, tek seferlik",
+      "1 projeniz ücretsiz",
+      "Yeni oluşturun, mevcut olanı genişletin, eski sistemleri modernize edin",
+      "Claude Code, Cursor veya Codex'i MCP üzerinden bağlayın",
+      "BYOK (kendi modelinizi getirin)",
+      "Ücretsiz sınırları aştığınızda yükseltin"
+    ],
+    "plan1Btn": "Ücretsiz başlayın",
+    "plan2Tag": "THINK NEW",
+    "plan2Badge": "POPÜLER",
+    "plan2Name": "Think New",
+    "plan2Price": "$0.05/kredi",
+    "plan2Desc": "Bireysel geliştiriciler, serbest çalışanlar ve girişim kurucuları için.",
+    "plan2FeeNote": "Tuttuğunuz projeler ve kullandığınız yapay zekâ için ödeyin. Her proje: ayda 90 kredi ($4.50)",
+    "plan2Limits": [
+      {
+        "val": "1",
+        "label": "Kullanıcı"
+      },
+      {
+        "val": "10",
+        "label": "Proje"
+      }
+    ],
+    "plan2PacksLabel": "Kredi başına $0.05 olan kredi paketleri",
+    "plan2Packs": [
+      {
+        "price": "$25",
+        "credits": "500 kredi"
+      },
+      {
+        "price": "$50",
+        "credits": "1.000 kredi"
+      },
+      {
+        "price": "$75",
+        "credits": "1.500 kredi"
+      },
+      {
+        "price": "$100",
+        "credits": "2.000 kredi"
+      }
+    ],
+    "plan2List": [
+      "Kendi şirket çalışma alanınız",
+      "Yeni oluşturun, mevcut olanı genişletin, eski sistemleri modernize edin",
+      "Claude Code, Cursor veya Codex'i MCP üzerinden bağlayın",
+      "BYOK (kendi modelinizi getirin)",
+      "Satın alınan krediler devreder"
+    ],
+    "plan2Btn": "Think New'i edinin",
+    "plan3Tag": "THINK BIG",
+    "plan3Badge": "EKİPLER İÇİN",
+    "plan3Name": "Think Big",
+    "plan3Price": "$0.06/kredi",
+    "plan3Desc": "Tek bir ortak çalışma alanında birlikte ürün çıkaran geliştirici ekipleri için.",
+    "plan3FeeNote": "Tuttuğunuz projeler ve kullandığınız yapay zekâ için ödeyin. Her proje: ayda 90 kredi ($5.40)",
+    "plan3Limits": [
+      {
+        "val": "25",
+        "label": "Kullanıcı"
+      },
+      {
+        "val": "25",
+        "label": "Proje"
+      }
+    ],
+    "plan3PacksLabel": "Kredi başına $0.06 olan kredi paketleri",
+    "plan3Packs": [
+      {
+        "price": "$180",
+        "credits": "3.000 kredi"
+      },
+      {
+        "price": "$360",
+        "credits": "6.000 kredi"
+      },
+      {
+        "price": "$480",
+        "credits": "8.000 kredi"
+      },
+      {
+        "price": "$960",
+        "credits": "16.000 kredi"
+      }
+    ],
+    "plan3List": [
+      "Think New'deki her şey, tüm ekip için",
+      "25 ortak projeli tek bir şirket çalışma alanı",
+      "Tek ortak havuzda kredi paketleri",
+      "Rollere ve proje bazlı erişime sahip şirket kullanıcıları ekleyin",
+      "Yönetici kontrolleri ve kullanım üst sınırları",
+      "Her üye MCP üzerinden paralel kodlar",
+      "Öncelikli sistem orkestrasyonu",
+      "Satın alınan krediler devreder"
+    ],
+    "plan3Btn": "Think Big'i edinin",
+    "plan4Tag": "THINK BLUE",
+    "plan4Name": "Think Blue",
+    "plan4Price": "Özel",
+    "plan4Desc": "Gelişmiş ortamlara, daha büyük ölçeğe ve özel dağıtıma sahip kuruluşlar için.",
+    "plan4Limits": [
+      {
+        "val": "Özel",
+        "label": "Kullanıcı"
+      },
+      {
+        "val": "Özel",
+        "label": "Proje"
+      },
+      {
+        "val": "Özel",
+        "label": "Kredi"
+      }
+    ],
+    "plan4List": [
+      "Kurumsal ekiplere ölçeklenin",
+      "Özel dağıtım seçenekleri",
+      "Özel kullanım havuzları ve maliyet kontrolleri",
+      "Aşama geçitleri ve güven puanlaması",
+      "Özel destek ve karşılama"
+    ],
+    "plan4Btn": "Satışla iletişime geçin",
+    "howEyebrow": "Nasıl çalışır",
+    "howTitle": "Tek şirket. Tek çalışma alanı.",
+    "howHighlight": "Tek kredi havuzu.",
+    "howSubtitle": "Think New ve Think Big şirket hesaplarıdır. Projeleriniz, kullanıcılarınız ve kredileriniz kendi çalışma alanınızda birlikte durur; hiçbir şey kişisel hesaplara dağılmaz.",
+    "howSteps": [
+      {
+        "num": "1",
+        "title": "Kaydolun",
+        "desc": "Kaydolan kişi şirket yöneticisi olur."
+      },
+      {
+        "num": "2",
+        "title": "Çalışma alanınızı alın",
+        "desc": "Şirketiniz kendi sunucusuna kavuşur. Tüm projeleri, kullanıcıları ve kredileri orada durur."
+      },
+      {
+        "num": "3",
+        "title": "Bir kredi paketi satın alın",
+        "desc": "Krediye ihtiyaç duyduğunuzda bir paket seçin. Her proje ayda 90 kredi kullanır, yapay zekâ işi kullandıkça kredi harcar ve satın aldığınız krediler devreder."
+      },
+      {
+        "num": "4",
+        "title": "Ekibinizi ekleyin",
+        "desc": "Think Big'de yönetici şirket kullanıcıları ekler, her kişinin rolünü belirler ve hangi projeleri açabileceğini seçer. Herkes ortak kredilerden yararlanır."
+      }
+    ],
+    "teamsEyebrow": "Think Big",
+    "teamsHeadingHighlight": "Think Big:",
+    "teamsTitle": "Aynı sistem üzerinde çalışan ekipler için tasarlandı",
+    "teamsSubtitle": "Ayrı hesaplar; ayrı çalışma alanları, bölünmüş krediler ve başka kimsenin açamadığı projeler demektir. Think Big tüm ekibi tek bir Canlı Plan üzerinde toplar.",
+    "teamsValues": [
+      {
+        "title": "Proje başına tek ortak plan",
+        "desc": "Herkes aynı kavramlardan, akışlardan, kurallardan ve ekranlardan çalışır; tasarımlar birbirinden uzaklaşmaz."
+      },
+      {
+        "title": "Roller ve proje bazlı erişim",
+        "desc": "Her kişiye Geliştirici, Proje Yöneticisi veya QA Mühendisi gibi bir rol verin ve yalnızca ihtiyaç duyduğu projeleri açın. Dilediğiniz kişiyi anında devre dışı bırakın."
+      },
+      {
+        "title": "Yönetici üst sınırlarıyla ortak krediler",
+        "desc": "Yoğun çalışan ekip arkadaşları daha fazla, daha az çalışanlar daha az kullanır; böylece hiçbir kredi başkasının hesabında boşta kalmaz."
+      },
+      {
+        "title": "Araçlarınızla paralel kodlama",
+        "desc": "Her üye kendi Claude Code, Cursor veya Codex oturumunu Think MCP sunucusu aracılığıyla aynı projeye bağlar."
+      },
+      {
+        "title": "Gerektiğinde serbest çalışanları ekleyin",
+        "desc": "Think4Ever Marketplace üzerinden işe alın ve serbest çalışanlara, sözleşmeyle birlikte sona eren kapsamlı proje erişimi verin."
+      }
+    ],
+    "teamsSideCard": {
+      "title": "8 kişilik bir ekip, iki yolla",
+      "desc": "Ekibinizin ayrı Think New hesaplarıyla ve tek bir Think Big çalışma alanıyla neler elde ettiğinin karşılaştırması.",
+      "col1": {
+        "title": "8 × Think New",
+        "workspaces": "8 ayrı",
+        "credits": "8 hesaba bölünmüş",
+        "projects": "Her biri tek kişiye kilitli",
+        "admin": "Ekip genelinde yok",
+        "price": "$0.05"
+      },
+      "col2": {
+        "title": "Think Big",
+        "workspaces": "1 ortak",
+        "credits": "Tek ortak havuz",
+        "projects": "25, tüm ekibe açık",
+        "admin": "Roller, erişim, üst sınırlar",
+        "price": "$0.06"
+      }
+    },
+    "labelWorkspaces": "Çalışma alanları",
+    "labelCredits": "Krediler",
+    "labelProjects": "Projeler",
+    "labelAdmin": "Yönetici",
+    "labelPrice": "Kredi başına fiyat",
+    "labelShared": "Ortak",
+    "estimateEyebrow": "Maliyetinizi tahmin edin",
+    "estimateTitle": "Her ay ne ödeyeceğinizi görün",
+    "estimateSubtitle": "Kaç proje tutacağınızı ve ne kadar yapay zekâ işi yapacağınızı seçin. Kullanım, yapılan işe ve seçtiğiniz modellere bağlıdır.",
+    "estimateProjectsLabel": "Tuttuğunuz projeler",
+    "estimateProjectsOne": "{n} proje",
+    "estimateProjectsMany": "{n} proje",
+    "estimateProjectsHint": "Her proje ayda 90 kredi kullanır. Think Free, 1 projeyi ücretsiz içerir.",
+    "estimateLabel": "Her ay yapay zekâ işi kredisi",
+    "estimateUnit": "kredi",
+    "estimateHint": "Tahminler kredi başına fiyatı kullanır. Kredileri paket olarak satın alırsınız ve kullanmadıklarınız devreder.",
+    "estimateFree": "Think Free, 1 proje ve tek seferlik 500 kredi",
+    "estimateNew": "Think New, 1 kullanıcı, en fazla 10 proje",
+    "estimateBig": "Think Big, en fazla 25 kullanıcı ve 25 proje",
+    "estimateOverFree": "Ücretsiz sınırların üzerinde",
+    "estimateNewMax": "En fazla 10 proje",
+    "estimateNote": "Think New ve Think Big'de {projects} için ayda {credits} kredi dahildir",
+    "estimatePerMonth": "/ay",
+    "estimatePresets": "Örnek tutarlar",
+    "compareEyebrow": "Planları karşılaştırın",
+    "compareTitle": "Her plandaki her şey",
+    "compareColPlan": "Plan",
+    "compareGroupLimits": "Plan sınırları",
+    "compareValCustom": "Özel",
+    "compareValNone": "Yok",
+    "compareRowSubscription": "Abonelik",
+    "compareRowUsers": "Kullanıcılar",
+    "compareValNewUsers": "1 (yönetici)",
+    "compareValBigUsers": "Yönetici dahil en fazla 25",
+    "compareRowProjects": "Projeler",
+    "compareValNewProjects": "En fazla 10",
+    "compareValBigProjects": "En fazla 25, ortak",
+    "compareRowProjectFee": "Proje ücreti",
+    "compareValFree": "Ücretsiz",
+    "compareValProjectFee": "Her biri için ayda 90 kredi",
+    "compareGroupCredits": "Krediler",
+    "compareRowIncluded": "Dahil krediler",
+    "compareValFreeCredits": "500, tek seferlik",
+    "compareRowPerCredit": "Kredi başına fiyat",
+    "compareValNewRate": "$0.05",
+    "compareValBigRate": "$0.06",
+    "compareRowPacks": "Kredi paketleri",
+    "compareValNewPacks": "$25, $50, $75, $100",
+    "compareValBigPacks": "$180, $360, $480, $960",
+    "compareRowPurchased": "Satın alınan krediler",
+    "compareValRollOver": "Aydan aya devreder",
+    "compareGroupDesign": "Tasarım ve geliştirme",
+    "compareRowBuild": "Yeni oluşturun, mevcut olanı genişletin, eski sistemleri modernize edin",
+    "compareRowBlueprint": "Canlı Plan: kavram, akışlar, kurallar, veri, mimari",
+    "compareRowByok": "BYOK (kendi modelinizi getirin)",
+    "compareRowMcp": "Claude Code, Cursor veya Codex'i MCP üzerinden bağlayın",
+    "compareValForEveryMember": "✓ Her üye için",
+    "compareGroupTeam": "Ekip ve yönetim",
+    "compareRowWorkspace": "Şirket çalışma alanı",
+    "compareRowUsersRoles": "Rollere sahip şirket kullanıcıları",
+    "compareRowProjectAccess": "Proje bazlı erişim",
+    "compareRowSharedPool": "Yönetici üst sınırlarıyla ortak kredi havuzu",
+    "compareRowPriority": "Öncelikli sistem orkestrasyonu",
+    "compareGroupEnterprise": "Kurumsal",
+    "compareRowPrivate": "Özel dağıtım seçenekleri",
+    "compareRowStageGates": "Aşama geçitleri ve güven puanlaması",
+    "compareRowSupport": "Özel destek ve karşılama",
+    "limitsEyebrow": "Proje sınırları",
+    "limitsTitle": "Proje sınırınıza mı ulaştınız? Seçenekleriniz var.",
+    "limitsSubtitle": "Çalışma alanınızdaki her proje, kim oluşturmuş olursa olsun, planınızın sınırına sayılır. Sınırlar sabittir: Think Free'de 1, Think New'de 10 ve Think Big'de 25 proje. Sınıra ulaştığınızda şunları yapabilirsiniz:",
+    "limitsCards": [
+      {
+        "title": "Bir projeyi silin",
+        "desc": "Artık ihtiyaç duymadığınız bir projeyi silerek bir yer açın. Silinen projeler 6 ay arşivlenir ve artık ücretlendirilmez."
+      },
+      {
+        "title": "Planınızı yükseltin",
+        "desc": "En fazla 25 proje için Think New'den Think Big'e geçin veya Think Blue için bizimle görüşün."
+      }
+    ],
+    "costEyebrow": "Maliyet kontrolü",
+    "costTitle": "Bağlamı kaybetmeden model seçimini kontrol edin.",
+    "costSubtitle": "Planı tek bir sağlayıcıdan bağımsız tutun. Desteklenen anahtarları getirin ve pahalı akıl yürütmeyi gerektiren işlere ayırın.",
+    "card1Title": "Orkestrasyon kredileri",
+    "card1Desc": "Gerektiğinde paket olarak kredi satın alın. Her proje ayda 90 kredi kullanır; yapay zekâ işi, yapılan işe göre kredi harcar. Satın aldığınız krediler aydan aya devreder.",
+    "card2Title": "Kendi anahtarlarınızı getirin",
+    "card2Desc": "Tüm model kullanımını tek bir pakete zorlamak yerine, mümkün olduğunda desteklenen sağlayıcı kimlik bilgilerini kullanın.",
+    "card3Title": "Kurumsal kontroller",
+    "card3Desc": "Özel dağıtımı, özel kullanım kontrollerini ve destek gereksinimlerini Think4Ever ile görüşün.",
+    "faqEyebrow": "SSS",
+    "faqTitle": "Planlar hakkında sorular",
+    "faqLinkText": "Nasıl yapılır: Think'te Tasarlayın, Claude'da Kodlayın",
+    "faqItems": [
+      {
+        "q": "Abonelik var mı?",
+        "a": "Hayır. Think Free, Think New ve Think Big'de abonelik yoktur. Think New ve Think Big'de tuttuğunuz her proje ayda 90 kredi kullanır, yapay zekâ işi ise kullandıkça kredi harcar. Yalnızca satın aldığınız kredi paketleri için ödersiniz. Think Free'nin tek projesi ücretsizdir ve Think Blue her kuruluşa göre fiyatlandırılır."
+      },
+      {
+        "q": "Projeler neden her ay kredi kullanır?",
+        "a": "Her proje, şirketinizin barındırılan çalışma alanında çalışır. Aylık proje kredileri, projeyi barındırmayı, saklamayı ve ekibiniz için hazır tutmayı karşılar."
+      },
+      {
+        "q": "Proje kredileri ne zaman tahsil edilir?",
+        "a": "Bir proje oluşturduğunuzda kredi havuzunuzdan 90 kredi düşülür ve ardından her ay yeniden düşülür. Bir projeyi silerseniz ayın kalan kısmı için kredi iade edilmez."
+      },
+      {
+        "q": "Arşivlenen veya silinen projeler kredi kullanır mı?",
+        "a": "Hayır. Arşivlenen ve silinen projeler ücretlendirilmez. Silinen projeler 6 ay arşivlenir."
+      },
+      {
+        "q": "Kredi paketleri nasıl çalışır?",
+        "a": "Think New paketleri, kredi başına $0.05 ile $25, $50, $75 veya $100'dır. Think Big paketleri, kredi başına $0.06 ile $180, $360, $480 veya $960'tır. Daha fazla krediye ihtiyaç duyduğunuzda bir paket alın. Hem projeleriniz hem de yapay zekâ işiniz satın aldığınız kredilerden yararlanır."
+      },
+      {
+        "q": "Think Big kredileri neden daha pahalı?",
+        "a": "Think Big kredileri, ekiplerin birlikte çalışması için gereken her şeyi içerir: ortak çalışma alanı ve kredi havuzu, en fazla 25 kullanıcı, roller ve proje bazlı erişim ile yönetici kontrolleri."
+      },
+      {
+        "q": "Kullanılmayan krediler devreder mi?",
+        "a": "Satın aldığınız krediler, kullanana kadar aydan aya devreder. Think Free'nin 500 kredisi tek seferlik bir hibedir ve yenilenmez."
+      },
+      {
+        "q": "Kredilerimiz bittiğinde ne olur?",
+        "a": "Yeni bir paket satın alana kadar yapay zekâ işi durur. Bir projenin aylık ücreti için yeterli kredi yoksa, kredi ekleyene kadar o proje duraklatılır. Think Free'de daha fazla kredi almak için Think New'e veya Think Big'e geçin."
+      },
+      {
+        "q": "Proje sınırına ulaştığımızda ne olur?",
+        "a": "Proje sınırları sabittir. Yeni bir proje başlatmak için bir projeyi silin veya daha yüksek sınırlı bir plana yükseltin. Silinen projeler 6 ay arşivlenir."
+      },
+      {
+        "q": "Yönetici kimdir?",
+        "a": "Kaydolan kişi. Yönetici; kullanıcıları, rolleri, proje erişimini ve kredileri yönetir ve şirket çalışma alanındaki her projeyi görebilir."
+      },
+      {
+        "q": "Ekip üyelerimin kendi Think4Ever hesaplarına ihtiyacı var mı?",
+        "a": "Hayır. Think Big'de yönetici, çalışma alanınızın içinde bir oturum açma adı ve geçici parolayla şirket kullanıcıları oluşturur. Her kullanıcı bir e-posta alır ve ilk girişte kendi parolasını belirler. Ayrıca kaydolmaz veya ödeme yapmaz."
+      },
+      {
+        "q": "Her ekip üyesi neleri görebilir?",
+        "a": "Her kullanıcı yalnızca yöneticinin kendisine atadığı projeleri ve kendi oluşturduğu projeleri görür. Yönetici tüm şirket projelerini görür."
+      },
+      {
+        "q": "Yapay zekâ kullanımını kim öder?",
+        "a": "Tüm kullanıcıların yaptığı yapay zekâ işi, şirketin ortak kredi havuzundan ödenir. Think Big'de yönetici üst sınırlar belirleyebilir; böylece hiçbir kullanıcı veya proje payından fazlasını kullanmaz."
+      },
+      {
+        "q": "Birinin erişimini nasıl kaldırırım?",
+        "a": "Yönetici bir kullanıcıyı istediği zaman devre dışı bırakabilir ve o kullanıcı erişimini anında kaybeder."
+      },
+      {
+        "q": "Kendi kodlama araçlarımı kullanabilir miyim?",
+        "a": "Evet, her planda. Claude Code, Cursor, Codex ve diğer MCP uyumlu araçlar, kendi aboneliğinizle Think MCP sunucusu aracılığıyla Think4Ever tasarımınızdan oluşturabilir. Bkz. {link}."
+      },
+      {
+        "q": "Kendi modelimi getirebilir miyim?",
+        "a": "Evet. Her plan BYOK'u destekler; böylece tüm model kullanımını tek bir pakete koymak yerine desteklenen sağlayıcı kimlik bilgilerini kullanabilirsiniz."
+      },
+      {
+        "q": "Think New veya Think Big aboneliğim var. Planıma ne olacak?",
+        "a": "Mevcut planınız şimdilik geçerli kalır. Herhangi bir şey değişmeden en az 60 gün önce sizinle iletişime geçeceğiz ve yeni fiyatlandırmada ne ödeyeceğinizi göstereceğiz."
+      }
+    ],
+    "ctaEyebrow": "Ücretsiz başlayın",
+    "ctaTitle": "Korktuğunuz kod tabanını yükleyin.",
+    "ctaSubtitle": "Dakikalar içinde gerçekte nasıl çalıştığını ve her değişikliğin nelere dokunacağını göreceksiniz.",
+    "ctaBtnPrimary": "Bir projeyi analiz edin →",
+    "ctaBtnSecondary": "Satışla görüşün",
+    "customerQuote": {
+      "quote": "Yazılım oluşturmak kolaylaşıyor. Onu yönetmek ise zorlaşıyor. Think4Ever, yolculuğun tamamını şeffaf, izlenebilir ve denetlenebilir kılıyor.",
+      "author": "Vernon A. Huerta",
+      "role": "Partner, EY Caribbean Technology Consulting Lead",
+      "link": "EY'nin Think4Ever ile tutarlı uygulamaları nasıl daha hızlı oluşturduğunu okuyun"
+    }
+  },
+  "marketplacesPage": {
+    "metaTitle": "Think4Ever Marketplace: Yapay Zekâ Çağının Dış Kaynak Pazarı",
+    "metaDesc": "Yapay zekâ destekli serbest çalışanların ve kurumların işlerini hallettiği yer. Bir görevi veya tüm projeyi dış kaynağa verin, yapay zekâ puanlı teklifler alın."
+  },
+  "faqPage": {
+    "metaTitle": "Think4Ever SSS: Canlı Planlar, Kod Anlama ve MCP",
+    "metaDesc": "Think4Ever canlı planları, Koddan Tasarıma, Tasarımdan Koda, değişiklik etki analizi, kodlama ajanları, MCP ve başlangıç hakkında yanıtlar.",
+    "heroEyebrow": "Sık sorulan sorular",
+    "heroTitlePrefix": "Bir projeyi bağlamadan önce ",
+    "heroTitleHighlight": "yanıtlar.",
+    "heroSubtitle": "Think4Ever'ın ortak sistem anlayışını nasıl oluşturduğu ve bunu yapay zekâ destekli değişikliğe nasıl taşıdığı.",
+    "heroCtaPrimary": "Ücretsiz başlayın",
+    "heroCtaSecondary": "Nasıl çalıştığını görün",
+    "items": [
+      {
+        "q": "Think4Ever canlı planı nedir?",
+        "a": "Canlı plan, kalıcı ve gözden geçirilebilir bir sistem haritasıdır. Mimariyi, bağımlılıkları, iş akışlarını, iş kurallarını, rolleri ve kabul ölçütlerini insanlar ve kodlama ajanları için birbirine bağlar."
+      },
+      {
+        "q": "Koddan Tasarıma ne demek?",
+        "a": "Koddan Tasarıma, mevcut bir projeyle başlar. Think4Ever yapısını ve ilişkilerini analiz eder ve anlayışı dosyalara dağınık bırakmak yerine sistemi incelenebilir bir model olarak sunar."
+      },
+      {
+        "q": "Tasarımdan Koda ne demek?",
+        "a": "“Tasarım”, yalnızca arayüz tasarımı değil, sistem tasarımı anlamına gelir. Uygulamaya yön vermesi gereken mimariyi, iş akışlarını, veriyi, rolleri, iş kurallarını ve kabul ölçütlerini kapsar."
+      },
+      {
+        "q": "Think4Ever, Claude Code, Codex, Cursor veya Windsurf'in yerini alır mı?",
+        "a": "Hayır. Ekipler Think4Ever'da oluşturabilir veya gözden geçirilmiş planını desteklenen harici kodlama araçları için bağlam olarak kullanabilir."
+      },
+      {
+        "q": "Think4Ever değişiklik etki analizine nasıl yardımcı olur?",
+        "a": "Plan; bileşenleri, bağımlılıkları, iş akışlarını ve kuralları birbirine bağlar; böylece ekipler önerilen bir değişikliğin neleri etkileyebileceğini uygulamadan önce görebilir."
+      },
+      {
+        "q": "Think4Ever iş niyetini nasıl korur?",
+        "a": "Ekipler iş kurallarını ve kabul ölçütlerini onaylar, ardından uygulamadan önce önerilen uygulamayı bu niyetle karşılaştırır."
+      },
+      {
+        "q": "Think MCP nedir?",
+        "a": "Think MCP, gözden geçirilmiş Think4Ever bağlamını desteklenen MCP uyumlu kodlama istemcilerine sunan entegrasyon katmanıdır."
+      },
+      {
+        "q": "Mevcut bir depoyla başlayabilir miyim?",
+        "a": "Evet. Koddan Tasarıma iş akışı, özellikle mevcut bir projeyi anlamak ve görselleştirmek için tasarlanmıştır."
+      },
+      {
+        "q": "Yeni bir iş hedefiyle başlayabilir miyim?",
+        "a": "Evet. Tasarımdan Koda iş akışı, oluşturulması gereken sistemle başlar ve uygulamadan önce gözden geçirilmiş bağlamı oluşturur."
+      },
+      {
+        "q": "Güvenlik ve dağıtım gereksinimlerini nasıl değerlendiririm?",
+        "a": "Depo erişimi, model sağlayıcı veri akışları ve dağıtım gereksinimleri ortama göre değişir. Kurumsal ayrıntılar için Güven ve Güvenlik genel bakışını inceleyin."
+      }
+    ],
+    "ctaTitle": "Gerçek bir projeyle başlayın.",
+    "ctaSubtitle": "Mevcut bir depoyu bağlayın veya yeni bir sistemin hedefiyle başlayın."
+  },
+  "resourcesPage": {
+    "metaTitle": "Think4Ever Kaynaklar: Ürün Videoları, Teknik Raporlar ve Kılavuzlar",
+    "metaDesc": "Yazılımı anlamak, sistemleri tasarlamak ve ortak bağlamla oluşturmak için ürün tanıtımları, teknik raporlar ve pratik rehberlik.",
+    "heroEyebrow": "Kaynaklar",
+    "heroTitlePrefix": "Kodun arkasındaki ",
+    "heroTitleHighlight": "sistemi anlayın.",
+    "heroSubtitle": "Kodun nasıl ortak sistem anlayışına dönüştüğünü ve bu bağlamın yapay zekâ destekli değişikliği nasıl iyileştirdiğini görün.",
+    "videosEyebrow": "Ürün videoları",
+    "videosTitle": "Ürünün iki yönde de çalıştığını izleyin.",
+    "videosSubtitle": "Kavramsal özellik vaatleri değil, gerçek ürün tanıtımları.",
+    "video1Type": "Ürün demosu · Koddan tasarıma",
+    "video1Title": "Mevcut bir projeyi anlayın ve görselleştirin",
+    "video1Desc": "Think4Ever'ın yazılım kodunu alıp arkasındaki sistem yapısını ortaya çıkardığını görün.",
+    "video1Link": "Videoyu izleyin ↗",
+    "video2Type": "Ürün demosu · Tasarımdan koda",
+    "video2Title": "Tasarlanmış bir sistemden oluşturun",
+    "video2Desc": "İş niyetinin ve sistem tasarımının uygulamaya doğru ilerlediğini görün.",
+    "video2Link": "Videoyu izleyin ↗",
+    "thinkingEyebrow": "Öne çıkan görüşler",
+    "thinkingTitle": "Çalışma modelini keşfedin.",
+    "guide1Type": "Teknik rapor",
+    "guide1Title": "Think Design: Kurumsal yazılım geliştirme için yapay zekâ kodlama altyapısını yeniden tanımlamak",
+    "guide1Desc": "İstemden koda yaklaşımının ötesine geçip yapılandırılmış, gözden geçirilmiş sistem bağlamına yönelmek için bir çerçeve.",
+    "guide1Link": "Teknik raporu okuyun ↗",
+    "guide2Type": "MCP ve ajan ekosistemleri",
+    "guide2Title": "Tek spesifikasyon, her ajan",
+    "guide2Desc": "Think4Ever ve MCP'nin kodlama ajanları arasında tutarlı bir sistem modelini nasıl sağlayabileceği.",
+    "guide2Link": "Makaleyi okuyun ↗",
+    "perspEyebrow": "Mühendislik bakış açıları",
+    "perspTitle": "Karmaşık yazılımı bağlamı kaybetmeden değiştirin.",
+    "card1Type": "Bakış açısı",
+    "card1Title": "Think4Ever ve \"vibe coding\"",
+    "card1Desc": "Üretim kolaylaştığında sistem niyetinin, incelemenin ve tutarlılığın neden önemli olduğu.",
+    "card1Link": "Makaleyi okuyun ↗",
+    "card2Type": "Mimari",
+    "card2Title": "Önce mimari: ajan tabanlı geliştirme",
+    "card2Desc": "Ajan tabanlı uygulamaya yön vermek için açık sistem yapısını kullanın.",
+    "card2Link": "Makaleyi okuyun ↗",
+    "card3Type": "Başlarken",
+    "card3Title": "Think4Ever nasıl çalışır",
+    "card3Desc": "Bağlayın veya anlatın, planı gözden geçirin ve ortak bağlamla oluşturun.",
+    "card3Link": "İş akışını keşfedin →",
+    "card4Type": "Mühendislik ve Mimari",
+    "card4Title": "Gerçek Kod Tabanları için Kod Görselleştirme",
+    "card4Desc": "Mühendislerin karmaşık bir sistemi değiştirmeden önce anlamak için ihtiyaç duyduğu beş görünüm.",
+    "card4Link": "Kılavuzu okuyun ↗",
+    "ctaTitle": "Okumaktan görmeye geçmeye hazır mısınız?",
+    "ctaSubtitle": "Gerçek bir projeyle başlayın ve kodun arkasındaki sistemi inceleyin.",
+    "cardCaseStudiesType": "Vaka Çalışmaları",
+    "cardCaseStudiesTitle": "Müşteri hikâyeleri",
+    "cardCaseStudiesDesc": "EY, YogiFi, Insignian Homes ve bir güvenlik analistinin Think4Ever ile oluşturmadan önce nasıl tasarladığı.",
+    "cardCaseStudiesLink": "Hikâyeleri okuyun"
+  },
+  "securityPage": {
+    "metaTitle": "Think4Ever Güven ve Güvenlik: Kontrollü Bağlam",
+    "metaDesc": "Depo erişimini gözden geçirin, kararlarda insanı döngüde tutun, kodlama araçlarınızı seçin ve kurumsal ortamlar için özel dağıtımı görüşün.",
+    "heroEyebrow": "Güven ve Güvenlik",
+    "heroTitlePrefix": "Ajanlar kodu değiştirmeden önce ",
+    "heroTitleHighlight": "ne bildiklerini kontrol edin.",
+    "heroSubtitle": "Depo erişimini sınırlayın, sistem haritasını gözden geçirin ve uygulamadan önce bir insan karar noktasını koruyun.",
+    "heroCtaPrimary": "Kurumsal ihtiyaçları görüşün →",
+    "heroCtaSecondary": "Ücretsiz başlayın",
+    "principlesEyebrow": "Çalışma ilkeleri",
+    "principlesTitle": "Bağlamı, erişimi ve uygulamayı yönetin.",
+    "card1Tag": "Erişim",
+    "card1Title": "Depo erişimini gözden geçirin",
+    "card1Desc": "Proje erişimini açık bir adım haline getirin ve yalnızca iş için gereken kaynakları bağlayın.",
+    "card2Tag": "İnceleme",
+    "card2Title": "Niyeti uygulamadan önce onaylayın",
+    "card2Desc": "Planı ajan bağlamı haline gelmeden önce gözden geçirin ve düzeltin.",
+    "card3Tag": "Tercih",
+    "card3Title": "Araç seçimini bağlamdan ayrı tutun",
+    "card3Desc": "Think4Ever'ı kullanın veya gözden geçirilmiş bağlamı desteklenen araçlarla MCP üzerinden paylaşın.",
+    "card4Tag": "Dağıtım",
+    "card4Title": "Özel ortamları görüşün",
+    "card4Desc": "Kurumsal planlar özel dağıtımı, kullanım kontrollerini ve destek gereksinimlerini kapsayabilir.",
+    "evalEyebrow": "Kurumsal değerlendirme",
+    "evalTitle": "Kodunuzun çevresindeki ortamı değerlendirin.",
+    "evalSubtitle": "Depo erişimini, model sağlayıcılarını, dağıtım ortamlarını ve ekip kontrollerini işletme gereksinimlerinize göre değerlendirin.",
+    "evalList": [
+      "Depo ve proje erişimi",
+      "Model sağlayıcı veri akışları",
+      "Dağıtım topolojisi",
+      "Kullanım kontrolleri ve destek"
+    ],
+    "reviewTitle": "Gereksinimlerinizi ekibe iletin.",
+    "reviewDesc": "Kullanıma almadan önce depo erişimini, model sağlayıcılarını, veri işlemeyi, dağıtım topolojisini ve destek beklentilerini görüşün.",
+    "ctaTitle": "Think4Ever'ı değerlendirmeniz mi gerekiyor?",
+    "ctaSubtitle": "Dağıtım, model ve yönetişim gereksinimlerinizi ekibe iletin."
+  },
+  "registerPage": {
+    "metaTitle": "Hesabınızı Oluşturun: Think4Ever",
+    "metaDesc": "Yazılım projelerini analiz etmeye veya iş niyetinden sistemler tasarlamaya başlamak için Think4Ever hesabınızı oluşturun.",
+    "title": "Yapay zekâ değiştirmeden ",
+    "titleHighlight": "önce sistemi görün.",
+    "subtitle": "Bir hesap oluşturun, ardından bir projeyi analiz edin veya iş niyetinden başlayın.",
+    "benefit1Title": "Mevcut bir projeyi analiz edin",
+    "benefit1Desc": "GitHub'ı bağlayın, bir ZIP yükleyin veya kod paylaşmadan örnek deneyin.",
+    "benefit2Title": "İş niyetinden başlayın",
+    "benefit2Desc": "Neyin doğru olması gerektiğini tanımlayın ve uygulamadan önce sistemi gözden geçirin.",
+    "benefit3Title": "Seçtiğiniz araçta kodlayın",
+    "benefit3Desc": "Onaylanmış bağlamı Claude Code, Codex, Cursor ve diğer MCP istemcilerine taşıyın.",
+    "cardTitle": "Hesabınızı oluşturun",
+    "cardSub": "Kredi kartı gerekmez. Bir plan seçmeden önce ilk sistem görünümünüze ulaşın.",
+    "btnGoogle": "Google ile devam edin",
+    "divider": "veya e-posta kullanın",
+    "fullName": "Ad soyad",
+    "workEmail": "İş e-postası",
+    "password": "Parola",
+    "passwordHint": "En az 10 karakter; büyük/küçük harf, rakam ve simge içermeli.",
+    "dataRegion": "Veri bölgesi",
+    "termsCheck": "Koşulları ve Gizlilik Politikasını kabul ediyorum.",
+    "marketingCheck": "Ürün güncellemeleri ve pratik rehberlik gönderin. İsteğe bağlı.",
+    "btnSubmit": "Ücretsiz hesap oluşturun",
+    "alreadyAccount": "Zaten hesabınız var mı?",
+    "signIn": "Giriş yapın"
+  },
+  "onboardingPage": {
+    "metaTitle": "Başlarken: İş Akışınızı Seçin | Think4Ever",
+    "metaDesc": "Yolunuzu seçin: mevcut bir projeyi analiz edin veya canlı planınızı oluşturmaya başlamak için iş niyetini tanımlayın.",
+    "kicker": "Think4Ever'a hoş geldiniz",
+    "step1Title": "Neyi anlamanız veya değiştirmeniz gerekiyor?",
+    "step1Sub": "Yararlı bir sistem görünümüne giden en hızlı yolu seçin. Yolları daha sonra değiştirebilirsiniz.",
+    "path1Badge": "Önerilen",
+    "path1Tag": "Kod → Anlama",
+    "path1Title": "Mevcut projeyi analiz edin",
+    "path1Desc": "Bir projeyi görsel, gözden geçirilebilir bir sistem haritasına dönüştürün.",
+    "path1Cta": "Bir projeyi analiz edin →",
+    "path2Tag": "Niyet → Sistem tasarımı",
+    "path2Title": "Niyetten tasarlayın",
+    "path2Desc": "Neyin doğru olması gerektiğini tanımlayın ve uygulamadan önce sistemi gözden geçirin.",
+    "path2Cta": "Bir sistem tasarlayın →",
+    "back": "Geri",
+    "continue": "Devam"
+  },
+  "contactPage": {
+    "heroEyebrow": "Bize Ulaşın",
+    "heroTitlePrefix": "Think4Ever ekibiyle ",
+    "heroTitleHighlight": "iletişime geçin.",
+    "heroSubtitle": "Bilgilerinizi girin; Think4Ever ekibinden biri kısa süre içinde sizinle iletişime geçecektir.",
+    "segment": "Segmentiniz",
+    "firstName": "Ad",
+    "lastName": "Soyad",
+    "email": "İş E-postası",
+    "companyName": "Şirket Adı",
+    "companySize": "Şirket Büyüklüğü",
+    "role": "Rolünüz",
+    "primaryNeed": "Öncelikli İhtiyaç (en fazla 5 sıralayın)",
+    "interests": "En çok neyle ilgileniyorsunuz?",
+    "interestsPlaceholder": "Bize özel kullanım durumunuzu, zorluklarınızı veya görmek istediğiniz özellikleri anlatın...",
+    "agree": "Gizlilik Politikasını kabul ediyorum ve benimle iletişime geçilmesine onay veriyorum.",
+    "btnSubmit": "Bize Ulaşın",
+    "sending": "Gönderiliyor...",
+    "officeInfo": "Ofis Bilgileri",
+    "hq": "Genel Merkez",
+    "hqAddress": "161 Bay Street, 27th Floor\nToronto, ON M5J2S1",
+    "emailTitle": "E-posta",
+    "emailVal": "info@think4ever.com",
+    "successTitle": "Bize ulaştığınız için teşekkürler!",
+    "successMsg": "Mesajınızı aldık ve kısa süre içinde size dönüş yapacağız.",
+    "okay": "Tamam",
+    "metaTitle": "Bize Ulaşın: Think4Ever",
+    "metaDesc": "Kod anlama, canlı planlar, değişiklik etki analizi ve insanlar ile kodlama ajanları için ortak bağlamı görüşmek üzere Think4Ever ile iletişime geçin."
+  },
+  "privacyPolicyPage": {
+    "metaTitle": "Gizlilik Politikası: Think4Ever",
+    "metaDesc": "Think4Ever'ın kişisel bilgilerinizi nasıl topladığını, kullandığını, ifşa ettiğini ve koruduğunu öğrenin.",
+    "heroEyebrow": "Hukuk ve Gizlilik",
+    "heroTitlePrefix": "Think4Ever ",
+    "heroTitleHighlight": "Gizlilik Politikası",
+    "heroSubtitle": "Think4Ever'ı kullanırken verilerinizi nasıl topladığımızı, kullandığımızı ve koruduğumuzu öğrenin.",
+    "effectiveDate": "Yürürlük Tarihi: 13 Nisan 2026",
+    "lastUpdated": "Son Güncelleme: 13 Nisan 2026",
+    "intro1": "Think4Ever'ı ziyaret ettiğiniz için teşekkür ederiz (\"biz\", \"bizi\" veya \"bizim\"). Bu Gizlilik Politikası, web sitemizi ziyaret ettiğinizde veya hizmetlerimizi kullandığınızda kişisel bilgilerinizi nasıl topladığımızı, kullandığımızı, ifşa ettiğimizi ve koruduğumuzu açıklar.",
+    "intro2": "Sitemizi kullanarak bu Gizlilik Politikasında açıklanan uygulamaları kabul etmiş olursunuz. Lütfen bu politikayı dikkatle okuyun. Bu Gizlilik Politikasının koşullarını kabul etmiyorsanız, lütfen Siteyi kullanmayı bırakın.",
+    "sec1Title": "1. Topladığımız Bilgiler",
+    "sec1Sub1": "1.1 Doğrudan Sizin Sağladığınız Bilgiler",
+    "sec1Text1": "Bir hesap oluşturduğunuzda, bir iletişim formu gönderdiğinizde, erken erişim talep ettiğinizde, güncellemelere abone olduğunuzda veya bizimle doğrudan iletişime geçtiğinizde gönüllü olarak sağladığınız bilgileri toplarız. Bunlar adınızı, e-posta adresinizi, şirket bilgilerinizi, unvanınızı ve proje gereksinimlerinizi içerir.",
+    "sec1Sub2": "1.2 Otomatik Olarak Toplanan Bilgiler",
+    "sec1Text2": "Sitemizi ziyaret ettiğinizde IP adresiniz, tarayıcı türünüz, cihaz bilgileriniz, işletim sisteminiz, yönlendiren URL'ler ve çerezler ile benzer teknolojiler aracılığıyla etkileşim kalıplarınız dahil olmak üzere belirli teknik bilgileri otomatik olarak toplarız.",
+    "sec2Title": "2. Bilgilerinizi Nasıl Kullanırız",
+    "sec2Text": "Topladığımız bilgileri hizmetlerimizi sunmak ve iyileştirmek, talepleri işlemek, kullanıcı deneyimini kişiselleştirmek, ürün güncellemelerini iletmek, güvenliği ve uyumluluğu sağlamak ve uygulama performansını analiz etmek için kullanırız.",
+    "sec3Title": "3. Veri Paylaşımı ve İfşa",
+    "sec3Text": "Kişisel verilerinizi satmayız. Bilgileri yalnızca platformumuzu işletmek amacıyla (barındırma, analiz ve kimlik doğrulama ortakları gibi) güvenilir üçüncü taraf hizmet sağlayıcılarla veya yasaların gerektirdiği durumlarda paylaşabiliriz.",
+    "sec4Title": "4. Veri Güvenliği ve Saklama",
+    "sec4Text": "Kişisel verilerinizi yetkisiz erişime, değiştirilmeye veya imhaya karşı korumak için sektör standardında idari, teknik ve fiziksel önlemler uygularız.",
+    "sec5Title": "5. Bize Ulaşın",
+    "sec5Text": "Bu Gizlilik Politikası hakkında sorularınız veya endişeleriniz varsa lütfen info@think4ever.com adresinden bizimle iletişime geçin."
+  },
+  "termsPage": {
+    "metaTitle": "Şartlar ve Koşullar: Think4Ever",
+    "metaDesc": "Think4Ever platformlarının ve hizmetlerinin kullanımını düzenleyen Şartlar ve Koşullar.",
+    "heroEyebrow": "Hukuk ve Şartlar",
+    "heroTitlePrefix": "Think4Ever ",
+    "heroTitleHighlight": "Şartlar ve Koşulları",
+    "heroSubtitle": "Think4Ever'ı kullanmadan önce lütfen bu şartları ve koşulları dikkatle okuyun.",
+    "effectiveDate": "Yürürlük Tarihi: 6 Haziran 2026",
+    "lastUpdated": "Son Güncelleme: 6 Haziran 2026",
+    "sec1Title": "1. Şartların Kabulü",
+    "sec1Text": "Think4Ever Global Inc. (\"Think4Ever\", \"biz\", \"bizi\" veya \"bizim\") tarafından sunulan yapay zekâ uygulamaları paketine erişerek veya bunları kullanarak bu Şartlar ve Koşullarla bağlı olmayı kabul edersiniz. Bu Şartları kabul etmiyorsanız Hizmetlere erişemez veya bunları kullanamazsınız.",
+    "sec2Title": "2. Hizmetlerin Tanımı ve Kapsamı",
+    "sec2Text": "Think4Ever, Yazılım Geliştirme Yaşam Döngüsünü (SDLC) hızlandırmak ve mühendislik iş akışlarını geliştirmek için tasarlanmış gelişmiş ajan tabanlı yapay zekâ platformları sunar. Platform yalnızca otonom yazılım geliştirme ve SDLC yönetimi için tasarlanmıştır.",
+    "sec3Title": "3. Altyapı ve Hizmet Kalitesi",
+    "sec3Text": "Think4Ever, otonom çıktılarımızda kaliteyi sağlamayı taahhüt eder. İşletme modelimiz, üst düzey Büyük Dil Modellerine (LLM) dayanır. İşletme maliyetinden tasarruf etmek için farklı LLM katmanları arasında geçiş yapmayız.",
+    "sec4Title": "4. Kullanıcı Yükümlülükleri ve İzin Verilen Kullanım",
+    "sec4Text": "Hizmetleri yalnızca yasal amaçlarla kullanmayı kabul edersiniz. Kötü amaçlı kod üretmeyecek, ajan tabanlı mimarileri tersine mühendislikle çözmeye çalışmayacak veya uygun kurumsal sözleşmeler olmadan hassas, şifrelenmemiş kişisel verileri girmeyeceksiniz.",
+    "sec5Title": "5. Fikri Mülkiyet ve Kod Sahipliği",
+    "sec5Text": "Think4Ever'a sağladığınız kodun, spesifikasyonların ve veri girdilerinin tüm mülkiyetini elinizde tutarsınız. Sistem planları ve üretilen kod çıktıları sizin fikri mülkiyetiniz olarak kalır.",
+    "sec6Title": "6. İletişim Bilgileri",
+    "sec6Text": "Bu Şartlarla ilgili sorularınız için lütfen info@think4ever.com adresinden bizimle iletişime geçin."
+  },
+  "blogPage": {
+    "heroEyebrow": "Mühendislik ve Mimari",
+    "heroTitlePrefix": "Görüşler, Çerçeveler ve ",
+    "heroTitleHighlight": "Teknik Raporlar",
+    "heroSubtitle": "Yapay zekâ ile yazılım geliştirmeye yönelik derinlemesine teknik makaleleri, mimari kalıpları ve mühendislik kılavuzlarını keşfedin.",
+    "searchPlaceholder": "Makalelerde ara...",
+    "readMore": "Makaleyi Okuyun →",
+    "readTutorial": "Eğitimi Okuyun →",
+    "backToArticles": "Makalelere Dön",
+    "recommendedReading": "Önerilen Okumalar",
+    "categories": {
+      "all": "Tüm Makaleler",
+      "architecture": "Mimari",
+      "mcp": "Think MCP",
+      "whitepaper": "Teknik Rapor"
+    },
+    "metaTitle": "Think4Ever Blog: Yapay Zekâ Mühendisliği Görüşleri",
+    "metaDesc": "Ortak bağlamla yapay zekâ destekli yazılım geliştirme üzerine teknik raporları, mimari çerçeveleri ve mühendislik görüşlerini okuyun.",
+    "zoomedImage": "Yakınlaştırılmış görsel önizlemesi"
+  },
+  "contact": {
+    "eyebrow": "İletişime Geçin",
+    "titlePrefix": "Birlikte ",
+    "titleHighlight": "oluşturalım.",
+    "title": "Bize Ulaşın",
+    "subtitle": "Bilgilerinizi girin; Think4Ever ekibinden biri kısa süre içinde sizinle iletişime geçecektir.",
+    "segmentLabel": "Segmentiniz",
+    "segmentPlaceholder": "Segmentinizi seçin",
+    "firstNameLabel": "Ad",
+    "firstNamePlaceholder": "Adınızı girin",
+    "lastNameLabel": "Soyad",
+    "lastNamePlaceholder": "Soyadınızı girin",
+    "emailLabel": "İş E-postası",
+    "emailPlaceholder": "you@company.com",
+    "companyLabel": "Şirket Adı",
+    "companyPlaceholder": "Şirketiniz",
+    "sizeLabel": "Şirket Büyüklüğü",
+    "sizePlaceholder": "Büyüklük seçin",
+    "roleLabel": "Rolünüz",
+    "rolePlaceholder": "örn. CTO, Mühendislik Başkan Yardımcısı",
+    "needsLabel": "Öncelikli İhtiyaç (en fazla 5 seçin)",
+    "interestsLabel": "En çok neyle ilgileniyorsunuz?",
+    "interestsPlaceholder": "Bize özel kullanım durumunuzu, zorluklarınızı veya görmek istediğiniz özellikleri anlatın...",
+    "thankYou": "İş ihtiyacınızı anlamamıza yardımcı olduğunuz için teşekkür ederiz.",
+    "agreementPrefix": "Kabul ediyorum:",
+    "privacyPolicy": "Gizlilik Politikası",
+    "agreementSuffix": "ve benimle iletişime geçilmesine onay veriyorum.",
+    "submitBtn": "Gönder",
+    "submittingBtn": "Gönderiliyor...",
+    "requiredError": "Bu alan zorunludur",
+    "requiredSuffix": "zorunludur",
+    "invalidEmail": "Lütfen geçerli bir e-posta adresi girin",
+    "minLength": "en az",
+    "maxLength": "en fazla",
+    "characters": "karakter olmalıdır",
+    "officeTitle": "Ofis Bilgileri",
+    "hqLabel": "Genel Merkez",
+    "hqAddress": "161 Bay Street, 27th Floor",
+    "hqCity": "Toronto, ON M5J2S1",
+    "emailHeading": "E-posta",
+    "emailAddress": "info@think4ever.com",
+    "options": {
+      "segment": [
+        "Bağımsız Geliştiriciler",
+        "Girişimler ve Yeni Teşebbüsler",
+        "Yazılım ve SaaS",
+        "Sistem Entegratörleri / Danışmanlar",
+        "Kurumsal ve Orta Ölçekli İşletmeler"
+      ],
+      "size": [
+        "1 - 10",
+        "11 - 50",
+        "51 - 200",
+        "500+"
+      ],
+      "needs": [
+        "Mevcut kodu düzeltin ve iyileştirin",
+        "Doğru mimariyi baştan tasarlayın",
+        "SDLC yığınını daha az araçla sadeleştirin",
+        "Yapay zekâ ajanları veya otomasyon iş akışları oluşturun",
+        "Karmaşıklık arttıkça sistemleri uyumlu tutun",
+        "Sistem bağımlılıklarını ve değişiklik etkisini gerçek zamanlı görün",
+        "Parçalı teslimatın yol açtığı yeniden işi azaltın",
+        "Yönetişimi, onayları ve kontrolü iyileştirin",
+        "Eski sistemleri güvenle modernize edin",
+        "Think4Ever'ı ileride kullanmak üzere değerlendirin"
+      ]
+    },
+    "successTitle": "Bize ulaştığınız için teşekkürler!",
+    "successMsg": "Mesajınızı aldık ve kısa süre içinde size dönüş yapacağız.",
+    "okay": "Tamam"
+  },
+  "layout": {
+    "metaTitle": "Think4Ever: Spesifikasyon Odaklı Yapay Zekâ Geliştirme",
+    "metaDesc": "Fikrinizi veya kodunuzu canlı plana dönüştürün: kodlama ajanlarınızın izlediği mimari, iş akışları ve kurallar. Claude Code, Codex ve Cursor ile çalışır. Ücretsiz başlayın.",
+    "breadcrumbHome": "Ana Sayfa"
+  },
+  "notFoundPage": {
+    "eyebrow": "Hata 404",
+    "title": "Sayfa bulunamadı",
+    "description": "Aradığınız sayfa mevcut değil veya taşınmış. Sizi tekrar kod tabanınızı oluşturmaya ve anlamaya döndürelim.",
+    "ctaPrimary": "Bir projeyi analiz edin",
+    "ctaSecondary": "Ana sayfaya dönün"
+  },
+  "appsPage": {
+    "metaTitle": "Windows, Android ve iOS için Think4Ever Uygulamaları",
+    "metaDesc": "Think4Ever'ı Windows, Android ve iOS için indirin. Think4Ever'ı yerel olarak, Think4Ever web platformuyla aynı yeteneklerle çalıştırın.",
+    "hero": {
+      "eyebrow": "Think4Ever uygulamaları",
+      "title": "Think4Ever, cihazınıza kurulu",
+      "lead": "Windows, Android ve iOS için yerel uygulamalar, Think4Ever platformunun tamamını kendi cihazınıza getirir. Think4Ever'ı yerel olarak, web platformuyla aynı yeteneklerle çalıştırın.",
+      "note": "İndirmek ücretsizdir. Başlamak için giriş yapın.",
+      "getOnStore": "Şuradan edinin:",
+      "getOnPlay": "Şuradan edinin:",
+      "microsoftStore": "Microsoft Store",
+      "googlePlay": "Google Play",
+      "getOnAppStore": "Şuradan indirin:",
+      "appStore": "App Store",
+      "titlePrefix": "Think4Ever, ",
+      "titleHighlight": "cihazınıza kurulu"
+    },
+    "benefits": {
+      "eyebrow": "Uygulamaları neden kullanmalı",
+      "title": "Çalıştığınız her yerde tüm platform",
+      "subtitle": "think4ever.com'da yaptığınız her şey, bir kod tabanını haritalamaktan bir planı onaylamaya kadar, artık yerel bir uygulamada çalışır.",
+      "items": [
+        {
+          "title": "Think4Ever'ı yerel olarak çalıştırın",
+          "desc": "Think4Ever'ı bir tarayıcı sekmesi yerine yerel bir uygulama olarak kendi cihazınızda kullanın."
+        },
+        {
+          "title": "Web ile aynı yetenekler",
+          "desc": "think4ever.com'da yaptığınız gibi niyetten tasarlayın, mevcut kodu analiz edin, Canlı Planı gözden geçirin ve değişiklikleri doğrulayın."
+        },
+        {
+          "title": "Tüm sisteminizi görün",
+          "desc": "Mimari ve bağımlılık haritaları, iş akışları, arayüz ekranları, iş kuralları, veri akışları ve API bağlantıları tek görünümde."
+        },
+        {
+          "title": "Değişiklikleri önce doğrulayın",
+          "desc": "Tutarlılık kontrolleri, etki analizi ve çakışma tespiti, tek satır kod yazılmadan önce riskli değişiklikleri işaretler."
+        },
+        {
+          "title": "Kodlama ajanlarınızla çalışır",
+          "desc": "Onaylanmış bağlamı Claude Code, Cursor, Windsurf, Codex ve diğer MCP istemcileriyle paylaşın."
+        },
+        {
+          "title": "Yolda gözden geçirin",
+          "desc": "Android telefonunuzdan veya tabletinizden bir planı kontrol edin, bir geliştirmeyi takip edin veya bir değişikliği onaylayın."
+        }
+      ]
+    },
+    "platforms": {
+      "eyebrow": "İndirin",
+      "title": "Platformunuzu seçin",
+      "windows": {
+        "title": "Windows için Think4Ever",
+        "badge": "Microsoft Store · Ücretsiz",
+        "desc": "Think4Ever çoklu ajan geliştirme platformunun tamamı Windows bilgisayarınızda. Fikirleri ve mevcut kodu, araçlar arasında geçiş yapmadan tek bir görsel çalışma alanında üretime hazır sistemlere dönüştürün.",
+        "features": [
+          "Yerel Windows uygulaması",
+          "Uygulamalarınızın nasıl oluşturulduğunu, bağlandığını ve dağıtıldığını görün",
+          "Web platformuyla aynı yetenekler",
+          "Microsoft Store üzerinden kurulur ve güncellenir"
+        ]
+      },
+      "android": {
+        "title": "Android için Think4Ever",
+        "badge": "Google Play · Ücretsiz",
+        "desc": "Android telefonunuzda veya tabletinizde Think4Ever; böylece masanızdan uzakta planları gözden geçirebilir, geliştirmeleri takip edebilir ve değişiklikleri onaylayabilirsiniz.",
+        "features": [
+          "Telefonlar ve tabletler için yerel Android uygulaması",
+          "Web platformuyla aynı yetenekler",
+          "Play Store veri güvenliği: hiçbir veri toplanmaz veya üçüncü taraflarla paylaşılmaz"
+        ]
+      },
+      "ios": {
+        "title": "iOS için Think4Ever",
+        "badge": "App Store · Ücretsiz",
+        "desc": "iPhone'unuzda veya iPad'inizde Think4Ever; böylece masanızdan uzakta planları gözden geçirebilir, geliştirmeleri takip edebilir ve değişiklikleri onaylayabilirsiniz.",
+        "features": [
+          "iPhone ve iPad için yerel iOS uygulaması",
+          "Web platformuyla aynı yetenekler",
+          "App Store'da ücretsiz indirilir"
+        ]
+      }
+    },
+    "screenshots": {
+      "eyebrow": "Ekran görüntüleri",
+      "title": "Uygulamaları iş başında görün",
+      "subtitle": "Daha fazlasını görmek için her satırı kaydırın.",
+      "windowsTitle": "Windows",
+      "androidTitle": "Android",
+      "iosTitle": "iOS",
+      "windows": [
+        {
+          "src": "/images/apps/win-2.png",
+          "title": "Kavram haritası"
+        },
+        {
+          "src": "/images/apps/win-3.png",
+          "title": "Ekran ve blok mimarisi"
+        },
+        {
+          "src": "/images/apps/win-4.png",
+          "title": "İş akışları"
+        },
+        {
+          "src": "/images/apps/win-5.png",
+          "title": "Roller ve izinler"
+        },
+        {
+          "src": "/images/apps/win-6.png",
+          "title": "Arayüz tasarımları"
+        },
+        {
+          "src": "/images/apps/win-7.png",
+          "title": "Teknik diyagramlar"
+        }
+      ],
+      "android": [
+        {
+          "src": "/images/apps/android-phone-1.png",
+          "title": "İş akışları",
+          "type": "tall"
+        },
+        {
+          "src": "/images/apps/android-phone-2.png",
+          "title": "İşlevsel mimari",
+          "type": "tall"
+        },
+        {
+          "src": "/images/apps/android-phone-3.png",
+          "title": "Veri nesneleri",
+          "type": "tall"
+        },
+        {
+          "src": "/images/apps/android-phone-6.png",
+          "title": "Kavram haritası",
+          "type": "tall"
+        },
+        {
+          "src": "/images/apps/android-phone-7.png",
+          "title": "Arayüz tasarımları",
+          "type": "tall"
+        },
+        {
+          "src": "/images/apps/android-tablet-2.png",
+          "title": "Projeleriniz, tablette",
+          "type": "wide"
+        },
+        {
+          "src": "/images/apps/android-tablet-1.png",
+          "title": "İş akışları, tablette",
+          "type": "wide"
+        },
+        {
+          "src": "/images/apps/android-tablet-3.png",
+          "title": "Kavram, tablette",
+          "type": "wide"
+        }
+      ],
+      "ios": [
+        {
+          "src": "/images/apps/ios-phone-1.jpg",
+          "title": "Giriş yapın",
+          "type": "tall"
+        },
+        {
+          "src": "/images/apps/ios-phone-2.jpg",
+          "title": "Kavram haritası",
+          "type": "tall"
+        },
+        {
+          "src": "/images/apps/ios-phone-3.jpg",
+          "title": "İşlevsel mimari",
+          "type": "tall"
+        },
+        {
+          "src": "/images/apps/ios-phone-4.jpg",
+          "title": "İş akışları",
+          "type": "tall"
+        },
+        {
+          "src": "/images/apps/ios-phone-5.jpg",
+          "title": "Arayüz tasarımları",
+          "type": "tall"
+        },
+        {
+          "src": "/images/apps/ios-phone-6.jpg",
+          "title": "Veri nesneleri",
+          "type": "tall"
+        },
+        {
+          "src": "/images/apps/ios-phone-7.jpg",
+          "title": "Teknik diyagramlar",
+          "type": "tall"
+        },
+        {
+          "src": "/images/apps/ios-phone-8.jpg",
+          "title": "Güvenlik mimarisi",
+          "type": "tall"
+        },
+        {
+          "src": "/images/apps/ios-phone-9.jpg",
+          "title": "Marketplace",
+          "type": "tall"
+        }
+      ]
+    },
+    "steps": {
+      "eyebrow": "Başlayın",
+      "title": "Üç adımda hazır",
+      "items": [
+        {
+          "num": "1",
+          "title": "İndirin",
+          "desc": "Think4Ever'ı Microsoft Store, Google Play veya App Store'dan yükleyin."
+        },
+        {
+          "num": "2",
+          "title": "Giriş yapın",
+          "desc": "Think4Ever hesabınızla giriş yapın veya ücretsiz bir hesap oluşturun."
+        },
+        {
+          "num": "3",
+          "title": "Bir proje başlatın",
+          "desc": "Bir depo bağlayın veya oluşturmak istediğinizi anlatın, ardından Think4Ever'ın ürettiği sistem haritasını gözden geçirin."
+        }
+      ]
+    },
+    "faq": {
+      "eyebrow": "SSS",
+      "title": "Uygulamalar hakkında sorular",
+      "items": [
+        {
+          "question": "Uygulamalar web platformunun yaptığı her şeyi yapabilir mi?",
+          "answer": "Evet. Windows, Android ve iOS uygulamaları, web'deki Think4Ever ile aynı yeteneklere sahiptir."
+        },
+        {
+          "question": "Uygulamaların maliyeti nedir?",
+          "answer": "Uygulamalar ücretsiz indirilir; ücretli planlar için uygulama içi satın alma vardır. Think4Ever planınız projelerinizi, kullanıcılarınızı ve kredilerinizi belirler.",
+          "pricingLink": "Fiyatlandırmaya bakın."
+        },
+        {
+          "question": "Mevcut Think4Ever hesabımı kullanabilir miyim?",
+          "answer": "Evet. think4ever.com'da kullandığınız hesapla giriş yapın."
+        },
+        {
+          "question": "Windows için sistem gereksinimleri nelerdir?",
+          "type": "table",
+          "rows": [
+            {
+              "label": "İşletim sistemi",
+              "value": "Windows 10 sürüm 17763.0 veya üzeri"
+            },
+            {
+              "label": "Bellek",
+              "value": "8 GB"
+            },
+            {
+              "label": "Video belleği",
+              "value": "1 GB"
+            },
+            {
+              "label": "DirectX",
+              "value": "Sürüm 10"
+            },
+            {
+              "label": "İndirme boyutu",
+              "value": "Yaklaşık 41,4 MB"
+            },
+            {
+              "label": "Kurulum",
+              "value": "Microsoft hesabınızda oturum açıkken en fazla on Windows cihazına kurun"
+            }
+          ]
+        },
+        {
+          "question": "Android için sistem gereksinimleri nelerdir?",
+          "type": "table",
+          "rows": [
+            {
+              "label": "İşletim sistemi",
+              "value": "Android 11 ve üzeri"
+            },
+            {
+              "label": "Cihazlar",
+              "value": "Telefonlar ve tabletler"
+            }
+          ]
+        },
+        {
+          "question": "iPhone ve iPad için sistem gereksinimleri nelerdir?",
+          "type": "table",
+          "rows": [
+            {
+              "label": "İşletim sistemi",
+              "value": "iOS 15.0 veya üzeri, iPadOS 15.0 veya üzeri"
+            },
+            {
+              "label": "Cihazlar",
+              "value": "iPhone ve iPad"
+            },
+            {
+              "label": "İndirme boyutu",
+              "value": "Yaklaşık 32 MB"
+            },
+            {
+              "label": "Dil",
+              "value": "İngilizce"
+            }
+          ]
+        }
+      ]
+    },
+    "cta": {
+      "eyebrow": "Think4Ever'ı indirin",
+      "title": "Sistemi anlayın. Güvenle değiştirin.",
+      "desc": "Windows, Android veya iOS için yerel uygulamayı edinin ve ilk projenizi bugün haritalamaya başlayın."
+    }
+  },
+  "showcasePage": {
+    "metaTitle": "Think4Ever ile Oluşturuldu: Topluluğun Uygulamaları",
+    "metaDesc": "İnsanların Think4Ever üzerinde oluşturduğu uygulamaları keşfedin: sağlık, eğitim, iş ve daha fazlası. Canlı deneyin, nasıl yapıldıklarını görün ve kendinizinkini gönderin."
+  },
+  "customersPage": {
+    "metaTitle": "Müşteri hikâyeleri | Think4Ever",
+    "metaDesc": "Danışmanlık firmaları, kurucular, kurumlar ve güvenlik ekipleri oluşturmadan önce tasarlamak için Think4Ever'ı nasıl kullanıyor.",
+    "stories": {
+      "ey": {
+        "metaTitle": "EY Caribbean uygulamaları daha hızlı üretiyor | Müşteri hikâyesi",
+        "metaDesc": "Think4Ever'ın ilk müşterilerinden EY Caribbean, iş niyetini, politikaları ve kabul ölçütlerini yayınlanan koda kadar taşımak için Think4Ever'ı kullanıyor."
+      },
+      "insignianHomes": {
+        "metaTitle": "Insignian Homes SaaS yerine kendi CRM'ini kuruyor | Müşteri hikâyesi",
+        "metaDesc": "Ev tekstili ihracatçısı Insignian Homes, abonelik maliyetlerini azaltmak için CRM'den başlayarak SaaS uygulamalarının kendi sürümlerini Think4Ever ile kuruyor."
+      },
+      "securityIncidentResponse": {
+        "metaTitle": "Sıfır belgeden olaya hazırlığa Think4Ever ile | Müşteri hikâyesi",
+        "metaDesc": "Geliştirici ve güvenlik analisti Jake Williams, mimariyi, kullanıcı akışlarını ve veri akış diyagramlarını doğrudan koddan üretmek için Think4Ever'ı kullanıyor."
+      },
+      "yogifi": {
+        "metaTitle": "YogiFi öğretmen portalını Think4Ever ile kurdu | Müşteri hikâyesi",
+        "metaDesc": "Sınırlı kaynaklarla YogiFi'nin kurucusu, Smart Yoga öğretmen portalını Think4Ever ile tasarladı ve gereksinimlerden koda, teste ve dağıtıma taşıdı."
+      }
+    }
+  },
+  "contextGap": {
+    "eyebrow": "Bağlam boşluğu",
+    "titleBefore": "Yapay zekâ, ekibinizin anlayabileceğinden daha hızlı kod yazıyor:",
+    "titleHighlight": "anlamak",
+    "titleAfter": ".",
+    "caption": "Ortak bir sistem haritası olmadan çalışmak ile Think4Ever'da çalışmanın karşılaştırması",
+    "area": "Alan",
+    "withoutTitle": "Ortak harita olmadan",
+    "withTitle": "Think4Ever ile",
+    "compareShow": "Ortak harita olmadan çalışmayla karşılaştırın",
+    "compareHide": "Karşılaştırmayı gizle",
+    "rows": {
+      "context": {
+        "label": "Bağlam",
+        "without": "Her görev parçalardan başlar. Her ajan sistemin farklı bir dilimini alır.",
+        "with": "Her kodlama ajanı aynı gözden geçirilmiş sistem bağlamını alır."
+      },
+      "knowledge": {
+        "label": "Bilgi",
+        "without": "Kod, iş akışları ve iş kararları farklı yerlerde durur ve birbirinden uzaklaşır.",
+        "with": "Gereksinimlerin, kuralların, akışların ve mimarinin tek bir bağlantılı modeli."
+      },
+      "changes": {
+        "label": "Değişiklikler",
+        "without": "Yerel bir değişiklik sessizce sistem değişikliğine dönüşür.",
+        "with": "Hiçbir şey uygulanmadan önce etkiyi görün."
+      },
+      "tools": {
+        "label": "Araçlar",
+        "without": "Ürünü her ajana ve her yeni ekip arkadaşına yeniden anlatırsınız.",
+        "with": "Kodlama araçlarınızı koruyun. Claude Code, Cursor, Codex ve diğerleri aynı planı okur."
+      }
+    },
+    "cta": "Ücretsiz başlayın",
+    "note": "500 kredilik ücretsiz plan. Kredi kartı gerekmez."
+  },
+  "whatsNewPage": {
+    "metaTitle": "think4ever'daki yenilikler | Think4Ever",
+    "metaDesc": "think4ever'ın Eylül 2025'ten bu yana öğrendiği her şey, ay ay: yazılımı yapay zekâ ile planlamak, tasarlamak, oluşturmak ve paylaşmak için 202 yeni özellik.",
+    "eyebrow": "Eylül 2025 – Aralık 2026",
+    "titleLine1": "Yenilikler",
+    "titleLine2Prefix": ": ",
+    "lead": "think4ever'ı daha önce denediniz mi? O günden bu yana öğrendiği her şey burada, ay ay, sade bir dille.",
+    "seeLatest": "En sonuncuyu görün",
+    "downloadPdf": "PDF olarak indirin",
+    "chartAria": "Aylık yeni özellikler",
+    "chartHint": "Her çubuk bir ayı gösterir. Yüksekliği, yapabileceğiniz yeni şeylerin sayısıdır. O aya atlamak için bir çubuğa tıklayın.",
+    "chartTotal": "{months} ayda {total} yeni özellik",
+    "newLabel": "yeni",
+    "searchLabel": "Özelliklerde ara",
+    "searchPlaceholder": "Özelliklerde ara, örn. Jira, temalar, Cursor",
+    "jumpLabel": "Aya git",
+    "filterAria": "Alana göre filtrele",
+    "filterAll": "Tümü",
+    "alsoNew": "Ayrıca yeni",
+    "emptyText": "Aramanızla eşleşen bir şey yok. Başka bir sözcük deneyin veya",
+    "showEverything": "her şeyi gösterin",
+    "categories": {
+      "Run": "Çalıştır",
+      "Security": "Güvenlik",
+      "Build": "Oluştur",
+      "Plan": "Planla",
+      "Design": "Tasarla",
+      "AI": "Yapay zekâ",
+      "Connect": "Bağlan",
+      "Share": "Paylaş",
+      "Team": "Ekip",
+      "Workspace": "Çalışma alanı",
+      "Marketplace": "Marketplace",
+      "App": "Uygulama",
+      "Account": "Hesap"
+    },
+    "results": "{count} sonuç",
+    "clearSearch": "Aramayı temizle"
+  },
+  "newsTicker": {
+    "label": "Son",
+    "dismiss": "Haberi kapat",
+    "ariaLabel": "Think4Ever'dan son haberler",
+    "items": [
+      {
+        "tag": "Taşıma",
+        "text": "Think4Ever artık **Anything** uygulamalarının kolay taşınmasını destekliyor",
+        "link": "/tutorials/move-your-anything-app-to-think4ever/"
+      },
+      {
+        "tag": "Taşıma",
+        "text": "Think4Ever artık **Rocket** uygulamalarının kolay taşınmasını destekliyor",
+        "link": "/tutorials/move-your-rocket-app-to-think4ever/"
+      },
+      {
+        "tag": "Yeni",
+        "text": "Think4Ever artık Kuantum Sonrası Kriptografi güvenlik geçişini destekliyor",
+        "link": "/tutorials/post-quantum-security-migration/"
+      }
+    ]
+  },
+  "reviewedHandoff": {
+    "eyebrow": "Think4Ever'a hoş geldiniz",
+    "title": "Neyi anlamanız",
+    "titleHighlight": "veya değiştirmeniz gerekiyor?",
+    "subtitle": "Yararlı bir sistem görünümüne giden en hızlı yolu seçin. Yolları daha sonra değiştirebilirsiniz.",
+    "recommended": "Önerilen",
+    "steps": [
+      {
+        "category": "KOD → ANLAMA",
+        "title": "Mevcut kodu analiz edin",
+        "desc": "Bir projeyi görsel, gözden geçirilebilir bir sistem haritasına dönüştürün."
+      },
+      {
+        "category": "KOD → ÜRETİME HAZIR",
+        "title": "Üretim sağlamlaştırma",
+        "desc": "Kod tabanınızı içe aktarın, sistemi haritalayın; ardından gözden geçirme ajanları onu bir üretim hazırlığı kontrol listesine göre denetlesin: güvenlik, yapılandırma, güvenilirlik, veri, gözlemlenebilirlik, dağıtım ve daha fazlası."
+      },
+      {
+        "category": "NİYET → SİSTEM TASARIMI",
+        "title": "Niyetten tasarlayın",
+        "desc": "Neyin doğru olması gerektiğini tanımlayın ve uygulamadan önce sistemi gözden geçirin."
+      }
+    ]
+  },
+  "marketplace": {
+    "hero": {
+      "eyebrow": "Think4Ever Marketplace",
+      "titlePrefix": "Yapay zekâ çağının ",
+      "titleHighlight": "dış kaynak pazarı.",
+      "subtitle": "Yapay zekâ destekli serbest çalışanların ve kurumların işlerini hallettiği yer. Tek bir görevi veya tüm projeyi doğrudan Think4Ever içinde dış kaynağa verin: ThinkBrain iş ilanını yazar ve teklifleri puanlar, işe aldığınız kişi depo paylaşımı veya kurulum olmadan projenizde işe başlar.",
+      "findTalent": "Yetenek Bulun",
+      "findWork": "İş Bulun",
+      "topExpertise": "Öne Çıkan Uzmanlıklar",
+      "exp1": "Yapay Zekâ Geliştirme",
+      "exp2": "Tasarım",
+      "exp3": "Sistem Mimarisi",
+      "exp4": "Veri Bilimi",
+      "exp5": "Pazarlama",
+      "imgAlt": "Think4Ever Marketplace'te ekip iş birliği",
+      "feat1": "ThinkBrain iş ilanınızı yazar",
+      "feat2": "Teklifler gereksinimlerinize göre puanlanır",
+      "feat3": "Kontrol ettiğiniz erişim, sözleşme bittiğinde kaldırılır"
+    },
+    "cta": {
+      "g1": "Think Free planında katılmak ücretsiz",
+      "g2": "ThinkBrain iş ilanınızı ve eleme sorularınızı yazar",
+      "g3": "Teklifler gereksinimlerinize göre puanlanır",
+      "g4": "Sözleşme bittiğinde otomatik olarak kaldırılan, sizin kontrol ettiğiniz erişim",
+      "eyebrow": "Bugün başlayın",
+      "titlePrefix": "İlk ilanınızı ",
+      "titleHighlight": "dakikalar içinde verin.",
+      "startHiring": "İşe Almaya Başlayın",
+      "apply": "Yetenek Olarak Başvurun"
+    },
+    "twoWays": {
+      "title": "Çalışmanın",
+      "highlight": "iki yolu",
+      "card1Title": "Göreve dayalı serbest çalışma",
+      "card1Desc": "Bir iş listesi öğesini, bir modül yeniden düzenlemesini, özel bir uygulamayı veya başka bir görevi iş ilanına dönüştürün ve bunun için bir uzman işe alın.",
+      "card2Title": "Tüm projenin dış kaynağa verilmesi",
+      "card2Desc": "Tüm tasarım ve geliştirme projesini dış bir ekibe veya ajansa devredin. Tam görünürlüğü, denetim izlerini ve tam olarak nelere erişebileceği üzerindeki kontrolü elinizde tutarsınız."
+    },
+    "expertise": {
+      "eyebrow": "Uzmanlıklara Göz Atın",
+      "title": "Her iş türü için",
+      "highlight": "serbest çalışan bulun",
+      "desc": "Yapay zekâ destekli serbest çalışanlar ve ajanslar, tek bir görevden tam bir projeye kadar her tür iş için teklif verir.",
+      "modalDesc": "Serbest çalışan bulmak için bir uzmanlık seçin",
+      "cat": {
+        "1": "Geliştirme ve BT",
+        "2": "Yapay Zekâ Hizmetleri",
+        "3": "Tasarım ve Yaratıcılık",
+        "4": "Satış ve Pazarlama",
+        "5": "Yazarlık ve Çeviri",
+        "6": "Yönetim ve Müşteri Desteği",
+        "7": "Veri Bilimi ve Analitik",
+        "9": "Mühendislik ve Mimari"
+      },
+      "subs": {
+        "WebDevelopment": "Web Geliştirme",
+        "MobileDevelopment": "Mobil Geliştirme",
+        "EcommerceDevelopment": "E-ticaret Geliştirme",
+        "DesktopApplicationDevelopment": "Masaüstü Uygulama Geliştirme",
+        "GameDesignDevelopment": "Oyun Tasarımı ve Geliştirme",
+        "ScriptsUtilities": "Betikler ve Yardımcı Araçlar",
+        "QATesting": "Kalite Güvencesi ve Test",
+        "WebMobileDesign": "Web ve Mobil Tasarım",
+        "ProductManagementScrum": "Ürün Yönetimi ve Scrum",
+        "BlockchainCryptocurrency": "Blokzincir ve Kripto Para",
+        "DatabaseManagementAdministration": "Veritabanı Yönetimi ve Yöneticiliği",
+        "ERPCRMSoftware": "ERP/CRM Yazılımı",
+        "InformationSecurityCompliance": "Bilgi Güvenliği ve Uyumluluk",
+        "NetworkSystemAdministration": "Ağ ve Sistem Yönetimi",
+        "DevOpsSolutionArchitecture": "DevOps ve Çözüm Mimarisi",
+        "AIAgentDevelopment": "Yapay Zekâ Ajanı Geliştirme",
+        "AIAppsIntegration": "Yapay Zekâ Uygulamaları ve Entegrasyon",
+        "AIChatbotDevelopment": "Yapay Zekâ Sohbet Botu Geliştirme",
+        "MachineLearningDeepLearning": "Makine Öğrenmesi ve Derin Öğrenme",
+        "GenerativeAIModeling": "Üretken Yapay Zekâ Modelleme",
+        "PromptEngineering": "İstem Mühendisliği",
+        "AIDataAnnotationTraining": "Yapay Zekâ Veri Etiketleme ve Eğitimi",
+        "AIContentArt": "Yapay Zekâ İçerik ve Sanat",
+        "AIAutomationWorkflows": "Yapay Zekâ Otomasyonu ve İş Akışları",
+        "BrandingLogoDesign": "Marka ve Logo Tasarımı",
+        "GraphicEditorialPresentationDesign": "Grafik, Editoryal ve Sunum Tasarımı",
+        "ArtIllustration": "Sanat ve İllüstrasyon",
+        "WebAppDesignUIUX": "Web ve Uygulama Tasarımı (UI/UX)",
+        "ProductDesign": "Ürün Tasarımı",
+        "VideoAnimation": "Video ve Animasyon",
+        "MotionGraphics": "Hareketli Grafikler",
+        "AudioMusicProduction": "Ses ve Müzik Prodüksiyonu",
+        "Photography": "Fotoğrafçılık",
+        "PerformingArts": "Sahne Sanatları",
+        "NFTARVRGameArt": "NFT, AR/VR ve Oyun Sanatı",
+        "PackagingPrintDesign": "Ambalaj ve Baskı Tasarımı",
+        "FashionMerchandise": "Moda ve Ürün Tasarımı",
+        "DigitalMarketing": "Dijital Pazarlama",
+        "SocialMediaMarketing": "Sosyal Medya Pazarlaması",
+        "SEOSearchMarketing": "SEO ve Arama Pazarlaması",
+        "LeadGenerationTelemarketing": "Potansiyel Müşteri Yaratma ve Telepazarlama",
+        "MarketingPRBrandStrategy": "Pazarlama, Halkla İlişkiler ve Marka Stratejisi",
+        "EmailMarketingAutomation": "E-posta ve Pazarlama Otomasyonu",
+        "EcommerceMarketing": "E-ticaret Pazarlaması",
+        "MarketingAnalytics": "Pazarlama Analitiği",
+        "ContentWriting": "İçerik Yazarlığı",
+        "SalesMarketingCopywriting": "Satış ve Pazarlama Metin Yazarlığı",
+        "EditingProofreading": "Editörlük ve Düzeltme",
+        "ProfessionalBusinessWriting": "Profesyonel ve İş Yazarlığı",
+        "TechnicalWriting": "Teknik Yazarlık",
+        "BookeBookWriting": "Kitap ve E-kitap Yazarlığı",
+        "ScriptwritingCreativeWriting": "Senaryo ve Yaratıcı Yazarlık",
+        "TranslationLocalization": "Çeviri ve Yerelleştirme",
+        "LanguageTutoringInterpretation": "Dil Eğitmenliği ve Sözlü Çeviri",
+        "VirtualAssistance": "Sanal Asistanlık",
+        "DataEntryTranscription": "Veri Girişi ve Transkripsiyon",
+        "ProjectManagement": "Proje Yönetimi",
+        "MarketResearchProductReviews": "Pazar Araştırması ve Ürün İncelemeleri",
+        "CustomerServiceTechSupport": "Müşteri Hizmetleri ve Teknik Destek",
+        "CommunityManagementModeration": "Topluluk Yönetimi ve Moderasyon",
+        "EcommerceManagement": "E-ticaret Yönetimi",
+        "DataAnalysisBusinessIntelligence": "Veri Analizi ve İş Zekâsı",
+        "DataVisualization": "Veri Görselleştirme",
+        "DataExtractionETL": "Veri Çıkarma / ETL",
+        "DataMiningManagement": "Veri Madenciliği ve Yönetimi",
+        "ExperimentationTesting": "Deney ve Test",
+        "BuildingLandscapeArchitecture": "Bina ve Peyzaj Mimarlığı",
+        "InteriorTradeShowDesign": "İç Mekân ve Fuar Tasarımı",
+        "3DModelingCAD": "3B Modelleme ve CAD",
+        "CivilStructuralEngineering": "İnşaat ve Yapı Mühendisliği",
+        "MechanicalEnergyEngineering": "Makine ve Enerji Mühendisliği",
+        "ElectricalElectronicEngineering": "Elektrik ve Elektronik Mühendisliği",
+        "ChemicalEngineering": "Kimya Mühendisliği",
+        "PhysicalSciences": "Fizik Bilimleri",
+        "ContractManufacturing": "Fason Üretim"
+      }
+    },
+    "howItWorks": {
+      "eyebrow": "Platform Kılavuzu",
+      "titlePrefix": "Nasıl ",
+      "titleHighlight": "çalışır",
+      "subtitle": "Think4Ever'dan çıkmadan yapay zekâ destekli serbest çalışanları ve ajansları işe alın veya bir sonraki projenizi bulun.",
+      "tabHiring": "İşe alım için",
+      "tabFinding": "İş bulmak için",
+      "h1Title": "İhtiyacınızı anlatın",
+      "h1Desc": "Kısa bir talep yazın; ThinkBrain sizin için iş ilanını, bütçeyi ve eleme sorularını hazırlasın. İlanın isabetli olması için bir Think4Ever projesi bağlayabilirsiniz. Bir proje bağlamak kimseye erişim vermez.",
+      "h2Title": "Puanlanmış teklifler alın",
+      "h2Desc": "ThinkBrain her teklifi gereksinimlerinize göre puanlar; böylece doğrudan en uygun adaylara geçebilirsiniz. Tek tıkla mesaj gönderin, kısa listeye alın veya reddedin.",
+      "h3Title": "Seçtiğiniz erişimle sözleşme teklif edin",
+      "h3Desc": "Serbest çalışanın rolünü, ulaşabileceği projeleri ve erişim türünü seçin: çalışma alanınıza giriş, Claude Code, Codex veya Cursor gibi araçlar için projeye özel bir MCP token'ı veya her ikisi. Projenizi gerektirmeyen işler hiç erişim olmadan yapılabilir.",
+      "h4Title": "İşi çalışma alanınızda yaptırın",
+      "h4Desc": "Oluşturdukları her şey projenizde kalır. Sözleşme bittiğinde erişim kaldırılır ve token'lar otomatik olarak iptal edilir.",
+      "w1Title": "Ücretsiz kaydolun",
+      "w1Desc": "İhtiyacınız olan tek şey ücretsiz bir Think4Ever hesabıdır (Think Free).",
+      "w2Title": "Profilinizi oluşturun",
+      "w2Desc": "Başlığınızı, becerilerinizi ve deneyiminizi ekleyin. Müşteriler bunu gönderdiğiniz her teklifin yanında görür.",
+      "w3Title": "Bir iş bulun ve teklif gönderin",
+      "w3Desc": "İşleri kategoriye, bütçeye ve deneyim düzeyine göre arayın ve filtreleyin. Yaklaşımınızı, kendi ücretinizi ve zaman çizelgenizi, ayrıca eleme sorularına yanıtlarınızı gönderin.",
+      "w4Title": "Sözleşmeyi kabul edin ve başlayın",
+      "w4Desc": "Erişiminiz otomatik olarak ayarlanır. Müşterinin çalışma alanında çalışın veya sözleşmenizdeki MCP bilgileriyle Claude Code, Codex ya da Cursor'dan bağlanın."
+    },
+    "comparison": {
+      "title": "Neden Think4Ever Marketplace",
+      "col1": "Tipik serbest çalışan pazarları",
+      "col2": "Think4Ever Marketplace",
+      "f1": "İş ilanları",
+      "t1": "Elle yazılır, çoğu zaman belirsizdir",
+      "th1": "Kısa bir istemden ThinkBrain tarafından kapsam, teslimatlar ve eleme sorularıyla hazırlanır",
+      "f2": "Serbest çalışan seçimi",
+      "t2": "Her teklifi kendiniz okursunuz",
+      "th2": "ThinkBrain her teklifi gereksinimlerinize göre puanlar",
+      "f3": "Karşılama",
+      "t3": "Günler süren depo paylaşımı ve ortam kurulumu",
+      "th3": "Seçtiğiniz projelere ve araçlara anında erişim",
+      "f4": "Kontrol",
+      "t4": "Harici depolar, sınırlı görünürlük",
+      "th4": "Role dayalı erişim, denetim izleri, iş çalışma alanınızda kalır",
+      "f5": "İşin fiyatlandırılması",
+      "t5": "Genel tahminler",
+      "th5": "Serbest çalışanlar kendi ücretlerini ve zaman çizelgelerini belirler"
+    },
+    "faq": {
+      "eyebrow": "Sorunuz mu var?",
+      "title": "Sık Sorulan",
+      "highlight": "Sorular",
+      "desc": "Think4Ever Marketplace üzerinden işe alım ve çalışma hakkında bilmeniz gereken her şey.",
+      "q1": "Hem müşterilerin hem de serbest çalışanların Think4Ever hesabına ihtiyacı var mı?",
+      "a1": "Evet. İlan verme, başvuru, mesajlaşma ve sözleşmelerin hepsi Think4Ever hesapları üzerinden yürür. Serbest çalışanlar ücretsiz planla başlayabilir.",
+      "q2": "Nasıl ilan veririm?",
+      "a2": "Marketplace'i açın, İşler bölümüne gidin ve İlan ver'e tıklayın. İhtiyacınızı ThinkBrain'e anlatın, Forma uygula'ya tıklayın, ayrıntıları gözden geçirin ve yayınlayın. Ayrıca bir PRD, iş tanımı belgesi veya tasarımlar da ekleyebilirsiniz.",
+      "q3": "Think4Ever projesi olmadan ilan verebilir miyim?",
+      "a3": "Evet. İşi anlatın veya PRD'nizi ekleyin ve yayınlayın. Bir serbest çalışana erişim vermeden önce çalışma alanınızda bir proje oluşturun; böylece işi orada kaydedilir ve size ait olur.",
+      "q4": "Bir projeyi ilana bağlamak onu başvuranlarla paylaşır mı?",
+      "a4": "Hayır. Bir projeyi bağlamak yalnızca ThinkBrain'in ilanı yazmak ve teklifleri puanlamak için onu okumasına izin verir. Erişimli bir sözleşme teklif edip serbest çalışan bunu kabul edene kadar kimse erişim elde etmez.",
+      "q5": "Serbest çalışanlar nasıl seçilir?",
+      "a5": "ThinkBrain her teklifi gereksinimlerinize ve bağladığınız projeye göre puanlar ve puanını açıklar. Son seçimi siz yaparsınız.",
+      "q6": "Fiyatlar ve zaman çizelgeleri nasıl belirlenir?",
+      "a6": "Serbest çalışan tarafından. Serbest çalışanlar yapay zekâ kodlama araçlarıyla kendi hızlarını bilir; bu nedenle genel bir tahmin yerine kendi ücretlerini ve zaman çizelgelerini verirler.",
+      "q7": "Ödeme nasıl işler?",
+      "a7": "Doğrudan sizinle serbest çalışan arasında. Bir sözleşmedeki tutar, her ikiniz için bir kayıttır; bir tahsilat değildir.",
+      "q8": "Bir serbest çalışan hangi erişimi alır ve bu ne zaman sona erer?",
+      "a8": "Yalnızca sözleşmede seçtiğiniz rol, projeler ve erişim türü: çalışma alanınıza giriş, projeye özel bir MCP token'ı veya her ikisi. Sözleşme bittiğinde veya proje tamamlandığında erişim kaldırılır ve token'lar otomatik olarak iptal edilir.",
+      "q9": "Tüm projeyi bir ekibe dış kaynak olarak verebilir miyim?",
+      "a9": "Evet. Tüm projenin dış kaynağa verilmesi, bir ajansın veya ekibin tasarım ve geliştirmeyi uçtan uca yürütmesine olanak tanırken görünürlüğü, denetim izlerini ve nelere erişebileceği üzerindeki kontrolü sizde tutar."
+    }
+  }
+}

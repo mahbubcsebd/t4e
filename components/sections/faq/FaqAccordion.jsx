@@ -79,7 +79,7 @@ export default function FaqAccordion() {
                 >
                   <button
                     onClick={() => toggleItem(idx)}
-                    className="group w-full px-4 py-4 text-left flex items-center justify-between gap-4 font-medium text-sm sm:text-base text-foreground hover:text-primary transition-colors"
+                    className="group w-full px-4 py-4 text-start flex items-center justify-between gap-4 font-medium text-sm sm:text-base text-foreground hover:text-primary transition-colors"
                     aria-expanded={isOpen}
                     aria-label={isOpen ? "Collapse question: " + item.q : "Expand question: " + item.q}
                   >

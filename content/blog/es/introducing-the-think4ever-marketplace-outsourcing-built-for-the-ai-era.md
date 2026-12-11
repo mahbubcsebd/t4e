@@ -1,6 +1,7 @@
 ---
 title: "Presentamos el Marketplace de Think4Ever: outsourcing creado para la era de la IA"
-description: "Externaliza una sola tarea o un proyecto completo dentro de Think4Ever. ThinkBrain redacta la oferta y puntúa las propuestas, y la persona que contratas empieza en tu proyecto sin compartir repositorios ni configurar nada."
+seoTitle: "Think4Ever Marketplace: outsourcing para la era de la IA"
+description: "Externalice una tarea o un proyecto completo en Think4Ever. ThinkBrain redacta la oferta y puntúa propuestas; la persona contratada empieza sin compartir repositorios."
 date: "10 de noviembre de 2026"
 readTime: "7 min de lectura"
 category: "Producto"

@@ -5,7 +5,7 @@ import SectionCard from "@/components/layout/SectionCard";
 import Container from "@/components/layout/Container";
 import Link from "@/components/ui/AppLink";
 import { Button } from "@/components/ui/button";
-import { fillTemplate } from "@/lib/i18n/showcaseTranslations";
+import { fillTemplate } from "@/lib/showcase/helpers";
 import { showcasePath } from "@/lib/showcase/helpers";
 import AppCard from "./AppCard";
 import AppShot from "./AppShot";
@@ -42,7 +42,7 @@ function FilterChips({ ui, options, counts, active, onChange }) {
           }`}
         >
           {filterLabel(ui, id)}
-          <span className="ml-1.5 font-medium opacity-60">{counts[id]}</span>
+          <span className="ms-1.5 font-medium opacity-60">{counts[id]}</span>
         </button>
       ))}
     </div>

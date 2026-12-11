@@ -1,8 +1,8 @@
 ---
 title: 'Cómo: Mover su app de Anything a Think4Ever'
-seoTitle: 'Cómo mover su app de Anything a Think4Ever'
+seoTitle: 'Anything cierra: cómo mover su app de Anything (antes Create) a Think4Ever'
 date: '2026-12-10'
-description: 'Traiga a Think4Ever una aplicación creada con Anything. Expórtela, conecte su propia base de datos Postgres de Neon, publique con HTTPS y siga cambiándola y probándola aquí.'
+description: 'Anything (antes Create) cierra. Traiga a Think4Ever su aplicación creada con Anything: expórtela, conecte su propia base de datos Postgres de Neon, publique con HTTPS y siga cambiándola y probándola aquí.'
 author: 'Sunil'
 category: 'Migration'
 readTime: '10 min de lectura'
@@ -342,4 +342,54 @@ hideThumbnail: true
 
 <p class="mt-4">Lea cómo funciona en la <a href="/docs/production_hardening/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">documentación de Production Hardening</a>.</p>
 
+</section>
+
+<section data-faq>
+<h2 class="text-2xl font-bold text-gray-900 mb-4 mt-10">Preguntas frecuentes</h2>
+<div class="space-y-4">
+<details class="group border border-gray-200 rounded-lg bg-white overflow-hidden">
+<summary class="flex justify-between items-center font-medium cursor-pointer list-none p-4 text-gray-900 hover:bg-gray-50 transition-colors">
+<span>¿Cuándo cierra Anything?</span>
+<span class="transition group-open:rotate-180">
+<svg fill="none" height="24" shape-rendering="geometricPrecision" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24" width="24"><path d="M6 9l6 6 6-6"></path></svg>
+</span>
+</summary>
+<div class="p-4 text-gray-600 border-t border-gray-100">
+<p>Anything (antes Create) apaga su alojamiento el 4 de enero de 2027 y elimina lo que no se haya exportado el 4 de marzo de 2027. Exporte su app antes.</p>
+</div>
+</details>
+<details class="group border border-gray-200 rounded-lg bg-white overflow-hidden">
+<summary class="flex justify-between items-center font-medium cursor-pointer list-none p-4 text-gray-900 hover:bg-gray-50 transition-colors">
+<span>¿Qué necesito para mover mi app de Anything?</span>
+<span class="transition group-open:rotate-180">
+<svg fill="none" height="24" shape-rendering="geometricPrecision" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24" width="24"><path d="M6 9l6 6 6-6"></path></svg>
+</span>
+</summary>
+<div class="p-4 text-gray-600 border-t border-gray-100">
+<p>La exportación de su app desde Anything (un archivo ZIP), una base de datos Postgres propia en Neon (una gratuita basta) y una cuenta de Think4Ever.</p>
+</div>
+</details>
+<details class="group border border-gray-200 rounded-lg bg-white overflow-hidden">
+<summary class="flex justify-between items-center font-medium cursor-pointer list-none p-4 text-gray-900 hover:bg-gray-50 transition-colors">
+<span>¿Mis registros se van con la app?</span>
+<span class="transition group-open:rotate-180">
+<svg fill="none" height="24" shape-rendering="geometricPrecision" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24" width="24"><path d="M6 9l6 6 6-6"></path></svg>
+</span>
+</summary>
+<div class="p-4 text-gray-600 border-t border-gray-100">
+<p>Sí. Think4Ever coloca los registros de su app en su propia base de datos a partir de la exportación de la base de datos de Anything. Si la app tiene cuentas, también crea las tablas del inicio de sesión.</p>
+</div>
+</details>
+<details class="group border border-gray-200 rounded-lg bg-white overflow-hidden">
+<summary class="flex justify-between items-center font-medium cursor-pointer list-none p-4 text-gray-900 hover:bg-gray-50 transition-colors">
+<span>¿Cuánto tarda en publicarse una app de Anything?</span>
+<span class="transition group-open:rotate-180">
+<svg fill="none" height="24" shape-rendering="geometricPrecision" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24" width="24"><path d="M6 9l6 6 6-6"></path></svg>
+</span>
+</summary>
+<div class="p-4 text-gray-600 border-t border-gray-100">
+<p>Alrededor de un minuto después de pulsar Publicar. Think4Ever comprueba primero la dirección de su base de datos, construye las páginas y las funciones, da a la app una dirección con HTTPS y pregunta a la app publicada si arrancó y si su base de datos responde.</p>
+</div>
+</details>
+</div>
 </section>

@@ -1,6 +1,7 @@
 ---
 title: "El contexto no es intención: El Living Blueprint como sistema de registro para software creado con IA"
-description: "Cómo un blueprint vivo y aprobado complementa a los agentes de código de IA, y por qué es una categoría diferente de la búsqueda de código y las wikis de repositorios generadas automáticamente. Documentación viva para software creado con IA."
+seoTitle: "El contexto no es intención: el Living Blueprint para software con IA"
+description: "Cómo un blueprint vivo y aprobado complementa a los agentes de código con IA y por qué difiere de la búsqueda de código y las wikis automáticas de repositorios."
 date: "20 de octubre de 2026"
 readTime: "8 min de lectura"
 category: "Arquitectura"

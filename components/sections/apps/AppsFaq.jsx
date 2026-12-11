@@ -54,7 +54,7 @@ export default function AppsFaq() {
                 >
                   <button
                     onClick={() => toggleItem(idx)}
-                    className="w-full px-5 sm:px-6 py-4 sm:py-5 text-left flex items-center justify-between gap-4 font-bold text-sm sm:text-base text-foreground hover:text-primary transition-colors cursor-pointer"
+                    className="w-full px-5 sm:px-6 py-4 sm:py-5 text-start flex items-center justify-between gap-4 font-bold text-sm sm:text-base text-foreground hover:text-primary transition-colors cursor-pointer"
                     aria-expanded={isOpen}
                   >
                     <span>{item.question}</span>
@@ -77,7 +77,7 @@ export default function AppsFaq() {
                     <div className="px-5 sm:px-6 pb-5 sm:pb-6 text-sm sm:text-base text-muted-foreground leading-relaxed border-t border-border/40 pt-3">
                       {item.type === "table" && Array.isArray(item.rows) ? (
                         <div className="overflow-x-auto rounded-xl border border-border/60 bg-muted/20 my-2">
-                          <table className="w-full text-left text-xs sm:text-sm">
+                          <table className="w-full text-start text-xs sm:text-sm">
                             <tbody>
                               {item.rows.map((row, rIdx) => (
                                 <tr
@@ -111,7 +111,7 @@ export default function AppsFaq() {
                               href="https://portal.think4ever.com"
                               target="_blank"
                               rel="noopener noreferrer"
-                              className="text-primary font-semibold underline underline-offset-4 hover:opacity-80 transition-opacity ml-1"
+                              className="text-primary font-semibold underline underline-offset-4 hover:opacity-80 transition-opacity ms-1"
                             >
                               portal.think4ever.com
                             </Link>

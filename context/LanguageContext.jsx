@@ -1,41 +1,32 @@
 "use client";
 
-import React, { createContext, useContext, useState, useEffect } from "react";
+import React, { createContext, useContext, useEffect, useMemo } from "react";
 import en from "@/dictionaries/en.json";
-
-// English is always bundled (it is the fallback). Other languages are supplied
-// by the route that needs them (see EsLanguageProvider), so en pages stay small.
-const BASE_DICTIONARIES = { en };
+import { DEFAULT_LANG, ENABLED_LOCALES, getLocale, langPrefix } from "@/lib/i18n/config";
 
 const LanguageContext = createContext();
+const LANG_STORAGE_KEY = "think4ever_lang";
+const IS_DEV = process.env.NODE_ENV === "development";
 
-import { usePathname, useRouter } from "next/navigation";
-
-export const availableLanguages = [
-  { code: "en", name: "English", flag: "🇺🇸" },
-  { code: "es", name: "Español", flag: "🇪🇸" },
-  { code: "nl", name: "Nederlands", flag: "🇳🇱", hidden: true },
-];
+export const availableLanguages = ENABLED_LOCALES;
 
 export function getLocalizedPathname(targetLang, currentPath, currentLang) {
   let p = currentPath || "/";
 
-  // Strip current language prefix if it's not 'en'
-  if (currentLang && currentLang !== "en") {
+  // Strip the current language prefix (the default language has none).
+  if (currentLang && currentLang !== DEFAULT_LANG) {
     p = p.replace(new RegExp(`^/${currentLang}(/|$)`), "/");
   }
 
-  // Ensure leading slash
   if (!p.startsWith("/")) {
     p = "/" + p;
   }
 
-  // Add target language prefix if not 'en'
-  if (targetLang && targetLang !== "en") {
-    p = `/${targetLang}${p === "/" ? "/" : p}`;
+  if (targetLang && targetLang !== DEFAULT_LANG) {
+    p = `${langPrefix(targetLang)}${p}`;
   }
 
-  // Ensure trailing slash for static export compatibility (trailingSlash: true)
+  // Trailing slash for static export compatibility (trailingSlash: true).
   if (!p.endsWith("/") && !p.includes(".")) {
     p += "/";
   }
@@ -43,74 +34,76 @@ export function getLocalizedPathname(targetLang, currentPath, currentLang) {
   return p;
 }
 
-export function LanguageProvider({ children, dictionaries = BASE_DICTIONARIES }) {
-  const pathname = usePathname();
-  const router = useRouter();
-
-  let language = "en";
-  if (pathname) {
-    const segments = pathname.split("/").filter(Boolean);
-    if (segments.length > 0 && dictionaries[segments[0]] && segments[0] !== "en") {
-      language = segments[0];
-    }
+function lookup(dict, keys) {
+  let current = dict;
+  for (const key of keys) {
+    if (current == null || current[key] === undefined) return undefined;
+    current = current[key];
   }
+  return current;
+}
+
+// Not every page exists in every language (blog/tutorial translations):
+// fall back to the language's home page when the target is missing.
+async function resolveTargetPath(targetPath, targetLang) {
+  try {
+    const res = await fetch(targetPath, { method: "HEAD" });
+    if (res.ok) return targetPath;
+  } catch (error) {
+    console.warn("Language switch: could not check", targetPath, error);
+    return targetPath;
+  }
+  return `${langPrefix(targetLang)}/`;
+}
+
+// Root layout: English. app/[lang]/layout.js wraps other languages with
+// their own dictionary (see context/lang/), English stays the fallback.
+export function LanguageProvider({ children, lang = DEFAULT_LANG, dictionary = en }) {
+  const language = lang;
+  const locale = getLocale(language);
 
   useEffect(() => {
-    document.documentElement.lang = language;
-  }, [language]);
+    document.documentElement.lang = locale.htmlLang;
+    document.documentElement.dir = locale.dir;
+  }, [locale]);
 
-  const setLanguage = (lang) => {
-    if (!availableLanguages.some((l) => l.code === lang)) return;
-    try {
-      localStorage.setItem("think4ever_lang", lang);
-    } catch (e) {}
-    
-    if (lang === language) return;
-    
-    const currentPath = typeof window !== "undefined" ? window.location.pathname : (pathname || "/");
-    const targetPath = getLocalizedPathname(lang, currentPath, language);
-    const search = typeof window !== "undefined" ? window.location.search : "";
-    const hash = typeof window !== "undefined" ? window.location.hash : "";
-    const finalUrl = `${targetPath}${search}${hash}`;
-
-    // Native browser navigation ensures fresh static HTML load and avoids
-    // Next.js client-side Flight (.txt) routing issues on cPanel/WAF
-    if (typeof window !== "undefined") {
-      window.location.href = finalUrl;
-    } else {
-      router.push(finalUrl);
-    }
-  };
-
-  // Helper to fetch nested key, e.g. t('nav.product')
-  const t = (path, defaultValue) => {
-    const dict = dictionaries[language] || dictionaries["en"];
-    const keys = path.split(".");
-    let current = dict;
-    for (const key of keys) {
-      if (current && current[key] !== undefined) {
-        current = current[key];
-      } else {
-        // Fallback to English if key missing in target lang
-        let fallback = dictionaries["en"];
-        for (const fk of keys) {
-          if (fallback && fallback[fk] !== undefined) {
-            fallback = fallback[fk];
-          } else {
-            return defaultValue !== undefined ? defaultValue : path;
-          }
-        }
-        return fallback;
+  const value = useMemo(() => {
+    const setLanguage = async (target) => {
+      if (!availableLanguages.some((l) => l.code === target)) return;
+      try {
+        localStorage.setItem(LANG_STORAGE_KEY, target);
+      } catch (error) {
+        console.warn("Language switch: localStorage unavailable", error);
       }
-    }
-    return current;
-  };
+      if (target === language) return;
 
-  return (
-    <LanguageContext.Provider value={{ language, setLanguage, t, availableLanguages, getLocalizedPathname }}>
-      {children}
-    </LanguageContext.Provider>
-  );
+      const { pathname, search, hash } = window.location;
+      const targetPath = await resolveTargetPath(
+        getLocalizedPathname(target, pathname, language),
+        target,
+      );
+      // Full page load: fresh static HTML, avoids Flight (.txt) routing issues on cPanel/WAF.
+      // eslint-disable-next-line @next/next/no-location-assign-relative-destination
+      window.location.href = `${targetPath}${search}${hash}`;
+    };
+
+    // Nested key lookup, e.g. t('nav.product'). Missing keys fall back to English.
+    const t = (path, defaultValue) => {
+      const keys = path.split(".");
+      const own = lookup(dictionary, keys);
+      if (own !== undefined) return own;
+      const fallback = lookup(en, keys);
+      if (IS_DEV && language !== DEFAULT_LANG) {
+        console.warn(`[i18n] missing "${path}" in ${language}`);
+      }
+      if (fallback !== undefined) return fallback;
+      return defaultValue !== undefined ? defaultValue : path;
+    };
+
+    return { language, setLanguage, t, availableLanguages, getLocalizedPathname };
+  }, [language, dictionary]);
+
+  return <LanguageContext.Provider value={value}>{children}</LanguageContext.Provider>;
 }
 
 export function useLanguage() {

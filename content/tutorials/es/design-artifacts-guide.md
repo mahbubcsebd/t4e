@@ -1,6 +1,6 @@
 ---
 title: "Poner el Blueprint en Marcha"
-description: "Cómo utilizar los artefactos de diseño que genera Think4Ever, por fase del SDLC y por rol: requisitos, flujos, reglas, datos, arquitectura, diseños de UI e informes de preparación, con ejemplos reales."
+description: "Cómo usar los artefactos de diseño de Think4Ever por fase del SDLC y rol: requisitos, flujos, reglas, datos, arquitectura, diseños de UI e informes, con ejemplos reales."
 category: "Design & Build"
 readTime: "8 min de lectura"
 hideThumbnail: true

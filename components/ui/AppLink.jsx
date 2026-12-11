@@ -1,7 +1,10 @@
 import NextLink from "next/link";
+import { NON_DEFAULT_LANGS } from "@/lib/i18n/config";
 
 // Blog and tutorial pages are always opened with a plain <a> (full page load).
-const PLAIN_ANCHOR_PATH = /^(\/(es|nl))?\/(blog|tutorials)(\/|\?|#|$)/;
+const PLAIN_ANCHOR_PATH = new RegExp(
+  String.raw`^(/(${NON_DEFAULT_LANGS.join("|")}))?/(blog|tutorials)(/|\?|#|$)`,
+);
 
 // Static export serves RSC prefetch files at a different path than Next requests,
 // so viewport prefetching only produces 404s. Navigation itself is unaffected.

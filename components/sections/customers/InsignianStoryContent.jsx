@@ -17,20 +17,17 @@ import {
   Layers,
   LineChart,
 } from "lucide-react";
-import { customersTranslations } from "@/lib/i18n/customersTranslations";
+import { localePath } from "@/lib/i18n/config";
 
-export default function InsignianStoryContent() {
+// copy = lib/i18n/customers/{lang}.js, passed by the server page so only one language ships.
+export default function InsignianStoryContent({ copy }) {
   const { language } = useLanguage();
   const { openAuthModal } = useAuthModal();
-  const dict = customersTranslations[language === "es" ? "es" : "en"] || customersTranslations.en;
+  const dict = copy;
   const t = dict.insignian;
   const common = dict.common;
 
-  const localizeHref = (href) => {
-    if (!href.startsWith("/")) return href;
-    if (language === "en") return href;
-    return `/${language}${href}`;
-  };
+  const localizeHref = (href) => (href.startsWith("/") ? localePath(language, href) : href);
 
   return (
     <div className="py-6 md:py-10 space-y-8 sm:space-y-12">
@@ -166,7 +163,7 @@ export default function InsignianStoryContent() {
                   </p>
 
                   <div className="overflow-x-auto rounded-2xl border border-border bg-card shadow-xs">
-                    <table className="w-full text-left text-sm">
+                    <table className="w-full text-start text-sm">
                       <thead className="bg-muted/70 border-b border-border text-foreground font-bold text-xs uppercase tracking-wider">
                         <tr>
                           <th className="py-3 px-4 whitespace-nowrap">{t.tableThStep}</th>
@@ -264,7 +261,7 @@ export default function InsignianStoryContent() {
                   </p>
 
                   <div className="overflow-x-auto rounded-2xl border border-border bg-card shadow-xs">
-                    <table className="w-full text-left text-sm">
+                    <table className="w-full text-start text-sm">
                       <thead className="bg-muted/70 border-b border-border text-foreground font-bold text-xs uppercase tracking-wider">
                         <tr>
                           <th className="py-3 px-4 whitespace-nowrap">{t.resultsThArea}</th>

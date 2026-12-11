@@ -1,5 +1,5 @@
 # think4ever-new
-Think4Ever marketing/landing site (blog, tutorials, customers, pricing, marketplace, auth modal, i18n en/es).
+Think4Ever marketing/landing site (blog, tutorials, customers, pricing, marketplace, auth modal, i18n en/es + 13 planned).
 
 ## Stack
 Next.js 16.3.1 (App Router), React 19, JavaScript (jsconfig), Tailwind v4, shadcn/radix, framer-motion, npm
@@ -9,6 +9,7 @@ Next.js 16.3.1 (App Router), React 19, JavaScript (jsconfig), Tailwind v4, shadc
 - build: npm run build (static export to out/; upload out/ incl. hidden .htaccess)
 - lint: npx eslint <files>
 - test: app has none; scripts: npm run test:scripts
+- i18n:check: translation parity vs en (keys, placeholders, md tags, wiring)
 - seo:check: audits live site -> reports/ (weekly via .github/workflows/site-health.yml)
 - stats: PostHog page view report -> reports/ (needs POSTHOG_PERSONAL_API_KEY in .env.local)
 - public/t4e-analytics.js is a copy of the portal's /public/js/t4e-analytics.js; keep identical and bump ?v in app/layout.js
@@ -23,11 +24,12 @@ Next.js 16.3.1 (App Router), React 19, JavaScript (jsconfig), Tailwind v4, shadc
 
 ## Conventions
 - Read node_modules/next/dist/docs before using Next APIs.
-- Copy lives in dictionaries (EN/ES/NL) — update all.
-- What's new page content lives in content/whats-new/{en,es,nl}.json (add new month at top of `months` in all three).
+- i18n: follow the `site-translation` skill (.claude/skills/site-translation/) for any copy change or new language. Language list = lib/i18n/config.js (never hardcode "es"; use localePath/ENABLED_LANGS). Copy: dictionaries/, lib/i18n/{customers,showcase}/{lang}.js (server only, passed to client as props). `npm run i18n:check -- <lang>` must pass. Use logical Tailwind classes (ms/me/ps/pe/text-start) for RTL. nl is retired.
+- What's new page content lives in content/whats-new/{lang}.json (add new month at top of `months` in every enabled language).
 
 @AGENTS.md
 
 <!-- claude-kit:setup v1 -->
 - Home hero news ticker: copy in dictionaries (newsTicker.items, **bold** = orange word), variant/storage key in lib/newsTicker.js, component in components/layout/NewsTicker.jsx.
 - Showcase (/showcase/, en+es): apps in lib/showcase/apps.js (add a record + screenshot in public/images/showcase/), copy in lib/i18n/showcaseTranslations.js, settings in lib/showcase/config.js. Sitemap picks new apps up automatically; add to public/llms.txt by hand.
+- /compare/ai-app-builders/ = hand-written static HTML in public/compare/ (EN only; listed in app/sitemap.js + public/llms.txt by hand). public/.htaccess has www->apex and /tutorials/ -> /resources/ redirects.

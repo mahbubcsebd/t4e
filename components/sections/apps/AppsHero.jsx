@@ -18,7 +18,7 @@ export default function AppsHero() {
       <div className="max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
           {/* Left Column: Copy & Actions */}
-          <div className="lg:col-span-6 xl:col-span-6 text-center lg:text-left">
+          <div className="lg:col-span-6 xl:col-span-6 text-center lg:text-start">
             <Eyebrow className="mb-4">
               {t("appsPage.hero.eyebrow", "Think4Ever apps")}
             </Eyebrow>

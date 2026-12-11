@@ -1,5 +1,5 @@
 import Link from "@/components/ui/AppLink";
-import { fillTemplate } from "@/lib/i18n/showcaseTranslations";
+import { fillTemplate } from "@/lib/showcase/helpers";
 import { showcasePath } from "@/lib/showcase/helpers";
 import AppShot from "./AppShot";
 import { AppTags, MakerLine } from "./AppBits";

@@ -44,7 +44,7 @@ export default function ContextGapSection() {
         {t("contextGap.titleAfter")}
       </h2>
 
-      <table className="mt-7 w-full overflow-hidden rounded-2xl border-[1.5px] border-slate-200 bg-white text-left shadow-[0_10px_30px_-12px_rgba(11,27,58,.18)] max-md:block [border-collapse:separate] [border-spacing:0]">
+      <table className="mt-7 w-full overflow-hidden rounded-2xl border-[1.5px] border-slate-200 bg-white text-start shadow-[0_10px_30px_-12px_rgba(11,27,58,.18)] max-md:block [border-collapse:separate] [border-spacing:0]">
         <caption className="sr-only">{t("contextGap.caption")}</caption>
         <thead className="max-md:hidden">
           <tr>

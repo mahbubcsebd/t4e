@@ -1,0 +1,1453 @@
+{
+  "links": {
+    "tasks": "Dokümanlar: Görevler",
+    "share": "Dokümanlar: Görüntüleme ve Paylaşma",
+    "skills": "Dokümanlar: Agent Skills",
+    "mcp": "Dokümanlar: Think MCP",
+    "mcpOverview": "Dokümanlar: MCP kurulum kılavuzları",
+    "mcpCursor": "Dokümanlar: Cursor",
+    "thinkp": "Dokümanlar: .thinkp içe aktarma",
+    "api": "Dokümanlar: Think API",
+    "agentDocs": "Dokümanlar: Ajan Belgeleri",
+    "apps": "Uygulamaları edinin",
+    "users": "Dokümanlar: Kullanıcılar",
+    "onboarding": "Dokümanlar: Başlarken",
+    "market": "Dokümanlar: Marketplace",
+    "lang": "Dokümanlar: Diller",
+    "hard": "Dokümanlar: Üretim Sağlamlaştırma",
+    "analyze": "Dokümanlar: Tersine Mühendislik",
+    "create": "Dokümanlar: Yeni proje oluşturma",
+    "reqDocs": "Dokümanlar: Gereksinim Belgeleri",
+    "quality": "Dokümanlar: Kod Kalitesi",
+    "ui": "Dokümanlar: Arayüz Tasarımı",
+    "jira": "Dokümanlar: Jira",
+    "theme": "Dokümanlar: Temalar",
+    "sidekick": "Dokümanlar: Sidekick",
+    "settings": "Dokümanlar: Proje Ayarları",
+    "concept": "Dokümanlar: Kavram",
+    "eco": "Dokümanlar: Entegrasyonlar",
+    "integrations": "Tüm entegrasyonlar",
+    "dev": "Dokümanlar: Developer Mode",
+    "run": "Dokümanlar: Uygulamayı çalıştırma",
+    "publicAccess": "Dokümanlar: Herkese açık erişim",
+    "vscode": "Dokümanlar: VS Code",
+    "intent": "Dokümanlar: Niyetten Tasarım",
+    "issues": "Dokümanlar: Sorunlar",
+    "kb": "Dokümanlar: Bilgi tabanı",
+    "feedback": "Dokümanlar: Geri bildirim",
+    "req": "Dokümanlar: Gereksinimler",
+    "keys": "Dokümanlar: API Anahtarları",
+    "collab": "Dokümanlar: İş Birliği",
+    "others": "Dokümanlar: Değişiklik Geçmişi",
+    "portal": "Dokümanlar: Portal",
+    "intro": "Dokümanlar: Designer",
+    "roles": "Dokümanlar: Roller ve İzinler",
+    "diagrams": "Dokümanlar: Teknik Diyagramlar",
+    "testing": "Dokümanlar: Test",
+    "vc": "Dokümanlar: Sürüm Kontrolü",
+    "summary": "Dokümanlar: Kavram Özeti",
+    "funcArch": "Dokümanlar: İşlevsel Mimari",
+    "tClaude": "Eğitim: Think'te Tasarlayın, Claude'da Kodlayın",
+    "tCodex": "Eğitim: Think'te Tasarlayın, Codex'te Kodlayın",
+    "tHarden": "Eğitim: \"Vibe-coded\" uygulamaları üretime hazır hale getirin",
+    "tTeam": "Eğitim: Ortak geliştirici ekleyin",
+    "tExisting": "Eğitim: Mevcut kodu plana dönüştürün",
+    "tIntent": "Eğitim: Niyetten uygulama oluşturun",
+    "bCursor": "Blog: Cursor ile oluşturduğumuz panomuz",
+    "bMarket": "Blog: Marketplace'i tanıtıyoruz",
+    "bHarden": "Blog: Prototipten üretime",
+    "bCodeViz": "Blog: Gerçek kod tabanları için kod görselleştirme",
+    "bOneSpec": "Blog: Tek spesifikasyon, her ajan",
+    "tRocket": "Eğitim: Rocket uygulamanızı taşıyın",
+    "tQuantum": "Eğitim: Kuantum Sonrası Güvenlik Geçişi"
+  },
+  "months": [
+    {
+      "id": "december-2026",
+      "month": "Aralık",
+      "year": 2026,
+      "count": 17,
+      "title": "Çevrimiçi yayınlayın. Her sürümü saklayın.",
+      "summary": "Uygulamalar kendi adreslerinde yayına girer; başka yapay zekâ oluşturuculardan gelenler de dahil. Dosyalarınızın her sürümü saklanır, plan gözünüzün önünde yazılır ve kodunuz kuantum sonrası standartlara hazırlanabilir.",
+      "features": [
+        {
+          "category": "Run",
+          "title": "Publish App",
+          "description": "Bir web uygulamasını doğrudan çalışma alanından kendi adresinde, adınız.thinkapp.ai üzerinde yayına alın. Tek tıkla çevrimdışı yapın veya yeniden yayınlayın ya da kendi alan adınızı kullanın.",
+          "links": [
+            "publicAccess"
+          ]
+        },
+        {
+          "category": "Run",
+          "title": "Lovable, Rocket veya Emergent uygulamanızı getirin",
+          "description": "Başka bir yapay zekâ oluşturucuda yapılmış bir uygulamayı içe aktarın. Platform onu tanır, kendi Supabase veya MongoDB'nizi bağlar ve sunucu tarafı dahil bütün olarak yayına alır.",
+          "links": [
+            "tRocket"
+          ]
+        },
+        {
+          "category": "Build",
+          "title": "Dosyalarınızın her sürümü saklanır",
+          "description": "Ajanlar çalıştıktan sonra ve her yayından sonra bir sürüm kendiliğinden kaydedilir. Sürümler'i açın ve herhangi birine dönün; şu anki halinizi önce saklarız.",
+          "links": [
+            "vc"
+          ]
+        },
+        {
+          "category": "Security",
+          "title": "Kuantum Sonrası Güvenlik Geçişi",
+          "description": "Kodunuzda bir kuantum bilgisayarın kırdığı her şifreleme kullanımını bulun, NIST veya CNSA 2.0 kapsamında yerine neyin geçtiğini görün ve ajanların kodu, her değişikliğin gerekçesiyle birlikte değiştirmesine izin verin.",
+          "links": [
+            "tQuantum"
+          ]
+        },
+        {
+          "category": "Plan",
+          "title": "Koddan plan, üç düzeyde",
+          "description": "Mevcut kod plana dönüştürülmeden önce Hızlı, Ayrıntılı veya Derin'i seçin. Derin'de her girdi koda karşı kontrol edilir ve düzeltilir.",
+          "links": [
+            "analyze",
+            "tExisting"
+          ]
+        },
+        {
+          "category": "Plan",
+          "title": "Planın yazılışını izleyin",
+          "description": "Canlı bir görünüm, yazılırken her ekranı, akışı ve kuralı adıyla gösterir. Sohbetle yapılan bir değişiklikte nelerin eklendiğini, değiştirildiğini ve kaldırıldığını gösterir.",
+          "links": [
+            "concept"
+          ]
+        },
+        {
+          "category": "Plan",
+          "title": "Plandaki menüler",
+          "description": "Uygulamanızın menüleri, açtıkları ekranlarla birlikte tuvalde gösterilir. İçe aktarılan kod gerçek menülerini getirir ve arayüz oluşturma bunları birebir izler.",
+          "links": [
+            "concept"
+          ]
+        },
+        {
+          "category": "Build",
+          "title": "Dal araçları: DEV'den UAT'a, PROD'a",
+          "description": "Bir projenin dalını tek işlemde değiştirin ve değişiklikleri önce önizleyerek bir daldan diğerine taşıyın. Korumalı dallar, herhangi bir işlemden önce onay ister.",
+          "links": [
+            "vc"
+          ]
+        },
+        {
+          "category": "Plan",
+          "title": "Proje Planı",
+          "description": "Plan, görev panosunda bir plana dönüşür: aşama başına bir görev, öğe başına bir görev ve ilk aşama için ayrıntılı alt görevler. Yazdırılmaya hazır bir plan belgesi hazırlanır.",
+          "links": [
+            "tasks"
+          ]
+        },
+        {
+          "category": "Plan",
+          "title": "Gereksinimler koda karşı kontrol edilir",
+          "description": "Gereksinim Boşluk Analizi artık her gereksinimi kanıt olarak dosyalar ve satırlarla koda karşı da arar. Nelerin istendiğini, nelerin planlandığını ve nelerin gerçekten oluşturulduğunu görürsünüz.",
+          "links": [
+            "req"
+          ]
+        }
+      ],
+      "also": [
+        {
+          "text": "Sunucu işlevleri ve anahtarları"
+        },
+        {
+          "text": "Yayınlanan uygulamalar için bir test ajanı"
+        },
+        {
+          "text": "Her plan öğesinin nereden geldiği"
+        },
+        {
+          "text": "Kodlama aracınızdan menüler ve yayınlama",
+          "link": "mcp"
+        },
+        {
+          "text": "Sağlamlaştırma incelemesi dalını belirtir",
+          "link": "hard"
+        },
+        {
+          "text": "Claude Fable 5.2"
+        },
+        {
+          "text": "Proje listesinden bir proje dosyasını içe aktarın",
+          "link": "thinkp"
+        }
+      ]
+    },
+    {
+      "id": "november-2026",
+      "month": "Kasım",
+      "year": 2026,
+      "count": 20,
+      "title": "Kontrol edin. Kilitleyin. Paylaşın.",
+      "summary": "İşi kontrol etme ve koruma araçları: planın ne kadarının gerçekten kodda olduğunu görün, planı istenenle karşılaştırın, üzerinde anlaşılmış bir tasarımı dondurun ve tıklanabilir bir önizleme paylaşın.",
+      "features": [
+        {
+          "category": "Build",
+          "title": "Boşluk Analizi",
+          "description": "Planın ne kadarı gerçekten kodda? Her kavram öğesi bir yüzde alır; nelerin oluşturulduğu, nelerin eksik olduğu ve kanıt olarak kod gösterilir.",
+          "links": [
+            "tasks"
+          ]
+        },
+        {
+          "category": "Build",
+          "title": "Bulgulardan görevlere",
+          "description": "Analizi bir aşama veya bir görev için çalıştırın, eksik olanları görevlere dönüştürün ve bir düzeltmeden sonra önceki ve şimdiki durumu karşılaştırın.",
+          "links": [
+            "tasks"
+          ]
+        },
+        {
+          "category": "Plan",
+          "title": "Gereksinim Boşluk Analizi",
+          "description": "Gereksinim belgelerinizi ekleyin ve plan ile karşılaştırın. İki liste döner: istenen ama eksik olanlar ve kimsenin istemediği hâlde eklenenler.",
+          "links": [
+            "req"
+          ]
+        },
+        {
+          "category": "Design",
+          "title": "Ekran Görünümü Kontrolü",
+          "description": "Tasarlanan her ekran, çalışan uygulamanın aynı ekranıyla karşılaştırılır. Düzeltilmesini istediğiniz farkları işaretleyin ve Developer Agent'a devredin.",
+          "links": [
+            "ui"
+          ]
+        },
+        {
+          "category": "Plan",
+          "title": "Tasarımı Kilitle",
+          "description": "Kavramı, arayüz ekranlarını ve gereksinimleri dondurun. Siz kilidi açana kadar kimse ve hiçbir şey bunları değiştiremez: ne bir ekip arkadaşı ne de bir yapay zekâ.",
+          "links": []
+        },
+        {
+          "category": "Design",
+          "title": "İçe aktarılan projeler gerçek ekranlarını alır",
+          "description": "Mevcut kodu getirin; platform, uygulamanın kendi ekranlarını özgün görünümüyle ve kavrama bağlı olarak yeniden oluşturur.",
+          "links": [
+            "analyze",
+            "tExisting"
+          ]
+        },
+        {
+          "category": "Share",
+          "title": "Etkileşimli önizleme bağlantısı",
+          "description": "Yalnızca ekranların tam ekran, tıklanabilir bir önizlemesini paylaşın. Düğmeler ve gezinme çalışır; başka hiçbir şey gösterilmez.",
+          "links": [
+            "share"
+          ]
+        },
+        {
+          "category": "Team",
+          "title": "Şirket Agent Skills",
+          "description": "Şirketinizin kalıcı talimatlarını bir kez yazın. Her ajan bunları her projede izler.",
+          "links": [
+            "skills"
+          ]
+        },
+        {
+          "category": "Connect",
+          "title": "Kodlama aracınızdan daha fazlası",
+          "description": "Claude Code, Cursor veya Codex'ten kavramı öğe öğe düzenleyin, tüm görev panosunu çalıştırın ve bir Boşluk Analizi başlatın.",
+          "links": [
+            "mcp"
+          ]
+        },
+        {
+          "category": "Share",
+          "title": "Dışa aktarma tasarımın tamamını taşır",
+          "description": "Bir .thinkp dosyası artık stilleri, menüleri, görselleri ve belgeleri içerir ve yeni bir proje olarak içe aktarılabilir.",
+          "links": [
+            "thinkp"
+          ]
+        },
+        {
+          "category": "Team",
+          "title": "Her yerde geçerli dokuz ekip rolü",
+          "description": "Yöneticiden Görüntüleyiciye: bir rol artık bir kişinin çalışma alanında, Developer Mode'da, Sidekick üzerinden ve bir kodlama aracından gerçekte neler yapabileceğini belirler. Her ekip yalnızca kendi projelerini görür.",
+          "links": [
+            "roles"
+          ]
+        },
+        {
+          "category": "Build",
+          "title": "Dalınızı seçin; Commit hiçbir işi kaybetmez",
+          "description": "Bir projenin çalıştığı dalı seçin veya yenisini oluşturun. Güncelle ve Commit, depo ilerlemiş olsa bile işlenmemiş çalışmanızı güvende tutar.",
+          "links": [
+            "vc"
+          ]
+        }
+      ],
+      "also": [
+        {
+          "text": "Sağlamlaştırma bulguları görev olur",
+          "link": "hard"
+        },
+        {
+          "text": "Her sağlamlaştırma kontrolü için bir yüzde",
+          "link": "hard"
+        },
+        {
+          "text": "Yeni bir fikir önce tam bir analiz alır",
+          "link": "intent"
+        },
+        {
+          "text": "Developer Agent çalışma alanını bilir",
+          "link": "dev"
+        },
+        {
+          "text": "Token'ları yönetin, Cursor'a ekleyin",
+          "link": "mcpCursor"
+        },
+        {
+          "text": "Daha net aşamalar"
+        },
+        {
+          "text": "Belgeler projenizin adını taşır"
+        },
+        {
+          "text": "Gezgin: tümünü daralt, tümünü genişlet"
+        }
+      ]
+    },
+    {
+      "id": "october-2026",
+      "month": "Ekim",
+      "year": 2026,
+      "count": 13,
+      "title": "Araçlarınıza açık",
+      "summary": "Yapay zekâ kodlama aracınız bir uygulamayı think4ever bulutunda oluşturup çalıştırabilir, uygulama web'in yaptığı hemen her şeyi kapsar ve raporlar hazırlanmış iş belgeleri gibi okunur.",
+      "features": [
+        {
+          "category": "Connect",
+          "title": "Kodlama aracınızdan oluşturun ve çalıştırın",
+          "description": "Claude Code, Cursor veya Codex; dosya yazabilir, paket kurabilir, uygulamayı başlatabilir, günlüklerini okuyabilir ve think4ever bulutunda yayınlayabilir.",
+          "links": [
+            "mcp",
+            "tClaude",
+            "tCodex",
+            "bCursor"
+          ]
+        },
+        {
+          "category": "Connect",
+          "title": "Public API 1.0",
+          "description": "API artık çalışma alanının neredeyse tamamını kapsıyor: kod içe aktarma, sürüm kontrolü, belgeler, tartışmalar, paylaşım bağlantıları ve daha fazlası.",
+          "links": [
+            "api"
+          ]
+        },
+        {
+          "category": "AI",
+          "title": "Analitik iş raporları",
+          "description": "Grafikler, tablolar ve sade iş diliyle yazılmış sonuçlar içeren on bir rapor türü. Bağlantıyla paylaşın veya PDF olarak indirin.",
+          "links": [
+            "agentDocs"
+          ]
+        },
+        {
+          "category": "App",
+          "title": "Uygulama tam bir istemci olur",
+          "description": "1.0.1 sürümü, web çalışma alanının yaptığı hemen her şeyi sekiz dilde ve bir Windows yükleyicisiyle kapsar.",
+          "links": [
+            "apps"
+          ]
+        },
+        {
+          "category": "Team",
+          "title": "Yeni ekip üyeleri için düzgün bir karşılama",
+          "description": "Yeni bir üye bir karşılama e-postası alır ve ilk girişte kendi parolasını seçer. Ayrıntılar, roller ve proje erişimi tek adımda ayarlanır.",
+          "links": [
+            "users",
+            "tTeam"
+          ]
+        },
+        {
+          "category": "Account",
+          "title": "“Ne oluşturmak istiyorsunuz?” sorusuyla başlayın",
+          "description": "İlk sayfada yolunuzu seçin. Yanıtınız kayıt sürecinde sizinle ilerler ve çalışma alanı o adımda açılır.",
+          "links": [
+            "onboarding"
+          ]
+        },
+        {
+          "category": "Account",
+          "title": "E-postayla gelen kodla giriş yapın",
+          "description": "Parola gerekmez: altı haneli bir kod sizi giriş yaptırır. Parola kuralları da daha basit.",
+          "links": []
+        },
+        {
+          "category": "Marketplace",
+          "title": "Eksiksiz bir işe alım iş akışı",
+          "description": "Tek bir işe birden çok serbest çalışan alın, teklifleri numaralı sürümler olarak gözden geçirin ve sohbette ortak bir etkinlik zaman çizelgesini izleyin.",
+          "links": [
+            "market",
+            "bMarket"
+          ]
+        }
+      ],
+      "also": [
+        {
+          "text": "İçe aktarılan kod tamamen okunur"
+        },
+        {
+          "text": "Adım adım kılavuzlar"
+        },
+        {
+          "text": "Ajan görevleri sizin modelinizi kullanır"
+        },
+        {
+          "text": "Uygulamada Sidekick ekstraları"
+        },
+        {
+          "text": "Yeni logo; görseller yerinde kalır"
+        }
+      ]
+    },
+    {
+      "id": "september-2026",
+      "month": "Eylül",
+      "year": 2026,
+      "count": 11,
+      "title": "Sizin diliniz. Üretime hazır.",
+      "summary": "Ürünün tamamı sekiz dilde, mevcut kod için bir yayına alma incelemesi ve projenizi tanıyan bir marketplace.",
+      "marker": "Üç ay önce mi buradaydınız? Bu çizginin üstündeki her şey sizin için yeni.",
+      "features": [
+        {
+          "category": "Workspace",
+          "title": "Sekiz dil",
+          "description": "İngilizce, İspanyolca, Portekizce, Fransızca, Almanca, Hintçe, Felemenkçe ve sağdan sola düzenli Arapça. Tek bir seçim sizi her yerde takip eder.",
+          "links": [
+            "lang"
+          ]
+        },
+        {
+          "category": "AI",
+          "title": "Yapay zekâ sizin dilinizde yanıt verir",
+          "description": "Sidekick, geliştirme sohbeti ve tasarım sohbeti seçtiğiniz dilde yanıt verir. E-postalar ve bildirimler de onu izler.",
+          "links": [
+            "lang"
+          ]
+        },
+        {
+          "category": "Build",
+          "title": "Üretim Sağlamlaştırma",
+          "description": "Kodunuz için bir yayına alma incelemesi: 9 alanda 39 kontrol, bir puan ve A–E notu; her kontrol için kanıt ve önerilen bir düzeltmeyle.",
+          "links": [
+            "hard",
+            "tHarden",
+            "bHarden"
+          ]
+        },
+        {
+          "category": "Build",
+          "title": "Bulguları tek tıkla düzeltin",
+          "description": "Bulguları think4ever ajanlarına devredin veya Claude Code, Cursor ya da Codex için hazır bir düzeltme isteği kopyalayın. İncelemeyi PDF olarak indirin.",
+          "links": [
+            "hard"
+          ]
+        },
+        {
+          "category": "Build",
+          "title": "İçe aktarılan kod daha iyi anlaşılır",
+          "description": "Teknoloji kodunuzdan algılanır. React, Next.js, Remix, Supabase ve Firebase projeleri doğru tanımlanır.",
+          "links": [
+            "analyze"
+          ]
+        },
+        {
+          "category": "Marketplace",
+          "title": "Projenizi tanıyan işe alım",
+          "description": "“Ask Think” iş ilanını projenizden hazırlar ve her teklif, güçlü yönleri ve endişeleriyle bir yapay zekâ uygunluk puanı alır.",
+          "links": [
+            "market"
+          ]
+        },
+        {
+          "category": "Marketplace",
+          "title": "Bir serbest çalışanın tam olarak ihtiyaç duyduğu erişim",
+          "description": "Bir sözleşme, seçilen projeler için bir çalışma alanı girişi veya serbest çalışanın kendi kodlama aracı için bir token verir. Kendiliğinden sona erer.",
+          "links": [
+            "market"
+          ]
+        },
+        {
+          "category": "AI",
+          "title": "Claude Opus 5.5 ve hızlı model değiştirme",
+          "description": "Yeni bir üst düzey model. Bir model sürekli başarısız olursa, bir açılır pencere yalnızca o tür işi iki tıkla başka bir modele taşır.",
+          "links": [
+            "settings"
+          ]
+        }
+      ],
+      "also": [
+        {
+          "text": "Tasarım önizlemesinde metni düzenleyin"
+        },
+        {
+          "text": "Profiller, değerlendirmeler ve kayıtlı aramalar"
+        },
+        {
+          "text": "Çalışma alanından marketplace"
+        }
+      ]
+    },
+    {
+      "id": "august-2026",
+      "month": "Ağustos",
+      "year": 2026,
+      "count": 16,
+      "title": "Fikirden çalışan uygulamaya net bir yol",
+      "summary": "Bir başlangıç sihirbazı, bir “Sırada ne var?” panosu, kendi müşterileriniz için paylaşım bağlantıları, gerçek PDF ve Word dosyaları ve başarısız olmak yerine duraklayan geliştirmeler.",
+      "features": [
+        {
+          "category": "Workspace",
+          "title": "Başlangıç sihirbazı",
+          "description": "Yeni bir proje tek bir soru sorar: mevcut kodu mu analiz edeceksiniz, yoksa bir fikirden mi tasarlayacaksınız? Sonra sizi oraya götürür.",
+          "links": [
+            "create"
+          ]
+        },
+        {
+          "category": "Workspace",
+          "title": "“Sırada ne var?” panosu",
+          "description": "Kavramdan çalışan uygulamaya beş adım; her biri tamamlandı, devam ediyor veya hazır olarak işaretlenir. Başlatmak için bir adıma tıklayın.",
+          "links": []
+        },
+        {
+          "category": "Share",
+          "title": "View & Share",
+          "description": "Projenin temiz, salt okunur bir görünümünü, hesabı olmayan kişiler için bağlantıyla paylaşın. Bölümleri ve bir son kullanma tarihini siz seçersiniz.",
+          "links": [
+            "share"
+          ]
+        },
+        {
+          "category": "Share",
+          "title": "Gerçek PDF ve Word dosyaları",
+          "description": "Gereksinim belgelerini ve İşlevsel Mimariyi .pdf ve .docx olarak, gereksinim metnini ise beş biçimde dışa aktarın.",
+          "links": [
+            "reqDocs"
+          ]
+        },
+        {
+          "category": "Build",
+          "title": "Başarısız olmak yerine duraklayan geliştirmeler",
+          "description": "Bir tasarımdan uygulama oluşturmak çok daha hızlı ve başarısız olan bir adım planı duraklatır; böylece devam ettirebilirsiniz.",
+          "links": [
+            "tasks"
+          ]
+        },
+        {
+          "category": "Build",
+          "title": "Kod Kalitesi taraması",
+          "description": "Projeyi hatalar, güvenlik açıkları ve kod kokuları için tarayın; önem derecesi ve düzeltme süresiyle. Bulguları düzeltmeleri için ajanlara gönderin.",
+          "links": [
+            "quality"
+          ]
+        },
+        {
+          "category": "Build",
+          "title": "Uygulama Mimarisi haritası",
+          "description": "Mevcut bir kod tabanının etkileşimli haritası: parçaları, içlerindeki bileşenler ve birbirleriyle ilişkileri.",
+          "links": [
+            "bCodeViz"
+          ]
+        },
+        {
+          "category": "Design",
+          "title": "Küçük resimler, Görüntüleme Modu ve sayfa sohbeti",
+          "description": "Her ekranın gerçek bir görüntüsünü görün, tasarımlarda bir ziyaretçi gibi gezinin ve bir sayfayı değiştirmeden hakkında soru sorun.",
+          "links": [
+            "ui"
+          ]
+        }
+      ],
+      "also": [
+        {
+          "text": "Jira'ya yayınlayın",
+          "link": "jira"
+        },
+        {
+          "text": "Basitleşen görevler"
+        },
+        {
+          "text": "Tasarım modundan Run App"
+        },
+        {
+          "text": "Güvenli yüklemeler"
+        },
+        {
+          "text": "Daha basit menüler, daha hızlı açılış"
+        },
+        {
+          "text": "Telefonda kullanılabilir"
+        },
+        {
+          "text": "Modüle göre gruplanmış ekranlar"
+        },
+        {
+          "text": "Doğrudan işe giriş"
+        }
+      ]
+    },
+    {
+      "id": "july-2026",
+      "month": "Temmuz",
+      "year": 2026,
+      "count": 18,
+      "title": "173 tema ve önce soran bir yapay zekâ",
+      "summary": "Görsel taraf olgunlaştı, yapay zekâ çalışmak için daha güvenli ve daha istikrarlı hale geldi ve büyük fikirler aşamalar halinde oluşturulabildi.",
+      "features": [
+        {
+          "category": "Design",
+          "title": "173 hazır tema",
+          "description": "Ekranlarınızın görünümünü, her biri ekran görüntüsü ve canlı demosu olan eksiksiz temalardan oluşan bir katalogdan seçin.",
+          "links": [
+            "theme"
+          ]
+        },
+        {
+          "category": "Design",
+          "title": "Kendi temanız veya web sitenizin stili",
+          "description": "Bir görünümü anlatın, yapay zekâ temayı oluştursun. Ya da bir web sitesi adresi girin ve renklerini, yazı tiplerini ve logosunu yeniden kullanın.",
+          "links": [
+            "theme"
+          ]
+        },
+        {
+          "category": "AI",
+          "title": "Yapay zekâ bir şeyi değiştirmeden önce sorar",
+          "description": "Her iki sohbette de yapay zekâ neyi değiştirmeyi planladığını gösterir ve “Confirm & Apply” veya “Reject” seçeneğini bekler.",
+          "links": [
+            "sidekick"
+          ]
+        },
+        {
+          "category": "Plan",
+          "title": "Aşamalar (Yol Haritası)",
+          "description": "Bir kavramı adlandırılmış aşamalara bölün, tuvali aşamaya göre filtreleyin ve her seferinde bir aşama oluşturun.",
+          "links": [
+            "concept"
+          ]
+        },
+        {
+          "category": "Build",
+          "title": "Bizimle veya kendi aracınızla oluşturun",
+          "description": "Build'e basın ve seçin: think4ever ajanları veya tasarımınızı doğrudan okuyan Claude Code, Cursor, Codex ve altı araç daha.",
+          "links": [
+            "mcp",
+            "bOneSpec"
+          ]
+        },
+        {
+          "category": "AI",
+          "title": "Proje Belleği",
+          "description": "Kararlar, kısıtlar ve tercihler proje başına hatırlanır ve sonraki oturumlarda kullanılır. Bunları görüntüleyip düzenleyebilirsiniz.",
+          "links": []
+        },
+        {
+          "category": "AI",
+          "title": "Model seçimi iş türüne göre",
+          "description": "Kavram, arayüz tasarımı, diyagramlar, sohbet, geliştirme ve belgeler için ayrı ayrı model seçin. GLM-5.2 ve Kimi K3 listeye katıldı.",
+          "links": [
+            "settings"
+          ]
+        },
+        {
+          "category": "Marketplace",
+          "title": "Serbest çalışan marketplace",
+          "description": "İlan verin, teklif gönderin, sözleşme yapın ve canlı sohbet edin. Serbest çalışan, sözleşme sürdüğü sürece kararlaştırılan projeye erişir.",
+          "links": [
+            "market",
+            "bMarket"
+          ]
+        }
+      ],
+      "also": [
+        {
+          "text": "Hangi sayfaların oluşturulacağını seçin"
+        },
+        {
+          "text": "Tüm ekranlarda tek değişiklik"
+        },
+        {
+          "text": "Kendiliğinden toparlanır"
+        },
+        {
+          "text": "İşlevsel Mimari sayfası",
+          "link": "funcArch"
+        },
+        {
+          "text": "Ortam Değişkenleri penceresi"
+        },
+        {
+          "text": "Projeyi indirin, veritabanını dışa aktarın"
+        },
+        {
+          "text": "Sidekick rahatlığı"
+        },
+        {
+          "text": "Yapay zekânın neyi değiştirdiğine dair bir makbuz"
+        },
+        {
+          "text": "Kayıtta on bir bölge"
+        },
+        {
+          "text": "Uygulamada marketplace"
+        }
+      ]
+    },
+    {
+      "id": "june-2026",
+      "month": "Haziran",
+      "year": 2026,
+      "count": 18,
+      "title": "Sidekick direksiyona geçiyor",
+      "summary": "Çalışma alanı şekil değiştirdi, asistan işi anlatmak yerine yapmaya başladı ve platform diğer araçlara açıldı.",
+      "marker": "Altı ay önce mi buradaydınız? Bu çizginin üstündeki her şey sizin için yeni.",
+      "features": [
+        {
+          "category": "AI",
+          "title": "Sidekick tıklamaları yapar",
+          "description": "Asistan canlı yanıt verir ve eylemde bulunur: kavramı değiştirir, görev oluşturur, doğru sayfayı açar ve menü eylemlerini sizin yerinize çalıştırır.",
+          "links": [
+            "sidekick"
+          ]
+        },
+        {
+          "category": "AI",
+          "title": "Sohbetten oluşturun, çalıştırın ve içe aktarın",
+          "description": "Sidekick'ten arayüz ekranları oluşturmasını veya değiştirmesini, uygulamanızı başlatmasını veya durdurmasını, günlüklerini göstermesini ya da GitHub'dan kod içe aktarmasını isteyin.",
+          "links": [
+            "sidekick"
+          ]
+        },
+        {
+          "category": "Connect",
+          "title": "Planınız Claude Code, Cursor ve Codex içinde",
+          "description": "Yapay zekâ kodlama araçları MCP üzerinden bağlanır ve aynı kavramdan, tasarımlardan ve görevlerden çalışır. Dokuz araç için kurulum kılavuzları.",
+          "links": [
+            "mcpOverview",
+            "tClaude",
+            "tCodex"
+          ]
+        },
+        {
+          "category": "Connect",
+          "title": "Public API",
+          "description": "Kendinizin oluşturduğu, sınırladığı ve iptal ettiği erişim token'larına sahip, belgelenmiş bir API ve çağrıları denemek için bir konsol.",
+          "links": [
+            "api"
+          ]
+        },
+        {
+          "category": "Plan",
+          "title": "On bir kavram katmanı",
+          "description": "Dört yeni katman: API Endpoints, State & Lifecycle, Events & Jobs, Environment & Config. Plan artık ürünün tamamını kapsıyor.",
+          "links": [
+            "concept"
+          ]
+        },
+        {
+          "category": "App",
+          "title": "Windows ve Android için think4ever uygulaması",
+          "description": "Projeler, kavram tuvali, gereksinimler, arayüz önizlemeleri, Sidekick ve bir geliştirici çalışma alanı, yerel bir uygulamada.",
+          "links": [
+            "apps"
+          ]
+        },
+        {
+          "category": "Workspace",
+          "title": "Yeni yerleşim, koyu tema",
+          "description": "Üstte menüler, her sayfada solda sabitlenmiş Sidekick ve açık/koyu anahtarına sahip koyu bir tema.",
+          "links": []
+        },
+        {
+          "category": "Connect",
+          "title": "On bağlayıcı",
+          "description": "Jira, Confluence, Figma, GitHub, Slack, Notion, Linear, Sentry, Google Drive ve OneDrive. Öğeleri sohbete ekleyin veya yapay zekânın onlarda arama yapmasına izin verin.",
+          "links": [
+            "eco",
+            "integrations"
+          ]
+        }
+      ],
+      "also": [
+        {
+          "text": "Yeni projeler bir konuşmayla başlar"
+        },
+        {
+          "text": "Her kavram öğesinde tartışmalar"
+        },
+        {
+          "text": "Değişiklik Geçmişi",
+          "link": "others"
+        },
+        {
+          "text": "Tüm proje tek dosyada"
+        },
+        {
+          "text": "Geliştirmeden önce gereksinimleri onaylayın"
+        },
+        {
+          "text": "Mimari görünümü ve nesne listesi"
+        },
+        {
+          "text": "Geliştirmeler kesintilere dayanır"
+        },
+        {
+          "text": "Sohbet geçmişi ve soru açılır pencereleri"
+        },
+        {
+          "text": "Developer Mode araçları",
+          "link": "dev"
+        },
+        {
+          "text": "Google ile devam edin"
+        }
+      ]
+    },
+    {
+      "id": "may-2026",
+      "month": "Mayıs",
+      "year": 2026,
+      "count": 17,
+      "title": "Fikirden çalışan koda tek yerde",
+      "summary": "Ürünün tek bağlantılı bir araca dönüştüğü ay: projeyi planlayın, koda geçin, ajanların adım adım oluşturmasına izin verin, çalıştırın ve herkese açık bir bağlantı paylaşın.",
+      "features": [
+        {
+          "category": "Build",
+          "title": "Developer Mode çalışma alanına katılıyor",
+          "description": "Tek giriş, aynı projenin iki görünümü. Tasarımdan koda geçin: yapay zekâ kodlama sohbeti, dosya düzenleyici, terminal, veritabanı ve çalışan uygulamanız için bir tarayıcı.",
+          "links": [
+            "dev"
+          ]
+        },
+        {
+          "category": "Build",
+          "title": "Onayladığınız bir planla hedefler",
+          "description": "Ne istediğinizi anlatın. Ajanlar adım adım bir plan taslağı hazırlar; siz gözden geçirir, adımların işaretini kaldırır ve çalıştırırsınız. İstediğiniz zaman atlayın, duraklatın veya iptal edin.",
+          "links": [
+            "tasks"
+          ]
+        },
+        {
+          "category": "Build",
+          "title": "Tasarımınızdan oluşturun",
+          "description": "“From Design”, kodu kavramınız ve arayüz tasarımlarınızla karşılaştırır ve aradaki farkı kapatacak işi planlar.",
+          "links": []
+        },
+        {
+          "category": "Build",
+          "title": "Uygulamanızı çalıştırın ve herkese açık bir bağlantı paylaşın",
+          "description": "Uygulama çalışma alanının içinde çalışır. Tek bir anahtar, ona herkesin açabileceği herkese açık bir adres verir.",
+          "links": [
+            "run",
+            "publicAccess"
+          ]
+        },
+        {
+          "category": "Plan",
+          "title": "Çözüm Tasarımları Kitaplığı",
+          "description": "10 sektörde 299 hazır başlangıç noktası. Birini arayın, önizleyin ve tek tıkla uygulayın: ekranlar, akışlar, veri, roller ve kurallar dahil.",
+          "links": []
+        },
+        {
+          "category": "Connect",
+          "title": "VS Code eklentisi",
+          "description": "Proje dosyalarını VS Code'da düzenleyin, yerel bir klasörü iki yönlü eşitlemede tutun, ajanlarla konuşun ve terminal hatalarını onlara geri gönderin.",
+          "links": [
+            "vscode"
+          ]
+        },
+        {
+          "category": "Workspace",
+          "title": "“Ne oluşturmak istiyorsunuz?” ile başlayın",
+          "description": "Fikri kendi sözlerinizle anlatın, dosya ekleyin veya mevcut kodu GitHub'dan, bir ZIP'ten ya da deponuzdan içe aktarın.",
+          "links": [
+            "intent",
+            "tIntent"
+          ]
+        },
+        {
+          "category": "Team",
+          "title": "Rollere sahip Şirket Kullanıcıları",
+          "description": "Ekip üyeleri ekleyin, onlara roller verin ve projeye göre kimin erişebileceğine karar verin. Her üye yalnızca rolünün izin verdiğini görür.",
+          "links": [
+            "users",
+            "tTeam"
+          ]
+        }
+      ],
+      "also": [
+        {
+          "text": "Koddan kavrama"
+        },
+        {
+          "text": "Sidekick hiçbir şeyi değiştirmeden yanıt verir"
+        },
+        {
+          "text": "Kavram değişiklikleri görev önerir"
+        },
+        {
+          "text": "Yalnızca eksik sayfaları oluşturun"
+        },
+        {
+          "text": "İstemden diyagramlar"
+        },
+        {
+          "text": "Bir ajanın neyi değiştirebileceğini sınırlayın"
+        },
+        {
+          "text": "E-posta koduyla parola sıfırlama"
+        },
+        {
+          "text": "Hindistan ve Avustralya bölgeleri"
+        },
+        {
+          "text": "Her teknoloji yığınına açığız"
+        }
+      ]
+    },
+    {
+      "id": "april-2026",
+      "month": "Nisan",
+      "year": 2026,
+      "count": 11,
+      "title": "Projeyi planladığınız yerde çalıştırın",
+      "summary": "Çalışma alanı, “planla ve oluştur” aşamasından bir ekibin projeyi yürütebileceği bir yere dönüştü: sorun takibi, bir bilgi tabanı, geri bildirim formları ve bir Jira bağlantısı.",
+      "features": [
+        {
+          "category": "Team",
+          "title": "Sorun takipçisi",
+          "description": "Projenin içinde hataları, özellikleri ve görevleri bildirin ve takip edin: liste, pano ve özet görünümleri, filtreler, yorumlar ve dosya ekleri.",
+          "links": [
+            "issues"
+          ]
+        },
+        {
+          "category": "Team",
+          "title": "Bilgi tabanı",
+          "description": "Her proje için blok düzenleyicili, otomatik kayıtlı, sürüm geçmişli, şablonlu, etiketli ve Markdown dışa aktarmalı bir viki.",
+          "links": [
+            "kb"
+          ]
+        },
+        {
+          "category": "Share",
+          "title": "Herkese açık bağlantıyla geri bildirim formları",
+          "description": "Bir anket, oylama veya geri bildirim formu oluşturun ve bağlantıyla paylaşın. İnsanlar hesap olmadan yanıtlar; sonuçlar CSV olarak dışa aktarılabilir.",
+          "links": [
+            "feedback"
+          ]
+        },
+        {
+          "category": "Plan",
+          "title": "Belgelerinizden bir kavram başlatın",
+          "description": "Gereksinimleri, spesifikasyonları veya notları ekleyin. Yapay zekâ gereksinimleri bunlardan yazar veya tüm kavramı oluşturur.",
+          "links": [
+            "req"
+          ]
+        },
+        {
+          "category": "AI",
+          "title": "Daha fazla yapay zekâ modeli ve Grok",
+          "description": "Daha yeni Claude, GPT, Gemini ve DeepSeek modelleri ve yeni bir sağlayıcı olarak Grok. Uzun yanıtlar artık yarıda kesilmiyor.",
+          "links": []
+        },
+        {
+          "category": "Connect",
+          "title": "Jira bağlantısı",
+          "description": "Bir Jira projesi bağlayın ve sorunlarını durum ve öncelik eşleştirilerek platformun sorun takipçisine getirin.",
+          "links": [
+            "jira"
+          ]
+        },
+        {
+          "category": "AI",
+          "title": "Kendi anahtarınız her yerde çalışır",
+          "description": "Belgeler ve sunumlar herhangi bir sağlayıcının anahtarıyla çalışır ve birden çok ajan aynı anda tek bir anahtar üzerinde çalışabilir.",
+          "links": [
+            "keys"
+          ]
+        },
+        {
+          "category": "Team",
+          "title": "Yorumlar ve bahsetmeler tek yerde",
+          "description": "Tüm yorum başlıkları, @bahsetmeleriniz ve her etkin paylaşım bağlantısı tek bir sayfada toplanır.",
+          "links": [
+            "collab"
+          ]
+        }
+      ],
+      "also": [
+        {
+          "text": "Bir geliştirme için ek talimatlar"
+        },
+        {
+          "text": "Kendini düzelten test verileri"
+        },
+        {
+          "text": "Daha zengin güvenlik ve test senaryosu görünümleri"
+        }
+      ]
+    },
+    {
+      "id": "march-2026",
+      "month": "Mart",
+      "year": 2026,
+      "count": 15,
+      "title": "Her şeyi düzenleyin, her şeyi geri alın",
+      "summary": "Planı adım adım tutan gereksinimler, geriye gidebileceğiniz bir geçmiş, her öğe için tasarım araçları ve ilk hesap portalı.",
+      "features": [
+        {
+          "category": "Plan",
+          "title": "Planı güncelleyen gereksinimler",
+          "description": "Gereksinimleri düzenleyin; yapay zekâ, her biri bir gerekçeyle birlikte eşleşen kavram değişikliklerini önerir. İstediklerinizi işaretleyin ve uygulayın.",
+          "links": [
+            "req"
+          ]
+        },
+        {
+          "category": "Plan",
+          "title": "Tek tıkla geri alma ile Değişiklik Geçmişi",
+          "description": "Kavramda yapay zekânın yaptığı her değişiklik zaman ve açıklamayla listelenir. Tek tıkla kavram o değişiklikten önceki haline döner.",
+          "links": [
+            "others"
+          ]
+        },
+        {
+          "category": "Design",
+          "title": "Tasarım önizlemesinde her öğeyi düzenleyin",
+          "description": "Metin boyutunu, renkleri ve aralığı doğrudan değiştirmek için bir öğeye sağ tıklayın veya yalnızca o öğe için “Ask AI to Change” seçeneğini seçin.",
+          "links": [
+            "ui"
+          ]
+        },
+        {
+          "category": "Design",
+          "title": "Canlı önizlemeli 20 sayfa düzeni",
+          "description": "Oluşturmadan önce sayfa yapısını seçin: kenar çubuğu, pano, hero, ızgara, bölünmüş ekran ve daha fazlası; masaüstü, tablet ve telefonda önizlenir.",
+          "links": [
+            "ui"
+          ]
+        },
+        {
+          "category": "Design",
+          "title": "Tasarımda kendi görselleriniz",
+          "description": "“bunu ana logo olarak kullan” gibi bir talimatla bir logo, resim veya medya yükleyin; yapay zekâ onları yerleştirir.",
+          "links": [
+            "ui"
+          ]
+        },
+        {
+          "category": "Build",
+          "title": "Kod düzenleyici ve ZIP yükleme",
+          "description": "Herhangi bir kaynak dosyayı yerleşik bir düzenleyicide açın ve mevcut bir kod tabanını 500 MB'a kadar bir ZIP olarak getirin.",
+          "links": [
+            "analyze"
+          ]
+        },
+        {
+          "category": "Account",
+          "title": "Hesap portalı",
+          "description": "Bir kez kaydolun ve tek tıkla, zaten giriş yapmış olarak çalışma alanınıza girin. Profiliniz, ayarlarınız ve destek de orada.",
+          "links": [
+            "portal"
+          ]
+        },
+        {
+          "category": "Plan",
+          "title": "Tüm kavramda arama",
+          "description": "Tek bir arama kutusu ekranları, akışları, veri nesnelerini, rolleri, entegrasyonları ve kuralları bulur ve sonuca atlar.",
+          "links": [
+            "concept"
+          ]
+        }
+      ],
+      "also": [
+        {
+          "text": "Her ekran için yazılı bir özet"
+        },
+        {
+          "text": "Tüm sayfalarda tek gezinme"
+        },
+        {
+          "text": "Canlı “Yapay zekâ çalışıyor” göstergeleri"
+        },
+        {
+          "text": "Kapsayıcılar"
+        },
+        {
+          "text": "Commit geçmişi, fark ve geri alma",
+          "link": "vc"
+        },
+        {
+          "text": "Veritabanı dışa aktarma"
+        },
+        {
+          "text": "Kullanıcı Kılavuzu ve Profilim"
+        }
+      ]
+    },
+    {
+      "id": "february-2026",
+      "month": "Şubat",
+      "year": 2026,
+      "count": 11,
+      "title": "Tek çalışma alanı, altı katman",
+      "summary": "Kavram yalnızca ekranlardan ürünün tam bir resmine dönüştü ve her şey tek bir proje çalışma alanına taşındı.",
+      "features": [
+        {
+          "category": "Plan",
+          "title": "Altı katmanlı bir kavram",
+          "description": "Ekranların yanında: İş Akışları, Veri Nesneleri, Roller ve İzinler, Entegrasyonlar ve İş Kuralları. Sidekick altısını da oluşturur ve düzenler.",
+          "links": [
+            "concept"
+          ]
+        },
+        {
+          "category": "Workspace",
+          "title": "Yeni Proje Çalışma Alanı",
+          "description": "Bir projedeki her şey için tek menü: kavram katmanları, arayüz tasarımları, diyagramlar, belgeler, görevler, veritabanı, kaynak kod ve sürüm kontrolü.",
+          "links": [
+            "intro"
+          ]
+        },
+        {
+          "category": "Plan",
+          "title": "Mevcut kodunuzu getirin",
+          "description": "Platformu bir kod tabanına yönlendirin; canlı bir ilerleme penceresiyle kavramı koddan yazar.",
+          "links": [
+            "analyze",
+            "tExisting",
+            "bCodeViz"
+          ]
+        },
+        {
+          "category": "Plan",
+          "title": "Kavramı tek bir rol gözünden görün",
+          "description": "Bir rol seçin; ulaşabildiği ekranlar vurgulanır. Her ekran, kimlerin erişimi olduğunu listeler.",
+          "links": [
+            "roles"
+          ]
+        },
+        {
+          "category": "Design",
+          "title": "Tasarımlar ve diyagramlar arka planda oluşur",
+          "description": "Arayüz tasarımları ve mimari diyagramlar siz çalışmaya devam ederken oluşturulur ve hazır olduklarında kendi sayfalarında görünür.",
+          "links": [
+            "diagrams"
+          ]
+        },
+        {
+          "category": "Team",
+          "title": "Kullanıcılar, gruplar ve izinler",
+          "description": "Ekip kullanıcıları ekleyin, onları hazır gruplara koyun ve her grubun neler yapabileceğine karar verin. Arayüz, bir kullanıcının kullanamayacaklarını gizler.",
+          "links": [
+            "users"
+          ]
+        },
+        {
+          "category": "AI",
+          "title": "Kendi yapay zekâ anahtarlarınızı kullanın",
+          "description": "Kendi sağlayıcı anahtarlarınızı My API Keys altında ekleyin ve tüm yapay zekâ işini onlarla çalıştırın.",
+          "links": [
+            "keys"
+          ]
+        },
+        {
+          "category": "Build",
+          "title": "Daha iyi geliştirme planlaması ve görev kontrolü",
+          "description": "Daha büyük geliştirmeler aşamalar halinde planlanır, İptal gerçekten bir görevi durdurur ve görev listesinde filtreler, tümünü iptal etme ve canlı durum bulunur.",
+          "links": [
+            "tasks"
+          ]
+        }
+      ],
+      "also": [
+        {
+          "text": "Bir kavramı dışa ve içe aktarın"
+        },
+        {
+          "text": "Boş bir kavramda hızlı başlangıç"
+        },
+        {
+          "text": "Proje sohbeti soruları yanıtlar"
+        }
+      ]
+    },
+    {
+      "id": "january-2026",
+      "month": "Ocak",
+      "year": 2026,
+      "count": 6,
+      "title": "Teknolojiyi ve görünümü siz seçersiniz",
+      "summary": "Yapay zekânın eskiden tek başına verdiği iki karar sizin oldu: ürünün neyle oluşturulacağı ve nasıl görüneceği.",
+      "features": [
+        {
+          "category": "Build",
+          "title": "Teknoloji Yığını",
+          "description": "Arka ucunuzu, veritabanınızı ve ön yüzünüzü uzun listelerden seçin. Her ajan ve her belge bundan sonra seçiminizi izler.",
+          "links": [
+            "settings"
+          ]
+        },
+        {
+          "category": "Design",
+          "title": "Tema galerisi",
+          "description": "Arayüz tasarımınız için 34 hazır renk temasından birini seçin ve önce örnek öğeler üzerinde önizleyin. (Bugün katalogda 173 tema var.)",
+          "links": [
+            "theme"
+          ]
+        },
+        {
+          "category": "AI",
+          "title": "Test Case Agent",
+          "description": "Kodunuzdan yazılan test senaryoları: numaralı adımlar, her adımın beklenen sonucu, öncelikler ve etiketler; alana göre gruplanmış.",
+          "links": [
+            "testing"
+          ]
+        },
+        {
+          "category": "Build",
+          "title": "Daha güvenilir Git commit'leri",
+          "description": "Commit artık yepyeni bir klasörde de çalışıyor, doğru dalı seçiyor ve önce en son değişiklikleri çekiyor.",
+          "links": [
+            "vc"
+          ]
+        }
+      ],
+      "also": [
+        {
+          "text": "Üç menüde kavram araç çubuğu"
+        },
+        {
+          "text": "Developer Agent sıfırdan başlayabilir"
+        }
+      ]
+    },
+    {
+      "id": "december-2025",
+      "month": "Aralık",
+      "year": 2025,
+      "count": 6,
+      "title": "Deponuz, belgeleriniz",
+      "summary": "Ekiplerin erkenden istediği iki şey: kendi kod depolarına bir bağlantı ve kavramdan yazılmış tamamlanmış belgeler.",
+      "marker": "Bir yıl önce mi buradaydınız? Bu çizginin üstündeki her şey sizin için yeni.",
+      "features": [
+        {
+          "category": "Build",
+          "title": "Sürüm Kontrolü",
+          "description": "Bir projeyi GitHub'a, GitLab'a, düz Git'e veya SVN'ye bağlayın. Commit edin, güncelleyin ve her işlemin tam günlüğünü okuyun.",
+          "links": [
+            "vc"
+          ]
+        },
+        {
+          "category": "Build",
+          "title": "Developer Agent kendi işini commit eder",
+          "description": "Başarılı bir kodlama görevinin ardından ajan, değişiklikleri kendi açıklamasını mesaj olarak kullanarak deponuza commit eder.",
+          "links": [
+            "vc"
+          ]
+        },
+        {
+          "category": "Share",
+          "title": "Kavramınızdan yazılan belgeler",
+          "description": "Kavram Özeti, İşlevsel Spesifikasyon, Teknik Spesifikasyon ve Veritabanı Tasarım Belgesi; her birinde bir kapak sayfası ve içindekiler tablosu.",
+          "links": [
+            "reqDocs",
+            "summary"
+          ]
+        },
+        {
+          "category": "Share",
+          "title": "SVG ve PNG olarak dışa aktarın",
+          "description": "Kavramı temiz bir vektör çizimi veya resim olarak, herhangi bir akış diyagramını ise görüntü olarak indirin.",
+          "links": []
+        }
+      ],
+      "also": [
+        {
+          "text": "Gereksinim soruları serbest metni kabul eder"
+        },
+        {
+          "text": "Doğrudan yeni projeye"
+        }
+      ]
+    },
+    {
+      "id": "november-2025",
+      "month": "Kasım",
+      "year": 2025,
+      "count": 4,
+      "title": "Yapay zekâ oluşturmadan önce sorar",
+      "summary": "Platform artık, bir şey çizilmeden önce gerçekte ne istediğinizi bulmanıza yardımcı oluyor.",
+      "features": [
+        {
+          "category": "Plan",
+          "title": "Analyze Requirements",
+          "description": "Kabataslak bir fikri anlatın. Yapay zekâ, “Yapay zekâ karar versin” seçeneğiyle açıklığa kavuşturucu sorular sorar ve yanıtlarınızı yazılı gereksinimlere ve bir kavrama dönüştürür.",
+          "links": [
+            "intent",
+            "req"
+          ]
+        },
+        {
+          "category": "Plan",
+          "title": "Gereksinimler kavramla birlikte kalır",
+          "description": "Her kavram, sistemin ne yapması gerektiğine dair yazılı bir açıklama taşır. İstediğiniz zaman okuyun, düzenleyin ve kaydedin.",
+          "links": [
+            "req"
+          ]
+        },
+        {
+          "category": "Plan",
+          "title": "Card ve Chart öğeleri",
+          "description": "Bir kavramdaki ekranlar artık kartlar ve grafikler içerebilir ve yapay zekâ uygun olduklarında bunları kullanır.",
+          "links": []
+        },
+        {
+          "category": "AI",
+          "title": "Sesli Asistan cümlenizi bitirmenize izin verir",
+          "description": "Kısa bir duraklama artık sözünüzü kesmiyor: asistan yanıt vermeden önce biraz daha bekler.",
+          "links": []
+        }
+      ],
+      "also": []
+    },
+    {
+      "id": "october-2025",
+      "month": "Ekim",
+      "year": 2025,
+      "count": 11,
+      "title": "Kavramdan tıklanabilir ekranlara",
+      "summary": "Platformun tasarım yapmayı öğrendiği ay. Tek bir düğme, bir kavramı gezinebileceğiniz ve ne istediğinizi anlatarak değiştirebileceğiniz gerçek sayfalara dönüştürür.",
+      "features": [
+        {
+          "category": "Design",
+          "title": "Build UI Design",
+          "description": "Tek bir düğme, kavramınızı ortak bir stile ve aralarında çalışan gezintiye sahip eksiksiz bir gerçek sayfa kümesine dönüştürür.",
+          "links": [
+            "ui"
+          ]
+        },
+        {
+          "category": "Design",
+          "title": "Tasarımınızda bir uygulama gibi gezinin",
+          "description": "Tasarlanan sayfaları bir tarayıcı sekmesinde açın, Pages menüsünden herhangi bir sayfaya atlayın ve ekranlar arasındaki bağlantıları izleyin.",
+          "links": [
+            "ui"
+          ]
+        },
+        {
+          "category": "Design",
+          "title": "Bir sayfayı anlatarak değiştirin",
+          "description": "Modify Page sohbetinde neyin değişmesi gerektiğini söylersiniz. Yapay zekâ sayfayı sizin gördüğünüz gibi görür ve yalnızca istediğiniz şeyi değiştirir.",
+          "links": [
+            "ui"
+          ]
+        },
+        {
+          "category": "Design",
+          "title": "Her sayfa için geri alma ve sürüm geçmişi",
+          "description": "Bir sayfada yapılan her değişiklik saklanır. Tek tıkla herhangi bir önceki sürüme dönün; hiçbir şey kaybolmaz.",
+          "links": [
+            "ui"
+          ]
+        },
+        {
+          "category": "Plan",
+          "title": "Tek bir kavramdan mimari diyagramlar",
+          "description": "Tek bir düğme, kavramınızdan eksiksiz bir diyagram kümesi çizer: kullanıcı akışı, veri akışı, veritabanı şeması, sıra, dağıtım, güvenlik ve daha fazlası.",
+          "links": [
+            "diagrams"
+          ]
+        },
+        {
+          "category": "AI",
+          "title": "Security Agent",
+          "description": "Kodunuzun güvenlik incelemesi: önem derecesine göre sorunlar; etkilenen dosyalar ile CWE ve OWASP referanslarıyla birlikte. Word raporu olarak indirin.",
+          "links": [
+            "agentDocs"
+          ]
+        }
+      ],
+      "also": [
+        {
+          "text": "Kendi Sidekick'ine sahip akış diyagramı düzenleyicisi"
+        },
+        {
+          "text": "Ajanlar planınızdan oluşturur"
+        },
+        {
+          "text": "Bir ekranı tıklanabilir maket olarak deneyin"
+        },
+        {
+          "text": "Kavramı görüntü olarak dışa aktarın"
+        },
+        {
+          "text": "Analytical Agent daha büyük verilerle çalışır"
+        }
+      ]
+    },
+    {
+      "id": "september-2025",
+      "month": "Eylül",
+      "year": 2025,
+      "count": 8,
+      "title": "Fikrinizi konuşarak plana dönüştürün",
+      "summary": "Hikâyenin başladığı yer: projeler, görsel bir kavram tuvali, bir yapay zekâ sohbeti ve bir yapay zekâ ajanı ekibi içeren bir çalışma alanı. Eylül'de platform dinlemeyi ve duyduğundan oluşturmayı öğrendi.",
+      "features": [
+        {
+          "category": "AI",
+          "title": "Fikrinizi konuşarak kavrama dönüştürün",
+          "description": "Sesli Asistan ne oluşturmak istediğinizi sorar, bir özeti geri okur ve kavramı sizin için çizer.",
+          "links": []
+        },
+        {
+          "category": "Build",
+          "title": "Tek tıkla Build",
+          "description": "Build düğmesi kavramınızı yapay zekâ ajanlarına devreder ve iş bittiğinde sizi görev listesine götürür.",
+          "links": [
+            "tasks"
+          ]
+        },
+        {
+          "category": "AI",
+          "title": "Analytical Agent",
+          "description": "Verileriniz hakkında bir soru sorun ve yalnızca gerçek verilerinizden oluşturulmuş tablolar, grafikler ve sonuçlar içeren bir rapor alın.",
+          "links": []
+        },
+        {
+          "category": "Build",
+          "title": "İlk dakikadan hazır bir proje",
+          "description": "Her yeni proje otomatik olarak kendi klasörünü ve kendi veritabanını alır. Elle kurulacak hiçbir şey yok.",
+          "links": []
+        }
+      ],
+      "also": [
+        {
+          "text": "Sidekick ile tanışın",
+          "link": "sidekick"
+        },
+        {
+          "text": "Bir kavramda daha güvenli yapay zekâ düzenlemeleri"
+        },
+        {
+          "text": "Proje sekmeleri yerini korur"
+        },
+        {
+          "text": "QA Agent bir uygulamanın neden başlamadığını açıklar"
+        }
+      ]
+    }
+  ]
+}

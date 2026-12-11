@@ -16,7 +16,7 @@ export default function PortalModes({ modes, selectedKey, onSelect }) {
               onClick={() => onSelect(m.key)}
               aria-pressed={isActive}
               className={[
-                "group relative cursor-pointer rounded-2xl border bg-white/90 p-4 text-left backdrop-blur-sm transition-all duration-200",
+                "group relative cursor-pointer rounded-2xl border bg-white/90 p-4 text-start backdrop-blur-sm transition-all duration-200",
                 "focus:outline-none focus-visible:ring-2 focus-visible:ring-[#2563eb]/40",
                 isActive
                   ? "border-[#2563eb] shadow-lg shadow-[#2563eb]/10 ring-2 ring-[#2563eb]/15 -translate-y-0.5"

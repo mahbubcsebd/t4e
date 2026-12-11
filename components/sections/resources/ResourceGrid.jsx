@@ -45,7 +45,7 @@ export default function ResourceGrid() {
           <div className="space-y-16 relative z-10">
             {/* Product Videos */}
             <div id="videos">
-              <div className="mb-8 text-center sm:text-left">
+              <div className="mb-8 text-center sm:text-start">
                 <span className="text-xs font-bold text-foreground uppercase tracking-wider block mb-1">
                   {t("resourcesPage.videosEyebrow")}
                 </span>
@@ -121,7 +121,7 @@ export default function ResourceGrid() {
 
             {/* Featured Thinking & White Papers */}
             <div id="guides" className="pt-8 border-t border-border/50">
-              <div className="mb-8 text-center sm:text-left">
+              <div className="mb-8 text-center sm:text-start">
                 <span className="text-xs font-bold text-foreground uppercase tracking-wider block mb-1">
                   {t("resourcesPage.thinkingEyebrow")}
                 </span>
@@ -249,7 +249,7 @@ export default function ResourceGrid() {
 
             {/* Engineering Perspectives */}
             <div className="pt-8 border-t border-border/50">
-              <div className="mb-8 text-center sm:text-left">
+              <div className="mb-8 text-center sm:text-start">
                 <span className="text-xs font-bold text-foreground uppercase tracking-wider block mb-1">
                   {t("resourcesPage.perspEyebrow")}
                 </span>

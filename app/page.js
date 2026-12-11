@@ -2,7 +2,7 @@ import { getLocalizedMetadata } from '@/lib/metadata';
 
 import JsonLd from '@/components/JsonLd';
 import { buildHomeLd } from '@/lib/jsonLd';
-import en from '@/dictionaries/en.json';
+import { getDictionary } from '@/lib/i18n/dictionaries';
 import Footer from '@/components/layout/Footer';
 import Header from '@/components/layout/Header';
 import CoherenceSection from '@/components/sections/home/CoherenceSection';
@@ -20,10 +20,12 @@ import StickyStartBar from '@/components/sections/home/StickyStartBar';
 import ReviewedHandoffSection from '@/components/sections/home/ReviewedHandoffSection';
 import ValueSection from '@/components/sections/home/ValueSection';
 
-export default function Home() {
+// Also rendered by app/[lang]/page.js, which passes params.lang.
+export default async function Home({ params }) {
+  const { lang = "en" } = (await params) ?? {};
   return (
     <div className="min-h-screen flex flex-col bg-background">
-      <JsonLd data={buildHomeLd({ description: en.layout?.metaDesc })} />
+      <JsonLd data={buildHomeLd({ description: getDictionary(lang).layout?.metaDesc })} />
       <Header />
       <main className="home-clean flex-grow">
         <PortalStartSection />

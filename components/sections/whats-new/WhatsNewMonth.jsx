@@ -60,7 +60,7 @@ function AlsoNewRow({ items, query, label }) {
   const pill = "rounded-full px-3 py-1 text-[13px]";
   return (
     <div className="mt-4 flex flex-wrap items-center gap-1.5">
-      <b className="mr-1 text-[11px] font-bold uppercase tracking-[0.14em] text-muted-foreground">{label}</b>
+      <b className="me-1 text-[11px] font-bold uppercase tracking-[0.14em] text-muted-foreground">{label}</b>
       {items.map((item) =>
         item.link ? (
           <a
@@ -88,11 +88,11 @@ export default function WhatsNewMonth({ month, query, isLatest, showMarker }) {
       <section
         id={month.id}
         aria-labelledby={`${month.id}-heading`}
-        className="relative ml-2 scroll-mt-48 border-l-2 border-border pb-11 pl-6 sm:ml-2.5 sm:pl-10"
+        className="relative ms-2 scroll-mt-48 border-l-2 border-border pb-11 ps-6 sm:ms-2.5 sm:ps-10"
       >
         <span
           aria-hidden="true"
-          className="absolute -left-[13px] top-2.5 flex h-3.5 w-6 items-center rounded-full bg-brand-blue pl-1.5"
+          className="absolute -left-[13px] top-2.5 flex h-3.5 w-6 items-center rounded-full bg-brand-blue ps-1.5"
         >
           <span className="h-2 w-2 rounded-full bg-white ring-[2.5px] ring-inset ring-primary" />
         </span>
@@ -138,7 +138,7 @@ export default function WhatsNewMonth({ month, query, isLatest, showMarker }) {
       </section>
 
       {showMarker && month.marker && (
-        <div className="relative -mt-3.5 mb-10 sm:pl-0">
+        <div className="relative -mt-3.5 mb-10 sm:ps-0">
           <div aria-hidden="true" className="absolute inset-x-0 top-1/2 border-t-[1.5px] border-dashed border-primary/60" />
           <span className="relative inline-block rounded-full bg-primary px-4 py-2 text-[13px] font-bold text-primary-foreground sm:text-sm">
             {month.marker}

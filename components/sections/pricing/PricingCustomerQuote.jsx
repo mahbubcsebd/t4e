@@ -5,8 +5,11 @@ import Link from "@/components/ui/AppLink";
 import SectionCard from "@/components/layout/SectionCard";
 import Container from "@/components/layout/Container";
 import { Quote, ArrowRight } from "lucide-react";
+import { useLanguage } from "@/context/LanguageContext";
+import { localePath } from "@/lib/i18n/config";
 
 export default function PricingCustomerQuote() {
+  const { t, language } = useLanguage();
   return (
     <section className="py-6 md:py-8">
       <SectionCard>
@@ -14,17 +17,17 @@ export default function PricingCustomerQuote() {
           <div className="max-w-3xl mx-auto text-center">
             <Quote className="w-8 h-8 text-primary/30 mx-auto mb-3" />
             <blockquote className="text-base sm:text-lg md:text-xl font-medium text-foreground leading-relaxed italic mb-4">
-              &ldquo;Creating software is becoming easier. Governing it is becoming harder. Think4Ever makes the entire journey transparent, traceable, and auditable.&rdquo;
+              &ldquo;{t("pricingPage.customerQuote.quote")}&rdquo;
             </blockquote>
             <figcaption className="text-xs sm:text-sm text-foreground/75 mb-4">
-              <strong className="text-foreground font-bold">Vernon A. Huerta</strong>, Partner, EY Caribbean Technology Consulting Lead
+              <strong className="text-foreground font-bold">{t("pricingPage.customerQuote.author")}</strong>, {t("pricingPage.customerQuote.role")}
             </figcaption>
             <div>
               <Link
-                href="/customers/ey/"
+                href={localePath(language, "/customers/ey/")}
                 className="inline-flex items-center gap-1.5 text-xs sm:text-sm font-bold text-primary hover:underline"
               >
-                Read how EY builds coherent applications faster with Think4Ever
+                {t("pricingPage.customerQuote.link")}
                 <ArrowRight className="w-3.5 h-3.5" />
               </Link>
             </div>

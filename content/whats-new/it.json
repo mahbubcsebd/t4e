@@ -1,0 +1,1453 @@
+{
+  "links": {
+    "tasks": "Docs: Attività",
+    "share": "Docs: Visualizzare e condividere",
+    "skills": "Docs: Agent Skills",
+    "mcp": "Docs: Think MCP",
+    "mcpOverview": "Docs: Guide di configurazione MCP",
+    "mcpCursor": "Docs: Cursor",
+    "thinkp": "Docs: Importare .thinkp",
+    "api": "Docs: Think API",
+    "agentDocs": "Docs: Documenti degli agenti",
+    "apps": "Scaricare le app",
+    "users": "Docs: Utenti",
+    "onboarding": "Docs: Primi passi",
+    "market": "Docs: Marketplace",
+    "lang": "Docs: Lingue",
+    "hard": "Docs: Hardening per la produzione",
+    "analyze": "Docs: Reverse engineering",
+    "create": "Docs: Creare un nuovo progetto",
+    "reqDocs": "Docs: Documenti dei requisiti",
+    "quality": "Docs: Qualità del codice",
+    "ui": "Docs: Design dell'interfaccia",
+    "jira": "Docs: Jira",
+    "theme": "Docs: Temi",
+    "sidekick": "Docs: Sidekick",
+    "settings": "Docs: Impostazioni del progetto",
+    "concept": "Docs: Concetto",
+    "eco": "Docs: Integrazioni",
+    "integrations": "Tutte le integrazioni",
+    "dev": "Docs: Modalità sviluppatore",
+    "run": "Docs: Eseguire l'app",
+    "publicAccess": "Docs: Accesso pubblico",
+    "vscode": "Docs: VS Code",
+    "intent": "Docs: Progettare a partire dall'intento",
+    "issues": "Docs: Segnalazioni",
+    "kb": "Docs: Knowledge base",
+    "feedback": "Docs: Feedback",
+    "req": "Docs: Requisiti",
+    "keys": "Docs: Chiavi API",
+    "collab": "Docs: Collaborazione",
+    "others": "Docs: Cronologia delle modifiche",
+    "portal": "Docs: Portale",
+    "intro": "Docs: Designer",
+    "roles": "Docs: Ruoli e permessi",
+    "diagrams": "Docs: Diagrammi tecnici",
+    "testing": "Docs: Test",
+    "vc": "Docs: Controllo di versione",
+    "summary": "Docs: Riepilogo del concetto",
+    "funcArch": "Docs: Architettura funzionale",
+    "tClaude": "Tutorial: Progettare in Think, programmare in Claude",
+    "tCodex": "Tutorial: Progettare in Think, programmare in Codex",
+    "tHarden": "Tutorial: Rendere pronte per la produzione le app vibe-coded",
+    "tTeam": "Tutorial: Aggiungere co-sviluppatori",
+    "tExisting": "Tutorial: Trasformare il codice esistente in un blueprint",
+    "tIntent": "Tutorial: Creare un'app a partire dall'intento",
+    "bCursor": "Blog: La nostra dashboard, creata con Cursor",
+    "bMarket": "Blog: Presentazione del Marketplace",
+    "bHarden": "Blog: Dal prototipo alla produzione",
+    "bCodeViz": "Blog: Visualizzazione del codice per codebase reali",
+    "bOneSpec": "Blog: Una sola specifica, ogni agente",
+    "tRocket": "Tutorial: Spostare la propria app Rocket.new",
+    "tQuantum": "Tutorial: Migrazione alla sicurezza post-quantistica"
+  },
+  "months": [
+    {
+      "id": "december-2026",
+      "month": "Dicembre",
+      "year": 2026,
+      "count": 17,
+      "title": "Online in un attimo. Ogni versione al sicuro.",
+      "summary": "Le app vanno online al proprio indirizzo, anche quelle create in altri creatori di app IA. Ogni versione dei file viene conservata, il blueprint viene scritto sotto i suoi occhi e il suo codice può essere preparato per gli standard post-quantistici.",
+      "features": [
+        {
+          "category": "Run",
+          "title": "Publish App",
+          "description": "Metta online un'app web al suo indirizzo, nomeutente.thinkapp.ai, direttamente dal workspace. La porti offline o la pubblichi di nuovo con un clic, oppure usi un dominio proprio.",
+          "links": [
+            "publicAccess"
+          ]
+        },
+        {
+          "category": "Run",
+          "title": "Porti la sua app da Lovable, Rocket o Emergent",
+          "description": "Importi un'app creata in un altro creatore di app IA. La piattaforma la riconosce, collega il suo Supabase o MongoDB e la mette online per intero, parte server inclusa.",
+          "links": [
+            "tRocket"
+          ]
+        },
+        {
+          "category": "Build",
+          "title": "Ogni versione dei file viene conservata",
+          "description": "Una versione viene salvata automaticamente dopo il lavoro degli agenti e dopo ogni pubblicazione. Apra Versioni e torni a una qualsiasi di esse; lo stato attuale viene conservato per primo.",
+          "links": [
+            "vc"
+          ]
+        },
+        {
+          "category": "Security",
+          "title": "Migrazione alla sicurezza post-quantistica",
+          "description": "Individui ogni uso della crittografia nel suo codice che un computer quantistico può violare, veda cosa lo sostituisce secondo NIST o CNSA 2.0 e lasci che gli agenti modifichino il codice, con il motivo di ogni modifica.",
+          "links": [
+            "tQuantum"
+          ]
+        },
+        {
+          "category": "Plan",
+          "title": "Blueprint dal codice su tre livelli",
+          "description": "Scelga Rapido, Dettagliato o Approfondito prima che il codice esistente venga trasformato in blueprint. Con Approfondito ogni voce viene verificata rispetto al codice e corretta.",
+          "links": [
+            "analyze",
+            "tExisting"
+          ]
+        },
+        {
+          "category": "Plan",
+          "title": "Il blueprint preso forma in diretta",
+          "description": "Una vista in tempo reale mostra per nome ogni schermata, flusso e regola mentre viene scritto. Per una modifica via chat mostra che cosa viene aggiunto, modificato e rimosso.",
+          "links": [
+            "concept"
+          ]
+        },
+        {
+          "category": "Plan",
+          "title": "I menu nel blueprint",
+          "description": "I menu della sua applicazione vengono mostrati sul canvas con le schermate che aprono. Il codice importato porta con sé i menu reali e la creazione dell'interfaccia li segue alla lettera.",
+          "links": [
+            "concept"
+          ]
+        },
+        {
+          "category": "Build",
+          "title": "Strumenti per i branch: da DEV a UAT a PROD",
+          "description": "Cambi il branch di un progetto con un'unica azione e sposti le modifiche da un branch all'altro con un'anteprima preliminare. I branch protetti chiedono conferma prima di qualsiasi operazione.",
+          "links": [
+            "vc"
+          ]
+        },
+        {
+          "category": "Plan",
+          "title": "Piano di progetto",
+          "description": "Il blueprint diventa un piano sulla bacheca delle attività: un'attività per fase, un'attività per voce e sotto-attività dettagliate per la prima fase. Un documento del piano è pronto per la stampa.",
+          "links": [
+            "tasks"
+          ]
+        },
+        {
+          "category": "Plan",
+          "title": "Requisiti verificati rispetto al codice",
+          "description": "La Requirements Gap Analysis ora cerca ogni requisito anche nel codice, con file e righe come prova. Veda che cosa è richiesto, che cosa è pianificato e che cosa è davvero realizzato.",
+          "links": [
+            "req"
+          ]
+        }
+      ],
+      "also": [
+        {
+          "text": "Funzioni server e relative chiavi"
+        },
+        {
+          "text": "Un agente tester per le app pubblicate"
+        },
+        {
+          "text": "Da dove proviene ogni voce del blueprint"
+        },
+        {
+          "text": "Menu e pubblicazione dal suo strumento di sviluppo",
+          "link": "mcp"
+        },
+        {
+          "text": "La revisione di hardening indica il proprio branch",
+          "link": "hard"
+        },
+        {
+          "text": "Claude Fable 5.2"
+        },
+        {
+          "text": "Importare un file di progetto dall'elenco dei progetti",
+          "link": "thinkp"
+        }
+      ]
+    },
+    {
+      "id": "november-2026",
+      "month": "Novembre",
+      "year": 2026,
+      "count": 20,
+      "title": "Verificare. Bloccare. Condividere.",
+      "summary": "Strumenti per verificare e proteggere il lavoro: veda quanta parte del piano è davvero nel codice, confronti il piano con ciò che era stato richiesto, blocchi un design concordato e condivida un'anteprima cliccabile.",
+      "features": [
+        {
+          "category": "Build",
+          "title": "Gap Analysis",
+          "description": "Quanta parte del piano è davvero nel codice? Ogni voce del concetto ottiene una percentuale, ciò che è realizzato, ciò che manca e il codice come prova.",
+          "links": [
+            "tasks"
+          ]
+        },
+        {
+          "category": "Build",
+          "title": "Dai risultati alle attività",
+          "description": "Esegua l'analisi per una fase o per un'attività, trasformi ciò che manca in attività e confronti prima e dopo una correzione.",
+          "links": [
+            "tasks"
+          ]
+        },
+        {
+          "category": "Plan",
+          "title": "Requirements Gap Analysis",
+          "description": "Aggiunga i suoi documenti dei requisiti e li confronti con il blueprint. Ottiene due elenchi: ciò che era stato richiesto e manca, e ciò che è stato aggiunto senza che nessuno lo chiedesse.",
+          "links": [
+            "req"
+          ]
+        },
+        {
+          "category": "Design",
+          "title": "Screen Look Check",
+          "description": "Ogni schermata progettata viene confrontata con la stessa schermata dell'applicazione in esecuzione. Selezioni le differenze da correggere e le affidi al Developer Agent.",
+          "links": [
+            "ui"
+          ]
+        },
+        {
+          "category": "Plan",
+          "title": "Lock Design",
+          "description": "Blocchi concetto, schermate dell'interfaccia e requisiti. Nessuna persona e nessun sistema li modifica finché non li sblocca: né un collega né un'IA.",
+          "links": []
+        },
+        {
+          "category": "Design",
+          "title": "I progetti importati ottengono le loro schermate reali",
+          "description": "Importi il codice esistente e la piattaforma ricostruisce le schermate dell'app con il loro aspetto originale, collegate al concetto.",
+          "links": [
+            "analyze",
+            "tExisting"
+          ]
+        },
+        {
+          "category": "Share",
+          "title": "Link di anteprima interattiva",
+          "description": "Condivida un'anteprima a schermo intero e cliccabile delle sole schermate. Pulsanti e navigazione funzionano; nient'altro viene mostrato.",
+          "links": [
+            "share"
+          ]
+        },
+        {
+          "category": "Team",
+          "title": "Agent Skills aziendali",
+          "description": "Scriva una sola volta le istruzioni permanenti della sua azienda. Ogni agente le segue in ogni progetto.",
+          "links": [
+            "skills"
+          ]
+        },
+        {
+          "category": "Connect",
+          "title": "Di più dal suo strumento di sviluppo",
+          "description": "Modifichi il concetto voce per voce, esegua l'intera bacheca delle attività e avvii una Gap Analysis da Claude Code, Cursor o Codex.",
+          "links": [
+            "mcp"
+          ]
+        },
+        {
+          "category": "Share",
+          "title": "L'esportazione include l'intero design",
+          "description": "Un file .thinkp ora comprende stili, menu, immagini e documenti e può essere importato come nuovo progetto.",
+          "links": [
+            "thinkp"
+          ]
+        },
+        {
+          "category": "Team",
+          "title": "Nove ruoli di team validi ovunque",
+          "description": "Da Administrator a Viewer: un ruolo ora stabilisce che cosa una persona può davvero fare, nel workspace, in Modalità sviluppatore, tramite Sidekick e da uno strumento di sviluppo. Ogni team vede solo i propri progetti.",
+          "links": [
+            "roles"
+          ]
+        },
+        {
+          "category": "Build",
+          "title": "Scelga il suo branch; il commit non perde mai il lavoro",
+          "description": "Scelga il branch su cui lavora un progetto o ne crei uno nuovo. Update e Commit mettono al sicuro il lavoro non ancora salvato, anche quando il repository è andato avanti.",
+          "links": [
+            "vc"
+          ]
+        }
+      ],
+      "also": [
+        {
+          "text": "I risultati dell'hardening diventano attività",
+          "link": "hard"
+        },
+        {
+          "text": "Una percentuale per ogni controllo di hardening",
+          "link": "hard"
+        },
+        {
+          "text": "Una nuova idea riceve prima un'analisi completa",
+          "link": "intent"
+        },
+        {
+          "text": "Il Developer Agent conosce il workspace",
+          "link": "dev"
+        },
+        {
+          "text": "Gestire i token, aggiungerli a Cursor",
+          "link": "mcpCursor"
+        },
+        {
+          "text": "Fasi più chiare"
+        },
+        {
+          "text": "I documenti riportano il nome del suo progetto"
+        },
+        {
+          "text": "Explorer: comprimi tutto, espandi tutto"
+        }
+      ]
+    },
+    {
+      "id": "october-2026",
+      "month": "Ottobre",
+      "year": 2026,
+      "count": 13,
+      "title": "Aperto ai suoi strumenti",
+      "summary": "Il suo strumento di codifica con IA può creare ed eseguire un'app nel cloud di think4ever, l'app copre quasi tutto ciò che fa il web e i report si leggono come documenti aziendali ben preparati.",
+      "features": [
+        {
+          "category": "Connect",
+          "title": "Creare ed eseguire dal suo strumento di sviluppo",
+          "description": "Claude Code, Cursor o Codex possono scrivere file, installare pacchetti, avviare l'app, leggerne i log e pubblicarla nel cloud di think4ever.",
+          "links": [
+            "mcp",
+            "tClaude",
+            "tCodex",
+            "bCursor"
+          ]
+        },
+        {
+          "category": "Connect",
+          "title": "API pubblica 1.0",
+          "description": "L'API ora copre quasi l'intero workspace: importazione del codice, controllo di versione, documenti, discussioni, link di condivisione e altro.",
+          "links": [
+            "api"
+          ]
+        },
+        {
+          "category": "AI",
+          "title": "Report aziendali analitici",
+          "description": "Undici tipi di report con grafici, tabelle e conclusioni in linguaggio aziendale semplice. Si condividono tramite link o si scaricano in PDF.",
+          "links": [
+            "agentDocs"
+          ]
+        },
+        {
+          "category": "App",
+          "title": "L'app diventa un client completo",
+          "description": "La versione 1.0.1 copre quasi tutto ciò che fa il workspace web, in otto lingue, con un programma di installazione per Windows.",
+          "links": [
+            "apps"
+          ]
+        },
+        {
+          "category": "Team",
+          "title": "Un benvenuto adeguato ai nuovi membri del team",
+          "description": "Un nuovo membro riceve un'email di benvenuto e sceglie la propria password al primo accesso. Dati, ruoli e accesso ai progetti si impostano in un unico passaggio.",
+          "links": [
+            "users",
+            "tTeam"
+          ]
+        },
+        {
+          "category": "Account",
+          "title": "Si parte da «Cosa vuole realizzare?»",
+          "description": "Scelga il suo percorso già dalla prima pagina. La sua risposta accompagna la registrazione e il workspace si apre su quel passaggio.",
+          "links": [
+            "onboarding"
+          ]
+        },
+        {
+          "category": "Account",
+          "title": "Accesso con un codice inviato per email",
+          "description": "Nessuna password necessaria: un codice di sei cifre la fa accedere. Anche le regole per le password sono più semplici.",
+          "links": []
+        },
+        {
+          "category": "Marketplace",
+          "title": "Un flusso di assunzione completo",
+          "description": "Assuma più freelance per un solo lavoro, riveda le offerte come versioni numerate e segua una cronologia delle attività condivisa nella chat.",
+          "links": [
+            "market",
+            "bMarket"
+          ]
+        }
+      ],
+      "also": [
+        {
+          "text": "Il codice importato viene letto per intero"
+        },
+        {
+          "text": "Guide passo dopo passo"
+        },
+        {
+          "text": "Le attività degli agenti usano il suo modello"
+        },
+        {
+          "text": "Extra di Sidekick nell'app"
+        },
+        {
+          "text": "Nuovo logo; le immagini restano al loro posto"
+        }
+      ]
+    },
+    {
+      "id": "september-2026",
+      "month": "Settembre",
+      "year": 2026,
+      "count": 11,
+      "title": "Nella sua lingua. Pronto per la produzione.",
+      "summary": "L'intero prodotto in otto lingue, una revisione pre-lancio per il codice esistente e un marketplace che conosce il suo progetto.",
+      "marker": "Last here three months ago? Everything above this line is new for you.",
+      "features": [
+        {
+          "category": "Workspace",
+          "title": "Otto lingue",
+          "description": "Inglese, spagnolo, portoghese, francese, tedesco, hindi, olandese e arabo con layout da destra a sinistra. Una sola scelta la accompagna ovunque.",
+          "links": [
+            "lang"
+          ]
+        },
+        {
+          "category": "AI",
+          "title": "L'IA risponde nella sua lingua",
+          "description": "Sidekick, la chat di sviluppo e la chat di design rispondono nella lingua scelta. Anche email e notifiche la seguono.",
+          "links": [
+            "lang"
+          ]
+        },
+        {
+          "category": "Build",
+          "title": "Production Hardening",
+          "description": "Una revisione pre-lancio del suo codice: 39 controlli in 9 aree, un punteggio e un voto da A a E, con prove e una correzione consigliata per ogni controllo.",
+          "links": [
+            "hard",
+            "tHarden",
+            "bHarden"
+          ]
+        },
+        {
+          "category": "Build",
+          "title": "Correggere i risultati con un clic",
+          "description": "Affidi i risultati agli agenti di think4ever oppure copi una richiesta di correzione pronta per Claude Code, Cursor o Codex. Scarichi la revisione in PDF.",
+          "links": [
+            "hard"
+          ]
+        },
+        {
+          "category": "Build",
+          "title": "Il codice importato viene compreso meglio",
+          "description": "La tecnologia viene rilevata dal suo codice. I progetti React, Next.js, Remix, Supabase e Firebase vengono descritti correttamente.",
+          "links": [
+            "analyze"
+          ]
+        },
+        {
+          "category": "Marketplace",
+          "title": "Un'assunzione che conosce il suo progetto",
+          "description": "«Ask Think» prepara l'annuncio a partire dal suo progetto e ogni proposta riceve un punteggio di adeguatezza dell'IA con punti di forza e criticità.",
+          "links": [
+            "market"
+          ]
+        },
+        {
+          "category": "Marketplace",
+          "title": "Esattamente l'accesso di cui un freelance ha bisogno",
+          "description": "Un contratto concede un login al workspace o un token per lo strumento di codifica del freelance, per i progetti scelti. Termina da solo.",
+          "links": [
+            "market"
+          ]
+        },
+        {
+          "category": "AI",
+          "title": "Claude Opus 5.5 e cambio rapido di modello",
+          "description": "Un nuovo modello di punta. Se un modello continua a fallire, un pop-up sposta solo quel tipo di lavoro su un altro in due clic.",
+          "links": [
+            "settings"
+          ]
+        }
+      ],
+      "also": [
+        {
+          "text": "Modificare il testo nell'anteprima del design"
+        },
+        {
+          "text": "Profili, recensioni e ricerche salvate"
+        },
+        {
+          "text": "Marketplace dal workspace"
+        }
+      ]
+    },
+    {
+      "id": "august-2026",
+      "month": "Agosto",
+      "year": 2026,
+      "count": 16,
+      "title": "Un percorso chiaro dall'idea all'app in esecuzione",
+      "summary": "Una procedura guidata iniziale, una bacheca «Cosa fare ora?», link di condivisione per i suoi clienti, veri file PDF e Word e build che si fermano invece di fallire.",
+      "features": [
+        {
+          "category": "Workspace",
+          "title": "Procedura guidata iniziale",
+          "description": "Un nuovo progetto pone una sola domanda: analizzare il codice esistente o progettare a partire da un'idea. Poi la guida fino all'obiettivo.",
+          "links": [
+            "create"
+          ]
+        },
+        {
+          "category": "Workspace",
+          "title": "Bacheca «Cosa fare ora?»",
+          "description": "Cinque passaggi dal concetto a un'app in esecuzione, ciascuno contrassegnato come completato, in corso o pronto. Faccia clic su un passaggio per avviarlo.",
+          "links": []
+        },
+        {
+          "category": "Share",
+          "title": "View & Share",
+          "description": "Condivida tramite link una vista del progetto pulita e di sola lettura, per chi non ha un account. Sceglie lei le sezioni e la scadenza.",
+          "links": [
+            "share"
+          ]
+        },
+        {
+          "category": "Share",
+          "title": "Veri file PDF e Word",
+          "description": "Esporti i documenti dei requisiti e l'Architettura funzionale in .pdf e .docx, e il testo dei requisiti in cinque formati.",
+          "links": [
+            "reqDocs"
+          ]
+        },
+        {
+          "category": "Build",
+          "title": "Build che si fermano invece di fallire",
+          "description": "Creare un'app a partire da un design è molto più veloce e un passaggio che fallisce mette in pausa il piano, così può riprenderlo.",
+          "links": [
+            "tasks"
+          ]
+        },
+        {
+          "category": "Build",
+          "title": "Scansione Code Quality",
+          "description": "Esamini il progetto alla ricerca di bug, vulnerabilità e code smell, con gravità e tempi di correzione. Invii i risultati agli agenti perché li correggano.",
+          "links": [
+            "quality"
+          ]
+        },
+        {
+          "category": "Build",
+          "title": "Mappa dell'architettura applicativa",
+          "description": "Una mappa interattiva di un codebase esistente: le sue parti, i componenti al loro interno e le relazioni tra loro.",
+          "links": [
+            "bCodeViz"
+          ]
+        },
+        {
+          "category": "Design",
+          "title": "Miniature, modalità di visualizzazione e chat di pagina",
+          "description": "Veda un'immagine reale di ogni schermata, navighi tra i design come un visitatore e ponga domande su una pagina senza modificarla.",
+          "links": [
+            "ui"
+          ]
+        }
+      ],
+      "also": [
+        {
+          "text": "Pubblicare su Jira",
+          "link": "jira"
+        },
+        {
+          "text": "Attività rese semplici"
+        },
+        {
+          "text": "Run App dalla modalità Design"
+        },
+        {
+          "text": "Caricamenti sicuri"
+        },
+        {
+          "text": "Menu più semplici, apertura più rapida"
+        },
+        {
+          "text": "Utilizzabile da telefono"
+        },
+        {
+          "text": "Schermate raggruppate per modulo"
+        },
+        {
+          "text": "Accesso diretto al lavoro"
+        }
+      ]
+    },
+    {
+      "id": "july-2026",
+      "month": "Luglio",
+      "year": 2026,
+      "count": 18,
+      "title": "173 temi e un'IA che chiede prima",
+      "summary": "La parte visiva è maturata, l'IA è diventata più sicura e stabile da usare e le idee più grandi si possono realizzare per fasi.",
+      "features": [
+        {
+          "category": "Design",
+          "title": "173 temi pronti all'uso",
+          "description": "Scelga l'aspetto delle sue schermate da un catalogo di temi completi, ciascuno con screenshot e demo dal vivo.",
+          "links": [
+            "theme"
+          ]
+        },
+        {
+          "category": "Design",
+          "title": "Un tema tutto suo o lo stile del suo sito web",
+          "description": "Descriva un aspetto e l'IA crea il tema. Oppure inserisca l'indirizzo di un sito web e riutilizzi colori, caratteri e logo.",
+          "links": [
+            "theme"
+          ]
+        },
+        {
+          "category": "AI",
+          "title": "L'IA chiede prima di modificare qualcosa",
+          "description": "In entrambe le chat l'IA mostra che cosa intende modificare e attende «Confirm & Apply» o «Reject».",
+          "links": [
+            "sidekick"
+          ]
+        },
+        {
+          "category": "Plan",
+          "title": "Fasi (Roadmap)",
+          "description": "Suddivida un concetto in fasi con un nome, filtri il canvas per fase e realizzi una fase alla volta.",
+          "links": [
+            "concept"
+          ]
+        },
+        {
+          "category": "Build",
+          "title": "Costruisca con noi o con il suo strumento",
+          "description": "Prema Build e scelga: gli agenti di think4ever oppure Claude Code, Cursor, Codex e altri sei strumenti che leggono direttamente il suo design.",
+          "links": [
+            "mcp",
+            "bOneSpec"
+          ]
+        },
+        {
+          "category": "AI",
+          "title": "Project Memory",
+          "description": "Decisioni, vincoli e preferenze vengono ricordati per progetto e usati nelle sessioni successive. Può visualizzarli e modificarli.",
+          "links": []
+        },
+        {
+          "category": "AI",
+          "title": "Scelga il modello per tipo di lavoro",
+          "description": "Scelga un modello separato per concetto, design dell'interfaccia, diagrammi, chat, sviluppo e documenti. GLM-5.2 e Kimi K3 si sono aggiunti all'elenco.",
+          "links": [
+            "settings"
+          ]
+        },
+        {
+          "category": "Marketplace",
+          "title": "Marketplace di freelance",
+          "description": "Pubblichi annunci, invii proposte, concordi contratti e chatti dal vivo. Il freelance ottiene l'accesso al progetto concordato finché il contratto è in corso.",
+          "links": [
+            "market",
+            "bMarket"
+          ]
+        }
+      ],
+      "also": [
+        {
+          "text": "Scegliere quali pagine realizzare"
+        },
+        {
+          "text": "Una modifica su tutte le schermate"
+        },
+        {
+          "text": "Si ripristina da solo"
+        },
+        {
+          "text": "Pagina Architettura funzionale",
+          "link": "funcArch"
+        },
+        {
+          "text": "Finestra delle variabili d'ambiente"
+        },
+        {
+          "text": "Scaricare il progetto, esportare il database"
+        },
+        {
+          "text": "Più comfort con Sidekick"
+        },
+        {
+          "text": "Una ricevuta di ciò che l'IA ha modificato"
+        },
+        {
+          "text": "Undici regioni alla registrazione"
+        },
+        {
+          "text": "Marketplace nell'app"
+        }
+      ]
+    },
+    {
+      "id": "june-2026",
+      "month": "Giugno",
+      "year": 2026,
+      "count": 18,
+      "title": "Sidekick prende il volante",
+      "summary": "Il workspace ha cambiato forma, l'assistente ha iniziato a fare il lavoro invece di descriverlo e la piattaforma si è aperta ad altri strumenti.",
+      "marker": "Last here six months ago? Everything above this line is new for you.",
+      "features": [
+        {
+          "category": "AI",
+          "title": "Sidekick fa i clic al posto suo",
+          "description": "L'assistente risponde dal vivo e agisce: modifica il concetto, crea attività, apre la pagina giusta ed esegue le azioni dei menu per lei.",
+          "links": [
+            "sidekick"
+          ]
+        },
+        {
+          "category": "AI",
+          "title": "Creare, eseguire e importare dalla chat",
+          "description": "Chieda a Sidekick di creare o modificare le schermate dell'interfaccia, avviare o arrestare la sua app, mostrarne i log o importare codice da GitHub.",
+          "links": [
+            "sidekick"
+          ]
+        },
+        {
+          "category": "Connect",
+          "title": "Il suo piano dentro Claude Code, Cursor e Codex",
+          "description": "Gli strumenti di codifica con IA si collegano tramite MCP e lavorano a partire dallo stesso concetto, dagli stessi design e dalle stesse attività. Guide di configurazione per nove strumenti.",
+          "links": [
+            "mcpOverview",
+            "tClaude",
+            "tCodex"
+          ]
+        },
+        {
+          "category": "Connect",
+          "title": "API pubblica",
+          "description": "Un'API documentata con token di accesso che crea, limita e revoca lei stesso e una console per provare le chiamate.",
+          "links": [
+            "api"
+          ]
+        },
+        {
+          "category": "Plan",
+          "title": "Undici livelli del concetto",
+          "description": "Quattro nuovi livelli: API Endpoints, State & Lifecycle, Events & Jobs, Environment & Config. Il piano ora copre l'intero prodotto.",
+          "links": [
+            "concept"
+          ]
+        },
+        {
+          "category": "App",
+          "title": "App think4ever per Windows e Android",
+          "description": "Progetti, canvas del concetto, requisiti, anteprime dell'interfaccia, Sidekick e un workspace per sviluppatori in un'app nativa.",
+          "links": [
+            "apps"
+          ]
+        },
+        {
+          "category": "Workspace",
+          "title": "Nuovo layout, tema scuro",
+          "description": "Menu in alto, Sidekick ancorato a sinistra in ogni pagina e un tema scuro con interruttore chiaro/scuro.",
+          "links": []
+        },
+        {
+          "category": "Connect",
+          "title": "Dieci connettori",
+          "description": "Jira, Confluence, Figma, GitHub, Slack, Notion, Linear, Sentry, Google Drive e OneDrive. Alleghi elementi alla chat o lasci che l'IA li cerchi.",
+          "links": [
+            "eco",
+            "integrations"
+          ]
+        }
+      ],
+      "also": [
+        {
+          "text": "I nuovi progetti iniziano come una conversazione"
+        },
+        {
+          "text": "Discussioni su qualsiasi voce del concetto"
+        },
+        {
+          "text": "Cronologia delle modifiche",
+          "link": "others"
+        },
+        {
+          "text": "L'intero progetto in un unico file"
+        },
+        {
+          "text": "Approvare i requisiti prima della build"
+        },
+        {
+          "text": "Vista dell'architettura ed elenco degli oggetti"
+        },
+        {
+          "text": "Le build sopravvivono alle interruzioni"
+        },
+        {
+          "text": "Cronologia della chat e pop-up con domande"
+        },
+        {
+          "text": "Strumenti della modalità sviluppatore",
+          "link": "dev"
+        },
+        {
+          "text": "Continuare con Google"
+        }
+      ]
+    },
+    {
+      "id": "may-2026",
+      "month": "Maggio",
+      "year": 2026,
+      "count": 17,
+      "title": "Dall'idea al codice in esecuzione, in un unico posto",
+      "summary": "Il mese in cui il prodotto è diventato un unico strumento connesso: pianificare il progetto, passare al codice, lasciare che gli agenti lo realizzino passo dopo passo, eseguirlo e condividere un link pubblico.",
+      "features": [
+        {
+          "category": "Build",
+          "title": "La modalità sviluppatore entra nel workspace",
+          "description": "Un solo accesso, due viste dello stesso progetto. Passi dal design al codice: chat di codifica con IA, editor di file, terminale, database e un browser per l'app in esecuzione.",
+          "links": [
+            "dev"
+          ]
+        },
+        {
+          "category": "Build",
+          "title": "Obiettivi con un piano che approva lei",
+          "description": "Descriva ciò che vuole. Gli agenti preparano un piano passo dopo passo; lo rivede, deseleziona i passaggi ed esegue. Può saltare, sospendere o annullare in qualsiasi momento.",
+          "links": [
+            "tasks"
+          ]
+        },
+        {
+          "category": "Build",
+          "title": "Costruire a partire dal design",
+          "description": "«From Design» confronta il codice con il suo concetto e con i design dell'interfaccia e pianifica il lavoro per colmare la differenza.",
+          "links": []
+        },
+        {
+          "category": "Build",
+          "title": "Eseguire l'app e condividere un link pubblico",
+          "description": "L'app viene eseguita nel workspace. Un interruttore le assegna un indirizzo pubblico che chiunque può aprire.",
+          "links": [
+            "run",
+            "publicAccess"
+          ]
+        },
+        {
+          "category": "Plan",
+          "title": "Libreria di Solution Design",
+          "description": "299 punti di partenza pronti all'uso in 10 settori. Cerchi, visualizzi in anteprima e applichi un modello con un clic: schermate, flussi, dati, ruoli e regole inclusi.",
+          "links": []
+        },
+        {
+          "category": "Connect",
+          "title": "Estensione per VS Code",
+          "description": "Modifichi i file del progetto in VS Code, mantenga una cartella locale sincronizzata in entrambe le direzioni, dialoghi con gli agenti e rimandi loro gli errori del terminale.",
+          "links": [
+            "vscode"
+          ]
+        },
+        {
+          "category": "Workspace",
+          "title": "Si parte da «Cosa vuole realizzare?»",
+          "description": "Descriva l'idea con parole sue, alleghi file oppure importi codice esistente da GitHub, da un ZIP o dal suo repository.",
+          "links": [
+            "intent",
+            "tIntent"
+          ]
+        },
+        {
+          "category": "Team",
+          "title": "Utenti aziendali con ruoli",
+          "description": "Aggiunga membri del team, assegni loro dei ruoli e decida per ogni progetto chi ha accesso. Ogni membro vede solo ciò che il suo ruolo consente.",
+          "links": [
+            "users",
+            "tTeam"
+          ]
+        }
+      ],
+      "also": [
+        {
+          "text": "Dal codice al concetto"
+        },
+        {
+          "text": "Sidekick risponde senza modificare nulla"
+        },
+        {
+          "text": "Le modifiche al concetto propongono attività"
+        },
+        {
+          "text": "Creare solo le pagine mancanti"
+        },
+        {
+          "text": "Diagrammi a partire da un prompt"
+        },
+        {
+          "text": "Limitare ciò che un agente può modificare"
+        },
+        {
+          "text": "Reimpostazione della password con codice via email"
+        },
+        {
+          "text": "Regioni India e Australia"
+        },
+        {
+          "text": "Qualsiasi stack tecnologico è benvenuto"
+        }
+      ]
+    },
+    {
+      "id": "april-2026",
+      "month": "Aprile",
+      "year": 2026,
+      "count": 11,
+      "title": "Gestire il progetto dove lo si pianifica",
+      "summary": "Il workspace è passato da «pianifica e costruisci» a un luogo in cui un team può anche gestire il progetto: segnalazioni, una knowledge base, moduli di feedback e una connessione con Jira.",
+      "features": [
+        {
+          "category": "Team",
+          "title": "Issue tracker",
+          "description": "Segnali e segua bug, funzioni e attività all'interno del progetto: viste a elenco, bacheca e riepilogo, filtri, commenti e allegati.",
+          "links": [
+            "issues"
+          ]
+        },
+        {
+          "category": "Team",
+          "title": "Knowledge base",
+          "description": "Una wiki per ogni progetto con editor a blocchi, salvataggio automatico, cronologia delle versioni, modelli, tag ed esportazione in Markdown.",
+          "links": [
+            "kb"
+          ]
+        },
+        {
+          "category": "Share",
+          "title": "Moduli di feedback tramite link pubblico",
+          "description": "Crei un sondaggio, una votazione o un modulo di feedback e lo condivida tramite link. Le persone rispondono senza un account; i risultati si possono esportare in CSV.",
+          "links": [
+            "feedback"
+          ]
+        },
+        {
+          "category": "Plan",
+          "title": "Partire da un concetto con i suoi documenti",
+          "description": "Alleghi requisiti, specifiche o appunti. L'IA ne ricava i requisiti oppure costruisce l'intero concetto.",
+          "links": [
+            "req"
+          ]
+        },
+        {
+          "category": "AI",
+          "title": "Più modelli di IA, e anche Grok",
+          "description": "Modelli Claude, GPT, Gemini e DeepSeek più recenti e Grok come nuovo fornitore. Le risposte lunghe non vengono più troncate.",
+          "links": []
+        },
+        {
+          "category": "Connect",
+          "title": "Connessione con Jira",
+          "description": "Colleghi un progetto Jira e porti le sue segnalazioni nell'issue tracker della piattaforma, con stato e priorità corrispondenti.",
+          "links": [
+            "jira"
+          ]
+        },
+        {
+          "category": "AI",
+          "title": "La sua chiave funziona ovunque",
+          "description": "Documenti e presentazioni funzionano con la chiave di qualsiasi fornitore e più agenti possono lavorare contemporaneamente con una sola chiave.",
+          "links": [
+            "keys"
+          ]
+        },
+        {
+          "category": "Team",
+          "title": "Commenti e menzioni in un unico posto",
+          "description": "Tutte le conversazioni di commento, le sue @menzioni e ogni link di condivisione attivo sono raccolti in un'unica pagina.",
+          "links": [
+            "collab"
+          ]
+        }
+      ],
+      "also": [
+        {
+          "text": "Istruzioni aggiuntive per una build"
+        },
+        {
+          "text": "Dati di test che si correggono da soli"
+        },
+        {
+          "text": "Viste più ricche per sicurezza e casi di test"
+        }
+      ]
+    },
+    {
+      "id": "march-2026",
+      "month": "Marzo",
+      "year": 2026,
+      "count": 15,
+      "title": "Modificare tutto, annullare tutto",
+      "summary": "Requisiti che mantengono allineato il piano, una cronologia a cui si può tornare indietro, strumenti di design per ogni elemento e il primo portale dell'account.",
+      "features": [
+        {
+          "category": "Plan",
+          "title": "Requisiti che aggiornano il piano",
+          "description": "Modifichi i requisiti e l'IA propone le modifiche al concetto corrispondenti, ciascuna con un motivo. Selezioni quelle che vuole e le applichi.",
+          "links": [
+            "req"
+          ]
+        },
+        {
+          "category": "Plan",
+          "title": "Change History con ripristino in un clic",
+          "description": "Ogni modifica del concetto fatta dall'IA è elencata con ora e descrizione. Un clic riporta il concetto a prima di quella modifica.",
+          "links": [
+            "others"
+          ]
+        },
+        {
+          "category": "Design",
+          "title": "Modificare qualsiasi elemento nell'anteprima del design",
+          "description": "Faccia clic con il tasto destro su un elemento per cambiarne direttamente dimensione del testo, colori e spaziatura, oppure scelga «Ask AI to Change» solo per quell'elemento.",
+          "links": [
+            "ui"
+          ]
+        },
+        {
+          "category": "Design",
+          "title": "20 layout di pagina con anteprima dal vivo",
+          "description": "Scelga la struttura della pagina prima della realizzazione: barra laterale, dashboard, hero, griglia, schermo diviso e altro, con anteprima su desktop, tablet e telefono.",
+          "links": [
+            "ui"
+          ]
+        },
+        {
+          "category": "Design",
+          "title": "Le sue immagini nel design",
+          "description": "Carichi un logo, immagini o altri contenuti con un'istruzione come «usa questo come logo principale» e l'IA li posiziona.",
+          "links": [
+            "ui"
+          ]
+        },
+        {
+          "category": "Build",
+          "title": "Editor di codice e caricamento ZIP",
+          "description": "Apra qualsiasi file sorgente in un editor integrato e importi un codebase esistente come ZIP fino a 500 MB.",
+          "links": [
+            "analyze"
+          ]
+        },
+        {
+          "category": "Account",
+          "title": "Il portale dell'account",
+          "description": "Si registri una sola volta ed entri nel suo workspace con un clic, già autenticato. Anche profilo, impostazioni e assistenza si trovano lì.",
+          "links": [
+            "portal"
+          ]
+        },
+        {
+          "category": "Plan",
+          "title": "Ricerca in tutto il concetto",
+          "description": "Una sola casella di ricerca trova schermate, flussi, oggetti dati, ruoli, integrazioni e regole e passa al risultato.",
+          "links": [
+            "concept"
+          ]
+        }
+      ],
+      "also": [
+        {
+          "text": "Un riepilogo scritto per ogni schermata"
+        },
+        {
+          "text": "Un'unica navigazione su tutte le pagine"
+        },
+        {
+          "text": "Indicatori «L'IA sta lavorando» in tempo reale"
+        },
+        {
+          "text": "Container"
+        },
+        {
+          "text": "Cronologia dei commit, diff e ripristino",
+          "link": "vc"
+        },
+        {
+          "text": "Esportazione del database"
+        },
+        {
+          "text": "Guida utente e Il mio profilo"
+        }
+      ]
+    },
+    {
+      "id": "february-2026",
+      "month": "Febbraio",
+      "year": 2026,
+      "count": 11,
+      "title": "Un workspace, sei livelli",
+      "summary": "Il concetto è passato dalle sole schermate a un quadro completo del prodotto e tutto è confluito in un unico workspace di progetto.",
+      "features": [
+        {
+          "category": "Plan",
+          "title": "Un concetto a sei livelli",
+          "description": "Accanto alle schermate: Business Flows, Data Objects, Roles & Permissions, Integrations e Business Rules. Sidekick crea e modifica tutti e sei.",
+          "links": [
+            "concept"
+          ]
+        },
+        {
+          "category": "Workspace",
+          "title": "Il nuovo Project Workspace",
+          "description": "Un solo menu per tutto ciò che riguarda un progetto: livelli del concetto, design dell'interfaccia, diagrammi, documenti, attività, database, codice sorgente e controllo di versione.",
+          "links": [
+            "intro"
+          ]
+        },
+        {
+          "category": "Plan",
+          "title": "Porti il suo codice esistente",
+          "description": "Indichi un codebase alla piattaforma e questa scrive il concetto a partire dal codice, con una finestra di avanzamento in tempo reale.",
+          "links": [
+            "analyze",
+            "tExisting",
+            "bCodeViz"
+          ]
+        },
+        {
+          "category": "Plan",
+          "title": "Vedere il concetto attraverso un solo ruolo",
+          "description": "Scelga un ruolo e le schermate a cui può accedere vengono evidenziate. Ogni schermata elenca chi ha accesso.",
+          "links": [
+            "roles"
+          ]
+        },
+        {
+          "category": "Design",
+          "title": "Design e diagrammi vengono creati in background",
+          "description": "Design dell'interfaccia e diagrammi di architettura vengono creati mentre continua a lavorare e compaiono nelle rispettive pagine quando sono pronti.",
+          "links": [
+            "diagrams"
+          ]
+        },
+        {
+          "category": "Team",
+          "title": "Utenti, gruppi e permessi",
+          "description": "Aggiunga utenti del team, li inserisca in gruppi predefiniti e decida che cosa può fare ciascun gruppo. L'interfaccia nasconde ciò che un utente non può usare.",
+          "links": [
+            "users"
+          ]
+        },
+        {
+          "category": "AI",
+          "title": "Usi le sue chiavi IA",
+          "description": "Aggiunga le sue chiavi dei fornitori in My API Keys ed esegua tutto il lavoro dell'IA con quelle.",
+          "links": [
+            "keys"
+          ]
+        },
+        {
+          "category": "Build",
+          "title": "Migliore pianificazione delle build e controllo delle attività",
+          "description": "Le build più grandi vengono pianificate per fasi, Cancel interrompe davvero un'attività e l'elenco delle attività ha filtri, annullamento di tutto e stato in tempo reale.",
+          "links": [
+            "tasks"
+          ]
+        }
+      ],
+      "also": [
+        {
+          "text": "Esportare e importare un concetto"
+        },
+        {
+          "text": "Avvio rapido su un concetto vuoto"
+        },
+        {
+          "text": "La chat di progetto risponde alle domande"
+        }
+      ]
+    },
+    {
+      "id": "january-2026",
+      "month": "Gennaio",
+      "year": 2026,
+      "count": 6,
+      "title": "Sceglie lei la tecnologia e l'aspetto",
+      "summary": "Due decisioni che prima prendeva l'IA da sola sono diventate sue: con che cosa viene costruito il prodotto e come appare.",
+      "features": [
+        {
+          "category": "Build",
+          "title": "Technology Stack",
+          "description": "Scelga backend, database e front end da lunghi elenchi. Ogni agente e ogni documento seguono poi la sua scelta.",
+          "links": [
+            "settings"
+          ]
+        },
+        {
+          "category": "Design",
+          "title": "Galleria dei temi",
+          "description": "Scelga uno dei 34 temi di colore pronti per il design dell'interfaccia e ne veda prima l'anteprima su elementi di esempio. (Oggi il catalogo ne contiene 173.)",
+          "links": [
+            "theme"
+          ]
+        },
+        {
+          "category": "AI",
+          "title": "Test Case Agent",
+          "description": "Casi di test scritti a partire dal suo codice: passaggi numerati, risultato atteso di ciascun passaggio, priorità e tag, raggruppati per area.",
+          "links": [
+            "testing"
+          ]
+        },
+        {
+          "category": "Build",
+          "title": "Commit Git più affidabili",
+          "description": "Il commit ora funziona su una cartella nuova di zecca, sceglie il branch giusto e scarica prima le ultime modifiche.",
+          "links": [
+            "vc"
+          ]
+        }
+      ],
+      "also": [
+        {
+          "text": "Barra degli strumenti del concetto in tre menu"
+        },
+        {
+          "text": "Il Developer Agent può partire da zero"
+        }
+      ]
+    },
+    {
+      "id": "december-2025",
+      "month": "Dicembre",
+      "year": 2025,
+      "count": 6,
+      "title": "Il suo repository, i suoi documenti",
+      "summary": "Due cose che i team chiedono subito: una connessione al proprio repository di codice e documenti completi scritti a partire dal concetto.",
+      "marker": "Last here a year ago? Everything above this line is new for you.",
+      "features": [
+        {
+          "category": "Build",
+          "title": "Version Control",
+          "description": "Colleghi un progetto a GitHub, GitLab, Git semplice o SVN. Esegua commit e aggiornamenti e legga il log completo di ogni operazione.",
+          "links": [
+            "vc"
+          ]
+        },
+        {
+          "category": "Build",
+          "title": "Il Developer Agent esegue il commit del proprio lavoro",
+          "description": "Dopo un'attività di codifica riuscita l'agente esegue il commit delle modifiche nel suo repository, con la propria spiegazione come messaggio.",
+          "links": [
+            "vc"
+          ]
+        },
+        {
+          "category": "Share",
+          "title": "Documenti scritti a partire dal suo concetto",
+          "description": "Concept Summary, Functional Specification, Technical Specification e Database Design Document, ciascuno con copertina e indice.",
+          "links": [
+            "reqDocs",
+            "summary"
+          ]
+        },
+        {
+          "category": "Share",
+          "title": "Esportazione in SVG e PNG",
+          "description": "Scarichi il concetto come disegno vettoriale pulito o come immagine e qualsiasi diagramma di flusso come immagine.",
+          "links": []
+        }
+      ],
+      "also": [
+        {
+          "text": "Le domande sui requisiti accettano testo libero"
+        },
+        {
+          "text": "Direttamente nel nuovo progetto"
+        }
+      ]
+    },
+    {
+      "id": "november-2025",
+      "month": "Novembre",
+      "year": 2025,
+      "count": 4,
+      "title": "L'IA chiede prima di costruire",
+      "summary": "La piattaforma ora la aiuta a capire che cosa vuole davvero prima che venga disegnato qualcosa.",
+      "features": [
+        {
+          "category": "Plan",
+          "title": "Analyze Requirements",
+          "description": "Descriva un'idea di massima. L'IA pone domande di chiarimento, con l'opzione «Let AI decide», e trasforma le risposte in requisiti scritti e in un concetto.",
+          "links": [
+            "intent",
+            "req"
+          ]
+        },
+        {
+          "category": "Plan",
+          "title": "I requisiti restano con il concetto",
+          "description": "Ogni concetto contiene una descrizione scritta di ciò che il sistema deve fare. La legga, la modifichi e la salvi in qualsiasi momento.",
+          "links": [
+            "req"
+          ]
+        },
+        {
+          "category": "Plan",
+          "title": "Elementi Card e Chart",
+          "description": "Le schermate di un concetto ora possono contenere schede e grafici e l'IA li usa quando sono adatti.",
+          "links": []
+        },
+        {
+          "category": "AI",
+          "title": "L'assistente vocale la lascia finire la frase",
+          "description": "Una breve pausa non la interrompe più: l'assistente attende un istante in più prima di rispondere.",
+          "links": []
+        }
+      ],
+      "also": []
+    },
+    {
+      "id": "october-2025",
+      "month": "Ottobre",
+      "year": 2025,
+      "count": 11,
+      "title": "Dal concetto a schermate cliccabili",
+      "summary": "Il mese in cui la piattaforma ha imparato a progettare. Un pulsante trasforma un concetto in pagine reali su cui si può cliccare e che si modificano descrivendo ciò che si vuole.",
+      "features": [
+        {
+          "category": "Design",
+          "title": "Build UI Design",
+          "description": "Un pulsante trasforma il suo concetto in un insieme completo di pagine reali con uno stile condiviso e una navigazione funzionante tra di esse.",
+          "links": [
+            "ui"
+          ]
+        },
+        {
+          "category": "Design",
+          "title": "Navigare nel design come in un'app",
+          "description": "Apra le pagine progettate in una scheda del browser, passi a qualsiasi pagina dal menu Pagine e segua i link tra le schermate.",
+          "links": [
+            "ui"
+          ]
+        },
+        {
+          "category": "Design",
+          "title": "Modificare una pagina descrivendola",
+          "description": "Nella chat Modify Page dice che cosa deve cambiare. L'IA vede la pagina come la vede lei e modifica solo ciò che ha chiesto.",
+          "links": [
+            "ui"
+          ]
+        },
+        {
+          "category": "Design",
+          "title": "Annulla e cronologia delle versioni per ogni pagina",
+          "description": "Ogni modifica a una pagina viene conservata. Torni a qualsiasi versione precedente con un clic; nulla va perso.",
+          "links": [
+            "ui"
+          ]
+        },
+        {
+          "category": "Plan",
+          "title": "Diagrammi di architettura da un solo concetto",
+          "description": "Un pulsante disegna un insieme completo di diagrammi a partire dal suo concetto: flusso utente, flusso dei dati, schema del database, sequenza, deploy, sicurezza e altro.",
+          "links": [
+            "diagrams"
+          ]
+        },
+        {
+          "category": "AI",
+          "title": "Security Agent",
+          "description": "Una revisione di sicurezza del suo codice: problemi per gravità con i file interessati e riferimenti a CWE e OWASP. La scarichi come report Word.",
+          "links": [
+            "agentDocs"
+          ]
+        }
+      ],
+      "also": [
+        {
+          "text": "Editor di diagrammi di flusso con il proprio Sidekick"
+        },
+        {
+          "text": "Gli agenti costruiscono a partire dal suo piano"
+        },
+        {
+          "text": "Provare una schermata come mock-up cliccabile"
+        },
+        {
+          "text": "Esportare il concetto come immagine"
+        },
+        {
+          "text": "L'Analytical Agent gestisce dati più grandi"
+        }
+      ]
+    },
+    {
+      "id": "september-2025",
+      "month": "Settembre",
+      "year": 2025,
+      "count": 8,
+      "title": "Trasformi a voce la sua idea in un piano",
+      "summary": "Da qui inizia la storia: un workspace con progetti, un canvas visivo del concetto, una chat con IA e un team di agenti IA. A settembre la piattaforma ha imparato ad ascoltare e a costruire a partire da ciò che ha sentito.",
+      "features": [
+        {
+          "category": "AI",
+          "title": "Trasformare a voce un'idea in un concetto",
+          "description": "L'assistente vocale chiede che cosa vuole realizzare, rilegge un riepilogo e disegna il concetto per lei.",
+          "links": []
+        },
+        {
+          "category": "Build",
+          "title": "Build con un clic",
+          "description": "Un pulsante Build affida il suo concetto agli agenti IA e la porta all'elenco delle attività quando il lavoro è finito.",
+          "links": [
+            "tasks"
+          ]
+        },
+        {
+          "category": "AI",
+          "title": "Analytical Agent",
+          "description": "Ponga una domanda sui suoi dati e riceva un report con tabelle, grafici e conclusioni, creato solo a partire dai suoi dati reali.",
+          "links": []
+        },
+        {
+          "category": "Build",
+          "title": "Un progetto pronto fin dal primo minuto",
+          "description": "Ogni nuovo progetto ottiene automaticamente la propria cartella e il proprio database. Nulla da configurare a mano.",
+          "links": []
+        }
+      ],
+      "also": [
+        {
+          "text": "Conosca Sidekick",
+          "link": "sidekick"
+        },
+        {
+          "text": "Modifiche più sicure dell'IA a un concetto"
+        },
+        {
+          "text": "Le schede del progetto mantengono la posizione"
+        },
+        {
+          "text": "Il QA Agent spiega perché un'app non si avviava"
+        }
+      ]
+    }
+  ]
+}

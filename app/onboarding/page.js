@@ -83,7 +83,7 @@ export default function OnboardingPage() {
                     setSelectedPath('code');
                     setStep(2);
                   }}
-                  className="bg-[#f9fcff] border-2 border-[#c8d9ed] hover:border-[#093cad] rounded-2xl p-6 text-left transition-all hover:shadow-lg relative group flex flex-col justify-between"
+                  className="bg-[#f9fcff] border-2 border-[#c8d9ed] hover:border-[#093cad] rounded-2xl p-6 text-start transition-all hover:shadow-lg relative group flex flex-col justify-between"
                 >
                   <span className="absolute -top-3 left-6 bg-[#0A6B96] text-white text-[10px] font-extrabold uppercase px-2.5 py-0.5 rounded-full">
                     {t('onboardingPage.path1Badge')}
@@ -114,7 +114,7 @@ export default function OnboardingPage() {
                     setSelectedPath('intent');
                     setStep(2);
                   }}
-                  className="bg-[#f9fcff] border-2 border-[#c8d9ed] hover:border-[#093cad] rounded-2xl p-6 text-left transition-all hover:shadow-lg relative group flex flex-col justify-between"
+                  className="bg-[#f9fcff] border-2 border-[#c8d9ed] hover:border-[#093cad] rounded-2xl p-6 text-start transition-all hover:shadow-lg relative group flex flex-col justify-between"
                 >
                   <div>
                     <div className="p-3 rounded-xl bg-white border border-[#c8d9ed] w-fit mb-4 text-amber-500 group-hover:scale-110 transition-transform">

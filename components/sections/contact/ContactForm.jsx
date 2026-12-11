@@ -42,7 +42,7 @@ function CustomSelect({
         id={id}
         name={name}
         onClick={() => setIsOpen(!isOpen)}
-        className={`w-full h-11 px-3 text-sm border bg-card rounded-xl shadow-sm outline-none text-left flex items-center justify-between transition-all ${
+        className={`w-full h-11 px-3 text-sm border bg-card rounded-xl shadow-sm outline-none text-start flex items-center justify-between transition-all ${
           error
             ? "border-rose-400 focus:ring-rose-200"
             : "border-border hover:border-[#07A7E1] focus:ring-2 focus:ring-[#07A7E1]/20 focus:border-[#07A7E1]"
@@ -70,7 +70,7 @@ function CustomSelect({
                   onChange(opt);
                   setIsOpen(false);
                 }}
-                className={`w-full text-left px-4 py-2.5 text-sm transition-colors ${
+                className={`w-full text-start px-4 py-2.5 text-sm transition-colors ${
                   value === opt
                     ? "bg-[#f2f7fd] text-[#093cad] font-semibold"
                     : "text-muted-foreground hover:bg-[#f7fafe] hover:text-foreground"
@@ -83,7 +83,7 @@ function CustomSelect({
         )}
       </AnimatePresence>
       {error && (
-        <p className="text-[11px] text-rose-500 font-bold mt-1.5 ml-1">
+        <p className="text-[11px] text-rose-500 font-bold mt-1.5 ms-1">
           {error}
         </p>
       )}
@@ -94,7 +94,7 @@ function CustomSelect({
 const InputError = ({ error }) => {
   if (!error) return null;
   return (
-    <p className="text-[11px] text-rose-500 font-bold mt-1.5 ml-1">{error}</p>
+    <p className="text-[11px] text-rose-500 font-bold mt-1.5 ms-1">{error}</p>
   );
 };
 

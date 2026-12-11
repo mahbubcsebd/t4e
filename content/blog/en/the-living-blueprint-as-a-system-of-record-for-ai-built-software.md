@@ -1,6 +1,7 @@
 ---
 title: "Context Is Not Intent: The Living Blueprint as a System of Record for AI-Built Software"
-description: "How a living, approved blueprint complements AI coding agents, and why it is a different category from code search and auto-generated repository wikis. Think of it as living documentation for AI-built software."
+seoTitle: "Context Is Not Intent: The Living Blueprint for AI-Built Software"
+description: "How a living, approved blueprint complements AI coding agents, and why it differs from code search and auto-generated repo wikis: living docs for AI-built software."
 date: "October 20, 2026"
 readTime: "8 min read"
 category: "Architecture"

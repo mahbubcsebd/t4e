@@ -15,11 +15,14 @@ Works with Claude Code, Codex, Cursor and other MCP-compatible coding agents thr
 - [FAQ](https://think4ever.com/faq/)
 
 ## Guides
-- [Move your Rocket app to Think4Ever](https://think4ever.com/tutorials/move-your-rocket-app-to-think4ever/): export from Rocket, publish with HTTPS, keep your Supabase data
-- [Move your Anything app to Think4Ever](https://think4ever.com/tutorials/move-your-anything-app-to-think4ever/): export an Anything app (pages, functions, Postgres records), connect your own Neon database and publish it with HTTPS, hosted on Think4Ever
+- [Move your Rocket.new app to Think4Ever](https://think4ever.com/tutorials/move-your-rocket-app-to-think4ever/): Rocket.new closes on Dec 31, 2026; export from Rocket.new, publish with HTTPS, keep your Supabase data
+- [Move your Anything (formerly Create) app to Think4Ever](https://think4ever.com/tutorials/move-your-anything-app-to-think4ever/): Anything is shutting down (hosted apps go offline Jan 4, 2027); export an Anything app (pages, functions, Postgres records), connect your own Neon database and publish it with HTTPS, hosted on Think4Ever
 - [Post-Quantum Security Migration](https://think4ever.com/tutorials/post-quantum-security-migration/): find quantum-vulnerable cryptography in your code, plan the move to ML-KEM and ML-DSA, and review the converted code
 - [Turn existing code into a living blueprint](https://think4ever.com/tutorials/turn-existing-code-into-a-living-blueprint/)
 - [Make vibe-coded applications production ready](https://think4ever.com/tutorials/make-vibe-coded-applications-production-ready/)
+
+## Compare
+- [Think4Ever vs AI app builders](https://think4ever.com/compare/ai-app-builders/): capability comparison with Bolt, Lovable, Emergent, Vercel v0, Rocket.new and Replit, verified against each company's own website on Dec 9, 2026
 
 ## Articles
 - [The living blueprint as a system of record for AI-built software](https://think4ever.com/blog/the-living-blueprint-as-a-system-of-record-for-ai-built-software/)
@@ -35,4 +38,10 @@ Works with Claude Code, Codex, Cursor and other MCP-compatible coding agents thr
 
 ## Optional
 - [Spanish site](https://think4ever.com/es/)
+- [French site](https://think4ever.com/fr/)
+- [German site](https://think4ever.com/de/)
+- [Italian site](https://think4ever.com/it/)
+- [Indonesian site](https://think4ever.com/id/)
+- [Turkish site](https://think4ever.com/tr/)
+- [Vietnamese site](https://think4ever.com/vi/)
 - [Sitemap](https://think4ever.com/sitemap.xml)

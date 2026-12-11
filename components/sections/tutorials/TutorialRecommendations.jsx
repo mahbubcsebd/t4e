@@ -13,7 +13,7 @@ export const TutorialRecommendations = ({ tutorials, currentTutorialId }) => {
 
   return (
     <div className="mt-10 sm:mt-20 border-t border-border/60 pt-8 sm:pt-16">
-      <h3 className="text-2xl font-bold text-foreground mb-8 text-left">
+      <h3 className="text-2xl font-bold text-foreground mb-8 text-start">
         {t("nav.recommendedTutorials", "Recommended Tutorials")}
       </h3>
       <div className="grid grid-cols-1 md:grid-cols-2 gap-6 lg:gap-8">

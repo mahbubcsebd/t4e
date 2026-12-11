@@ -4,6 +4,7 @@ import { useRef, useState } from "react";
 import { Check } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { useLanguage } from "@/context/LanguageContext";
+import { localePath } from "@/lib/i18n/config";
 import {
   SHOWCASE_CATEGORIES,
   SHOWCASE_MAX_FILE_BYTES,
@@ -240,7 +241,7 @@ export default function SubmitForm({ ui }) {
         <p className={HINT}>
           {t.permissionNote}{" "}
           <a
-            href={language === "es" ? "/es/privacy-policy/" : "/privacy-policy/"}
+            href={localePath(language, "/privacy-policy/")}
             className="text-[#FF7A1A] hover:underline"
           >
             {t.privacy}
@@ -249,7 +250,7 @@ export default function SubmitForm({ ui }) {
       </Fieldset>
 
       <div className="mt-6 flex flex-wrap items-center justify-end gap-4">
-        <p role="alert" className="mr-auto text-sm font-semibold text-red-600">
+        <p role="alert" className="me-auto text-sm font-semibold text-red-600">
           {error}
         </p>
         <Button type="submit" size="lg" disabled={status === "sending"}>

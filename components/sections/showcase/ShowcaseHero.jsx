@@ -26,7 +26,7 @@ export default function ShowcaseHero({ ui, query, onQueryChange }) {
             <p className="text-base sm:text-lg text-foreground/75 leading-relaxed max-w-2xl mx-auto">
               {t.lede}
             </p>
-            <label className="mt-7 mx-auto max-w-xl flex items-center gap-2.5 rounded-full border border-border bg-white pl-5 pr-1.5 py-1.5 shadow-xs focus-within:border-[#093cad] transition-colors">
+            <label className="mt-7 mx-auto max-w-xl flex items-center gap-2.5 rounded-full border border-border bg-white ps-5 pe-1.5 py-1.5 shadow-xs focus-within:border-[#093cad] transition-colors">
               <Search
                 className="w-5 h-5 shrink-0 text-muted-foreground"
                 aria-hidden="true"

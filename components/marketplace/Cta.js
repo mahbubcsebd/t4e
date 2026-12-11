@@ -44,7 +44,7 @@ export default function MarketplaceCta() {
                 <span className="text-primary">{t('marketplace.cta.titleHighlight', 'minutes.')}</span>
               </h2>
 
-              <ul className="space-y-3 mb-8 text-left">
+              <ul className="space-y-3 mb-8 text-start">
                 {guarantees.map((item, index) => (
                   <li key={index} className="flex items-start gap-3 text-[15px] text-foreground/80">
                     <CheckCircle2 className="w-5 h-5 text-primary shrink-0 mt-0.5" />
@@ -59,7 +59,7 @@ export default function MarketplaceCta() {
                   className="w-full sm:w-auto shadow-sm shadow-primary/20 cursor-pointer"
                 >
                   {t('marketplace.cta.startHiring', 'Start Hiring')}
-                  <ArrowRight className="w-4 h-4 ml-1.5 inline" />
+                  <ArrowRight className="w-4 h-4 ms-1.5 inline" />
                 </Button>
                 <Button
                   variant="outline"

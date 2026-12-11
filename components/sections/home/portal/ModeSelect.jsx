@@ -18,7 +18,7 @@ export default function ModeSelect({ modes, selectedKey, onSelect, label }) {
     <DropdownMenu>
       <DropdownMenuTrigger
         aria-label={`${label}: ${active.title}`}
-        className="group inline-flex min-h-11 max-w-full cursor-pointer items-center gap-2 rounded-full border border-[#bfdbfe] bg-white py-1 pl-1.5 pr-3 text-sm font-semibold text-[#1e3a8a] shadow-sm shadow-[#2563eb]/10 outline-none transition-all duration-200 hover:border-[#93c5fd] hover:shadow-md focus-visible:ring-2 focus-visible:ring-[#2563eb]/40 data-[state=open]:border-[#2563eb] data-[state=open]:bg-[#eff6ff]"
+        className="group inline-flex min-h-11 max-w-full cursor-pointer items-center gap-2 rounded-full border border-[#bfdbfe] bg-white py-1 ps-1.5 pe-3 text-sm font-semibold text-[#1e3a8a] shadow-sm shadow-[#2563eb]/10 outline-none transition-all duration-200 hover:border-[#93c5fd] hover:shadow-md focus-visible:ring-2 focus-visible:ring-[#2563eb]/40 data-[state=open]:border-[#2563eb] data-[state=open]:bg-[#eff6ff]"
       >
         <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-[#2563eb] text-white">
           <ActiveIcon className="h-3.5 w-3.5" aria-hidden="true" />

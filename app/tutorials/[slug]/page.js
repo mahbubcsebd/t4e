@@ -1,4 +1,5 @@
 import { getTutorialBySlug, getAllTutorials } from "@/lib/tutorials";
+import { SITE_URL } from "@/lib/authors";
 import { notFound } from "next/navigation";
 import { TutorialDetailNav } from "@/components/sections/tutorials/TutorialDetailNav";
 import { TutorialArticle } from "@/components/sections/tutorials/TutorialArticle";
@@ -11,6 +12,7 @@ import Container from "@/components/layout/Container";
 import JsonLd from "@/components/JsonLd";
 import { contentAlternates, seoText } from "@/lib/contentSeo";
 import { buildArticleLd, toIsoDate } from "@/lib/jsonLd";
+import { buildFaqLd, extractFaq } from "@/lib/faq";
 
 export async function generateMetadata(props) {
   const params = await props.params;
@@ -35,6 +37,7 @@ export async function generateMetadata(props) {
     },
     openGraph: {
       title,
+      url: `${SITE_URL}/tutorials/${slug}/`,
       description,
       images: [{ url: imageUrl }],
     },
@@ -66,8 +69,11 @@ export default async function TutorialDetailPage(props) {
     notFound();
   }
 
+  const faqLd = buildFaqLd(extractFaq(tutorial.content));
+
   return (
     <div className="min-h-screen flex flex-col bg-white">
+      {faqLd && <JsonLd data={faqLd} />}
       <JsonLd
         data={buildArticleLd({
           post: { ...tutorial, lang: "en" },

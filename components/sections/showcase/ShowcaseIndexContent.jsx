@@ -1,17 +1,9 @@
 "use client";
 
 import { useState } from "react";
-import { useLanguage } from "@/context/LanguageContext";
 import JsonLd from "@/components/JsonLd";
 import { SHOWCASE_CATEGORIES, SHOWCASE_EVENTS } from "@/lib/showcase/config";
-import {
-  getFeaturedApp,
-  getShowcaseApps,
-  getShowcaseUi,
-  matchesApp,
-  showcaseLang,
-  sortApps,
-} from "@/lib/showcase/helpers";
+import { getFeaturedApp, matchesApp, sortApps } from "@/lib/showcase/helpers";
 import { buildShowcaseIndexLd } from "@/lib/showcase/jsonLd";
 import ShowcaseEvents from "./ShowcaseEvents";
 import ShowcaseGallery from "./ShowcaseGallery";
@@ -39,11 +31,9 @@ function buildFilters(apps) {
   return { options, counts };
 }
 
-export default function ShowcaseIndexContent() {
-  const { language } = useLanguage();
-  const lang = showcaseLang(language);
-  const ui = getShowcaseUi(lang);
-  const apps = getShowcaseApps(lang);
+// lang, ui and apps come from the server page (lib/showcase/data.js), so the
+// browser only receives the current language's copy.
+export default function ShowcaseIndexContent({ lang, ui, apps }) {
   const featured = getFeaturedApp(apps);
   const { options, counts } = buildFilters(apps);
 

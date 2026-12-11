@@ -1,0 +1,2067 @@
+{
+  "portalStart": {
+    "startHere": "BẮT ĐẦU TẠI ĐÂY",
+    "titleA": "Quý vị muốn xây dựng",
+    "titleB": "gì?",
+    "subMobile": "Mô tả ý tưởng. Chúng tôi thiết kế rồi xây dựng.",
+    "subDesktop": "Chọn một hướng đi, chia sẻ vài thông tin và đăng ký — không gian làm việc sẽ mở ngay tại bước đó, sẵn sàng để sử dụng.",
+    "signup": "Tiếp tục & đăng ký",
+    "haveAccount": "Tôi đã có tài khoản",
+    "haveAccountShort": "Đã có tài khoản?",
+    "signIn": "Đăng nhập",
+    "installApp": "Hoặc cài đặt ứng dụng",
+    "send": "Tạo bản thiết kế",
+    "orSignUp": "hoặc đăng ký miễn phí bằng",
+    "google": "Google",
+    "email": "Email",
+    "finePre": "Bằng việc tiếp tục, quý vị chấp nhận",
+    "terms": "Điều khoản",
+    "finePost": "và",
+    "privacy": "Chính sách Quyền riêng tư",
+    "perk": "Gói miễn phí với 500 credit",
+    "compactLine": "Gói miễn phí với 500 credit · Không cần thẻ tín dụng · Được EY, YogiFi và Insignian Homes sử dụng",
+    "phrases": {
+      "p1": "Thiết kế hệ thống",
+      "p2": "Tạo UX/UI",
+      "p3": "Lập bản đồ mã nguồn",
+      "p4": "Bản thiết kế sống",
+      "p5": "Xây dựng cùng AI của quý vị",
+      "p6": "Kiểm tra mã nguồn"
+    },
+    "modeLabel": "Chế độ xây dựng",
+    "modes": {
+      "design": {
+        "eyebrow": "Ý định → Thiết kế hệ thống",
+        "title": "Thiết kế từ ý định",
+        "description": "Mô tả điều quý vị muốn xây dựng. Think4Ever chuyển ý tưởng thành bản thiết kế có thể rà soát gồm vai trò, quy trình làm việc, quy tắc và tiêu chí nghiệm thu — sau đó xây dựng ứng dụng.",
+        "promptLabel": "Quý vị muốn xây dựng gì?",
+        "placeholder": "Ứng dụng dịch vụ hiện trường nơi kỹ thuật viên nhận việc, ghi nhận linh kiện và đóng lệnh công việc",
+        "preparing": "Tuyệt vời — hệ thống đang chuẩn bị bản thiết kế. Hãy đăng ký để bắt đầu xây dựng.",
+        "required": "Vui lòng nhập nội dung muốn xây dựng."
+      },
+      "analyze": {
+        "eyebrow": "Mã nguồn → Thấu hiểu",
+        "title": "Phân tích mã nguồn hiện có",
+        "description": "Đưa vào một dự án thực tế — URL GitHub công khai ngay bây giờ, hoặc tệp ZIP / kho lưu trữ đã kết nối sau khi đăng nhập. Chúng tôi nhập dự án và lập bản đồ hệ thống thành góc nhìn trực quan, có thể rà soát.",
+        "promptLabel": "Mô tả vùng trọng tâm của dự án hoặc URL kho lưu trữ",
+        "placeholder": "Ví dụ: https://github.com/owner/repository hoặc mô tả các phần của codebase muốn hiểu và trực quan hóa...",
+        "preparing": "Tuyệt vời — hệ thống đang lập bản đồ kho lưu trữ. Hãy đăng ký để bắt đầu xây dựng.",
+        "required": "Vui lòng nhập vùng trọng tâm của dự án hoặc URL kho lưu trữ."
+      },
+      "harden": {
+        "eyebrow": "Mã nguồn → Sẵn sàng cho production",
+        "title": "Tăng cường bảo mật cho production",
+        "description": "Nhập codebase, lập bản đồ hệ thống, sau đó để các agent rà soát kiểm tra theo danh mục sẵn sàng cho production: bảo mật, cấu hình, độ tin cậy, dữ liệu, khả năng quan sát, triển khai và hơn thế nữa.",
+        "promptLabel": "Mô tả các mối quan ngại cụ thể về bảo mật hoặc kiến trúc",
+        "placeholder": "Ví dụ: Danh mục kiểm tra về bảo mật, cấu hình, độ tin cậy, dữ liệu, khả năng quan sát và mức độ sẵn sàng triển khai...",
+        "preparing": "Tuyệt vời — hệ thống đang chuẩn bị báo cáo rà soát production. Hãy đăng ký để bắt đầu xây dựng.",
+        "required": "Vui lòng nhập mối quan ngại về bảo mật hoặc kiến trúc."
+      },
+      "prototype": {
+        "eyebrow": "Ý tưởng → Nguyên mẫu hoạt động",
+        "title": "Nguyên mẫu nhanh",
+        "description": "Mô tả ý tưởng và nhận ngay một nguyên mẫu hoạt động được xây dựng trực tiếp từ phía phát triển. Việc tăng cường bảo mật (hardening) cho production và thiết kế chuyên sâu hơn có thể thực hiện sau.",
+        "promptLabel": "Nguyên mẫu cần thực hiện những gì?",
+        "placeholder": "Ứng dụng theo dõi thói quen với chuỗi ngày liên tục và màn hình tổng kết hằng tuần",
+        "preparing": "Tuyệt vời — hệ thống đang chuẩn bị nguyên mẫu. Hãy đăng ký để bắt đầu xây dựng.",
+        "required": "Vui lòng nhập chức năng của nguyên mẫu."
+      }
+    },
+    "noCard": "Không cần thẻ tín dụng",
+    "seoH1": "Think4Ever biến ý tưởng hoặc mã nguồn thành bản thiết kế sống.",
+    "seeHowItWorks": "Xem cách hoạt động",
+    "proofPre": "Các đội ngũ tại",
+    "proofAnd": "và",
+    "proofPost": "thiết kế trước khi xây dựng cùng Think4Ever.",
+    "proofLink": "Đọc câu chuyện của họ"
+  },
+  "nav": {
+    "language": "Ngôn ngữ",
+    "product": "Sản phẩm",
+    "marketplace": "Marketplace",
+    "howItWorks": "Cách hoạt động",
+    "howItWorksDesc": "Kết nối, Rà soát, Thay đổi",
+    "codeToDesign": "Mã nguồn → Thiết kế",
+    "codeToDesignDesc": "Dịch ngược mã nguồn thành sơ đồ trực quan",
+    "designToCode": "Thiết kế → Mã nguồn",
+    "designToCodeDesc": "Biến hệ thống thành mã nguồn thực tế",
+    "integrations": "Tích hợp",
+    "resources": "Tài nguyên",
+    "resourceLibrary": "Thư viện tài nguyên",
+    "library": "Thư viện tài nguyên",
+    "libraryDesc": "Khám phá bộ sưu tập tài nguyên của chúng tôi.",
+    "resourceLibraryDesc": "Khám phá bộ sưu tập tài nguyên của chúng tôi.",
+    "blog": "Blog",
+    "blogDesc": "Đọc tin tức và bài viết mới nhất.",
+    "productVideos": "Video sản phẩm",
+    "whitePapers": "Sách trắng & tài liệu hướng dẫn",
+    "docs": "Tài liệu",
+    "faq": "Câu hỏi thường gặp",
+    "faqDesc": "Các câu hỏi thường gặp.",
+    "tutorialsBack": "Quay lại Hướng dẫn",
+    "recommendedTutorials": "Hướng dẫn đề xuất",
+    "pricing": "Bảng giá",
+    "customers": "Khách hàng",
+    "more": "Thêm",
+    "showcase": "Ứng dụng tiêu biểu",
+    "signIn": "Đăng nhập",
+    "startFree": "Bắt đầu miễn phí",
+    "docsMenu": {
+      "onboardingTitle": "Hướng dẫn khách hàng mới",
+      "onboardingDesc": "1 - Bắt đầu với Think4ever.",
+      "designerTitle": "Think4ever Designer",
+      "designerDesc": "7 - Tìm hiểu cách lập bản đồ hệ thống.",
+      "workspaceTitle": "Không gian làm việc khách hàng",
+      "workspaceDesc": "2 - Quản lý Không gian làm việc",
+      "developerTitle": "Think4ever Developer",
+      "developerDesc": "8 - Tài liệu kỹ thuật cho lập trình viên.",
+      "createProjectTitle": "Xây dựng dự án mới",
+      "createProjectDesc": "3 - Tạo dự án mới.",
+      "mcpTitle": "Think MCP",
+      "mcpDesc": "9 - Claude, Codex và Cursor.",
+      "reverseEngTitle": "Dịch ngược dự án hiện có",
+      "reverseEngDesc": "4 - Nhập codebase hiện có.",
+      "apiTitle": "Think API",
+      "apiDesc": "11 - Quản lý token bằng lập trình.",
+      "productionHardeningTitle": "Tăng cường bảo mật (hardening) cho production",
+      "productionHardeningDesc": "5 - Đánh giá mức độ sẵn sàng cho production của dự án.",
+      "portalTitle": "Think4ever Portal",
+      "portalDesc": "12 - Quản lý bảng điều khiển đội ngũ",
+      "marketplaceTitle": "Marketplace",
+      "marketplaceDesc": "6 - Tìm freelancer, thuê nhân sự hoặc nhận dự án.",
+      "vscodeTitle": "Plugin VS Code",
+      "vscodeDesc": "13 - Truy cập T4E ngay trong VS Code.",
+      "gapAnalysisTitle": "Phân tích khoảng cách",
+      "gapAnalysisDesc": "10 - Xem phần đã xây dựng và phần còn thiếu.",
+      "versionControlTitle": "Quản lý phiên bản",
+      "versionControlDesc": "14 - Kết nối kho lưu trữ và làm việc với các nhánh."
+    },
+    "tutorialsMenu": {
+      "title": "Hướng dẫn",
+      "designInThink": {
+        "title": "Thiết kế trên Think, lập trình trên Claude",
+        "desc": "Kết nối Claude Code và xây dựng dự án"
+      },
+      "designInThinkCodex": {
+        "title": "Thiết kế trên Think, lập trình trên Codex",
+        "desc": "Kết nối OpenAI Codex và xây dựng dự án"
+      },
+      "vibeCodedProductionReady": {
+        "title": "Đưa ứng dụng vibe coding sẵn sàng cho production",
+        "desc": "Tăng cường bảo mật (hardening) và kiểm tra mã nguồn AI cho doanh nghiệp"
+      },
+      "addCoDevelopers": {
+        "title": "Thêm nhà phát triển cộng tác và thành viên",
+        "desc": "Thêm thành viên đội ngũ làm người dùng doanh nghiệp"
+      },
+      "turnExistingCode": {
+        "title": "Biến mã nguồn hiện có thành bản thiết kế sống",
+        "desc": "Phân tích kho lưu trữ và tạo tài liệu thiết kế"
+      },
+      "buildFromIntent": {
+        "title": "Xây dựng ứng dụng từ ý định kinh doanh",
+        "desc": "Bắt đầu từ mục tiêu kinh doanh để xây dựng ứng dụng"
+      },
+      "designArtifactsGuide": {
+        "title": "Đưa bản thiết kế vào vận hành",
+        "desc": "Cách sử dụng tài liệu thiết kế Think4Ever xuyên suốt SDLC"
+      },
+      "moveRocketApp": {
+        "title": "Chuyển ứng dụng Rocket sang Think4Ever",
+        "desc": "Đưa mã nguồn Rocket sang và phát hành trước 31/12"
+      },
+      "moveAnythingApp": {
+        "title": "Chuyển ứng dụng Anything sang Think4Ever",
+        "desc": "Đưa ứng dụng Anything và dữ liệu Postgres sang Think4Ever"
+      },
+      "postQuantumMigration": {
+        "title": "Chuyển đổi bảo mật hậu lượng tử",
+        "desc": "Tìm và thay thế mật mã dễ tổn thương trước máy tính lượng tử"
+      }
+    },
+    "apps": "Ứng dụng",
+    "whatsNew": "Có gì mới",
+    "whatsNewDesc": "Mọi tính năng mới, theo từng tháng."
+  },
+  "hero": {
+    "eyebrow": "Mã nguồn kế thừa hoặc mã nguồn do AI tạo ra sẽ để lại những điểm mù không ai nhìn thấy.",
+    "titlePrefix": "Thấu hiểu hệ thống. ",
+    "titleHighlight": "Thay đổi đầy tự tin.",
+    "subtitle": "Biến một codebase thành bản đồ hệ thống dùng chung có thể rà soát chỉ trong vài phút—sau đó giữ mọi thay đổi đồng nhất với ý định kinh doanh.",
+    "ctaPrimary": "Phân tích dự án →",
+    "ctaSecondary": "Xem bản demo ↗",
+    "micro": "Không cần thẻ tín dụng · Giữ nguyên các công cụ lập trình hiện có",
+    "cardOneBadge": "MÃ NGUỒN → THIẾT KẾ",
+    "cardOneTitle": "Thấu hiểu và trực quan hóa hệ thống.",
+    "cardOneRepoTag": "DỰ ÁN HIỆN CÓ",
+    "cardOneRepoName": "appointment-platform",
+    "cardOneBlueprintTag": "BẢN THIẾT KẾ SỐNG",
+    "cardOneBlueprintName": "Hệ thống được kết nối",
+    "cardTwoBadge": "THIẾT KẾ → MÃ NGUỒN",
+    "cardTwoTitle": "Xây dựng hệ thống trung thành với ý định kinh doanh.",
+    "cardTwoIntentTag": "MỤC TIÊU ĐÃ PHÊ DUYỆT",
+    "cardTwoIntentName": "Quy trình hoàn tiền luôn có thể rà soát và minh bạch với khách hàng.",
+    "cardTwoImplTag": "TRIỂN KHAI",
+    "cardTwoImplName": "Quy tắc, quy trình làm việc và tiêu chí nghiệm thu",
+    "cardTwoStatus": "✓ giữ vững mục tiêu",
+    "tabOne": "MÃ NGUỒN → THIẾT KẾ",
+    "tabTwo": "THIẾT KẾ → MÃ NGUỒN",
+    "cardOneFooter": "Bản đồ kho lưu trữ sống đồng bộ theo thời gian thực",
+    "cardTwoFooter": "Ý định đã phê duyệt được thực thi trước khi chạy mã nguồn",
+    "nodeBooking": "Đặt lịch",
+    "nodePayments": "Thanh toán",
+    "nodeRefundRule": "Quy tắc hoàn tiền",
+    "nodeUI": "UI",
+    "watchDemo": "Xem Demo"
+  },
+  "problem": {
+    "eyebrow": "Khoảng trống ngữ cảnh",
+    "title": "AI viết mã nguồn nhanh hơn khả năng thấu hiểu của đội ngũ. Sau mỗi sprint,",
+    "card1Tag": "Ngữ cảnh bị đặt lại",
+    "card1Title": "Mỗi tác vụ đều bắt đầu từ các mảnh rời rạc",
+    "card1Desc": "Mỗi phiên agent chỉ tái dựng lại được một phần của hệ thống.",
+    "card2Tag": "Các đội ngũ nhìn thấy những bức tranh khác nhau",
+    "card2Title": "Tri thức nằm rải rác ở nhiều nơi",
+    "card2Desc": "Mã nguồn, quy trình làm việc và quyết định kinh doanh dần lệch khỏi nhau.",
+    "card3Tag": "Tác động xuất hiện muộn",
+    "card3Title": "Một thay đổi cục bộ trở thành thay đổi toàn hệ thống",
+    "card3Desc": "Một quyết định có thể làm thay đổi API, dữ liệu, quy trình làm việc, UI và kiểm thử.",
+    "titleHighlight": "khoảng trống ngày càng lớn."
+  },
+  "productModel": {
+    "eyebrow": "Bản thiết kế sống",
+    "title": "Một hệ thống.",
+    "subtitle": "Kiến trúc cho kỹ thuật. Quy trình làm việc cho vận hành. Quy tắc nghiệp vụ cho sản phẩm. Tất cả dựa trên một mô hình thống nhất bên dưới.",
+    "persp1Tag": "KỸ THUẬT",
+    "persp1Title": "Kiến trúc và các phụ thuộc",
+    "persp2Tag": "SẢN PHẨM",
+    "persp2Title": "Hành trình người dùng và quy tắc nghiệp vụ",
+    "persp3Tag": "VẬN HÀNH",
+    "persp3Title": "Quy trình làm việc và ngoại lệ",
+    "persp4Tag": "KIẾN TRÚC & DỮ LIỆU",
+    "persp4Title": "Dịch vụ, API và luồng thông tin",
+    "centerTag": "BẢN THIẾT KẾ SỐNG",
+    "centerTitle": "Ngữ cảnh dùng chung luôn gắn liền với hệ thống.",
+    "titleHighlight": "Mọi góc nhìn."
+  },
+  "values": {
+    "card1Tag": "Rõ ràng",
+    "card1Title": "Nhìn thấy cách toàn bộ hệ thống vận hành.",
+    "card1Desc": "Cung cấp cho từng vai trò đúng góc nhìn cần thiết, tất cả đều kết nối vào cùng một nguồn thấu hiểu thống nhất.",
+    "card2Tag": "Nhất quán",
+    "card2Title": "Giữ mọi thay đổi đúng với ý định ban đầu.",
+    "card2Desc": "Đối chiếu phần triển khai đề xuất với các quy tắc nghiệp vụ đã phê duyệt và thấy trước tác động trên toàn hệ thống.",
+    "card3Tag": "Kiểm soát",
+    "card3Title": "Chủ động chọn cách công việc được thực hiện.",
+    "card3Desc": "Duy trì ngữ cảnh đã rà soát nhất quán giữa các công cụ lập trình, mô hình và môi trường thực thi.",
+    "compatTitle": "Giữ nguyên công cụ lập trình của quý vị.",
+    "compatDesc": "Chia sẻ cùng một ngữ cảnh đã rà soát với Claude Code, Codex, Cursor, Windsurf và các máy khách MCP khác."
+  },
+  "coherence": {
+    "eyebrow": "Tính nhất quán trong thực tế",
+    "titlePrefix": "Phê duyệt ý định. ",
+    "titleHighlight": "Thấy tác động trước khi thực thi.",
+    "subtitle": "Phát hiện khi một thay đổi đề xuất xung đột với quy tắc đã phê duyệt—và thấy những phần khác bị ảnh hưởng.",
+    "approvedTag": "Ý ĐỊNH KINH DOANH ĐÃ PHÊ DUYỆT",
+    "approvedTitle": "Chỉ giao đơn hàng sau khi thanh toán được xác nhận.",
+    "approvedDesc": "",
+    "proposedTag": "TRIỂN KHAI ĐỀ XUẤT",
+    "proposedTitle": "Giải phóng đơn hàng để giao ngay khi hoàn tất bước thanh toán.",
+    "proposedDesc": "",
+    "alertTag": "KIỂM TRA TÍNH NHẤT QUÁN",
+    "alertTitle": "Thay đổi này xung đột với ý định đã phê duyệt.",
+    "alertDesc": "Hãy giải quyết quyết định này trước khi thực thi.",
+    "impactTag": "TÁC ĐỘNG THAY ĐỔI",
+    "impactTitle": "Các phần bị ảnh hưởng bởi thay đổi này",
+    "nodes": [
+      "Chính sách hoàn tiền",
+      "API thanh toán",
+      "Giao diện khách hàng",
+      "Thông báo",
+      "Kiểm thử nghiệm thu"
+    ]
+  },
+  "persistent": {
+    "eyebrow": "Ngữ cảnh bền vững cho con người và agent",
+    "title": "Thấu hiểu trong Think4Ever. Lập trình ở mọi nơi.",
+    "subtitle": "Cung cấp cho mọi agent lập trình cùng một ngữ cảnh hệ thống đã được rà soát."
+  },
+  "howItWorks": {
+    "eyebrow": "Cách hoạt động",
+    "title": "Kết nối. Rà soát.",
+    "step1Num": "BƯỚC 1",
+    "step1Title": "Kết nối",
+    "step1Desc": "Liên kết kho lưu trữ hoặc tải lên một dự án.",
+    "step2Num": "BƯỚC 2",
+    "step2Title": "Rà soát",
+    "step2Desc": "Xác thực bản đồ hệ thống cùng những người am hiểu hệ thống nhất.",
+    "step3Num": "BƯỚC 3",
+    "step3Title": "Thay đổi",
+    "step3Desc": "Xây dựng ngay trong Think4Ever hoặc đưa ngữ cảnh đã phê duyệt sang agent lập trình.",
+    "titleHighlight": "Thay đổi."
+  },
+  "demo": {
+    "eyebrow": "Xem sản phẩm",
+    "title": "Theo dõi Think4Ever vận hành theo",
+    "subtitle": "Xem một dự án hiện có trở thành mô hình hệ thống có thể kiểm tra, sau đó xem ý định hệ thống đã rà soát dẫn dắt quá trình triển khai.",
+    "btnCodeToDesign": "Mã nguồn → Thiết kế",
+    "btnDesignToCode": "Thiết kế → Mã nguồn",
+    "titleHighlight": "cả hai chiều."
+  },
+  "cta": {
+    "title": "Tải lên codebase khiến quý vị e ngại nhất.",
+    "subtitle": "Chỉ trong vài phút, quý vị sẽ thấy hệ thống thực sự vận hành ra sao—và mọi thay đổi sẽ chạm đến những phần nào.",
+    "btn": "Phân tích dự án →"
+  },
+  "footer": {
+    "privacy": "Quyền riêng tư",
+    "terms": "Điều khoản",
+    "contact": "Liên hệ",
+    "faq": "Câu hỏi thường gặp",
+    "trust": "Tin cậy & Bảo mật",
+    "copyright": "© 2026 Think4Ever™"
+  },
+  "howItWorksPage": {
+    "heroEyebrow": "Cách hoạt động",
+    "heroTitlePrefix": "Từ mã nguồn tới thấu hiểu chung ",
+    "heroTitleHighlight": "đến thay đổi nhất quán.",
+    "heroSubtitle": "Kết nối dự án hiện có hoặc định nghĩa hệ thống cần xây dựng. Rà soát trên một bản đồ hệ thống duy nhất, rồi thay đổi với ngữ cảnh dùng chung.",
+    "heroCtaPrimary": "Bắt đầu miễn phí →",
+    "heroCtaSecondary": "Khám phá Mã nguồn → Thiết kế",
+    "heroMicro": "Không cần thẻ tín dụng · Giữ nguyên trình soạn thảo, công nghệ và công cụ lập trình",
+    "twoWaysEyebrow": "Hai lối tiếp cận",
+    "twoWaysTitle": "Bắt đầu từ mã nguồn hoặc ý định.",
+    "twoWaysSubtitle": "Cả hai lộ trình đều hội tụ về một bản thiết kế sống: ngữ cảnh dùng chung cho con người và các agent lập trình.",
+    "explorePath1": "Khám phá Mã nguồn sang Thiết kế",
+    "explorePath2": "Khám phá Thiết kế sang Mã nguồn",
+    "path1Tag": "Mã nguồn → Thiết kế",
+    "path1Title": "Phân tích dự án hiện có",
+    "path1Desc": "Kết nối kho lưu trữ hoặc tải lên dự án. Think4Ever lập bản đồ cấu trúc, phụ thuộc, quy trình làm việc và các quy tắc.",
+    "path1Pills": [
+      "kiến trúc",
+      "phụ thuộc",
+      "luồng nghiệp vụ"
+    ],
+    "path1BlogLink": "Xem năm góc nhìn kỹ sư cần có trước khi thay đổi một codebase",
+    "path2Tag": "Thiết kế → Mã nguồn",
+    "path2Title": "Định nghĩa hệ thống mới",
+    "path2Desc": "Ghi nhận mục tiêu, vai trò, quy trình làm việc, quy tắc và tiêu chí nghiệm thu trước khi viết mã.",
+    "path2Pills": [
+      "ý định kinh doanh",
+      "quyết định",
+      "tiêu chí nghiệm thu"
+    ],
+    "controlEyebrow": "Điểm kiểm soát",
+    "controlTitle": "Phê duyệt ý định. Thấy tác động trước khi thực thi.",
+    "controlSubtitle": "Đối chiếu phần triển khai đề xuất với các quy tắc đã phê duyệt và làm rõ những phần khác bị ảnh hưởng bởi thay đổi.",
+    "controlList": [
+      "Hiển thị rõ các giả định ẩn",
+      "Giải quyết xung đột giữa ý định và triển khai",
+      "Cung cấp cho agent lập trình ngữ cảnh có cơ sở"
+    ],
+    "approvedTag": "Quy tắc nghiệp vụ đã phê duyệt",
+    "approvedRule": "Hoàn tiền cần được rà soát trong vòng 24 giờ",
+    "divergence": "Phần triển khai đề xuất 48 giờ — cần rà soát",
+    "proofPills": [
+      "Quyết định của con người",
+      "Tiêu chí đã cập nhật",
+      "Ngữ cảnh cho agent"
+    ],
+    "ctaTitle": "Bắt đầu với một dự án thực tế.",
+    "ctaSubtitle": "Nhìn thấy hệ thống phía sau mã nguồn trước khi yêu cầu agent thay đổi nó.",
+    "metaTitle": "Cách Think4Ever hoạt động — Từ mã nguồn tới bản thiết kế",
+    "metaDesc": "Xem cách Think4Ever kết nối mã nguồn và thiết kế: bắt đầu từ codebase hiện có hoặc ý định kinh doanh, tạo bản thiết kế sống và dẫn dắt thay đổi AI chính xác."
+  },
+  "codeToDesignPage": {
+    "metaTitle": "Trực quan hóa mọi Codebase: Sơ đồ kiến trúc | Think4Ever",
+    "metaDesc": "Nhập kho lưu trữ và nhận bản đồ cập nhật liên tục về kiến trúc, phụ thuộc, quy trình và quy tắc nghiệp vụ. Thấu hiểu mọi codebase chỉ trong vài phút.",
+    "heroEyebrow": "Mã nguồn → Thiết kế",
+    "heroTitlePrefix": "Thấu hiểu và trực quan hóa mọi codebase ",
+    "heroTitleHighlight": "chỉ trong vài phút.",
+    "heroSubtitle": "Biến các tệp mã thành bản đồ hệ thống dùng chung—gồm kiến trúc, quy trình làm việc, phụ thuộc và quy tắc nghiệp vụ—trước khi bất kỳ ai sửa mã.",
+    "heroCtaPrimary": "Bắt đầu miễn phí →",
+    "heroCtaSecondary": "Xem video demo sản phẩm ↗",
+    "seeSystemEyebrow": "Nhìn thấy hệ thống",
+    "seeSystemTitle": "Nhìn thấy toàn hệ thống—không chỉ thêm một bản tóm tắt mã nguồn.",
+    "seeSystemSubtitle": "Think4Ever kết nối cấu trúc và hành vi nằm rải rác khắp kho lưu trữ thành một mô hình duy nhất có thể rà soát.",
+    "seeSystemLinkText": "Tìm hiểu những gì sơ đồ trực quan hóa codebase hiệu quả cần thể hiện",
+    "seeSystemList": [
+      "Kiến trúc và ranh giới dịch vụ",
+      "Các phụ thuộc và luồng di chuyển dữ liệu",
+      "Quy trình và quy tắc nghiệp vụ",
+      "Tác động thay đổi trên toàn hệ thống"
+    ],
+    "whereHelpsEyebrow": "Giá trị mang lại",
+    "whereHelpsTitle": "Hiểu rõ tác động của thay đổi trước khi thực hiện.",
+    "card1Tag": "Làm quen dự án",
+    "card1Title": "Nắm bắt nhanh hơn",
+    "card1Desc": "Cung cấp cho kỹ sư bản đồ hệ thống thay vì thêm một vòng mò mẫm trong kho lưu trữ.",
+    "card2Tag": "Hiện đại hóa",
+    "card2Title": "Làm rõ tác động toàn hệ thống",
+    "card2Desc": "Thấy ngay các phụ thuộc, quy trình và quy tắc mà thay đổi đề xuất có thể chạm tới.",
+    "card3Tag": "Sẵn sàng cho agent",
+    "card3Title": "Trao hệ thống cho agent",
+    "card3Desc": "Đưa ngữ cảnh hệ thống đã rà soát vào agent lập trình mà đội ngũ của quý vị đang sử dụng.",
+    "quote": "Sự thấu hiểu được tạo ra chỉ thực sự hữu ích khi đội ngũ có thể kiểm tra, chỉnh sửa và dùng nó để dẫn dắt thay đổi tiếp theo.",
+    "proofPills": [
+      "Kiểm soát quyền truy cập kho lưu trữ",
+      "Con người rà soát",
+      "Giữ nguyên trình soạn thảo và công nghệ"
+    ],
+    "ctaTitle": "Ngừng đoán xem dự án vận hành thế nào.",
+    "ctaSubtitle": "Kết nối một dự án thực tế và rà soát hệ thống đứng sau mã nguồn."
+  },
+  "designToCodePage": {
+    "metaTitle": "Phát triển theo đặc tả: Claude Code, Codex, Cursor | Think4Ever",
+    "metaDesc": "Biến ý định kinh doanh đã phê duyệt thành đặc tả sống, rồi xây dựng bằng Think4Ever hoặc agent lập trình riêng của quý vị thông qua giao thức Think MCP.",
+    "heroEyebrow": "Thiết kế → Mã nguồn",
+    "heroTitlePrefix": "Biến ý định đã phê duyệt thành ",
+    "heroTitleHighlight": "triển khai nhất quán.",
+    "heroSubtitle": "Định nghĩa những điều phải đúng, rà soát cùng người chịu trách nhiệm, rồi xây dựng trên ngữ cảnh dùng chung.",
+    "heroCtaPrimary": "Bắt đầu miễn phí →",
+    "heroCtaSecondary": "Xem video demo sản phẩm ↗",
+    "coherenceEyebrow": "Tính nhất quán",
+    "coherenceTitle": "Agent cần nhiều hơn một câu lệnh prompt.",
+    "coherenceSubtitle": "Hãy cung cấp cho chúng quy tắc đã phê duyệt, các mối quan hệ và tiêu chí nghiệm thu trước khi bắt đầu triển khai.",
+    "coherenceList": [
+      "Rà soát mục tiêu và quy tắc nghiệp vụ",
+      "Làm rõ ràng các quyết định kiến trúc",
+      "Kết nối tiêu chí nghiệm thu với phần triển khai",
+      "Giải quyết sai lệch trước khi thực thi"
+    ],
+    "handoffEyebrow": "Chuyển giao đã rà soát",
+    "handoffTitle": "Phê duyệt hệ thống. Xây dựng bằng công cụ quý vị chọn.",
+    "step1Num": "01",
+    "step1Title": "Định nghĩa ý định",
+    "step1Desc": "Ghi nhận mục tiêu, vai trò, quy trình làm việc, quy tắc và tiêu chí nghiệm thu.",
+    "step2Num": "02",
+    "step2Title": "Rà soát hệ thống",
+    "step2Desc": "Để bộ phận kỹ thuật và chủ sở hữu nghiệp vụ phê duyệt cùng một hệ thống trước khi mã nguồn trở thành sự thật duy nhất.",
+    "step3Num": "03",
+    "step3Title": "Thay đổi cùng ngữ cảnh",
+    "step3Desc": "Xây dựng trong Think4Ever hoặc đưa ngữ cảnh đã phê duyệt sang một agent lập trình tương thích MCP.",
+    "ctaTitle": "Trao cho agent lập trình toàn bộ hệ thống.",
+    "ctaSubtitle": "Bắt đầu từ mục tiêu. Rà soát bản thiết kế. Sau đó xây dựng."
+  },
+  "integrationsPage": {
+    "metaTitle": "Tích hợp — Think4Ever MCP, Agent lập trình & Công cụ",
+    "metaDesc": "Đưa ngữ cảnh hệ thống đã rà soát từ Think4Ever vào Claude Code, Codex, Cursor, Windsurf cùng nhiều công cụ lập trình tương thích MCP khác trên cùng một nguồn.",
+    "heroEyebrow": "Tích hợp",
+    "heroTitlePrefix": "Trao cho mọi agent lập trình ",
+    "heroTitleHighlight": "cùng một ngữ cảnh hệ thống.",
+    "heroSubtitle": "Giữ sự thấu hiểu ổn định ngay cả khi agent, mô hình và trình soạn thảo thay đổi.",
+    "heroCtaPrimary": "Bắt đầu miễn phí →",
+    "heroCtaSecondary": "Xem hướng dẫn tích hợp ↗",
+    "chooseEyebrow": "Chọn phương thức kết nối",
+    "chooseTitle": "Ngữ cảnh phải bền vững hơn một phiên agent.",
+    "card1Tag": "Think MCP",
+    "card1Title": "Ngữ cảnh hệ thống qua MCP",
+    "card1Desc": "Cung cấp bản thiết kế đã rà soát cho các máy khách MCP được hỗ trợ trước khi chúng lập kế hoạch hoặc sửa mã.",
+    "card1List": [
+      "Claude Code",
+      "Codex",
+      "Cursor và Windsurf"
+    ],
+    "card2Tag": "VS Code",
+    "card2Title": "Thấu hiểu ngay trong trình soạn thảo",
+    "card2Desc": "Đưa bản đồ hệ thống đến gần hơn với công việc phát triển thông qua tiện ích mở rộng Think4Ever.",
+    "card2List": [
+      "Tiếp tục dùng trình soạn thảo hiện tại",
+      "Sử dụng ngữ cảnh đã rà soát",
+      "Không phải thay thế quy trình làm việc"
+    ],
+    "card3Tag": "Think API",
+    "card3Title": "Kết nối quy trình làm việc",
+    "card3Desc": "Sử dụng các Think4Ever API và điểm tích hợp để kết nối dự án, công cụ và quy trình doanh nghiệp.",
+    "card3List": [
+      "Quy trình tùy chỉnh",
+      "Hệ thống dự án",
+      "Tích hợp doanh nghiệp"
+    ],
+    "modelsEyebrow": "Lựa chọn mô hình",
+    "modelsTitle": "Chọn mô hình mà không đánh mất hệ thống.",
+    "modelsSubtitle": "Giữ ngữ cảnh đã rà soát độc lập với mọi mô hình hay harness; sử dụng mô hình tiên phong hoặc mô hình mở ở nơi phù hợp nhất.",
+    "model1Tag": "Tiên phong",
+    "model1Title": "Suy luận chuyên sâu",
+    "model1Desc": "Áp dụng ở nơi cần xử lý sự mơ hồ và đánh giá ở cấp độ toàn hệ thống.",
+    "model2Tag": "Trọng số mở",
+    "model2Title": "Tác vụ lặp lại",
+    "model2Desc": "Sử dụng khi tác vụ và các cơ chế kiểm soát vận hành cho phép.",
+    "ctaTitle": "Giữ nguyên công cụ. Nâng tầm ngữ cảnh.",
+    "ctaSubtitle": "Kết nối dự án, rà soát bản thiết kế và đưa ngữ cảnh đó vào quy trình lập trình của quý vị."
+  },
+  "discoverRole": {
+    "eyebrow": "Dành cho ai",
+    "title": "Khám phá",
+    "highlight": "Vai trò của quý vị",
+    "coverCount": "6",
+    "coverWord": "vai trò",
+    "coverText": "cần Think4Ever nhưng có thể chưa nhận ra.",
+    "coverCta": "Tìm vai trò phù hợp",
+    "roleLabel": "Vai trò",
+    "useLabel": "Cách họ sử dụng Think4Ever",
+    "roles": [
+      {
+        "name": "Quản lý Sản phẩm (PM)",
+        "who": "Product owner, chuyên viên phân tích nghiệp vụ, quản lý bàn giao",
+        "desc": "Phê duyệt ý định. Nắm chắc những gì đã được xây dựng.",
+        "question": "“Sản phẩm phát hành có khớp với những gì chúng ta đã phê duyệt không?”",
+        "openFirst": [
+          "Yêu cầu sản phẩm",
+          "Luồng nghiệp vụ",
+          "Quy tắc nghiệp vụ",
+          "Thiết kế UI"
+        ],
+        "routine": [
+          "Phê duyệt các yêu cầu và bỏ chọn những phần nằm ngoài phạm vi.",
+          "Đi qua các luồng chính và nhấp xem bản xem trước UI cùng các bên liên quan.",
+          "Rà soát mức độ nghiêm trọng và hành vi khi vi phạm của từng quy tắc, sau đó phê duyệt kế hoạch xây dựng theo từng giai đoạn."
+        ],
+        "outcome": "Sản phẩm bàn giao khớp với những gì đã phê duyệt, giảm bất ngờ vào phút chót và có vết truy xuất rõ ràng từ quy tắc đến mã nguồn.",
+        "caption": "Rà soát yêu cầu trong Think4Ever: mục tiêu, vai trò người dùng và các epic, mỗi mục đều có thể đánh dấu chọn."
+      },
+      {
+        "name": "Lập trình viên",
+        "who": "Kỹ sư làm việc với Claude Code, Cursor, Codex và các agent khác",
+        "desc": "Ngừng giải thích lại sản phẩm cho từng agent.",
+        "question": "“Tại sao tôi cứ phải giải thích lại sản phẩm này cho mọi agent?”",
+        "openFirst": [
+          "Bản đồ khái niệm & tóm tắt",
+          "Đối tượng dữ liệu",
+          "Quy tắc nghiệp vụ",
+          "Thiết kế UI"
+        ],
+        "routine": [
+          "Kết nối Claude Code, Cursor hoặc Codex với dự án một lần duy nhất qua MCP.",
+          "Yêu cầu agent lấy bản khái niệm, lược đồ dữ liệu và các quy tắc trước khi viết mã.",
+          "Trên một kho lưu trữ tiếp nhận lại, hãy đọc bản tóm tắt khối và các luồng trước tiên."
+        ],
+        "outcome": "Ít phải viết lại prompt và làm lại việc hơn, agent ngừng tự bịa lược đồ dữ liệu, và làm quen mã nguồn lạ mà không cần đọc từng dòng, ngay trong trình soạn thảo quen thuộc.",
+        "caption": "Think MCP Server phục vụ bản thiết kế cho VS Code, Cursor, Codex, Gemini CLI và Claude Code."
+      },
+      {
+        "name": "Kiến trúc sư Phần mềm",
+        "who": "Kiến trúc sư hệ thống và trưởng nhóm kỹ thuật",
+        "desc": "Kiến trúc của quý vị được thực thi nhất quán trên mọi agent.",
+        "question": "“Làm sao giữ vững thiết kế khi có đến mười agent cùng viết mã?”",
+        "openFirst": [
+          "Kiến trúc kỹ thuật",
+          "Đối tượng dữ liệu",
+          "Bản đồ tích hợp",
+          "Bản đồ khái niệm"
+        ],
+        "routine": [
+          "Rà soát kiến trúc theo từng lớp và sơ đồ ERD trước khi bắt đầu xây dựng.",
+          "Kết nối các agent của đội ngũ qua MCP để tất cả đều đọc cùng một bộ giao ước.",
+          "Kiểm tra tác động trong bản thiết kế trước khi phê duyệt thay đổi, và chạy tăng cường bảo mật (hardening) trước mỗi đợt phát hành."
+        ],
+        "outcome": "Kiến trúc được thực thi thực sự thay vì chỉ nằm trên tài liệu, đồng thời tái cấu trúc và hiện đại hóa các hệ thống kế thừa một cách an toàn.",
+        "caption": "Kiến trúc kỹ thuật theo lớp, mỗi khối được liên kết trực tiếp với các tệp mã nguồn tương ứng."
+      },
+      {
+        "name": "Lãnh đạo Doanh nghiệp",
+        "who": "CEO, CIO, CTO, CFO",
+        "desc": "Mở rộng quy mô phát triển bằng AI mà vẫn kiểm soát được sản phẩm tạo ra.",
+        "question": "“Chúng ta có đang kiểm soát tốt và thu được hiệu quả xứng đáng từ chi phí phát triển AI không?”",
+        "openFirst": [
+          "Báo cáo sẵn sàng production",
+          "Tài liệu yêu cầu",
+          "Các giai đoạn lộ trình"
+        ],
+        "routine": [
+          "Kiểm tra điểm sẵn sàng và xếp hạng trên từng bản ứng viên phát hành.",
+          "Đọc bản Tóm tắt khái niệm cho các chương trình mà quý vị tài trợ.",
+          "Yêu cầu các giai đoạn lộ trình trước khi duyệt ngân sách, thay vì làm ngược lại."
+        ],
+        "outcome": "Một hồ sơ được quản trị thống nhất xuyên suốt các nhóm, nhà cung cấp và agent, tri thức ở lại với doanh nghiệp và bằng chứng luôn sẵn sàng khi kiểm toán viên hoặc khách hàng yêu cầu.",
+        "caption": "Báo cáo sẵn sàng production với điểm sẵn sàng 57 cùng các mục kiểm tra đạt, cảnh báo và không đạt."
+      },
+      {
+        "name": "Đối tác Tư vấn",
+        "who": "Đơn vị tích hợp hệ thống và đối tác triển khai",
+        "desc": "Từ lúc khởi động đến bàn giao, không thất thoát ngữ cảnh.",
+        "question": "“Làm sao bàn giao một kết quả được quản trị chặt chẽ và chuyển giao gọn gàng cho khách hàng?”",
+        "openFirst": [
+          "Kiến trúc chức năng",
+          "Tài liệu yêu cầu",
+          "Kế hoạch xây dựng"
+        ],
+        "routine": [
+          "Lập bản đồ hệ thống hiện có của khách hàng ngay trong tuần đầu tiên.",
+          "Thống nhất phạm vi và các giai đoạn ngay trên bản thiết kế, không phải trên slide.",
+          "Bàn giao bản thiết kế và đặc tả được dựng lại cùng với mã nguồn."
+        ],
+        "outcome": "Một phương pháp triển khai có thể lặp lại và bán dưới dạng kết quả đầu ra: thấu hiểu, mã hóa, xây dựng, quản trị. Tri thức ở lại với khách hàng thay vì rời đi cùng đội dự án.",
+        "caption": "Kế hoạch xây dựng có thể rà soát: mỗi bước nêu rõ các trang, API và dữ liệu sẽ tạo cùng agent đảm nhiệm."
+      },
+      {
+        "name": "Đảm bảo Chất lượng (QA)",
+        "who": "QA, bảo mật, rủi ro và tuân thủ",
+        "desc": "Rà soát toàn bộ hệ thống, không chỉ từng thay đổi mã nguồn.",
+        "question": "“Hệ thống này vốn phải làm gì, và làm sao tôi chứng minh được điều đó?”",
+        "openFirst": [
+          "Luồng nghiệp vụ",
+          "Quy tắc nghiệp vụ",
+          "Vai trò & phân quyền",
+          "Báo cáo sẵn sàng"
+        ],
+        "routine": [
+          "Xây dựng ca kiểm thử từ các nhánh lỗi của luồng nghiệp vụ và các vi phạm quy tắc.",
+          "Kiểm thử quyền truy cập theo từng vai trò dựa trên ma trận phân quyền.",
+          "Sử dụng sơ đồ luồng dữ liệu, sơ đồ bảo mật và báo cáo tăng cường bảo mật (hardening) làm bằng chứng rà soát."
+        ],
+        "outcome": "Tài liệu, luồng dữ liệu và các quy tắc liên kết sẵn sàng ngay cả với mã nguồn quý vị không trực tiếp viết, cùng các phát hiện được xếp hạng theo mức độ nghiêm trọng thay vì bị chôn vùi trong nhật ký quét.",
+        "caption": "Các quy tắc nghiệp vụ được diễn đạt bằng ngôn ngữ tự nhiên và biểu thức, kèm mức độ nghiêm trọng và xử lý khi vi phạm."
+      }
+    ],
+    "sub": "Một Bản Thiết Kế Sống, sáu lối vào. Yêu cầu, luồng nghiệp vụ, quy tắc, dữ liệu, kiến trúc và màn hình luôn được kết nối, và mỗi vai trò bắt đầu từ đúng góc nhìn trả lời câu hỏi của riêng mình.",
+    "coverBody": "Từ nhà tài trợ ký duyệt đến agent viết mã, mọi người đều làm việc từ cùng một hồ sơ đã được rà soát.",
+    "guideLink": "Đọc: Đưa bản thiết kế vào vận hành",
+    "panelAlt": "Tóm tắt Concept Ready: 75 hạng mục bản thiết kế được tạo từ một đoạn mô tả ý định",
+    "moreLabel": "Xem thao tác đầu tiên của họ",
+    "openFirstLabel": "Trong Bản Thiết Kế Sống, hãy mở trước tiên",
+    "routineLabel": "Quy trình ngắn gọn",
+    "outcomeLabel": "Giá trị nhận được",
+    "startFree": "Bắt đầu miễn phí",
+    "fullPlaybook": "Tài liệu hướng dẫn đầy đủ",
+    "close": "Đóng"
+  },
+  "pricingPage": {
+    "metaTitle": "Bảng giá Think4Ever — Không thuê bao, trả theo mức dùng",
+    "metaDesc": "Bảng giá Think4Ever: bắt đầu miễn phí, không thuê bao. 90 credit/tháng mỗi dự án và mức AI dùng. Think New cho cá nhân, Think Big cho tối đa 25 người.",
+    "heroEyebrow": "Bảng giá",
+    "heroTitlePrefix": "Bắt đầu với dự án ",
+    "heroTitleHighlight": "khiến quý vị e ngại chạm vào nhất",
+    "heroSubtitle": "Phân tích hệ thống, rà soát bản thiết kế và thấy tác động thay đổi. Bắt đầu miễn phí, rồi mua thêm credit khi cần. Làm việc độc lập với Think New hoặc đưa cả đội ngũ vào một không gian làm việc chung với Think Big.",
+    "heroNoFee": "Không phí thuê bao. Chỉ trả cho những dự án duy trì và lượng AI sử dụng.",
+    "heroCtaPrimary": "Bắt đầu miễn phí →",
+    "heroMicro": "Không cần thẻ tín dụng cho gói miễn phí",
+    "noFee": "Không phí thuê bao hằng tháng",
+    "plan1Tag": "THINK FREE",
+    "plan1Name": "Think Free",
+    "plan1Price": "Miễn phí",
+    "plan1Desc": "Xây dựng, mở rộng hoặc hiện đại hóa một hệ thống thực tế trước khi chi trả bất kỳ khoản nào.",
+    "plan1Limits": [
+      {
+        "val": "1",
+        "label": "Người dùng"
+      },
+      {
+        "val": "1",
+        "label": "Dự án"
+      },
+      {
+        "val": "500",
+        "label": "Credit"
+      }
+    ],
+    "plan1List": [
+      "500 credit điều phối, cấp một lần",
+      "Miễn phí 1 dự án của quý vị",
+      "Xây dựng mới, mở rộng hiện tại, hiện đại hóa hệ thống kế thừa",
+      "Kết nối Claude Code, Cursor hoặc Codex qua MCP",
+      "BYOK (tự mang theo mô hình riêng)",
+      "Nâng cấp khi vượt quá giới hạn miễn phí"
+    ],
+    "plan1Btn": "Bắt đầu miễn phí",
+    "plan2Tag": "THINK NEW",
+    "plan2Badge": "PHỔ BIẾN",
+    "plan2Name": "Think New",
+    "plan2Price": "$0.05/credit",
+    "plan2Desc": "Dành cho lập trình viên độc lập, freelancer và nhà sáng lập startup.",
+    "plan2FeeNote": "Trả cho những dự án duy trì và lượng AI sử dụng. Mỗi dự án: 90 credit/tháng ($4.50)",
+    "plan2Limits": [
+      {
+        "val": "1",
+        "label": "Người dùng"
+      },
+      {
+        "val": "10",
+        "label": "Dự án"
+      }
+    ],
+    "plan2PacksLabel": "Các gói credit ở mức $0.05 mỗi credit",
+    "plan2Packs": [
+      {
+        "price": "$25",
+        "credits": "500 credit"
+      },
+      {
+        "price": "$50",
+        "credits": "1.000 credit"
+      },
+      {
+        "price": "$75",
+        "credits": "1.500 credit"
+      },
+      {
+        "price": "$100",
+        "credits": "2.000 credit"
+      }
+    ],
+    "plan2List": [
+      "Không gian làm việc doanh nghiệp riêng",
+      "Xây dựng mới, mở rộng hiện tại, hiện đại hóa hệ thống kế thừa",
+      "Kết nối Claude Code, Cursor hoặc Codex qua MCP",
+      "BYOK (tự mang theo mô hình riêng)",
+      "Credit đã mua được cộng dồn sang tháng sau"
+    ],
+    "plan2Btn": "Chọn Think New",
+    "plan3Tag": "THINK BIG",
+    "plan3Badge": "CHO ĐỘI NGŨ",
+    "plan3Name": "Think Big",
+    "plan3Price": "$0.06/credit",
+    "plan3Desc": "Dành cho các đội ngũ phát triển cùng bàn giao sản phẩm trong một không gian làm việc chung.",
+    "plan3FeeNote": "Trả cho những dự án duy trì và lượng AI sử dụng. Mỗi dự án: 90 credit/tháng ($5.40)",
+    "plan3Limits": [
+      {
+        "val": "25",
+        "label": "Người dùng"
+      },
+      {
+        "val": "25",
+        "label": "Dự án"
+      }
+    ],
+    "plan3PacksLabel": "Các gói credit ở mức $0.06 mỗi credit",
+    "plan3Packs": [
+      {
+        "price": "$180",
+        "credits": "3.000 credit"
+      },
+      {
+        "price": "$360",
+        "credits": "6.000 credit"
+      },
+      {
+        "price": "$480",
+        "credits": "8.000 credit"
+      },
+      {
+        "price": "$960",
+        "credits": "16.000 credit"
+      }
+    ],
+    "plan3List": [
+      "Mọi tính năng của Think New, cho cả đội ngũ",
+      "Một không gian làm việc doanh nghiệp với 25 dự án dùng chung",
+      "Các gói credit nằm trong một quỹ dùng chung",
+      "Thêm người dùng doanh nghiệp kèm vai trò và quyền theo từng dự án",
+      "Kiểm soát quản trị và giới hạn mức sử dụng",
+      "Mỗi thành viên lập trình song song qua MCP",
+      "Điều phối hệ thống mức ưu tiên",
+      "Credit đã mua được cộng dồn sang tháng sau"
+    ],
+    "plan3Btn": "Chọn Think Big",
+    "plan4Tag": "THINK BLUE",
+    "plan4Name": "Think Blue",
+    "plan4Price": "Tùy chỉnh",
+    "plan4Desc": "Dành cho các tổ chức có môi trường phức tạp, quy mô lớn hơn và nhu cầu triển khai chuyên biệt.",
+    "plan4Limits": [
+      {
+        "val": "Tùy chỉnh",
+        "label": "Người dùng"
+      },
+      {
+        "val": "Tùy chỉnh",
+        "label": "Dự án"
+      },
+      {
+        "val": "Tùy chỉnh",
+        "label": "Credit"
+      }
+    ],
+    "plan4List": [
+      "Mở rộng tới các đội ngũ quy mô doanh nghiệp",
+      "Tùy chọn triển khai riêng tư",
+      "Quỹ sử dụng và kiểm soát chi phí tùy chỉnh",
+      "Cổng phê duyệt theo giai đoạn và chấm điểm độ tin cậy",
+      "Hỗ trợ và hướng dẫn triển khai chuyên biệt"
+    ],
+    "plan4Btn": "Liên hệ bộ phận kinh doanh",
+    "howEyebrow": "Cách hoạt động",
+    "howTitle": "Một doanh nghiệp. Một không gian làm việc.",
+    "howHighlight": "Một quỹ credit.",
+    "howSubtitle": "Think New và Think Big là tài khoản doanh nghiệp. Dự án, người dùng và credit đều nằm tập trung trong không gian làm việc riêng của quý vị, không bị phân tán qua các tài khoản cá nhân.",
+    "howSteps": [
+      {
+        "num": "1",
+        "title": "Đăng ký",
+        "desc": "Người đăng ký sẽ trở thành quản trị viên của doanh nghiệp."
+      },
+      {
+        "num": "2",
+        "title": "Nhận không gian làm việc",
+        "desc": "Doanh nghiệp có máy chủ riêng. Toàn bộ dự án, người dùng và credit của doanh nghiệp đều nằm tại đó."
+      },
+      {
+        "num": "3",
+        "title": "Mua gói credit",
+        "desc": "Chọn gói bất cứ khi nào cần thêm credit. Mỗi dự án dùng 90 credit mỗi tháng, tác vụ AI tiêu thụ credit theo mức sử dụng thực tế, và credit đã mua được cộng dồn."
+      },
+      {
+        "num": "4",
+        "title": "Thêm đội ngũ",
+        "desc": "Trên Think Big, quản trị viên thêm người dùng doanh nghiệp, gán vai trò cho từng người và chọn các dự án họ được phép mở. Mọi người cùng dùng chung quỹ credit."
+      }
+    ],
+    "teamsEyebrow": "Think Big",
+    "teamsHeadingHighlight": "Think Big:",
+    "teamsTitle": "Được xây dựng cho các đội ngũ cùng phát triển một hệ thống",
+    "teamsSubtitle": "Tài khoản tách rời đồng nghĩa với không gian làm việc rời rạc, credit bị chia lẻ và dự án không ai khác mở được. Think Big đưa toàn đội ngũ lên cùng một Bản Thiết Kế Sống.",
+    "teamsValues": [
+      {
+        "title": "Một bản thiết kế dùng chung cho mỗi dự án",
+        "desc": "Mọi người cùng làm việc trên một bộ khái niệm, luồng nghiệp vụ, quy tắc và màn hình thống nhất để thiết kế không bị lệch hướng."
+      },
+      {
+        "title": "Vai trò và quyền truy cập theo từng dự án",
+        "desc": "Gán cho mỗi người một vai trò như Lập trình viên, Quản lý Dự án hoặc Kỹ sư QA, và chỉ mở đúng các dự án họ cần. Vô hiệu hóa bất kỳ ai ngay lập tức."
+      },
+      {
+        "title": "Quỹ credit dùng chung kèm giới hạn quản trị",
+        "desc": "Thành viên bận rộn dùng nhiều hơn, thành viên ít dùng thì tiêu thụ ít hơn, không để credit bị mắc kẹt trong tài khoản của riêng ai."
+      },
+      {
+        "title": "Lập trình song song bằng công cụ quen thuộc",
+        "desc": "Mỗi thành viên tự kết nối phiên Claude Code, Cursor hoặc Codex của riêng mình vào cùng một dự án thông qua máy chủ Think MCP."
+      },
+      {
+        "title": "Mời freelancer tham gia khi cần",
+        "desc": "Tuyển dụng qua Think4Ever Marketplace và cấp cho freelancer quyền truy cập có giới hạn vào dự án, tự động thu hồi khi hợp đồng kết thúc."
+      }
+    ],
+    "teamsSideCard": {
+      "title": "Đội ngũ 8 người, theo hai cách",
+      "desc": "Những gì đội ngũ nhận được khi dùng các tài khoản Think New riêng lẻ so với một không gian làm việc Think Big.",
+      "col1": {
+        "title": "8 × Think New",
+        "workspaces": "8 không gian riêng lẻ",
+        "credits": "Chia nhỏ qua 8 tài khoản",
+        "projects": "Mỗi dự án khóa chặt theo một người",
+        "admin": "Không có quản trị toàn đội ngũ",
+        "price": "$0.05"
+      },
+      "col2": {
+        "title": "Think Big",
+        "workspaces": "1 không gian dùng chung",
+        "credits": "Một quỹ dùng chung",
+        "projects": "25 dự án, mở cho cả đội ngũ",
+        "admin": "Vai trò, quyền truy cập, giới hạn mức dùng",
+        "price": "$0.06"
+      }
+    },
+    "labelWorkspaces": "Không gian làm việc",
+    "labelCredits": "Credit",
+    "labelProjects": "Dự án",
+    "labelAdmin": "Quản trị viên",
+    "labelPrice": "Giá mỗi credit",
+    "labelShared": "Dùng chung",
+    "estimateEyebrow": "Ước tính chi phí",
+    "estimateTitle": "Xem mức chi phí ước tính mỗi tháng",
+    "estimateSubtitle": "Chọn số lượng dự án duy trì và mức khối lượng công việc AI thực hiện. Mức tiêu thụ phụ thuộc vào công việc thực hiện và mô hình được chọn.",
+    "estimateProjectsLabel": "Số dự án duy trì",
+    "estimateProjectsOne": "{n} dự án",
+    "estimateProjectsMany": "{n} dự án",
+    "estimateProjectsHint": "Mỗi dự án dùng 90 credit mỗi tháng. Think Free bao gồm 1 dự án miễn phí.",
+    "estimateLabel": "Số credit công việc AI mỗi tháng",
+    "estimateUnit": "credit",
+    "estimateHint": "Ước tính sử dụng đơn giá theo từng credit. Quý vị mua credit theo gói và phần chưa dùng sẽ được cộng dồn.",
+    "estimateFree": "Think Free, 1 dự án và 500 credit cấp một lần",
+    "estimateNew": "Think New, 1 người dùng, tối đa 10 dự án",
+    "estimateBig": "Think Big, tối đa 25 người dùng và 25 dự án",
+    "estimateOverFree": "Vượt quá giới hạn miễn phí",
+    "estimateNewMax": "Tối đa 10 dự án",
+    "estimateNote": "Bao gồm {credits} credit mỗi tháng cho {projects} trên Think New và Think Big",
+    "estimatePerMonth": "/tháng",
+    "estimatePresets": "Các mức ví dụ",
+    "compareEyebrow": "So sánh các gói",
+    "compareTitle": "Chi tiết tính năng từng gói",
+    "compareColPlan": "Gói",
+    "compareGroupLimits": "Giới hạn gói",
+    "compareValCustom": "Tùy chỉnh",
+    "compareValNone": "Không",
+    "compareRowSubscription": "Thuê bao",
+    "compareRowUsers": "Người dùng",
+    "compareValNewUsers": "1 (quản trị viên)",
+    "compareValBigUsers": "Tối đa 25, bao gồm quản trị viên",
+    "compareRowProjects": "Dự án",
+    "compareValNewProjects": "Tối đa 10",
+    "compareValBigProjects": "Tối đa 25, dùng chung",
+    "compareRowProjectFee": "Phí dự án",
+    "compareValFree": "Miễn phí",
+    "compareValProjectFee": "90 credit/tháng mỗi dự án",
+    "compareGroupCredits": "Credit",
+    "compareRowIncluded": "Credit đi kèm",
+    "compareValFreeCredits": "500, cấp một lần",
+    "compareRowPerCredit": "Giá mỗi credit",
+    "compareValNewRate": "$0.05",
+    "compareValBigRate": "$0.06",
+    "compareRowPacks": "Các gói credit",
+    "compareValNewPacks": "$25, $50, $75, $100",
+    "compareValBigPacks": "$180, $360, $480, $960",
+    "compareRowPurchased": "Credit đã mua",
+    "compareValRollOver": "Cộng dồn qua từng tháng",
+    "compareGroupDesign": "Thiết kế và xây dựng",
+    "compareRowBuild": "Xây dựng mới, mở rộng hiện tại, hiện đại hóa hệ thống kế thừa",
+    "compareRowBlueprint": "Bản Thiết Kế Sống: khái niệm, luồng nghiệp vụ, quy tắc, dữ liệu, kiến trúc",
+    "compareRowByok": "BYOK (tự mang theo mô hình riêng)",
+    "compareRowMcp": "Kết nối Claude Code, Cursor hoặc Codex qua MCP",
+    "compareValForEveryMember": "✓ Cho mọi thành viên",
+    "compareGroupTeam": "Đội ngũ và quản trị",
+    "compareRowWorkspace": "Không gian làm việc doanh nghiệp",
+    "compareRowUsersRoles": "Người dùng doanh nghiệp kèm vai trò",
+    "compareRowProjectAccess": "Quyền truy cập theo từng dự án",
+    "compareRowSharedPool": "Quỹ credit dùng chung với giới hạn quản trị",
+    "compareRowPriority": "Điều phối hệ thống mức ưu tiên",
+    "compareGroupEnterprise": "Doanh nghiệp lớn",
+    "compareRowPrivate": "Tùy chọn triển khai riêng tư",
+    "compareRowStageGates": "Cổng phê duyệt theo giai đoạn và chấm điểm độ tin cậy",
+    "compareRowSupport": "Hỗ trợ và hướng dẫn triển khai chuyên biệt",
+    "limitsEyebrow": "Giới hạn dự án",
+    "limitsTitle": "Đã chạm giới hạn dự án? Quý vị luôn có lựa chọn.",
+    "limitsSubtitle": "Mọi dự án trong không gian làm việc đều được tính vào giới hạn của gói, bất kể ai tạo ra. Các mức giới hạn là cố định: 1 dự án trên Think Free, 10 trên Think New và 25 trên Think Big. Khi chạm giới hạn, quý vị có thể:",
+    "limitsCards": [
+      {
+        "title": "Xóa một dự án",
+        "desc": "Giải phóng một vị trí bằng cách xóa dự án không còn cần thiết. Dự án đã xóa được lưu trữ dự phòng trong 6 tháng và không còn bị tính phí."
+      },
+      {
+        "title": "Nâng cấp gói",
+        "desc": "Chuyển từ Think New lên Think Big để có tối đa 25 dự án, hoặc trao đổi với chúng tôi về Think Blue."
+      }
+    ],
+    "costEyebrow": "Kiểm soát chi phí",
+    "costTitle": "Kiểm soát lựa chọn mô hình mà không đánh mất ngữ cảnh.",
+    "costSubtitle": "Giữ bản thiết kế độc lập với một nhà cung cấp duy nhất. Đưa khóa API được hỗ trợ vào sử dụng và dành năng lực suy luận đắt đỏ cho những công việc thực sự cần.",
+    "card1Title": "Credit điều phối",
+    "card1Desc": "Mua credit theo gói khi cần. Mỗi dự án dùng 90 credit mỗi tháng và công việc AI tiêu thụ credit tùy theo tác vụ thực hiện. Credit đã mua được cộng dồn từ tháng này sang tháng khác.",
+    "card2Title": "Tự mang theo khóa API riêng",
+    "card2Desc": "Sử dụng thông tin xác thực của nhà cung cấp được hỗ trợ ở những nơi khả dụng thay vì bị bó buộc toàn bộ mức sử dụng mô hình vào một gói duy nhất.",
+    "card3Title": "Kiểm soát cho doanh nghiệp",
+    "card3Desc": "Trao đổi trực tiếp với Think4Ever về triển khai riêng tư, kiểm soát mức sử dụng tùy chỉnh và các yêu cầu hỗ trợ.",
+    "faqEyebrow": "Câu hỏi thường gặp",
+    "faqTitle": "Câu hỏi về các gói dịch vụ",
+    "faqLinkText": "Hướng dẫn: Thiết kế trên Think, lập trình trên Claude",
+    "faqItems": [
+      {
+        "q": "Có gói thuê bao định kỳ không?",
+        "a": "Không. Think Free, Think New và Think Big đều không có phí thuê bao. Trên Think New và Think Big, mỗi dự án duy trì dùng 90 credit mỗi tháng và tác vụ AI dùng credit theo mức phát sinh. Quý vị chỉ trả cho các gói credit đã mua. Một dự án trên Think Free là miễn phí, còn Think Blue được báo giá riêng cho từng tổ chức."
+      },
+      {
+        "q": "Tại sao mỗi dự án lại dùng credit hằng tháng?",
+        "a": "Mỗi dự án chạy trong không gian làm việc được lưu trữ riêng của doanh nghiệp. Mức credit dự án hằng tháng chi trả cho việc lưu trữ, vận hành và giữ dự án luôn sẵn sàng cho đội ngũ."
+      },
+      {
+        "q": "Credit dự án được trừ vào thời điểm nào?",
+        "a": "90 credit được trừ từ quỹ credit khi quý vị tạo dự án và trừ lặp lại vào mỗi tháng sau đó. Credit sẽ không được hoàn lại cho phần tháng chưa hết nếu dự án bị xóa giữa chừng."
+      },
+      {
+        "q": "Dự án đã lưu trữ hoặc đã xóa có dùng credit không?",
+        "a": "Không. Các dự án đã lưu trữ và đã xóa không bị tính credit. Dự án đã xóa được lưu trữ trong 6 tháng."
+      },
+      {
+        "q": "Các gói credit hoạt động như thế nào?",
+        "a": "Các gói Think New có giá $25, $50, $75 hoặc $100 ở mức $0.05 mỗi credit. Các gói Think Big có giá $180, $360, $480 hoặc $960 ở mức $0.06 mỗi credit. Quý vị mua gói bất cứ khi nào cần thêm credit. Cả dự án và tác vụ AI đều trừ từ số credit đã mua."
+      },
+      {
+        "q": "Tại sao credit của Think Big có giá cao hơn?",
+        "a": "Credit của Think Big bao gồm những tính năng đội ngũ cần để cộng tác cùng nhau: không gian làm việc và quỹ credit dùng chung, tối đa 25 người dùng, phân vai trò và quyền truy cập theo từng dự án cùng các công cụ kiểm soát quản trị."
+      },
+      {
+        "q": "Credit chưa dùng hết có được cộng dồn không?",
+        "a": "Credit đã mua được cộng dồn từ tháng này sang tháng khác cho đến khi sử dụng hết. 500 credit của Think Free là khoản cấp một lần và không gia hạn."
+      },
+      {
+        "q": "Điều gì xảy ra khi hết credit?",
+        "a": "Các tác vụ AI tạm dừng cho đến khi quý vị mua thêm gói mới. Nếu không đủ credit cho khoản phí hằng tháng của một dự án, dự án đó sẽ tạm dừng cho đến khi nạp thêm credit. Với Think Free, hãy chuyển sang Think New hoặc Think Big để có thêm credit."
+      },
+      {
+        "q": "Điều gì xảy ra khi chạm giới hạn dự án?",
+        "a": "Giới hạn dự án là cố định. Hãy xóa một dự án để tạo dự án mới, hoặc nâng cấp lên gói có giới hạn cao hơn. Dự án đã xóa được lưu trữ trong 6 tháng."
+      },
+      {
+        "q": "Ai là quản trị viên?",
+        "a": "Là người thực hiện đăng ký tài khoản. Quản trị viên quản lý người dùng, vai trò, quyền truy cập dự án và credit, đồng thời xem được mọi dự án trong không gian làm việc của doanh nghiệp."
+      },
+      {
+        "q": "Các thành viên trong đội ngũ có cần tài khoản Think4Ever riêng không?",
+        "a": "Không. Trên Think Big, quản trị viên tạo người dùng doanh nghiệp ngay trong không gian làm việc với tên đăng nhập và mật khẩu tạm thời. Mỗi người dùng nhận email và tự đặt mật khẩu ở lần đăng nhập đầu tiên. Họ không phải đăng ký hay thanh toán riêng."
+      },
+      {
+        "q": "Mỗi thành viên trong đội ngũ nhìn thấy những gì?",
+        "a": "Mỗi người dùng chỉ thấy các dự án được quản trị viên gán cho mình, cùng với các dự án do chính họ tạo. Quản trị viên nhìn thấy tất cả dự án của doanh nghiệp."
+      },
+      {
+        "q": "Ai chi trả cho mức sử dụng AI?",
+        "a": "Mọi tác vụ AI của tất cả người dùng đều được thanh toán từ quỹ credit dùng chung của doanh nghiệp. Trên Think Big, quản trị viên có thể đặt giới hạn mức dùng để không một người dùng hay dự án đơn lẻ nào tiêu thụ vượt phần phân bổ."
+      },
+      {
+        "q": "Làm sao thu hồi quyền truy cập của một người?",
+        "a": "Quản trị viên có thể vô hiệu hóa người dùng bất cứ lúc nào và người đó sẽ mất quyền truy cập ngay lập tức."
+      },
+      {
+        "q": "Tôi có thể dùng các công cụ lập trình riêng của mình không?",
+        "a": "Có, trên mọi gói dịch vụ. Claude Code, Cursor, Codex và các công cụ tương thích MCP khác đều có thể xây dựng từ bản thiết kế Think4Ever thông qua máy chủ Think MCP trên chính gói thuê bao công cụ của quý vị. Xem {link}."
+      },
+      {
+        "q": "Tôi có thể mang theo mô hình riêng của mình không?",
+        "a": "Có. Mọi gói đều hỗ trợ BYOK, giúp quý vị dùng thông tin xác thực nhà cung cấp được hỗ trợ thay vì dồn toàn bộ mức sử dụng mô hình vào một gói duy nhất."
+      },
+      {
+        "q": "Tôi đang dùng gói thuê bao Think New hoặc Think Big cũ. Gói của tôi sẽ ra sao?",
+        "a": "Gói hiện tại của quý vị tạm thời vẫn giữ nguyên. Chúng tôi sẽ liên hệ ít nhất 60 ngày trước khi có bất kỳ thay đổi nào và cho quý vị xem mức chi phí theo bảng giá mới."
+      }
+    ],
+    "ctaEyebrow": "Bắt đầu miễn phí",
+    "ctaTitle": "Tải lên codebase khiến quý vị e ngại nhất.",
+    "ctaSubtitle": "Chỉ trong vài phút, quý vị sẽ thấy hệ thống thực sự vận hành ra sao và mọi thay đổi sẽ chạm đến những phần nào.",
+    "ctaBtnPrimary": "Phân tích dự án →",
+    "ctaBtnSecondary": "Trao đổi với bộ phận kinh doanh",
+    "customerQuote": {
+      "quote": "Việc tạo ra phần mềm đang trở nên dễ dàng hơn. Việc quản trị nó lại ngày càng khó hơn. Think4Ever giúp toàn bộ hành trình trở nên minh bạch, có thể truy xuất và sẵn sàng cho kiểm toán.",
+      "author": "Vernon A. Huerta",
+      "role": "Đối tác, Lãnh đạo Tư vấn Công nghệ EY Caribbean",
+      "link": "Đọc cách EY xây dựng các ứng dụng nhất quán nhanh hơn cùng Think4Ever"
+    }
+  },
+  "marketplacesPage": {
+    "metaTitle": "Think4Ever Marketplace: thuê ngoài cho kỷ nguyên AI",
+    "metaDesc": "Nơi freelancer dùng AI và doanh nghiệp hoàn thành công việc. Thuê ngoài một tác vụ hay cả dự án và nhận các đề xuất được AI chấm điểm minh bạch."
+  },
+  "faqPage": {
+    "metaTitle": "Think4Ever FAQ — Bản thiết kế sống, Mã nguồn & MCP",
+    "metaDesc": "Giải đáp về bản thiết kế sống Think4Ever, Mã nguồn sang Thiết kế, Thiết kế sang Mã nguồn, phân tích tác động thay đổi, agent lập trình, MCP và cách bắt đầu.",
+    "heroEyebrow": "Câu hỏi thường gặp",
+    "heroTitlePrefix": "Giải đáp ",
+    "heroTitleHighlight": "trước khi kết nối dự án.",
+    "heroSubtitle": "Cách Think4Ever tạo ra sự thấu hiểu hệ thống dùng chung và đưa ngữ cảnh đó vào quá trình thay đổi do AI dẫn dắt.",
+    "heroCtaPrimary": "Bắt đầu miễn phí",
+    "heroCtaSecondary": "Xem cách hoạt động",
+    "items": [
+      {
+        "q": "Bản thiết kế sống Think4Ever là gì?",
+        "a": "Bản thiết kế sống là bản đồ hệ thống bền vững và có thể rà soát. Bản thiết kế này kết nối kiến trúc, các phụ thuộc, quy trình làm việc, quy tắc nghiệp vụ, vai trò và tiêu chí nghiệm thu cho cả con người lẫn agent lập trình."
+      },
+      {
+        "q": "Mã nguồn → Thiết kế có nghĩa là gì?",
+        "a": "Mã nguồn → Thiết kế bắt đầu từ một dự án hiện có. Think4Ever phân tích cấu trúc và các mối quan hệ của dự án rồi trình bày hệ thống thành một mô hình có thể kiểm tra thay vì để sự thấu hiểu nằm rải rác trong các tệp mã."
+      },
+      {
+        "q": "Thiết kế → Mã nguồn có nghĩa là gì?",
+        "a": "“Thiết kế” ở đây là thiết kế hệ thống—không chỉ riêng thiết kế giao diện. Nó bao gồm kiến trúc, quy trình làm việc, dữ liệu, vai trò, quy tắc nghiệp vụ và tiêu chí nghiệm thu dùng để dẫn dắt quá trình triển khai."
+      },
+      {
+        "q": "Think4Ever có thay thế Claude Code, Codex, Cursor hay Windsurf không?",
+        "a": "Không. Đội ngũ có thể xây dựng ngay trong Think4Ever hoặc sử dụng bản thiết kế đã rà soát của Think4Ever làm ngữ cảnh cho các công cụ lập trình bên ngoài được hỗ trợ."
+      },
+      {
+        "q": "Think4Ever hỗ trợ phân tích tác động thay đổi như thế nào?",
+        "a": "Bản thiết kế liên kết các thành phần, phụ thuộc, quy trình làm việc và quy tắc để đội ngũ thấy rõ một thay đổi đề xuất có thể ảnh hưởng đến những phần nào trước khi thực thi."
+      },
+      {
+        "q": "Think4Ever bảo toàn ý định kinh doanh bằng cách nào?",
+        "a": "Đội ngũ phê duyệt các quy tắc nghiệp vụ và tiêu chí nghiệm thu, sau đó đối chiếu phần triển khai đề xuất với ý định đó trước khi thực thi."
+      },
+      {
+        "q": "Think MCP là gì?",
+        "a": "Think MCP là lớp tích hợp giúp cung cấp ngữ cảnh Think4Ever đã rà soát cho các máy khách lập trình tương thích MCP được hỗ trợ."
+      },
+      {
+        "q": "Tôi có thể bắt đầu từ một kho lưu trữ hiện có không?",
+        "a": "Có. Quy trình Mã nguồn → Thiết kế được tạo ra chuyên biệt để thấu hiểu và trực quan hóa một dự án hiện có."
+      },
+      {
+        "q": "Tôi có thể bắt đầu từ một mục tiêu kinh doanh mới không?",
+        "a": "Có. Quy trình Thiết kế → Mã nguồn bắt đầu từ hệ thống cần xây dựng và thiết lập ngữ cảnh đã rà soát trước khi triển khai."
+      },
+      {
+        "q": "Làm sao để đánh giá yêu cầu bảo mật và triển khai?",
+        "a": "Quyền truy cập kho lưu trữ, luồng dữ liệu với nhà cung cấp mô hình và yêu cầu triển khai tùy thuộc vào từng môi trường. Hãy xem phần tổng quan Tin cậy & Bảo mật để biết chi tiết cho doanh nghiệp."
+      }
+    ],
+    "ctaTitle": "Bắt đầu với một dự án thực tế.",
+    "ctaSubtitle": "Kết nối kho lưu trữ hiện có hoặc bắt đầu từ mục tiêu cho một hệ thống mới."
+  },
+  "resourcesPage": {
+    "metaTitle": "Tài nguyên Think4Ever — Video, Sách trắng & Hướng dẫn",
+    "metaDesc": "Video demo sản phẩm, sách trắng và hướng dẫn thực tiễn giúp thấu hiểu phần mềm, thiết kế hệ thống và xây dựng hiệu quả trên ngữ cảnh dùng chung.",
+    "heroEyebrow": "Tài nguyên",
+    "heroTitlePrefix": "Thấu hiểu hệ thống ",
+    "heroTitleHighlight": "đứng sau mã nguồn.",
+    "heroSubtitle": "Xem cách mã nguồn trở thành sự thấu hiểu hệ thống dùng chung—và cách ngữ cảnh đó nâng cao chất lượng thay đổi do AI dẫn dắt.",
+    "videosEyebrow": "Video sản phẩm",
+    "videosTitle": "Theo dõi sản phẩm vận hành theo cả hai chiều.",
+    "videosSubtitle": "Video minh họa sản phẩm thực tế—không phải lời hứa tính năng trên giấy.",
+    "video1Type": "Demo sản phẩm · Mã nguồn → Thiết kế",
+    "video1Title": "Thấu hiểu và trực quan hóa một dự án hiện có",
+    "video1Desc": "Xem Think4Ever tiếp nhận mã nguồn phần mềm và làm rõ cấu trúc hệ thống đứng sau nó.",
+    "video1Link": "Xem video ↗",
+    "video2Type": "Demo sản phẩm · Thiết kế → Mã nguồn",
+    "video2Title": "Xây dựng từ một hệ thống đã thiết kế",
+    "video2Desc": "Xem ý định kinh doanh và thiết kế hệ thống chuyển hóa thành phần triển khai.",
+    "video2Link": "Xem video ↗",
+    "thinkingEyebrow": "Tư duy nổi bật",
+    "thinkingTitle": "Khám phá mô hình vận hành.",
+    "guide1Type": "Sách trắng",
+    "guide1Title": "Think Design: Định nghĩa lại harness lập trình AI cho phát triển phần mềm doanh nghiệp",
+    "guide1Desc": "Khung phương pháp giúp vượt khỏi mô hình prompt-sang-mã nguồn để tiến tới ngữ cảnh hệ thống có cấu trúc và được rà soát.",
+    "guide1Link": "Đọc sách trắng ↗",
+    "guide2Type": "MCP & hệ sinh thái agent",
+    "guide2Title": "Một đặc tả, mọi agent",
+    "guide2Desc": "Cách Think4Ever và MCP cung cấp mô hình hệ thống nhất quán xuyên suốt các agent lập trình.",
+    "guide2Link": "Đọc bài viết ↗",
+    "perspEyebrow": "Góc nhìn kỹ thuật",
+    "perspTitle": "Thay đổi phần mềm phức tạp mà không đánh mất ngữ cảnh.",
+    "card1Type": "Góc nhìn",
+    "card1Title": "Think4Ever so với “vibe coding”",
+    "card1Desc": "Vì sao ý định hệ thống, rà soát và tính nhất quán lại quan trọng khi việc sinh mã trở nên dễ dàng.",
+    "card1Link": "Đọc bài viết ↗",
+    "card2Type": "Kiến trúc",
+    "card2Title": "Phát triển theo hướng agent lấy kiến trúc làm trọng tâm",
+    "card2Desc": "Sử dụng cấu trúc hệ thống rõ ràng để dẫn dắt quá trình triển khai của agent.",
+    "card2Link": "Đọc bài viết ↗",
+    "card3Type": "Bắt đầu",
+    "card3Title": "Cách Think4Ever hoạt động",
+    "card3Desc": "Kết nối hoặc mô tả, rà soát bản thiết kế, rồi xây dựng cùng ngữ cảnh dùng chung.",
+    "card3Link": "Khám phá quy trình →",
+    "card4Type": "Kỹ thuật & Kiến trúc",
+    "card4Title": "Trực quan hóa mã nguồn cho codebase thực tế",
+    "card4Desc": "Năm góc nhìn kỹ sư cần có để thấu hiểu hệ thống phức tạp trước khi sửa đổi.",
+    "card4Link": "Đọc hướng dẫn ↗",
+    "ctaTitle": "Sẵn sàng chuyển từ đọc sang nhìn thấy?",
+    "ctaSubtitle": "Bắt đầu với một dự án thực tế và kiểm tra hệ thống đứng sau mã nguồn.",
+    "cardCaseStudiesType": "Nghiên cứu tình huống",
+    "cardCaseStudiesTitle": "Câu chuyện khách hàng",
+    "cardCaseStudiesDesc": "Cách EY, YogiFi, Insignian Homes và một chuyên viên phân tích bảo mật thiết kế trước khi xây dựng cùng Think4Ever.",
+    "cardCaseStudiesLink": "Đọc câu chuyện"
+  },
+  "securityPage": {
+    "metaTitle": "Tin cậy & Bảo mật Think4Ever: Ngữ cảnh Agent có kiểm soát",
+    "metaDesc": "Kiểm soát quyền truy cập kho lưu trữ, giữ con người trong vòng ra quyết định, chọn công cụ lập trình và trao đổi triển khai riêng tư cho doanh nghiệp.",
+    "heroEyebrow": "Tin cậy & Bảo mật",
+    "heroTitlePrefix": "Kiểm soát những gì agent biết ",
+    "heroTitleHighlight": "trước khi chúng sửa mã nguồn.",
+    "heroSubtitle": "Giới hạn quyền truy cập kho lưu trữ, rà soát bản đồ hệ thống và duy trì điểm quyết định của con người trước khi thực thi.",
+    "heroCtaPrimary": "Trao đổi nhu cầu doanh nghiệp →",
+    "heroCtaSecondary": "Bắt đầu miễn phí",
+    "principlesEyebrow": "Nguyên tắc vận hành",
+    "principlesTitle": "Quản trị ngữ cảnh, quyền truy cập và quá trình thực thi.",
+    "card1Tag": "Truy cập",
+    "card1Title": "Kiểm soát quyền truy cập kho lưu trữ",
+    "card1Desc": "Biến việc cấp quyền dự án thành một bước tường minh và chỉ kết nối đúng những nguồn cần cho công việc.",
+    "card2Tag": "Rà soát",
+    "card2Title": "Phê duyệt ý định trước khi thực thi",
+    "card2Desc": "Rà soát và chỉnh sửa bản thiết kế trước khi nó trở thành ngữ cảnh cho agent.",
+    "card3Tag": "Lựa chọn",
+    "card3Title": "Tách biệt lựa chọn công cụ khỏi ngữ cảnh",
+    "card3Desc": "Dùng Think4Ever hoặc chia sẻ ngữ cảnh đã rà soát với các công cụ được hỗ trợ thông qua MCP.",
+    "card4Tag": "Triển khai",
+    "card4Title": "Trao đổi về môi trường riêng tư",
+    "card4Desc": "Các gói doanh nghiệp đáp ứng yêu cầu triển khai riêng tư, kiểm soát mức sử dụng và hỗ trợ chuyên biệt.",
+    "evalEyebrow": "Đánh giá cho doanh nghiệp",
+    "evalTitle": "Đánh giá môi trường xung quanh mã nguồn của quý vị.",
+    "evalSubtitle": "Đánh giá quyền truy cập kho lưu trữ, nhà cung cấp mô hình, môi trường triển khai và cơ chế kiểm soát đội ngũ theo yêu cầu vận hành.",
+    "evalList": [
+      "Quyền truy cập kho lưu trữ và dự án",
+      "Luồng dữ liệu tới nhà cung cấp mô hình",
+      "Cấu trúc triển khai",
+      "Kiểm soát mức sử dụng và hỗ trợ"
+    ],
+    "reviewTitle": "Đưa các yêu cầu của quý vị tới đội ngũ chúng tôi.",
+    "reviewDesc": "Trao đổi về quyền truy cập kho lưu trữ, nhà cung cấp mô hình, xử lý dữ liệu, cấu trúc triển khai và kỳ vọng hỗ trợ trước khi triển khai diện rộng.",
+    "ctaTitle": "Cần đánh giá Think4Ever?",
+    "ctaSubtitle": "Hãy chia sẻ các yêu cầu về triển khai, mô hình và quản trị với đội ngũ của chúng tôi."
+  },
+  "registerPage": {
+    "metaTitle": "Tạo tài khoản của quý vị — Think4Ever",
+    "metaDesc": "Tạo tài khoản Think4Ever để bắt đầu phân tích các dự án phần mềm hoặc thiết kế hệ thống từ ý định kinh doanh trên cùng một bản thiết kế sống.",
+    "title": "Nhìn thấy hệ thống ",
+    "titleHighlight": "trước khi AI thay đổi nó.",
+    "subtitle": "Tạo tài khoản, sau đó phân tích một dự án hoặc bắt đầu từ ý định kinh doanh.",
+    "benefit1Title": "Phân tích dự án hiện có",
+    "benefit1Desc": "Kết nối GitHub, tải lên tệp ZIP hoặc thử dự án mẫu mà không cần chia sẻ mã nguồn.",
+    "benefit2Title": "Bắt đầu từ ý định kinh doanh",
+    "benefit2Desc": "Định nghĩa những điều phải đúng và rà soát hệ thống trước khi triển khai.",
+    "benefit3Title": "Lập trình bằng công cụ quý vị chọn",
+    "benefit3Desc": "Đưa ngữ cảnh đã phê duyệt vào Claude Code, Codex, Cursor và các máy khách MCP khác.",
+    "cardTitle": "Tạo tài khoản của quý vị",
+    "cardSub": "Không cần thẻ tín dụng. Xem góc nhìn hệ thống đầu tiên trước khi chọn gói.",
+    "btnGoogle": "Tiếp tục với Google",
+    "divider": "hoặc dùng email",
+    "fullName": "Họ và tên",
+    "workEmail": "Email công việc",
+    "password": "Mật khẩu",
+    "passwordHint": "Từ 10 ký tự trở lên gồm chữ hoa/thường, chữ số và ký hiệu.",
+    "dataRegion": "Vùng lưu trữ dữ liệu",
+    "termsCheck": "Tôi đồng ý với Điều khoản và Chính sách Quyền riêng tư.",
+    "marketingCheck": "Gửi cập nhật sản phẩm và hướng dẫn thực hành. Không bắt buộc.",
+    "btnSubmit": "Tạo tài khoản miễn phí",
+    "alreadyAccount": "Đã có tài khoản?",
+    "signIn": "Đăng nhập"
+  },
+  "onboardingPage": {
+    "metaTitle": "Bắt đầu — Chọn quy trình làm việc | Think4Ever",
+    "metaDesc": "Chọn lộ trình phù hợp: phân tích dự án hiện có hoặc định nghĩa ý định kinh doanh để bắt đầu xây dựng bản thiết kế sống cùng Think4Ever ngay hôm nay.",
+    "kicker": "Chào mừng đến với Think4Ever",
+    "step1Title": "Quý vị cần thấu hiểu hay thay đổi điều gì?",
+    "step1Sub": "Chọn lộ trình nhanh nhất để có được góc nhìn hệ thống hữu ích. Quý vị có thể chuyển lộ trình bất cứ lúc nào.",
+    "path1Badge": "Đề xuất",
+    "path1Tag": "Mã nguồn → Thấu hiểu",
+    "path1Title": "Phân tích dự án hiện có",
+    "path1Desc": "Biến một dự án thành bản đồ hệ thống trực quan và có thể rà soát.",
+    "path1Cta": "Phân tích dự án →",
+    "path2Tag": "Ý định → Thiết kế hệ thống",
+    "path2Title": "Thiết kế từ ý định",
+    "path2Desc": "Định nghĩa những điều phải đúng và rà soát hệ thống trước khi triển khai.",
+    "path2Cta": "Thiết kế hệ thống →",
+    "back": "Quay lại",
+    "continue": "Tiếp tục"
+  },
+  "contactPage": {
+    "heroEyebrow": "Liên hệ",
+    "heroTitlePrefix": "Kết nối với ",
+    "heroTitleHighlight": "đội ngũ Think4Ever.",
+    "heroSubtitle": "Nhập thông tin của quý vị và một thành viên đội ngũ Think4Ever sẽ liên hệ lại sớm nhất.",
+    "segment": "Phân khúc của quý vị",
+    "firstName": "Tên",
+    "lastName": "Họ",
+    "email": "Email công việc",
+    "companyName": "Tên công ty",
+    "companySize": "Quy mô công ty",
+    "role": "Vai trò của quý vị",
+    "primaryNeed": "Nhu cầu chính (xếp hạng tối đa 5 mục)",
+    "interests": "Quý vị quan tâm nhất đến điều gì?",
+    "interestsPlaceholder": "Chia sẻ cho chúng tôi về tình huống sử dụng cụ thể, thách thức hoặc tính năng quý vị muốn thấy...",
+    "agree": "Tôi đồng ý với Chính sách Quyền riêng tư và chấp thuận việc được liên hệ.",
+    "btnSubmit": "Liên hệ với chúng tôi",
+    "sending": "Đang gửi...",
+    "officeInfo": "Thông tin văn phòng",
+    "hq": "Trụ sở chính",
+    "hqAddress": "161 Bay Street, 27th Floor\nToronto, ON M5J2S1",
+    "emailTitle": "Email",
+    "emailVal": "info@think4ever.com",
+    "successTitle": "Cảm ơn quý vị đã liên hệ!",
+    "successMsg": "Chúng tôi đã nhận được tin nhắn và sẽ phản hồi trong thời gian sớm nhất.",
+    "okay": "Đóng",
+    "metaTitle": "Liên hệ - Think4Ever",
+    "metaDesc": "Liên hệ Think4Ever để trao đổi về thấu hiểu mã nguồn, bản thiết kế sống, phân tích tác động thay đổi và ngữ cảnh dùng chung cho người và agent lập trình."
+  },
+  "privacyPolicyPage": {
+    "metaTitle": "Chính sách Quyền riêng tư - Think4Ever",
+    "metaDesc": "Tìm hiểu cách Think4Ever thu thập, sử dụng, tiết lộ và bảo vệ thông tin cá nhân của quý vị khi truy cập website hoặc sử dụng các dịch vụ của chúng tôi.",
+    "heroEyebrow": "Pháp lý & Quyền riêng tư",
+    "heroTitlePrefix": "Think4Ever ",
+    "heroTitleHighlight": "Chính sách Quyền riêng tư",
+    "heroSubtitle": "Tìm hiểu cách chúng tôi thu thập, sử dụng và bảo vệ dữ liệu của quý vị khi dùng Think4Ever.",
+    "effectiveDate": "Ngày hiệu lực: 13 tháng 4, 2026",
+    "lastUpdated": "Cập nhật lần cuối: 13 tháng 4, 2026",
+    "intro1": "Cảm ơn quý vị đã truy cập Think4Ever (\"chúng tôi\"). Chính sách Quyền riêng tư này giải thích cách chúng tôi thu thập, sử dụng, tiết lộ và bảo vệ thông tin cá nhân của quý vị khi truy cập trang web hoặc sử dụng dịch vụ của chúng tôi.",
+    "intro2": "Khi sử dụng Trang web của chúng tôi, quý vị đồng ý với các quy trình được mô tả trong Chính sách Quyền riêng tư này. Vui lòng đọc kỹ chính sách này. Nếu không đồng ý với các điều khoản của Chính sách Quyền riêng tư này, vui lòng ngừng sử dụng Trang web.",
+    "sec1Title": "1. Thông tin chúng tôi thu thập",
+    "sec1Sub1": "1.1 Thông tin quý vị cung cấp trực tiếp",
+    "sec1Text1": "Chúng tôi thu thập thông tin quý vị tự nguyện cung cấp khi tạo tài khoản, gửi biểu mẫu liên hệ, yêu cầu quyền truy cập sớm, đăng ký nhận cập nhật hoặc trao đổi trực tiếp với chúng tôi. Điều này bao gồm tên, địa chỉ email, thông tin công ty, chức danh và yêu cầu dự án.",
+    "sec1Sub2": "1.2 Thông tin được thu thập tự động",
+    "sec1Text2": "Khi quý vị truy cập Trang web, chúng tôi tự động thu thập một số thông tin kỹ thuật nhất định, bao gồm địa chỉ IP, loại trình duyệt, thông tin thiết bị, hệ điều hành, URL giới thiệu và mẫu tương tác thông qua cookie cùng các công nghệ tương tự.",
+    "sec2Title": "2. Cách chúng tôi sử dụng thông tin",
+    "sec2Text": "Chúng tôi sử dụng thông tin thu thập được để cung cấp và cải thiện dịch vụ, xử lý yêu cầu, cá nhân hóa trải nghiệm người dùng, thông báo cập nhật sản phẩm, đảm bảo bảo mật và tuân thủ, cũng như phân tích hiệu năng ứng dụng.",
+    "sec3Title": "3. Chia sẻ và tiết lộ dữ liệu",
+    "sec3Text": "Chúng tôi không bán dữ liệu cá nhân của quý vị. Chúng tôi có thể chia sẻ thông tin với các nhà cung cấp dịch vụ bên thứ ba đáng tin cậy (như đối tác lưu trữ, phân tích và xác thực) chỉ nhằm vận hành nền tảng hoặc khi pháp luật yêu cầu.",
+    "sec4Title": "4. Bảo mật & lưu trữ dữ liệu",
+    "sec4Text": "Chúng tôi áp dụng các biện pháp bảo vệ hành chính, kỹ thuật và vật lý theo tiêu chuẩn ngành để bảo vệ dữ liệu cá nhân của quý vị khỏi hành vi truy cập, chỉnh sửa hoặc phá hủy trái phép.",
+    "sec5Title": "5. Liên hệ",
+    "sec5Text": "Nếu quý vị có câu hỏi hoặc thắc mắc về Chính sách Quyền riêng tư này, vui lòng liên hệ với chúng tôi qua email info@think4ever.com."
+  },
+  "termsPage": {
+    "metaTitle": "Điều khoản và Điều kiện - Think4Ever",
+    "metaDesc": "Các Điều khoản và Điều kiện chi phối việc sử dụng các nền tảng AI, công cụ lập trình và dịch vụ phần mềm do Think4Ever Global Inc. cung cấp.",
+    "heroEyebrow": "Pháp lý & Điều khoản",
+    "heroTitlePrefix": "Think4Ever ",
+    "heroTitleHighlight": "Điều khoản và Điều kiện",
+    "heroSubtitle": "Vui lòng đọc kỹ các điều khoản và điều kiện này trước khi sử dụng Think4Ever.",
+    "effectiveDate": "Ngày hiệu lực: 6 tháng 6, 2026",
+    "lastUpdated": "Cập nhật lần cuối: 6 tháng 6, 2026",
+    "sec1Title": "1. Chấp nhận điều khoản",
+    "sec1Text": "Bằng việc truy cập hoặc sử dụng bộ ứng dụng AI do Think4Ever Global Inc. (\"Think4Ever\", \"chúng tôi\") cung cấp, quý vị đồng ý chịu sự ràng buộc của các Điều khoản và Điều kiện này. Nếu không đồng ý với các Điều khoản này, quý vị không được truy cập hoặc sử dụng Dịch vụ.",
+    "sec2Title": "2. Mô tả dịch vụ và phạm vi",
+    "sec2Text": "Think4Ever cung cấp các nền tảng AI tự chủ tiên tiến được thiết kế để tăng tốc Vòng đời Phát triển Phần mềm (SDLC) và nâng cao quy trình kỹ thuật. Nền tảng được xây dựng chuyên biệt cho phát triển phần mềm tự chủ và quản lý SDLC.",
+    "sec3Title": "3. Hạ tầng và chất lượng dịch vụ",
+    "sec3Text": "Think4Ever cam kết bảo đảm chất lượng cho các kết quả đầu ra tự chủ. Mô hình vận hành của chúng tôi dựa trên các Mô hình Ngôn ngữ Lớn (LLM) hàng đầu. Chúng tôi không chuyển đổi qua lại giữa các hạng LLM khác nhau nhằm cắt giảm chi phí vận hành.",
+    "sec4Title": "4. Nghĩa vụ người dùng và mục đích sử dụng hợp lệ",
+    "sec4Text": "Quý vị đồng ý chỉ sử dụng Dịch vụ cho các mục đích hợp pháp. Quý vị không được tạo mã độc hại, tìm cách dịch ngược kiến trúc agent, hoặc đưa dữ liệu cá nhân nhạy cảm chưa mã hóa vào hệ thống khi chưa có thỏa thuận doanh nghiệp phù hợp.",
+    "sec5Title": "5. Sở hữu trí tuệ & quyền sở hữu mã nguồn",
+    "sec5Text": "Quý vị giữ toàn bộ quyền sở hữu đối với mã nguồn, đặc tả kỹ thuật và dữ liệu đầu vào cung cấp cho Think4Ever. Bản thiết kế hệ thống và mã nguồn đầu ra được tạo vẫn thuộc quyền sở hữu trí tuệ của quý vị.",
+    "sec6Title": "6. Thông tin liên hệ",
+    "sec6Text": "Nếu có bất kỳ câu hỏi nào liên quan đến các Điều khoản này, vui lòng liên hệ với chúng tôi qua email info@think4ever.com."
+  },
+  "blogPage": {
+    "heroEyebrow": "Kỹ thuật & Kiến trúc",
+    "heroTitlePrefix": "Góc nhìn, Khung phương pháp & ",
+    "heroTitleHighlight": "Sách trắng",
+    "heroSubtitle": "Khám phá các bài viết kỹ thuật chuyên sâu, mô hình kiến trúc và tài liệu hướng dẫn kỹ thuật để xây dựng phần mềm cùng AI.",
+    "searchPlaceholder": "Tìm kiếm bài viết...",
+    "readMore": "Đọc bài viết →",
+    "readTutorial": "Đọc hướng dẫn →",
+    "backToArticles": "Quay lại danh sách bài viết",
+    "recommendedReading": "Bài viết đề xuất",
+    "categories": {
+      "all": "Tất cả bài viết",
+      "architecture": "Kiến trúc",
+      "mcp": "Think MCP",
+      "whitepaper": "Sách trắng"
+    },
+    "metaTitle": "Blog Think4Ever — Góc nhìn Kỹ thuật AI",
+    "metaDesc": "Đọc các sách trắng, khung kiến trúc và góc nhìn kỹ thuật chuyên sâu về phát triển phần mềm bằng AI với ngữ cảnh dùng chung và khả năng kiểm soát.",
+    "zoomedImage": "Xem trước hình ảnh phóng to"
+  },
+  "contact": {
+    "eyebrow": "Liên hệ ngay",
+    "titlePrefix": "Cùng nhau ",
+    "titleHighlight": "xây dựng.",
+    "title": "Liên hệ với chúng tôi",
+    "subtitle": "Nhập thông tin của quý vị và một thành viên đội ngũ Think4Ever sẽ liên hệ lại sớm nhất.",
+    "segmentLabel": "Phân khúc của quý vị",
+    "segmentPlaceholder": "Chọn phân khúc của quý vị",
+    "firstNameLabel": "Tên",
+    "firstNamePlaceholder": "Nhập tên của quý vị",
+    "lastNameLabel": "Họ",
+    "lastNamePlaceholder": "Nhập họ của quý vị",
+    "emailLabel": "Email công việc",
+    "emailPlaceholder": "you@company.com",
+    "companyLabel": "Tên công ty",
+    "companyPlaceholder": "Công ty của quý vị",
+    "sizeLabel": "Quy mô công ty",
+    "sizePlaceholder": "Chọn quy mô",
+    "roleLabel": "Vai trò của quý vị",
+    "rolePlaceholder": "Ví dụ: CTO, Phó chủ tịch Kỹ thuật",
+    "needsLabel": "Nhu cầu chính (chọn tối đa 5 mục)",
+    "interestsLabel": "Quý vị quan tâm nhất đến điều gì?",
+    "interestsPlaceholder": "Chia sẻ cho chúng tôi về tình huống sử dụng cụ thể, thách thức hoặc tính năng quý vị muốn thấy...",
+    "thankYou": "Cảm ơn quý vị đã giúp chúng tôi hiểu rõ nhu cầu kinh doanh của mình.",
+    "agreementPrefix": "Tôi đồng ý với",
+    "privacyPolicy": "Chính sách Quyền riêng tư",
+    "agreementSuffix": "và chấp thuận việc được liên hệ.",
+    "submitBtn": "Gửi",
+    "submittingBtn": "Đang gửi...",
+    "requiredError": "Trường này là bắt buộc",
+    "requiredSuffix": "là bắt buộc",
+    "invalidEmail": "Vui lòng nhập địa chỉ email hợp lệ",
+    "minLength": "phải có ít nhất",
+    "maxLength": "không được vượt quá",
+    "characters": "ký tự",
+    "officeTitle": "Thông tin văn phòng",
+    "hqLabel": "Trụ sở chính",
+    "hqAddress": "161 Bay Street, 27th Floor",
+    "hqCity": "Toronto, ON M5J2S1",
+    "emailHeading": "Email",
+    "emailAddress": "info@think4ever.com",
+    "options": {
+      "segment": [
+        "Lập trình viên độc lập",
+        "Startup & Dự án mới",
+        "Phần mềm & SaaS",
+        "Đơn vị tích hợp hệ thống / Tư vấn",
+        "Doanh nghiệp lớn & Doanh nghiệp vừa"
+      ],
+      "size": [
+        "1 - 10",
+        "11 - 50",
+        "51 - 200",
+        "500+"
+      ],
+      "needs": [
+        "Chỉnh sửa và khắc phục mã nguồn hiện có",
+        "Thiết kế kiến trúc đúng đắn ngay từ đầu",
+        "Đơn giản hóa công cụ SDLC với ít công cụ hơn",
+        "Xây dựng AI agent hoặc quy trình tự động hóa",
+        "Giữ hệ thống đồng bộ khi độ phức tạp tăng lên",
+        "Theo dõi phụ thuộc hệ thống và tác động thay đổi theo thời gian thực",
+        "Giảm việc phải làm lại do bàn giao phân mảnh",
+        "Cải thiện quản trị, phê duyệt và khả năng kiểm soát",
+        "Hiện đại hóa an toàn các hệ thống kế thừa",
+        "Đánh giá Think4Ever cho nhu cầu tương lai"
+      ]
+    },
+    "successTitle": "Cảm ơn quý vị đã liên hệ!",
+    "successMsg": "Chúng tôi đã nhận được tin nhắn và sẽ phản hồi trong thời gian sớm nhất.",
+    "okay": "Đóng"
+  },
+  "layout": {
+    "metaTitle": "Think4Ever: Phát triển AI theo đặc tả & Bản đồ Codebase",
+    "metaDesc": "Biến ý tưởng hoặc mã nguồn thành bản thiết kế sống: kiến trúc, quy trình và quy tắc cho agent lập trình. Tương thích Claude Code, Codex, Cursor.",
+    "breadcrumbHome": "Trang chủ"
+  },
+  "notFoundPage": {
+    "eyebrow": "Lỗi 404",
+    "title": "Không tìm thấy trang",
+    "description": "Trang quý vị đang tìm kiếm không tồn tại hoặc đã được di chuyển. Hãy quay lại để tiếp tục xây dựng và thấu hiểu codebase của quý vị.",
+    "ctaPrimary": "Phân tích dự án",
+    "ctaSecondary": "Về trang chủ"
+  },
+  "appsPage": {
+    "metaTitle": "Ứng dụng Think4Ever cho Windows, Android và iOS",
+    "metaDesc": "Tải xuống Think4Ever cho Windows, Android và iOS. Chạy Think4Ever cục bộ trên thiết bị của quý vị với đầy đủ tính năng như trên nền tảng web.",
+    "hero": {
+      "eyebrow": "Ứng dụng Think4Ever",
+      "title": "Think4Ever, cài đặt ngay trên thiết bị của quý vị",
+      "lead": "Các ứng dụng gốc cho Windows, Android và iOS mang toàn bộ nền tảng Think4Ever lên thiết bị của quý vị. Chạy Think4Ever cục bộ với đầy đủ khả năng như nền tảng web.",
+      "note": "Tải xuống miễn phí. Đăng nhập để bắt đầu.",
+      "getOnStore": "Tải từ",
+      "getOnPlay": "Tải trên",
+      "microsoftStore": "Microsoft Store",
+      "googlePlay": "Google Play",
+      "getOnAppStore": "Tải về trên",
+      "appStore": "App Store",
+      "titlePrefix": "Think4Ever, ",
+      "titleHighlight": "cài đặt ngay trên thiết bị của quý vị"
+    },
+    "benefits": {
+      "eyebrow": "Vì sao nên dùng ứng dụng",
+      "title": "Toàn bộ nền tảng, ở bất cứ đâu quý vị làm việc",
+      "subtitle": "Mọi thao tác quý vị làm trên think4ever.com, từ lập bản đồ codebase đến phê duyệt bản thiết kế, nay đều chạy trong một ứng dụng gốc.",
+      "items": [
+        {
+          "title": "Chạy Think4Ever cục bộ",
+          "desc": "Sử dụng Think4Ever trực tiếp trên thiết bị của quý vị như một ứng dụng gốc thay vì một thẻ trình duyệt."
+        },
+        {
+          "title": "Đầy đủ tính năng như bản web",
+          "desc": "Thiết kế từ ý định, phân tích mã nguồn hiện có, rà soát Bản Thiết Kế Sống và xác thực thay đổi, giống hệt trên think4ever.com."
+        },
+        {
+          "title": "Nhìn thấy toàn bộ hệ thống",
+          "desc": "Bản đồ kiến trúc và phụ thuộc, quy trình làm việc, màn hình UI, quy tắc nghiệp vụ, luồng dữ liệu và kết nối API trong cùng một góc nhìn."
+        },
+        {
+          "title": "Xác thực thay đổi trước tiên",
+          "desc": "Kiểm tra tính nhất quán, phân tích tác động và phát hiện xung đột giúp cảnh báo các thay đổi rủi ro trước khi bất kỳ dòng mã nào được viết."
+        },
+        {
+          "title": "Hoạt động cùng các agent lập trình",
+          "desc": "Chia sẻ ngữ cảnh đã phê duyệt với Claude Code, Cursor, Windsurf, Codex và các máy khách MCP khác."
+        },
+        {
+          "title": "Rà soát mọi lúc mọi nơi",
+          "desc": "Kiểm tra bản thiết kế, theo dõi bản dựng hoặc phê duyệt thay đổi ngay từ điện thoại hay máy tính bảng Android."
+        }
+      ]
+    },
+    "platforms": {
+      "eyebrow": "Tải xuống",
+      "title": "Chọn nền tảng của quý vị",
+      "windows": {
+        "title": "Think4Ever cho Windows",
+        "badge": "Microsoft Store · Miễn phí",
+        "desc": "Toàn bộ nền tảng phát triển đa agent Think4Ever ngay trên máy tính Windows. Biến ý tưởng và mã nguồn hiện có thành các hệ thống sẵn sàng cho production trong một không gian làm việc trực quan, không cần chuyển đổi qua lại giữa nhiều công cụ.",
+        "features": [
+          "Ứng dụng Windows gốc",
+          "Xem cách ứng dụng được xây dựng, kết nối và triển khai",
+          "Đầy đủ tính năng như nền tảng web",
+          "Cài đặt và cập nhật qua Microsoft Store"
+        ]
+      },
+      "android": {
+        "title": "Think4Ever cho Android",
+        "badge": "Google Play · Miễn phí",
+        "desc": "Think4Ever trên điện thoại hoặc máy tính bảng Android, giúp quý vị rà soát bản thiết kế, theo dõi bản dựng và phê duyệt thay đổi ngay cả khi rời khỏi bàn làm việc.",
+        "features": [
+          "Ứng dụng Android gốc cho điện thoại và máy tính bảng",
+          "Đầy đủ tính năng như nền tảng web",
+          "An toàn dữ liệu trên Play Store: không thu thập hay chia sẻ dữ liệu với bên thứ ba"
+        ]
+      },
+      "ios": {
+        "title": "Think4Ever cho iOS",
+        "badge": "App Store · Miễn phí",
+        "desc": "Think4Ever trên iPhone hoặc iPad, giúp quý vị rà soát bản thiết kế, theo dõi bản dựng và phê duyệt thay đổi ngay cả khi rời khỏi bàn làm việc.",
+        "features": [
+          "Ứng dụng iOS gốc cho iPhone và iPad",
+          "Đầy đủ tính năng như nền tảng web",
+          "Tải xuống miễn phí trên App Store"
+        ]
+      }
+    },
+    "screenshots": {
+      "eyebrow": "Ảnh chụp màn hình",
+      "title": "Xem các ứng dụng hoạt động thực tế",
+      "subtitle": "Cuộn qua từng hàng để xem thêm.",
+      "windowsTitle": "Windows",
+      "androidTitle": "Android",
+      "iosTitle": "iOS",
+      "windows": [
+        {
+          "src": "/images/apps/win-2.png",
+          "title": "Bản đồ khái niệm"
+        },
+        {
+          "src": "/images/apps/win-3.png",
+          "title": "Kiến trúc màn hình và khối chức năng"
+        },
+        {
+          "src": "/images/apps/win-4.png",
+          "title": "Luồng nghiệp vụ"
+        },
+        {
+          "src": "/images/apps/win-5.png",
+          "title": "Vai trò và phân quyền"
+        },
+        {
+          "src": "/images/apps/win-6.png",
+          "title": "Thiết kế UI"
+        },
+        {
+          "src": "/images/apps/win-7.png",
+          "title": "Sơ đồ kỹ thuật"
+        }
+      ],
+      "android": [
+        {
+          "src": "/images/apps/android-phone-1.png",
+          "title": "Luồng nghiệp vụ",
+          "type": "tall"
+        },
+        {
+          "src": "/images/apps/android-phone-2.png",
+          "title": "Kiến trúc chức năng",
+          "type": "tall"
+        },
+        {
+          "src": "/images/apps/android-phone-3.png",
+          "title": "Đối tượng dữ liệu",
+          "type": "tall"
+        },
+        {
+          "src": "/images/apps/android-phone-6.png",
+          "title": "Bản đồ khái niệm",
+          "type": "tall"
+        },
+        {
+          "src": "/images/apps/android-phone-7.png",
+          "title": "Thiết kế UI",
+          "type": "tall"
+        },
+        {
+          "src": "/images/apps/android-tablet-2.png",
+          "title": "Dự án của quý vị trên máy tính bảng",
+          "type": "wide"
+        },
+        {
+          "src": "/images/apps/android-tablet-1.png",
+          "title": "Luồng nghiệp vụ trên máy tính bảng",
+          "type": "wide"
+        },
+        {
+          "src": "/images/apps/android-tablet-3.png",
+          "title": "Bản khái niệm trên máy tính bảng",
+          "type": "wide"
+        }
+      ],
+      "ios": [
+        {
+          "src": "/images/apps/ios-phone-1.jpg",
+          "title": "Đăng nhập",
+          "type": "tall"
+        },
+        {
+          "src": "/images/apps/ios-phone-2.jpg",
+          "title": "Bản đồ khái niệm",
+          "type": "tall"
+        },
+        {
+          "src": "/images/apps/ios-phone-3.jpg",
+          "title": "Kiến trúc chức năng",
+          "type": "tall"
+        },
+        {
+          "src": "/images/apps/ios-phone-4.jpg",
+          "title": "Luồng nghiệp vụ",
+          "type": "tall"
+        },
+        {
+          "src": "/images/apps/ios-phone-5.jpg",
+          "title": "Thiết kế UI",
+          "type": "tall"
+        },
+        {
+          "src": "/images/apps/ios-phone-6.jpg",
+          "title": "Đối tượng dữ liệu",
+          "type": "tall"
+        },
+        {
+          "src": "/images/apps/ios-phone-7.jpg",
+          "title": "Sơ đồ kỹ thuật",
+          "type": "tall"
+        },
+        {
+          "src": "/images/apps/ios-phone-8.jpg",
+          "title": "Kiến trúc bảo mật",
+          "type": "tall"
+        },
+        {
+          "src": "/images/apps/ios-phone-9.jpg",
+          "title": "Marketplace",
+          "type": "tall"
+        }
+      ]
+    },
+    "steps": {
+      "eyebrow": "Bắt đầu",
+      "title": "Sẵn sàng vận hành chỉ trong ba bước",
+      "items": [
+        {
+          "num": "1",
+          "title": "Tải xuống",
+          "desc": "Cài đặt Think4Ever từ Microsoft Store, Google Play hoặc App Store."
+        },
+        {
+          "num": "2",
+          "title": "Đăng nhập",
+          "desc": "Đăng nhập bằng tài khoản Think4Ever hiện có hoặc tạo tài khoản miễn phí."
+        },
+        {
+          "num": "3",
+          "title": "Bắt đầu dự án",
+          "desc": "Kết nối kho lưu trữ hoặc mô tả điều quý vị muốn xây dựng, sau đó rà soát bản đồ hệ thống do Think4Ever tạo ra."
+        }
+      ]
+    },
+    "faq": {
+      "eyebrow": "Câu hỏi thường gặp",
+      "title": "Câu hỏi về các ứng dụng",
+      "items": [
+        {
+          "question": "Các ứng dụng có làm được mọi thứ như nền tảng web không?",
+          "answer": "Có. Các ứng dụng Windows, Android và iOS có đầy đủ tính năng như Think4Ever trên nền tảng web."
+        },
+        {
+          "question": "Chi phí sử dụng ứng dụng là bao nhiêu?",
+          "answer": "Các ứng dụng được tải xuống miễn phí, hỗ trợ mua gói trả phí ngay trong ứng dụng. Gói Think4Ever của quý vị quy định số lượng dự án, người dùng và credit.",
+          "pricingLink": "Xem bảng giá."
+        },
+        {
+          "question": "Tôi có thể dùng tài khoản Think4Ever hiện có không?",
+          "answer": "Có. Hãy đăng nhập bằng chính tài khoản quý vị dùng trên think4ever.com."
+        },
+        {
+          "question": "Yêu cầu hệ thống cho Windows là gì?",
+          "type": "table",
+          "rows": [
+            {
+              "label": "Hệ điều hành",
+              "value": "Windows 10 phiên bản 17763.0 trở lên"
+            },
+            {
+              "label": "Bộ nhớ RAM",
+              "value": "8 GB"
+            },
+            {
+              "label": "Bộ nhớ đồ họa (VRAM)",
+              "value": "1 GB"
+            },
+            {
+              "label": "DirectX",
+              "value": "Phiên bản 10"
+            },
+            {
+              "label": "Dung lượng tải xuống",
+              "value": "Khoảng 41,4 MB"
+            },
+            {
+              "label": "Cài đặt",
+              "value": "Cài đặt trên tối đa mười thiết bị Windows khi đăng nhập bằng tài khoản Microsoft"
+            }
+          ]
+        },
+        {
+          "question": "Yêu cầu hệ thống cho Android là gì?",
+          "type": "table",
+          "rows": [
+            {
+              "label": "Hệ điều hành",
+              "value": "Android 11 trở lên"
+            },
+            {
+              "label": "Thiết bị",
+              "value": "Điện thoại và máy tính bảng"
+            }
+          ]
+        },
+        {
+          "question": "Yêu cầu hệ thống cho iPhone và iPad là gì?",
+          "type": "table",
+          "rows": [
+            {
+              "label": "Hệ điều hành",
+              "value": "iOS 15.0 trở lên, iPadOS 15.0 trở lên"
+            },
+            {
+              "label": "Thiết bị",
+              "value": "iPhone và iPad"
+            },
+            {
+              "label": "Dung lượng tải xuống",
+              "value": "Khoảng 32 MB"
+            },
+            {
+              "label": "Ngôn ngữ",
+              "value": "Tiếng Anh"
+            }
+          ]
+        }
+      ]
+    },
+    "cta": {
+      "eyebrow": "Tải xuống Think4Ever",
+      "title": "Thấu hiểu hệ thống. Thay đổi đầy tự tin.",
+      "desc": "Tải ứng dụng gốc cho Windows, Android hoặc iOS và bắt đầu lập bản đồ dự án đầu tiên ngay hôm nay."
+    }
+  },
+  "showcasePage": {
+    "metaTitle": "Xây dựng với Think4Ever: Ứng dụng từ cộng đồng",
+    "metaDesc": "Khám phá các ứng dụng được xây dựng trên Think4Ever: y tế, giáo dục, doanh nghiệp và nhiều lĩnh vực khác. Trải nghiệm trực tiếp và xem cách chúng được tạo."
+  },
+  "customersPage": {
+    "metaTitle": "Câu chuyện khách hàng | Think4Ever",
+    "metaDesc": "Cách các công ty tư vấn, nhà sáng lập, doanh nghiệp và đội ngũ bảo mật sử dụng Think4Ever để thiết kế bài bản trước khi xây dựng phần mềm.",
+    "stories": {
+      "ey": {
+        "metaTitle": "Cách EY Caribbean xây dựng ứng dụng nhanh hơn | Think4Ever",
+        "metaDesc": "EY Caribbean sử dụng Think4Ever để bàn giao phần mềm cho khách hàng, đưa ý định kinh doanh, chính sách và tiêu chí nghiệm thu tới mã nguồn phát hành."
+      },
+      "insignianHomes": {
+        "metaTitle": "Cách Insignian Homes tự xây dựng CRM thay SaaS | Think4Ever",
+        "metaDesc": "Nhà xuất khẩu dệt may gia dụng Insignian Homes dùng Think4Ever tự xây dựng các ứng dụng nội bộ thay thế SaaS, bắt đầu với CRM để giảm chi phí thuê bao."
+      },
+      "securityIncidentResponse": {
+        "metaTitle": "Từ số 0 tài liệu tới sẵn sàng ứng phó sự cố | Think4Ever",
+        "metaDesc": "Lập trình viên và chuyên viên phân tích bảo mật Jake Williams dùng Think4Ever tạo sơ đồ kiến trúc, luồng người dùng và luồng dữ liệu trực tiếp từ codebase."
+      },
+      "yogifi": {
+        "metaTitle": "Cách YogiFi xây dựng cổng giảng viên | Think4Ever",
+        "metaDesc": "Với nguồn lực tinh gọn, nhà sáng lập YogiFi đã dùng Think4Ever thiết kế cổng giảng viên Smart Yoga và đưa từ yêu cầu tới mã nguồn, kiểm thử và triển khai."
+      }
+    }
+  },
+  "contextGap": {
+    "eyebrow": "Khoảng trống ngữ cảnh",
+    "titleBefore": "AI viết mã nguồn nhanh hơn khả năng",
+    "titleHighlight": "thấu hiểu",
+    "titleAfter": " của đội ngũ.",
+    "caption": "So sánh làm việc khi thiếu bản đồ hệ thống dùng chung và khi làm việc trên Think4Ever",
+    "area": "Khía cạnh",
+    "withoutTitle": "Khi thiếu bản đồ dùng chung",
+    "withTitle": "Khi dùng Think4Ever",
+    "compareShow": "So sánh với cách làm việc thiếu bản đồ dùng chung",
+    "compareHide": "Ẩn bảng so sánh",
+    "rows": {
+      "context": {
+        "label": "Ngữ cảnh",
+        "without": "Mỗi tác vụ đều bắt đầu từ các mảnh rời rạc. Mỗi agent nhận một lát cắt khác nhau của hệ thống.",
+        "with": "Mọi agent lập trình đều nhận cùng một ngữ cảnh hệ thống đã được rà soát."
+      },
+      "knowledge": {
+        "label": "Tri thức",
+        "without": "Mã nguồn, quy trình làm việc và quyết định kinh doanh nằm ở các nơi khác nhau và dần lệch pha.",
+        "with": "Một mô hình kết nối thống nhất gồm yêu cầu, quy tắc, luồng nghiệp vụ và kiến trúc."
+      },
+      "changes": {
+        "label": "Thay đổi",
+        "without": "Một thay đổi cục bộ âm thầm trở thành thay đổi toàn hệ thống.",
+        "with": "Thấy rõ tác động trước khi bất kỳ phần nào được thực thi."
+      },
+      "tools": {
+        "label": "Công cụ",
+        "without": "Quý vị phải giải thích lại sản phẩm cho từng agent và từng thành viên mới.",
+        "with": "Giữ nguyên các công cụ lập trình. Claude Code, Cursor, Codex và các công cụ khác cùng đọc chung một bản thiết kế."
+      }
+    },
+    "cta": "Bắt đầu miễn phí",
+    "note": "Gói miễn phí với 500 credit. Không cần thẻ tín dụng."
+  },
+  "whatsNewPage": {
+    "metaTitle": "Có gì mới trong think4ever | Think4Ever",
+    "metaDesc": "Mọi tính năng think4ever đã ra mắt từ tháng 9/2025 theo từng tháng: 202 tính năng mới hỗ trợ lập kế hoạch, thiết kế, xây dựng và chia sẻ phần mềm cùng AI.",
+    "eyebrow": "Tháng 9, 2025 – Tháng 12, 2026",
+    "titleLine1": "Có gì mới",
+    "titleLine2Prefix": "trong ",
+    "lead": "Quý vị đã từng dùng thử think4ever trước đây? Dưới đây là mọi khả năng nền tảng đã bổ sung kể từ đó, theo từng tháng, bằng ngôn ngữ dễ hiểu.",
+    "seeLatest": "Xem cập nhật mới nhất",
+    "downloadPdf": "Tải xuống bản PDF",
+    "chartAria": "Số tính năng mới mỗi tháng",
+    "chartHint": "Mỗi cột đại diện cho một tháng. Chiều cao của cột thể hiện số tính năng mới quý vị có thể sử dụng. Nhấp vào cột để chuyển tới tháng đó.",
+    "chartTotal": "{total} tính năng mới trong {months} tháng",
+    "newLabel": "mới",
+    "searchLabel": "Tìm kiếm tính năng",
+    "searchPlaceholder": "Tìm tính năng, ví dụ: Jira, giao diện, Cursor",
+    "jumpLabel": "Chuyển đến tháng",
+    "filterAria": "Lọc theo nhóm tính năng",
+    "filterAll": "Tất cả",
+    "alsoNew": "Cũng mới ra mắt",
+    "emptyText": "Không có mục nào khớp với tìm kiếm này. Hãy thử từ khóa khác, hoặc",
+    "showEverything": "hiển thị tất cả",
+    "categories": {
+      "Run": "Vận hành",
+      "Security": "Bảo mật",
+      "Build": "Xây dựng",
+      "Plan": "Lập kế hoạch",
+      "Design": "Thiết kế",
+      "AI": "AI",
+      "Connect": "Kết nối",
+      "Share": "Chia sẻ",
+      "Team": "Đội ngũ",
+      "Workspace": "Không gian làm việc",
+      "Marketplace": "Marketplace",
+      "App": "Ứng dụng",
+      "Account": "Tài khoản"
+    },
+    "results": "{count} kết quả",
+    "clearSearch": "Xóa tìm kiếm"
+  },
+  "newsTicker": {
+    "label": "Mới nhất",
+    "dismiss": "Đóng tin mới",
+    "ariaLabel": "Cập nhật mới nhất từ Think4Ever",
+    "items": [
+      {
+        "tag": "Chuyển đổi",
+        "text": "Think4Ever hiện hỗ trợ chuyển đổi dễ dàng các ứng dụng **Anything**",
+        "link": "/tutorials/move-your-anything-app-to-think4ever/"
+      },
+      {
+        "tag": "Chuyển đổi",
+        "text": "Think4Ever hiện hỗ trợ chuyển đổi dễ dàng các ứng dụng **Rocket**",
+        "link": "/tutorials/move-your-rocket-app-to-think4ever/"
+      },
+      {
+        "tag": "Mới",
+        "text": "Think4Ever hiện hỗ trợ chuyển đổi bảo mật sang mật mã hậu lượng tử",
+        "link": "/tutorials/post-quantum-security-migration/"
+      }
+    ]
+  },
+  "reviewedHandoff": {
+    "eyebrow": "Chào mừng đến với Think4Ever",
+    "title": "Quý vị cần thấu hiểu",
+    "titleHighlight": "hay thay đổi điều gì?",
+    "subtitle": "Chọn lộ trình nhanh nhất để có góc nhìn hệ thống hữu ích. Quý vị có thể chuyển lộ trình bất cứ lúc nào.",
+    "recommended": "Đề xuất",
+    "steps": [
+      {
+        "category": "MÃ NGUỒN → THẤU HIỂU",
+        "title": "Phân tích mã nguồn hiện có",
+        "desc": "Biến một dự án thành bản đồ hệ thống trực quan và có thể rà soát."
+      },
+      {
+        "category": "MÃ NGUỒN → SẴN SÀNG PRODUCTION",
+        "title": "Tăng cường bảo mật cho production",
+        "desc": "Nhập codebase, lập bản đồ hệ thống, sau đó để các agent rà soát kiểm tra theo danh mục sẵn sàng cho production: bảo mật, cấu hình, độ tin cậy, dữ liệu, khả năng quan sát, triển khai và hơn thế nữa."
+      },
+      {
+        "category": "Ý ĐỊNH → THIẾT KẾ HỆ THỐNG",
+        "title": "Thiết kế từ ý định",
+        "desc": "Định nghĩa những điều phải đúng và rà soát hệ thống trước khi triển khai."
+      }
+    ]
+  },
+  "marketplace": {
+    "hero": {
+      "eyebrow": "Think4Ever Marketplace",
+      "titlePrefix": "Thị trường thuê ngoài cho ",
+      "titleHighlight": "kỷ nguyên AI.",
+      "subtitle": "Nơi freelancer dùng AI và doanh nghiệp hoàn thành công việc. Thuê ngoài một tác vụ đơn lẻ hay toàn bộ dự án ngay bên trong Think4Ever: ThinkBrain viết mô tả công việc và chấm điểm đề xuất, còn nhân sự được thuê bắt đầu làm việc ngay trong dự án của quý vị mà không cần chia sẻ kho lưu trữ hay thiết lập phức tạp.",
+      "findTalent": "Tìm nhân sự",
+      "findWork": "Tìm việc",
+      "topExpertise": "Chuyên môn hàng đầu",
+      "exp1": "Phát triển AI",
+      "exp2": "Thiết kế",
+      "exp3": "Kiến trúc hệ thống",
+      "exp4": "Khoa học dữ liệu",
+      "exp5": "Tiếp thị",
+      "imgAlt": "Cộng tác đội ngũ trên Think4Ever Marketplace",
+      "feat1": "ThinkBrain viết tin tuyển dụng cho quý vị",
+      "feat2": "Đề xuất được chấm điểm theo đúng yêu cầu của quý vị",
+      "feat3": "Quyền truy cập do quý vị kiểm soát, tự động gỡ bỏ khi kết thúc hợp đồng"
+    },
+    "cta": {
+      "g1": "Tham gia miễn phí trên gói Think Free",
+      "g2": "ThinkBrain soạn tin tuyển dụng và câu hỏi sàng lọc",
+      "g3": "Đề xuất được chấm điểm theo đúng yêu cầu của quý vị",
+      "g4": "Quyền truy cập do quý vị kiểm soát, tự động thu hồi khi hợp đồng kết thúc",
+      "eyebrow": "Bắt đầu ngay hôm nay",
+      "titlePrefix": "Đăng tin tuyển dụng đầu tiên chỉ trong ",
+      "titleHighlight": "vài phút.",
+      "startHiring": "Bắt đầu tuyển dụng",
+      "apply": "Ứng tuyển làm chuyên gia"
+    },
+    "twoWays": {
+      "title": "Hai cách",
+      "highlight": "làm việc",
+      "card1Title": "Thuê freelancer theo tác vụ",
+      "card1Desc": "Biến một hạng mục tồn đọng, một đợt tái cấu trúc mô-đun, một ứng dụng tùy chỉnh hoặc bất kỳ tác vụ nào thành tin tuyển dụng và thuê đúng chuyên gia phụ trách.",
+      "card2Title": "Thuê ngoài trọn gói dự án",
+      "card2Desc": "Giao toàn bộ dự án thiết kế và phát triển cho một đội ngũ hoặc đơn vị bên ngoài. Quý vị vẫn giữ toàn quyền giám sát, nhật ký kiểm toán và kiểm soát chính xác những gì họ được phép truy cập."
+    },
+    "expertise": {
+      "eyebrow": "Duyệt theo chuyên môn",
+      "title": "Tìm freelancer cho",
+      "highlight": "mọi loại công việc",
+      "desc": "Các freelancer và agency sử dụng AI gửi đề xuất cho mọi loại hình công việc, từ một tác vụ đơn lẻ đến toàn bộ dự án.",
+      "modalDesc": "Chọn một lĩnh vực chuyên môn để tìm freelancer",
+      "cat": {
+        "1": "Phát triển & CNTT",
+        "2": "Dịch vụ AI",
+        "3": "Thiết kế & Sáng tạo",
+        "4": "Kinh doanh & Tiếp thị",
+        "5": "Viết lách & Biên dịch",
+        "6": "Hành chính & Hỗ trợ khách hàng",
+        "7": "Khoa học dữ liệu & Phân tích",
+        "9": "Kỹ thuật & Kiến trúc"
+      },
+      "subs": {
+        "WebDevelopment": "Phát triển Web",
+        "MobileDevelopment": "Phát triển Di động",
+        "EcommerceDevelopment": "Phát triển Thương mại điện tử",
+        "DesktopApplicationDevelopment": "Phát triển Ứng dụng Desktop",
+        "GameDesignDevelopment": "Thiết kế & Phát triển Trò chơi",
+        "ScriptsUtilities": "Kịch bản & Tiện ích",
+        "QATesting": "QA & Kiểm thử",
+        "WebMobileDesign": "Thiết kế Web & Di động",
+        "ProductManagementScrum": "Quản lý Sản phẩm & Scrum",
+        "BlockchainCryptocurrency": "Blockchain & Tiền mã hóa",
+        "DatabaseManagementAdministration": "Quản lý & Quản trị Cơ sở dữ liệu",
+        "ERPCRMSoftware": "Phần mềm ERP/CRM",
+        "InformationSecurityCompliance": "An toàn thông tin & Tuân thủ",
+        "NetworkSystemAdministration": "Quản trị Mạng & Hệ thống",
+        "DevOpsSolutionArchitecture": "DevOps & Kiến trúc Giải pháp",
+        "AIAgentDevelopment": "Phát triển AI Agent",
+        "AIAppsIntegration": "Ứng dụng & Tích hợp AI",
+        "AIChatbotDevelopment": "Phát triển Chatbot AI",
+        "MachineLearningDeepLearning": "Học máy & Học sâu",
+        "GenerativeAIModeling": "Mô hình hóa AI tạo sinh",
+        "PromptEngineering": "Kỹ thuật Prompt",
+        "AIDataAnnotationTraining": "Gán nhãn dữ liệu & Huấn luyện AI",
+        "AIContentArt": "Nội dung & Nghệ thuật AI",
+        "AIAutomationWorkflows": "Tự động hóa & Quy trình AI",
+        "BrandingLogoDesign": "Thiết kế Thương hiệu & Logo",
+        "GraphicEditorialPresentationDesign": "Thiết kế Đồ họa, Biên tập & Thuyết trình",
+        "ArtIllustration": "Mỹ thuật & Minh họa",
+        "WebAppDesignUIUX": "Thiết kế Web & Ứng dụng (UI/UX)",
+        "ProductDesign": "Thiết kế Sản phẩm",
+        "VideoAnimation": "Video & Hoạt họa",
+        "MotionGraphics": "Đồ họa chuyển động",
+        "AudioMusicProduction": "Sản xuất Âm thanh & Âm nhạc",
+        "Photography": "Nhiếp ảnh",
+        "PerformingArts": "Nghệ thuật biểu diễn",
+        "NFTARVRGameArt": "NFT, AR/VR & Nghệ thuật Trò chơi",
+        "PackagingPrintDesign": "Thiết kế Bao bì & In ấn",
+        "FashionMerchandise": "Thời trang & Hàng hóa",
+        "DigitalMarketing": "Tiếp thị số",
+        "SocialMediaMarketing": "Tiếp thị Mạng xã hội",
+        "SEOSearchMarketing": "SEO & Tiếp thị Tìm kiếm",
+        "LeadGenerationTelemarketing": "Tìm kiếm khách hàng tiềm năng & Telesales",
+        "MarketingPRBrandStrategy": "Chiến lược Tiếp thị, PR & Thương hiệu",
+        "EmailMarketingAutomation": "Email & Tự động hóa Tiếp thị",
+        "EcommerceMarketing": "Tiếp thị Thương mại điện tử",
+        "MarketingAnalytics": "Phân tích Tiếp thị",
+        "ContentWriting": "Viết nội dung",
+        "SalesMarketingCopywriting": "Viết bài Bán hàng & Tiếp thị",
+        "EditingProofreading": "Biên tập & Hiệu đính",
+        "ProfessionalBusinessWriting": "Viết tài liệu Kinh doanh chuyên nghiệp",
+        "TechnicalWriting": "Viết tài liệu Kỹ thuật",
+        "BookeBookWriting": "Viết Sách & eBook",
+        "ScriptwritingCreativeWriting": "Viết kịch bản & Sáng tác",
+        "TranslationLocalization": "Biên dịch & Bản địa hóa",
+        "LanguageTutoringInterpretation": "Gia sư Ngôn ngữ & Phiên dịch",
+        "VirtualAssistance": "Trợ lý ảo",
+        "DataEntryTranscription": "Nhập liệu & Chuyển âm",
+        "ProjectManagement": "Quản lý Dự án",
+        "MarketResearchProductReviews": "Nghiên cứu Thị trường & Đánh giá Sản phẩm",
+        "CustomerServiceTechSupport": "Chăm sóc Khách hàng & Hỗ trợ Kỹ thuật",
+        "CommunityManagementModeration": "Quản lý & Điều phối Cộng đồng",
+        "EcommerceManagement": "Quản lý Thương mại điện tử",
+        "DataAnalysisBusinessIntelligence": "Phân tích Dữ liệu & Business Intelligence",
+        "DataVisualization": "Trực quan hóa Dữ liệu",
+        "DataExtractionETL": "Trích xuất Dữ liệu / ETL",
+        "DataMiningManagement": "Khai phá & Quản lý Dữ liệu",
+        "ExperimentationTesting": "Thử nghiệm & Kiểm định",
+        "BuildingLandscapeArchitecture": "Kiến trúc Công trình & Cảnh quan",
+        "InteriorTradeShowDesign": "Thiết kế Nội thất & Gian hàng Triển lãm",
+        "3DModelingCAD": "Mô hình hóa 3D & CAD",
+        "CivilStructuralEngineering": "Kỹ thuật Xây dựng & Kết cấu",
+        "MechanicalEnergyEngineering": "Kỹ thuật Cơ khí & Năng lượng",
+        "ElectricalElectronicEngineering": "Kỹ thuật Điện & Điện tử",
+        "ChemicalEngineering": "Kỹ thuật Hóa học",
+        "PhysicalSciences": "Khoa học Vật lý",
+        "ContractManufacturing": "Sản xuất theo hợp đồng"
+      }
+    },
+    "howItWorks": {
+      "eyebrow": "Hướng dẫn nền tảng",
+      "titlePrefix": "Cách thức ",
+      "titleHighlight": "hoạt động",
+      "subtitle": "Thuê freelancer và agency dùng AI, hoặc tìm dự án tiếp theo, ngay mà không cần rời khỏi Think4Ever.",
+      "tabHiring": "Dành cho bên thuê",
+      "tabFinding": "Dành cho người tìm việc",
+      "h1Title": "Mô tả nhu cầu của quý vị",
+      "h1Desc": "Nhập một yêu cầu ngắn gọn và ThinkBrain sẽ soạn thảo tin tuyển dụng, ngân sách cùng bộ câu hỏi sàng lọc. Quý vị có thể liên kết một dự án Think4Ever để tin đăng đạt độ chính xác cao. Việc liên kết dự án không cấp quyền truy cập cho bất kỳ ai.",
+      "h2Title": "Nhận các đề xuất được chấm điểm",
+      "h2Desc": "ThinkBrain chấm điểm từng đề xuất dựa trên các yêu cầu của quý vị, giúp quý vị đi thẳng tới những ứng viên phù hợp nhất. Nhắn tin, đưa vào danh sách rút gọn hoặc từ chối chỉ với một cú nhấp chuột.",
+      "h3Title": "Đề nghị hợp đồng với quyền truy cập tự chọn",
+      "h3Desc": "Chọn vai trò của freelancer, các dự án họ được truy cập và loại quyền hạn: tài khoản đăng nhập vào không gian làm việc, token MCP giới hạn theo dự án cho các công cụ như Claude Code, Codex hay Cursor, hoặc cả hai. Công việc không cần chạm vào dự án có thể không cấp quyền truy cập nào.",
+      "h4Title": "Hoàn thành công việc ngay trong không gian làm việc",
+      "h4Desc": "Mọi thứ họ xây dựng đều nằm lại trong dự án của quý vị. Khi hợp đồng kết thúc, quyền truy cập được gỡ bỏ và các token bị thu hồi tự động.",
+      "w1Title": "Đăng ký miễn phí",
+      "w1Desc": "Một tài khoản Think4Ever miễn phí (Think Free) là tất cả những gì quý vị cần.",
+      "w2Title": "Thiết lập hồ sơ",
+      "w2Desc": "Thêm tiêu đề chuyên môn, kỹ năng và kinh nghiệm. Khách hàng sẽ thấy hồ sơ này ngay bên cạnh mọi đề xuất quý vị gửi đi.",
+      "w3Title": "Tìm việc và gửi đề xuất",
+      "w3Desc": "Tìm kiếm và lọc công việc theo danh mục, ngân sách và cấp độ kinh nghiệm. Gửi phương án tiếp cận, mức phí và tiến độ riêng cùng câu trả lời cho các câu hỏi sàng lọc.",
+      "w4Title": "Nhận hợp đồng và bắt đầu",
+      "w4Desc": "Quyền truy cập của quý vị được thiết lập tự động. Làm việc trong không gian làm việc của khách hàng hoặc kết nối từ Claude Code, Codex hay Cursor bằng thông tin MCP trên hợp đồng."
+    },
+    "comparison": {
+      "title": "Vì sao chọn Think4Ever Marketplace",
+      "col1": "Sàn freelancer thông thường",
+      "col2": "Think4Ever Marketplace",
+      "f1": "Tin tuyển dụng",
+      "t1": "Viết thủ công, thường mơ hồ",
+      "th1": "Do ThinkBrain soạn thảo từ một mô tả ngắn, đầy đủ phạm vi, sản phẩm bàn giao và câu hỏi sàng lọc",
+      "f2": "Chọn freelancer",
+      "t2": "Phải tự đọc từng đề xuất một",
+      "th2": "ThinkBrain chấm điểm từng đề xuất theo đúng yêu cầu của quý vị",
+      "f3": "Làm quen dự án",
+      "t3": "Mất nhiều ngày chia sẻ kho lưu trữ và cài đặt môi trường",
+      "th3": "Truy cập tức thì vào đúng dự án và công cụ quý vị lựa chọn",
+      "f4": "Kiểm soát",
+      "t4": "Kho lưu trữ bên ngoài, tầm nhìn giám sát hạn chế",
+      "th4": "Truy cập theo vai trò, nhật ký kiểm toán, thành quả luôn nằm trong không gian làm việc của quý vị",
+      "f5": "Định giá công việc",
+      "t5": "Ước tính chung chung",
+      "th5": "Freelancer tự đề xuất mức phí và tiến độ phù hợp"
+    },
+    "faq": {
+      "eyebrow": "Có thắc mắc?",
+      "title": "Câu hỏi",
+      "highlight": "thường gặp",
+      "desc": "Mọi điều quý vị cần biết về việc tuyển dụng và làm việc qua Think4Ever Marketplace.",
+      "q1": "Cả khách hàng và freelancer đều cần tài khoản Think4Ever chứ?",
+      "a1": "Có. Việc đăng tin, ứng tuyển, nhắn tin và ký hợp đồng đều vận hành qua tài khoản Think4Ever. Freelancer có thể bắt đầu ngay trên gói miễn phí.",
+      "q2": "Tôi đăng tin tuyển dụng bằng cách nào?",
+      "a2": "Mở Marketplace, vào mục Jobs (Việc làm) và nhấp Post a job (Đăng tin). Mô tả điều quý vị cần cho ThinkBrain, nhấp Apply to form (Áp dụng vào biểu mẫu), rà soát chi tiết rồi đăng. Quý vị cũng có thể đính kèm PRD, phạm vi công việc hoặc bản thiết kế.",
+      "q3": "Tôi có thể đăng tin mà chưa có dự án Think4Ever không?",
+      "a3": "Có. Hãy mô tả công việc hoặc đính kèm PRD và đăng tin. Trước khi cấp quyền truy cập cho freelancer, hãy tạo một dự án trong không gian làm việc để sản phẩm của họ được lưu lại đó và thuộc về quý vị.",
+      "q4": "Liên kết dự án vào tin tuyển dụng có làm lộ dự án cho ứng viên không?",
+      "a4": "Không. Việc liên kết dự án chỉ cho phép ThinkBrain đọc để viết tin tuyển dụng và chấm điểm đề xuất. Không ai nhận được quyền truy cập cho đến khi quý vị đề nghị hợp đồng có cấp quyền và freelancer chấp nhận.",
+      "q5": "Freelancer được lựa chọn như thế nào?",
+      "a5": "ThinkBrain chấm điểm mọi đề xuất dựa trên yêu cầu và dự án đã liên kết của quý vị, đồng thời giải thích lý do chấm điểm. Quý vị là người đưa ra lựa chọn cuối cùng.",
+      "q6": "Giá cả và tiến độ được ấn định ra sao?",
+      "a6": "Do chính freelancer đề xuất. Freelancer nắm rõ tốc độ làm việc của mình khi kết hợp với các công cụ lập trình AI, nên họ tự đưa ra mức phí và tiến độ thay vì dùng ước tính chung chung.",
+      "q7": "Việc thanh toán diễn ra như thế nào?",
+      "a7": "Thanh toán trực tiếp giữa quý vị và freelancer. Số tiền ghi trên hợp đồng đóng vai trò hồ sơ xác nhận cho cả hai bên, không phải khoản thu phí trực tiếp.",
+      "q8": "Freelancer nhận được quyền truy cập nào và khi nào quyền đó kết thúc?",
+      "a8": "Chỉ đúng vai trò, các dự án và loại quyền truy cập mà quý vị chọn trong hợp đồng: tài khoản đăng nhập vào không gian làm việc, token MCP giới hạn theo dự án hoặc cả hai. Quyền truy cập được gỡ bỏ và token bị thu hồi tự động khi hợp đồng kết thúc hoặc dự án hoàn thành.",
+      "q9": "Tôi có thể thuê ngoài trọn gói một dự án cho cả một đội ngũ không?",
+      "a9": "Có. Hình thức thuê ngoài trọn gói dự án cho phép một agency hoặc đội ngũ đảm nhận thiết kế và phát triển từ đầu đến cuối, trong khi quý vị vẫn giữ trọn quyền giám sát, nhật ký kiểm toán và kiểm soát chặt chẽ phạm vi họ được tiếp cận."
+    }
+  }
+}

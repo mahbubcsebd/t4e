@@ -628,7 +628,7 @@
   },
   "pricingPage": {
     "metaTitle": "Think4Ever Pricing — No Subscription, Pay for What You Use",
-    "metaDesc": "Think4Ever pricing: start free, with no subscription. Pay 90 credits a month for each project you keep and for the AI you use. Build solo with Think New, or bring up to 25 people into one workspace with Think Big.",
+    "metaDesc": "Think4Ever pricing: start free, no subscription. 90 credits a month per project you keep, plus the AI you use. Think New for solo, Think Big for up to 25 people.",
     "heroEyebrow": "Pricing",
     "heroTitlePrefix": "Start with the project ",
     "heroTitleHighlight": "you're afraid to touch",
@@ -1017,7 +1017,13 @@
     "ctaTitle": "Upload the codebase you're afraid of.",
     "ctaSubtitle": "In minutes you'll see how it actually works, and what every change would touch.",
     "ctaBtnPrimary": "Analyze a project →",
-    "ctaBtnSecondary": "Talk to sales"
+    "ctaBtnSecondary": "Talk to sales",
+    "customerQuote": {
+      "quote": "Creating software is becoming easier. Governing it is becoming harder. Think4Ever makes the entire journey transparent, traceable, and auditable.",
+      "author": "Vernon A. Huerta",
+      "role": "Partner, EY Caribbean Technology Consulting Lead",
+      "link": "Read how EY builds coherent applications faster with Think4Ever"
+    }
   },
   "marketplacesPage": {
     "metaTitle": "Think4Ever Marketplace: the outsourcing marketplace for the AI era",
@@ -1131,7 +1137,7 @@
     "cardCaseStudiesLink": "Read stories"
   },
   "securityPage": {
-    "metaTitle": "Think4Ever Trust & Security — Controlled Context for Agentic Development",
+    "metaTitle": "Think4Ever Trust & Security: Controlled Agentic Context",
     "metaDesc": "Review repository access, keep humans in the decision loop, choose your coding tools and discuss private deployment for enterprise environments.",
     "heroEyebrow": "Trust & Security",
     "heroTitlePrefix": "Control what agents know ",
@@ -1303,7 +1309,10 @@
       "architecture": "Architecture",
       "mcp": "Think MCP",
       "whitepaper": "White Paper"
-    }
+    },
+    "metaTitle": "Think4Ever Blog — AI Engineering Insights",
+    "metaDesc": "Read white papers, architectural frameworks, and engineering insights on AI-driven software development with shared context.",
+    "zoomedImage": "Zoomed image preview"
   },
   "contact": {
     "eyebrow": "Get in Touch",
@@ -1379,7 +1388,8 @@
   },
   "layout": {
     "metaTitle": "Think4Ever: Spec-Driven AI Development and Living Codebase Maps",
-    "metaDesc": "Turn your idea or existing code into a living blueprint: architecture, workflows and rules your AI coding agents follow. Works with Claude Code, Codex and Cursor. Start free."
+    "metaDesc": "Turn your idea or existing code into a living blueprint: architecture, workflows and rules your AI coding agents follow. Works with Claude Code, Codex and Cursor. Start free.",
+    "breadcrumbHome": "Home"
   },
   "notFoundPage": {
     "eyebrow": "Error 404",
@@ -1712,7 +1722,25 @@
   },
   "customersPage": {
     "metaTitle": "Customer stories | Think4Ever",
-    "metaDesc": "How consulting firms, founders, enterprises and security teams use Think4Ever to design before they build."
+    "metaDesc": "How consulting firms, founders, enterprises and security teams use Think4Ever to design before they build.",
+    "stories": {
+      "ey": {
+        "metaTitle": "How EY Caribbean builds coherent apps faster | Customer story",
+        "metaDesc": "EY Caribbean uses Think4Ever to deliver client software, carrying business intent, policies and acceptance criteria from first conversation to released code."
+      },
+      "insignianHomes": {
+        "metaTitle": "How Insignian Homes replaces SaaS with its own CRM | Customer story",
+        "metaDesc": "Home textiles exporter Insignian Homes uses Think4Ever to build in-house versions of its SaaS apps, starting with CRM, to cut subscription costs and SaaS sprawl."
+      },
+      "securityIncidentResponse": {
+        "metaTitle": "From zero docs to incident-ready with Think4Ever | Customer story",
+        "metaDesc": "Developer and security analyst Jake Williams uses Think4Ever to generate architecture, user flow and data flow diagrams straight from the codebase."
+      },
+      "yogifi": {
+        "metaTitle": "How YogiFi built its teacher portal with Think4Ever | Customer story",
+        "metaDesc": "With limited resources, YogiFi's founder used Think4Ever to design the Smart Yoga teacher portal and carry it from requirements to code, testing and deployment."
+      }
+    }
   },
   "contextGap": {
     "eyebrow": "The context gap",
@@ -1810,5 +1838,230 @@
         "link": "/tutorials/post-quantum-security-migration/"
       }
     ]
+  },
+  "reviewedHandoff": {
+    "eyebrow": "Welcome to Think4Ever",
+    "title": "What do you need to understand",
+    "titleHighlight": "or change?",
+    "subtitle": "Choose the fastest path to a useful system view. You can switch paths later.",
+    "recommended": "Recommended",
+    "steps": [
+      {
+        "category": "CODE → UNDERSTANDING",
+        "title": "Analyze existing code",
+        "desc": "Turn a project into a visual, reviewable map of the system."
+      },
+      {
+        "category": "CODE → PRODUCTION READY",
+        "title": "Production hardening",
+        "desc": "Import your codebase, map the system, then let reviewer agents audit it against a production-readiness checklist: security, configuration, reliability, data, observability, deploy and more."
+      },
+      {
+        "category": "INTENT → SYSTEM DESIGN",
+        "title": "Design from intent",
+        "desc": "Define what must be true and review the system before implementation."
+      }
+    ]
+  },
+  "marketplace": {
+    "hero": {
+      "eyebrow": "Think4Ever Marketplace",
+      "titlePrefix": "The outsourcing marketplace for the ",
+      "titleHighlight": "AI era.",
+      "subtitle": "Where AI-enabled freelancers and enterprises get work done. Outsource a single task or an entire project, right inside Think4Ever: ThinkBrain writes the job post and scores proposals, and your hire starts in your project with no repo sharing or setup.",
+      "findTalent": "Find Talent",
+      "findWork": "Find Work",
+      "topExpertise": "Top Expertise",
+      "exp1": "AI Development",
+      "exp2": "Design",
+      "exp3": "System Architecture",
+      "exp4": "Data Science",
+      "exp5": "Marketing",
+      "imgAlt": "Team collaboration at Think4Ever Marketplace",
+      "feat1": "ThinkBrain writes your job post",
+      "feat2": "Proposals scored against your requirements",
+      "feat3": "Access you control, removed when the contract ends"
+    },
+    "cta": {
+      "g1": "Free to join on the Think Free plan",
+      "g2": "ThinkBrain writes your job post and screening questions",
+      "g3": "Proposals scored against your requirements",
+      "g4": "Access you control, removed automatically when the contract ends",
+      "eyebrow": "Get started today",
+      "titlePrefix": "Post your first job in ",
+      "titleHighlight": "minutes.",
+      "startHiring": "Start Hiring",
+      "apply": "Apply as Talent"
+    },
+    "twoWays": {
+      "title": "Two ways",
+      "highlight": "to work",
+      "card1Title": "Task freelancing",
+      "card1Desc": "Turn a backlog item, a module refactor, a custom application or any other task into a job listing, and hire a specialist for it.",
+      "card2Title": "Full-project outsourcing",
+      "card2Desc": "Hand an entire design and development project to an outside team or agency. You keep full visibility, audit trails and control over exactly what they can access."
+    },
+    "expertise": {
+      "eyebrow": "Browse Expertise",
+      "title": "Find freelancers for",
+      "highlight": "every type of work",
+      "desc": "AI-enabled freelancers and agencies post proposals for every kind of work, from a single task to a full project.",
+      "modalDesc": "Select a specialization to find freelancers",
+      "cat": {
+        "1": "Development & IT",
+        "2": "AI Services",
+        "3": "Design & Creative",
+        "4": "Sales & Marketing",
+        "5": "Writing & Translation",
+        "6": "Admin & Customer Support",
+        "7": "Data Science & Analytics",
+        "9": "Engineering & Architecture"
+      },
+      "subs": {
+        "WebDevelopment": "Web Development",
+        "MobileDevelopment": "Mobile Development",
+        "EcommerceDevelopment": "Ecommerce Development",
+        "DesktopApplicationDevelopment": "Desktop Application Development",
+        "GameDesignDevelopment": "Game Design & Development",
+        "ScriptsUtilities": "Scripts & Utilities",
+        "QATesting": "QA & Testing",
+        "WebMobileDesign": "Web & Mobile Design",
+        "ProductManagementScrum": "Product Management & Scrum",
+        "BlockchainCryptocurrency": "Blockchain & Cryptocurrency",
+        "DatabaseManagementAdministration": "Database Management & Administration",
+        "ERPCRMSoftware": "ERP/CRM Software",
+        "InformationSecurityCompliance": "Information Security & Compliance",
+        "NetworkSystemAdministration": "Network & System Administration",
+        "DevOpsSolutionArchitecture": "DevOps & Solution Architecture",
+        "AIAgentDevelopment": "AI Agent Development",
+        "AIAppsIntegration": "AI Apps & Integration",
+        "AIChatbotDevelopment": "AI Chatbot Development",
+        "MachineLearningDeepLearning": "Machine Learning & Deep Learning",
+        "GenerativeAIModeling": "Generative AI Modeling",
+        "PromptEngineering": "Prompt Engineering",
+        "AIDataAnnotationTraining": "AI Data Annotation & Training",
+        "AIContentArt": "AI Content & Art",
+        "AIAutomationWorkflows": "AI Automation & Workflows",
+        "BrandingLogoDesign": "Branding & Logo Design",
+        "GraphicEditorialPresentationDesign": "Graphic, Editorial & Presentation Design",
+        "ArtIllustration": "Art & Illustration",
+        "WebAppDesignUIUX": "Web & App Design (UI/UX)",
+        "ProductDesign": "Product Design",
+        "VideoAnimation": "Video & Animation",
+        "MotionGraphics": "Motion Graphics",
+        "AudioMusicProduction": "Audio & Music Production",
+        "Photography": "Photography",
+        "PerformingArts": "Performing Arts",
+        "NFTARVRGameArt": "NFT, AR/VR & Game Art",
+        "PackagingPrintDesign": "Packaging & Print Design",
+        "FashionMerchandise": "Fashion & Merchandise",
+        "DigitalMarketing": "Digital Marketing",
+        "SocialMediaMarketing": "Social Media Marketing",
+        "SEOSearchMarketing": "SEO & Search Marketing",
+        "LeadGenerationTelemarketing": "Lead Generation & Telemarketing",
+        "MarketingPRBrandStrategy": "Marketing, PR & Brand Strategy",
+        "EmailMarketingAutomation": "Email & Marketing Automation",
+        "EcommerceMarketing": "Ecommerce Marketing",
+        "MarketingAnalytics": "Marketing Analytics",
+        "ContentWriting": "Content Writing",
+        "SalesMarketingCopywriting": "Sales & Marketing Copywriting",
+        "EditingProofreading": "Editing & Proofreading",
+        "ProfessionalBusinessWriting": "Professional & Business Writing",
+        "TechnicalWriting": "Technical Writing",
+        "BookeBookWriting": "Book & eBook Writing",
+        "ScriptwritingCreativeWriting": "Scriptwriting & Creative Writing",
+        "TranslationLocalization": "Translation & Localization",
+        "LanguageTutoringInterpretation": "Language Tutoring & Interpretation",
+        "VirtualAssistance": "Virtual Assistance",
+        "DataEntryTranscription": "Data Entry & Transcription",
+        "ProjectManagement": "Project Management",
+        "MarketResearchProductReviews": "Market Research & Product Reviews",
+        "CustomerServiceTechSupport": "Customer Service & Tech Support",
+        "CommunityManagementModeration": "Community Management & Moderation",
+        "EcommerceManagement": "Ecommerce Management",
+        "DataAnalysisBusinessIntelligence": "Data Analysis & Business Intelligence",
+        "DataVisualization": "Data Visualization",
+        "DataExtractionETL": "Data Extraction / ETL",
+        "DataMiningManagement": "Data Mining & Management",
+        "ExperimentationTesting": "Experimentation & Testing",
+        "BuildingLandscapeArchitecture": "Building & Landscape Architecture",
+        "InteriorTradeShowDesign": "Interior & Trade Show Design",
+        "3DModelingCAD": "3D Modeling & CAD",
+        "CivilStructuralEngineering": "Civil & Structural Engineering",
+        "MechanicalEnergyEngineering": "Mechanical & Energy Engineering",
+        "ElectricalElectronicEngineering": "Electrical & Electronic Engineering",
+        "ChemicalEngineering": "Chemical Engineering",
+        "PhysicalSciences": "Physical Sciences",
+        "ContractManufacturing": "Contract Manufacturing"
+      }
+    },
+    "howItWorks": {
+      "eyebrow": "Platform Guide",
+      "titlePrefix": "How it ",
+      "titleHighlight": "works",
+      "subtitle": "Hire AI-enabled freelancers and agencies, or find your next project, without leaving Think4Ever.",
+      "tabHiring": "For hiring",
+      "tabFinding": "For finding work",
+      "h1Title": "Describe what you need",
+      "h1Desc": "Type a short request and ThinkBrain drafts the job post, budget and screening questions for you. You can connect a Think4Ever project so the post is precise. Connecting a project doesn’t give anyone access.",
+      "h2Title": "Get scored proposals",
+      "h2Desc": "ThinkBrain scores every proposal against your requirements, so you can go straight to the best fits. Message, shortlist or decline with one click.",
+      "h3Title": "Offer a contract with the access you choose",
+      "h3Desc": "Pick the freelancer’s role, the projects they can reach, and the type of access: a login to your workspace, a project-scoped MCP token for tools like Claude Code, Codex or Cursor, or both. Work that doesn’t need your project can have no access at all.",
+      "h4Title": "Get the work done in your workspace",
+      "h4Desc": "Everything they build stays in your project. When the contract ends, access is removed and tokens are revoked automatically.",
+      "w1Title": "Sign up free",
+      "w1Desc": "A free Think4Ever account (Think Free) is all you need.",
+      "w2Title": "Set up your profile",
+      "w2Desc": "Add your headline, skills and experience. Clients see it next to every proposal you send.",
+      "w3Title": "Find a job and send a proposal",
+      "w3Desc": "Search and filter jobs by category, budget and experience level. Send your approach, your own rate and timeline, and answers to the screening questions.",
+      "w4Title": "Accept the contract and start",
+      "w4Desc": "Your access is set up automatically. Work in the client’s workspace, or connect from Claude Code, Codex or Cursor with the MCP details on your contract."
+    },
+    "comparison": {
+      "title": "Why Think4Ever Marketplace",
+      "col1": "Typical freelance marketplaces",
+      "col2": "Think4Ever Marketplace",
+      "f1": "Job posts",
+      "t1": "Written by hand, often vague",
+      "th1": "Drafted by ThinkBrain from a short prompt, with scope, deliverables and screening questions",
+      "f2": "Choosing a freelancer",
+      "t2": "Read every proposal yourself",
+      "th2": "ThinkBrain scores each proposal against your requirements",
+      "f3": "Onboarding",
+      "t3": "Days of repo sharing and environment setup",
+      "th3": "Instant access to the projects and tools you choose",
+      "f4": "Control",
+      "t4": "External repos, limited visibility",
+      "th4": "Role-based access, audit trails, work stays in your workspace",
+      "f5": "Pricing the work",
+      "t5": "Generic estimates",
+      "th5": "Freelancers set their own rate and timeline"
+    },
+    "faq": {
+      "eyebrow": "Got Questions?",
+      "title": "Frequently Asked",
+      "highlight": "Questions",
+      "desc": "Everything you need to know about hiring and working through Think4Ever Marketplace.",
+      "q1": "Do both clients and freelancers need a Think4Ever account?",
+      "a1": "Yes. Posting, applying, messaging and contracts all run through Think4Ever accounts. Freelancers can start on the free plan.",
+      "q2": "How do I post a job?",
+      "a2": "Open the Marketplace, go to Jobs and click Post a job. Describe what you need to ThinkBrain, click Apply to form, review the details, and post. You can also attach a PRD, statement of work or designs.",
+      "q3": "Can I post a job without a Think4Ever project?",
+      "a3": "Yes. Describe the work or attach your PRD and post it. Before you give a freelancer access, create a project in your workspace so their work is saved there and belongs to you.",
+      "q4": "Does connecting a project to a job share it with applicants?",
+      "a4": "No. Connecting a project only lets ThinkBrain read it to write the posting and score proposals. Nobody gets access until you offer a contract with access and the freelancer accepts it.",
+      "q5": "How are freelancers chosen?",
+      "a5": "ThinkBrain scores every proposal against your requirements and your connected project, and explains its score. You make the final choice.",
+      "q6": "How are prices and timelines set?",
+      "a6": "By the freelancer. Freelancers know their own speed with AI coding tools, so they give their own rate and timeline rather than a generic estimate.",
+      "q7": "How does payment work?",
+      "a7": "Directly between you and the freelancer. The amount on a contract is a record for both of you, not a charge.",
+      "q8": "What access does a freelancer get, and when does it end?",
+      "a8": "Only the role, projects and access type you choose in the contract: a login to your workspace, a project-scoped MCP token, or both. Access is removed and tokens are revoked automatically when the contract ends or the project is completed.",
+      "q9": "Can I outsource a whole project to a team?",
+      "a9": "Yes. Full-project outsourcing lets an agency or team handle design and development end to end, while you keep visibility, audit trails and control over what they can reach."
+    }
   }
 }

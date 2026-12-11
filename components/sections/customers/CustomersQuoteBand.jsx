@@ -29,7 +29,7 @@ export default function CustomersQuoteBand() {
               <Button asChild size="lg">
                 <Link href="/customers/">
                   Read customer stories
-                  <ArrowRight className="w-4 h-4 ml-1" />
+                  <ArrowRight className="w-4 h-4 ms-1" />
                 </Link>
               </Button>
             </div>

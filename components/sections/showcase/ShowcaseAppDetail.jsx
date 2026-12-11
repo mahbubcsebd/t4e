@@ -4,13 +4,9 @@ import Container from "@/components/layout/Container";
 import JsonLd from "@/components/JsonLd";
 import Link from "@/components/ui/AppLink";
 import { Button } from "@/components/ui/button";
-import { fillTemplate } from "@/lib/i18n/showcaseTranslations";
-import {
-  formatShowcaseDate,
-  getShowcaseApps,
-  getShowcaseUi,
-  showcasePath,
-} from "@/lib/showcase/helpers";
+import { fillTemplate, formatShowcaseDate, showcasePath } from "@/lib/showcase/helpers";
+import { getShowcaseApps, getShowcaseUi } from "@/lib/showcase/data";
+import { localePath } from "@/lib/i18n/config";
 import { buildShowcaseAppLd } from "@/lib/showcase/jsonLd";
 import AppCard from "./AppCard";
 import AppShot from "./AppShot";
@@ -30,7 +26,7 @@ function Fact({ label, children }) {
 function AppSidebar({ app, ui, lang }) {
   const t = ui.detail;
   return (
-    <aside className="flex flex-col gap-3 lg:border-l lg:border-border lg:pl-6 pt-6 lg:pt-0 border-t lg:border-t-0 border-border">
+    <aside className="flex flex-col gap-3 lg:border-l lg:border-border lg:ps-6 pt-6 lg:pt-0 border-t lg:border-t-0 border-border">
       <Button asChild size="lg">
         <a href={app.url} target="_blank" rel="noopener noreferrer">
           {t.tryLive}
@@ -38,7 +34,7 @@ function AppSidebar({ app, ui, lang }) {
         </a>
       </Button>
       <Button asChild variant="outline" size="lg">
-        <a href={lang === "es" ? "/es/" : "/"}>{t.buildYours}</a>
+        <a href={localePath(lang, "/")}>{t.buildYours}</a>
       </Button>
       <dl className="text-sm mt-1">
         <Fact label={t.madeBy}>{app.makerLabel}</Fact>
@@ -93,7 +89,7 @@ export default function ShowcaseAppDetail({ app, lang }) {
                 <MakerLine app={app} by={ui.gallery.by} className="mt-2" />
                 <p
                   lang={app.language}
-                  className="mt-4 border-l-[3px] border-border pl-3 italic text-foreground/75"
+                  className="mt-4 border-l-[3px] border-border ps-3 italic text-foreground/75"
                 >
                   “{app.tagline}”
                 </p>
@@ -105,7 +101,7 @@ export default function ShowcaseAppDetail({ app, lang }) {
                 <p className="text-foreground/85 leading-relaxed">{app.problem}</p>
 
                 <h2 className={HEADING}>{t.built}</h2>
-                <ul className="list-disc pl-5 space-y-1.5 text-foreground/85 leading-relaxed">
+                <ul className="list-disc ps-5 space-y-1.5 text-foreground/85 leading-relaxed">
                   {app.built.map((item) => (
                     <li key={item}>{item}</li>
                   ))}

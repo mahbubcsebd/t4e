@@ -4,41 +4,25 @@ import SectionHeading from "@/components/layout/SectionHeading";
 import SectionCard from "@/components/layout/SectionCard";
 import { Code, GitFork, ShieldCheck } from "lucide-react";
 import { useEffect } from "react";
+import { useLanguage } from "@/context/LanguageContext";
+import { localePath } from "@/lib/i18n/config";
 
-const steps = [
-  {
-    icon: <Code className="w-5 h-5 text-[#314865]" />,
-    recommended: true,
-    highlighted: false,
-    category: "CODE \u2192 UNDERSTANDING",
-    title: "Analyze existing code",
-    desc: "Turn a project into a visual, reviewable map of the system.",
-    link: "Analyze a project",
-    href: "/how-it-works",
-  },
+// Copy lives in dictionaries (reviewedHandoff.steps, same order).
+const STEP_META = [
+  { icon: <Code className="w-5 h-5 text-[#314865]" />, recommended: true, highlighted: false, href: "/how-it-works" },
   {
     icon: <ShieldCheck className="w-5 h-5 text-[#314865]" />,
     recommended: false,
     highlighted: true,
-    category: "CODE \u2192 PRODUCTION READY",
-    title: "Production hardening",
-    desc: "Import your codebase, map the system, then let reviewer agents audit it against a production-readiness checklist: security, configuration, reliability, data, observability, deploy and more.",
-    link: "Harden a project",
     href: "/blog/from-prototype-to-production-think4ever-hardening/",
   },
-  {
-    icon: <GitFork className="w-5 h-5 text-[#314865]" />,
-    recommended: false,
-    highlighted: false,
-    category: "INTENT \u2192 SYSTEM DESIGN",
-    title: "Design from intent",
-    desc: "Define what must be true and review the system before implementation.",
-    link: "Design a system",
-    href: "/design-to-code",
-  },
+  { icon: <GitFork className="w-5 h-5 text-[#314865]" />, recommended: false, highlighted: false, href: "/design-to-code" },
 ];
 
 export default function ReviewedHandoffSection() {
+  const { t, language } = useLanguage();
+  const steps = STEP_META.map((meta, idx) => ({ ...meta, ...t("reviewedHandoff.steps")[idx] }));
+
   // Scroll into view when navigating from another page via hash
   useEffect(() => {
     if (window.location.hash === "#reviewed-handoff") {
@@ -56,10 +40,10 @@ export default function ReviewedHandoffSection() {
         <div className="bg-card rounded-xl p-5 sm:p-8 md:p-10 w-full relative z-10 border border-border/50">
           {/* Header */}
           <SectionHeading
-            eyebrow="Welcome to Think4Ever"
-            title="What do you need to understand"
-            highlightText="or change?"
-            subtitle="Choose the fastest path to a useful system view. You can switch paths later."
+            eyebrow={t("reviewedHandoff.eyebrow")}
+            title={t("reviewedHandoff.title")}
+            highlightText={t("reviewedHandoff.titleHighlight")}
+            subtitle={t("reviewedHandoff.subtitle")}
           />
 
           {/* Cards Grid */}
@@ -74,7 +58,7 @@ export default function ReviewedHandoffSection() {
                     </div>
                     {step.recommended && (
                       <span className="text-[10px] font-bold uppercase tracking-widest text-[#314865] bg-[#eef3fb] border border-[#c8d9f0] rounded-full px-2.5 py-1">
-                        Recommended
+                        {t("reviewedHandoff.recommended")}
                       </span>
                     )}
                   </div>
@@ -104,7 +88,7 @@ export default function ReviewedHandoffSection() {
 
               if (step.highlighted) {
                 return (
-                  <a key={idx} href={step.href} className={cardClass}>
+                  <a key={idx} href={localePath(language, step.href)} className={cardClass}>
                     {inner}
                   </a>
                 );

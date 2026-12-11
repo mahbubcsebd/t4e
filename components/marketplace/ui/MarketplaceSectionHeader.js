@@ -21,7 +21,7 @@ export default function MarketplaceSectionHeader({
 
   if (isLeft) {
     return (
-      <div className={cn('max-w-2xl text-left relative z-10 mb-10 md:mb-14', className)}>
+      <div className={cn('max-w-2xl text-start relative z-10 mb-10 md:mb-14', className)}>
         {eyebrow && (
           <Eyebrow animatePulse={animatePulse}>{eyebrow}</Eyebrow>
         )}
