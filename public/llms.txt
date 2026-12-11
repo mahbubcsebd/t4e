@@ -43,4 +43,5 @@ Works with Claude Code, Codex, Cursor and other MCP-compatible coding agents thr
 - [Italian site](https://think4ever.com/it/)
 - [Indonesian site](https://think4ever.com/id/)
 - [Turkish site](https://think4ever.com/tr/)
+- [Vietnamese site](https://think4ever.com/vi/)
 - [Sitemap](https://think4ever.com/sitemap.xml)

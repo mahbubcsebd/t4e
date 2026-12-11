@@ -1,0 +1,1453 @@
+{
+  "links": {
+    "tasks": "Tài liệu: Tác vụ",
+    "share": "Tài liệu: Xem & Chia sẻ",
+    "skills": "Tài liệu: Kỹ năng Agent",
+    "mcp": "Tài liệu: Think MCP",
+    "mcpOverview": "Tài liệu: Hướng dẫn cài đặt MCP",
+    "mcpCursor": "Tài liệu: Cursor",
+    "thinkp": "Tài liệu: Nhập .thinkp",
+    "api": "Tài liệu: Think API",
+    "agentDocs": "Tài liệu: Tài liệu Agent",
+    "apps": "Tải ứng dụng",
+    "users": "Tài liệu: Người dùng",
+    "onboarding": "Tài liệu: Bắt đầu",
+    "market": "Tài liệu: Marketplace",
+    "lang": "Tài liệu: Ngôn ngữ",
+    "hard": "Tài liệu: Tăng cường bảo mật cho production",
+    "analyze": "Tài liệu: Dịch ngược",
+    "create": "Tài liệu: Xây dựng dự án mới",
+    "reqDocs": "Tài liệu: Tài liệu yêu cầu",
+    "quality": "Tài liệu: Chất lượng mã nguồn",
+    "ui": "Tài liệu: Thiết kế UI",
+    "jira": "Tài liệu: Jira",
+    "theme": "Tài liệu: Giao diện mẫu",
+    "sidekick": "Tài liệu: Sidekick",
+    "settings": "Tài liệu: Cài đặt dự án",
+    "concept": "Tài liệu: Khái niệm",
+    "eco": "Tài liệu: Tích hợp",
+    "integrations": "Tất cả tích hợp",
+    "dev": "Tài liệu: Developer Mode",
+    "run": "Tài liệu: Chạy ứng dụng",
+    "publicAccess": "Tài liệu: Truy cập công khai",
+    "vscode": "Tài liệu: VS Code",
+    "intent": "Tài liệu: Thiết kế từ ý định",
+    "issues": "Tài liệu: Vấn đề",
+    "kb": "Tài liệu: Cơ sở tri thức",
+    "feedback": "Tài liệu: Phản hồi",
+    "req": "Tài liệu: Yêu cầu",
+    "keys": "Tài liệu: Khóa API",
+    "collab": "Tài liệu: Cộng tác",
+    "others": "Tài liệu: Lịch sử thay đổi",
+    "portal": "Tài liệu: Portal",
+    "intro": "Tài liệu: Designer",
+    "roles": "Tài liệu: Vai trò & Phân quyền",
+    "diagrams": "Tài liệu: Sơ đồ kỹ thuật",
+    "testing": "Tài liệu: Kiểm thử",
+    "vc": "Tài liệu: Quản lý phiên bản",
+    "summary": "Tài liệu: Tóm tắt khái niệm",
+    "funcArch": "Tài liệu: Kiến trúc chức năng",
+    "tClaude": "Hướng dẫn: Thiết kế trên Think, lập trình trên Claude",
+    "tCodex": "Hướng dẫn: Thiết kế trên Think, lập trình trên Codex",
+    "tHarden": "Hướng dẫn: Đưa ứng dụng vibe coding sẵn sàng cho production",
+    "tTeam": "Hướng dẫn: Thêm nhà phát triển cộng tác",
+    "tExisting": "Hướng dẫn: Biến mã nguồn hiện có thành bản thiết kế",
+    "tIntent": "Hướng dẫn: Xây dựng ứng dụng từ ý định",
+    "bCursor": "Blog: Bảng điều khiển của chúng tôi, xây dựng cùng Cursor",
+    "bMarket": "Blog: Giới thiệu Marketplace",
+    "bHarden": "Blog: Từ nguyên mẫu đến production",
+    "bCodeViz": "Blog: Trực quan hóa mã nguồn cho codebase thực tế",
+    "bOneSpec": "Blog: Một đặc tả, mọi agent",
+    "tRocket": "Hướng dẫn: Chuyển ứng dụng Rocket",
+    "tQuantum": "Hướng dẫn: Chuyển đổi bảo mật hậu lượng tử"
+  },
+  "months": [
+    {
+      "id": "december-2026",
+      "month": "Tháng 12",
+      "year": 2026,
+      "count": 17,
+      "title": "Đưa lên trực tuyến. Lưu giữ mọi phiên bản.",
+      "summary": "Các ứng dụng lên mạng ở địa chỉ riêng, kể cả ứng dụng tạo từ công cụ tạo ứng dụng AI khác. Mọi phiên bản tệp đều được lưu lại, bản thiết kế được viết ngay trước mắt quý vị và mã nguồn có thể được chuẩn bị sẵn sàng cho các tiêu chuẩn hậu lượng tử.",
+      "features": [
+        {
+          "category": "Run",
+          "title": "Xuất bản ứng dụng",
+          "description": "Đưa ứng dụng web lên mạng tại địa chỉ riêng yourname.thinkapp.ai trực tiếp từ không gian làm việc. Ngừng phát hành hoặc xuất bản lại chỉ với một lần nhấn, hoặc sử dụng tên miền riêng.",
+          "links": [
+            "publicAccess"
+          ]
+        },
+        {
+          "category": "Run",
+          "title": "Đưa ứng dụng từ Lovable, Rocket hoặc Emergent sang",
+          "description": "Nhập ứng dụng được tạo trong công cụ tạo ứng dụng AI khác. Nền tảng tự động nhận diện, kết nối với Supabase hoặc MongoDB riêng của quý vị và đưa toàn bộ ứng dụng lên mạng, bao gồm cả phần máy chủ.",
+          "links": [
+            "tRocket"
+          ]
+        },
+        {
+          "category": "Build",
+          "title": "Mọi phiên bản tệp đều được lưu giữ",
+          "description": "Một phiên bản mới được tự động lưu sau mỗi lượt làm việc của agent và sau mỗi lần xuất bản. Mở mục Versions (Phiên bản) để quay về bất kỳ mốc nào; trạng thái hiện tại luôn được lưu lại trước.",
+          "links": [
+            "vc"
+          ]
+        },
+        {
+          "category": "Security",
+          "title": "Chuyển đổi bảo mật hậu lượng tử",
+          "description": "Tìm mọi đoạn mã hóa trong mã nguồn có thể bị máy tính lượng tử phá vỡ, xem thuật toán thay thế theo chuẩn NIST hoặc CNSA 2.0, và để các agent cập nhật mã kèm lý do rõ ràng cho từng thay đổi.",
+          "links": [
+            "tQuantum"
+          ]
+        },
+        {
+          "category": "Plan",
+          "title": "Tạo bản thiết kế từ mã nguồn ở ba mức độ",
+          "description": "Chọn Quick (Nhanh), Detailed (Chi tiết) hoặc Deep (Chuyên sâu) trước khi chuyển mã nguồn hiện có thành bản thiết kế. Ở chế độ Deep, mọi mục đều được đối chiếu lại với mã nguồn và hiệu chỉnh.",
+          "links": [
+            "analyze",
+            "tExisting"
+          ]
+        },
+        {
+          "category": "Plan",
+          "title": "Theo dõi bản thiết kế đang được hình thành",
+          "description": "Chế độ xem trực tiếp hiển thị tên từng màn hình, luồng và quy tắc trong khi hệ thống đang tạo. Với thay đổi qua hội thoại, màn hình sẽ chỉ rõ phần nào đang được thêm, sửa hoặc xóa.",
+          "links": [
+            "concept"
+          ]
+        },
+        {
+          "category": "Plan",
+          "title": "Trình đơn ngay trong bản thiết kế",
+          "description": "Các trình đơn của ứng dụng được hiển thị trên canvas cùng với màn hình mà chúng mở ra. Mã nguồn nhập vào mang theo trình đơn thật và phần dựng UI sẽ tuân thủ chính xác cấu trúc đó.",
+          "links": [
+            "concept"
+          ]
+        },
+        {
+          "category": "Build",
+          "title": "Công cụ nhánh: DEV sang UAT sang PROD",
+          "description": "Chuyển nhánh của dự án chỉ bằng một thao tác và đưa thay đổi từ nhánh này sang nhánh khác với bản xem trước. Các nhánh được bảo vệ luôn hỏi xác nhận trước khi thực thi.",
+          "links": [
+            "vc"
+          ]
+        },
+        {
+          "category": "Plan",
+          "title": "Kế hoạch dự án",
+          "description": "Bản thiết kế trở thành kế hoạch trên bảng tác vụ: mỗi giai đoạn một tác vụ, mỗi hạng mục một tác vụ và các tác vụ con chi tiết cho giai đoạn đầu tiên. Tài liệu kế hoạch luôn sẵn sàng để in.",
+          "links": [
+            "tasks"
+          ]
+        },
+        {
+          "category": "Plan",
+          "title": "Đối chiếu yêu cầu trực tiếp với mã nguồn",
+          "description": "Phân tích khoảng cách yêu cầu nay tra cứu từng yêu cầu trong chính mã nguồn, kèm tệp và số dòng làm bằng chứng. Quý vị thấy ngay điều gì được yêu cầu, điều gì đã lên kế hoạch và điều gì thực sự đã xây dựng.",
+          "links": [
+            "req"
+          ]
+        }
+      ],
+      "also": [
+        {
+          "text": "Các hàm phía máy chủ và khóa đi kèm"
+        },
+        {
+          "text": "Agent kiểm thử cho ứng dụng đã xuất bản"
+        },
+        {
+          "text": "Nguồn gốc xuất phát của từng hạng mục bản thiết kế"
+        },
+        {
+          "text": "Trình đơn và xuất bản ngay từ công cụ lập trình",
+          "link": "mcp"
+        },
+        {
+          "text": "Báo cáo tăng cường bảo mật (hardening) ghi rõ nhánh áp dụng",
+          "link": "hard"
+        },
+        {
+          "text": "Claude Fable 5.2"
+        },
+        {
+          "text": "Nhập tệp dự án ngay từ danh sách dự án",
+          "link": "thinkp"
+        }
+      ]
+    },
+    {
+      "id": "november-2026",
+      "month": "Tháng 11",
+      "year": 2026,
+      "count": 20,
+      "title": "Kiểm tra. Khóa thiết kế. Chia sẻ.",
+      "summary": "Bộ công cụ kiểm tra và bảo vệ thành quả: xem bao nhiêu phần của kế hoạch thực sự có trong mã nguồn, đối chiếu kế hoạch với yêu cầu ban đầu, khóa thiết kế đã thống nhất và chia sẻ bản xem trước tương tác.",
+      "features": [
+        {
+          "category": "Build",
+          "title": "Phân tích khoảng cách (Gap Analysis)",
+          "description": "Bao nhiêu phần của kế hoạch đã thực sự nằm trong mã nguồn? Mỗi mục khái niệm đều có tỷ lệ phần trăm hoàn thiện, phần đã xây dựng, phần còn thiếu cùng mã nguồn làm bằng chứng.",
+          "links": [
+            "tasks"
+          ]
+        },
+        {
+          "category": "Build",
+          "title": "Từ phát hiện thành tác vụ",
+          "description": "Chạy phân tích cho một giai đoạn hoặc một tác vụ, chuyển những phần còn thiếu thành tác vụ và so sánh trạng thái trước và sau khi khắc phục.",
+          "links": [
+            "tasks"
+          ]
+        },
+        {
+          "category": "Plan",
+          "title": "Phân tích khoảng cách yêu cầu",
+          "description": "Đưa tài liệu yêu cầu vào và đối chiếu với bản thiết kế. Hệ thống trả về hai danh sách: những gì được yêu cầu nhưng đang thiếu, và những gì được thêm vào mà không ai yêu cầu.",
+          "links": [
+            "req"
+          ]
+        },
+        {
+          "category": "Design",
+          "title": "Kiểm tra giao diện màn hình",
+          "description": "Mỗi màn hình đã thiết kế được so sánh với đúng màn hình đó trên ứng dụng đang chạy. Đánh dấu các điểm khác biệt cần sửa rồi giao cho Developer Agent.",
+          "links": [
+            "ui"
+          ]
+        },
+        {
+          "category": "Plan",
+          "title": "Khóa thiết kế",
+          "description": "Đóng băng phần khái niệm, màn hình UI và các yêu cầu. Không ai và không hệ thống nào có thể sửa cho tới khi quý vị mở khóa: kể cả thành viên trong nhóm hay AI.",
+          "links": []
+        },
+        {
+          "category": "Design",
+          "title": "Dự án nhập vào giữ nguyên màn hình thật",
+          "description": "Đưa mã nguồn hiện có vào và nền tảng dựng lại các màn hình gốc của ứng dụng theo đúng diện mạo ban đầu, gắn kết chặt chẽ với bản khái niệm.",
+          "links": [
+            "analyze",
+            "tExisting"
+          ]
+        },
+        {
+          "category": "Share",
+          "title": "Liên kết xem trước tương tác",
+          "description": "Chia sẻ bản xem trước toàn màn hình có thể nhấp chuột, chỉ hiển thị phần giao diện. Các nút bấm và điều hướng hoạt động bình thường; không lộ thêm nội dung nào khác.",
+          "links": [
+            "share"
+          ]
+        },
+        {
+          "category": "Team",
+          "title": "Kỹ năng Agent cấp doanh nghiệp",
+          "description": "Viết các hướng dẫn thường trực của doanh nghiệp một lần duy nhất. Mọi agent đều tuân theo chúng trong mọi dự án.",
+          "links": [
+            "skills"
+          ]
+        },
+        {
+          "category": "Connect",
+          "title": "Thao tác nhiều hơn từ công cụ lập trình",
+          "description": "Chỉnh sửa khái niệm theo từng mục, vận hành toàn bộ bảng tác vụ và khởi chạy Gap Analysis ngay từ Claude Code, Cursor hoặc Codex.",
+          "links": [
+            "mcp"
+          ]
+        },
+        {
+          "category": "Share",
+          "title": "Bản xuất mang theo toàn bộ thiết kế",
+          "description": "Một tệp .thinkp nay bao gồm đầy đủ kiểu dáng, trình đơn, hình ảnh và tài liệu, đồng thời có thể nhập lại thành một dự án mới.",
+          "links": [
+            "thinkp"
+          ]
+        },
+        {
+          "category": "Team",
+          "title": "Chín vai trò đội ngũ áp dụng nhất quán ở mọi nơi",
+          "description": "Từ Quản trị viên đến Người xem: vai trò nay quyết định chính xác điều mỗi người được phép làm trong không gian làm việc, Developer Mode, qua Sidekick và từ công cụ lập trình. Mỗi nhóm chỉ thấy các dự án của mình.",
+          "links": [
+            "roles"
+          ]
+        },
+        {
+          "category": "Build",
+          "title": "Chọn nhánh làm việc; Commit không bao giờ làm mất dữ liệu",
+          "description": "Chọn nhánh mà dự án vận hành hoặc tạo nhánh mới. Tính năng Update và Commit giữ an toàn các thay đổi chưa commit, ngay cả khi kho lưu trữ đã có cập nhật mới.",
+          "links": [
+            "vc"
+          ]
+        }
+      ],
+      "also": [
+        {
+          "text": "Phát hiện tăng cường bảo mật (hardening) chuyển thành tác vụ",
+          "link": "hard"
+        },
+        {
+          "text": "Tỷ lệ phần trăm cho mọi mục kiểm tra hardening",
+          "link": "hard"
+        },
+        {
+          "text": "Ý tưởng mới được phân tích đầy đủ trước tiên",
+          "link": "intent"
+        },
+        {
+          "text": "Developer Agent nắm rõ ngữ cảnh không gian làm việc",
+          "link": "dev"
+        },
+        {
+          "text": "Quản lý token, thêm vào Cursor",
+          "link": "mcpCursor"
+        },
+        {
+          "text": "Phân chia giai đoạn rõ ràng hơn"
+        },
+        {
+          "text": "Tài liệu mang tên dự án của quý vị"
+        },
+        {
+          "text": "Trình khám phá: thu gọn tất cả, mở rộng tất cả"
+        }
+      ]
+    },
+    {
+      "id": "october-2026",
+      "month": "Tháng 10",
+      "year": 2026,
+      "count": 13,
+      "title": "Mở rộng kết nối tới công cụ của quý vị",
+      "summary": "Công cụ lập trình AI của quý vị có thể xây dựng và chạy ứng dụng trên đám mây think4ever, ứng dụng cài đặt bao phủ gần như mọi tính năng bản web, và báo cáo được trình bày chuẩn mực như tài liệu doanh nghiệp.",
+      "features": [
+        {
+          "category": "Connect",
+          "title": "Xây dựng và chạy từ công cụ lập trình",
+          "description": "Claude Code, Cursor hoặc Codex có thể ghi tệp, cài gói thư viện, khởi chạy ứng dụng, đọc nhật ký và xuất bản lên đám mây think4ever.",
+          "links": [
+            "mcp",
+            "tClaude",
+            "tCodex",
+            "bCursor"
+          ]
+        },
+        {
+          "category": "Connect",
+          "title": "Public API 1.0",
+          "description": "API nay bao phủ gần như toàn bộ không gian làm việc: nhập mã nguồn, quản lý phiên bản, tài liệu, thảo luận, liên kết chia sẻ và nhiều khả năng khác.",
+          "links": [
+            "api"
+          ]
+        },
+        {
+          "category": "AI",
+          "title": "Báo cáo phân tích nghiệp vụ",
+          "description": "Mười một loại báo cáo với biểu đồ, bảng biểu và kết luận bằng ngôn ngữ kinh doanh dễ hiểu. Chia sẻ qua liên kết hoặc tải xuống dạng PDF.",
+          "links": [
+            "agentDocs"
+          ]
+        },
+        {
+          "category": "App",
+          "title": "Ứng dụng trở thành trình khách đầy đủ",
+          "description": "Phiên bản 1.0.1 bao phủ gần như toàn bộ tính năng của không gian làm việc web, hỗ trợ tám ngôn ngữ cùng bộ cài đặt Windows.",
+          "links": [
+            "apps"
+          ]
+        },
+        {
+          "category": "Team",
+          "title": "Trải nghiệm chào mừng chỉn chu cho thành viên mới",
+          "description": "Thành viên mới nhận email chào mừng và tự chọn mật khẩu ở lần đăng nhập đầu tiên. Thông tin, vai trò và quyền dự án được thiết lập trong một bước.",
+          "links": [
+            "users",
+            "tTeam"
+          ]
+        },
+        {
+          "category": "Account",
+          "title": "Bắt đầu từ “Quý vị muốn xây dựng gì?”",
+          "description": "Chọn lộ trình ngay trên trang đầu tiên. Lựa chọn của quý vị được giữ nguyên qua bước đăng ký và không gian làm việc mở đúng tại bước đó.",
+          "links": [
+            "onboarding"
+          ]
+        },
+        {
+          "category": "Account",
+          "title": "Đăng nhập bằng mã gửi qua email",
+          "description": "Không cần mật khẩu: mã sáu chữ số giúp quý vị đăng nhập ngay. Quy tắc mật khẩu cũng trở nên đơn giản hơn.",
+          "links": []
+        },
+        {
+          "category": "Marketplace",
+          "title": "Quy trình tuyển dụng hoàn chỉnh",
+          "description": "Thuê nhiều freelancer cho cùng một công việc, điều chỉnh đề nghị hợp đồng theo phiên bản đánh số và theo dõi dòng thời gian hoạt động chung ngay trong khung chat.",
+          "links": [
+            "market",
+            "bMarket"
+          ]
+        }
+      ],
+      "also": [
+        {
+          "text": "Mã nguồn nhập vào được đọc toàn bộ"
+        },
+        {
+          "text": "Hướng dẫn từng bước"
+        },
+        {
+          "text": "Tác vụ agent sử dụng mô hình của quý vị"
+        },
+        {
+          "text": "Tiện ích mở rộng của Sidekick trong ứng dụng"
+        },
+        {
+          "text": "Logo mới; hình ảnh giữ nguyên vị trí"
+        }
+      ]
+    },
+    {
+      "id": "september-2026",
+      "month": "Tháng 9",
+      "year": 2026,
+      "count": 11,
+      "title": "Ngôn ngữ của quý vị. Sẵn sàng cho production.",
+      "summary": "Toàn bộ sản phẩm hỗ trợ tám ngôn ngữ, đánh giá sẵn sàng vận hành cho mã nguồn hiện có và một marketplace hiểu rõ dự án của quý vị.",
+      "marker": "Quý vị ghé thăm cách đây ba tháng? Mọi nội dung phía trên đường kẻ này đều mới.",
+      "features": [
+        {
+          "category": "Workspace",
+          "title": "Tám ngôn ngữ",
+          "description": "Tiếng Anh, Tây Ban Nha, Bồ Đào Nha, Pháp, Đức, Hindi, Hà Lan và Ả Rập với giao diện viết từ phải sang trái. Một lựa chọn áp dụng đồng bộ ở mọi nơi.",
+          "links": [
+            "lang"
+          ]
+        },
+        {
+          "category": "AI",
+          "title": "AI trả lời bằng ngôn ngữ của quý vị",
+          "description": "Sidekick, khung chat xây dựng và khung chat thiết kế đều phản hồi bằng ngôn ngữ quý vị đã chọn. Email và thông báo cũng tuân theo lựa chọn đó.",
+          "links": [
+            "lang"
+          ]
+        },
+        {
+          "category": "Build",
+          "title": "Tăng cường bảo mật (hardening) cho production",
+          "description": "Đánh giá sẵn sàng vận hành cho mã nguồn: 39 mục kiểm tra thuộc 9 lĩnh vực, chấm điểm kèm xếp hạng A–E, với bằng chứng và hướng khắc phục đề xuất cho từng mục.",
+          "links": [
+            "hard",
+            "tHarden",
+            "bHarden"
+          ]
+        },
+        {
+          "category": "Build",
+          "title": "Khắc phục phát hiện chỉ với một cú nhấp",
+          "description": "Giao các phát hiện cho agent think4ever hoặc sao chép yêu cầu sửa lỗi sẵn sàng cho Claude Code, Cursor hay Codex. Tải báo cáo rà soát dạng PDF.",
+          "links": [
+            "hard"
+          ]
+        },
+        {
+          "category": "Build",
+          "title": "Hiểu sâu hơn mã nguồn nhập vào",
+          "description": "Công nghệ được tự động nhận diện từ mã nguồn. Các dự án React, Next.js, Remix, Supabase và Firebase được mô tả chính xác.",
+          "links": [
+            "analyze"
+          ]
+        },
+        {
+          "category": "Marketplace",
+          "title": "Tuyển dụng thấu hiểu dự án",
+          "description": "“Ask Think” soạn thảo tin tuyển dụng từ chính dự án của quý vị, và mọi đề xuất đều nhận điểm phù hợp do AI đánh giá kèm ưu điểm và lưu ý.",
+          "links": [
+            "market"
+          ]
+        },
+        {
+          "category": "Marketplace",
+          "title": "Đúng quyền truy cập mà freelancer cần",
+          "description": "Hợp đồng cấp tài khoản đăng nhập không gian làm việc hoặc token cho công cụ lập trình của freelancer, giới hạn trên các dự án được chọn và tự động kết thúc.",
+          "links": [
+            "market"
+          ]
+        },
+        {
+          "category": "AI",
+          "title": "Claude Opus 5.5 và chuyển đổi mô hình nhanh",
+          "description": "Mô hình hàng đầu mới. Nếu một mô hình liên tục gặp lỗi, cửa sổ bật lên cho phép chuyển riêng loại tác vụ đó sang mô hình khác chỉ trong hai cú nhấp.",
+          "links": [
+            "settings"
+          ]
+        }
+      ],
+      "also": [
+        {
+          "text": "Chỉnh sửa văn bản ngay trong bản xem trước thiết kế"
+        },
+        {
+          "text": "Hồ sơ, đánh giá và tìm kiếm đã lưu"
+        },
+        {
+          "text": "Truy cập Marketplace ngay từ không gian làm việc"
+        }
+      ]
+    },
+    {
+      "id": "august-2026",
+      "month": "Tháng 8",
+      "year": 2026,
+      "count": 16,
+      "title": "Lộ trình rõ ràng từ ý tưởng đến ứng dụng chạy thực tế",
+      "summary": "Trình hướng dẫn khởi tạo, bảng “Việc tiếp theo?”, liên kết chia sẻ cho khách hàng của quý vị, tệp PDF và Word chuẩn chỉnh, cùng các bản dựng biết tạm dừng thay vì thất bại hoàn toàn.",
+      "features": [
+        {
+          "category": "Workspace",
+          "title": "Trình hướng dẫn khởi tạo",
+          "description": "Mỗi dự án mới đặt một câu hỏi duy nhất: phân tích mã nguồn hiện có hay thiết kế từ ý tưởng. Sau đó hệ thống đưa quý vị tới thẳng bước tương ứng.",
+          "links": [
+            "create"
+          ]
+        },
+        {
+          "category": "Workspace",
+          "title": "Bảng “Việc tiếp theo?”",
+          "description": "Năm bước từ khái niệm tới ứng dụng đang chạy, mỗi bước đều ghi rõ trạng thái đã xong, đang làm hoặc sẵn sàng. Nhấp vào một bước để bắt đầu ngay.",
+          "links": []
+        },
+        {
+          "category": "Share",
+          "title": "Xem & Chia sẻ",
+          "description": "Chia sẻ chế độ xem chỉ đọc gọn gàng của dự án qua liên kết cho người chưa có tài khoản. Quý vị tự chọn các mục hiển thị và thời hạn hết hiệu lực.",
+          "links": [
+            "share"
+          ]
+        },
+        {
+          "category": "Share",
+          "title": "Tệp PDF và Word hoàn chỉnh",
+          "description": "Xuất tài liệu yêu cầu và Kiến trúc chức năng dưới dạng .pdf và .docx, cùng nội dung yêu cầu ở năm định dạng khác nhau.",
+          "links": [
+            "reqDocs"
+          ]
+        },
+        {
+          "category": "Build",
+          "title": "Bản dựng tạm dừng thay vì thất bại",
+          "description": "Việc xây dựng ứng dụng từ thiết kế nhanh hơn nhiều, và nếu một bước gặp lỗi thì kế hoạch sẽ tạm dừng để quý vị có thể tiếp tục lại.",
+          "links": [
+            "tasks"
+          ]
+        },
+        {
+          "category": "Build",
+          "title": "Quét chất lượng mã nguồn",
+          "description": "Quét dự án để tìm lỗi, lỗ hổng bảo mật và mã nguồn kém chất lượng kèm mức độ nghiêm trọng và thời gian sửa. Gửi thẳng các phát hiện cho agent xử lý.",
+          "links": [
+            "quality"
+          ]
+        },
+        {
+          "category": "Build",
+          "title": "Bản đồ kiến trúc ứng dụng",
+          "description": "Bản đồ tương tác của một codebase hiện có: các phân hệ, thành phần bên trong và cách chúng liên kết với nhau.",
+          "links": [
+            "bCodeViz"
+          ]
+        },
+        {
+          "category": "Design",
+          "title": "Ảnh thu nhỏ, Chế độ Xem và trò chuyện theo trang",
+          "description": "Xem hình ảnh thật của mọi màn hình, nhấp duyệt thiết kế như khách truy cập và đặt câu hỏi về một trang mà không làm thay đổi trang đó.",
+          "links": [
+            "ui"
+          ]
+        }
+      ],
+      "also": [
+        {
+          "text": "Xuất bản lên Jira",
+          "link": "jira"
+        },
+        {
+          "text": "Quản lý tác vụ tinh gọn hơn"
+        },
+        {
+          "text": "Chạy ứng dụng từ chế độ Thiết kế"
+        },
+        {
+          "text": "Tải tệp lên an toàn"
+        },
+        {
+          "text": "Trình đơn đơn giản hơn, mở nhanh hơn"
+        },
+        {
+          "text": "Sử dụng thuận tiện trên điện thoại"
+        },
+        {
+          "text": "Màn hình được nhóm theo mô-đun"
+        },
+        {
+          "text": "Đăng nhập vào thẳng công việc"
+        }
+      ]
+    },
+    {
+      "id": "july-2026",
+      "month": "Tháng 7",
+      "year": 2026,
+      "count": 18,
+      "title": "173 giao diện mẫu, và AI biết hỏi trước khi sửa",
+      "summary": "Phần trực quan trưởng thành hơn, AI vận hành an toàn và ổn định hơn, đồng thời những ý tưởng lớn có thể được xây dựng theo từng giai đoạn.",
+      "features": [
+        {
+          "category": "Design",
+          "title": "173 giao diện mẫu dựng sẵn",
+          "description": "Chọn diện mạo cho màn hình từ danh mục các giao diện hoàn chỉnh, mỗi mẫu đều có ảnh chụp màn hình và bản demo trực tiếp.",
+          "links": [
+            "theme"
+          ]
+        },
+        {
+          "category": "Design",
+          "title": "Giao diện riêng hoặc theo phong cách website của quý vị",
+          "description": "Mô tả phong cách mong muốn để AI dựng giao diện mẫu. Hoặc nhập địa chỉ website để tái sử dụng bảng màu, phông chữ và logo.",
+          "links": [
+            "theme"
+          ]
+        },
+        {
+          "category": "AI",
+          "title": "AI hỏi ý kiến trước khi thay đổi bất kỳ điều gì",
+          "description": "Ở cả hai khung chat, AI hiển thị rõ kế hoạch thay đổi và chờ quý vị nhấn “Confirm & Apply” (Xác nhận & Áp dụng) hoặc “Reject” (Từ chối).",
+          "links": [
+            "sidekick"
+          ]
+        },
+        {
+          "category": "Plan",
+          "title": "Giai đoạn (Lộ trình)",
+          "description": "Chia bản khái niệm thành các giai đoạn đặt tên rõ ràng, lọc canvas theo giai đoạn và xây dựng tuần tự từng giai đoạn một.",
+          "links": [
+            "concept"
+          ]
+        },
+        {
+          "category": "Build",
+          "title": "Xây dựng cùng chúng tôi hoặc bằng công cụ riêng",
+          "description": "Nhấn Build (Xây dựng) và lựa chọn: dùng các agent think4ever, hoặc dùng Claude Code, Cursor, Codex cùng sáu công cụ khác đọc trực tiếp bản thiết kế.",
+          "links": [
+            "mcp",
+            "bOneSpec"
+          ]
+        },
+        {
+          "category": "AI",
+          "title": "Bộ nhớ dự án",
+          "description": "Các quyết định, ràng buộc và tùy chọn được ghi nhớ theo từng dự án và dùng lại ở những phiên sau. Quý vị có thể xem và chỉnh sửa chúng bất cứ lúc nào.",
+          "links": []
+        },
+        {
+          "category": "AI",
+          "title": "Chọn mô hình cho từng loại công việc",
+          "description": "Chọn mô hình riêng biệt cho khái niệm, thiết kế UI, sơ đồ, hội thoại, xây dựng mã và tài liệu. GLM-5.2 và Kimi K3 đã gia nhập danh sách.",
+          "links": [
+            "settings"
+          ]
+        },
+        {
+          "category": "Marketplace",
+          "title": "Sàn kết nối freelancer",
+          "description": "Đăng việc, gửi đề xuất, thống nhất hợp đồng và trao đổi trực tiếp. Freelancer được cấp quyền truy cập vào dự án đã thỏa thuận trong suốt thời hạn hợp đồng.",
+          "links": [
+            "market",
+            "bMarket"
+          ]
+        }
+      ],
+      "also": [
+        {
+          "text": "Chọn những trang cần xây dựng"
+        },
+        {
+          "text": "Một thay đổi áp dụng cho toàn bộ màn hình"
+        },
+        {
+          "text": "Tự động khôi phục khi gián đoạn"
+        },
+        {
+          "text": "Trang Kiến trúc chức năng",
+          "link": "funcArch"
+        },
+        {
+          "text": "Cửa sổ Biến môi trường"
+        },
+        {
+          "text": "Tải xuống dự án, xuất cơ sở dữ liệu"
+        },
+        {
+          "text": "Trải nghiệm dùng Sidekick mượt mà hơn"
+        },
+        {
+          "text": "Biên nhận ghi lại những gì AI đã thay đổi"
+        },
+        {
+          "text": "Mười một khu vực dữ liệu khi đăng ký"
+        },
+        {
+          "text": "Marketplace ngay trong ứng dụng"
+        }
+      ]
+    },
+    {
+      "id": "june-2026",
+      "month": "Tháng 6",
+      "year": 2026,
+      "count": 18,
+      "title": "Sidekick trực tiếp cầm lái",
+      "summary": "Không gian làm việc thay đổi diện mạo, trợ lý bắt đầu trực tiếp thao tác thay vì chỉ mô tả và nền tảng mở rộng kết nối tới các công cụ bên ngoài.",
+      "marker": "Quý vị ghé thăm cách đây sáu tháng? Mọi nội dung phía trên đường kẻ này đều mới.",
+      "features": [
+        {
+          "category": "AI",
+          "title": "Sidekick thực hiện thao tác thay quý vị",
+          "description": "Trợ lý phản hồi trực tiếp và hành động ngay: cập nhật khái niệm, tạo tác vụ, mở đúng trang và chạy các lệnh trình đơn thay cho quý vị.",
+          "links": [
+            "sidekick"
+          ]
+        },
+        {
+          "category": "AI",
+          "title": "Xây dựng, chạy và nhập mã ngay từ khung chat",
+          "description": "Yêu cầu Sidekick tạo hoặc sửa màn hình UI, khởi chạy hay dừng ứng dụng, hiển thị nhật ký hoặc nhập mã nguồn từ GitHub.",
+          "links": [
+            "sidekick"
+          ]
+        },
+        {
+          "category": "Connect",
+          "title": "Kế hoạch của quý vị bên trong Claude Code, Cursor và Codex",
+          "description": "Các công cụ lập trình AI kết nối qua MCP và làm việc từ cùng một bản khái niệm, thiết kế và danh sách tác vụ. Có sẵn hướng dẫn cài đặt cho chín công cụ.",
+          "links": [
+            "mcpOverview",
+            "tClaude",
+            "tCodex"
+          ]
+        },
+        {
+          "category": "Connect",
+          "title": "Public API",
+          "description": "API có tài liệu đầy đủ với các token truy cập do chính quý vị tạo, giới hạn và thu hồi, kèm bảng điều khiển thử nghiệm lệnh gọi.",
+          "links": [
+            "api"
+          ]
+        },
+        {
+          "category": "Plan",
+          "title": "Mười một lớp khái niệm",
+          "description": "Bốn lớp mới: Điểm cuối API, Trạng thái & Vòng đời, Sự kiện & Tác vụ nền, Môi trường & Cấu hình. Kế hoạch nay bao phủ toàn bộ sản phẩm.",
+          "links": [
+            "concept"
+          ]
+        },
+        {
+          "category": "App",
+          "title": "Ứng dụng think4ever cho Windows và Android",
+          "description": "Dự án, canvas khái niệm, yêu cầu, xem trước UI, Sidekick và không gian làm việc lập trình viên gói gọn trong một ứng dụng gốc.",
+          "links": [
+            "apps"
+          ]
+        },
+        {
+          "category": "Workspace",
+          "title": "Bố cục mới, giao diện tối",
+          "description": "Trình đơn đặt phía trên, Sidekick ghim bên trái ở mọi trang, cùng giao diện tối có nút chuyển sáng/tối.",
+          "links": []
+        },
+        {
+          "category": "Connect",
+          "title": "Mười trình kết nối",
+          "description": "Jira, Confluence, Figma, GitHub, Slack, Notion, Linear, Sentry, Google Drive và OneDrive. Đính kèm mục trực tiếp vào khung chat hoặc để AI tự tìm kiếm.",
+          "links": [
+            "eco",
+            "integrations"
+          ]
+        }
+      ],
+      "also": [
+        {
+          "text": "Dự án mới bắt đầu như một cuộc hội thoại"
+        },
+        {
+          "text": "Thảo luận trên bất kỳ hạng mục khái niệm nào"
+        },
+        {
+          "text": "Lịch sử thay đổi",
+          "link": "others"
+        },
+        {
+          "text": "Toàn bộ dự án trong một tệp"
+        },
+        {
+          "text": "Phê duyệt yêu cầu trước khi xây dựng"
+        },
+        {
+          "text": "Góc nhìn kiến trúc và danh sách đối tượng"
+        },
+        {
+          "text": "Bản dựng tiếp tục an toàn khi bị gián đoạn"
+        },
+        {
+          "text": "Lịch sử hội thoại và hộp thoại đặt câu hỏi"
+        },
+        {
+          "text": "Các công cụ Developer Mode",
+          "link": "dev"
+        },
+        {
+          "text": "Tiếp tục với Google"
+        }
+      ]
+    },
+    {
+      "id": "may-2026",
+      "month": "Tháng 5",
+      "year": 2026,
+      "count": 17,
+      "title": "Từ ý tưởng tới mã nguồn chạy thực tế tại một nơi",
+      "summary": "Tháng mà sản phẩm hợp nhất thành một công cụ liền mạch: lập kế hoạch dự án, chuyển sang mã nguồn, để các agent xây dựng từng bước, chạy ứng dụng và chia sẻ liên kết công khai.",
+      "features": [
+        {
+          "category": "Build",
+          "title": "Developer Mode gia nhập không gian làm việc",
+          "description": "Một lần đăng nhập, hai góc nhìn của cùng một dự án. Chuyển từ thiết kế sang mã nguồn: trò chuyện lập trình AI, trình sửa tệp, terminal, cơ sở dữ liệu và trình duyệt cho ứng dụng đang chạy.",
+          "links": [
+            "dev"
+          ]
+        },
+        {
+          "category": "Build",
+          "title": "Mục tiêu kèm kế hoạch do quý vị phê duyệt",
+          "description": "Mô tả điều quý vị muốn. Các agent phác thảo kế hoạch từng bước; quý vị rà soát, bỏ chọn các bước không cần và cho chạy. Có thể bỏ qua, tạm dừng hoặc hủy bất cứ lúc nào.",
+          "links": [
+            "tasks"
+          ]
+        },
+        {
+          "category": "Build",
+          "title": "Xây dựng từ thiết kế",
+          "description": "“From Design” đối chiếu mã nguồn với bản khái niệm và thiết kế UI rồi lập kế hoạch công việc để lấp đầy khoảng trống.",
+          "links": []
+        },
+        {
+          "category": "Build",
+          "title": "Chạy ứng dụng và chia sẻ liên kết công khai",
+          "description": "Ứng dụng chạy ngay trong không gian làm việc. Một nút bật duy nhất cấp cho ứng dụng địa chỉ công khai để bất kỳ ai cũng mở được.",
+          "links": [
+            "run",
+            "publicAccess"
+          ]
+        },
+        {
+          "category": "Plan",
+          "title": "Thư viện thiết kế giải pháp",
+          "description": "299 điểm khởi đầu dựng sẵn thuộc 10 ngành nghề. Tìm kiếm, xem trước và áp dụng chỉ bằng một cú nhấp: bao gồm sẵn màn hình, luồng, dữ liệu, vai trò và quy tắc.",
+          "links": []
+        },
+        {
+          "category": "Connect",
+          "title": "Tiện ích mở rộng VS Code",
+          "description": "Chỉnh sửa tệp dự án trong VS Code, đồng bộ hai chiều thư mục cục bộ, trò chuyện với agent và gửi lỗi terminal thẳng về cho chúng xử lý.",
+          "links": [
+            "vscode"
+          ]
+        },
+        {
+          "category": "Workspace",
+          "title": "Bắt đầu với “Quý vị muốn xây dựng gì?”",
+          "description": "Mô tả ý tưởng bằng lời của quý vị, đính kèm tệp hoặc nhập mã nguồn hiện có từ GitHub, tệp ZIP hay kho lưu trữ riêng.",
+          "links": [
+            "intent",
+            "tIntent"
+          ]
+        },
+        {
+          "category": "Team",
+          "title": "Người dùng doanh nghiệp kèm vai trò",
+          "description": "Thêm thành viên đội ngũ, gán vai trò và quyết định theo từng dự án ai được phép truy cập. Mỗi thành viên chỉ thấy đúng phần vai trò cho phép.",
+          "links": [
+            "users",
+            "tTeam"
+          ]
+        }
+      ],
+      "also": [
+        {
+          "text": "Từ mã nguồn sang khái niệm"
+        },
+        {
+          "text": "Sidekick trả lời mà không làm thay đổi dự án"
+        },
+        {
+          "text": "Thay đổi khái niệm tự đề xuất tác vụ"
+        },
+        {
+          "text": "Chỉ tạo những trang còn thiếu"
+        },
+        {
+          "text": "Vẽ sơ đồ từ một câu lệnh prompt"
+        },
+        {
+          "text": "Giới hạn phạm vi tệp agent được phép sửa"
+        },
+        {
+          "text": "Đặt lại mật khẩu bằng mã qua email"
+        },
+        {
+          "text": "Khu vực dữ liệu Ấn Độ và Úc"
+        },
+        {
+          "text": "Hỗ trợ mọi nền tảng công nghệ"
+        }
+      ]
+    },
+    {
+      "id": "april-2026",
+      "month": "Tháng 4",
+      "year": 2026,
+      "count": 11,
+      "title": "Vận hành dự án ngay tại nơi lập kế hoạch",
+      "summary": "Không gian làm việc phát triển từ “lập kế hoạch và xây dựng” thành nơi đội ngũ có thể trực tiếp điều hành dự án: quản lý vấn đề, cơ sở tri thức, biểu mẫu phản hồi và kết nối Jira.",
+      "features": [
+        {
+          "category": "Team",
+          "title": "Theo dõi vấn đề (Issue tracker)",
+          "description": "Báo cáo và theo dõi lỗi, tính năng và tác vụ ngay trong dự án: góc nhìn danh sách, bảng và tổng hợp, bộ lọc, bình luận và tệp đính kèm.",
+          "links": [
+            "issues"
+          ]
+        },
+        {
+          "category": "Team",
+          "title": "Cơ sở tri thức",
+          "description": "Trang wiki riêng cho từng dự án với trình soạn thảo theo khối, tự động lưu, lịch sử phiên bản, mẫu sẵn, thẻ phân loại và xuất Markdown.",
+          "links": [
+            "kb"
+          ]
+        },
+        {
+          "category": "Share",
+          "title": "Biểu mẫu phản hồi qua liên kết công khai",
+          "description": "Tạo khảo sát, bình chọn hoặc biểu mẫu góp ý và chia sẻ qua liên kết. Người trả lời không cần tài khoản; kết quả có thể xuất ra CSV.",
+          "links": [
+            "feedback"
+          ]
+        },
+        {
+          "category": "Plan",
+          "title": "Khởi tạo khái niệm từ tài liệu sẵn có",
+          "description": "Đính kèm tài liệu yêu cầu, đặc tả hoặc ghi chú. AI viết bộ yêu cầu từ tài liệu đó hoặc dựng toàn bộ bản khái niệm.",
+          "links": [
+            "req"
+          ]
+        },
+        {
+          "category": "AI",
+          "title": "Thêm nhiều mô hình AI mới và Grok",
+          "description": "Các phiên bản Claude, GPT, Gemini và DeepSeek mới hơn cùng Grok là nhà cung cấp mới. Câu trả lời dài không còn bị cắt ngang.",
+          "links": []
+        },
+        {
+          "category": "Connect",
+          "title": "Kết nối Jira",
+          "description": "Kết nối dự án Jira và đưa danh sách vấn đề vào trình theo dõi vấn đề của nền tảng, đồng bộ khớp trạng thái và mức độ ưu tiên.",
+          "links": [
+            "jira"
+          ]
+        },
+        {
+          "category": "AI",
+          "title": "Khóa API riêng hoạt động ở mọi nơi",
+          "description": "Tính năng tạo tài liệu và bản trình bày hoạt động với khóa của bất kỳ nhà cung cấp nào, đồng thời nhiều agent có thể dùng chung một khóa cùng lúc.",
+          "links": [
+            "keys"
+          ]
+        },
+        {
+          "category": "Team",
+          "title": "Bình luận và lượt nhắc tập trung một chỗ",
+          "description": "Mọi luồng bình luận, lượt @nhắc tới quý vị và mọi liên kết chia sẻ đang hoạt động được tổng hợp trên cùng một trang.",
+          "links": [
+            "collab"
+          ]
+        }
+      ],
+      "also": [
+        {
+          "text": "Hướng dẫn bổ sung cho mỗi bản dựng"
+        },
+        {
+          "text": "Dữ liệu kiểm thử tự động sửa lỗi"
+        },
+        {
+          "text": "Góc nhìn bảo mật và ca kiểm thử phong phú hơn"
+        }
+      ]
+    },
+    {
+      "id": "march-2026",
+      "month": "Tháng 3",
+      "year": 2026,
+      "count": 15,
+      "title": "Chỉnh sửa mọi thứ, hoàn tác mọi bước",
+      "summary": "Yêu cầu giữ kế hoạch luôn đồng bộ, lịch sử cho phép quay ngược từng bước, công cụ thiết kế cho từng phần tử và cổng tài khoản đầu tiên.",
+      "features": [
+        {
+          "category": "Plan",
+          "title": "Yêu cầu tự động cập nhật kế hoạch",
+          "description": "Chỉnh sửa yêu cầu và AI đề xuất các thay đổi khái niệm tương ứng kèm lý do rõ ràng. Đánh dấu chọn những mục mong muốn rồi áp dụng.",
+          "links": [
+            "req"
+          ]
+        },
+        {
+          "category": "Plan",
+          "title": "Lịch sử thay đổi với hoàn tác chỉ bằng một cú nhấp",
+          "description": "Mọi thay đổi của AI lên bản khái niệm đều được ghi kèm thời gian và mô tả. Một cú nhấp đưa khái niệm trở về trạng thái ngay trước thay đổi đó.",
+          "links": [
+            "others"
+          ]
+        },
+        {
+          "category": "Design",
+          "title": "Chỉnh sửa mọi phần tử ngay trong bản xem trước thiết kế",
+          "description": "Nhấp chuột phải vào một phần tử để đổi cỡ chữ, màu sắc và khoảng cách trực tiếp, hoặc chọn “Ask AI to Change” (Nhờ AI sửa) riêng cho phần tử đó.",
+          "links": [
+            "ui"
+          ]
+        },
+        {
+          "category": "Design",
+          "title": "20 bố cục trang có xem trước trực tiếp",
+          "description": "Chọn cấu trúc trang trước khi xây dựng: thanh bên, bảng điều khiển, trang chủ hero, lưới, chia đôi màn hình và nhiều mẫu khác, xem trước trên máy tính, máy tính bảng và điện thoại.",
+          "links": [
+            "ui"
+          ]
+        },
+        {
+          "category": "Design",
+          "title": "Đưa hình ảnh riêng vào bản thiết kế",
+          "description": "Tải lên logo, hình ảnh hoặc phương tiện kèm chỉ dẫn như “dùng ảnh này làm logo chính” và AI sẽ đặt vào đúng vị trí.",
+          "links": [
+            "ui"
+          ]
+        },
+        {
+          "category": "Build",
+          "title": "Trình chỉnh sửa mã và tải lên tệp ZIP",
+          "description": "Mở bất kỳ tệp mã nguồn nào trong trình chỉnh sửa tích hợp sẵn, và đưa codebase hiện có vào hệ thống dưới dạng tệp ZIP dung lượng tới 500 MB.",
+          "links": [
+            "analyze"
+          ]
+        },
+        {
+          "category": "Account",
+          "title": "Cổng tài khoản",
+          "description": "Đăng ký một lần và vào không gian làm việc chỉ với một cú nhấp, ở trạng thái đã đăng nhập sẵn. Hồ sơ, cài đặt và hỗ trợ của quý vị cũng nằm tại đây.",
+          "links": [
+            "portal"
+          ]
+        },
+        {
+          "category": "Plan",
+          "title": "Tìm kiếm xuyên suốt toàn bộ bản khái niệm",
+          "description": "Một ô tìm kiếm duy nhất tìm ra màn hình, luồng nghiệp vụ, đối tượng dữ liệu, vai trò, tích hợp và quy tắc rồi chuyển thẳng tới kết quả.",
+          "links": [
+            "concept"
+          ]
+        }
+      ],
+      "also": [
+        {
+          "text": "Bản tóm tắt bằng văn bản cho từng màn hình"
+        },
+        {
+          "text": "Một thanh điều hướng thống nhất qua mọi trang"
+        },
+        {
+          "text": "Chỉ báo trực tiếp “AI đang làm việc”"
+        },
+        {
+          "text": "Bộ chứa (Containers)"
+        },
+        {
+          "text": "Lịch sử commit, so sánh diff và hoàn tác",
+          "link": "vc"
+        },
+        {
+          "text": "Xuất cơ sở dữ liệu"
+        },
+        {
+          "text": "Hướng dẫn người dùng và Hồ sơ của tôi"
+        }
+      ]
+    },
+    {
+      "id": "february-2026",
+      "month": "Tháng 2",
+      "year": 2026,
+      "count": 11,
+      "title": "Một không gian làm việc, sáu lớp cấu trúc",
+      "summary": "Bản khái niệm phát triển từ chỉ có màn hình thành bức tranh toàn diện của sản phẩm, và mọi công cụ đều quy tụ về một không gian làm việc dự án duy nhất.",
+      "features": [
+        {
+          "category": "Plan",
+          "title": "Khái niệm với sáu lớp đầy đủ",
+          "description": "Bên cạnh màn hình: Luồng nghiệp vụ, Đối tượng dữ liệu, Vai trò & Phân quyền, Tích hợp và Quy tắc nghiệp vụ. Sidekick xây dựng và chỉnh sửa cả sáu lớp này.",
+          "links": [
+            "concept"
+          ]
+        },
+        {
+          "category": "Workspace",
+          "title": "Không gian làm việc dự án mới",
+          "description": "Một trình đơn thống nhất cho mọi thứ trong dự án: các lớp khái niệm, thiết kế UI, sơ đồ, tài liệu, tác vụ, cơ sở dữ liệu, mã nguồn và quản lý phiên bản.",
+          "links": [
+            "intro"
+          ]
+        },
+        {
+          "category": "Plan",
+          "title": "Đưa mã nguồn hiện có của quý vị vào",
+          "description": "Trỏ nền tảng tới một codebase và hệ thống sẽ viết ra bản khái niệm từ chính mã nguồn đó, kèm cửa sổ theo dõi tiến độ trực tiếp.",
+          "links": [
+            "analyze",
+            "tExisting",
+            "bCodeViz"
+          ]
+        },
+        {
+          "category": "Plan",
+          "title": "Xem bản khái niệm qua góc nhìn từng vai trò",
+          "description": "Chọn một vai trò và các màn hình mà vai trò đó truy cập được sẽ được tô sáng. Mỗi màn hình liệt kê rõ những ai có quyền truy cập.",
+          "links": [
+            "roles"
+          ]
+        },
+        {
+          "category": "Design",
+          "title": "Thiết kế và sơ đồ được dựng ở chế độ nền",
+          "description": "Thiết kế UI và sơ đồ kiến trúc được tạo trong khi quý vị vẫn tiếp tục làm việc, và hiển thị trên trang riêng ngay khi sẵn sàng.",
+          "links": [
+            "diagrams"
+          ]
+        },
+        {
+          "category": "Team",
+          "title": "Người dùng, nhóm và phân quyền",
+          "description": "Thêm thành viên đội ngũ, xếp vào các nhóm dựng sẵn và quyết định từng nhóm được làm gì. Giao diện tự ẩn đi những phần người dùng không có quyền.",
+          "links": [
+            "users"
+          ]
+        },
+        {
+          "category": "AI",
+          "title": "Sử dụng khóa AI riêng của quý vị",
+          "description": "Thêm khóa của nhà cung cấp riêng trong mục My API Keys và chạy toàn bộ tác vụ AI bằng chính các khóa đó.",
+          "links": [
+            "keys"
+          ]
+        },
+        {
+          "category": "Build",
+          "title": "Lập kế hoạch xây dựng và kiểm soát tác vụ tốt hơn",
+          "description": "Các bản dựng lớn được chia theo từng giai đoạn, nút Hủy thực sự dừng tác vụ đang chạy, còn danh sách tác vụ có bộ lọc, hủy tất cả và trạng thái trực tiếp.",
+          "links": [
+            "tasks"
+          ]
+        }
+      ],
+      "also": [
+        {
+          "text": "Xuất và nhập bản khái niệm"
+        },
+        {
+          "text": "Khởi đầu nhanh trên một bản khái niệm trống"
+        },
+        {
+          "text": "Trò chuyện dự án giải đáp câu hỏi"
+        }
+      ]
+    },
+    {
+      "id": "january-2026",
+      "month": "Tháng 1",
+      "year": 2026,
+      "count": 6,
+      "title": "Quý vị chọn công nghệ và diện mạo",
+      "summary": "Hai quyết định trước đây AI tự chọn nay thuộc về quý vị: sản phẩm được xây dựng bằng công nghệ gì và giao diện trông như thế nào.",
+      "features": [
+        {
+          "category": "Build",
+          "title": "Bộ công nghệ (Technology Stack)",
+          "description": "Chọn backend, cơ sở dữ liệu và front-end từ danh sách phong phú. Mọi agent và mọi tài liệu sau đó đều tuân theo lựa chọn của quý vị.",
+          "links": [
+            "settings"
+          ]
+        },
+        {
+          "category": "Design",
+          "title": "Thư viện giao diện mẫu",
+          "description": "Chọn một trong 34 bảng màu dựng sẵn cho thiết kế UI và xem trước trên các thành phần mẫu trước khi áp dụng. (Hiện nay danh mục đã có 173 mẫu.)",
+          "links": [
+            "theme"
+          ]
+        },
+        {
+          "category": "AI",
+          "title": "Agent ca kiểm thử (Test Case Agent)",
+          "description": "Các ca kiểm thử được tạo từ chính mã nguồn: các bước đánh số, kết quả kỳ vọng của từng bước, mức độ ưu tiên và thẻ phân loại theo từng khu vực.",
+          "links": [
+            "testing"
+          ]
+        },
+        {
+          "category": "Build",
+          "title": "Commit Git ổn định hơn",
+          "description": "Thao tác commit nay hoạt động tốt trên thư mục mới tinh, tự chọn đúng nhánh và kéo các thay đổi mới nhất về trước.",
+          "links": [
+            "vc"
+          ]
+        }
+      ],
+      "also": [
+        {
+          "text": "Thanh công cụ khái niệm gói gọn trong ba trình đơn"
+        },
+        {
+          "text": "Developer Agent có thể bắt đầu từ con số không"
+        }
+      ]
+    },
+    {
+      "id": "december-2025",
+      "month": "Tháng 12",
+      "year": 2025,
+      "count": 6,
+      "title": "Kho lưu trữ của quý vị, tài liệu của quý vị",
+      "summary": "Hai tính năng các đội ngũ thường hỏi sớm nhất: kết nối với kho lưu trữ mã nguồn riêng và bộ tài liệu hoàn chỉnh được viết từ bản khái niệm.",
+      "marker": "Quý vị ghé thăm cách đây một năm? Mọi nội dung phía trên đường kẻ này đều mới.",
+      "features": [
+        {
+          "category": "Build",
+          "title": "Quản lý phiên bản",
+          "description": "Kết nối dự án với GitHub, GitLab, Git thuần hoặc SVN. Commit, cập nhật và đọc đầy đủ nhật ký của mọi thao tác.",
+          "links": [
+            "vc"
+          ]
+        },
+        {
+          "category": "Build",
+          "title": "Developer Agent tự commit thành quả của mình",
+          "description": "Sau khi hoàn tất thành công một tác vụ lập trình, agent tự động commit các thay đổi vào kho lưu trữ kèm phần giải thích làm thông điệp commit.",
+          "links": [
+            "vc"
+          ]
+        },
+        {
+          "category": "Share",
+          "title": "Tài liệu được viết từ bản khái niệm",
+          "description": "Tóm tắt khái niệm, Đặc tả chức năng, Đặc tả kỹ thuật và Tài liệu thiết kế cơ sở dữ liệu, mỗi tài liệu đều có trang bìa và mục lục đầy đủ.",
+          "links": [
+            "reqDocs",
+            "summary"
+          ]
+        },
+        {
+          "category": "Share",
+          "title": "Xuất tệp SVG và PNG",
+          "description": "Tải bản khái niệm xuống dưới dạng bản vẽ vector sắc nét hoặc hình ảnh, và xuất bất kỳ sơ đồ luồng nào thành ảnh.",
+          "links": []
+        }
+      ],
+      "also": [
+        {
+          "text": "Câu hỏi yêu cầu chấp nhận nhập văn bản tự do"
+        },
+        {
+          "text": "Đi thẳng vào dự án mới"
+        }
+      ]
+    },
+    {
+      "id": "november-2025",
+      "month": "Tháng 11",
+      "year": 2025,
+      "count": 4,
+      "title": "AI hỏi kỹ trước khi xây dựng",
+      "summary": "Nền tảng nay hỗ trợ quý vị làm rõ điều mình thực sự muốn trước khi bất kỳ màn hình nào được vẽ ra.",
+      "features": [
+        {
+          "category": "Plan",
+          "title": "Phân tích yêu cầu",
+          "description": "Mô tả một ý tưởng sơ bộ. AI đặt câu hỏi làm rõ kèm tùy chọn “Để AI quyết định” và biến câu trả lời thành tài liệu yêu cầu cùng một bản khái niệm.",
+          "links": [
+            "intent",
+            "req"
+          ]
+        },
+        {
+          "category": "Plan",
+          "title": "Yêu cầu luôn gắn liền với bản khái niệm",
+          "description": "Mỗi bản khái niệm đều mang theo mô tả bằng văn bản về những gì hệ thống phải làm. Đọc, chỉnh sửa và lưu lại bất cứ lúc nào.",
+          "links": [
+            "req"
+          ]
+        },
+        {
+          "category": "Plan",
+          "title": "Phần tử Thẻ và Biểu đồ",
+          "description": "Các màn hình trong bản khái niệm nay có thể chứa thẻ và biểu đồ, và AI chủ động sử dụng chúng khi phù hợp.",
+          "links": []
+        },
+        {
+          "category": "AI",
+          "title": "Trợ lý giọng nói chờ quý vị nói hết câu",
+          "description": "Một quãng ngắt ngắn không còn làm gián đoạn câu nói: trợ lý chờ thêm một nhịp trước khi phản hồi.",
+          "links": []
+        }
+      ],
+      "also": []
+    },
+    {
+      "id": "october-2025",
+      "month": "Tháng 10",
+      "year": 2025,
+      "count": 11,
+      "title": "Từ khái niệm thành các màn hình có thể nhấp",
+      "summary": "Tháng mà nền tảng học cách thiết kế. Một nút bấm duy nhất biến khái niệm thành các trang thực tế có thể nhấp duyệt qua lại và chỉnh sửa bằng mô tả tự nhiên.",
+      "features": [
+        {
+          "category": "Design",
+          "title": "Xây dựng thiết kế UI",
+          "description": "Một nút bấm biến khái niệm thành bộ trang giao diện hoàn chỉnh với phong cách đồng nhất và điều hướng hoạt động giữa các trang.",
+          "links": [
+            "ui"
+          ]
+        },
+        {
+          "category": "Design",
+          "title": "Nhấp duyệt thiết kế như một ứng dụng thật",
+          "description": "Mở các trang đã thiết kế trong một thẻ trình duyệt, chuyển nhanh tới trang bất kỳ từ trình đơn Pages và đi theo các liên kết giữa các màn hình.",
+          "links": [
+            "ui"
+          ]
+        },
+        {
+          "category": "Design",
+          "title": "Chỉnh sửa trang bằng cách mô tả",
+          "description": "Trong khung chat Modify Page (Sửa trang), quý vị nêu rõ điều cần thay đổi. AI nhìn thấy đúng trang quý vị đang xem và chỉ sửa đúng phần được yêu cầu.",
+          "links": [
+            "ui"
+          ]
+        },
+        {
+          "category": "Design",
+          "title": "Hoàn tác và lịch sử phiên bản cho từng trang",
+          "description": "Mọi thay đổi trên một trang đều được lưu lại. Quay về bất kỳ phiên bản trước đó nào chỉ với một cú nhấp; không có gì bị mất.",
+          "links": [
+            "ui"
+          ]
+        },
+        {
+          "category": "Plan",
+          "title": "Sơ đồ kiến trúc từ một bản khái niệm",
+          "description": "Một nút bấm vẽ đầy đủ bộ sơ đồ từ bản khái niệm: luồng người dùng, luồng dữ liệu, lược đồ cơ sở dữ liệu, trình tự, triển khai, bảo mật và nhiều sơ đồ khác.",
+          "links": [
+            "diagrams"
+          ]
+        },
+        {
+          "category": "AI",
+          "title": "Agent bảo mật (Security Agent)",
+          "description": "Rà soát bảo mật cho mã nguồn: liệt kê vấn đề theo mức độ nghiêm trọng kèm tệp bị ảnh hưởng và tham chiếu tới CWE, OWASP. Tải xuống dưới dạng báo cáo Word.",
+          "links": [
+            "agentDocs"
+          ]
+        }
+      ],
+      "also": [
+        {
+          "text": "Trình chỉnh sửa sơ đồ luồng với Sidekick riêng"
+        },
+        {
+          "text": "Các agent xây dựng bám theo kế hoạch"
+        },
+        {
+          "text": "Dùng thử màn hình dưới dạng mô hình nhấp được"
+        },
+        {
+          "text": "Xuất bản khái niệm thành hình ảnh"
+        },
+        {
+          "text": "Agent phân tích xử lý tập dữ liệu lớn hơn"
+        }
+      ]
+    },
+    {
+      "id": "september-2025",
+      "month": "Tháng 9",
+      "year": 2025,
+      "count": 8,
+      "title": "Biến ý tưởng nói ra thành kế hoạch",
+      "summary": "Nơi câu chuyện bắt đầu: một không gian làm việc với các dự án, canvas khái niệm trực quan, khung chat AI và đội ngũ AI agent. Trong tháng 9, nền tảng học cách lắng nghe và xây dựng từ chính những gì đã nghe.",
+      "features": [
+        {
+          "category": "AI",
+          "title": "Trò chuyện để biến ý tưởng thành khái niệm",
+          "description": "Trợ lý giọng nói hỏi điều quý vị muốn xây dựng, đọc lại bản tóm tắt rồi tự động phác thảo bản khái niệm.",
+          "links": []
+        },
+        {
+          "category": "Build",
+          "title": "Xây dựng chỉ với một cú nhấp",
+          "description": "Nút Build (Xây dựng) bàn giao bản khái niệm cho các AI agent và đưa quý vị đến danh sách tác vụ khi hoàn tất.",
+          "links": [
+            "tasks"
+          ]
+        },
+        {
+          "category": "AI",
+          "title": "Agent phân tích (Analytical Agent)",
+          "description": "Đặt câu hỏi về dữ liệu và nhận báo cáo gồm bảng biểu, biểu đồ và kết luận được dựng hoàn toàn từ dữ liệu thực tế.",
+          "links": []
+        },
+        {
+          "category": "Build",
+          "title": "Dự án sẵn sàng ngay từ phút đầu tiên",
+          "description": "Mỗi dự án mới tự động có thư mục riêng và cơ sở dữ liệu riêng. Không cần thiết lập thủ công bất kỳ thành phần nào.",
+          "links": []
+        }
+      ],
+      "also": [
+        {
+          "text": "Làm quen với Sidekick",
+          "link": "sidekick"
+        },
+        {
+          "text": "Chỉnh sửa khái niệm bằng AI an toàn hơn"
+        },
+        {
+          "text": "Các thẻ dự án giữ nguyên vị trí"
+        },
+        {
+          "text": "Agent QA giải thích lý do ứng dụng không khởi động được"
+        }
+      ]
+    }
+  ]
+}
