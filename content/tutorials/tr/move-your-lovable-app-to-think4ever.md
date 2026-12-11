@@ -1,9 +1,9 @@
 ---
 unlisted: true
 title: "Nasıl Yapılır: Lovable Uygulamanızı Think4Ever'a Taşıyın ve Production Hardening raporu oluşturun"
-seoTitle: "Lovable Uygulamanızı Think4Ever'a Nasıl Taşırsınız ve Production Hardening raporu oluşturursunuz"
+seoTitle: "Lovable Uygulamanızı Think4Ever'a Taşıyın: Production Hardening"
 date: "2026-12-04"
-description: "Lovable uygulamanızı Think4Ever'a getirin. Veritabanlı veya veritabansız, sunucu işlevleri ve yapay zekâ ile HTTPS üzerinden yayınlayın, ardından burada geliştirmeye devam edin."
+description: "Lovable uygulamanızı Think4Ever'a getirin. Veritabanlı veya veritabansız, sunucu işlevleri ve yapay zekâ ile HTTPS üzerinden yayınlayın, burada geliştirmeye devam edin."
 author: 'Sunil'
 category: "Taşıma"
 readTime: "13 dk okuma"

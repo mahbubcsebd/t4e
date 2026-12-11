@@ -1,7 +1,7 @@
 ---
 unlisted: true
 title: "Cara: Memindahkan Aplikasi Lovable Anda ke Think4Ever dan membuat laporan Production Hardening"
-seoTitle: "Cara Memindahkan Aplikasi Lovable Anda ke Think4Ever dan membuat laporan Production Hardening"
+seoTitle: "Pindahkan Aplikasi Lovable ke Think4Ever: Production Hardening"
 date: "2026-12-04"
 description: "Bawa aplikasi Lovable Anda ke Think4Ever. Publikasikan dengan HTTPS, dengan atau tanpa database, fungsi server, dan AI, lalu teruskan mengubahnya di sini."
 author: 'Sunil'

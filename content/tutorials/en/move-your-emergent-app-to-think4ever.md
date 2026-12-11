@@ -1,9 +1,9 @@
 ---
 unlisted: true
 title: 'How to: Move Your Emergent App to Think4Ever and generate a Production Hardening report'
-seoTitle: 'How to Move Your Emergent App to Think4Ever and generate a Production Hardening report'
+seoTitle: "Move Your Emergent App to Think4Ever: Production Hardening"
 date: '2026-12-09'
-description: 'Bring an app built with Emergent to Think4Ever. Connect your own MongoDB database, publish with HTTPS, then keep changing and testing it here. Run a Production Hardening review before real users arrive.'
+description: "Bring an app built with Emergent to Think4Ever. Connect your own MongoDB database, publish with HTTPS, then run a Production Hardening review before real users arrive."
 author: 'Sunil'
 category: 'Migration'
 readTime: '11 min read'

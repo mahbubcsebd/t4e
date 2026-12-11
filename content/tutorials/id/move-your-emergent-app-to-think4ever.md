@@ -1,9 +1,9 @@
 ---
 unlisted: true
 title: "Cara: Memindahkan Aplikasi Emergent Anda ke Think4Ever dan membuat laporan Production Hardening"
-seoTitle: "Cara Memindahkan Aplikasi Emergent Anda ke Think4Ever dan membuat laporan Production Hardening"
+seoTitle: "Pindahkan Aplikasi Emergent ke Think4Ever: Production Hardening"
 date: "2026-12-09"
-description: "Bawa aplikasi yang dibangun dengan Emergent ke Think4Ever. Hubungkan database MongoDB milik Anda sendiri, publikasikan dengan HTTPS, lalu teruskan mengubah dan mengujinya di sini. Jalankan tinjauan Production Hardening sebelum pengguna sungguhan datang."
+description: "Bawa aplikasi buatan Emergent ke Think4Ever. Hubungkan database MongoDB Anda, publikasikan dengan HTTPS, lalu jalankan Production Hardening sebelum pengguna nyata tiba."
 author: 'Sunil'
 category: "Migrasi"
 readTime: "11 menit baca"

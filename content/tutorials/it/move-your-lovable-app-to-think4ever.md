@@ -1,7 +1,7 @@
 ---
 unlisted: true
 title: "Come: spostare la propria app Lovable su Think4Ever e generare un report di Production Hardening"
-seoTitle: "Come spostare la sua app Lovable su Think4Ever e generare un report di Production Hardening"
+seoTitle: "Spostare la sua app Lovable su Think4Ever: Production Hardening"
 date: '2026-12-04'
 description: "Porti la sua app Lovable su Think4Ever. La pubblichi con HTTPS, con o senza database, funzioni server e AI, poi continui a modificarla qui."
 author: 'Sunil'
