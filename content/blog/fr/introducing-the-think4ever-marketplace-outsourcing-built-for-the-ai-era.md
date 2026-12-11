@@ -1,5 +1,6 @@
 ---
 title: "Présentation de Think4Ever Marketplace : la sous-traitance pensée pour l'ère de l'IA"
+seoTitle: "Think4Ever Marketplace : la sous-traitance pour l'ère de l'IA"
 description: "Sous-traitez une tâche ou un projet entier dans Think4Ever. ThinkBrain rédige l'offre et note les propositions ; vos intervenants démarrent sans configuration."
 date: "10 novembre 2026"
 readTime: "7 min de lecture"

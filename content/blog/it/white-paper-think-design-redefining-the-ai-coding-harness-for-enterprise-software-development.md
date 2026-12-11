@@ -1,7 +1,7 @@
 ---
 title: "White paper: Think Design, ridefinire l'harness di coding AI per lo sviluppo software enterprise"
-seoTitle: "Che cosa manca al suo harness di coding AI: il contesto di design | Think4Ever"
-description: "L'affermarsi dello sviluppo software guidato dall'AI ha spostato il collo di bottiglia dell'ingegneria del software dalla scrittura manuale della sintassi alla gestione del contesto e alla verifica. Scopra come Think Design ancora l'esecuzione agentica ai contratti di design."
+seoTitle: "Che cosa manca al suo harness di coding AI: il contesto di design"
+description: "Lo sviluppo con l'AI ha spostato il collo di bottiglia su contesto e verifica. Scopra come Think Design ancora l'esecuzione agentica ai contratti di design."
 date: "18 aprile 2026"
 readTime: "8 min di lettura"
 category: "White paper"

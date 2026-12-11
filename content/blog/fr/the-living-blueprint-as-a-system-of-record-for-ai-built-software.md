@@ -1,5 +1,6 @@
 ---
 title: "Le contexte n'est pas l'intention : le plan vivant comme référentiel des logiciels bâtis par IA"
+seoTitle: "Le contexte n'est pas l'intention : le plan vivant du logiciel IA"
 description: "Comment un plan vivant approuvé complète les agents de codage IA, et pourquoi il diffère de la recherche de code et des wikis générés."
 date: "20 octobre 2026"
 readTime: "8 min de lecture"

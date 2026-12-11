@@ -1,6 +1,7 @@
 ---
 title: "Il contesto non è l'intento: il living blueprint come system of record per il software creato con l'AI"
-description: "Come un blueprint vivo e approvato integra gli agenti di coding AI e perché appartiene a una categoria diversa rispetto alla ricerca nel codice e ai wiki di repository generati automaticamente. Lo si pensi come documentazione vivente per il software creato con l'AI."
+seoTitle: "Il contesto non è l'intento: il living blueprint per il software AI"
+description: "Come un blueprint vivo e approvato integra gli agenti di coding AI e perché è diverso dalla ricerca nel codice e dai wiki di repository generati automaticamente."
 date: "20 ottobre 2026"
 readTime: "8 min di lettura"
 category: "Architettura"

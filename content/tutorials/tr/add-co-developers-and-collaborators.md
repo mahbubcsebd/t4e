@@ -1,5 +1,5 @@
 ---
-title: "Nasıl Yapılır: Projenize Ortak Geliştiriciler ve İş Birlikçiler Ekleyin"
+title: "Nasıl Yapılır: Projenize Ortak Geliştirici ve İş Birlikçi Ekleyin"
 date: "2026-10-08"
 description: "Ekip üyelerini Think4Ever hesabınıza belirli roller ve proje erişimiyle şirket kullanıcıları olarak nasıl ekleyeceğinizi öğrenin."
 author: 'Sunil'

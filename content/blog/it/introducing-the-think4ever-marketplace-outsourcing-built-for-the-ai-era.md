@@ -1,6 +1,7 @@
 ---
 title: "Presentiamo il Think4Ever Marketplace: l'outsourcing pensato per l'era dell'AI"
-description: "Affidi all'esterno un singolo task o un intero progetto all'interno di Think4Ever. ThinkBrain scrive l'annuncio e valuta le proposte, e la persona incaricata parte nel suo progetto senza condivisione di repository né configurazioni."
+seoTitle: "Think4Ever Marketplace: outsourcing per l'era dell'AI"
+description: "Affidi all'esterno un task o un intero progetto in Think4Ever. ThinkBrain scrive l'annuncio e valuta le proposte; la persona incaricata parte senza condividere repository."
 date: "10 novembre 2026"
 readTime: "7 min di lettura"
 category: "Prodotto"

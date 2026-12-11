@@ -1,6 +1,7 @@
 ---
 title: "Tek Spesifikasyon, Her Ajan: Ajan Tabanlı Geliştirici Ekosistemini Think4Ever ve MCP ile Birleştirmek"
-description: "Yapay zekâ kodlama asistanlarının hızla yaygınlaşması, eşi görülmemiş ölçüde hızlı ama yerel bir yürütme çağını başlattı. Think4Ever'ın Model Context Protocol (MCP) kullanarak evrensel bir mimari sunucusu olarak nasıl hizmet verdiğini öğrenin."
+seoTitle: "Tek Spesifikasyon, Her Ajan: Think4Ever ve MCP"
+description: "Yapay zekâ kodlama asistanları hızla yaygınlaştı. Think4Ever'ın Model Context Protocol (MCP) ile evrensel bir mimari sunucusu olarak nasıl hizmet verdiğini öğrenin."
 date: "12 Nisan 2026"
 readTime: "6 dk okuma"
 category: "MCP ve ajan ekosistemleri"

@@ -1,6 +1,7 @@
 ---
 title: "Bağlam Niyet Değildir: Yapay Zekâ ile Geliştirilen Yazılım için Bir Kayıt Sistemi Olarak Canlı Plan"
-description: "Canlı, onaylanmış bir planın yapay zekâ kodlama ajanlarını nasıl tamamladığı ve neden kod aramasından ve otomatik oluşturulan depo wiki'lerinden farklı bir kategori olduğu. Onu, yapay zekâ ile geliştirilen yazılımın canlı dokümantasyonu olarak düşünün."
+seoTitle: "Bağlam Niyet Değildir: Yapay Zekâ Yazılımı için Canlı Plan"
+description: "Canlı, onaylı bir planın yapay zekâ kodlama ajanlarını nasıl tamamladığı ve neden kod aramasından ve otomatik depo wiki'lerinden farklı olduğu: canlı dokümantasyon."
 date: "20 Ekim 2026"
 readTime: "8 dk okuma"
 category: "Mimari"

@@ -1,6 +1,7 @@
 ---
 title: "One Spec, Every Agent: Unifying the Agentic Developer Ecosystem via Think4Ever and MCP"
-description: "The rapid proliferation of AI coding assistants has ushered in an era of unprecedented, localized execution speed. Learn how Think4Ever leverages Model Context Protocol (MCP) to serve as a universal architecture server."
+seoTitle: "One Spec, Every Agent: Think4Ever and MCP for Coding Agents"
+description: "AI coding assistants have multiplied. Learn how Think4Ever uses the Model Context Protocol (MCP) as a universal architecture server for every agent."
 date: "April 12, 2026"
 readTime: "6 min read"
 category: "MCP & agent ecosystems"

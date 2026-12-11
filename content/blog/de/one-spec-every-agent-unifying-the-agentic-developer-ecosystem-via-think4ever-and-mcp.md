@@ -1,5 +1,6 @@
 ---
 title: "Eine Spezifikation, jeder Agent: Das agentische Entwickler-Ökosystem mit Think4Ever und MCP vereinen"
+seoTitle: "Eine Spezifikation, jeder Agent: Think4Ever und MCP"
 description: "Wie Think4Ever über das Model Context Protocol (MCP) einen zentralen Architekturserver bereitstellt und KI-Coding-Agenten auf einer Spezifikation vereint."
 date: "12. April 2026"
 readTime: "6 Min. Lesezeit"

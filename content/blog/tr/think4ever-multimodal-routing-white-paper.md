@@ -1,6 +1,6 @@
 ---
 title: "Think4Ever Çok Modlu Yönlendirme Teknik Raporu"
-description: "Bu teknik rapor, Think4Ever'ın çok modlu yönlendirme mimarisinin ekonomik ve teknik avantajlarını özetliyor; göreve özgü orkestrasyonun platform kredisi verimini nasıl en üst düzeye çıkardığını ve ölçekte token ekonomisini nasıl iyileştirdiğini gösteriyor."
+description: "Bu teknik rapor, Think4Ever'ın çok modlu yönlendirme mimarisinin ekonomik ve teknik avantajlarını, göreve özgü orkestrasyonun kredi verimini nasıl artırdığını gösteriyor."
 date: "26 Ağustos 2026"
 readTime: "8 dk okuma"
 category: "Teknik rapor"

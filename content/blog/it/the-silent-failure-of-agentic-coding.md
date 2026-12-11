@@ -1,6 +1,6 @@
 ---
 title: "Spec drift: il fallimento silenzioso della codifica agentica"
-description: "Il contesto non è conformità: perché gli agenti di codifica hanno bisogno del design come struttura di controllo e come la Gap Analysis riporta il codice a ciò che aveva previsto."
+description: "Il contesto non è conformità: gli agenti di codifica hanno bisogno del design come struttura di controllo, e la Gap Analysis riporta il codice a ciò che aveva previsto."
 date: "23 novembre 2026"
 readTime: "6 min di lettura"
 category: "Prodotto"

@@ -1,5 +1,6 @@
 ---
 title: "Satu Spec, Setiap Agen: Menyatukan Ekosistem Pengembang Agentik lewat Think4Ever dan MCP"
+seoTitle: "Satu Spec, Setiap Agen: Think4Ever dan MCP"
 description: "Pelajari cara Think4Ever memanfaatkan Model Context Protocol (MCP) sebagai server arsitektur universal agar semua agen koding membangun dari satu spec."
 date: "12 April 2026"
 readTime: "6 menit baca"

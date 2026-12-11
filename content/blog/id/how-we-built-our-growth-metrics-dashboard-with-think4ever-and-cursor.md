@@ -1,5 +1,5 @@
 ---
-title: "Cara Kami Membangun Dasbor Metrik Pertumbuhan dengan think4ever dan Cursor"
+title: "Cara Kami Membangun Dasbor Pertumbuhan dengan think4ever dan Cursor"
 description: "Rancang sistem di think4ever, serahkan ringkasan build ke Cursor, dan periksa hasilnya terhadap desain. Begini cara kami membangun dasbor metrik pertumbuhan."
 date: "17 November 2026"
 readTime: "8 menit baca"

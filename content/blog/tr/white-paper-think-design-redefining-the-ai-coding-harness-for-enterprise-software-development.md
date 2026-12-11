@@ -1,7 +1,7 @@
 ---
 title: "Teknik Doküman: Think Design - Kurumsal Yazılım Geliştirme için Yapay Zekâ Kodlama Harness'ını Yeniden Tanımlamak"
-seoTitle: "Yapay Zekâ Kodlama Harness'ınızda Eksik Olan: Tasarım Bağlamı | Think4Ever"
-description: "Yapay zekâ destekli yazılım geliştirmenin ortaya çıkışı, yazılım mühendisliğindeki darboğazı elle sözdizimi yazmaktan bağlam yönetimine ve doğrulamaya kaydırdı. Think Design'ın ajan tabanlı yürütmeyi tasarım sözleşmelerine nasıl dayandırdığını öğrenin."
+seoTitle: "Yapay Zekâ Kodlama Harness'ınızda Eksik Olan: Tasarım Bağlamı"
+description: "Yapay zekâ destekli geliştirme darboğazı bağlam yönetimine ve doğrulamaya kaydırdı. Think Design'ın ajan yürütmesini tasarım sözleşmelerine nasıl dayandırdığını öğrenin."
 date: "18 Nisan 2026"
 readTime: "8 dk okuma"
 category: "Teknik doküman"

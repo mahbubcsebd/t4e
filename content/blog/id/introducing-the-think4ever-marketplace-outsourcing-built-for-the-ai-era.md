@@ -1,5 +1,6 @@
 ---
 title: "Memperkenalkan Think4Ever Marketplace: outsourcing yang dibangun untuk era AI"
+seoTitle: "Think4Ever Marketplace: Outsourcing untuk Era AI"
 description: "Alihdayakan satu tugas atau seluruh proyek di Think4Ever. ThinkBrain menulis lowongan dan menilai proposal, dengan akses proyek tanpa berbagi repositori."
 date: "10 November 2026"
 readTime: "7 menit baca"

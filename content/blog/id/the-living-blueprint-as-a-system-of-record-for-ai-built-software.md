@@ -1,5 +1,6 @@
 ---
 title: "Konteks Bukan Niat: Blueprint Hidup sebagai Sistem Pencatatan untuk Perangkat Lunak Buatan AI"
+seoTitle: "Konteks Bukan Niat: Blueprint Hidup untuk Perangkat Lunak Buatan AI"
 description: "Bagaimana blueprint hidup yang disetujui melengkapi agen koding AI, dan mengapa ia berbeda dari pencarian kode maupun wiki repositori otomatis."
 date: "20 Oktober 2026"
 readTime: "8 menit baca"

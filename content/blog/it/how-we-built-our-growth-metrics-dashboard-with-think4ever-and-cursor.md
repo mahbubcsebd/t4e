@@ -1,6 +1,6 @@
 ---
-title: "Come abbiamo creato la nostra dashboard delle metriche di crescita con think4ever e Cursor"
-description: "Progettare il sistema in think4ever, affidare a Cursor un brief di sviluppo e verificare il risultato rispetto al design: ecco come abbiamo creato in due giorni la nostra dashboard interna."
+title: "Come abbiamo creato la nostra dashboard con think4ever e Cursor"
+description: "Progettare il sistema in think4ever, dare a Cursor un brief di sviluppo e verificare il risultato rispetto al design: così abbiamo creato la dashboard in due giorni."
 date: "17 novembre 2026"
 readTime: "8 min di lettura"
 category: "Prodotto"

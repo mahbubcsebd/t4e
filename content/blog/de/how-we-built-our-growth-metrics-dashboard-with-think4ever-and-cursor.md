@@ -1,5 +1,5 @@
 ---
-title: "Wie wir unser Wachstumsmetriken-Dashboard mit think4ever und Cursor gebaut haben"
+title: "Wie wir unser Wachstums-Dashboard mit think4ever und Cursor bauten"
 description: "System in think4ever entwerfen, Build-Brief an Cursor übergeben und Ergebnis am Entwurf prüfen: So entstand unser Growth-Dashboard in zwei Tagen."
 date: "17. November 2026"
 readTime: "8 Min. Lesezeit"

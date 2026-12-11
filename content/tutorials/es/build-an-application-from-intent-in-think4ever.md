@@ -1,6 +1,6 @@
 ---
 title: "Cómo: Construir una Aplicación a Partir de la Intención en Think4Ever"
-description: "Aprenda cómo comenzar desde un resultado comercial y deje que Think4Ever lo convierta en un Living Blueprint para diseñar pantallas, planificar la compilación y ejecutar la aplicación."
+description: "Empiece por un resultado de negocio y deje que Think4Ever lo convierta en un Living Blueprint para diseñar pantallas, planificar la compilación y ejecutar la app."
 ---
 
 <section>

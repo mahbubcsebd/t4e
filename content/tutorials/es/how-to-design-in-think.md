@@ -1,7 +1,7 @@
 ---
 title: 'Cómo hacerlo: Diseñar en Think, Programar en Claude'
 date: '2026-10-07'
-description: 'Aprende a conectar Claude Code a Think4Ever y construir tu proyecto.'
+description: "Aprenda a conectar Claude Code con Think4Ever y a construir su proyecto: diseñe en Think y programe en Claude Code."
 author: 'Sunil'
 category: 'Development'
 readTime: '5 min de lectura'

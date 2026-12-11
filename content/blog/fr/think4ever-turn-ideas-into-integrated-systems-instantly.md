@@ -1,5 +1,5 @@
 ---
-title: "Think4Ever — Transformez vos idées en systèmes intégrés. Instantanément"
+title: "Think4Ever : vos idées en systèmes intégrés, instantanément"
 description: "Le goulot d'étranglement logiciel est passé à l'intégrité architecturale. Think4Ever formalise architecture, contrats et services avant tout codage."
 date: "20 mars 2026"
 readTime: "9 min de lecture"

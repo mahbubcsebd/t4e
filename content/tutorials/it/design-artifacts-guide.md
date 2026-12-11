@@ -1,6 +1,6 @@
 ---
 title: "Mettere il blueprint al lavoro"
-description: "Come usare gli artefatti di design generati da Think4Ever, per fase dell'SDLC e per ruolo: requisiti, flussi, regole, dati, architettura, design UI e report di readiness, con esempi reali."
+description: "Come usare gli artefatti di design di Think4Ever, per fase dell'SDLC e per ruolo: requisiti, flussi, regole, dati, architettura, UI e report di readiness, con esempi reali."
 category: "Design e sviluppo"
 readTime: "8 min di lettura"
 hideThumbnail: true

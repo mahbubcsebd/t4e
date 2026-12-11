@@ -1,6 +1,6 @@
 ---
 title: "Putting the Blueprint to Work"
-description: "How to use the design artifacts Think4Ever generates, by SDLC phase and by role: requirements, flows, rules, data, architecture, UI designs and readiness reports, with real examples."
+description: "How to use the design artifacts Think4Ever generates, by SDLC phase and role: requirements, flows, rules, data, architecture, UI designs and readiness reports."
 category: "Design & Build"
 readTime: "8 min read"
 hideThumbnail: true

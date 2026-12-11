@@ -1,6 +1,7 @@
 ---
 title: "Introducing the Think4Ever Marketplace: outsourcing built for the AI era"
-description: "Outsource a single task or an entire project inside Think4Ever. ThinkBrain writes the job post and scores proposals, and your hire starts in your project with no repo sharing or setup."
+seoTitle: "Think4Ever Marketplace: Outsourcing Built for the AI Era"
+description: "Outsource a task or a whole project inside Think4Ever. ThinkBrain writes the job post and scores proposals; your hire starts in your project with no repo sharing."
 date: "November 10, 2026"
 readTime: "7 min read"
 category: "Product"

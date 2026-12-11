@@ -1,5 +1,6 @@
 ---
 title: "Kontext ist nicht Absicht: Der lebendige Bauplan als verbindliche Informationsquelle für KI-entwickelte Software"
+seoTitle: "Kontext ist nicht Absicht: der lebendige Bauplan für KI-Software"
 description: "Wie ein lebendiger, freigegebener Bauplan KI-Coding-Agenten ergänzt – und warum er eine andere Kategorie ist als Code-Suche und Repository-Wikis."
 date: "20. Oktober 2026"
 readTime: "8 Min. Lesezeit"

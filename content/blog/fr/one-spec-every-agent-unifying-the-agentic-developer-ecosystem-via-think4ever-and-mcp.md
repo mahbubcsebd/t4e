@@ -1,5 +1,6 @@
 ---
 title: "Une spécification, chaque agent : unifier l'écosystème développeur agentique via Think4Ever et MCP"
+seoTitle: "Une spec, chaque agent : Think4Ever et MCP pour tous vos agents"
 description: "La multiplication des assistants IA accélère le code mais fragmente le contexte. Voyez comment Think4Ever et MCP servent de serveur d'architecture universel."
 date: "12 avril 2026"
 readTime: "6 min de lecture"

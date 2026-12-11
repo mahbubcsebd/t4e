@@ -1,6 +1,7 @@
 ---
 title: "Think4Ever Marketplace'i Tanıtıyoruz: Yapay Zekâ Çağı İçin Tasarlanmış Dış Kaynak Kullanımı"
-description: "Tek bir görevi ya da bir projenin tamamını Think4Ever içinde dış kaynağa verin. ThinkBrain iş ilanını yazar ve teklifleri puanlar; işe aldığınız kişi, depo paylaşımı veya kurulum olmadan projenizde işe başlar."
+seoTitle: "Think4Ever Marketplace: Yapay Zekâ Çağı İçin Dış Kaynak"
+description: "Tek bir görevi ya da tüm projeyi Think4Ever içinde dış kaynağa verin. ThinkBrain ilanı yazar, teklifleri puanlar; işe aldığınız kişi depo paylaşımı olmadan başlar."
 date: "10 Kasım 2026"
 readTime: "7 dk okuma"
 category: "Ürün"

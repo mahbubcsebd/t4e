@@ -1,5 +1,5 @@
 ---
-title: 'Anleitung: Co-Entwickler und Projektmitglieder zu Ihrem Projekt hinzufügen'
+title: "Anleitung: Co-Entwickler und Mitglieder zu Ihrem Projekt hinzufügen"
 date: '2026-10-08'
 description: 'Erfahren Sie, wie Sie Teammitglieder als Company Users mit gezielten Rollen und Projektzugriffen zu Ihrem Think4Ever-Konto hinzufügen.'
 author: 'Sunil'

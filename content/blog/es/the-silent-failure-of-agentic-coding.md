@@ -1,5 +1,5 @@
 ---
-title: "Deriva de especificación: el fallo silencioso de la programación agéntica"
+title: "Deriva de especificación: el fallo silencioso del código agéntico"
 description: "El contexto no es cumplimiento: por qué los agentes de programación necesitan el diseño como su arnés, y cómo Gap Analysis devuelve el código a lo que usted pretendía."
 date: "23 de noviembre de 2026"
 readTime: "6 min de lectura"

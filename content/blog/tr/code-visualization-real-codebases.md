@@ -1,6 +1,6 @@
 ---
 title: "Gerçek Kod Tabanları için Kod Görselleştirme"
-description: "Yapı haritalarının, bağımlılık grafiklerinin, çalışma zamanı izlerinin ve mimari görünümlerin ekiplerin gerçek kod tabanlarını anlamasına ve güvenle değiştirmesine nasıl yardımcı olduğunu öğrenin."
+description: "Yapı haritaları, bağımlılık grafikleri, çalışma zamanı izleri ve mimari görünümler ekiplerin gerçek kod tabanlarını anlamasına ve güvenle değiştirmesine yardımcı olur."
 date: "26 Ağustos 2026"
 readTime: "12 dk okuma"
 category: "Mühendislik ve mimari"
