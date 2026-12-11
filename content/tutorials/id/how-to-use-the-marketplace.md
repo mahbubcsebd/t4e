@@ -94,7 +94,7 @@ hideThumbnail: true
     <li><strong>Project duration</strong> dan <strong>Hours per week</strong></li>
     <li><strong>Budget type</strong> (Fixed price atau Hourly) dan <strong>Budget amount (USD)</strong></li>
     <li><strong>Skills</strong>, dipisahkan koma</li>
-    <li><strong>This is a contract-to-hire opportunity</strong>, jika peran berpotensi menjadi penuh waktu</li>
+    <li><strong>Ini peluang contract-to-hire</strong>, jika peran berpotensi menjadi penuh waktu</li>
     <li><strong>Screening questions:</strong> hingga 5 pertanyaan, dan pekerja lepas wajib menjawabnya</li>
     </ul>
 </li>

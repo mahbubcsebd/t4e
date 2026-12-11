@@ -13,16 +13,16 @@ image: "/images/blog/white-paper-think-design-thumbnail.jpg"
 <div class="space-y-8 text-gray-600">
 <section>
 <h2 class="text-2xl font-bold text-gray-900 mb-4">Resumen Ejecutivo</h2>
-<p>The emergence of AI-driven software development has shifted the bottleneck of software engineering from manual syntax writing to context management and verification. To guide Large Language Models (LLMs) through software engineering tasks, modern developer workflows rely on a <strong>coding harness</strong>—the scaffolding of tools, context, constraints, and runtime loops that surround an AI agent.</p>
+<p>La aparición del desarrollo de software impulsado por IA ha desplazado el cuello de botella de la ingeniería de software de la escritura manual de sintaxis a la gestión y verificación del contexto. Para guiar a los grandes modelos de lenguaje (LLM) en tareas de ingeniería de software, los flujos de trabajo modernos recurren a un <strong>arnés de código</strong>: el andamiaje de herramientas, contexto, restricciones y bucles de ejecución que rodea a un agente de IA.</p>
 <p class="mt-4">However, current coding harnesses suffer from a fundamental design flaw: <strong>they are code-centric</strong>. By driving agents to directly manipulate files and react to post-hoc compiler or test errors, existing harnesses foster architectural drift, high token waste, and brittle codebases ("spaghetti at scale").</p>
-<p class="mt-4">This white paper defines the structural elements of a modern coding harness, details the architectural limits of current approaches, and presents <strong>Think Design</strong> as a superior coding harness paradigm—one that grounds agentic execution in design contracts, system architecture, and explicit specifications before a single line of implementation code is generated.</p>
+<p class="mt-4">Este libro blanco define los elementos estructurales de un arnés de código moderno, detalla los límites arquitectónicos de los enfoques actuales y presenta <strong>Think Design</strong> como un paradigma de arnés superior: uno que fundamenta la ejecución agéntica en contratos de diseño, arquitectura del sistema y especificaciones explícitas antes de generar una sola línea de código de implementación.</p>
 </section>
 
 <div class="h-px bg-gray-100 my-8"></div>
 
 <section>
 <h2 class="text-2xl font-bold text-gray-900 mb-4">1. Definiendo el Arnés de Código</h2>
-<p>A <strong>coding harness</strong> is the system architecture, tool integration layer, and runtime control loop that encapsulates an AI coding agent. Rather than exposing an LLM directly to a raw codebase, a coding harness acts as an intermediary environment that feeds the agent relevant information, restricts its actions, executes its commands, and returns feedback.</p>
+<p>Un <strong>arnés de código</strong> es la arquitectura del sistema, la capa de integración de herramientas y el bucle de control en ejecución que envuelve a un agente de código con IA. En lugar de exponer un LLM directamente a una base de código en bruto, el arnés actúa como un entorno intermediario que le proporciona información relevante, restringe sus acciones, ejecuta sus comandos y le devuelve retroalimentación.</p>
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
@@ -43,7 +43,7 @@ image: "/images/blog/white-paper-think-design-thumbnail.jpg"
 </div>
 <div class="flex flex-col gap-1">
 <span class="text-[10px] font-bold text-gray-400 uppercase tracking-wider">Function</span>
-<p class="text-xs text-gray-600">Retrieves, prunes, and presents relevant repo state to the agent within token limits.</p>
+<p class="text-xs text-gray-600">Recupera, depura y presenta al agente el estado relevante del repositorio dentro de los límites de tokens.</p>
 </div>
 <div class="flex flex-col gap-1">
 <span class="text-[10px] font-bold text-primary uppercase tracking-wider font-semibold">Concrete Example</span>
@@ -57,7 +57,7 @@ image: "/images/blog/white-paper-think-design-thumbnail.jpg"
 </div>
 <div class="flex flex-col gap-1">
 <span class="text-[10px] font-bold text-gray-400 uppercase tracking-wider">Function</span>
-<p class="text-xs text-gray-600">Provides a sandboxed interface for the agent to manipulate the environment and inspect results.</p>
+<p class="text-xs text-gray-600">Ofrece al agente una interfaz aislada (sandbox) para manipular el entorno e inspeccionar los resultados.</p>
 </div>
 <div class="flex flex-col gap-1">
 <span class="text-[10px] font-bold text-primary uppercase tracking-wider font-semibold">Concrete Example</span>
@@ -85,11 +85,11 @@ image: "/images/blog/white-paper-think-design-thumbnail.jpg"
 </div>
 <div class="flex flex-col gap-1">
 <span class="text-[10px] font-bold text-gray-400 uppercase tracking-wider">Function</span>
-<p class="text-xs text-gray-600">Formats runtime outputs, failure logs, and diff results into actionable prompt updates for the agent.</p>
+<p class="text-xs text-gray-600">Convierte las salidas de ejecución, los registros de fallos y los resultados de diferencias en actualizaciones accionables del prompt para el agente.</p>
 </div>
 <div class="flex flex-col gap-1">
 <span class="text-[10px] font-bold text-primary uppercase tracking-wider font-semibold">Concrete Example</span>
-<p class="text-xs text-gray-800 font-medium">Parsing stack traces into structured JSON, capturing runtime console outputs, and feeding linter errors back to the agent for self-correction.</p>
+<p class="text-xs text-gray-800 font-medium">Convierte las trazas de pila en JSON estructurado, captura las salidas de la consola en ejecución y devuelve al agente los errores del linter para que se autocorrija.</p>
 </div>
 </div>
 </div>
@@ -107,12 +107,12 @@ image: "/images/blog/white-paper-think-design-thumbnail.jpg"
 <tbody class="divide-y divide-gray-100">
 <tr class="hover:bg-gray-50/50 transition-colors">
 <td class="p-4 font-bold text-gray-900 bg-gray-50/30">1. Context Engine</td>
-<td class="p-4 text-gray-600">Retrieves, prunes, and presents relevant repo state to the agent within token limits.</td>
+<td class="p-4 text-gray-600">Recupera, depura y presenta al agente el estado relevante del repositorio dentro de los límites de tokens.</td>
 <td class="p-4 text-gray-800 font-medium">Abstract Syntax Tree (AST) symbol indexing, vector search over docs, and dynamic file dependency graphs.</td>
 </tr>
 <tr class="hover:bg-gray-50/50 transition-colors">
 <td class="p-4 font-bold text-gray-900 bg-gray-50/30">2. Execution Runtime</td>
-<td class="p-4 text-gray-600">Provides a sandboxed interface for the agent to manipulate the environment and inspect results.</td>
+<td class="p-4 text-gray-600">Ofrece al agente una interfaz aislada (sandbox) para manipular el entorno e inspeccionar los resultados.</td>
 <td class="p-4 text-gray-800 font-medium">Headless VS Code environments, Dockerized terminal execution, linter hooks, and automated test runners.</td>
 </tr>
 <tr class="hover:bg-gray-50/50 transition-colors">
@@ -122,8 +122,8 @@ image: "/images/blog/white-paper-think-design-thumbnail.jpg"
 </tr>
 <tr class="hover:bg-gray-50/50 transition-colors">
 <td class="p-4 font-bold text-gray-900 bg-gray-50/30">4. Feedback Loop</td>
-<td class="p-4 text-gray-600">Formats runtime outputs, failure logs, and diff results into actionable prompt updates for the agent.</td>
-<td class="p-4 text-gray-800 font-medium">Parsing stack traces into structured JSON, capturing runtime console outputs, and feeding linter errors back to the agent for self-correction.</td>
+<td class="p-4 text-gray-600">Convierte las salidas de ejecución, los registros de fallos y los resultados de diferencias en actualizaciones accionables del prompt para el agente.</td>
+<td class="p-4 text-gray-800 font-medium">Convierte las trazas de pila en JSON estructurado, captura las salidas de la consola en ejecución y devuelve al agente los errores del linter para que se autocorrija.</td>
 </tr>
 </tbody>
 </table>
@@ -144,12 +144,12 @@ image: "/images/blog/white-paper-think-design-thumbnail.jpg"
 <div class="my-4 bg-gray-50 border border-gray-200 rounded-xl p-4 font-mono text-sm text-gray-800 font-medium overflow-x-auto text-center">
 Prompt &mdash;&gt; Edit Code &mdash;&gt; Run Tests &mdash;&gt; Fix Errors
 </div>
-<p>When an agent is instructed to implement a feature, the harness immediately pushes the agent into file editing mode. If the generated code breaks a unit test or compiler check, the harness feeds the error log back to the agent. This forces the agent into a <strong>trial-and-error patching loop</strong>, resolving localized bugs by adding incremental code without verifying if the underlying approach aligns with system architecture.</p>
+<p>Cuando se le pide a un agente implementar una función, el arnés lo lleva de inmediato al modo de edición de archivos. Si el código generado rompe una prueba unitaria o una comprobación del compilador, el arnés devuelve el registro de errores al agente. Esto lo empuja a un <strong>ciclo de parches por ensayo y error</strong>, que resuelve errores localizados añadiendo código incremental sin verificar si el enfoque de fondo encaja con la arquitectura del sistema.</p>
 </div>
 
 <div>
 <h3 class="text-xl font-bold text-gray-900 mb-3">B. Degradación del Contexto y Deriva Arquitectónica</h3>
-<p>Because context windows are finite, coding harnesses rely on semantic search (RAG) or file snippets to supply context. As an agent edits multiple files, the broader system intent fades from its context window. Over long multi-turn sessions:</p>
+<p>Como las ventanas de contexto son finitas, los arneses de código dependen de la búsqueda semántica (RAG) o de fragmentos de archivos para aportar contexto. A medida que el agente edita varios archivos, la intención general del sistema se desvanece de su ventana de contexto. En sesiones largas de varios turnos:</p>
 <ul class="list-disc pl-5 space-y-2 mt-3">
 <li><strong>Abstractions break down:</strong> The agent re-implements existing utility functions.</li>
 <li><strong>Contracts degrade:</strong> API payloads and database schemas drift away from established patterns.</li>
@@ -159,7 +159,7 @@ Prompt &mdash;&gt; Edit Code &mdash;&gt; Run Tests &mdash;&gt; Fix Errors
 
 <div>
 <h3 class="text-xl font-bold text-gray-900 mb-3">C. Alto Costo de Tokens y Bucles Infinitos de Corrección</h3>
-<p>In a code-centric harness, catching a design mistake late in the execution pipeline requires the agent to rewrite dozens of files, rerun test suites, and consume hundreds of thousands of tokens. In worst-case scenarios, the agent gets caught in non-deterministic loops, fixing one test while breaking two others.</p>
+<p>En un arnés centrado en el código, detectar un error de diseño tarde en el proceso obliga al agente a reescribir decenas de archivos, volver a ejecutar las pruebas y consumir cientos de miles de tokens. En el peor de los casos, el agente queda atrapado en bucles no deterministas: arregla una prueba y rompe otras dos.</p>
 </div>
 
 <div class="bg-amber-50 border-l-4 border-amber-500 p-5 rounded-r-xl my-6">
@@ -173,7 +173,7 @@ Prompt &mdash;&gt; Edit Code &mdash;&gt; Run Tests &mdash;&gt; Fix Errors
 
 <section>
 <h2 class="text-2xl font-bold text-gray-900 mb-4">3. The "Think Design" Harness Architecture</h2>
-<p>The <strong>Think Design First</strong> paradigm fundamentally restructures the AI coding harness. Instead of treating raw code as the primary substrate for agent interaction, it introduces an explicit <strong>Design Contract & Specification Layer</strong> as the primary control plane of the harness.</p>
+<p>El paradigma <strong>Think Design First</strong> reestructura de raíz el arnés de código con IA. En lugar de tratar el código en bruto como el sustrato principal de la interacción del agente, introduce una <strong>capa explícita de contratos de diseño y especificaciones</strong> como plano de control principal del arnés.</p>
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
@@ -202,13 +202,13 @@ Prompt &mdash;&gt; [ Design Specification & System Contracts ] &mdash;&gt; [ Arc
 <div class="space-y-6">
 <div>
 <h4 class="text-lg font-bold text-gray-900 mb-2">1. Pre-Flight Architectural Verification</h4>
-<p>Before allowing the agent to edit application source files, the harness demands and validates a structured design specification. This includes:</p>
+<p>Antes de permitir que el agente edite los archivos fuente de la aplicación, el arnés exige y valida una especificación de diseño estructurada. Esto incluye:</p>
 <ul class="list-disc pl-5 space-y-2 mt-3">
 <li><strong>Interface Contracts:</strong> OpenAPI/JSON schemas, GraphQL types, or gRPC definitions.</li>
 <li><strong>State & Data Flow Diagrams:</strong> Entity-relationship models and explicit state machine maps.</li>
 <li><strong>System Component Boundaries:</strong> Clear declaration of modified files, added dependencies, and side effects.</li>
 </ul>
-<p class="mt-3">The harness validates this specification <em>before</em> any code generation occurs. If the proposed design violates system constraints, the harness rejects the specification at zero code-generation cost.</p>
+<p class="mt-3">El arnés valida esta especificación <em>antes</em> de que se genere cualquier código. Si el diseño propuesto infringe las restricciones del sistema, el arnés la rechaza sin ningún coste de generación de código.</p>
 
 <figure class="my-8">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
@@ -221,17 +221,17 @@ Prompt &mdash;&gt; [ Design Specification & System Contracts ] &mdash;&gt; [ Arc
 <div>
 <h4 class="text-lg font-bold text-gray-900 mb-2">2. Design-Level Guardrails (Contract Enforcers)</h4>
 <p>Instead of relying solely on post-compilation linters, a Think Design First harness evaluates code changes against the pre-approved design contract.</p>
-<p class="mt-2">If the agent attempts to modify an unapproved file or break an established API schema, the harness intercepts the operation immediately at the design constraint level, preventing architectural drift.</p>
+<p class="mt-2">Si el agente intenta modificar un archivo no aprobado o romper un esquema de API establecido, el arnés intercepta la operación de inmediato en el nivel de las restricciones de diseño y evita la deriva arquitectónica.</p>
 </div>
 
 <div>
 <h4 class="text-lg font-bold text-gray-900 mb-2">3. Bilateral Self-Correction</h4>
-<p>When an error occurs in a traditional harness, the assumption is always "the code is wrong." In a Think Design First harness, error feedback prompts a two-dimensional evaluation:</p>
+<p>Cuando ocurre un error en un arnés tradicional, la suposición es siempre «el código está mal». En un arnés Think Design First, la retroalimentación del error activa una evaluación en dos dimensiones:</p>
 <ol class="list-decimal pl-5 space-y-2 mt-3">
-<li><strong>Implementation Error:</strong> Did the code fail to implement the approved design contract?</li>
+<li><strong>Error de implementación:</strong> ¿el código no llegó a implementar el contrato de diseño aprobado?</li>
 <li><strong>Specification Error:</strong> Did unexpected runtime behavior reveal a flaw in the original design specification?</li>
 </ol>
-<p class="mt-3">By separating design intent from code execution, the harness can update the design specification first and then cleanly re-generate or refactor the implementation, avoiding patch-upon-patch anti-patterns.</p>
+<p class="mt-3">Al separar la intención de diseño de la ejecución del código, el arnés puede actualizar primero la especificación de diseño y luego regenerar o refactorizar la implementación de forma limpia, evitando los antipatrones de parche sobre parche.</p>
 </div>
 </div>
 </section>
@@ -381,8 +381,8 @@ Prompt &mdash;&gt; [ Design Specification & System Contracts ] &mdash;&gt; [ Arc
 
 <section>
 <h2 class="text-2xl font-bold text-gray-900 mb-4">5. Conclusion</h2>
-<p>As AI coding models increase in reasoning capacity, the primary bottleneck in automated software engineering is no longer code generation speed—it is <strong>architectural fidelity and systems control</strong>.</p>
-<p class="mt-4">Traditional, code-centric harnesses trap AI agents in reactive trial-and-error loops that lead to brittle systems and high maintenance overhead. The Think Design coding harness elevates the primary unit of AI collaboration from lines of syntax to architectural intent.</p>
+<p>A medida que los modelos de código con IA aumentan su capacidad de razonamiento, el principal cuello de botella de la ingeniería de software automatizada ya no es la velocidad de generación de código: es la <strong>fidelidad arquitectónica y el control de los sistemas</strong>.</p>
+<p class="mt-4">Los arneses tradicionales centrados en el código atrapan a los agentes de IA en bucles reactivos de ensayo y error que generan sistemas frágiles y un alto coste de mantenimiento. El arnés de código de Think Design eleva la unidad principal de colaboración con la IA de las líneas de sintaxis a la intención arquitectónica.</p>
 <p class="mt-4">By enforcing design validation, contract-driven guardrails, and structured system planning prior to code execution, Think Design provides the necessary foundation for scalable, deterministic, and enterprise-ready agentic software development.</p>
 </section>
 
@@ -396,7 +396,7 @@ Prompt &mdash;&gt; [ Design Specification & System Contracts ] &mdash;&gt; [ Arc
 <h3 class="text-lg font-bold text-gray-900 mb-2">Documentation</h3>
 <ul class="list-disc pl-5 space-y-2">
 <li>
-<strong>Think Designer:</strong> Think Design Mode focuses on upfront planning and blueprint mapping. Here, you interact with the AI to refine requirements, map out relational data objects, build business flows, define user roles, and establish integration maps. It acts as the structural brain of your system, ensuring your design is sound before any codebase files are generated.
+<strong>Think Designer:</strong> el modo Think Design se centra en la planificación previa y el mapeo del plano. Aquí usted interactúa con la IA para refinar requisitos, mapear objetos de datos relacionales, construir flujos de negocio, definir roles de usuario y establecer mapas de integración. Actúa como el cerebro estructural de su sistema y garantiza que el diseño sea sólido antes de generar ningún archivo de la base de código.
 </li>
 </ul>
 </div>
