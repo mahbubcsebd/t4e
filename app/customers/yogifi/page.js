@@ -1,29 +1,19 @@
 import Header from "@/components/layout/Header";
+import { getCustomersCopy } from "@/lib/i18n/customers";
+import { getCustomerStoryMetadata } from "@/lib/metadata";
 import Footer from "@/components/layout/Footer";
 import YogiFiStoryContent from "@/components/sections/customers/YogiFiStoryContent";
 
-export const metadata = {
-  title:
-    "How YogiFi designed and built its teacher portal with Think4Ever | Customer story",
-  description:
-    "With a new idea and limited resources, YogiFi's founder used Think4Ever to design the Smart Yoga teacher portal end to end, then carry it from requirements through code, testing and deployment.",
-  alternates: { canonical: "/customers/yogifi/" },
-  openGraph: {
-    title:
-      "How YogiFi designed and built its teacher portal with Think4Ever | Customer story",
-    description:
-      "With a new idea and limited resources, YogiFi's founder used Think4Ever to design the Smart Yoga teacher portal end to end, then carry it from requirements through code, testing and deployment.",
-    url: "https://think4ever.com/customers/yogifi/",
-    type: "article",
-  },
-};
+export const metadata = getCustomerStoryMetadata("en", "yogifi");
 
-export default function YogiFiCustomerPage() {
+// Also rendered by app/[lang]/customers/yogifi/page.js, which passes params.lang.
+export default async function YogiFiCustomerPage({ params }) {
+  const { lang = "en" } = (await params) ?? {};
   return (
     <div className="min-h-screen flex flex-col bg-background">
       <Header />
       <main className="flex-grow">
-        <YogiFiStoryContent />
+        <YogiFiStoryContent copy={getCustomersCopy(lang)} />
       </main>
       <Footer />
     </div>

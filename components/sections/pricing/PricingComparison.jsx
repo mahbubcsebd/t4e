@@ -223,7 +223,7 @@ export default function PricingComparison() {
           />
 
           <div className="overflow-x-auto border border-border/70 rounded-2xl bg-card shadow-sm relative z-10">
-            <table className="w-full text-left border-collapse min-w-[720px]">
+            <table className="w-full text-start border-collapse min-w-[720px]">
               <thead>
                 <tr className="border-b border-border/80 bg-muted/40">
                   <th className="p-4 sm:p-5 text-xs sm:text-sm font-bold uppercase tracking-wider text-muted-foreground w-[28%]">

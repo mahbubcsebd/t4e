@@ -55,7 +55,7 @@ export function GoogleIcon({ className = "w-4 h-4" }) {
 const InputError = ({ error, className = "" }) => {
   if (!error) return null;
   return (
-    <p className={`text-[11px] text-rose-500 font-bold mt-1.5 ml-1 ${className}`}>
+    <p className={`text-[11px] text-rose-500 font-bold mt-1.5 ms-1 ${className}`}>
       {error}
     </p>
   );
@@ -478,7 +478,7 @@ export default function AuthModal({
               </div>
             )}
 
-            <DialogHeader className="mb-3 sm:mb-5 gap-1 text-left">
+            <DialogHeader className="mb-3 sm:mb-5 gap-1 text-start">
               <DialogTitle className="text-xl sm:text-2xl font-extrabold text-foreground tracking-tight">
                 {authTab === "signup"
                   ? "Create your account"
@@ -631,7 +631,7 @@ export default function AuthModal({
                   disabled={loading}
                   className="w-full"
                 >
-                  {loading && <Loader2 className="w-4 h-4 animate-spin mr-2" />}
+                  {loading && <Loader2 className="w-4 h-4 animate-spin me-2" />}
                   Create account
                 </Button>
 
@@ -718,7 +718,7 @@ export default function AuthModal({
                   disabled={loading}
                   className="w-full"
                 >
-                  {loading && <Loader2 className="w-4 h-4 animate-spin mr-2" />}
+                  {loading && <Loader2 className="w-4 h-4 animate-spin me-2" />}
                   Sign in
                 </Button>
 
@@ -810,7 +810,7 @@ export default function AuthModal({
                       : "bg-muted/40 border border-border focus:border-primary focus:ring-2 focus:ring-primary/20",
                   ].join(" ")}
                 />
-                <InputError error={errors.otp} className="text-center ml-0" />
+                <InputError error={errors.otp} className="text-center ms-0" />
               </div>
 
               {/* Continue button (Rounded-full consistent design) */}
@@ -820,7 +820,7 @@ export default function AuthModal({
                 disabled={loading || otp.length !== 6}
                 className="w-full"
               >
-                {loading && <Loader2 className="w-4 h-4 animate-spin mr-2" />}
+                {loading && <Loader2 className="w-4 h-4 animate-spin me-2" />}
                 Continue
               </Button>
 
@@ -864,7 +864,7 @@ export default function AuthModal({
               <Button asChild size="lg" className="rounded-full">
                 <a href={`${PORTAL_CONFIG.PORTAL}/`}>
                   Go to the portal
-                  <ArrowRight className="w-4 h-4 ml-2" />
+                  <ArrowRight className="w-4 h-4 ms-2" />
                 </a>
               </Button>
             </div>

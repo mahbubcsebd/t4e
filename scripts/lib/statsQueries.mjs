@@ -1,3 +1,5 @@
+import { LOCALES } from "../../lib/i18n/config.js";
+
 // HogQL used by ../site-stats.mjs. Same SQL works in PostHog's SQL editor
 // after replacing {days} with a number.
 
@@ -5,8 +7,11 @@ const MARKETING_VIEWS = `event = '$pageview'
     AND properties.$host IN ('think4ever.com', 'www.think4ever.com')
     AND timestamp > now() - INTERVAL {days} DAY`;
 
+// Every site language (planned ones too) plus retired nl, so old traffic still groups.
+const LANG_PREFIXES = [...LOCALES.map((l) => l.code), "nl"].join("|");
+
 // First path segment after any language prefix: /es/price/ -> price.
-const SECTION = `splitByChar('/', replaceRegexpOne(properties.$pathname, '^/(es|nl|en)(/|$)', '/'))[2]`;
+const SECTION = `splitByChar('/', replaceRegexpOne(properties.$pathname, '^/(${LANG_PREFIXES})(/|$)', '/'))[2]`;
 
 export const REPORTS = [
   {

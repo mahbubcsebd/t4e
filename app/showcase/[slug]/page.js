@@ -1,6 +1,6 @@
 import { notFound } from "next/navigation";
 import ShowcaseAppPage from "@/components/sections/showcase/ShowcaseAppPage";
-import { getShowcaseApp, getShowcaseSlugs } from "@/lib/showcase/helpers";
+import { getShowcaseApp, getShowcaseSlugs } from "@/lib/showcase/data";
 import { buildShowcaseAppMetadata } from "@/lib/showcase/metadata";
 
 export const dynamicParams = false;

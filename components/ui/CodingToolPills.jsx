@@ -45,7 +45,7 @@ export default function CodingToolPills({ variant = "light", className = "", all
         {displayTools.map((tool, i) => (
           <div
             key={i}
-            className="group flex items-center gap-3 bg-[#ffffff0a] hover:bg-[#ffffff14] border border-[#ffffff1a] hover:border-[#07A7E1]/50 text-white text-[15px] font-semibold pr-6 pl-2 py-2 rounded-full backdrop-blur-md transition-all duration-300 hover:shadow-[0_8px_24px_rgba(7,167,225,0.15)] cursor-default hover:-translate-y-0.5"
+            className="group flex items-center gap-3 bg-[#ffffff0a] hover:bg-[#ffffff14] border border-[#ffffff1a] hover:border-[#07A7E1]/50 text-white text-[15px] font-semibold pe-6 ps-2 py-2 rounded-full backdrop-blur-md transition-all duration-300 hover:shadow-[0_8px_24px_rgba(7,167,225,0.15)] cursor-default hover:-translate-y-0.5"
           >
             <div className="flex items-center justify-center w-10 h-10 rounded-full bg-gradient-to-b from-white/10 to-transparent border border-white/10 shadow-inner group-hover:scale-105 transition-transform duration-300">
               <tool.icon className="w-5 h-5 text-[#38bdf8]" />
@@ -89,7 +89,7 @@ export default function CodingToolPills({ variant = "light", className = "", all
       {displayTools.map((tool, i) => (
         <div
           key={i}
-          className="group flex items-center gap-2.5 bg-card border border-border hover:border-primary/50 text-foreground text-[13px] font-semibold pr-4 pl-1.5 py-1.5 rounded-full transition-all duration-300 cursor-default shadow-sm"
+          className="group flex items-center gap-2.5 bg-card border border-border hover:border-primary/50 text-foreground text-[13px] font-semibold pe-4 ps-1.5 py-1.5 rounded-full transition-all duration-300 cursor-default shadow-sm"
         >
           <div className="flex items-center justify-center w-7 h-7 rounded-full bg-muted border border-border group-hover:scale-110 transition-transform duration-300">
             <tool.icon className="w-[15px] h-[15px] text-foreground" aria-hidden="true" role="presentation" />

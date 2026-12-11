@@ -371,8 +371,8 @@ hideThumbnail: true
 <table class="w-full text-left border-collapse">
 <thead>
 <tr class="bg-gray-50 border-b border-gray-200">
-<th class="py-3 px-4 font-semibold text-gray-900 border-r border-gray-200 w-2/5">Usted quiere</th>
-<th class="py-3 px-4 font-semibold text-gray-900">Haga esto</th>
+<th class="py-3 px-4 font-semibold text-gray-900 border-r border-gray-200 w-2/5"><strong>Usted quiere</strong></th>
+<th class="py-3 px-4 font-semibold text-gray-900"><strong>Haga esto</strong></th>
 </tr>
 </thead>
 <tbody class="divide-y divide-gray-200">

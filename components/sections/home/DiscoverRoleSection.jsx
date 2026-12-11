@@ -107,7 +107,7 @@ function RoleCard({ role, index, roleLabel, useLabel, moreLabel, onOpen }) {
         type="button"
         onClick={() => onOpen(index)}
         aria-haspopup="dialog"
-        className="relative h-full w-full text-left cursor-pointer rounded-xl rounded-tl-none bg-[#fbf6ec] border border-[#e6d6b8] p-5 sm:p-6 flex flex-col transition-all duration-300 group-hover:-translate-y-1 group-hover:shadow-xl group-hover:shadow-[#093cad]/10 group-hover:border-primary/40 focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-primary"
+        className="relative h-full w-full text-start cursor-pointer rounded-xl rounded-tl-none bg-[#fbf6ec] border border-[#e6d6b8] p-5 sm:p-6 flex flex-col transition-all duration-300 group-hover:-translate-y-1 group-hover:shadow-xl group-hover:shadow-[#093cad]/10 group-hover:border-primary/40 focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-primary"
       >
         <span className="flex items-start justify-between gap-4 mb-5">
           <span>
@@ -173,7 +173,7 @@ function RoleSwipeCard({ role, index, moreLabel, onOpen }) {
       type="button"
       onClick={() => onOpen(index)}
       aria-haspopup="dialog"
-      className="group relative flex min-h-[168px] w-[78%] shrink-0 snap-start scroll-ml-4 cursor-pointer flex-col overflow-hidden rounded-2xl border border-[#e6d6b8] bg-[#fbf6ec] p-4 text-left shadow-sm shadow-[#093cad]/5 transition-transform duration-200 active:scale-[0.98] focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-primary"
+      className="group relative flex min-h-[168px] w-[78%] shrink-0 snap-start scroll-ml-4 cursor-pointer flex-col overflow-hidden rounded-2xl border border-[#e6d6b8] bg-[#fbf6ec] p-4 text-start shadow-sm shadow-[#093cad]/5 transition-transform duration-200 active:scale-[0.98] focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-primary"
     >
       {/* Oversized number as a quiet backdrop gives each card a clear identity */}
       <span
@@ -300,7 +300,7 @@ function RoleDialog({ role, index, t, guideHref, onStart, onOpenChange }) {
             </button>
           </div>
 
-          <blockquote className="border-l-[3px] border-primary py-1 pl-3.5 text-base sm:text-lg font-medium text-foreground">
+          <blockquote className="border-l-[3px] border-primary py-1 ps-3.5 text-base sm:text-lg font-medium text-foreground">
             {role.question}
           </blockquote>
 
@@ -324,7 +324,7 @@ function RoleDialog({ role, index, t, guideHref, onStart, onOpenChange }) {
             <span className="text-[10px] font-bold uppercase tracking-[0.2em] text-[#8a7a5c]">
               {t('discoverRole.routineLabel')}
             </span>
-            <ol className="mt-2 grid list-decimal gap-2 pl-5 text-sm sm:text-[15px] leading-relaxed text-muted-foreground marker:font-bold marker:text-primary">
+            <ol className="mt-2 grid list-decimal gap-2 ps-5 text-sm sm:text-[15px] leading-relaxed text-muted-foreground marker:font-bold marker:text-primary">
               {role.routine.map((step) => (
                 <li key={step}>{step}</li>
               ))}

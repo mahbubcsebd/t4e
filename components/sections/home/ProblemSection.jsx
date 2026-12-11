@@ -67,7 +67,7 @@ export default function ProblemSection() {
               </div>
 
               {/* Content */}
-              <div className="p-8 sm:p-10 flex-1 flex flex-col items-center text-center md:items-start md:text-left">
+              <div className="p-8 sm:p-10 flex-1 flex flex-col items-center text-center md:items-start md:text-start">
                 <div className="flex items-center justify-center md:justify-start gap-3 mb-5">
                   <span className="text-[10px] font-bold text-foreground uppercase tracking-widest bg-muted px-3 py-1 rounded-full border border-border">
                     {t("problem.card1Tag")}
@@ -117,7 +117,7 @@ export default function ProblemSection() {
               </div>
 
               {/* Content */}
-              <div className="p-8 sm:p-10 flex-1 flex flex-col items-center text-center md:items-start md:text-left">
+              <div className="p-8 sm:p-10 flex-1 flex flex-col items-center text-center md:items-start md:text-start">
                 <div className="flex items-center justify-center md:justify-start gap-3 mb-5">
                   <span className="text-[10px] font-bold text-foreground uppercase tracking-widest bg-muted px-3 py-1 rounded-full border border-border">
                     {t("problem.card2Tag")}
@@ -173,7 +173,7 @@ export default function ProblemSection() {
               </div>
 
               {/* Content */}
-              <div className="p-8 sm:p-10 flex-1 flex flex-col items-center text-center md:items-start md:text-left">
+              <div className="p-8 sm:p-10 flex-1 flex flex-col items-center text-center md:items-start md:text-start">
                 <div className="flex items-center justify-center md:justify-start gap-3 mb-5">
                   <span className="text-[10px] font-bold text-foreground uppercase tracking-widest bg-muted px-3 py-1 rounded-full border border-border">
                     {t("problem.card3Tag")}

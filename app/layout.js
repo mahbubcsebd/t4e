@@ -6,6 +6,7 @@ import { ThemeProvider } from "@/components/theme-provider";
 import Script from "next/script";
 import { NEWS_TICKER_STORAGE_KEY } from "@/lib/newsTicker";
 import ChunkErrorHandler from "@/components/chunk-error-handler";
+import { NON_DEFAULT_LANGS, ENABLED_LOCALES } from "@/lib/i18n/config";
 
 
 const dmSans = DM_Sans({
@@ -45,17 +46,17 @@ export const metadata = {
   },
 };
 
+// Built from lib/i18n/config.js, e.g. /^\/(es)(\/|$)/ today.
+const RTL_LANGS = ENABLED_LOCALES.filter((l) => l.dir === "rtl").map((l) => l.code);
+const LANG_SCRIPT = String.raw`var m=location.pathname.match(/^\/(${NON_DEFAULT_LANGS.join("|")})(\/|$)/);if(m){document.documentElement.lang=m[1];if(${JSON.stringify(RTL_LANGS)}.indexOf(m[1])>-1)document.documentElement.dir="rtl";}`;
+
 export default function RootLayout({ children }) {
   return (
     <html lang="en" data-scroll-behavior="smooth" className={`${dmSans.variable} h-full antialiased scroll-smooth`} suppressHydrationWarning>
       <head>
         <meta name="google" content="notranslate" />
-        {/* Static export has one root <html>; set lang for /es/ and /nl/ before paint. */}
-        <script
-          dangerouslySetInnerHTML={{
-            __html: "var m=location.pathname.match(/^\\/(es|nl)(\\/|$)/);if(m)document.documentElement.lang=m[1];",
-          }}
-        />
+        {/* Static export has one root <html>; set lang/dir for other languages before paint. */}
+        <script dangerouslySetInnerHTML={{ __html: LANG_SCRIPT }} />
         {/* A dismissed news bar is hidden before first paint, so it never flashes back in. */}
         <script
           dangerouslySetInnerHTML={{

@@ -102,7 +102,7 @@ export default function BlogGridSection({ posts }) {
                   placeholder={t("blogPage.searchPlaceholder")}
                   value={search}
                   onChange={(e) => setSearch(e.target.value)}
-                  className="w-full pl-11 pr-5 py-3.5 rounded-xl border border-border/80 bg-white/50 backdrop-blur-sm text-sm focus:outline-none focus:border-primary focus:ring-4 focus:ring-primary/10 transition-all shadow-sm placeholder:text-muted-foreground/60"
+                  className="w-full ps-11 pe-5 py-3.5 rounded-xl border border-border/80 bg-white/50 backdrop-blur-sm text-sm focus:outline-none focus:border-primary focus:ring-4 focus:ring-primary/10 transition-all shadow-sm placeholder:text-muted-foreground/60"
                 />
                 <Search className="w-5 h-5 text-foreground absolute left-4 top-3.5 group-focus-within:text-foreground transition-colors" />
               </div>

@@ -16,12 +16,12 @@ function FaqItem({ item, openId, toggleFaq }) {
     <div className="border-b border-border/50 last:border-b-0 group/item">
       <button
         onClick={() => toggleFaq(item.id)}
-        className="w-full flex items-center justify-between py-5 md:py-6 text-left cursor-pointer group"
+        className="w-full flex items-center justify-between py-5 md:py-6 text-start cursor-pointer group"
         aria-expanded={isOpen}
         aria-label={isOpen ? "Collapse question: " + item.question : "Expand question: " + item.question}
       >
         <span
-          className={`font-medium text-base md:text-lg pr-6 transition-colors duration-300 ${
+          className={`font-medium text-base md:text-lg pe-6 transition-colors duration-300 ${
             isOpen
               ? 'text-foreground'
               : 'text-foreground group-hover:text-primary'
@@ -47,7 +47,7 @@ function FaqItem({ item, openId, toggleFaq }) {
         }`}
       >
         <div className="overflow-hidden">
-          <div className="pb-6 text-[15px] md:text-base text-foreground/80 leading-relaxed md:pr-14">
+          <div className="pb-6 text-[15px] md:text-base text-foreground/80 leading-relaxed md:pe-14">
             {item.answer}
           </div>
         </div>

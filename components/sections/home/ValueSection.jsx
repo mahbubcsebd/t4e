@@ -82,7 +82,7 @@ export default function ValueSection() {
               </div>
 
               {/* Content */}
-              <div className="p-8 sm:p-10 flex-1 bg-transparent flex flex-col items-center text-center md:items-start md:text-left">
+              <div className="p-8 sm:p-10 flex-1 bg-transparent flex flex-col items-center text-center md:items-start md:text-start">
                 <div className="flex items-center justify-center md:justify-start gap-2 sm:gap-3 mb-5 max-md:hidden">
                   <div className="p-2 sm:p-2.5 bg-card rounded-lg border border-border">
                     <Eye className="w-4 h-4 sm:w-5 sm:h-5 text-foreground" />
@@ -114,7 +114,7 @@ export default function ValueSection() {
                   </div>
                 </div>
               </div>
-              <div className="p-8 sm:p-10 flex-1 bg-transparent flex flex-col items-center text-center md:items-start md:text-left">
+              <div className="p-8 sm:p-10 flex-1 bg-transparent flex flex-col items-center text-center md:items-start md:text-start">
                 <div className="flex items-center justify-center md:justify-start gap-2 sm:gap-3 mb-5 max-md:hidden">
                   <div className="p-2 sm:p-2.5 bg-card rounded-lg border border-border">
                     <ShieldCheck className="w-4 h-4 sm:w-5 sm:h-5 text-foreground" />
@@ -146,7 +146,7 @@ export default function ValueSection() {
                   </div>
                 </div>
               </div>
-              <div className="p-8 sm:p-10 flex-1 bg-transparent flex flex-col items-center text-center md:items-start md:text-left">
+              <div className="p-8 sm:p-10 flex-1 bg-transparent flex flex-col items-center text-center md:items-start md:text-start">
                 <div className="flex items-center justify-center md:justify-start gap-2 sm:gap-3 mb-5 max-md:hidden">
                   <div className="p-2 sm:p-2.5 bg-card rounded-lg border border-border">
                     <SlidersHorizontal className="w-4 h-4 sm:w-5 sm:h-5 text-foreground" />

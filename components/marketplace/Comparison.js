@@ -44,7 +44,7 @@ export default function MarketplaceComparison() {
           <MarketplaceSectionHeader title={t('marketplace.comparison.title', 'Why Think4Ever Marketplace')} />
 
           <div className="mt-10 overflow-x-auto rounded-xl border border-border/70">
-            <table className="w-full text-left border-collapse min-w-[600px]">
+            <table className="w-full text-start border-collapse min-w-[600px]">
               <thead>
                 <tr className="bg-muted/50 border-b border-border/70">
                   <th className="p-4 md:p-6 font-semibold text-foreground w-1/4"><span className="sr-only">Feature</span></th>
@@ -59,7 +59,7 @@ export default function MarketplaceComparison() {
               <tbody className="divide-y divide-border/70">
                 {comparisonData.map((row, idx) => (
                   <tr key={idx} className="hover:bg-muted/30 transition-colors">
-                    <th scope="row" className="p-4 md:p-6 font-medium text-foreground align-top text-left">
+                    <th scope="row" className="p-4 md:p-6 font-medium text-foreground align-top text-start">
                       {row.feature}
                     </th>
                     <td className="p-4 md:p-6 text-muted-foreground align-top border-l border-border/70">

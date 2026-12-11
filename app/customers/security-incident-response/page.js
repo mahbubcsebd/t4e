@@ -1,29 +1,19 @@
 import Header from "@/components/layout/Header";
+import { getCustomersCopy } from "@/lib/i18n/customers";
+import { getCustomerStoryMetadata } from "@/lib/metadata";
 import Footer from "@/components/layout/Footer";
 import SecurityStoryContent from "@/components/sections/customers/SecurityStoryContent";
 
-export const metadata = {
-  title:
-    "From zero documentation to incident-ready: how a security analyst uses Think4Ever | Customer story",
-  description:
-    "Jake Williams is a developer and security analyst who uses Think4Ever to generate the architecture, user flows and data flow diagrams security teams need, straight from the codebase.",
-  alternates: { canonical: "/customers/security-incident-response/" },
-  openGraph: {
-    title:
-      "From zero documentation to incident-ready: how a security analyst uses Think4Ever | Customer story",
-    description:
-      "Jake Williams is a developer and security analyst who uses Think4Ever to generate the architecture, user flows and data flow diagrams security teams need, straight from the codebase.",
-    url: "https://think4ever.com/customers/security-incident-response/",
-    type: "article",
-  },
-};
+export const metadata = getCustomerStoryMetadata("en", "security-incident-response");
 
-export default function SecurityCustomerPage() {
+// Also rendered by app/[lang]/customers/security-incident-response/page.js, which passes params.lang.
+export default async function SecurityCustomerPage({ params }) {
+  const { lang = "en" } = (await params) ?? {};
   return (
     <div className="min-h-screen flex flex-col bg-background">
       <Header />
       <main className="flex-grow">
-        <SecurityStoryContent />
+        <SecurityStoryContent copy={getCustomersCopy(lang)} />
       </main>
       <Footer />
     </div>

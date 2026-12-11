@@ -5,10 +5,11 @@ import { getAllPosts } from "@/lib/markdown";
 import { getAllTutorials } from "@/lib/tutorials";
 import { hasTranslation } from "@/lib/contentSeo";
 import { SHOWCASE_APPS } from "@/lib/showcase/apps";
+import { ENABLED_LANGS, localePath } from "@/lib/i18n/config";
 
 export const dynamic = "force-static";
 
-const LANGS = ["en", "es"];
+const LANGS = ENABLED_LANGS;
 
 // One folder per story under app/customers/.
 const CUSTOMER_SLUGS = ["ey", "insignian-homes", "security-incident-response", "yogifi"];
@@ -35,10 +36,8 @@ const STATIC_ROUTES = [
   "terms-and-conditions",
 ];
 
-const localizedUrl = (lang, path) => {
-  const prefix = lang === "en" ? "" : `/${lang}`;
-  return `${SITE_URL}${prefix}${path ? `/${path}` : ""}/`;
-};
+const localizedUrl = (lang, path) =>
+  `${SITE_URL}${localePath(lang, path ? `/${path}/` : "/")}`;
 
 // Pages without their own date share the build date.
 const BUILD_DATE = toIsoDate(new Date());

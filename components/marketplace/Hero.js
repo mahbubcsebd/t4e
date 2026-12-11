@@ -20,7 +20,7 @@ export default function MarketplaceHero() {
       <MarketplaceContainer>
         <div className="flex flex-col lg:flex-row items-center gap-8 lg:gap-10">
           <div
-            className="flex-1 flex flex-col items-center lg:items-start text-center lg:text-left w-full max-w-2xl mx-auto lg:max-w-none"
+            className="flex-1 flex flex-col items-center lg:items-start text-center lg:text-start w-full max-w-2xl mx-auto lg:max-w-none"
           >
             <span
                style={{ "--delay": "0.15s" }} className="animate-fade-up inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-muted text-foreground text-xs font-bold tracking-wide mb-4 border border-border"
@@ -50,7 +50,7 @@ export default function MarketplaceHero() {
                 className="w-full sm:w-auto cursor-pointer"
               >
                 {t('marketplace.hero.findTalent', 'Find Talent')}
-                <ArrowRight className="w-4 h-4 ml-1.5 inline" />
+                <ArrowRight className="w-4 h-4 ms-1.5 inline" />
               </Button>
 
               <Button

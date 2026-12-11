@@ -11,20 +11,17 @@ import {
   ArrowRight,
   Quote,
 } from "lucide-react";
-import { customersTranslations } from "@/lib/i18n/customersTranslations";
+import { localePath } from "@/lib/i18n/config";
 
-export default function CustomersIndexContent() {
+// copy = lib/i18n/customers/{lang}.js, passed by the server page so only one language ships.
+export default function CustomersIndexContent({ copy }) {
   const { language } = useLanguage();
   const { openAuthModal } = useAuthModal();
-  const dict = customersTranslations[language === "es" ? "es" : "en"];
+  const dict = copy;
   const t = dict.index;
   const common = dict.common;
 
-  const localizeHref = (href) => {
-    if (!href.startsWith("/")) return href;
-    if (language === "en") return href;
-    return `/${language}${href}`;
-  };
+  const localizeHref = (href) => (href.startsWith("/") ? localePath(language, href) : href);
 
   return (
     <div className="py-6 md:py-10 space-y-8 sm:space-y-12">
@@ -79,7 +76,7 @@ export default function CustomersIndexContent() {
                 <Button asChild size="lg" className="rounded-full">
                   <a href={localizeHref("/customers/ey/")}>
                     {t.featuredBtn}
-                    <ArrowRight className="w-4 h-4 ml-1" />
+                    <ArrowRight className="w-4 h-4 ms-1" />
                   </a>
                 </Button>
               </div>
@@ -106,7 +103,7 @@ export default function CustomersIndexContent() {
       <section>
         <SectionCard>
           <Container className="bg-white border border-border/80 rounded-2xl p-6 sm:p-10 shadow-xs">
-            <div className="mb-8 text-center sm:text-left">
+            <div className="mb-8 text-center sm:text-start">
               <h2 className="text-2xl sm:text-3xl font-extrabold text-foreground tracking-tight">
                 {t.fitTitle}
               </h2>
@@ -174,7 +171,7 @@ export default function CustomersIndexContent() {
       <section>
         <SectionCard>
           <Container className="bg-white border border-border/80 rounded-2xl p-6 sm:p-10 shadow-xs">
-            <div className="mb-8 text-center sm:text-left">
+            <div className="mb-8 text-center sm:text-start">
               <span className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-[11px] font-bold tracking-wider uppercase bg-[#F4F6FA] text-foreground border border-[#DCE3EF] mb-3">
                 <span className="w-1.5 h-1.5 rounded-full bg-[#FF7A1A]"></span>
                 {t.quotesEyebrow}
@@ -240,7 +237,7 @@ export default function CustomersIndexContent() {
       <section>
         <SectionCard>
           <Container className="bg-white border border-border/80 rounded-2xl p-6 sm:p-10 shadow-xs">
-            <div className="max-w-2xl space-y-3 text-center sm:text-left">
+            <div className="max-w-2xl space-y-3 text-center sm:text-start">
               <h2 className="text-2xl sm:text-3xl font-extrabold text-foreground">
                 {t.nextStoryTitle}
               </h2>

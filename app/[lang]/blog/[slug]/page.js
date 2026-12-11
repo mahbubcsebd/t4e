@@ -9,7 +9,8 @@ import Footer from "@/components/layout/Footer";
 import SectionCard from "@/components/layout/SectionCard";
 import Container from "@/components/layout/Container";
 import JsonLd from "@/components/JsonLd";
-import { contentAlternates, seoText } from "@/lib/contentSeo";
+import { contentAlternates, hasTranslation, seoText } from "@/lib/contentSeo";
+import { NON_DEFAULT_LANGS, localePath } from "@/lib/i18n/config";
 import { buildArticleLd, toIsoDate } from "@/lib/jsonLd";
 
 export const dynamicParams = false;
@@ -18,7 +19,7 @@ export async function generateMetadata(props) {
   const params = await props.params;
   const { lang, slug } = params;
 
-  if (lang !== "es") return {};
+  if (!NON_DEFAULT_LANGS.includes(lang)) return {};
 
   const post = getPostBySlug(slug, lang);
   if (!post) return {};
@@ -33,7 +34,7 @@ export async function generateMetadata(props) {
     title,
     description,
     alternates: {
-      canonical: `/${lang}/blog/${post.canonicalSlug || slug}/`,
+      canonical: localePath(lang, `/blog/${post.canonicalSlug || slug}/`),
       languages: contentAlternates("blog", post.canonicalSlug || slug),
     },
     openGraph: {
@@ -51,28 +52,24 @@ export async function generateMetadata(props) {
 }
 
 export async function generateStaticParams() {
-  const langs = ["es"];
-  const params = [];
-
-  for (const lang of langs) {
-    // Posts without a translation fall back to EN, so every EN slug needs a route too.
+  // Only real translations get a page (no English copies under /xx/).
+  // getAllPosts("en") also lists alias slugs; hasTranslation resolves them.
+  return NON_DEFAULT_LANGS.flatMap((lang) => {
     const slugs = new Set([
       ...getAllPosts("en").map((post) => post.slug),
       ...getAllPosts(lang).map((post) => post.slug),
     ]);
-    for (const slug of slugs) {
-      params.push({ lang, slug });
-    }
-  }
-
-  return params;
+    return [...slugs]
+      .filter((slug) => hasTranslation("blog", slug, lang))
+      .map((slug) => ({ lang, slug }));
+  });
 }
 
 export default async function TranslatedBlogDetailPage(props) {
   const params = await props.params;
   const { lang, slug } = params;
 
-  if (lang !== "es") {
+  if (!NON_DEFAULT_LANGS.includes(lang)) {
     notFound();
   }
 
@@ -85,7 +82,7 @@ export default async function TranslatedBlogDetailPage(props) {
 
   // Translated dates don't parse, so take the date from the EN post.
   const enPost = getPostBySlug(slug, "en");
-  const canonicalUrl = `https://think4ever.com/${lang}/blog/${post.canonicalSlug || slug}/`;
+  const canonicalUrl = `https://think4ever.com${localePath(lang, `/blog/${post.canonicalSlug || slug}/`)}`;
   const imageUrl = post.image
     ? post.image.startsWith("http") ? post.image : `https://think4ever.com${post.image}`
     : undefined;

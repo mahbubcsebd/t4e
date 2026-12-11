@@ -1,0 +1,94 @@
+# Style per language
+
+All languages:
+- Formal register, B2B and confident. Short sentences.
+- No exclamation marks unless English has one.
+- Prices stay in the English currency and amount (e.g. `$29`). Only the formatting follows the language, and only where code formats it (`dateLocale` in `lib/i18n/config.js`).
+- Dates written in prose follow the local format below. Frontmatter `date` is never changed.
+- Buttons and calls to action: use the form given per language. Keep it the same across the site.
+
+## es Spanish
+- Register: **usted** ("Regístrese", "su proyecto").
+- Buttons: infinitive or usted imperative, matching existing es.json.
+- Punctuation: opening ¿ and ¡. Quotes « » or " " as in existing text.
+- Date: 10 de diciembre de 2026.
+
+## fr French
+- Register: **vous**.
+- Buttons: infinitive ("Commencer", "Créer mon plan").
+- Punctuation: non-breaking space before : ; ? ! and inside « guillemets ».
+- Date: 10 décembre 2026. Numbers: 1 000,50.
+
+## de German
+- Register: **Sie** (capitalized, also Ihr/Ihnen).
+- Buttons: infinitive ("Jetzt starten", "Bauplan erstellen").
+- Nouns: capitalized. Compounds: hyphenate English parts (KI-App-Builder, Coding-Agent).
+- Quotes: „…".
+- Date: 10. Dezember 2026. Numbers: 1.000,50.
+
+## it Italian
+- Register: **Lei** in prose ("il Suo progetto" may be written lowercase "suo" in modern UI; pick lowercase and stay consistent).
+- Buttons: infinitive ("Iniziare" is stiff; use noun or infinitive like "Crea il blueprint" → prefer "Creare il blueprint").
+- Quotes: « » or " ".
+- Date: 10 dicembre 2026. Numbers: 1.000,50.
+
+## id Indonesian (Bahasa Indonesia)
+- Register: **Anda** (capital A).
+- Buttons: imperative verb ("Mulai", "Buat blueprint").
+- No plurals by reduplication unless needed. Keep sentences plain.
+- Date: 10 Desember 2026. Numbers: 1.000,50.
+
+## tr Turkish
+- Register: **siz** ("projenizi", "-iniz" endings).
+- Buttons: infinitive/noun ("Başlayın", "Plan oluştur" → prefer polite "Plan oluşturun").
+- Apostrophe before suffixes on proper names: Think4Ever'ı, GitHub'a.
+- Date: 10 Aralık 2026. Numbers: 1.000,50.
+
+## vi Vietnamese
+- Register: **quý vị** for a general audience, **bạn** is too casual. In UI microcopy, drop the pronoun.
+- Buttons: verb first ("Bắt đầu", "Tạo bản thiết kế").
+- Keep every diacritic. Never strip tones.
+- Date: 10 tháng 12, 2026. Numbers: 1.000,50.
+
+## da Danish
+- Register: **du** with a polite, professional tone. Formal "De" reads as old-fashioned in Danish B2B. Confirmed by the user (11 Dec 2026): use du.
+- Buttons: imperative ("Kom i gang", "Opret blueprint").
+- Compounds written together (kodningsagent).
+- Date: 10. december 2026. Numbers: 1.000,50.
+
+## sv Swedish
+- Register: **du** with a professional tone. "Ni" reads as old-fashioned in Sweden. Confirmed by the user (11 Dec 2026): use du.
+- Buttons: imperative ("Kom igång", "Skapa blueprint").
+- Date: 10 december 2026. Numbers: 1 000,50.
+
+## fi Finnish
+- Register: neutral formal. Avoid pronouns where possible (passive or infinitive), else **te**.
+- Buttons: imperative or noun ("Aloita", "Luo blueprint").
+- Inflect foreign names with a colon after abbreviations (API:n, MCP:tä) and a plain suffix after words (GitHubiin).
+- Date: 10. joulukuuta 2026. Numbers: 1 000,50.
+
+## bg Bulgarian
+- Register: **Вие** (capitalized when addressing the reader).
+- Buttons: imperative plural ("Започнете", "Създайте план").
+- Quotes: „…". Cyrillic only. Never mix Latin look-alike letters.
+- Date: 10 декември 2026 г. Numbers: 1 000,50.
+
+## ja Japanese
+- Register: **です・ます** in prose. UI buttons use short noun or verb forms ("始める", "ブループリントを作成").
+- No spaces between Japanese words. One half-width space between Japanese and Latin words is optional; follow the existing style in the file (prefer none: "Think4Everで").
+- Punctuation: 「」 for quotes, 、 。, full-width ！？ only if English uses them.
+- Use katakana for loan words given in the glossary. Don't add furigana.
+- Date: 2026年12月10日. Numbers: 1,000.50.
+
+## ko Korean
+- Register: **합니다체** for prose, **-세요** for instructions and buttons ("시작하세요" or short "시작하기").
+- Spacing (띄어쓰기) per standard Korean rules.
+- Date: 2026년 12월 10일. Numbers: 1,000.50.
+
+## ar Arabic (RTL)
+- Register: Modern Standard Arabic, formal, addressing the reader in the masculine/plural-neutral form common in software ("ابدأ", or plural "ابدؤوا" for headings addressed to teams; pick one per file and keep it).
+- Keep Latin product names and code left-to-right inside the Arabic sentence. Never transliterate brand names.
+- Use Arabic punctuation: ، ؛ ؟. Western digits (0-9) for prices, versions and code. Arabic-Indic digits are not used.
+- Do not add tatweel (ـ) or diacritics (tashkeel) except where needed to disambiguate.
+- Date: 10 ديسمبر 2026.
+- Check the rendered page: text is right-aligned, and lists, arrows and the menu are mirrored.

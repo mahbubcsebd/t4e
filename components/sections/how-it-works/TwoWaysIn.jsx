@@ -87,7 +87,7 @@ export default function TwoWaysIn() {
                     <Link href={localizeHref("/code-to-design/")}>
                       {t("howItWorksPage.explorePath1") ||
                         "Explore Code to Design"}
-                      <ArrowRight className="w-4 h-4 ml-2" />
+                      <ArrowRight className="w-4 h-4 ms-2" />
                     </Link>
                   </Button>
                 </div>
@@ -153,7 +153,7 @@ export default function TwoWaysIn() {
                     <Link href={localizeHref("/design-to-code/")}>
                       {t("howItWorksPage.explorePath2") ||
                         "Explore Design to Code"}
-                      <ArrowRight className="w-4 h-4 ml-2" />
+                      <ArrowRight className="w-4 h-4 ms-2" />
                     </Link>
                   </Button>
                 </div>

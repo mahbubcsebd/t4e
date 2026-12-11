@@ -45,6 +45,9 @@ function HighlightedTitle({ title, word }) {
   );
 }
 
+// The desktop language menu switches to two columns above this many languages.
+const LANG_COLUMNS_THRESHOLD = 6;
+
 export default function Header() {
   const { t, language, setLanguage, availableLanguages, getLocalizedPathname } =
     useLanguage();
@@ -745,15 +748,13 @@ export default function Header() {
             </button>
 
             <div
-              className={`absolute right-0 top-full mt-1 w-36 bg-white rounded-2xl shadow-[0_8px_30px_rgb(0,0,0,0.08)] border border-border py-2 z-50 transition-all duration-200 ${
+              className={`absolute right-0 top-full mt-1 ${availableLanguages.length > LANG_COLUMNS_THRESHOLD ? 'w-80 grid grid-cols-2' : 'w-36'} max-h-[70vh] overflow-y-auto bg-white rounded-2xl shadow-[0_8px_30px_rgb(0,0,0,0.08)] border border-border py-2 z-50 transition-all duration-200 ${
                 langDropdownOpen
                   ? 'opacity-100 visible translate-y-0'
                   : 'opacity-0 invisible -translate-y-2'
               }`}
             >
-              {availableLanguages
-                .filter((l) => !l.hidden)
-                .map((lang) => {
+              {availableLanguages.map((lang) => {
                   const targetHref = getLocalizedPathname
                     ? getLocalizedPathname(lang.code, pathname, language)
                     : '#';
@@ -773,15 +774,15 @@ export default function Header() {
                       aria-label={`Change language to ${lang.name}`}
                     >
                       <div className="flex items-center gap-2">
-                        <Image
-                          src={`https://flagcdn.com/w20/${lang.code === 'en' ? 'us' : lang.code}.png`}
+                        {lang.flag && (<Image
+                          src={`https://flagcdn.com/w20/${lang.flag}.png`}
                           alt={lang.name}
                           width={18}
                           height={13}
                           unoptimized
                           className="w-[18px] h-[13px] shadow-[0_0_2px_rgba(0,0,0,0.2)] object-cover"
-                        />
-                        <span translate="no">{lang.name}</span>
+                        />)}
+                        <span translate="no" lang={lang.htmlLang}>{lang.name}</span>
                       </div>
                       {language === lang.code && (
                         <span className="text-primary text-xs">✓</span>
@@ -840,7 +841,7 @@ export default function Header() {
             <div className="flex flex-col gap-0">
               <button
                 onClick={() => setMobileHowItWorksOpen(!mobileHowItWorksOpen)}
-                className="flex items-center justify-between text-[15px] font-semibold text-[#314865] w-full text-left py-2.5"
+                className="flex items-center justify-between text-[15px] font-semibold text-[#314865] w-full text-start py-2.5"
                 aria-label="Toggle mobile Product menu"
               >
                 <span>{t('nav.product', 'Product')}</span>
@@ -849,7 +850,7 @@ export default function Header() {
 </div>
               </button>
               <Collapse open={mobileHowItWorksOpen}>
-                    <div className="flex flex-col gap-3 pl-4 border-l-2 border-border/50 ml-1 pb-2 pt-1">
+                    <div className="flex flex-col gap-3 ps-4 border-l-2 border-border/50 ms-1 pb-2 pt-1">
                       <Link
                         href={localizeHref('/how-it-works')}
                         onClick={() => setMobileMenuOpen(false)}
@@ -924,7 +925,7 @@ export default function Header() {
             <div className="flex flex-col gap-0">
               <button
                 onClick={() => setMobileResourcesOpen(!mobileResourcesOpen)}
-                className="flex items-center justify-between text-[15px] font-semibold text-[#314865] w-full text-left py-2.5"
+                className="flex items-center justify-between text-[15px] font-semibold text-[#314865] w-full text-start py-2.5"
                 aria-label="Toggle mobile Resources menu"
               >
                 <span>{t('nav.resources')}</span>
@@ -933,7 +934,7 @@ export default function Header() {
 </div>
               </button>
               <Collapse open={mobileResourcesOpen}>
-                    <div className="flex flex-col gap-3 pl-4 border-l-2 border-border/50 ml-1 pb-2 pt-1">
+                    <div className="flex flex-col gap-3 ps-4 border-l-2 border-border/50 ms-1 pb-2 pt-1">
                       {/* Resource Library link removed per request */}
                       <Link
                         href={localizeHref('/customers')}
@@ -970,7 +971,7 @@ export default function Header() {
             <div className="flex flex-col gap-0">
               <button
                 onClick={() => setMobileDocsOpen(!mobileDocsOpen)}
-                className="flex items-center justify-between text-[15px] font-semibold text-[#314865] w-full text-left py-2.5"
+                className="flex items-center justify-between text-[15px] font-semibold text-[#314865] w-full text-start py-2.5"
                 aria-label="Toggle mobile Docs menu"
               >
                 <span>{t('nav.docs')}</span>
@@ -979,7 +980,7 @@ export default function Header() {
 </div>
               </button>
               <Collapse open={mobileDocsOpen}>
-                    <div className="flex flex-col gap-3 pl-4 border-l-2 border-border/50 ml-1 pb-2 pt-1">
+                    <div className="flex flex-col gap-3 ps-4 border-l-2 border-border/50 ms-1 pb-2 pt-1">
                       {docsLinks.map((doc, idx) => (
                         <Link
                           key={idx}
@@ -999,7 +1000,7 @@ export default function Header() {
             <div className="flex flex-col gap-0">
               <button
                 onClick={() => setMobileTutorialsOpen(!mobileTutorialsOpen)}
-                className="flex items-center justify-between text-[15px] font-semibold text-[#314865] w-full text-left py-2.5"
+                className="flex items-center justify-between text-[15px] font-semibold text-[#314865] w-full text-start py-2.5"
                 aria-label="Toggle mobile Tutorials menu"
               >
                 <span>{t('nav.tutorialsMenu.title', 'Tutorials')}</span>
@@ -1008,7 +1009,7 @@ export default function Header() {
 </div>
               </button>
               <Collapse open={mobileTutorialsOpen}>
-                    <div className="flex flex-col gap-3 pl-4 border-l-2 border-border/50 ml-1 pb-2 pt-1">
+                    <div className="flex flex-col gap-3 ps-4 border-l-2 border-border/50 ms-1 pb-2 pt-1">
                       {tutorialsLinks.map((tut, idx) => (
                         <a
                           key={idx}
@@ -1063,9 +1064,7 @@ export default function Header() {
                 {t('nav.language', 'Language')}
               </p>
               <div className="grid grid-cols-2 gap-2">
-                {availableLanguages
-                  .filter((l) => !l.hidden)
-                  .map((lang) => (
+                {availableLanguages.map((lang) => (
                     <a
                       key={lang.code}
                       href={
@@ -1086,15 +1085,15 @@ export default function Header() {
                           : 'border-border font-medium text-muted-foreground hover:bg-muted'
                       }`}
                     >
-                      <Image
-                        src={`https://flagcdn.com/w20/${lang.code === 'en' ? 'us' : lang.code}.png`}
+                      {lang.flag && (<Image
+                        src={`https://flagcdn.com/w20/${lang.flag}.png`}
                         alt=""
                         width={18}
                         height={13}
                         unoptimized
                         className="w-[18px] h-[13px] rounded-sm shadow-[0_0_2px_rgba(0,0,0,0.2)] object-cover"
-                      />
-                      <span translate="no">{lang.name}</span>
+                      />)}
+                      <span translate="no" lang={lang.htmlLang}>{lang.name}</span>
                     </a>
                   ))}
               </div>

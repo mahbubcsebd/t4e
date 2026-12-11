@@ -116,7 +116,7 @@ export default function WhatsNewExplorer({ months, total }) {
         }`}
       >
         {label}
-        <span className={`ml-1 font-medium ${isActive ? "text-[#b7ccf4]" : "text-slate-600"}`}>{count}</span>
+        <span className={`ms-1 font-medium ${isActive ? "text-[#b7ccf4]" : "text-slate-600"}`}>{count}</span>
       </button>
     );
   };
@@ -145,7 +145,7 @@ export default function WhatsNewExplorer({ months, total }) {
                 }}
                 placeholder={t("whatsNewPage.searchPlaceholder")}
                 autoComplete="off"
-                className="h-[42px] w-full rounded-xl border-[1.5px] border-border bg-white pl-10 pr-10 text-[15px] text-foreground outline-none focus:border-brand-blue focus:ring-4 focus:ring-brand-blue/15"
+                className="h-[42px] w-full rounded-xl border-[1.5px] border-border bg-white ps-10 pe-10 text-[15px] text-foreground outline-none focus:border-brand-blue focus:ring-4 focus:ring-brand-blue/15"
               />
               {draftQuery && (
                 <button

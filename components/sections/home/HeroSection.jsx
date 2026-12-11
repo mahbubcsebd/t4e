@@ -33,7 +33,7 @@ export default function HeroSection() {
         <div className="max-w-[1600px] mx-auto px-4 sm:px-6 lg:px-8 mb-8 lg:mb-10 pt-4">
           <div className="flex flex-col lg:flex-row items-center gap-8 lg:gap-10">
             {/* Left Column: Hero Text */}
-            <div className="flex-1 flex flex-col items-center lg:items-start text-center lg:text-left w-full max-w-2xl mx-auto lg:max-w-none">
+            <div className="flex-1 flex flex-col items-center lg:items-start text-center lg:text-start w-full max-w-2xl mx-auto lg:max-w-none">
               {/* Eyebrow */}
               <Eyebrow className="mb-4 max-md:hidden" uppercase={false}>
                 {t("hero.eyebrow")}
@@ -168,7 +168,7 @@ export default function HeroSection() {
                                 className="absolute left-0 right-0 top-1/2 -translate-y-1/2 hidden md:flex items-center z-0"
                               >
                                 <div className="flex-grow h-[2px] bg-border"></div>
-                                <div className="w-0 h-0 border-y-[5px] border-y-transparent border-l-[8px] border-l-border -ml-[1px]"></div>
+                                <div className="w-0 h-0 border-y-[5px] border-y-transparent border-l-[8px] border-l-border -ms-[1px]"></div>
                               </div>
 
                               <div
@@ -188,7 +188,7 @@ export default function HeroSection() {
                                 aria-label={t("hero.watchDemo")}
                               >
                                 <Play
-                                  className="w-3 h-3 sm:w-4 sm:h-4 text-foreground group-hover:text-primary transition-colors ml-1"
+                                  className="w-3 h-3 sm:w-4 sm:h-4 text-foreground group-hover:text-primary transition-colors ms-1"
                                   fill="currentColor"
                                 />
                               </button>
@@ -262,7 +262,7 @@ export default function HeroSection() {
                                 className="absolute left-0 right-0 top-1/2 -translate-y-1/2 hidden md:flex items-center z-0"
                               >
                                 <div className="flex-grow h-[2px] bg-border"></div>
-                                <div className="w-0 h-0 border-y-[5px] border-y-transparent border-l-[8px] border-l-border -ml-[1px]"></div>
+                                <div className="w-0 h-0 border-y-[5px] border-y-transparent border-l-[8px] border-l-border -ms-[1px]"></div>
                               </div>
 
                               <div
@@ -282,7 +282,7 @@ export default function HeroSection() {
                                 aria-label={t("hero.watchDemo")}
                               >
                                 <Play
-                                  className="w-3 h-3 sm:w-4 sm:h-4 text-foreground group-hover:text-primary transition-colors ml-1"
+                                  className="w-3 h-3 sm:w-4 sm:h-4 text-foreground group-hover:text-primary transition-colors ms-1"
                                   fill="currentColor"
                                 />
                               </button>

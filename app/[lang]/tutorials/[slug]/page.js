@@ -1,4 +1,5 @@
-import { contentAlternates, seoText } from "@/lib/contentSeo";
+import { contentAlternates, hasTranslation, seoText } from "@/lib/contentSeo";
+import { NON_DEFAULT_LANGS, localePath } from "@/lib/i18n/config";
 import { getTutorialBySlug, getAllTutorials } from "@/lib/tutorials";
 import { notFound } from "next/navigation";
 import { TutorialDetailNav } from "@/components/sections/tutorials/TutorialDetailNav";
@@ -16,7 +17,7 @@ export async function generateMetadata(props) {
   const params = await props.params;
   const { lang, slug } = params;
 
-  if (lang !== "es") return {};
+  if (!NON_DEFAULT_LANGS.includes(lang)) return {};
 
   const tutorial = getTutorialBySlug(slug, lang);
   if (!tutorial) return {};
@@ -32,7 +33,7 @@ export async function generateMetadata(props) {
     description,
     ...(tutorial.unlisted && { robots: { index: false, follow: true } }),
     alternates: {
-      canonical: `/${lang}/tutorials/${slug}/`,
+      canonical: localePath(lang, `/tutorials/${slug}/`),
       languages: contentAlternates("tutorials", slug),
     },
     openGraph: {
@@ -52,27 +53,19 @@ export async function generateMetadata(props) {
 export const dynamicParams = false;
 
 export async function generateStaticParams() {
-  const langs = ["es"];
-  const params = [];
-
-  for (const lang of langs) {
-    const tutorials = getAllTutorials(lang, { includeUnlisted: true });
-    for (const tut of tutorials) {
-      params.push({
-        lang,
-        slug: tut.slug,
-      });
-    }
-  }
-
-  return params;
+  // Only real translations get a page; English lives at /tutorials/<slug>/.
+  return NON_DEFAULT_LANGS.flatMap((lang) =>
+    getAllTutorials(lang, { includeUnlisted: true })
+      .filter((tut) => hasTranslation("tutorials", tut.slug, lang))
+      .map((tut) => ({ lang, slug: tut.slug })),
+  );
 }
 
 export default async function TranslatedTutorialDetailPage(props) {
   const params = await props.params;
   const { lang, slug } = params;
 
-  if (lang !== "es") {
+  if (!NON_DEFAULT_LANGS.includes(lang)) {
     notFound();
   }
 
@@ -88,7 +81,7 @@ export default async function TranslatedTutorialDetailPage(props) {
       <JsonLd
         data={buildArticleLd({
           post: { ...tutorial, lang },
-          url: `https://think4ever.com/${lang}/tutorials/${slug}/`,
+          url: `https://think4ever.com${localePath(lang, `/tutorials/${slug}/`)}`,
           datePublished: toIsoDate(tutorial.date),
           type: "TechArticle",
         })}

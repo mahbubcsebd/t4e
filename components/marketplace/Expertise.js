@@ -222,7 +222,7 @@ export default function MarketplaceExpertise() {
                     <ArrowRight className="w-4 h-4 text-foreground opacity-0 -translate-x-2 group-hover:opacity-100 group-hover:translate-x-0 transition-all duration-300" />
                   </div>
 
-                  <h3 className="text-[15px] font-medium text-foreground transition-colors duration-300 pr-4 leading-tight">
+                  <h3 className="text-[15px] font-medium text-foreground transition-colors duration-300 pe-4 leading-tight">
                     {t(`marketplace.expertise.cat.${category.id}`, category.title)}
                   </h3>
                 </motion.div>
@@ -244,7 +244,7 @@ export default function MarketplaceExpertise() {
         >
           {selectedCategory && (
             <>
-              <DialogHeader className="p-0 text-left pr-6 md:pr-0">
+              <DialogHeader className="p-0 text-start pe-6 md:pe-0">
                 <div className="flex items-start md:items-center gap-4 md:gap-5">
                   <div className="w-12 h-12 md:w-14 md:h-14 shrink-0 rounded-xl bg-background border border-border/60 flex items-center justify-center text-foreground shadow-sm mt-1 md:mt-0">
                     <selectedCategory.icon className="w-6 h-6 md:w-7 md:h-7" strokeWidth={1.5} />
@@ -260,7 +260,7 @@ export default function MarketplaceExpertise() {
                 </div>
               </DialogHeader>
 
-              <div className="p-0 max-h-[60vh] overflow-y-auto pr-2 [&::-webkit-scrollbar]:w-1.5 [&::-webkit-scrollbar-track]:bg-transparent [&::-webkit-scrollbar-thumb]:bg-border/50 hover:[&::-webkit-scrollbar-thumb]:bg-border/80 [&::-webkit-scrollbar-thumb]:rounded-full">
+              <div className="p-0 max-h-[60vh] overflow-y-auto pe-2 [&::-webkit-scrollbar]:w-1.5 [&::-webkit-scrollbar-track]:bg-transparent [&::-webkit-scrollbar-thumb]:bg-border/50 hover:[&::-webkit-scrollbar-thumb]:bg-border/80 [&::-webkit-scrollbar-thumb]:rounded-full">
                 <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3 md:gap-4 pb-2">
                   {selectedCategory.subcategories.map((sub, idx) => (
                     <div

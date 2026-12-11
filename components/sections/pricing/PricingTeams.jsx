@@ -50,7 +50,7 @@ export default function PricingTeams() {
                 eyebrowClassName="bg-blue-50 text-[#093cad] border-[#093cad]/25 font-extrabold text-xs px-3.5 py-1.5 shadow-sm mb-2"
                 title={
                   <>
-                    <span className="text-[#093cad] mr-2">
+                    <span className="text-[#093cad] me-2">
                       {t('pricingPage.teamsHeadingHighlight', 'Think Big:')}
                     </span>
                     {t(

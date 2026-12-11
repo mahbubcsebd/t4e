@@ -6,12 +6,13 @@
     "dev": "next dev",
     "prebuild": "node -e \"for (const d of ['.next','out']) require('fs').rmSync(d,{recursive:true,force:true})\"",
     "build": "next build",
-    "postbuild": "node scripts/set-html-lang.mjs",
+    "postbuild": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/set-html-lang.mjs",
     "start": "next start",
     "lint": "eslint",
-    "stats": "node --env-file-if-exists=.env.local scripts/site-stats.mjs",
+    "stats": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON --env-file-if-exists=.env.local scripts/site-stats.mjs",
     "seo:check": "node scripts/seo-check.mjs",
-    "test:scripts": "node --test scripts/scripts.test.mjs"
+    "i18n:check": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/i18n-check.mjs",
+    "test:scripts": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON --test scripts/scripts.test.mjs scripts/i18n-check.test.mjs"
   },
   "browserslist": [
     "chrome >= 111",

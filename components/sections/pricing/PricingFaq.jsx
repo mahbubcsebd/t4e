@@ -66,7 +66,7 @@ export default function PricingFaq() {
                 >
                   <button
                     onClick={() => toggleItem(idx)}
-                    className="w-full px-5 py-4 text-left flex items-center justify-between gap-4 font-semibold text-sm sm:text-base text-foreground hover:text-primary transition-colors cursor-pointer"
+                    className="w-full px-5 py-4 text-start flex items-center justify-between gap-4 font-semibold text-sm sm:text-base text-foreground hover:text-primary transition-colors cursor-pointer"
                     aria-expanded={isOpen}
                   >
                     <span>{item.q}</span>

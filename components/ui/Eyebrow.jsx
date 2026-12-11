@@ -20,7 +20,7 @@ export default function Eyebrow({
       {animatePulse && (
         <span className="shrink-0 w-1.5 h-1.5 rounded-full bg-primary animate-pulse mt-[5px]" />
       )}
-      <span className="leading-relaxed sm:leading-normal text-left">{children}</span>
+      <span className="leading-relaxed sm:leading-normal text-start">{children}</span>
     </span>
   );
 }

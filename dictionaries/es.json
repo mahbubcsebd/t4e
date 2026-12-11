@@ -1017,7 +1017,13 @@
     "ctaTitle": "Suba la base de código que teme tocar.",
     "ctaSubtitle": "En minutos verá cómo funciona realmente y qué tocaría cada cambio.",
     "ctaBtnPrimary": "Analizar un proyecto →",
-    "ctaBtnSecondary": "Hablar con ventas"
+    "ctaBtnSecondary": "Hablar con ventas",
+    "customerQuote": {
+      "quote": "Crear software se está volviendo más fácil. Gobernarlo se está volviendo más difícil. Think4Ever hace que todo el proceso sea transparente, trazable y auditable.",
+      "author": "Vernon A. Huerta",
+      "role": "Socio, Líder de Consultoría Tecnológica de EY Caribbean",
+      "link": "Lea cómo EY crea aplicaciones coherentes más rápido con Think4Ever"
+    }
   },
   "marketplacesPage": {
     "metaTitle": "Think4Ever Marketplace: el mercado de contratación para la era de la IA",
@@ -1303,7 +1309,10 @@
       "architecture": "Arquitectura",
       "mcp": "Think MCP",
       "whitepaper": "Libro Blanco"
-    }
+    },
+    "metaTitle": "Blog de Think4Ever — Ingeniería de IA",
+    "metaDesc": "Lea documentos técnicos, marcos arquitectónicos y perspectivas sobre el desarrollo de software impulsado por IA.",
+    "zoomedImage": "Vista ampliada de la imagen"
   },
   "contact": {
     "eyebrow": "Ponerse en Contacto",
@@ -1379,7 +1388,8 @@
   },
   "layout": {
     "metaTitle": "Convierta su idea o código en un plano vivo | Think4Ever",
-    "metaDesc": "Convierta su idea o código existente en un plano vivo: arquitectura, flujos de trabajo y reglas que siguen sus agentes de código con IA. Funciona con Claude Code, Codex y Cursor. Comience gratis."
+    "metaDesc": "Convierta su idea o código existente en un plano vivo: arquitectura, flujos de trabajo y reglas que siguen sus agentes de código con IA. Funciona con Claude Code, Codex y Cursor. Comience gratis.",
+    "breadcrumbHome": "Inicio"
   },
   "notFoundPage": {
     "eyebrow": "Error 404",
@@ -1387,10 +1397,6 @@
     "description": "La página que buscas no existe o ha sido movida. Volvamos a construir y entender tu código fuente.",
     "ctaPrimary": "Analizar un proyecto",
     "ctaSecondary": "Volver al inicio"
-  },
-  "contactUsPage": {
-    "metaTitle": "Contáctenos - Think4Ever",
-    "metaDesc": "Comuníquese con Think4Ever para analizar la comprensión del código, planos vivos, análisis de impacto de cambios y contexto compartido para personas y agentes de codificación."
   },
   "marketplace": {
     "hero": {
@@ -1446,7 +1452,83 @@
         "7": "Ciencia de Datos y Análisis",
         "9": "Ingeniería y Arquitectura"
       },
-      "subs": {}
+      "subs": {
+        "WebDevelopment": "Desarrollo web",
+        "MobileDevelopment": "Desarrollo móvil",
+        "EcommerceDevelopment": "Desarrollo de comercio electrónico",
+        "DesktopApplicationDevelopment": "Desarrollo de aplicaciones de escritorio",
+        "GameDesignDevelopment": "Diseño y desarrollo de videojuegos",
+        "ScriptsUtilities": "Scripts y utilidades",
+        "QATesting": "QA y pruebas",
+        "WebMobileDesign": "Diseño web y móvil",
+        "ProductManagementScrum": "Gestión de producto y Scrum",
+        "BlockchainCryptocurrency": "Blockchain y criptomonedas",
+        "DatabaseManagementAdministration": "Gestión y administración de bases de datos",
+        "ERPCRMSoftware": "Software ERP/CRM",
+        "InformationSecurityCompliance": "Seguridad de la información y cumplimiento",
+        "NetworkSystemAdministration": "Administración de redes y sistemas",
+        "DevOpsSolutionArchitecture": "DevOps y arquitectura de soluciones",
+        "AIAgentDevelopment": "Desarrollo de agentes de IA",
+        "AIAppsIntegration": "Aplicaciones e integración de IA",
+        "AIChatbotDevelopment": "Desarrollo de chatbots de IA",
+        "MachineLearningDeepLearning": "Machine learning y deep learning",
+        "GenerativeAIModeling": "Modelado de IA generativa",
+        "PromptEngineering": "Ingeniería de prompts",
+        "AIDataAnnotationTraining": "Anotación de datos y entrenamiento de IA",
+        "AIContentArt": "Contenido y arte con IA",
+        "AIAutomationWorkflows": "Automatización y flujos de trabajo con IA",
+        "BrandingLogoDesign": "Branding y diseño de logotipos",
+        "GraphicEditorialPresentationDesign": "Diseño gráfico, editorial y de presentaciones",
+        "ArtIllustration": "Arte e ilustración",
+        "WebAppDesignUIUX": "Diseño web y de aplicaciones (UI/UX)",
+        "ProductDesign": "Diseño de producto",
+        "VideoAnimation": "Video y animación",
+        "MotionGraphics": "Motion graphics",
+        "AudioMusicProduction": "Producción de audio y música",
+        "Photography": "Fotografía",
+        "PerformingArts": "Artes escénicas",
+        "NFTARVRGameArt": "NFT, AR/VR y arte para videojuegos",
+        "PackagingPrintDesign": "Diseño de empaques e impresión",
+        "FashionMerchandise": "Moda y merchandising",
+        "DigitalMarketing": "Marketing digital",
+        "SocialMediaMarketing": "Marketing en redes sociales",
+        "SEOSearchMarketing": "SEO y marketing en buscadores",
+        "LeadGenerationTelemarketing": "Generación de leads y telemarketing",
+        "MarketingPRBrandStrategy": "Marketing, relaciones públicas y estrategia de marca",
+        "EmailMarketingAutomation": "Email marketing y automatización",
+        "EcommerceMarketing": "Marketing de comercio electrónico",
+        "MarketingAnalytics": "Analítica de marketing",
+        "ContentWriting": "Redacción de contenidos",
+        "SalesMarketingCopywriting": "Copywriting de ventas y marketing",
+        "EditingProofreading": "Edición y corrección",
+        "ProfessionalBusinessWriting": "Redacción profesional y empresarial",
+        "TechnicalWriting": "Redacción técnica",
+        "BookeBookWriting": "Redacción de libros y eBooks",
+        "ScriptwritingCreativeWriting": "Guiones y escritura creativa",
+        "TranslationLocalization": "Traducción y localización",
+        "LanguageTutoringInterpretation": "Clases de idiomas e interpretación",
+        "VirtualAssistance": "Asistencia virtual",
+        "DataEntryTranscription": "Entrada de datos y transcripción",
+        "ProjectManagement": "Gestión de proyectos",
+        "MarketResearchProductReviews": "Estudios de mercado y reseñas de productos",
+        "CustomerServiceTechSupport": "Atención al cliente y soporte técnico",
+        "CommunityManagementModeration": "Gestión de comunidades y moderación",
+        "EcommerceManagement": "Gestión de comercio electrónico",
+        "DataAnalysisBusinessIntelligence": "Análisis de datos e inteligencia de negocio",
+        "DataVisualization": "Visualización de datos",
+        "DataExtractionETL": "Extracción de datos / ETL",
+        "DataMiningManagement": "Minería y gestión de datos",
+        "ExperimentationTesting": "Experimentación y pruebas",
+        "BuildingLandscapeArchitecture": "Arquitectura y paisajismo",
+        "InteriorTradeShowDesign": "Diseño de interiores y stands",
+        "3DModelingCAD": "Modelado 3D y CAD",
+        "CivilStructuralEngineering": "Ingeniería civil y estructural",
+        "MechanicalEnergyEngineering": "Ingeniería mecánica y energética",
+        "ElectricalElectronicEngineering": "Ingeniería eléctrica y electrónica",
+        "ChemicalEngineering": "Ingeniería química",
+        "PhysicalSciences": "Ciencias físicas",
+        "ContractManufacturing": "Fabricación por contrato"
+      }
     },
     "howItWorks": {
       "eyebrow": "Guía de la plataforma",
@@ -1841,7 +1923,25 @@
   },
   "customersPage": {
     "metaTitle": "Historias de clientes | Think4Ever",
-    "metaDesc": "Cómo firmas de consultoría, fundadores, empresas y equipos de seguridad usan Think4Ever para diseñar antes de construir."
+    "metaDesc": "Cómo firmas de consultoría, fundadores, empresas y equipos de seguridad usan Think4Ever para diseñar antes de construir.",
+    "stories": {
+      "ey": {
+        "metaTitle": "Cómo EY Caribbean crea aplicaciones coherentes más rápido con Think4Ever | Historia de cliente",
+        "metaDesc": "EY Caribbean utiliza Think4Ever para entregar proyectos de software para clientes, con intención comercial, políticas y criterios de aceptación desde la primera conversación hasta el código publicado."
+      },
+      "insignianHomes": {
+        "metaTitle": "Cómo Insignian Homes está reemplazando SaaS con su propio CRM, creado con Think4Ever | Historia de cliente",
+        "metaDesc": "Un exportador global de textiles para el hogar reemplaza herramientas SaaS costosas con aplicaciones que diseña y posee, comenzando con el CRM."
+      },
+      "securityIncidentResponse": {
+        "metaTitle": "Cómo un analista de seguridad utiliza Think4Ever para la respuesta a incidentes | Historia de cliente",
+        "metaDesc": "El experto en gestión de riesgos Jake Williams explica cómo Think4Ever reconstruye arquitectura, flujos de usuario y diagramas de flujo de datos a partir de código no documentado."
+      },
+      "yogifi": {
+        "metaTitle": "Cómo YogiFi diseñó y construyó su portal para profesores con Think4Ever | Historia de cliente",
+        "metaDesc": "Un fundador con recursos limitados utiliza Think4Ever para diseñar la arquitectura, los flujos de usuario, el esquema de base de datos y la interfaz antes de escribir código."
+      }
+    }
   },
   "contextGap": {
     "eyebrow": "La brecha de contexto",
@@ -1937,6 +2037,30 @@
         "tag": "Nuevo",
         "text": "Think4Ever ahora admite la migración de seguridad a criptografía poscuántica",
         "link": "/tutorials/post-quantum-security-migration/"
+      }
+    ]
+  },
+  "reviewedHandoff": {
+    "eyebrow": "Bienvenido a Think4Ever",
+    "title": "¿Qué necesita comprender",
+    "titleHighlight": "o cambiar?",
+    "subtitle": "Elija la ruta más rápida hacia una vista útil del sistema. Puede cambiar de ruta más tarde.",
+    "recommended": "Recomendado",
+    "steps": [
+      {
+        "category": "CÓDIGO → COMPRENSIÓN",
+        "title": "Analizar código existente",
+        "desc": "Convierta un proyecto en un mapa visual y revisable del sistema."
+      },
+      {
+        "category": "CÓDIGO → LISTO PARA PRODUCCIÓN",
+        "title": "Refuerzo para producción",
+        "desc": "Importe su código, mapee el sistema y deje que agentes revisores lo auditen con una lista de preparación para producción: seguridad, configuración, fiabilidad, datos, observabilidad, despliegue y más."
+      },
+      {
+        "category": "INTENCIÓN → DISEÑO DEL SISTEMA",
+        "title": "Diseñar desde la intención",
+        "desc": "Defina lo que debe ser verdadero y revise el sistema antes de la implementación."
       }
     ]
   }

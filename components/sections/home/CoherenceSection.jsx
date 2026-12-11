@@ -152,7 +152,7 @@ export default function CoherenceSection() {
                     {impactNodes.map((node, i) => (
                       <div
                         key={i}
-                        className="bg-card border border-border rounded-full p-2 px-3 sm:p-3 sm:pr-4 flex items-center gap-2 sm:gap-3 hover:border-primary transition-all cursor-default group/node"
+                        className="bg-card border border-border rounded-full p-2 px-3 sm:p-3 sm:pe-4 flex items-center gap-2 sm:gap-3 hover:border-primary transition-all cursor-default group/node"
                       >
                         <div className="w-1.5 h-1.5 sm:w-2 sm:h-2 shrink-0 rounded-full bg-primary shadow-[0_0_8px_rgba(37,99,235,0.6)]"></div>
                         <span className="text-[10px] sm:text-xs font-semibold text-foreground leading-tight whitespace-nowrap">
