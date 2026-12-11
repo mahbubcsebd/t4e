@@ -1,8 +1,8 @@
 ---
-title: 'Cómo: Mover su aplicación de Rocket a Think4Ever'
-seoTitle: 'Cómo mover su app de Rocket a Think4Ever antes del cierre'
+title: 'Cómo: Mover su aplicación de Rocket.new a Think4Ever'
+seoTitle: 'Rocket.new cierra: cómo mover su app de Rocket.new a Think4Ever'
 date: '2026-12-03'
-description: 'Rocket cierra el 31 de diciembre de 2026. Exporte su código, publíquelo en Think4Ever con HTTPS, conserve sus datos de Supabase y siga construyendo.'
+description: 'Rocket.new cierra el 31 de diciembre de 2026. Exporte su código de Rocket.new, publíquelo en Think4Ever con HTTPS, conserve sus datos de Supabase y siga construyendo.'
 author: 'Sunil'
 category: 'Migración'
 readTime: '10 min de lectura'

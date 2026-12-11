@@ -1,0 +1,2067 @@
+{
+  "portalStart": {
+    "startHere": "INIZIA QUI",
+    "titleA": "Cosa vuole",
+    "titleB": "creare?",
+    "subMobile": "Lo descriva. Noi lo progettiamo, poi lo realizziamo.",
+    "subDesktop": "Scelga un percorso, ci dica qualcosa in più e si registri: il suo workspace si apre già su quel passaggio, pronto all'uso.",
+    "signup": "Continuare e registrarsi",
+    "haveAccount": "Ho già un account",
+    "haveAccountShort": "Ha già un account?",
+    "signIn": "Accedere",
+    "installApp": "Oppure installi l'app",
+    "send": "Creare il mio blueprint",
+    "orSignUp": "oppure si registri gratis con",
+    "google": "Google",
+    "email": "Email",
+    "finePre": "Proseguendo accetta i",
+    "terms": "Termini",
+    "finePost": "e l'",
+    "privacy": "Informativa sulla privacy",
+    "perk": "Piano gratuito con 500 crediti",
+    "compactLine": "Piano gratuito con 500 crediti · Nessuna carta di credito · Scelto da EY, YogiFi e Insignian Homes",
+    "phrases": {
+      "p1": "Progetti il suo sistema",
+      "p2": "Generi la sua UX/UI",
+      "p3": "Mappi il suo codice",
+      "p4": "Living blueprint",
+      "p5": "Costruisca con la sua IA",
+      "p6": "Verifichi il suo codice"
+    },
+    "modeLabel": "Modalità di sviluppo",
+    "modes": {
+      "design": {
+        "eyebrow": "Intento → Progettazione del sistema",
+        "title": "Progettare a partire dall'intento",
+        "description": "Descriva ciò che vuole realizzare. Think4Ever lo trasforma in un blueprint verificabile di ruoli, flussi di lavoro, regole e criteri di accettazione, per poi realizzarlo.",
+        "promptLabel": "Cosa vuole realizzare?",
+        "placeholder": "Un'app per l'assistenza sul campo in cui i tecnici ricevono gli interventi, registrano i ricambi e chiudono gli ordini di lavoro",
+        "preparing": "Perfetto: stiamo preparando il suo blueprint. Si registri e iniziamo a costruirlo.",
+        "required": "Indichi cosa vuole realizzare."
+      },
+      "analyze": {
+        "eyebrow": "Codice → Comprensione",
+        "title": "Analizzare il codice esistente",
+        "description": "Porti un progetto reale: ora un URL pubblico di GitHub, oppure un ZIP o un repository collegato una volta dentro. Lo importiamo e mappiamo il sistema in una vista visiva e verificabile.",
+        "promptLabel": "Descriva le aree di interesse del progetto o l'URL del repository",
+        "placeholder": "es. https://github.com/owner/repository oppure descriva le parti del codebase che vuole comprendere e visualizzare...",
+        "preparing": "Perfetto: stiamo mappando il suo repository. Si registri e iniziamo a costruirlo.",
+        "required": "Indichi le aree di interesse del progetto o l'URL del repository."
+      },
+      "harden": {
+        "eyebrow": "Codice → Pronto per la produzione",
+        "title": "Hardening per la produzione",
+        "description": "Importi il suo codebase e mappi il sistema: gli agenti revisori lo verificano poi rispetto a una checklist di prontezza per la produzione: sicurezza, configurazione, affidabilità, dati, osservabilità, deploy e altro.",
+        "promptLabel": "Descriva eventuali dubbi specifici su sicurezza o architettura",
+        "placeholder": "es. Checklist di verifica per sicurezza, configurazione, affidabilità, dati, osservabilità e prontezza al deploy...",
+        "preparing": "Perfetto: stiamo preparando la sua revisione per la produzione. Si registri e iniziamo a costruirla.",
+        "required": "Indichi i dubbi su sicurezza o architettura."
+      },
+      "prototype": {
+        "eyebrow": "Idea → Prototipo funzionante",
+        "title": "Prototipo rapido",
+        "description": "Descriva l'idea e otterrà un prototipo funzionante, realizzato direttamente dal lato sviluppo. L'hardening per la produzione e una progettazione più approfondita possono seguire in un secondo momento.",
+        "promptLabel": "Cosa deve fare il prototipo?",
+        "placeholder": "Un habit tracker con serie giornaliere e una schermata di revisione settimanale",
+        "preparing": "Perfetto: stiamo preparando il suo prototipo. Si registri e iniziamo a costruirlo.",
+        "required": "Indichi cosa deve fare il prototipo."
+      }
+    },
+    "noCard": "Nessuna carta di credito",
+    "seoH1": "Think4Ever trasforma la sua idea o il suo codice in un living blueprint.",
+    "seeHowItWorks": "Scopra come funziona",
+    "proofPre": "I team di",
+    "proofAnd": "e",
+    "proofPost": "progettano prima di costruire con Think4Ever.",
+    "proofLink": "Legga le loro storie"
+  },
+  "nav": {
+    "language": "Lingua",
+    "product": "Prodotto",
+    "marketplace": "Marketplace",
+    "howItWorks": "Come funziona",
+    "howItWorksDesc": "Connettere, rivedere, modificare",
+    "codeToDesign": "Codice → Design",
+    "codeToDesignDesc": "Dal codice alla sua rappresentazione visiva",
+    "designToCode": "Design → Codice",
+    "designToCodeDesc": "Dai sistemi al codice vero e proprio",
+    "integrations": "Integrazioni",
+    "resources": "Risorse",
+    "resourceLibrary": "Libreria di risorse",
+    "library": "Libreria di risorse",
+    "libraryDesc": "Esplori la nostra raccolta di risorse.",
+    "resourceLibraryDesc": "Esplori la nostra raccolta di risorse.",
+    "blog": "Blog",
+    "blogDesc": "Legga le ultime notizie e i nostri articoli.",
+    "productVideos": "Video del prodotto",
+    "whitePapers": "White paper e guide",
+    "docs": "Documentazione",
+    "faq": "FAQ",
+    "faqDesc": "Domande frequenti.",
+    "tutorialsBack": "Torna ai tutorial",
+    "recommendedTutorials": "Tutorial consigliati",
+    "pricing": "Prezzi",
+    "customers": "Clienti",
+    "more": "Altro",
+    "showcase": "Showcase",
+    "signIn": "Accedere",
+    "startFree": "Iniziare gratis",
+    "docsMenu": {
+      "onboardingTitle": "Onboarding del cliente",
+      "onboardingDesc": "1 - Iniziare con Think4ever.",
+      "designerTitle": "Think4ever Designer",
+      "designerDesc": "7 - Imparare a mappare i sistemi.",
+      "workspaceTitle": "Workspace del cliente",
+      "workspaceDesc": "2 - Gestire il proprio workspace",
+      "developerTitle": "Think4ever Developer",
+      "developerDesc": "8 - Guida tecnica per sviluppatori.",
+      "createProjectTitle": "Creare un nuovo progetto",
+      "createProjectDesc": "3 - Creare il proprio nuovo progetto.",
+      "mcpTitle": "Think MCP",
+      "mcpDesc": "9 - Claude, Codex e Cursor.",
+      "reverseEngTitle": "Reverse engineering di un progetto esistente",
+      "reverseEngDesc": "4 - Importare il codebase esistente.",
+      "apiTitle": "Think API",
+      "apiDesc": "11 - Gestire i token a livello di programmazione.",
+      "productionHardeningTitle": "Hardening per la produzione",
+      "productionHardeningDesc": "5 - Valutare la prontezza del progetto per la produzione.",
+      "portalTitle": "Portale Think4ever",
+      "portalDesc": "12 - Gestire la dashboard del team",
+      "marketplaceTitle": "Marketplace",
+      "marketplaceDesc": "6 - Trovare freelance, assumere o essere assunti.",
+      "vscodeTitle": "Plugin per VS Code",
+      "vscodeDesc": "13 - Usare T4E dentro VS Code.",
+      "gapAnalysisTitle": "Gap analysis",
+      "gapAnalysisDesc": "10 - Vedere cosa è stato realizzato e cosa manca.",
+      "versionControlTitle": "Controllo di versione",
+      "versionControlDesc": "14 - Collegare un repository e lavorare con i branch."
+    },
+    "tutorialsMenu": {
+      "title": "Tutorial",
+      "designInThink": {
+        "title": "Progettare in Think, programmare in Claude",
+        "desc": "Collegare Claude Code e costruire il proprio progetto"
+      },
+      "designInThinkCodex": {
+        "title": "Progettare in Think, programmare in Codex",
+        "desc": "Collegare OpenAI Codex e costruire il proprio progetto"
+      },
+      "vibeCodedProductionReady": {
+        "title": "Rendere pronte per la produzione le app vibe-coded",
+        "desc": "Rafforzare e verificare il codice generato dall'IA per l'azienda"
+      },
+      "addCoDevelopers": {
+        "title": "Aggiungere co-sviluppatori e collaboratori",
+        "desc": "Aggiungere i membri del team come utenti dell'azienda"
+      },
+      "turnExistingCode": {
+        "title": "Trasformare il codice esistente in un living blueprint",
+        "desc": "Analizzare il repository e creare artefatti di design"
+      },
+      "buildFromIntent": {
+        "title": "Creare un'applicazione a partire dall'intento",
+        "desc": "Partire da un risultato di business per costruire un'app"
+      },
+      "designArtifactsGuide": {
+        "title": "Mettere al lavoro il blueprint",
+        "desc": "Come usare gli artefatti di design di Think4Ever lungo tutto l'SDLC"
+      },
+      "moveRocketApp": {
+        "title": "Spostare la propria app Rocket.new su Think4Ever",
+        "desc": "Portare il codice Rocket.new e pubblicarlo entro il 31 dicembre"
+      },
+      "moveAnythingApp": {
+        "title": "Spostare la propria app Anything su Think4Ever",
+        "desc": "Portare l'app Anything e i suoi record Postgres"
+      },
+      "postQuantumMigration": {
+        "title": "Migrazione alla sicurezza post-quantistica",
+        "desc": "Individuare e sostituire la crittografia vulnerabile ai computer quantistici"
+      }
+    },
+    "apps": "App",
+    "whatsNew": "Novità",
+    "whatsNewDesc": "Ogni nuova funzione, mese per mese."
+  },
+  "hero": {
+    "eyebrow": "Il codice legacy o generato dall'IA crea punti ciechi che nessuno riesce a vedere.",
+    "titlePrefix": "Comprenda il sistema. ",
+    "titleHighlight": "Lo modifichi con sicurezza.",
+    "subtitle": "Trasformi un codebase in una mappa del sistema condivisa e verificabile in pochi minuti, poi mantenga ogni modifica allineata all'intento di business.",
+    "ctaPrimary": "Analizzare un progetto →",
+    "ctaSecondary": "Guardare la demo ↗",
+    "micro": "Nessuna carta di credito · Mantenga i suoi strumenti di sviluppo",
+    "cardOneBadge": "CODICE → DESIGN",
+    "cardOneTitle": "Comprenda e visualizzi il suo sistema.",
+    "cardOneRepoTag": "PROGETTO ESISTENTE",
+    "cardOneRepoName": "appointment-platform",
+    "cardOneBlueprintTag": "LIVING BLUEPRINT",
+    "cardOneBlueprintName": "Il sistema connesso",
+    "cardTwoBadge": "DESIGN → CODICE",
+    "cardTwoTitle": "Costruisca sistemi fedeli all'intento di business.",
+    "cardTwoIntentTag": "OBIETTIVO APPROVATO",
+    "cardTwoIntentName": "I rimborsi restano verificabili e visibili al cliente.",
+    "cardTwoImplTag": "IMPLEMENTAZIONE",
+    "cardTwoImplName": "Regola, flusso di lavoro e criteri di accettazione",
+    "cardTwoStatus": "✓ obiettivo preservato",
+    "tabOne": "CODICE → DESIGN",
+    "tabTwo": "DESIGN → CODICE",
+    "cardOneFooter": "Mappa del repository sempre aggiornata in tempo reale",
+    "cardTwoFooter": "Intento approvato e applicato prima dell'esecuzione del codice",
+    "nodeBooking": "Prenotazioni",
+    "nodePayments": "Pagamenti",
+    "nodeRefundRule": "Regola rimborsi",
+    "nodeUI": "UI",
+    "watchDemo": "Guardare la demo"
+  },
+  "problem": {
+    "eyebrow": "Il divario di contesto",
+    "title": "L'IA scrive codice più velocemente di quanto il suo team riesca a comprenderlo. Ad ogni sprint,",
+    "card1Tag": "Contesto azzerato",
+    "card1Title": "Ogni attività parte da frammenti",
+    "card1Desc": "Ogni sessione dell'agente ricostruisce solo una parte del sistema.",
+    "card2Tag": "Ognuno vede un quadro diverso",
+    "card2Title": "La conoscenza è sparsa in luoghi diversi",
+    "card2Desc": "Codice, flussi di lavoro e decisioni di business si allontanano tra loro.",
+    "card3Tag": "L'impatto emerge tardi",
+    "card3Title": "Una modifica locale diventa una modifica di sistema",
+    "card3Desc": "Una sola decisione può alterare API, dati, flussi di lavoro, UI e test.",
+    "titleHighlight": "il divario aumenta."
+  },
+  "productModel": {
+    "eyebrow": "Il living blueprint",
+    "title": "Un solo sistema.",
+    "subtitle": "Architettura per l'ingegneria. Flussi di lavoro per le operazioni. Regole di business per il prodotto. Un unico modello connesso alla base.",
+    "persp1Tag": "INGEGNERIA",
+    "persp1Title": "Architettura e dipendenze",
+    "persp2Tag": "PRODOTTO",
+    "persp2Title": "Percorsi e regole di business",
+    "persp3Tag": "OPERAZIONI",
+    "persp3Title": "Flussi di lavoro ed eccezioni",
+    "persp4Tag": "ARCHITETTURA E DATI",
+    "persp4Title": "Servizi, API e flussi di informazioni",
+    "centerTag": "LIVING BLUEPRINT",
+    "centerTitle": "Un contesto condiviso che resta con il sistema.",
+    "titleHighlight": "Ogni prospettiva."
+  },
+  "values": {
+    "card1Tag": "Chiarezza",
+    "card1Title": "Veda come funziona l'intero sistema.",
+    "card1Desc": "Offra a ogni ruolo la vista di cui ha bisogno, collegata alla stessa fonte di conoscenza.",
+    "card2Tag": "Coerenza",
+    "card2Title": "Mantenga ogni modifica fedele all'intento.",
+    "card2Desc": "Confronti l'implementazione proposta con le regole di business approvate e ne veda l'impatto su tutto il sistema.",
+    "card3Tag": "Controllo",
+    "card3Title": "Scelga come viene svolto il lavoro.",
+    "card3Desc": "Mantenga coerente il contesto verificato tra strumenti di sviluppo, modelli e ambienti di esecuzione.",
+    "compatTitle": "Mantenga i suoi strumenti di sviluppo.",
+    "compatDesc": "Condivida lo stesso contesto verificato con Claude Code, Codex, Cursor, Windsurf e altri client MCP."
+  },
+  "coherence": {
+    "eyebrow": "La coerenza in azione",
+    "titlePrefix": "Approvi l'intento. ",
+    "titleHighlight": "Veda l'impatto prima dell'esecuzione.",
+    "subtitle": "Veda quando una modifica proposta è in conflitto con una regola approvata e che cos'altro coinvolge.",
+    "approvedTag": "INTENTO DI BUSINESS APPROVATO",
+    "approvedTitle": "Spedire gli ordini solo dopo la conferma del pagamento.",
+    "approvedDesc": "",
+    "proposedTag": "IMPLEMENTAZIONE PROPOSTA",
+    "proposedTitle": "Rilasciare gli ordini per la spedizione non appena il checkout è completato.",
+    "proposedDesc": "",
+    "alertTag": "VERIFICA DI COERENZA",
+    "alertTitle": "Questa modifica è in conflitto con l'intento approvato.",
+    "alertDesc": "Risolva la questione prima dell'esecuzione.",
+    "impactTag": "IMPATTO DELLA MODIFICA",
+    "impactTitle": "Coinvolto da questa modifica",
+    "nodes": [
+      "Politica di rimborso",
+      "API dei pagamenti",
+      "UI del cliente",
+      "Notifiche",
+      "Test di accettazione"
+    ]
+  },
+  "persistent": {
+    "eyebrow": "Contesto persistente per persone e agenti",
+    "title": "Comprenda in Think4Ever. Programmi ovunque.",
+    "subtitle": "Offra a ogni agente di codifica lo stesso contesto di sistema verificato."
+  },
+  "howItWorks": {
+    "eyebrow": "Come funziona",
+    "title": "Connettere. Rivedere.",
+    "step1Num": "PASSO 1",
+    "step1Title": "Connettere",
+    "step1Desc": "Colleghi un repository o carichi un progetto.",
+    "step2Num": "PASSO 2",
+    "step2Title": "Rivedere",
+    "step2Desc": "Convalidi la mappa del sistema con le persone che lo conoscono.",
+    "step3Num": "PASSO 3",
+    "step3Title": "Modificare",
+    "step3Desc": "Costruisca in Think4Ever oppure porti il contesto approvato nel suo agente di codifica.",
+    "titleHighlight": "Modificare."
+  },
+  "demo": {
+    "eyebrow": "Scopra il prodotto",
+    "title": "Guardi Think4Ever al lavoro in",
+    "subtitle": "Veda un progetto esistente diventare un modello di sistema ispezionabile, poi veda l'intento di sistema verificato guidare l'implementazione.",
+    "btnCodeToDesign": "Codice → Design",
+    "btnDesignToCode": "Design → Codice",
+    "titleHighlight": "entrambe le direzioni."
+  },
+  "cta": {
+    "title": "Carichi il codebase che la preoccupa.",
+    "subtitle": "In pochi minuti vedrà come funziona davvero e che cosa toccherebbe ogni modifica.",
+    "btn": "Analizzare un progetto →"
+  },
+  "footer": {
+    "privacy": "Privacy",
+    "terms": "Termini",
+    "contact": "Contatti",
+    "faq": "FAQ",
+    "trust": "Fiducia e sicurezza",
+    "copyright": "© 2026 Think4Ever™"
+  },
+  "howItWorksPage": {
+    "heroEyebrow": "Come funziona",
+    "heroTitlePrefix": "Dal codice alla comprensione condivisa ",
+    "heroTitleHighlight": "fino a modifiche coerenti.",
+    "heroSubtitle": "Colleghi un progetto esistente o definisca cosa realizzare. Riveda un'unica mappa del sistema, poi la modifichi con un contesto condiviso.",
+    "heroCtaPrimary": "Iniziare gratis →",
+    "heroCtaSecondary": "Scoprire Codice → Design",
+    "heroMicro": "Nessuna carta di credito · Mantenga editor, stack e strumenti di sviluppo",
+    "twoWaysEyebrow": "Due punti di partenza",
+    "twoWaysTitle": "Parta dal codice o dall'intento.",
+    "twoWaysSubtitle": "Entrambi i percorsi convergono in un unico living blueprint: contesto condiviso per persone e agenti di codifica.",
+    "explorePath1": "Scoprire Codice → Design",
+    "explorePath2": "Scoprire Design → Codice",
+    "path1Tag": "Codice → Design",
+    "path1Title": "Analizzare un progetto esistente",
+    "path1Desc": "Colleghi un repository o carichi un progetto. Think4Ever mappa struttura, dipendenze, flussi di lavoro e regole.",
+    "path1Pills": [
+      "architettura",
+      "dipendenze",
+      "flussi di business"
+    ],
+    "path1BlogLink": "Le cinque viste di cui gli ingegneri hanno bisogno prima di modificare un codebase",
+    "path2Tag": "Design → Codice",
+    "path2Title": "Definire un nuovo sistema",
+    "path2Desc": "Raccolga obiettivi, ruoli, flussi di lavoro, regole e criteri di accettazione prima del codice.",
+    "path2Pills": [
+      "intento di business",
+      "decisioni",
+      "criteri di accettazione"
+    ],
+    "controlEyebrow": "Il punto di controllo",
+    "controlTitle": "Approvi l'intento. Veda l'impatto prima dell'esecuzione.",
+    "controlSubtitle": "Confronti l'implementazione proposta con le regole approvate e scopra che cos'altro la modifica coinvolge.",
+    "controlList": [
+      "Rendere visibili le ipotesi nascoste",
+      "Risolvere i conflitti tra intento e implementazione",
+      "Offrire agli agenti di codifica un contesto affidabile"
+    ],
+    "approvedTag": "Regola di business approvata",
+    "approvedRule": "I rimborsi richiedono una revisione entro 24 ore",
+    "divergence": "L'implementazione propone 48 ore: revisione necessaria",
+    "proofPills": [
+      "Decisione umana",
+      "Criteri aggiornati",
+      "Contesto per l'agente"
+    ],
+    "ctaTitle": "Parta da un progetto reale.",
+    "ctaSubtitle": "Veda il sistema dietro il codice prima di chiedere a un agente di modificarlo.",
+    "metaTitle": "Come funziona Think4Ever: dal codice al living blueprint",
+    "metaDesc": "Scopra come Think4Ever unisce codice e design: parta da un codebase esistente o da un intento di business, crei un living blueprint e guidi le modifiche dell'IA con precisione."
+  },
+  "codeToDesignPage": {
+    "metaTitle": "Visualizzare il codebase: diagrammi dal codice | Think4Ever",
+    "metaDesc": "Importi un repository e ottenga una mappa sempre aggiornata di architettura, dipendenze, flussi di lavoro e regole di business. Comprenda qualsiasi codebase in pochi minuti.",
+    "heroEyebrow": "Codice → Design",
+    "heroTitlePrefix": "Comprenda e visualizzi qualsiasi codebase ",
+    "heroTitleHighlight": "in pochi minuti.",
+    "heroSubtitle": "Trasformi i file in una mappa del sistema condivisa (architettura, flussi di lavoro, dipendenze e regole di business) prima che qualcuno modifichi il codice.",
+    "heroCtaPrimary": "Iniziare gratis →",
+    "heroCtaSecondary": "Guardare la demo del prodotto ↗",
+    "seeSystemEyebrow": "Veda il sistema",
+    "seeSystemTitle": "Veda il sistema, non l'ennesimo riepilogo del codice.",
+    "seeSystemSubtitle": "Think4Ever collega struttura e comportamento sparsi nel repository in un unico modello verificabile.",
+    "seeSystemLinkText": "Scopra cosa deve mostrare una buona visualizzazione del codebase",
+    "seeSystemList": [
+      "Architettura e confini dei servizi",
+      "Dipendenze e movimento dei dati",
+      "Flussi di lavoro e regole di business",
+      "Impatto delle modifiche sull'intero sistema"
+    ],
+    "whereHelpsEyebrow": "Dove è utile",
+    "whereHelpsTitle": "Comprenda l'impatto di una modifica prima di farla.",
+    "card1Tag": "Onboarding",
+    "card1Title": "Orientarsi più in fretta",
+    "card1Desc": "Offra agli ingegneri una mappa del sistema invece dell'ennesima esplorazione archeologica del repository.",
+    "card2Tag": "Modernizzazione",
+    "card2Title": "Rivelare l'impatto sull'intero sistema",
+    "card2Desc": "Veda le dipendenze, i flussi di lavoro e le regole che una modifica proposta potrebbe toccare.",
+    "card3Tag": "Predisposizione per gli agenti",
+    "card3Title": "Dare il sistema agli agenti",
+    "card3Desc": "Porti il contesto di sistema verificato nell'agente di codifica che il suo team già usa.",
+    "quote": "La comprensione generata diventa utile quando il team può ispezionarla, correggerla e usarla per guidare la modifica successiva.",
+    "proofPills": [
+      "Verifica dell'accesso al repository",
+      "Revisione umana",
+      "Mantenga editor e stack"
+    ],
+    "ctaTitle": "Smetta di indovinare come funziona il progetto.",
+    "ctaSubtitle": "Colleghi un progetto reale e riveda il sistema dietro il codice."
+  },
+  "designToCodePage": {
+    "metaTitle": "Sviluppo guidato dalle specifiche per Claude Code | Think4Ever",
+    "metaDesc": "Trasformi l'intento di business approvato in una specifica viva, poi costruisca con Think4Ever o con il suo agente di codifica tramite Think MCP.",
+    "heroEyebrow": "Design → Codice",
+    "heroTitlePrefix": "Trasformi l'intento approvato in ",
+    "heroTitleHighlight": "un'implementazione coerente.",
+    "heroSubtitle": "Definisca ciò che deve essere vero, lo riveda con chi ne è responsabile, poi costruisca con un contesto condiviso.",
+    "heroCtaPrimary": "Iniziare gratis →",
+    "heroCtaSecondary": "Guardare la demo del prodotto ↗",
+    "coherenceEyebrow": "Coerenza",
+    "coherenceTitle": "Gli agenti hanno bisogno di più di un prompt.",
+    "coherenceSubtitle": "Fornisca loro regole approvate, relazioni e criteri di accettazione prima dell'inizio dell'implementazione.",
+    "coherenceList": [
+      "Rivedere obiettivi e regole di business",
+      "Rendere espliciti i requisiti architetturali",
+      "Collegare i criteri di accettazione all'implementazione",
+      "Risolvere le divergenze prima dell'esecuzione"
+    ],
+    "handoffEyebrow": "Un passaggio di consegne verificato",
+    "handoffTitle": "Approvi il sistema. Costruisca con lo strumento che sceglie.",
+    "step1Num": "01",
+    "step1Title": "Definire l'intento",
+    "step1Desc": "Raccolga obiettivo, ruoli, flussi di lavoro, regole e criteri di accettazione.",
+    "step2Num": "02",
+    "step2Title": "Rivedere il sistema",
+    "step2Desc": "Faccia approvare lo stesso sistema a responsabili tecnici e di business prima che il codice diventi l'unica fonte di verità.",
+    "step3Num": "03",
+    "step3Title": "Modificare con il contesto",
+    "step3Desc": "Costruisca in Think4Ever oppure porti il contesto approvato in un agente di codifica compatibile con MCP.",
+    "ctaTitle": "Dia al suo agente di codifica l'intero sistema.",
+    "ctaSubtitle": "Parta dall'obiettivo. Riveda il blueprint. Poi costruisca."
+  },
+  "integrationsPage": {
+    "metaTitle": "Integrazioni: Think4Ever MCP, agenti di codifica e strumenti",
+    "metaDesc": "Porti il contesto di sistema verificato di Think4Ever in Claude Code, Codex, Cursor, Windsurf e in altri strumenti compatibili con MCP.",
+    "heroEyebrow": "Integrazioni",
+    "heroTitlePrefix": "Dia a ogni agente di codifica ",
+    "heroTitleHighlight": "lo stesso contesto di sistema.",
+    "heroSubtitle": "Mantenga stabile la comprensione anche quando agenti, modelli ed editor cambiano.",
+    "heroCtaPrimary": "Iniziare gratis →",
+    "heroCtaSecondary": "Vedere le guide all'integrazione ↗",
+    "chooseEyebrow": "Scelga la connessione",
+    "chooseTitle": "Il contesto deve sopravvivere alla sessione dell'agente.",
+    "card1Tag": "Think MCP",
+    "card1Title": "Contesto di sistema tramite MCP",
+    "card1Desc": "Renda il blueprint verificato disponibile ai client MCP supportati prima che pianifichino o modifichino il codice.",
+    "card1List": [
+      "Claude Code",
+      "Codex",
+      "Cursor e Windsurf"
+    ],
+    "card2Tag": "VS Code",
+    "card2Title": "Comprensione nell'editor",
+    "card2Desc": "Porti la mappa del sistema più vicino al lavoro di sviluppo con l'estensione Think4Ever.",
+    "card2List": [
+      "Restare nell'editor esistente",
+      "Usare il contesto verificato",
+      "Evitare di sostituire il flusso di lavoro"
+    ],
+    "card3Tag": "Think API",
+    "card3Title": "Colleghi il suo flusso di lavoro",
+    "card3Desc": "Usi le API e i punti di integrazione di Think4Ever per collegare progetti, strumenti e processi aziendali.",
+    "card3List": [
+      "Flussi di lavoro personalizzati",
+      "Sistemi di progetto",
+      "Integrazione aziendale"
+    ],
+    "modelsEyebrow": "Scelta del modello",
+    "modelsTitle": "Scelga i modelli senza perdere il sistema.",
+    "modelsSubtitle": "Mantenga il contesto verificato indipendente da qualsiasi modello o harness; usi modelli frontier o open-weight dove ciascuno è più adatto.",
+    "model1Tag": "Frontier",
+    "model1Title": "Ragionamento approfondito",
+    "model1Desc": "Da usare dove contano l'ambiguità e il giudizio a livello di sistema.",
+    "model2Tag": "Open weight",
+    "model2Title": "Lavoro ripetibile",
+    "model2Desc": "Da usare dove l'attività e i controlli operativi lo consentono.",
+    "ctaTitle": "Mantenga i suoi strumenti. Migliori il loro contesto.",
+    "ctaSubtitle": "Colleghi un progetto, riveda il blueprint e lo porti nel suo flusso di sviluppo."
+  },
+  "discoverRole": {
+    "eyebrow": "A chi è rivolto",
+    "title": "Scopra il suo",
+    "highlight": "ruolo",
+    "coverCount": "6",
+    "coverWord": "ruoli",
+    "coverText": "che hanno bisogno di Think4Ever ma ancora non lo sanno.",
+    "coverCta": "Trovi il suo",
+    "roleLabel": "Ruolo",
+    "useLabel": "Come usano Think4Ever",
+    "roles": [
+      {
+        "name": "Product manager",
+        "who": "Product owner, business analyst, delivery manager",
+        "desc": "Approvi l'intento. Sappia che è stato realizzato.",
+        "question": "«Ciò che viene rilasciato corrisponderà a ciò che abbiamo approvato?»",
+        "openFirst": [
+          "Requisiti",
+          "Flussi di business",
+          "Regole di business",
+          "Design dell'interfaccia"
+        ],
+        "routine": [
+          "Approvare i requisiti e deselezionare ciò che è fuori ambito.",
+          "Percorrere i flussi principali e navigare l'anteprima dell'interfaccia insieme agli stakeholder.",
+          "Rivedere la gravità di ogni regola e il comportamento in caso di violazione, poi approvare il piano di realizzazione per fase."
+        ],
+        "outcome": "Ciò che viene rilasciato corrisponde a ciò che è stato approvato, con meno sorprese tardive e un percorso tracciabile dalla regola al codice.",
+        "caption": "Revisione dei requisiti in Think4Ever: obiettivi, ruoli utente ed epic, ciascuno selezionabile."
+      },
+      {
+        "name": "Sviluppatori",
+        "who": "Ingegneri che lavorano con Claude Code, Cursor, Codex e altri agenti",
+        "desc": "Smetta di rispiegare il prodotto a ogni agente.",
+        "question": "«Perché devo rispiegare questo prodotto a ogni agente?»",
+        "openFirst": [
+          "Mappa dei concetti e riepiloghi",
+          "Oggetti dati",
+          "Regole di business",
+          "Design dell'interfaccia"
+        ],
+        "routine": [
+          "Collegare Claude Code, Cursor o Codex al progetto una sola volta, tramite MCP.",
+          "Chiedere all'agente di recuperare concetto, schema e regole prima di scrivere il codice.",
+          "In un repository ereditato, leggere prima i riepiloghi dei blocchi e i flussi."
+        ],
+        "outcome": "Meno prompt ripetuti e meno rifacimenti, agenti che smettono di inventare schemi e un ingresso rapido in codice sconosciuto senza leggerlo riga per riga, nell'editor che già usa.",
+        "caption": "Think MCP Server che serve il blueprint a VS Code, Cursor, Codex, Gemini CLI e Claude Code."
+      },
+      {
+        "name": "Architetti software",
+        "who": "Architetti e tech lead",
+        "desc": "La sua architettura, applicata da ogni agente.",
+        "question": "«Come mantengo intatto il design quando dieci agenti scrivono codice?»",
+        "openFirst": [
+          "Architettura tecnica",
+          "Oggetti dati",
+          "Mappe di integrazione",
+          "Mappa dei concetti"
+        ],
+        "routine": [
+          "Rivedere l'architettura per livello e l'ERD prima dell'avvio della realizzazione.",
+          "Collegare gli agenti del team tramite MCP, così leggono tutti gli stessi contratti.",
+          "Verificare l'impatto nel blueprint prima di approvare una modifica ed eseguire l'hardening prima di ogni rilascio."
+        ],
+        "outcome": "Un'architettura applicata, non solo documentata, e un refactoring e una modernizzazione sicuri dei sistemi legacy.",
+        "caption": "Architettura tecnica per livello, con ogni blocco collegato ai propri file sorgente."
+      },
+      {
+        "name": "Dirigenti aziendali",
+        "who": "CEO, CIO, CTO, CFO",
+        "desc": "Scali lo sviluppo con l'IA senza perdere il controllo su ciò che viene realizzato.",
+        "question": "«Stiamo ottenendo controllo e ritorno da ciò che investiamo nello sviluppo con l'IA?»",
+        "openFirst": [
+          "Report di prontezza per la produzione",
+          "Documenti dei requisiti",
+          "Fasi della roadmap"
+        ],
+        "routine": [
+          "Controllare il punteggio e il voto di prontezza di ogni release candidate.",
+          "Leggere il riepilogo del concetto per i programmi che sponsorizza.",
+          "Chiedere le fasi della roadmap prima del budget, non dopo."
+        ],
+        "outcome": "Un unico registro governato tra team, fornitori e agenti, conoscenza che resta in azienda e prove pronte quando revisori o clienti le richiedono.",
+        "caption": "Report di prontezza per la produzione con un punteggio di 57 e controlli falliti, in avviso e superati."
+      },
+      {
+        "name": "Partner di consulenza",
+        "who": "System integrator e partner di delivery",
+        "desc": "Dall'avvio alla consegna, senza perdere il contesto.",
+        "question": "«Come consegno un risultato governato e lo trasferisco in modo pulito?»",
+        "openFirst": [
+          "Architettura funzionale",
+          "Documenti dei requisiti",
+          "Piano di realizzazione"
+        ],
+        "routine": [
+          "Mappare il sistema esistente del cliente nella prima settimana.",
+          "Concordare ambito e fasi sul blueprint, non nelle slide.",
+          "Consegnare il blueprint e le specifiche ricostruite insieme al codice."
+        ],
+        "outcome": "Un metodo di delivery ripetibile che può vendere come risultato: comprendere, codificare, realizzare, governare. La conoscenza passa al cliente invece di andarsene con il team.",
+        "caption": "Piano di realizzazione verificabile: ogni passaggio indica le pagine, le API e i dati che costruisce e l'agente che lo realizza."
+      },
+      {
+        "name": "Quality assurance (QA)",
+        "who": "QA, sicurezza, rischio e conformità",
+        "desc": "Riveda il sistema, non solo le modifiche al codice.",
+        "question": "«Che cosa doveva fare questo sistema e posso dimostrare che lo fa?»",
+        "openFirst": [
+          "Flussi di business",
+          "Regole di business",
+          "Ruoli e permessi",
+          "Report di prontezza"
+        ],
+        "routine": [
+          "Ricavare i casi di test dai percorsi di errore dei flussi e dalle violazioni delle regole.",
+          "Testare l'accesso un ruolo alla volta rispetto alla matrice dei permessi.",
+          "Usare diagrammi dei flussi di dati, diagrammi di sicurezza e report di hardening come prove di revisione."
+        ],
+        "outcome": "Documentazione, flussi di dati e regole collegate per codice che non ha scritto, e risultati ordinati per gravità invece che sepolti in un log di scansione.",
+        "caption": "Regole di business in linguaggio semplice e come espressioni, con gravità e conseguenze in caso di violazione."
+      }
+    ],
+    "sub": "Un solo living blueprint, sei punti di accesso. Requisiti, flussi, regole, dati, architettura e schermate restano collegati e ogni ruolo parte dalla vista che risponde alla propria domanda.",
+    "coverBody": "Dallo sponsor che dà il via libera all'agente che scrive il codice, tutti lavorano sullo stesso registro verificato.",
+    "guideLink": "Leggere: mettere al lavoro il blueprint",
+    "panelAlt": "Riepilogo Concept Ready: 75 elementi del blueprint creati da un solo paragrafo di intento",
+    "moreLabel": "Vedere il primo clic",
+    "openFirstLabel": "Nel living blueprint, aprire per primo",
+    "routineLabel": "Una breve routine",
+    "outcomeLabel": "Che cosa ottengono",
+    "startFree": "Iniziare gratis",
+    "fullPlaybook": "Playbook completo",
+    "close": "Chiudere"
+  },
+  "pricingPage": {
+    "metaTitle": "Prezzi Think4Ever: nessun abbonamento, paga ciò che usa",
+    "metaDesc": "Prezzi Think4Ever: inizi gratis, senza abbonamento. Paghi 90 crediti al mese per ogni progetto che mantiene e per l'IA che usa. Lavori da solo con Think New o riunisca fino a 25 persone con Think Big.",
+    "heroEyebrow": "Prezzi",
+    "heroTitlePrefix": "Parta dal progetto ",
+    "heroTitleHighlight": "che teme di toccare",
+    "heroSubtitle": "Analizzi un sistema, riveda il blueprint e veda l'impatto delle modifiche. Inizi gratis, poi acquisti crediti quando servono. Lavori da solo con Think New oppure porti l'intero team in un unico workspace con Think Big.",
+    "heroNoFee": "Nessun abbonamento. Paghi i progetti che mantiene e l'IA che usa.",
+    "heroCtaPrimary": "Iniziare gratis →",
+    "heroMicro": "Nessuna carta di credito per il piano gratuito",
+    "noFee": "Nessun canone mensile di abbonamento",
+    "plan1Tag": "THINK FREE",
+    "plan1Name": "Think Free",
+    "plan1Price": "Gratis",
+    "plan1Desc": "Costruisca, estenda o modernizzi qualcosa di reale prima di spendere un centesimo.",
+    "plan1Limits": [
+      {
+        "val": "1",
+        "label": "Utente"
+      },
+      {
+        "val": "1",
+        "label": "Progetto"
+      },
+      {
+        "val": "500",
+        "label": "Crediti"
+      }
+    ],
+    "plan1List": [
+      "500 crediti di orchestrazione, una tantum",
+      "Il suo primo progetto è gratuito",
+      "Costruire da zero, estendere l'esistente, modernizzare il legacy",
+      "Collegare Claude Code, Cursor o Codex tramite MCP",
+      "BYOK (usi il suo modello)",
+      "Passi a un piano superiore quando i limiti gratuiti non bastano più"
+    ],
+    "plan1Btn": "Iniziare gratis",
+    "plan2Tag": "THINK NEW",
+    "plan2Badge": "POPOLARE",
+    "plan2Name": "Think New",
+    "plan2Price": "$0,05/credito",
+    "plan2Desc": "Per sviluppatori indipendenti, freelance e fondatori di startup.",
+    "plan2FeeNote": "Paghi i progetti che mantiene e l'IA che usa. Ogni progetto: 90 crediti al mese ($4,50)",
+    "plan2Limits": [
+      {
+        "val": "1",
+        "label": "Utente"
+      },
+      {
+        "val": "10",
+        "label": "Progetti"
+      }
+    ],
+    "plan2PacksLabel": "Pacchetti di crediti a $0,05 per credito",
+    "plan2Packs": [
+      {
+        "price": "$25",
+        "credits": "500 crediti"
+      },
+      {
+        "price": "$50",
+        "credits": "1.000 crediti"
+      },
+      {
+        "price": "$75",
+        "credits": "1.500 crediti"
+      },
+      {
+        "price": "$100",
+        "credits": "2.000 crediti"
+      }
+    ],
+    "plan2List": [
+      "Il suo workspace aziendale",
+      "Costruire da zero, estendere l'esistente, modernizzare il legacy",
+      "Collegare Claude Code, Cursor o Codex tramite MCP",
+      "BYOK (usi il suo modello)",
+      "I crediti acquistati si accumulano"
+    ],
+    "plan2Btn": "Scegliere Think New",
+    "plan3Tag": "THINK BIG",
+    "plan3Badge": "PER I TEAM",
+    "plan3Name": "Think Big",
+    "plan3Price": "$0,06/credito",
+    "plan3Desc": "Per team di sviluppo che rilasciano insieme in un unico workspace condiviso.",
+    "plan3FeeNote": "Paghi i progetti che mantiene e l'IA che usa. Ogni progetto: 90 crediti al mese ($5,40)",
+    "plan3Limits": [
+      {
+        "val": "25",
+        "label": "Utenti"
+      },
+      {
+        "val": "25",
+        "label": "Progetti"
+      }
+    ],
+    "plan3PacksLabel": "Pacchetti di crediti a $0,06 per credito",
+    "plan3Packs": [
+      {
+        "price": "$180",
+        "credits": "3.000 crediti"
+      },
+      {
+        "price": "$360",
+        "credits": "6.000 crediti"
+      },
+      {
+        "price": "$480",
+        "credits": "8.000 crediti"
+      },
+      {
+        "price": "$960",
+        "credits": "16.000 crediti"
+      }
+    ],
+    "plan3List": [
+      "Tutto ciò che è in Think New, per l'intero team",
+      "Un workspace aziendale con 25 progetti condivisi",
+      "Pacchetti di crediti in un unico fondo condiviso",
+      "Aggiunga utenti aziendali con ruoli e accesso per progetto",
+      "Controlli di amministrazione e limiti di utilizzo",
+      "Ogni membro programma in parallelo tramite MCP",
+      "Orchestrazione di sistema prioritaria",
+      "I crediti acquistati si accumulano"
+    ],
+    "plan3Btn": "Scegliere Think Big",
+    "plan4Tag": "THINK BLUE",
+    "plan4Name": "Think Blue",
+    "plan4Price": "Su misura",
+    "plan4Desc": "Per organizzazioni con ambienti complessi, scala maggiore e deploy personalizzato.",
+    "plan4Limits": [
+      {
+        "val": "Su misura",
+        "label": "Utenti"
+      },
+      {
+        "val": "Su misura",
+        "label": "Progetti"
+      },
+      {
+        "val": "Su misura",
+        "label": "Crediti"
+      }
+    ],
+    "plan4List": [
+      "Scalabilità per team enterprise",
+      "Opzioni di deploy privato",
+      "Fondi di utilizzo e controlli dei costi personalizzati",
+      "Stage gate e punteggio di affidabilità",
+      "Supporto e onboarding dedicati"
+    ],
+    "plan4Btn": "Contattare le vendite",
+    "howEyebrow": "Come funziona",
+    "howTitle": "Un'azienda. Un workspace.",
+    "howHighlight": "Un unico fondo di crediti.",
+    "howSubtitle": "Think New e Think Big sono account aziendali. Progetti, utenti e crediti convivono nel suo workspace, così nulla è disperso tra account personali.",
+    "howSteps": [
+      {
+        "num": "1",
+        "title": "Registrarsi",
+        "desc": "Chi si registra diventa l'amministratore dell'azienda."
+      },
+      {
+        "num": "2",
+        "title": "Ottenere il workspace",
+        "desc": "La sua azienda ottiene un proprio server. Tutti i suoi progetti, utenti e crediti risiedono lì."
+      },
+      {
+        "num": "3",
+        "title": "Acquistare un pacchetto di crediti",
+        "desc": "Scelga un pacchetto quando servono crediti. Ogni progetto usa 90 crediti al mese, il lavoro dell'IA consuma crediti man mano e i crediti acquistati si accumulano."
+      },
+      {
+        "num": "4",
+        "title": "Aggiungere il team",
+        "desc": "Con Think Big, l'amministratore aggiunge gli utenti aziendali, sceglie il ruolo di ciascuno e stabilisce quali progetti può aprire. Tutti attingono ai crediti condivisi."
+      }
+    ],
+    "teamsEyebrow": "Think Big",
+    "teamsHeadingHighlight": "Think Big:",
+    "teamsTitle": "Pensato per i team che lavorano sullo stesso sistema",
+    "teamsSubtitle": "Account separati significano workspace separati, crediti divisi e progetti che nessun altro può aprire. Think Big porta l'intero team su un unico living blueprint.",
+    "teamsValues": [
+      {
+        "title": "Un unico blueprint condiviso per progetto",
+        "desc": "Tutti lavorano sugli stessi concetti, flussi, regole e schermate, così i design non si allontanano tra loro."
+      },
+      {
+        "title": "Ruoli e accesso per progetto",
+        "desc": "Assegni a ciascuno un ruolo, come Developer, Project Manager o QA Engineer, e apra solo i progetti che servono. Disattivi chiunque all'istante."
+      },
+      {
+        "title": "Crediti condivisi con limiti dell'amministratore",
+        "desc": "Chi lavora di più attinge di più e chi lavora meno attinge meno, così nessun credito resta inutilizzato nell'account di qualcun altro."
+      },
+      {
+        "title": "Sviluppo in parallelo con i suoi strumenti",
+        "desc": "Ogni membro collega la propria sessione di Claude Code, Cursor o Codex allo stesso progetto tramite il server Think MCP."
+      },
+      {
+        "title": "Coinvolga freelance quando servono",
+        "desc": "Assuma tramite il Think4Ever Marketplace e conceda ai freelance un accesso limitato ai suoi progetti, che termina con il contratto."
+      }
+    ],
+    "teamsSideCard": {
+      "title": "Un team di 8 persone, in due modi",
+      "desc": "Che cosa ottiene il suo team con account Think New separati rispetto a un unico workspace Think Big.",
+      "col1": {
+        "title": "8 × Think New",
+        "workspaces": "8 separati",
+        "credits": "Divisi su 8 account",
+        "projects": "Ciascuno riservato a una persona",
+        "admin": "Nessuna a livello di team",
+        "price": "$0,05"
+      },
+      "col2": {
+        "title": "Think Big",
+        "workspaces": "1 condiviso",
+        "credits": "Un unico fondo condiviso",
+        "projects": "25, aperti a tutto il team",
+        "admin": "Ruoli, accessi, limiti",
+        "price": "$0,06"
+      }
+    },
+    "labelWorkspaces": "Workspace",
+    "labelCredits": "Crediti",
+    "labelProjects": "Progetti",
+    "labelAdmin": "Amministratore",
+    "labelPrice": "Prezzo per credito",
+    "labelShared": "Condiviso",
+    "estimateEyebrow": "Stimi il suo costo",
+    "estimateTitle": "Veda quanto pagherebbe ogni mese",
+    "estimateSubtitle": "Scelga quanti progetti mantiene e quanto lavoro svolge l'IA. L'utilizzo dipende dal lavoro svolto e dai modelli scelti.",
+    "estimateProjectsLabel": "Progetti che mantiene",
+    "estimateProjectsOne": "{n} progetto",
+    "estimateProjectsMany": "{n} progetti",
+    "estimateProjectsHint": "Ogni progetto usa 90 crediti al mese. Think Free include 1 progetto senza costi.",
+    "estimateLabel": "Crediti di lavoro dell'IA al mese",
+    "estimateUnit": "crediti",
+    "estimateHint": "Le stime usano il prezzo per credito. I crediti si acquistano a pacchetti e quelli non utilizzati si accumulano.",
+    "estimateFree": "Think Free, 1 progetto e 500 crediti una tantum",
+    "estimateNew": "Think New, 1 utente, fino a 10 progetti",
+    "estimateBig": "Think Big, fino a 25 utenti e 25 progetti",
+    "estimateOverFree": "Oltre i limiti gratuiti",
+    "estimateNewMax": "Fino a 10 progetti",
+    "estimateNote": "Include {credits} crediti al mese per {projects} su Think New e Think Big",
+    "estimatePerMonth": "/mese",
+    "estimatePresets": "Importi di esempio",
+    "compareEyebrow": "Confronti i piani",
+    "compareTitle": "Tutto ciò che include ogni piano",
+    "compareColPlan": "Piano",
+    "compareGroupLimits": "Limiti del piano",
+    "compareValCustom": "Su misura",
+    "compareValNone": "Nessuno",
+    "compareRowSubscription": "Abbonamento",
+    "compareRowUsers": "Utenti",
+    "compareValNewUsers": "1 (amministratore)",
+    "compareValBigUsers": "Fino a 25, amministratore incluso",
+    "compareRowProjects": "Progetti",
+    "compareValNewProjects": "Fino a 10",
+    "compareValBigProjects": "Fino a 25, condivisi",
+    "compareRowProjectFee": "Costo del progetto",
+    "compareValFree": "Gratis",
+    "compareValProjectFee": "90 crediti al mese ciascuno",
+    "compareGroupCredits": "Crediti",
+    "compareRowIncluded": "Crediti inclusi",
+    "compareValFreeCredits": "500, una tantum",
+    "compareRowPerCredit": "Prezzo per credito",
+    "compareValNewRate": "$0,05",
+    "compareValBigRate": "$0,06",
+    "compareRowPacks": "Pacchetti di crediti",
+    "compareValNewPacks": "$25, $50, $75, $100",
+    "compareValBigPacks": "$180, $360, $480, $960",
+    "compareRowPurchased": "Crediti acquistati",
+    "compareValRollOver": "Si accumulano di mese in mese",
+    "compareGroupDesign": "Progettazione e sviluppo",
+    "compareRowBuild": "Costruire da zero, estendere l'esistente, modernizzare il legacy",
+    "compareRowBlueprint": "Living blueprint: concetto, flussi, regole, dati, architettura",
+    "compareRowByok": "BYOK (usi il suo modello)",
+    "compareRowMcp": "Collegare Claude Code, Cursor o Codex tramite MCP",
+    "compareValForEveryMember": "✓ Per ogni membro",
+    "compareGroupTeam": "Team e amministrazione",
+    "compareRowWorkspace": "Workspace aziendale",
+    "compareRowUsersRoles": "Utenti aziendali con ruoli",
+    "compareRowProjectAccess": "Accesso per progetto",
+    "compareRowSharedPool": "Fondo di crediti condiviso con limiti dell'amministratore",
+    "compareRowPriority": "Orchestrazione di sistema prioritaria",
+    "compareGroupEnterprise": "Enterprise",
+    "compareRowPrivate": "Opzioni di deploy privato",
+    "compareRowStageGates": "Stage gate e punteggio di affidabilità",
+    "compareRowSupport": "Supporto e onboarding dedicati",
+    "limitsEyebrow": "Limiti di progetto",
+    "limitsTitle": "Ha raggiunto il limite di progetti? Ha delle alternative.",
+    "limitsSubtitle": "Ogni progetto del suo workspace conta ai fini del limite del piano, a prescindere da chi lo ha creato. I limiti sono fissi: 1 progetto con Think Free, 10 con Think New e 25 con Think Big. Quando raggiunge il suo limite, può:",
+    "limitsCards": [
+      {
+        "title": "Eliminare un progetto",
+        "desc": "Liberi uno spazio eliminando un progetto che non le serve più. I progetti eliminati vengono archiviati per 6 mesi e non sono più addebitati."
+      },
+      {
+        "title": "Passare a un piano superiore",
+        "desc": "Passi da Think New a Think Big per ottenere fino a 25 progetti, oppure ci contatti per Think Blue."
+      }
+    ],
+    "costEyebrow": "Controllo dei costi",
+    "costTitle": "Controlli la scelta del modello senza perdere contesto.",
+    "costSubtitle": "Mantenga il blueprint indipendente da un singolo fornitore. Usi le chiavi supportate e riservi il ragionamento più costoso al lavoro che ne ha bisogno.",
+    "card1Title": "Crediti di orchestrazione",
+    "card1Desc": "Acquisti crediti a pacchetti quando servono. Ogni progetto usa 90 crediti al mese e il lavoro dell'IA consuma crediti in base all'attività svolta. I crediti acquistati si accumulano di mese in mese.",
+    "card2Title": "Usi le sue chiavi",
+    "card2Desc": "Usi le credenziali dei fornitori supportati, dove disponibili, invece di concentrare tutto l'utilizzo dei modelli in un unico pacchetto.",
+    "card3Title": "Controlli enterprise",
+    "card3Desc": "Discuta con Think4Ever di deploy privato, controlli di utilizzo personalizzati ed esigenze di supporto.",
+    "faqEyebrow": "FAQ",
+    "faqTitle": "Domande sui piani",
+    "faqLinkText": "Come fare: progettare in Think, programmare in Claude",
+    "faqItems": [
+      {
+        "q": "C'è un abbonamento?",
+        "a": "No. Think Free, Think New e Think Big non prevedono abbonamento. Con Think New e Think Big ogni progetto mantenuto usa 90 crediti al mese e il lavoro dell'IA consuma crediti man mano. Paga solo i pacchetti di crediti che acquista. L'unico progetto di Think Free è gratuito e Think Blue ha un prezzo definito per ogni organizzazione."
+      },
+      {
+        "q": "Perché i progetti usano crediti ogni mese?",
+        "a": "Ogni progetto viene eseguito nel workspace ospitato della sua azienda. I crediti mensili del progetto coprono hosting, archiviazione e disponibilità per il suo team."
+      },
+      {
+        "q": "Quando vengono addebitati i crediti del progetto?",
+        "a": "90 crediti vengono prelevati dal suo fondo quando crea un progetto e poi di nuovo ogni mese. I crediti non vengono rimborsati per una parte del mese se elimina un progetto."
+      },
+      {
+        "q": "I progetti archiviati o eliminati usano crediti?",
+        "a": "No. I progetti archiviati ed eliminati non vengono addebitati. I progetti eliminati restano archiviati per 6 mesi."
+      },
+      {
+        "q": "Come funzionano i pacchetti di crediti?",
+        "a": "I pacchetti Think New costano $25, $50, $75 o $100, a $0,05 per credito. I pacchetti Think Big costano $180, $360, $480 o $960, a $0,06 per credito. Acquisti un pacchetto ogni volta che servono altri crediti. Sia i progetti sia il lavoro dell'IA attingono ai crediti acquistati."
+      },
+      {
+        "q": "Perché i crediti Think Big costano di più?",
+        "a": "I crediti Think Big includono ciò di cui i team hanno bisogno per collaborare: workspace e fondo di crediti condivisi, fino a 25 utenti, ruoli e accesso per progetto e controlli di amministrazione."
+      },
+      {
+        "q": "I crediti non utilizzati si accumulano?",
+        "a": "I crediti acquistati si accumulano di mese in mese finché non vengono usati. I 500 crediti di Think Free sono una concessione una tantum e non si rinnovano."
+      },
+      {
+        "q": "Cosa succede quando finiscono i crediti?",
+        "a": "Il lavoro dell'IA si interrompe finché non acquista un altro pacchetto. Se i crediti non bastano per l'addebito mensile di un progetto, quel progetto viene sospeso finché non aggiunge crediti. Con Think Free, passi a Think New o Think Big per ottenere più crediti."
+      },
+      {
+        "q": "Cosa succede quando raggiungiamo il limite di progetti?",
+        "a": "I limiti di progetto sono fissi. Elimini un progetto per iniziarne uno nuovo oppure passi a un piano con un limite più alto. I progetti eliminati restano archiviati per 6 mesi."
+      },
+      {
+        "q": "Chi è l'amministratore?",
+        "a": "La persona che si registra. L'amministratore gestisce utenti, ruoli, accesso ai progetti e crediti e può vedere tutti i progetti del workspace aziendale."
+      },
+      {
+        "q": "I membri del mio team hanno bisogno di un proprio account Think4Ever?",
+        "a": "No. Con Think Big l'amministratore crea gli utenti aziendali nel suo workspace con un login e una password temporanea. Ogni utente riceve un'email e imposta la propria password al primo accesso. Non deve registrarsi né pagare separatamente."
+      },
+      {
+        "q": "Che cosa può vedere ogni membro del team?",
+        "a": "Ogni utente vede solo i progetti che l'amministratore gli ha assegnato, più quelli che ha creato lui stesso. L'amministratore vede tutti i progetti aziendali."
+      },
+      {
+        "q": "Chi paga l'utilizzo dell'IA?",
+        "a": "Tutto il lavoro dell'IA di ogni utente viene pagato dal fondo di crediti condiviso dell'azienda. Con Think Big l'amministratore può impostare dei limiti, così nessun utente o progetto usa più della propria quota."
+      },
+      {
+        "q": "Come rimuovo l'accesso a una persona?",
+        "a": "L'amministratore può disattivare un utente in qualsiasi momento e l'utente perde subito l'accesso."
+      },
+      {
+        "q": "Posso usare i miei strumenti di codifica?",
+        "a": "Sì, con tutti i piani. Claude Code, Cursor, Codex e altri strumenti compatibili con MCP possono costruire a partire dal suo design di Think4Ever tramite il server Think MCP, con il suo abbonamento. Vedere {link}."
+      },
+      {
+        "q": "Posso usare un mio modello?",
+        "a": "Sì. Ogni piano supporta BYOK, quindi può usare le credenziali dei fornitori supportati invece di concentrare tutto l'utilizzo dei modelli in un unico pacchetto."
+      },
+      {
+        "q": "Ho un abbonamento Think New o Think Big. Cosa succede al mio piano?",
+        "a": "Per ora il suo piano attuale resta invariato. La contatteremo con almeno 60 giorni di anticipo prima di qualsiasi modifica e le mostreremo quanto pagherebbe con i nuovi prezzi."
+      }
+    ],
+    "ctaEyebrow": "Inizi gratis",
+    "ctaTitle": "Carichi il codebase che la preoccupa.",
+    "ctaSubtitle": "In pochi minuti vedrà come funziona davvero e che cosa toccherebbe ogni modifica.",
+    "ctaBtnPrimary": "Analizzare un progetto →",
+    "ctaBtnSecondary": "Parlare con le vendite",
+    "customerQuote": {
+      "quote": "Creare software sta diventando più facile. Governarlo sta diventando più difficile. Think4Ever rende l'intero percorso trasparente, tracciabile e verificabile.",
+      "author": "Vernon A. Huerta",
+      "role": "Partner, EY Caribbean Technology Consulting Lead",
+      "link": "Scopra come EY costruisce applicazioni coerenti più velocemente con Think4Ever"
+    }
+  },
+  "marketplacesPage": {
+    "metaTitle": "Think4Ever Marketplace: outsourcing per l'era dell'IA",
+    "metaDesc": "Dove freelance e aziende che usano l'IA portano a termine il lavoro. Affidi un'attività o un intero progetto e riceva proposte valutate dall'IA."
+  },
+  "faqPage": {
+    "metaTitle": "FAQ Think4Ever: living blueprint, codice e MCP",
+    "metaDesc": "Risposte su living blueprint di Think4Ever, Codice → Design, Design → Codice, analisi dell'impatto delle modifiche, agenti di codifica, MCP e primi passi.",
+    "heroEyebrow": "Domande frequenti",
+    "heroTitlePrefix": "Risposte ",
+    "heroTitleHighlight": "prima di collegare un progetto.",
+    "heroSubtitle": "Come Think4Ever crea una comprensione condivisa del sistema e la porta nelle modifiche guidate dall'IA.",
+    "heroCtaPrimary": "Iniziare gratis",
+    "heroCtaSecondary": "Scoprire come funziona",
+    "items": [
+      {
+        "q": "Che cos'è un living blueprint di Think4Ever?",
+        "a": "Un living blueprint è una mappa del sistema persistente e verificabile. Collega architettura, dipendenze, flussi di lavoro, regole di business, ruoli e criteri di accettazione per persone e agenti di codifica."
+      },
+      {
+        "q": "Che cosa significa Codice → Design?",
+        "a": "Codice → Design parte da un progetto esistente. Think4Ever ne analizza struttura e relazioni e presenta il sistema come un modello ispezionabile, invece di lasciare la comprensione sparsa tra i file."
+      },
+      {
+        "q": "Che cosa significa Design → Codice?",
+        "a": "«Design» indica la progettazione del sistema, non solo dell'interfaccia. Comprende architettura, flussi di lavoro, dati, ruoli, regole di business e criteri di accettazione che devono guidare l'implementazione."
+      },
+      {
+        "q": "Think4Ever sostituisce Claude Code, Codex, Cursor o Windsurf?",
+        "a": "No. I team possono costruire in Think4Ever oppure usare il suo blueprint verificato come contesto per gli strumenti di codifica esterni supportati."
+      },
+      {
+        "q": "In che modo Think4Ever aiuta nell'analisi dell'impatto delle modifiche?",
+        "a": "Il blueprint collega componenti, dipendenze, flussi di lavoro e regole, così i team vedono che cosa una modifica proposta può coinvolgere prima dell'esecuzione."
+      },
+      {
+        "q": "Come preserva Think4Ever l'intento di business?",
+        "a": "I team approvano regole di business e criteri di accettazione, poi confrontano l'implementazione proposta con quell'intento prima dell'esecuzione."
+      },
+      {
+        "q": "Che cos'è Think MCP?",
+        "a": "Think MCP è il livello di integrazione che rende il contesto verificato di Think4Ever disponibile ai client di codifica compatibili con MCP supportati."
+      },
+      {
+        "q": "Posso partire da un repository esistente?",
+        "a": "Sì. Il flusso Codice → Design è pensato proprio per comprendere e visualizzare un progetto esistente."
+      },
+      {
+        "q": "Posso iniziare da un nuovo obiettivo di business?",
+        "a": "Sì. Il flusso Design → Codice parte dal sistema da realizzare e stabilisce un contesto verificato prima dell'implementazione."
+      },
+      {
+        "q": "Come valuto i requisiti di sicurezza e di deploy?",
+        "a": "L'accesso al repository, i flussi di dati verso i fornitori di modelli e i requisiti di deploy variano a seconda dell'ambiente. Per i dettagli aziendali consulti la panoramica Fiducia e sicurezza."
+      }
+    ],
+    "ctaTitle": "Parta da un progetto reale.",
+    "ctaSubtitle": "Colleghi un repository esistente oppure parta dall'obiettivo di un nuovo sistema."
+  },
+  "resourcesPage": {
+    "metaTitle": "Risorse Think4Ever: video, white paper e guide",
+    "metaDesc": "Dimostrazioni del prodotto, white paper e indicazioni pratiche per comprendere il software, progettare sistemi e costruire con un contesto condiviso.",
+    "heroEyebrow": "Risorse",
+    "heroTitlePrefix": "Comprenda il sistema ",
+    "heroTitleHighlight": "dietro il codice.",
+    "heroSubtitle": "Scopra come il codice diventa comprensione condivisa del sistema e come questo contesto migliora le modifiche guidate dall'IA.",
+    "videosEyebrow": "Video del prodotto",
+    "videosTitle": "Veda il prodotto al lavoro in entrambe le direzioni.",
+    "videosSubtitle": "Dimostrazioni reali del prodotto, non promesse teoriche sulle funzioni.",
+    "video1Type": "Demo del prodotto · Codice → Design",
+    "video1Title": "Comprendere e visualizzare un progetto esistente",
+    "video1Desc": "Veda come Think4Ever prende il codice software e ne rivela la struttura di sistema.",
+    "video1Link": "Guardare il video ↗",
+    "video2Type": "Demo del prodotto · Design → Codice",
+    "video2Title": "Costruire a partire da un sistema progettato",
+    "video2Desc": "Veda come l'intento di business e la progettazione del sistema si avvicinano all'implementazione.",
+    "video2Link": "Guardare il video ↗",
+    "thinkingEyebrow": "Approfondimenti in evidenza",
+    "thinkingTitle": "Esplori il modello operativo.",
+    "guide1Type": "White paper",
+    "guide1Title": "Think Design: ridefinire l'harness di codifica con l'IA per lo sviluppo software enterprise",
+    "guide1Desc": "Un framework per andare oltre il passaggio da prompt a codice, verso un contesto di sistema strutturato e verificato.",
+    "guide1Link": "Leggere il white paper ↗",
+    "guide2Type": "Ecosistemi MCP e agenti",
+    "guide2Title": "Una sola specifica, ogni agente",
+    "guide2Desc": "Come Think4Ever e MCP possono offrire un modello di sistema coerente a tutti gli agenti di codifica.",
+    "guide2Link": "Leggere l'articolo ↗",
+    "perspEyebrow": "Prospettive di ingegneria",
+    "perspTitle": "Modifichi software complesso senza perdere il contesto.",
+    "card1Type": "Prospettiva",
+    "card1Title": "Think4Ever e il «vibe coding»",
+    "card1Desc": "Perché intento di sistema, revisione e coerenza contano quando generare codice diventa facile.",
+    "card1Link": "Leggere l'articolo ↗",
+    "card2Type": "Architettura",
+    "card2Title": "Sviluppo agentico guidato dall'architettura",
+    "card2Desc": "Usi una struttura di sistema esplicita per guidare l'implementazione agentica.",
+    "card2Link": "Leggere l'articolo ↗",
+    "card3Type": "Primi passi",
+    "card3Title": "Come funziona Think4Ever",
+    "card3Desc": "Colleghi o descriva, riveda il blueprint e costruisca con un contesto condiviso.",
+    "card3Link": "Scoprire il flusso di lavoro →",
+    "card4Type": "Ingegneria e architettura",
+    "card4Title": "Visualizzazione del codice per codebase reali",
+    "card4Desc": "Le cinque viste di cui gli ingegneri hanno bisogno per comprendere un sistema complesso prima di modificarlo.",
+    "card4Link": "Leggere la guida ↗",
+    "ctaTitle": "Pronto a passare dalla lettura alla visione?",
+    "ctaSubtitle": "Parta da un progetto reale e ispezioni il sistema dietro il codice.",
+    "cardCaseStudiesType": "Casi di studio",
+    "cardCaseStudiesTitle": "Storie dei clienti",
+    "cardCaseStudiesDesc": "Come EY, YogiFi, Insignian Homes e un analista della sicurezza progettano prima di costruire con Think4Ever.",
+    "cardCaseStudiesLink": "Leggere le storie"
+  },
+  "securityPage": {
+    "metaTitle": "Fiducia e sicurezza Think4Ever: contesto controllato",
+    "metaDesc": "Verifichi l'accesso ai repository, mantenga le persone nel ciclo decisionale, scelga i suoi strumenti di codifica e discuta il deploy privato per ambienti enterprise.",
+    "heroEyebrow": "Fiducia e sicurezza",
+    "heroTitlePrefix": "Controlli ciò che gli agenti sanno ",
+    "heroTitleHighlight": "prima che modifichino il codice.",
+    "heroSubtitle": "Limiti l'accesso ai repository, riveda la mappa del sistema e mantenga un punto decisionale umano prima dell'esecuzione.",
+    "heroCtaPrimary": "Discutere le esigenze enterprise →",
+    "heroCtaSecondary": "Iniziare gratis",
+    "principlesEyebrow": "Principi operativi",
+    "principlesTitle": "Governi contesto, accessi ed esecuzione.",
+    "card1Tag": "Accesso",
+    "card1Title": "Verificare l'accesso ai repository",
+    "card1Desc": "Faccia dell'accesso al progetto un passaggio esplicito e colleghi solo le fonti necessarie al lavoro.",
+    "card2Tag": "Revisione",
+    "card2Title": "Approvare l'intento prima dell'esecuzione",
+    "card2Desc": "Riveda e corregga il blueprint prima che diventi contesto per l'agente.",
+    "card3Tag": "Scelta",
+    "card3Title": "Separare la scelta degli strumenti dal contesto",
+    "card3Desc": "Usi Think4Ever oppure condivida il contesto verificato con gli strumenti supportati tramite MCP.",
+    "card4Tag": "Deploy",
+    "card4Title": "Discutere ambienti privati",
+    "card4Desc": "I piani enterprise possono prevedere deploy privato, controlli di utilizzo ed esigenze di supporto.",
+    "evalEyebrow": "Valutazione enterprise",
+    "evalTitle": "Valuti l'ambiente intorno al suo codice.",
+    "evalSubtitle": "Valuti accesso ai repository, fornitori di modelli, ambienti di deploy e controlli del team in base ai suoi requisiti operativi.",
+    "evalList": [
+      "Accesso a repository e progetti",
+      "Flussi di dati verso i fornitori di modelli",
+      "Topologia di deploy",
+      "Controlli di utilizzo e supporto"
+    ],
+    "reviewTitle": "Porti i suoi requisiti al team.",
+    "reviewDesc": "Discuta accesso ai repository, fornitori di modelli, gestione dei dati, topologia di deploy e aspettative di supporto prima del rilascio.",
+    "ctaTitle": "Deve valutare Think4Ever?",
+    "ctaSubtitle": "Porti al team i suoi requisiti di deploy, di modelli e di governance."
+  },
+  "registerPage": {
+    "metaTitle": "Crei il suo account: Think4Ever",
+    "metaDesc": "Crei il suo account Think4Ever per iniziare ad analizzare progetti software o a progettare sistemi a partire dall'intento di business.",
+    "title": "Veda il sistema ",
+    "titleHighlight": "prima che l'IA lo modifichi.",
+    "subtitle": "Crei un account, poi analizzi un progetto o parta dall'intento di business.",
+    "benefit1Title": "Analizzare un progetto esistente",
+    "benefit1Desc": "Colleghi GitHub, carichi un ZIP o provi un esempio senza condividere codice.",
+    "benefit2Title": "Partire dall'intento di business",
+    "benefit2Desc": "Definisca ciò che deve essere vero e riveda il sistema prima dell'implementazione.",
+    "benefit3Title": "Programmare con lo strumento che sceglie",
+    "benefit3Desc": "Porti il contesto approvato in Claude Code, Codex, Cursor e altri client MCP.",
+    "cardTitle": "Crei il suo account",
+    "cardSub": "Nessuna carta di credito. Raggiunga la prima vista del sistema prima di scegliere un piano.",
+    "btnGoogle": "Continuare con Google",
+    "divider": "oppure usi l'email",
+    "fullName": "Nome e cognome",
+    "workEmail": "Email di lavoro",
+    "password": "Password",
+    "passwordHint": "Almeno 10 caratteri con maiuscole e minuscole, un numero e un simbolo.",
+    "dataRegion": "Regione dei dati",
+    "termsCheck": "Accetto i Termini e l'Informativa sulla privacy.",
+    "marketingCheck": "Inviatemi aggiornamenti sul prodotto e indicazioni pratiche. Facoltativo.",
+    "btnSubmit": "Creare l'account gratuito",
+    "alreadyAccount": "Ha già un account?",
+    "signIn": "Accedere"
+  },
+  "onboardingPage": {
+    "metaTitle": "Primi passi: scelga il suo flusso di lavoro | Think4Ever",
+    "metaDesc": "Scelga il suo percorso: analizzare un progetto esistente o definire l'intento di business per iniziare a creare il suo living blueprint.",
+    "kicker": "Benvenuto in Think4Ever",
+    "step1Title": "Che cosa deve comprendere o modificare?",
+    "step1Sub": "Scelga il percorso più rapido verso una vista utile del sistema. Potrà cambiare percorso in seguito.",
+    "path1Badge": "Consigliato",
+    "path1Tag": "Codice → Comprensione",
+    "path1Title": "Analizzare un progetto esistente",
+    "path1Desc": "Trasformi un progetto in una mappa visiva e verificabile del sistema.",
+    "path1Cta": "Analizzare un progetto →",
+    "path2Tag": "Intento → Progettazione del sistema",
+    "path2Title": "Progettare a partire dall'intento",
+    "path2Desc": "Definisca ciò che deve essere vero e riveda il sistema prima dell'implementazione.",
+    "path2Cta": "Progettare un sistema →",
+    "back": "Indietro",
+    "continue": "Continuare"
+  },
+  "contactPage": {
+    "heroEyebrow": "Contatti",
+    "heroTitlePrefix": "Si metta in contatto con il ",
+    "heroTitleHighlight": "team Think4Ever.",
+    "heroSubtitle": "Inserisca i suoi dati e un membro del team Think4Ever la ricontatterà a breve.",
+    "segment": "Il suo segmento",
+    "firstName": "Nome",
+    "lastName": "Cognome",
+    "email": "Email di lavoro",
+    "companyName": "Nome dell'azienda",
+    "companySize": "Dimensione dell'azienda",
+    "role": "Il suo ruolo",
+    "primaryNeed": "Esigenza principale (in ordine, fino a 5)",
+    "interests": "Che cosa le interessa di più?",
+    "interestsPlaceholder": "Ci racconti il suo caso d'uso, le sfide che affronta o le funzioni che vorrebbe vedere...",
+    "agree": "Accetto l'Informativa sulla privacy e acconsento a essere contattato.",
+    "btnSubmit": "Contattarci",
+    "sending": "Invio in corso...",
+    "officeInfo": "Informazioni sulla sede",
+    "hq": "Sede centrale",
+    "hqAddress": "161 Bay Street, 27th Floor\nToronto, ON M5J2S1",
+    "emailTitle": "Email",
+    "emailVal": "info@think4ever.com",
+    "successTitle": "Grazie per averci contattato!",
+    "successMsg": "Abbiamo ricevuto il suo messaggio e le risponderemo a breve.",
+    "okay": "OK",
+    "metaTitle": "Contatti: Think4Ever",
+    "metaDesc": "Contatti Think4Ever per parlare di comprensione del codice, living blueprint, analisi dell'impatto delle modifiche e contesto condiviso per persone e agenti."
+  },
+  "privacyPolicyPage": {
+    "metaTitle": "Informativa sulla privacy: Think4Ever",
+    "metaDesc": "Scopra come Think4Ever raccoglie, utilizza, divulga e protegge le sue informazioni personali.",
+    "heroEyebrow": "Note legali e privacy",
+    "heroTitlePrefix": "Informativa sulla privacy ",
+    "heroTitleHighlight": "di Think4Ever",
+    "heroSubtitle": "Scopra come raccogliamo, utilizziamo e proteggiamo i suoi dati quando usa Think4Ever.",
+    "effectiveDate": "Data di entrata in vigore: 13 aprile 2026",
+    "lastUpdated": "Ultimo aggiornamento: 13 aprile 2026",
+    "intro1": "Grazie per aver visitato Think4Ever («noi» o «nostro»). La presente Informativa sulla privacy spiega come raccogliamo, utilizziamo, divulghiamo e proteggiamo le sue informazioni personali quando visita il nostro sito web o utilizza i nostri servizi.",
+    "intro2": "Utilizzando il nostro Sito, accetta le pratiche descritte nella presente Informativa sulla privacy. La legga con attenzione. Se non accetta i termini della presente Informativa sulla privacy, interrompa l'utilizzo del Sito.",
+    "sec1Title": "1. Informazioni che raccogliamo",
+    "sec1Sub1": "1.1 Informazioni fornite direttamente da lei",
+    "sec1Text1": "Raccogliamo le informazioni che ci fornisce volontariamente quando crea un account, invia un modulo di contatto, richiede l'accesso anticipato, si iscrive agli aggiornamenti o comunica direttamente con noi. Si tratta di nome, indirizzo email, dati dell'azienda, qualifica professionale e requisiti del progetto.",
+    "sec1Sub2": "1.2 Informazioni raccolte automaticamente",
+    "sec1Text2": "Quando visita il nostro Sito, raccogliamo automaticamente alcune informazioni tecniche, tra cui indirizzo IP, tipo di browser, informazioni sul dispositivo, sistema operativo, URL di provenienza e modalità di interazione tramite cookie e tecnologie simili.",
+    "sec2Title": "2. Come utilizziamo le sue informazioni",
+    "sec2Text": "Utilizziamo le informazioni raccolte per fornire e migliorare i nostri servizi, elaborare le richieste, personalizzare l'esperienza dell'utente, comunicare aggiornamenti sul prodotto, garantire sicurezza e conformità e analizzare le prestazioni dell'applicazione.",
+    "sec3Title": "3. Condivisione e divulgazione dei dati",
+    "sec3Text": "Non vendiamo i suoi dati personali. Possiamo condividere informazioni con fornitori di servizi terzi di fiducia (come partner di hosting, analisi e autenticazione) esclusivamente per gestire la nostra piattaforma, oppure quando richiesto dalla legge.",
+    "sec4Title": "4. Sicurezza e conservazione dei dati",
+    "sec4Text": "Adottiamo misure di protezione amministrative, tecniche e fisiche conformi agli standard di settore per proteggere i suoi dati personali da accessi non autorizzati, alterazioni o distruzione.",
+    "sec5Title": "5. Contatti",
+    "sec5Text": "Per domande o dubbi sulla presente Informativa sulla privacy, ci contatti all'indirizzo info@think4ever.com."
+  },
+  "termsPage": {
+    "metaTitle": "Termini e condizioni: Think4Ever",
+    "metaDesc": "Termini e condizioni che regolano l'utilizzo delle piattaforme e dei servizi di Think4Ever.",
+    "heroEyebrow": "Note legali e termini",
+    "heroTitlePrefix": "Termini e condizioni ",
+    "heroTitleHighlight": "di Think4Ever",
+    "heroSubtitle": "Legga attentamente i presenti termini e condizioni prima di utilizzare Think4Ever.",
+    "effectiveDate": "Data di entrata in vigore: 6 giugno 2026",
+    "lastUpdated": "Ultimo aggiornamento: 6 giugno 2026",
+    "sec1Title": "1. Accettazione dei termini",
+    "sec1Text": "Accedendo o utilizzando la suite di applicazioni di IA fornita da Think4Ever Global Inc. («Think4Ever», «noi» o «nostro»), accetta di essere vincolato dai presenti Termini e condizioni. Se non accetta i presenti Termini, non può accedere ai Servizi né utilizzarli.",
+    "sec2Title": "2. Descrizione dei servizi e ambito",
+    "sec2Text": "Think4Ever fornisce piattaforme di IA agentica avanzate, progettate per accelerare il ciclo di vita dello sviluppo software (SDLC) e potenziare i flussi di lavoro di ingegneria. La piattaforma è progettata esclusivamente per lo sviluppo software autonomo e la gestione dell'SDLC.",
+    "sec3Title": "3. Infrastruttura e qualità del servizio",
+    "sec3Text": "Think4Ever si impegna a garantire la qualità dei propri risultati autonomi. Il nostro modello operativo si basa su Large Language Model (LLM) di massimo livello. Non passiamo da un livello di LLM all'altro per ridurre i costi operativi.",
+    "sec4Title": "4. Obblighi dell'utente e uso consentito",
+    "sec4Text": "Accetta di utilizzare i Servizi solo per scopi leciti. Non deve generare codice dannoso, tentare di effettuare il reverse engineering delle architetture agentiche né inserire dati personali sensibili non crittografati senza adeguati accordi enterprise.",
+    "sec5Title": "5. Proprietà intellettuale e titolarità del codice",
+    "sec5Text": "Mantiene la piena titolarità del codice, delle specifiche e dei dati che fornisce a Think4Ever. I blueprint di sistema e il codice generato restano di sua proprietà intellettuale.",
+    "sec6Title": "6. Informazioni di contatto",
+    "sec6Text": "Per qualsiasi domanda sui presenti Termini, ci contatti all'indirizzo info@think4ever.com."
+  },
+  "blogPage": {
+    "heroEyebrow": "Ingegneria e architettura",
+    "heroTitlePrefix": "Approfondimenti, framework e ",
+    "heroTitleHighlight": "white paper",
+    "heroSubtitle": "Esplori articoli tecnici approfonditi, modelli architetturali e guide di ingegneria per costruire software con l'IA.",
+    "searchPlaceholder": "Cerca articoli...",
+    "readMore": "Leggere l'articolo →",
+    "readTutorial": "Leggere il tutorial →",
+    "backToArticles": "Torna agli articoli",
+    "recommendedReading": "Letture consigliate",
+    "categories": {
+      "all": "Tutti gli articoli",
+      "architecture": "Architettura",
+      "mcp": "Think MCP",
+      "whitepaper": "White paper"
+    },
+    "metaTitle": "Blog Think4Ever: approfondimenti sull'ingegneria con l'IA",
+    "metaDesc": "Legga white paper, framework architetturali e approfondimenti di ingegneria sullo sviluppo software guidato dall'IA con contesto condiviso.",
+    "zoomedImage": "Anteprima ingrandita dell'immagine"
+  },
+  "contact": {
+    "eyebrow": "Contatti",
+    "titlePrefix": "Costruiamo ",
+    "titleHighlight": "insieme.",
+    "title": "Contatti",
+    "subtitle": "Inserisca i suoi dati e un membro del team Think4Ever la ricontatterà a breve.",
+    "segmentLabel": "Il suo segmento",
+    "segmentPlaceholder": "Selezioni il suo segmento",
+    "firstNameLabel": "Nome",
+    "firstNamePlaceholder": "Inserisca il suo nome",
+    "lastNameLabel": "Cognome",
+    "lastNamePlaceholder": "Inserisca il suo cognome",
+    "emailLabel": "Email di lavoro",
+    "emailPlaceholder": "lei@azienda.com",
+    "companyLabel": "Nome dell'azienda",
+    "companyPlaceholder": "La sua azienda",
+    "sizeLabel": "Dimensione dell'azienda",
+    "sizePlaceholder": "Selezioni la dimensione",
+    "roleLabel": "Il suo ruolo",
+    "rolePlaceholder": "es. CTO, VP Engineering",
+    "needsLabel": "Esigenza principale (fino a 5)",
+    "interestsLabel": "Che cosa le interessa di più?",
+    "interestsPlaceholder": "Ci racconti il suo caso d'uso, le sfide che affronta o le funzioni che vorrebbe vedere...",
+    "thankYou": "Grazie per averci aiutato a comprendere la sua esigenza aziendale.",
+    "agreementPrefix": "Accetto l'",
+    "privacyPolicy": "Informativa sulla privacy",
+    "agreementSuffix": "e acconsento a essere contattato.",
+    "submitBtn": "Inviare",
+    "submittingBtn": "Invio in corso...",
+    "requiredError": "Questo campo è obbligatorio",
+    "requiredSuffix": "è obbligatorio",
+    "invalidEmail": "Inserisca un indirizzo email valido",
+    "minLength": "deve contenere almeno",
+    "maxLength": "non può superare",
+    "characters": "caratteri",
+    "officeTitle": "Informazioni sulla sede",
+    "hqLabel": "Sede centrale",
+    "hqAddress": "161 Bay Street, 27th Floor",
+    "hqCity": "Toronto, ON M5J2S1",
+    "emailHeading": "Email",
+    "emailAddress": "info@think4ever.com",
+    "options": {
+      "segment": [
+        "Sviluppatori indipendenti",
+        "Startup e nuove iniziative",
+        "Software e SaaS",
+        "System integrator / Consulenti",
+        "Grandi imprese e medie imprese"
+      ],
+      "size": [
+        "1 - 10",
+        "11 - 50",
+        "51 - 200",
+        "500+"
+      ],
+      "needs": [
+        "Modificare e correggere il codice esistente",
+        "Progettare fin dall'inizio l'architettura giusta",
+        "Semplificare lo stack SDLC con meno strumenti",
+        "Creare agenti IA o flussi di automazione",
+        "Mantenere i sistemi allineati con l'aumentare della complessità",
+        "Vedere in tempo reale le dipendenze del sistema e l'impatto delle modifiche",
+        "Ridurre i rifacimenti causati da una delivery frammentata",
+        "Migliorare governance, approvazioni e controllo",
+        "Modernizzare i sistemi legacy in sicurezza",
+        "Valutare Think4Ever per un uso futuro"
+      ]
+    },
+    "successTitle": "Grazie per averci contattato!",
+    "successMsg": "Abbiamo ricevuto il suo messaggio e le risponderemo a breve.",
+    "okay": "OK"
+  },
+  "layout": {
+    "metaTitle": "Think4Ever: sviluppo con l'IA guidato dalle specifiche",
+    "metaDesc": "Trasformi la sua idea o il codice esistente in un living blueprint: architettura, flussi di lavoro e regole seguiti dai suoi agenti di codifica. Compatibile con Claude Code, Codex e Cursor.",
+    "breadcrumbHome": "Home"
+  },
+  "notFoundPage": {
+    "eyebrow": "Errore 404",
+    "title": "Pagina non trovata",
+    "description": "La pagina che cerca non esiste o è stata spostata. La riportiamo a costruire e comprendere il suo codebase.",
+    "ctaPrimary": "Analizzare un progetto",
+    "ctaSecondary": "Tornare alla home"
+  },
+  "appsPage": {
+    "metaTitle": "App Think4Ever per Windows, Android e iOS",
+    "metaDesc": "Scarichi Think4Ever per Windows, Android e iOS. Esegua Think4Ever in locale, con le stesse funzionalità della piattaforma web di Think4Ever.",
+    "hero": {
+      "eyebrow": "App Think4Ever",
+      "title": "Think4Ever, installato sul suo dispositivo",
+      "lead": "Le app native per Windows, Android e iOS portano l'intera piattaforma Think4Ever sul suo dispositivo. Esegua Think4Ever in locale, con le stesse funzionalità della piattaforma web.",
+      "note": "Download gratuito. Acceda per iniziare.",
+      "getOnStore": "Disponibile su",
+      "getOnPlay": "Disponibile su",
+      "microsoftStore": "Microsoft Store",
+      "googlePlay": "Google Play",
+      "getOnAppStore": "Scarica da",
+      "appStore": "App Store",
+      "titlePrefix": "Think4Ever, ",
+      "titleHighlight": "installato sul suo dispositivo"
+    },
+    "benefits": {
+      "eyebrow": "Perché usare le app",
+      "title": "L'intera piattaforma, ovunque lavori",
+      "subtitle": "Tutto ciò che fa su think4ever.com, dalla mappatura di un codebase all'approvazione di un blueprint, ora funziona in un'app nativa.",
+      "items": [
+        {
+          "title": "Eseguire Think4Ever in locale",
+          "desc": "Usi Think4Ever sul suo dispositivo, come app nativa invece che come scheda del browser."
+        },
+        {
+          "title": "Le stesse funzionalità del web",
+          "desc": "Progetti a partire dall'intento, analizzi il codice esistente, riveda il living blueprint e convalidi le modifiche, proprio come su think4ever.com."
+        },
+        {
+          "title": "Vedere l'intero sistema",
+          "desc": "Mappe di architettura e dipendenze, flussi di lavoro, schermate dell'interfaccia, regole di business, flussi di dati e connessioni API in un'unica vista."
+        },
+        {
+          "title": "Convalidare prima le modifiche",
+          "desc": "Controlli di coerenza, analisi dell'impatto e rilevamento dei conflitti segnalano le modifiche rischiose prima che venga scritto del codice."
+        },
+        {
+          "title": "Compatibile con i suoi agenti di codifica",
+          "desc": "Condivida il contesto approvato con Claude Code, Cursor, Windsurf, Codex e altri client MCP."
+        },
+        {
+          "title": "Revisioni in mobilità",
+          "desc": "Controlli un blueprint, segua una build o approvi una modifica dal suo telefono o tablet Android."
+        }
+      ]
+    },
+    "platforms": {
+      "eyebrow": "Download",
+      "title": "Scelga la sua piattaforma",
+      "windows": {
+        "title": "Think4Ever per Windows",
+        "badge": "Microsoft Store · Gratis",
+        "desc": "L'intera piattaforma di sviluppo multi-agente Think4Ever sul suo PC Windows. Trasformi idee e codice esistente in sistemi pronti per la produzione in un unico spazio di lavoro visivo, senza passare da uno strumento all'altro.",
+        "features": [
+          "App Windows nativa",
+          "Veda come le sue applicazioni sono costruite, collegate e distribuite",
+          "Le stesse funzionalità della piattaforma web",
+          "Si installa e si aggiorna tramite il Microsoft Store"
+        ]
+      },
+      "android": {
+        "title": "Think4Ever per Android",
+        "badge": "Google Play · Gratis",
+        "desc": "Think4Ever sul suo telefono o tablet Android, per rivedere blueprint, seguire le build e approvare modifiche lontano dalla scrivania.",
+        "features": [
+          "App Android nativa per telefoni e tablet",
+          "Le stesse funzionalità della piattaforma web",
+          "Sicurezza dei dati su Play Store: nessun dato raccolto o condiviso con terze parti"
+        ]
+      },
+      "ios": {
+        "title": "Think4Ever per iOS",
+        "badge": "App Store · Gratis",
+        "desc": "Think4Ever sul suo iPhone o iPad, per rivedere blueprint, seguire le build e approvare modifiche lontano dalla scrivania.",
+        "features": [
+          "App iOS nativa per iPhone e iPad",
+          "Le stesse funzionalità della piattaforma web",
+          "Download gratuito su App Store"
+        ]
+      }
+    },
+    "screenshots": {
+      "eyebrow": "Schermate",
+      "title": "Veda le app in azione",
+      "subtitle": "Scorra ogni riga per vedere altro.",
+      "windowsTitle": "Windows",
+      "androidTitle": "Android",
+      "iosTitle": "iOS",
+      "windows": [
+        {
+          "src": "/images/apps/win-2.png",
+          "title": "Mappa dei concetti"
+        },
+        {
+          "src": "/images/apps/win-3.png",
+          "title": "Architettura di schermate e blocchi"
+        },
+        {
+          "src": "/images/apps/win-4.png",
+          "title": "Flussi di business"
+        },
+        {
+          "src": "/images/apps/win-5.png",
+          "title": "Ruoli e permessi"
+        },
+        {
+          "src": "/images/apps/win-6.png",
+          "title": "Design dell'interfaccia"
+        },
+        {
+          "src": "/images/apps/win-7.png",
+          "title": "Diagrammi tecnici"
+        }
+      ],
+      "android": [
+        {
+          "src": "/images/apps/android-phone-1.png",
+          "title": "Flussi di business",
+          "type": "tall"
+        },
+        {
+          "src": "/images/apps/android-phone-2.png",
+          "title": "Architettura funzionale",
+          "type": "tall"
+        },
+        {
+          "src": "/images/apps/android-phone-3.png",
+          "title": "Oggetti dati",
+          "type": "tall"
+        },
+        {
+          "src": "/images/apps/android-phone-6.png",
+          "title": "Mappa dei concetti",
+          "type": "tall"
+        },
+        {
+          "src": "/images/apps/android-phone-7.png",
+          "title": "Design dell'interfaccia",
+          "type": "tall"
+        },
+        {
+          "src": "/images/apps/android-tablet-2.png",
+          "title": "I suoi progetti, su tablet",
+          "type": "wide"
+        },
+        {
+          "src": "/images/apps/android-tablet-1.png",
+          "title": "Flussi di business, su tablet",
+          "type": "wide"
+        },
+        {
+          "src": "/images/apps/android-tablet-3.png",
+          "title": "Concetto, su tablet",
+          "type": "wide"
+        }
+      ],
+      "ios": [
+        {
+          "src": "/images/apps/ios-phone-1.jpg",
+          "title": "Accesso",
+          "type": "tall"
+        },
+        {
+          "src": "/images/apps/ios-phone-2.jpg",
+          "title": "Mappa dei concetti",
+          "type": "tall"
+        },
+        {
+          "src": "/images/apps/ios-phone-3.jpg",
+          "title": "Architettura funzionale",
+          "type": "tall"
+        },
+        {
+          "src": "/images/apps/ios-phone-4.jpg",
+          "title": "Flussi di business",
+          "type": "tall"
+        },
+        {
+          "src": "/images/apps/ios-phone-5.jpg",
+          "title": "Design dell'interfaccia",
+          "type": "tall"
+        },
+        {
+          "src": "/images/apps/ios-phone-6.jpg",
+          "title": "Oggetti dati",
+          "type": "tall"
+        },
+        {
+          "src": "/images/apps/ios-phone-7.jpg",
+          "title": "Diagrammi tecnici",
+          "type": "tall"
+        },
+        {
+          "src": "/images/apps/ios-phone-8.jpg",
+          "title": "Architettura di sicurezza",
+          "type": "tall"
+        },
+        {
+          "src": "/images/apps/ios-phone-9.jpg",
+          "title": "Marketplace",
+          "type": "tall"
+        }
+      ]
+    },
+    "steps": {
+      "eyebrow": "Primi passi",
+      "title": "Operativo in tre passaggi",
+      "items": [
+        {
+          "num": "1",
+          "title": "Scaricare",
+          "desc": "Installi Think4Ever da Microsoft Store, Google Play o App Store."
+        },
+        {
+          "num": "2",
+          "title": "Accedere",
+          "desc": "Acceda con il suo account Think4Ever oppure ne crei uno gratuito."
+        },
+        {
+          "num": "3",
+          "title": "Avviare un progetto",
+          "desc": "Colleghi un repository o descriva ciò che vuole realizzare, poi riveda la mappa del sistema generata da Think4Ever."
+        }
+      ]
+    },
+    "faq": {
+      "eyebrow": "FAQ",
+      "title": "Domande sulle app",
+      "items": [
+        {
+          "question": "Le app fanno tutto ciò che fa la piattaforma web?",
+          "answer": "Sì. Le app per Windows, Android e iOS offrono le stesse funzionalità di Think4Ever sul web."
+        },
+        {
+          "question": "Quanto costano le app?",
+          "answer": "Le app si scaricano gratuitamente, con acquisti in-app per i piani a pagamento. Il suo piano Think4Ever determina progetti, utenti e crediti.",
+          "pricingLink": "Vedere i prezzi."
+        },
+        {
+          "question": "Posso usare il mio account Think4Ever esistente?",
+          "answer": "Sì. Acceda con lo stesso account che usa su think4ever.com."
+        },
+        {
+          "question": "Quali sono i requisiti di sistema per Windows?",
+          "type": "table",
+          "rows": [
+            {
+              "label": "Sistema operativo",
+              "value": "Windows 10 versione 17763.0 o successiva"
+            },
+            {
+              "label": "Memoria",
+              "value": "8 GB"
+            },
+            {
+              "label": "Memoria video",
+              "value": "1 GB"
+            },
+            {
+              "label": "DirectX",
+              "value": "Versione 10"
+            },
+            {
+              "label": "Dimensione del download",
+              "value": "Circa 41,4 MB"
+            },
+            {
+              "label": "Installazione",
+              "value": "Installabile su un massimo di dieci dispositivi Windows con l'accesso al suo account Microsoft"
+            }
+          ]
+        },
+        {
+          "question": "Quali sono i requisiti di sistema per Android?",
+          "type": "table",
+          "rows": [
+            {
+              "label": "Sistema operativo",
+              "value": "Android 11 e versioni successive"
+            },
+            {
+              "label": "Dispositivi",
+              "value": "Telefoni e tablet"
+            }
+          ]
+        },
+        {
+          "question": "Quali sono i requisiti di sistema per iPhone e iPad?",
+          "type": "table",
+          "rows": [
+            {
+              "label": "Sistema operativo",
+              "value": "iOS 15.0 o successivo, iPadOS 15.0 o successivo"
+            },
+            {
+              "label": "Dispositivi",
+              "value": "iPhone e iPad"
+            },
+            {
+              "label": "Dimensione del download",
+              "value": "Circa 32 MB"
+            },
+            {
+              "label": "Lingua",
+              "value": "Inglese"
+            }
+          ]
+        }
+      ]
+    },
+    "cta": {
+      "eyebrow": "Scarichi Think4Ever",
+      "title": "Comprenda il sistema. Lo modifichi con sicurezza.",
+      "desc": "Scarichi l'app nativa per Windows, Android o iOS e inizi oggi a mappare il suo primo progetto."
+    }
+  },
+  "showcasePage": {
+    "metaTitle": "Creato con Think4Ever: le app della nostra community | Think4Ever",
+    "metaDesc": "Scopra le app create con Think4Ever: salute, istruzione, business e altro. Le provi dal vivo, veda come sono state realizzate e invii la sua."
+  },
+  "customersPage": {
+    "metaTitle": "Storie dei clienti | Think4Ever",
+    "metaDesc": "Come società di consulenza, fondatori, grandi aziende e team di sicurezza usano Think4Ever per progettare prima di costruire.",
+    "stories": {
+      "ey": {
+        "metaTitle": "Come EY Caribbean realizza applicazioni coerenti più in fretta per i clienti | Storia",
+        "metaDesc": "Tra i primi clienti di Think4Ever, EY Caribbean (EYC) usa la piattaforma multi-agente di progettazione e sviluppo Think4Ever per realizzare progetti software per i clienti, portando intento di business, policy e criteri di accettazione dal primo colloquio al codice rilasciato."
+      },
+      "insignianHomes": {
+        "metaTitle": "Come Insignian Homes sostituisce il SaaS con un CRM proprio, creato con Think4Ever | Storia",
+        "metaDesc": "L'esportatore di tessili per la casa Insignian Homes usa Think4Ever per progettare e realizzare internamente versioni delle proprie applicazioni SaaS, a partire dal CRM, per ridurre i costi degli abbonamenti e la dispersione del SaaS."
+      },
+      "securityIncidentResponse": {
+        "metaTitle": "Da zero documentazione alla prontezza agli incidenti: l'esperienza di un analista | Storia",
+        "metaDesc": "Jake Williams, sviluppatore e analista di sicurezza, usa Think4Ever per generare direttamente dal codebase architettura, flussi utente e diagrammi dei flussi di dati di cui i team di sicurezza hanno bisogno."
+      },
+      "yogifi": {
+        "metaTitle": "Come YogiFi ha progettato e realizzato il portale insegnanti con Think4Ever | Storia",
+        "metaDesc": "Con una nuova idea e risorse limitate, il fondatore di YogiFi ha usato Think4Ever per progettare da cima a fondo il portale insegnanti di Smart Yoga e portarlo dai requisiti al codice, ai test e al deploy."
+      }
+    }
+  },
+  "contextGap": {
+    "eyebrow": "Il divario di contesto",
+    "titleBefore": "L'IA scrive codice più velocemente di quanto il suo team riesca a",
+    "titleHighlight": "comprenderlo",
+    "titleAfter": ".",
+    "caption": "Lavorare senza una mappa di sistema condivisa rispetto a lavorare in Think4Ever",
+    "area": "Ambito",
+    "withoutTitle": "Senza una mappa condivisa",
+    "withTitle": "Con Think4Ever",
+    "compareShow": "Confrontare con il lavoro senza una mappa condivisa",
+    "compareHide": "Nascondere il confronto",
+    "rows": {
+      "context": {
+        "label": "Contesto",
+        "without": "Ogni attività parte da frammenti. Ogni agente riceve una porzione diversa del sistema.",
+        "with": "Ogni agente di codifica riceve lo stesso contesto di sistema verificato."
+      },
+      "knowledge": {
+        "label": "Conoscenza",
+        "without": "Codice, flussi di lavoro e decisioni di business stanno in luoghi diversi e si allontanano tra loro.",
+        "with": "Un unico modello connesso di requisiti, regole, flussi e architettura."
+      },
+      "changes": {
+        "label": "Modifiche",
+        "without": "Una modifica locale diventa silenziosamente una modifica di sistema.",
+        "with": "Veda l'impatto prima che venga eseguito qualsiasi intervento."
+      },
+      "tools": {
+        "label": "Strumenti",
+        "without": "Deve rispiegare il prodotto a ogni agente e a ogni nuovo collega.",
+        "with": "Mantenga i suoi strumenti di sviluppo. Claude Code, Cursor, Codex e altri leggono lo stesso blueprint."
+      }
+    },
+    "cta": "Iniziare gratis",
+    "note": "Piano gratuito con 500 crediti. Nessuna carta di credito."
+  },
+  "whatsNewPage": {
+    "metaTitle": "Novità di think4ever | Think4Ever",
+    "metaDesc": "Tutto ciò che think4ever ha imparato da settembre 2025, mese per mese: 202 nuove funzioni per pianificare, progettare, costruire e condividere software con l'IA.",
+    "eyebrow": "Da settembre 2025 a dicembre 2026",
+    "titleLine1": "Novità",
+    "titleLine2Prefix": "di ",
+    "lead": "Ha già provato think4ever? Ecco tutto ciò che ha imparato da allora, mese per mese, in parole semplici.",
+    "seeLatest": "Vedere le ultime",
+    "downloadPdf": "Scaricare in PDF",
+    "chartAria": "Nuove funzioni per mese",
+    "chartHint": "Ogni barra è un mese. La sua altezza indica il numero di nuove cose che può fare. Faccia clic su una barra per passare a quel mese.",
+    "chartTotal": "{total} novità in {months} mesi",
+    "newLabel": "novità",
+    "searchLabel": "Cercare funzioni",
+    "searchPlaceholder": "Cerchi funzioni, ad es. Jira, temi, Cursor",
+    "jumpLabel": "Vai al mese",
+    "filterAria": "Filtrare per area",
+    "filterAll": "Tutte",
+    "alsoNew": "Anche nuovo",
+    "emptyText": "Nessun risultato per questa ricerca. Provi con un'altra parola oppure",
+    "showEverything": "mostri tutto",
+    "categories": {
+      "Run": "Esecuzione",
+      "Security": "Sicurezza",
+      "Build": "Sviluppo",
+      "Plan": "Pianificazione",
+      "Design": "Design",
+      "AI": "IA",
+      "Connect": "Connessioni",
+      "Share": "Condivisione",
+      "Team": "Team",
+      "Workspace": "Workspace",
+      "Marketplace": "Marketplace",
+      "App": "App",
+      "Account": "Account"
+    },
+    "results": "{count} risultati",
+    "clearSearch": "Cancellare la ricerca"
+  },
+  "newsTicker": {
+    "label": "Ultime",
+    "dismiss": "Chiudere la notizia",
+    "ariaLabel": "Ultime novità da Think4Ever",
+    "items": [
+      {
+        "tag": "Migrazione",
+        "text": "Think4Ever ora supporta la migrazione semplice delle app **Anything**",
+        "link": "/tutorials/move-your-anything-app-to-think4ever/"
+      },
+      {
+        "tag": "Migrazione",
+        "text": "Think4Ever ora supporta la migrazione semplice delle app **Rocket**",
+        "link": "/tutorials/move-your-rocket-app-to-think4ever/"
+      },
+      {
+        "tag": "Novità",
+        "text": "Think4Ever ora supporta la migrazione della sicurezza alla crittografia post-quantistica",
+        "link": "/tutorials/post-quantum-security-migration/"
+      }
+    ]
+  },
+  "reviewedHandoff": {
+    "eyebrow": "Benvenuto in Think4Ever",
+    "title": "Che cosa deve comprendere",
+    "titleHighlight": "o modificare?",
+    "subtitle": "Scelga il percorso più rapido verso una vista utile del sistema. Potrà cambiare percorso in seguito.",
+    "recommended": "Consigliato",
+    "steps": [
+      {
+        "category": "CODICE → COMPRENSIONE",
+        "title": "Analizzare il codice esistente",
+        "desc": "Trasformi un progetto in una mappa visiva e verificabile del sistema."
+      },
+      {
+        "category": "CODICE → PRONTO PER LA PRODUZIONE",
+        "title": "Hardening per la produzione",
+        "desc": "Importi il suo codebase, mappi il sistema, poi lasci che gli agenti revisori lo verifichino rispetto a una checklist di prontezza per la produzione: sicurezza, configurazione, affidabilità, dati, osservabilità, deploy e altro."
+      },
+      {
+        "category": "INTENTO → PROGETTAZIONE DEL SISTEMA",
+        "title": "Progettare a partire dall'intento",
+        "desc": "Definisca ciò che deve essere vero e riveda il sistema prima dell'implementazione."
+      }
+    ]
+  },
+  "marketplace": {
+    "hero": {
+      "eyebrow": "Think4Ever Marketplace",
+      "titlePrefix": "Il marketplace di outsourcing per l'",
+      "titleHighlight": "era dell'IA.",
+      "subtitle": "Dove freelance e aziende che usano l'IA portano a termine il lavoro. Affidi una singola attività o un intero progetto, direttamente in Think4Ever: ThinkBrain scrive l'annuncio e valuta le proposte, e il professionista scelto inizia a lavorare nel suo progetto senza condividere repository né configurazioni.",
+      "findTalent": "Trovare talenti",
+      "findWork": "Trovare lavoro",
+      "topExpertise": "Competenze principali",
+      "exp1": "Sviluppo IA",
+      "exp2": "Design",
+      "exp3": "Architettura di sistema",
+      "exp4": "Data science",
+      "exp5": "Marketing",
+      "imgAlt": "Collaborazione di team su Think4Ever Marketplace",
+      "feat1": "ThinkBrain scrive il suo annuncio",
+      "feat2": "Proposte valutate in base ai suoi requisiti",
+      "feat3": "Accesso sotto il suo controllo, rimosso alla fine del contratto"
+    },
+    "cta": {
+      "g1": "Iscrizione gratuita con il piano Think Free",
+      "g2": "ThinkBrain scrive l'annuncio e le domande di selezione",
+      "g3": "Proposte valutate in base ai suoi requisiti",
+      "g4": "Accesso sotto il suo controllo, rimosso automaticamente alla fine del contratto",
+      "eyebrow": "Inizi oggi",
+      "titlePrefix": "Pubblichi il suo primo annuncio in ",
+      "titleHighlight": "pochi minuti.",
+      "startHiring": "Iniziare ad assumere",
+      "apply": "Candidarsi come talento"
+    },
+    "twoWays": {
+      "title": "Due modi",
+      "highlight": "di lavorare",
+      "card1Title": "Freelance per singole attività",
+      "card1Desc": "Trasformi un elemento del backlog, il refactoring di un modulo, un'applicazione su misura o qualsiasi altra attività in un annuncio e assuma uno specialista.",
+      "card2Title": "Outsourcing di progetti completi",
+      "card2Desc": "Affidi un intero progetto di design e sviluppo a un team o a un'agenzia esterna. Mantiene piena visibilità, tracce di audit e controllo su ciò a cui possono accedere."
+    },
+    "expertise": {
+      "eyebrow": "Esplorare le competenze",
+      "title": "Trovi freelance per",
+      "highlight": "ogni tipo di lavoro",
+      "desc": "Freelance e agenzie che usano l'IA inviano proposte per ogni tipo di lavoro, da una singola attività a un progetto completo.",
+      "modalDesc": "Selezioni una specializzazione per trovare freelance",
+      "cat": {
+        "1": "Sviluppo e IT",
+        "2": "Servizi di IA",
+        "3": "Design e creatività",
+        "4": "Vendite e marketing",
+        "5": "Scrittura e traduzione",
+        "6": "Amministrazione e assistenza clienti",
+        "7": "Data science e analisi",
+        "9": "Ingegneria e architettura"
+      },
+      "subs": {
+        "WebDevelopment": "Sviluppo web",
+        "MobileDevelopment": "Sviluppo mobile",
+        "EcommerceDevelopment": "Sviluppo e-commerce",
+        "DesktopApplicationDevelopment": "Sviluppo di applicazioni desktop",
+        "GameDesignDevelopment": "Progettazione e sviluppo di giochi",
+        "ScriptsUtilities": "Script e utilità",
+        "QATesting": "QA e test",
+        "WebMobileDesign": "Design web e mobile",
+        "ProductManagementScrum": "Product management e Scrum",
+        "BlockchainCryptocurrency": "Blockchain e criptovalute",
+        "DatabaseManagementAdministration": "Gestione e amministrazione di database",
+        "ERPCRMSoftware": "Software ERP/CRM",
+        "InformationSecurityCompliance": "Sicurezza delle informazioni e conformità",
+        "NetworkSystemAdministration": "Amministrazione di reti e sistemi",
+        "DevOpsSolutionArchitecture": "DevOps e architettura delle soluzioni",
+        "AIAgentDevelopment": "Sviluppo di agenti IA",
+        "AIAppsIntegration": "App IA e integrazione",
+        "AIChatbotDevelopment": "Sviluppo di chatbot IA",
+        "MachineLearningDeepLearning": "Machine learning e deep learning",
+        "GenerativeAIModeling": "Modellazione di IA generativa",
+        "PromptEngineering": "Prompt engineering",
+        "AIDataAnnotationTraining": "Annotazione dati e addestramento IA",
+        "AIContentArt": "Contenuti e arte con l'IA",
+        "AIAutomationWorkflows": "Automazione e flussi di lavoro con l'IA",
+        "BrandingLogoDesign": "Branding e design di loghi",
+        "GraphicEditorialPresentationDesign": "Design grafico, editoriale e di presentazioni",
+        "ArtIllustration": "Arte e illustrazione",
+        "WebAppDesignUIUX": "Design di siti e app (UI/UX)",
+        "ProductDesign": "Product design",
+        "VideoAnimation": "Video e animazione",
+        "MotionGraphics": "Motion graphics",
+        "AudioMusicProduction": "Produzione audio e musicale",
+        "Photography": "Fotografia",
+        "PerformingArts": "Arti dello spettacolo",
+        "NFTARVRGameArt": "NFT, AR/VR e arte per videogiochi",
+        "PackagingPrintDesign": "Design di packaging e stampa",
+        "FashionMerchandise": "Moda e merchandising",
+        "DigitalMarketing": "Marketing digitale",
+        "SocialMediaMarketing": "Social media marketing",
+        "SEOSearchMarketing": "SEO e marketing sui motori di ricerca",
+        "LeadGenerationTelemarketing": "Lead generation e telemarketing",
+        "MarketingPRBrandStrategy": "Marketing, PR e strategia di marca",
+        "EmailMarketingAutomation": "Email marketing e marketing automation",
+        "EcommerceMarketing": "Marketing per l'e-commerce",
+        "MarketingAnalytics": "Analisi di marketing",
+        "ContentWriting": "Scrittura di contenuti",
+        "SalesMarketingCopywriting": "Copywriting per vendite e marketing",
+        "EditingProofreading": "Editing e correzione di bozze",
+        "ProfessionalBusinessWriting": "Scrittura professionale e aziendale",
+        "TechnicalWriting": "Scrittura tecnica",
+        "BookeBookWriting": "Scrittura di libri e ebook",
+        "ScriptwritingCreativeWriting": "Sceneggiatura e scrittura creativa",
+        "TranslationLocalization": "Traduzione e localizzazione",
+        "LanguageTutoringInterpretation": "Lezioni di lingua e interpretariato",
+        "VirtualAssistance": "Assistenza virtuale",
+        "DataEntryTranscription": "Inserimento dati e trascrizione",
+        "ProjectManagement": "Project management",
+        "MarketResearchProductReviews": "Ricerche di mercato e recensioni di prodotti",
+        "CustomerServiceTechSupport": "Assistenza clienti e supporto tecnico",
+        "CommunityManagementModeration": "Gestione e moderazione di community",
+        "EcommerceManagement": "Gestione e-commerce",
+        "DataAnalysisBusinessIntelligence": "Analisi dei dati e business intelligence",
+        "DataVisualization": "Visualizzazione dei dati",
+        "DataExtractionETL": "Estrazione dati / ETL",
+        "DataMiningManagement": "Data mining e gestione dei dati",
+        "ExperimentationTesting": "Sperimentazione e test",
+        "BuildingLandscapeArchitecture": "Architettura edilizia e del paesaggio",
+        "InteriorTradeShowDesign": "Interior design e allestimento fieristico",
+        "3DModelingCAD": "Modellazione 3D e CAD",
+        "CivilStructuralEngineering": "Ingegneria civile e strutturale",
+        "MechanicalEnergyEngineering": "Ingegneria meccanica ed energetica",
+        "ElectricalElectronicEngineering": "Ingegneria elettrica ed elettronica",
+        "ChemicalEngineering": "Ingegneria chimica",
+        "PhysicalSciences": "Scienze fisiche",
+        "ContractManufacturing": "Produzione conto terzi"
+      }
+    },
+    "howItWorks": {
+      "eyebrow": "Guida alla piattaforma",
+      "titlePrefix": "Come ",
+      "titleHighlight": "funziona",
+      "subtitle": "Assuma freelance e agenzie che usano l'IA, oppure trovi il suo prossimo progetto, senza uscire da Think4Ever.",
+      "tabHiring": "Per assumere",
+      "tabFinding": "Per trovare lavoro",
+      "h1Title": "Descriva ciò di cui ha bisogno",
+      "h1Desc": "Scriva una breve richiesta e ThinkBrain prepara per lei annuncio, budget e domande di selezione. Può collegare un progetto Think4Ever per rendere l'annuncio più preciso. Collegare un progetto non dà accesso a nessuno.",
+      "h2Title": "Riceva proposte valutate",
+      "h2Desc": "ThinkBrain valuta ogni proposta in base ai suoi requisiti, così può passare subito alle più adatte. Scriva, inserisca nella shortlist o rifiuti con un clic.",
+      "h3Title": "Proponga un contratto con l'accesso che sceglie",
+      "h3Desc": "Scelga il ruolo del freelance, i progetti a cui può accedere e il tipo di accesso: un login al suo workspace, un token MCP limitato al progetto per strumenti come Claude Code, Codex o Cursor, oppure entrambi. Il lavoro che non richiede il suo progetto può non prevedere alcun accesso.",
+      "h4Title": "Faccia svolgere il lavoro nel suo workspace",
+      "h4Desc": "Tutto ciò che viene realizzato resta nel suo progetto. Alla fine del contratto l'accesso viene rimosso e i token vengono revocati automaticamente.",
+      "w1Title": "Si registri gratis",
+      "w1Desc": "Basta un account Think4Ever gratuito (Think Free).",
+      "w2Title": "Configuri il suo profilo",
+      "w2Desc": "Aggiunga titolo, competenze ed esperienza. I clienti lo vedono accanto a ogni proposta che invia.",
+      "w3Title": "Trovi un lavoro e invii una proposta",
+      "w3Desc": "Cerchi e filtri gli annunci per categoria, budget e livello di esperienza. Indichi il suo approccio, la sua tariffa e i tempi, e risponda alle domande di selezione.",
+      "w4Title": "Accetti il contratto e inizi",
+      "w4Desc": "Il suo accesso viene configurato automaticamente. Lavori nel workspace del cliente oppure si colleghi da Claude Code, Codex o Cursor con i dati MCP indicati nel contratto."
+    },
+    "comparison": {
+      "title": "Perché Think4Ever Marketplace",
+      "col1": "Marketplace di freelance tradizionali",
+      "col2": "Think4Ever Marketplace",
+      "f1": "Annunci di lavoro",
+      "t1": "Scritti a mano, spesso vaghi",
+      "th1": "Preparati da ThinkBrain a partire da una breve richiesta, con ambito, deliverable e domande di selezione",
+      "f2": "Scelta del freelance",
+      "t2": "Legge personalmente ogni proposta",
+      "th2": "ThinkBrain valuta ogni proposta in base ai suoi requisiti",
+      "f3": "Onboarding",
+      "t3": "Giorni di condivisione del repository e configurazione dell'ambiente",
+      "th3": "Accesso immediato ai progetti e agli strumenti che sceglie",
+      "f4": "Controllo",
+      "t4": "Repository esterni, visibilità limitata",
+      "th4": "Accesso basato sui ruoli, tracce di audit, il lavoro resta nel suo workspace",
+      "f5": "Prezzo del lavoro",
+      "t5": "Stime generiche",
+      "th5": "I freelance stabiliscono la propria tariffa e i propri tempi"
+    },
+    "faq": {
+      "eyebrow": "Ha domande?",
+      "title": "Domande",
+      "highlight": "frequenti",
+      "desc": "Tutto ciò che deve sapere su come assumere e lavorare con Think4Ever Marketplace.",
+      "q1": "Clienti e freelance hanno entrambi bisogno di un account Think4Ever?",
+      "a1": "Sì. Pubblicazione, candidature, messaggi e contratti passano tutti attraverso gli account Think4Ever. I freelance possono iniziare con il piano gratuito.",
+      "q2": "Come pubblico un annuncio?",
+      "a2": "Apra il Marketplace, vada su Annunci e faccia clic su Pubblica un annuncio. Descriva a ThinkBrain ciò di cui ha bisogno, faccia clic su Applica al modulo, riveda i dettagli e pubblichi. Può anche allegare un PRD, un capitolato o dei design.",
+      "q3": "Posso pubblicare un annuncio senza un progetto Think4Ever?",
+      "a3": "Sì. Descriva il lavoro o alleghi il suo PRD e pubblichi. Prima di dare accesso a un freelance, crei un progetto nel suo workspace, così il lavoro viene salvato lì e resta suo.",
+      "q4": "Collegare un progetto a un annuncio lo condivide con i candidati?",
+      "a4": "No. Collegare un progetto permette solo a ThinkBrain di leggerlo per scrivere l'annuncio e valutare le proposte. Nessuno ottiene l'accesso finché non propone un contratto con accesso e il freelance lo accetta.",
+      "q5": "Come vengono scelti i freelance?",
+      "a5": "ThinkBrain valuta ogni proposta in base ai suoi requisiti e al progetto collegato e spiega il punteggio. La scelta finale spetta a lei.",
+      "q6": "Come vengono stabiliti prezzi e tempi?",
+      "a6": "Dal freelance. I freelance conoscono la propria velocità con gli strumenti di codifica IA, quindi indicano una tariffa e dei tempi propri invece di una stima generica.",
+      "q7": "Come funziona il pagamento?",
+      "a7": "Direttamente tra lei e il freelance. L'importo indicato in un contratto è una registrazione per entrambi, non un addebito.",
+      "q8": "A che cosa ha accesso un freelance e quando termina?",
+      "a8": "Solo al ruolo, ai progetti e al tipo di accesso che sceglie nel contratto: un login al suo workspace, un token MCP limitato al progetto, oppure entrambi. L'accesso viene rimosso e i token vengono revocati automaticamente alla fine del contratto o al completamento del progetto.",
+      "q9": "Posso affidare in outsourcing un intero progetto a un team?",
+      "a9": "Sì. L'outsourcing di progetti completi consente a un'agenzia o a un team di gestire design e sviluppo da cima a fondo, mentre lei mantiene visibilità, tracce di audit e controllo su ciò a cui possono accedere."
+    }
+  }
+}

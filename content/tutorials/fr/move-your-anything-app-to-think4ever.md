@@ -1,8 +1,8 @@
 ---
 title: "Comment : transférer votre app Anything vers Think4Ever"
-seoTitle: "Transférer votre app Anything vers Think4Ever"
+seoTitle: "Anything ferme : transférer votre app Anything (ex-Create) vers Think4Ever"
 date: "2026-12-10"
-description: "Transférez votre application Anything vers Think4Ever : exportez-la, connectez votre base Neon Postgres, publiez en HTTPS puis modifiez-la ici."
+description: "Anything (ex-Create) ferme. Transférez votre application Anything vers Think4Ever : exportez-la, connectez votre base Neon Postgres, publiez en HTTPS puis modifiez-la ici."
 author: "Sunil"
 category: "Migration"
 readTime: "10 min de lecture"

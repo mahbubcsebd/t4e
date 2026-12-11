@@ -1,8 +1,8 @@
 ---
 title: 'Cómo: Mover su app de Anything a Think4Ever'
-seoTitle: 'Cómo mover su app de Anything a Think4Ever'
+seoTitle: 'Anything cierra: cómo mover su app de Anything (antes Create) a Think4Ever'
 date: '2026-12-10'
-description: 'Traiga a Think4Ever una aplicación creada con Anything. Expórtela, conecte su propia base de datos Postgres de Neon, publique con HTTPS y siga cambiándola y probándola aquí.'
+description: 'Anything (antes Create) cierra. Traiga a Think4Ever su aplicación creada con Anything: expórtela, conecte su propia base de datos Postgres de Neon, publique con HTTPS y siga cambiándola y probándola aquí.'
 author: 'Sunil'
 category: 'Migration'
 readTime: '10 min de lectura'

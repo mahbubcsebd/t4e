@@ -1,8 +1,8 @@
 ---
-title: "Comment : transférer votre app Rocket vers Think4Ever"
-seoTitle: "Transférer votre app Rocket avant sa fermeture"
+title: "Comment : transférer votre app Rocket.new vers Think4Ever"
+seoTitle: "Rocket.new ferme : transférer votre app Rocket.new vers Think4Ever"
 date: "2026-12-03"
-description: "Rocket ferme le 31 décembre 2026. Exportez votre code, publiez-le sur Think4Ever en HTTPS, conservez vos données Supabase puis faites-le évoluer."
+description: "Rocket.new ferme le 31 décembre 2026. Exportez votre code Rocket.new, publiez-le sur Think4Ever en HTTPS, conservez vos données Supabase puis faites-le évoluer."
 author: "Sunil"
 category: "Migration"
 readTime: "10 min de lecture"
@@ -12,7 +12,7 @@ hideThumbnail: true
 <section>
 <h2 class="text-2xl font-bold text-gray-900 mb-4">Vue d'ensemble</h2>
 
-<p class="mt-4">Rocket ferme le 31 décembre 2026. La génération par IA s'y est arrêtée le 5 décembre, et les sites hébergés, y compris ceux dotés d'un domaine personnalisé, seront mis hors ligne à la fermeture de la plateforme. Jusqu'au 31 décembre, vous pouvez encore exporter votre code. Si vous avez créé une application sur Rocket, elle a besoin d'un nouvel hébergement avant cette échéance.</p>
+<p class="mt-4">Rocket.new ferme le 31 décembre 2026. La génération par IA s'y est arrêtée le 5 décembre, et les sites hébergés, y compris ceux dotés d'un domaine personnalisé, seront mis hors ligne à la fermeture de la plateforme. Jusqu'au 31 décembre, vous pouvez encore exporter votre code. Si vous avez créé une application sur Rocket, elle a besoin d'un nouvel hébergement avant cette échéance.</p>
 
 <p class="mt-4">Think4Ever reprend le code dont vous disposez déjà et le remet en ligne, généralement en une à deux minutes. Rien n'est régénéré de zéro : <strong>vous apportez votre code, cliquez sur Publish, et votre application tourne à sa nouvelle adresse en HTTPS</strong>. Si votre application conserve ses données dans Supabase, elles restent dans votre propre projet Supabase et continuent de fonctionner à l'identique.</p>
 

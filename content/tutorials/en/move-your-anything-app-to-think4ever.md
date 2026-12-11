@@ -1,8 +1,8 @@
 ---
 title: 'How to: Move Your Anything App to Think4Ever'
-seoTitle: 'How to Move Your Anything App to Think4Ever'
+seoTitle: 'Anything Is Shutting Down: How to Move Your Anything (formerly Create) App to Think4Ever'
 date: '2026-12-10'
-description: 'Bring an app built with Anything to Think4Ever. Export it, connect your own Neon Postgres database, publish with HTTPS, then keep changing and testing it here.'
+description: 'Anything (formerly Create) is shutting down. Bring your Anything app to Think4Ever: export it, connect your own Neon Postgres database, publish with HTTPS, then keep changing and testing it here.'
 author: 'Sunil'
 category: 'Migration'
 readTime: '10 min read'

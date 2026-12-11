@@ -1,8 +1,8 @@
 ---
-title: 'How to: Move Your Rocket App to Think4Ever'
-seoTitle: 'How to Move Your Rocket App to Think4Ever Before It Closes'
+title: 'How to: Move Your Rocket.new App to Think4Ever'
+seoTitle: 'Rocket.new Is Closing: How to Move Your Rocket.new App to Think4Ever'
 date: '2026-12-03'
-description: 'Rocket closes on Dec 31, 2026. Export your code, publish it on Think4Ever with HTTPS, keep your Supabase data, then change, test and run your app.'
+description: 'Rocket.new closes on Dec 31, 2026. Export your Rocket.new code, publish it on Think4Ever with HTTPS, keep your Supabase data, then change, test and run your app.'
 author: 'Sunil'
 category: 'Migration'
 readTime: '10 min read'
@@ -12,7 +12,7 @@ hideThumbnail: true
 <section>
 <h2 class="text-2xl font-bold text-gray-900 mb-4">Overview</h2>
 
-<p class="mt-4">Rocket is closing on Dec 31, 2026. Its AI building ended on Dec 5, and hosted sites, including sites on custom domains, go offline when the platform closes. Until Dec 31 you can still export your code. If you built an app on Rocket, it needs a new home before then.</p>
+<p class="mt-4">Rocket.new is closing on Dec 31, 2026. Its AI building ended on Dec 5, and hosted sites, including sites on custom domains, go offline when the platform closes. Until Dec 31 you can still export your code. If you built an app on Rocket, it needs a new home before then.</p>
 
 <p class="mt-4">Think4Ever takes the code you already have and puts it back online, usually in one to two minutes. Nothing is regenerated from scratch: <strong>you bring your code, press Publish, and your app runs at its new address with HTTPS</strong>. If your app keeps its data in Supabase, it stays in your own Supabase project and keeps working with the same data.</p>
 
