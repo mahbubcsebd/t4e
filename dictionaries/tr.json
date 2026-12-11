@@ -370,7 +370,7 @@
     "ctaTitle": "Gerçek bir projeyle başlayın.",
     "ctaSubtitle": "Bir ajandan kodu değiştirmesini istemeden önce kodun arkasındaki sistemi görün.",
     "metaTitle": "Think4Ever Nasıl Çalışır: Koddan veya Niyetten Canlı Plana",
-    "metaDesc": "Think4Ever'ın kod ile tasarım arasında nasıl köprü kurduğunu görün: mevcut bir kod tabanından veya iş niyetinden başlayın, canlı bir plan oluşturun ve yapay zekâ değişikliklerine hassasiyetle yön verin."
+    "metaDesc": "Think4Ever'ın kod ile tasarım arasında nasıl köprü kurduğunu görün: kod tabanından veya iş niyetinden başlayın, canlı plan oluşturun, yapay zekâyı yönlendirin."
   },
   "codeToDesignPage": {
     "metaTitle": "Kod Tabanını Görselleştirin: Koddan Mimari Diyagramlar | Think4Ever",
@@ -412,7 +412,7 @@
     "ctaSubtitle": "Gerçek bir projeyi bağlayın ve kodun arkasındaki sistemi gözden geçirin."
   },
   "designToCodePage": {
-    "metaTitle": "Claude Code, Codex ve Cursor için Spesifikasyon Odaklı Geliştirme | Think4Ever",
+    "metaTitle": "Claude Code, Codex ve Cursor için Spesifikasyon Odaklı Geliştirme",
     "metaDesc": "Onaylanmış iş niyetini canlı bir spesifikasyona dönüştürün, ardından Think4Ever veya kendi kodlama ajanınızla Think MCP üzerinden oluşturun.",
     "heroEyebrow": "Tasarımdan koda",
     "heroTitlePrefix": "Onaylanmış niyeti ",
@@ -444,7 +444,7 @@
     "ctaSubtitle": "Hedeften başlayın. Planı gözden geçirin. Sonra oluşturun."
   },
   "integrationsPage": {
-    "metaTitle": "Entegrasyonlar: Think4Ever MCP, Kodlama Ajanları ve Geliştirici Araçları",
+    "metaTitle": "Entegrasyonlar: Think4Ever MCP, Kodlama Ajanları, Geliştirici Araçları",
     "metaDesc": "Gözden geçirilmiş Think4Ever sistem bağlamını Claude Code, Codex, Cursor, Windsurf ve diğer MCP uyumlu araçlara taşıyın.",
     "heroEyebrow": "Entegrasyonlar",
     "heroTitlePrefix": "Her kodlama ajanına ",
@@ -628,7 +628,7 @@
   },
   "pricingPage": {
     "metaTitle": "Think4Ever Fiyatlandırma: Abonelik Yok, Kullandığınız Kadar Ödeyin",
-    "metaDesc": "Think4Ever fiyatlandırması: abonelik olmadan ücretsiz başlayın. Tuttuğunuz her proje ve kullandığınız yapay zekâ için ayda 90 kredi ödeyin. Think New ile tek başınıza oluşturun veya Think Big ile 25 kişiyi tek çalışma alanında toplayın.",
+    "metaDesc": "Think4Ever fiyatları: abonelik yok, ücretsiz başlayın. Tuttuğunuz her proje ve kullandığınız yapay zekâ için ayda 90 kredi. Think New tek kişi, Think Big 25 kişiye kadar.",
     "heroEyebrow": "Fiyatlandırma",
     "heroTitlePrefix": "Dokunmaktan korktuğunuz ",
     "heroTitleHighlight": "projeyle başlayın",
@@ -1137,7 +1137,7 @@
     "cardCaseStudiesLink": "Hikâyeleri okuyun"
   },
   "securityPage": {
-    "metaTitle": "Think4Ever Güven ve Güvenlik: Ajan Tabanlı Geliştirme için Kontrollü Bağlam",
+    "metaTitle": "Think4Ever Güven ve Güvenlik: Kontrollü Bağlam",
     "metaDesc": "Depo erişimini gözden geçirin, kararlarda insanı döngüde tutun, kodlama araçlarınızı seçin ve kurumsal ortamlar için özel dağıtımı görüşün.",
     "heroEyebrow": "Güven ve Güvenlik",
     "heroTitlePrefix": "Ajanlar kodu değiştirmeden önce ",
@@ -1387,8 +1387,8 @@
     "okay": "Tamam"
   },
   "layout": {
-    "metaTitle": "Think4Ever: Spesifikasyon Odaklı Yapay Zekâ Geliştirme ve Canlı Kod Tabanı Haritaları",
-    "metaDesc": "Fikrinizi veya mevcut kodunuzu canlı bir plana dönüştürün: yapay zekâ kodlama ajanlarınızın izlediği mimari, iş akışları ve kurallar. Claude Code, Codex ve Cursor ile çalışır. Ücretsiz başlayın.",
+    "metaTitle": "Think4Ever: Spesifikasyon Odaklı Yapay Zekâ Geliştirme",
+    "metaDesc": "Fikrinizi veya kodunuzu canlı plana dönüştürün: kodlama ajanlarınızın izlediği mimari, iş akışları ve kurallar. Claude Code, Codex ve Cursor ile çalışır. Ücretsiz başlayın.",
     "breadcrumbHome": "Ana Sayfa"
   },
   "notFoundPage": {
@@ -1717,7 +1717,7 @@
     }
   },
   "showcasePage": {
-    "metaTitle": "Think4Ever ile Oluşturuldu: Topluluğumuzun Yaptığı Uygulamalar | Think4Ever",
+    "metaTitle": "Think4Ever ile Oluşturuldu: Topluluğun Uygulamaları",
     "metaDesc": "İnsanların Think4Ever üzerinde oluşturduğu uygulamaları keşfedin: sağlık, eğitim, iş ve daha fazlası. Canlı deneyin, nasıl yapıldıklarını görün ve kendinizinkini gönderin."
   },
   "customersPage": {
@@ -1725,20 +1725,20 @@
     "metaDesc": "Danışmanlık firmaları, kurucular, kurumlar ve güvenlik ekipleri oluşturmadan önce tasarlamak için Think4Ever'ı nasıl kullanıyor.",
     "stories": {
       "ey": {
-        "metaTitle": "EY Caribbean, müşterileri için tutarlı uygulamaları nasıl daha hızlı oluşturuyor | Müşteri hikâyesi",
-        "metaDesc": "Think4Ever'ın ilk müşterilerinden EY Caribbean (EYC), müşteri yazılım projelerini teslim etmek için Think4Ever çoklu ajan tasarım ve geliştirme platformunu kullanıyor; iş niyeti, politikalar ve kabul ölçütleri ilk görüşmeden yayınlanan koda kadar taşınıyor."
+        "metaTitle": "EY Caribbean uygulamaları daha hızlı üretiyor | Müşteri hikâyesi",
+        "metaDesc": "Think4Ever'ın ilk müşterilerinden EY Caribbean, iş niyetini, politikaları ve kabul ölçütlerini yayınlanan koda kadar taşımak için Think4Ever'ı kullanıyor."
       },
       "insignianHomes": {
-        "metaTitle": "Insignian Homes, Think4Ever ile oluşturduğu kendi CRM'iyle SaaS'ın yerini nasıl alıyor | Müşteri hikâyesi",
-        "metaDesc": "Ev tekstili ihracatçısı Insignian Homes, abonelik maliyetlerini düşürmek ve SaaS dağınıklığını azaltmak için CRM ile başlayarak SaaS uygulamalarının kurum içi sürümlerini tasarlamak ve oluşturmak için Think4Ever'ı kullanıyor."
+        "metaTitle": "Insignian Homes SaaS yerine kendi CRM'ini kuruyor | Müşteri hikâyesi",
+        "metaDesc": "Ev tekstili ihracatçısı Insignian Homes, abonelik maliyetlerini azaltmak için CRM'den başlayarak SaaS uygulamalarının kendi sürümlerini Think4Ever ile kuruyor."
       },
       "securityIncidentResponse": {
-        "metaTitle": "Sıfır belgeden olaya hazırlığa: bir güvenlik analisti Think4Ever'ı nasıl kullanıyor | Müşteri hikâyesi",
-        "metaDesc": "Jake Williams, güvenlik ekiplerinin ihtiyaç duyduğu mimariyi, kullanıcı akışlarını ve veri akış diyagramlarını doğrudan kod tabanından üretmek için Think4Ever'ı kullanan bir geliştirici ve güvenlik analisti."
+        "metaTitle": "Sıfır belgeden olaya hazırlığa Think4Ever ile | Müşteri hikâyesi",
+        "metaDesc": "Geliştirici ve güvenlik analisti Jake Williams, mimariyi, kullanıcı akışlarını ve veri akış diyagramlarını doğrudan koddan üretmek için Think4Ever'ı kullanıyor."
       },
       "yogifi": {
-        "metaTitle": "YogiFi, Think4Ever ile öğretmen portalını nasıl tasarladı ve oluşturdu | Müşteri hikâyesi",
-        "metaDesc": "Yeni bir fikir ve sınırlı kaynaklarla YogiFi'nin kurucusu, Smart Yoga öğretmen portalını uçtan uca tasarlamak ve gereksinimlerden koda, teste ve dağıtıma taşımak için Think4Ever'ı kullandı."
+        "metaTitle": "YogiFi öğretmen portalını Think4Ever ile kurdu | Müşteri hikâyesi",
+        "metaDesc": "Sınırlı kaynaklarla YogiFi'nin kurucusu, Smart Yoga öğretmen portalını Think4Ever ile tasarladı ve gereksinimlerden koda, teste ve dağıtıma taşıdı."
       }
     }
   },

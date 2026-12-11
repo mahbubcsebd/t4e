@@ -1,4 +1,5 @@
 import { getPostBySlug, getAllPosts } from "@/lib/markdown";
+import { SITE_URL } from "@/lib/authors";
 import { notFound } from "next/navigation";
 import { BlogDetailNav } from "@/components/sections/blog/BlogDetailNav";
 import { BlogArticle } from "@/components/sections/blog/BlogArticle";
@@ -39,6 +40,7 @@ export async function generateMetadata(props) {
     },
     openGraph: {
       title,
+      url: `${SITE_URL}${localePath(lang, `/blog/${post.canonicalSlug || slug}/`)}`,
       description,
       images: [{ url: imageUrl }],
     },

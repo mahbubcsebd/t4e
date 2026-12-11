@@ -412,7 +412,7 @@
     "ctaSubtitle": "Conecte un proyecto real y revise el sistema detrás del código."
   },
   "designToCodePage": {
-    "metaTitle": "Desarrollo guiado por especificaciones: Claude Code, Codex, Cursor | Think4Ever",
+    "metaTitle": "Desarrollo por especificaciones: Claude Code, Codex, Cursor",
     "metaDesc": "Convierta la intención de negocio aprobada en una especificación viva y desarrolle con Think4Ever o su propio agente de código mediante Think MCP.",
     "heroEyebrow": "Diseño → Código",
     "heroTitlePrefix": "Convierta la intención aprobada en ",
@@ -444,7 +444,7 @@
     "ctaSubtitle": "Empiece con el objetivo. Revise el plano. Luego construya."
   },
   "integrationsPage": {
-    "metaTitle": "Integraciones — Think4Ever MCP, Agentes de Código y Herramientas para Desarrolladores",
+    "metaTitle": "Integraciones: Think4Ever MCP, agentes de código y herramientas",
     "metaDesc": "Lleve el contexto del sistema de Think4Ever revisado a Claude Code, Codex, Cursor, Windsurf y otras herramientas compatibles con MCP.",
     "heroEyebrow": "Integraciones",
     "heroTitlePrefix": "Ofrezca a cada agente de código ",
@@ -628,7 +628,7 @@
   },
   "pricingPage": {
     "metaTitle": "Precios de Think4Ever — Sin suscripción, pague por lo que use",
-    "metaDesc": "Precios de Think4Ever: comience gratis, sin suscripción. Cada proyecto que conserva cuesta 90 créditos al mes, más la IA que use. Trabaje en solitario con Think New o reúna hasta 25 personas en un espacio con Think Big.",
+    "metaDesc": "Precios de Think4Ever: comience gratis, sin suscripción. 90 créditos al mes por proyecto que conserve, más la IA que use. Think New en solitario o Think Big hasta 25 personas.",
     "heroEyebrow": "Precios",
     "heroTitlePrefix": "Comience con el proyecto ",
     "heroTitleHighlight": "que teme tocar",
@@ -1026,11 +1026,11 @@
     }
   },
   "marketplacesPage": {
-    "metaTitle": "Think4Ever Marketplace: el mercado de contratación para la era de la IA",
+    "metaTitle": "Think4Ever Marketplace: contratación para la era de la IA",
     "metaDesc": "Donde freelancers y empresas con IA hacen el trabajo. Subcontrate una tarea o un proyecto completo y reciba propuestas puntuadas por IA."
   },
   "faqPage": {
-    "metaTitle": "Preguntas Frecuentes Think4Ever — Planos Vivos, Comprensión de Código y MCP",
+    "metaTitle": "Preguntas frecuentes de Think4Ever: planos vivos, código y MCP",
     "metaDesc": "Respuestas sobre planos vivos de Think4Ever, de Código a Diseño, de Diseño a Código, análisis de impacto de cambios, agentes de codificación, MCP y cómo empezar.",
     "heroEyebrow": "Preguntas frecuentes",
     "heroTitlePrefix": "Respuestas ",
@@ -1137,8 +1137,8 @@
     "cardCaseStudiesLink": "Leer historias"
   },
   "securityPage": {
-    "metaTitle": "Confianza y Seguridad Think4Ever — Contexto Controlado para el Desarrollo Agéntico",
-    "metaDesc": "Revise el acceso a los repositorios, mantenga a los humanos en el bucle de decisión, elija sus herramientas de codificación y discuta el despliegue privado para entornos empresariales.",
+    "metaTitle": "Confianza y seguridad en Think4Ever: contexto controlado",
+    "metaDesc": "Revise el acceso a los repositorios, mantenga a las personas en el bucle de decisión, elija sus herramientas de codificación y analice el despliegue privado.",
     "heroEyebrow": "Confianza y seguridad",
     "heroTitlePrefix": "Controle lo que los agentes saben ",
     "heroTitleHighlight": "antes de cambiar el código.",
@@ -1245,7 +1245,7 @@
     "successMsg": "Hemos recibido su mensaje y nos pondremos en contacto con usted en breve.",
     "okay": "Aceptar",
     "metaTitle": "Contáctenos - Think4Ever",
-    "metaDesc": "Comuníquese con Think4Ever para discutir la comprensión del código, los planos vivos, el análisis del impacto de los cambios y el contexto compartido para personas y agentes de codificación."
+    "metaDesc": "Hable con Think4Ever sobre comprensión del código, planos vivos, análisis del impacto de los cambios y contexto compartido para personas y agentes de codificación."
   },
   "privacyPolicyPage": {
     "metaTitle": "Política de Privacidad - Think4Ever",
@@ -1388,7 +1388,7 @@
   },
   "layout": {
     "metaTitle": "Convierta su idea o código en un plano vivo | Think4Ever",
-    "metaDesc": "Convierta su idea o código existente en un plano vivo: arquitectura, flujos de trabajo y reglas que siguen sus agentes de código con IA. Funciona con Claude Code, Codex y Cursor. Comience gratis.",
+    "metaDesc": "Convierta su idea o código en un plano vivo: arquitectura, flujos y reglas que siguen sus agentes de código con IA. Con Claude Code, Codex y Cursor. Comience gratis.",
     "breadcrumbHome": "Inicio"
   },
   "notFoundPage": {
@@ -1926,19 +1926,19 @@
     "metaDesc": "Cómo firmas de consultoría, fundadores, empresas y equipos de seguridad usan Think4Ever para diseñar antes de construir.",
     "stories": {
       "ey": {
-        "metaTitle": "Cómo EY Caribbean crea aplicaciones coherentes más rápido con Think4Ever | Historia de cliente",
-        "metaDesc": "EY Caribbean utiliza Think4Ever para entregar proyectos de software para clientes, con intención comercial, políticas y criterios de aceptación desde la primera conversación hasta el código publicado."
+        "metaTitle": "Cómo EY Caribbean crea apps coherentes más rápido | Historia",
+        "metaDesc": "EY Caribbean usa Think4Ever para entregar software a sus clientes, llevando intención comercial, políticas y criterios de aceptación hasta el código publicado."
       },
       "insignianHomes": {
-        "metaTitle": "Cómo Insignian Homes está reemplazando SaaS con su propio CRM, creado con Think4Ever | Historia de cliente",
+        "metaTitle": "Insignian Homes reemplaza SaaS con su propio CRM | Historia de cliente",
         "metaDesc": "Un exportador global de textiles para el hogar reemplaza herramientas SaaS costosas con aplicaciones que diseña y posee, comenzando con el CRM."
       },
       "securityIncidentResponse": {
-        "metaTitle": "Cómo un analista de seguridad utiliza Think4Ever para la respuesta a incidentes | Historia de cliente",
-        "metaDesc": "El experto en gestión de riesgos Jake Williams explica cómo Think4Ever reconstruye arquitectura, flujos de usuario y diagramas de flujo de datos a partir de código no documentado."
+        "metaTitle": "Un analista de seguridad usa Think4Ever ante incidentes | Historia",
+        "metaDesc": "El experto en riesgos Jake Williams explica cómo Think4Ever reconstruye arquitectura, flujos de usuario y diagramas de datos a partir de código sin documentar."
       },
       "yogifi": {
-        "metaTitle": "Cómo YogiFi diseñó y construyó su portal para profesores con Think4Ever | Historia de cliente",
+        "metaTitle": "Cómo YogiFi creó su portal para profesores con Think4Ever | Historia",
         "metaDesc": "Un fundador con recursos limitados utiliza Think4Ever para diseñar la arquitectura, los flujos de usuario, el esquema de base de datos y la interfaz antes de escribir código."
       }
     }

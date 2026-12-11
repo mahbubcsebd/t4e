@@ -1,6 +1,7 @@
 import { contentAlternates, hasTranslation, seoText } from "@/lib/contentSeo";
 import { NON_DEFAULT_LANGS, localePath } from "@/lib/i18n/config";
 import { getTutorialBySlug, getAllTutorials } from "@/lib/tutorials";
+import { SITE_URL } from "@/lib/authors";
 import { notFound } from "next/navigation";
 import { TutorialDetailNav } from "@/components/sections/tutorials/TutorialDetailNav";
 import { TutorialArticle } from "@/components/sections/tutorials/TutorialArticle";
@@ -38,6 +39,7 @@ export async function generateMetadata(props) {
     },
     openGraph: {
       title,
+      url: `${SITE_URL}${localePath(lang, `/tutorials/${slug}/`)}`,
       description,
       images: [{ url: imageUrl }],
     },

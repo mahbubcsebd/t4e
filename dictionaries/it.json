@@ -370,7 +370,7 @@
     "ctaTitle": "Parta da un progetto reale.",
     "ctaSubtitle": "Veda il sistema dietro il codice prima di chiedere a un agente di modificarlo.",
     "metaTitle": "Come funziona Think4Ever: dal codice al living blueprint",
-    "metaDesc": "Scopra come Think4Ever unisce codice e design: parta da un codebase esistente o da un intento di business, crei un living blueprint e guidi le modifiche dell'IA con precisione."
+    "metaDesc": "Scopra come Think4Ever unisce codice e design: parta dal codice esistente o da un intento di business, crei un living blueprint e guidi le modifiche dell'IA."
   },
   "codeToDesignPage": {
     "metaTitle": "Visualizzare il codebase: diagrammi dal codice | Think4Ever",
@@ -628,7 +628,7 @@
   },
   "pricingPage": {
     "metaTitle": "Prezzi Think4Ever: nessun abbonamento, paga ciò che usa",
-    "metaDesc": "Prezzi Think4Ever: inizi gratis, senza abbonamento. Paghi 90 crediti al mese per ogni progetto che mantiene e per l'IA che usa. Lavori da solo con Think New o riunisca fino a 25 persone con Think Big.",
+    "metaDesc": "Prezzi Think4Ever: inizi gratis, senza abbonamento. 90 crediti al mese per progetto che mantiene, più l'IA che usa. Think New da solo o Think Big fino a 25 persone.",
     "heroEyebrow": "Prezzi",
     "heroTitlePrefix": "Parta dal progetto ",
     "heroTitleHighlight": "che teme di toccare",
@@ -1388,7 +1388,7 @@
   },
   "layout": {
     "metaTitle": "Think4Ever: sviluppo con l'IA guidato dalle specifiche",
-    "metaDesc": "Trasformi la sua idea o il codice esistente in un living blueprint: architettura, flussi di lavoro e regole seguiti dai suoi agenti di codifica. Compatibile con Claude Code, Codex e Cursor.",
+    "metaDesc": "Trasformi la sua idea o il codice in un living blueprint: architettura, flussi e regole seguiti dai suoi agenti di codifica. Con Claude Code, Codex e Cursor.",
     "breadcrumbHome": "Home"
   },
   "notFoundPage": {
@@ -1725,20 +1725,20 @@
     "metaDesc": "Come società di consulenza, fondatori, grandi aziende e team di sicurezza usano Think4Ever per progettare prima di costruire.",
     "stories": {
       "ey": {
-        "metaTitle": "Come EY Caribbean realizza applicazioni coerenti più in fretta per i clienti | Storia",
-        "metaDesc": "Tra i primi clienti di Think4Ever, EY Caribbean (EYC) usa la piattaforma multi-agente di progettazione e sviluppo Think4Ever per realizzare progetti software per i clienti, portando intento di business, policy e criteri di accettazione dal primo colloquio al codice rilasciato."
+        "metaTitle": "Come EY Caribbean crea app coerenti più in fretta | Storia",
+        "metaDesc": "EY Caribbean usa Think4Ever per consegnare software ai clienti, portando intento di business, policy e criteri di accettazione fino al codice rilasciato."
       },
       "insignianHomes": {
-        "metaTitle": "Come Insignian Homes sostituisce il SaaS con un CRM proprio, creato con Think4Ever | Storia",
-        "metaDesc": "L'esportatore di tessili per la casa Insignian Homes usa Think4Ever per progettare e realizzare internamente versioni delle proprie applicazioni SaaS, a partire dal CRM, per ridurre i costi degli abbonamenti e la dispersione del SaaS."
+        "metaTitle": "Come Insignian Homes sostituisce il SaaS con un CRM proprio | Storia",
+        "metaDesc": "L'esportatore di tessili per la casa Insignian Homes usa Think4Ever per realizzare internamente le proprie app SaaS, a partire dal CRM, e ridurre i costi."
       },
       "securityIncidentResponse": {
-        "metaTitle": "Da zero documentazione alla prontezza agli incidenti: l'esperienza di un analista | Storia",
-        "metaDesc": "Jake Williams, sviluppatore e analista di sicurezza, usa Think4Ever per generare direttamente dal codebase architettura, flussi utente e diagrammi dei flussi di dati di cui i team di sicurezza hanno bisogno."
+        "metaTitle": "Da zero documentazione alla prontezza agli incidenti | Storia",
+        "metaDesc": "Jake Williams, sviluppatore e analista di sicurezza, usa Think4Ever per generare dal codebase architettura, flussi utente e diagrammi dei dati."
       },
       "yogifi": {
-        "metaTitle": "Come YogiFi ha progettato e realizzato il portale insegnanti con Think4Ever | Storia",
-        "metaDesc": "Con una nuova idea e risorse limitate, il fondatore di YogiFi ha usato Think4Ever per progettare da cima a fondo il portale insegnanti di Smart Yoga e portarlo dai requisiti al codice, ai test e al deploy."
+        "metaTitle": "Come YogiFi ha creato il portale insegnanti con Think4Ever | Storia",
+        "metaDesc": "Con risorse limitate, il fondatore di YogiFi ha usato Think4Ever per progettare il portale insegnanti di Smart Yoga e portarlo da requisiti a codice, test e deploy."
       }
     }
   },
