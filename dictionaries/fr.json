@@ -412,7 +412,7 @@
     "ctaSubtitle": "Connectez un projet réel et examinez le système derrière le code."
   },
   "designToCodePage": {
-    "metaTitle": "Conception vers code pour Claude Code et Codex | Think4Ever",
+    "metaTitle": "Développement piloté par spec : Claude Code, Codex, Cursor",
     "metaDesc": "Transformez l'intention métier approuvée en spécification vivante, puis construisez avec Think4Ever ou votre agent de codage via Think MCP.",
     "heroEyebrow": "Conception → Code",
     "heroTitlePrefix": "Transformez l'intention approuvée en ",
@@ -628,7 +628,7 @@
   },
   "pricingPage": {
     "metaTitle": "Tarifs Think4Ever — Sans abonnement, paiement à l'usage",
-    "metaDesc": "Tarifs Think4Ever\u00A0: commencez gratuitement sans abonnement. Payez 90 crédits par mois par projet conservé et pour l'IA utilisée, en solo ou en équipe.",
+    "metaDesc": "Tarifs Think4Ever\u00A0: commencez gratuitement, sans abonnement. 90 crédits par mois par projet conservé, plus l'IA utilisée. Think New en solo, Think Big jusqu'à 25 personnes.",
     "heroEyebrow": "Tarifs",
     "heroTitlePrefix": "Commencez par le projet ",
     "heroTitleHighlight": "que vous redoutez de toucher",

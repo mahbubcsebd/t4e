@@ -412,7 +412,7 @@
     "ctaSubtitle": "Hubungkan satu proyek nyata dan tinjau sistem di balik kodenya."
   },
   "designToCodePage": {
-    "metaTitle": "Pengembangan Berbasis Spec untuk Claude Code | Think4Ever",
+    "metaTitle": "Pengembangan Berbasis Spec: Claude Code, Codex, Cursor",
     "metaDesc": "Ubah niat bisnis yang disetujui menjadi spesifikasi hidup, lalu bangun bersama Think4Ever atau agen koding Anda lewat Think MCP.",
     "heroEyebrow": "Desain → Kode",
     "heroTitlePrefix": "Ubah niat yang disetujui menjadi ",
@@ -628,7 +628,7 @@
   },
   "pricingPage": {
     "metaTitle": "Harga Think4Ever — Tanpa Langganan, Bayar Sesuai Pemakaian",
-    "metaDesc": "Harga Think4Ever: mulai gratis tanpa langganan. Bayar 90 kredit per bulan untuk tiap proyek dan AI yang Anda pakai bersama tim.",
+    "metaDesc": "Harga Think4Ever: mulai gratis tanpa langganan. 90 kredit per bulan untuk tiap proyek, plus AI yang Anda pakai. Think New untuk sendiri, Think Big hingga 25 orang.",
     "heroEyebrow": "Harga",
     "heroTitlePrefix": "Mulai dengan proyek ",
     "heroTitleHighlight": "yang paling Anda khawatirkan",
@@ -1388,7 +1388,7 @@
   },
   "layout": {
     "metaTitle": "Think4Ever: Pengembangan AI Spec-Driven & Peta Basis Kode",
-    "metaDesc": "Ubah ide atau kode Anda menjadi blueprint hidup: arsitektur, alur kerja, dan aturan yang diikuti agen koding Anda. Mendukung Claude Code & Cursor.",
+    "metaDesc": "Ubah ide atau kode Anda menjadi blueprint hidup: arsitektur, alur kerja, dan aturan yang diikuti agen koding Anda. Mendukung Claude Code, Codex, dan Cursor. Mulai gratis.",
     "breadcrumbHome": "Beranda"
   },
   "notFoundPage": {
