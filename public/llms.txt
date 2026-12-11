@@ -21,6 +21,9 @@ Works with Claude Code, Codex, Cursor and other MCP-compatible coding agents thr
 - [Turn existing code into a living blueprint](https://think4ever.com/tutorials/turn-existing-code-into-a-living-blueprint/)
 - [Make vibe-coded applications production ready](https://think4ever.com/tutorials/make-vibe-coded-applications-production-ready/)
 
+## Compare
+- [Think4Ever vs AI app builders](https://think4ever.com/compare/ai-app-builders/): capability comparison with Bolt, Lovable, Emergent, Vercel v0, Rocket.new and Replit, verified against each company's own website on Dec 9, 2026
+
 ## Articles
 - [The living blueprint as a system of record for AI-built software](https://think4ever.com/blog/the-living-blueprint-as-a-system-of-record-for-ai-built-software/)
 - [Blog index](https://think4ever.com/blog/)

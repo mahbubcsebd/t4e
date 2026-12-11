@@ -41,7 +41,7 @@ hideThumbnail: true
 <li><strong>Un repositorio de GitHub</strong>, si activó la sincronización con GitHub en Rocket. Sirven tanto los repositorios públicos como los privados.</li>
 </ul>
 
-<p class="mt-4">Ambas opciones siguen disponibles en Rocket hasta el 31 de diciembre. En Rocket, la descarga de código y la sincronización con GitHub son funciones de los planes de pago. Si estaba en el plan gratuito de Rocket y no puede exportar, siga el <strong>Camino 3</strong> y describa su aplicación.</p>
+<p class="mt-4">Ambas opciones siguen disponibles en Rocket hasta el 31 de diciembre. Si puede, use la sincronización con GitHub: un ZIP de Rocket puede quedar sin parte de la configuración de la base de datos, y el archivo que suba debe ser un .zip. Si falta algo, Think4Ever le dice qué es y, cuando se puede arreglar, le sugiere cómo. En Rocket, la descarga de código y la sincronización con GitHub son funciones de los planes de pago. Si estaba en el plan gratuito de Rocket y no puede exportar, siga el <strong>Camino 3</strong> y describa su aplicación.</p>
 
 <p class="mt-4">Si su aplicación usa Supabase, no tiene que exportar nada de la base de datos. La base de datos, sus usuarios y sus archivos ya están en su propio proyecto de Supabase, y la aplicación vuelve a conectarse a él desde Think4Ever.</p>
 

@@ -5,6 +5,10 @@ ErrorDocument 404 /404.html
   RewriteEngine On
   RewriteBase /
 
+  # 0. www -> apex (canonical host is think4ever.com)
+  RewriteCond %{HTTP_HOST} ^www\.think4ever\.com$ [NC]
+  RewriteRule ^(.*)$ https://think4ever.com/$1 [R=301,L]
+
   # 1. Disable proxy / passenger response buffering
   <IfModule mod_headers.c>
     Header set X-Accel-Buffering "no"
@@ -26,6 +30,10 @@ ErrorDocument 404 /404.html
   RewriteRule ^(es/)?blog/the-living-blueprint-system-of-record/?$ /$1blog/the-living-blueprint-as-a-system-of-record-for-ai-built-software/ [R=301,L]
   RewriteRule ^(es/)?blog/one-spec-every-agent-think4ever-mcp/?$ /$1blog/one-spec-every-agent-unifying-the-agentic-developer-ecosystem-via-think4ever-and-mcp/ [R=301,L]
   RewriteRule ^(es/)?blog/think-design-redefining-ai-coding-harness/?$ /$1blog/white-paper-think-design-redefining-the-ai-coding-harness-for-enterprise-software-development/ [R=301,L]
+
+  # 1e. Tutorials have no index page (403) -> Resources page, which lists them
+  RewriteRule ^tutorials/?$ /resources/ [R=301,L]
+  RewriteRule ^es/tutorials/?$ /es/resources/ [R=301,L]
 
   # 2. Redirect directory paths missing trailing slash to include trailing slash
   # Example: /pricing -> /pricing/ (matches trailingSlash: true)

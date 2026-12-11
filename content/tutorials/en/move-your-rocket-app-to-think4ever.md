@@ -41,7 +41,7 @@ hideThumbnail: true
 <li><strong>A GitHub repository</strong>, if you turned on GitHub sync in Rocket. A public or a private repository both work.</li>
 </ul>
 
-<p class="mt-4">Both stay available in Rocket until Dec 31. On Rocket, code download and GitHub sync are paid-plan features. If you were on Rocket's free plan and cannot export, follow <strong>Path 3</strong> and describe your app instead.</p>
+<p class="mt-4">Both stay available in Rocket until Dec 31. If you can, use GitHub sync: a ZIP from Rocket can miss part of the database setup, and the file you upload must be a .zip. If something is missing, Think4Ever tells you what and, when it can be fixed, suggests how. On Rocket, code download and GitHub sync are paid-plan features. If you were on Rocket's free plan and cannot export, follow <strong>Path 3</strong> and describe your app instead.</p>
 
 <p class="mt-4">If your app uses Supabase, you don't export anything from the database. The database, your users and your files are already in your own Supabase project, and the app connects to it again from Think4Ever.</p>
 

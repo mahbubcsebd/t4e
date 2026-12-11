@@ -70,6 +70,9 @@ export default function sitemap() {
     }
   }
 
+  // Static page served from public/compare/ (English only, hand-written HTML).
+  entries.push({ url: `${SITE_URL}/compare/ai-app-builders/`, lastModified: "2026-12-09" });
+
   // Docs dates are unknown here, so no lastModified.
   for (const path of DOCS_ROUTES) entries.push({ url: `${SITE_URL}${path}` });
 
