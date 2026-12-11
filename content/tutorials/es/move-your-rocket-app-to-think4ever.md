@@ -571,12 +571,50 @@ hideThumbnail: true
 
 <section data-faq>
 <h2 class="text-2xl font-bold text-gray-900 mb-4 mt-10">Preguntas frecuentes</h2>
-<h3 class="text-lg font-bold text-gray-900 mb-2 mt-6">¿Cuándo cierra Rocket.new y qué puedo hacer todavía?</h3>
-<p class="mt-2 text-gray-600">Rocket.new cierra el 31 de diciembre de 2026. Su creación con IA terminó el 5 de diciembre, y los sitios alojados, incluidos los de dominios propios, se apagan cuando la plataforma cierra. Hasta el 31 de diciembre todavía puede exportar su código.</p>
-<h3 class="text-lg font-bold text-gray-900 mb-2 mt-6">¿Cómo saco mi código de Rocket.new?</h3>
-<p class="mt-2 text-gray-600">Descargue un ZIP de su proyecto de Rocket o use la sincronización con GitHub e importe el repositorio, público o privado. La sincronización con GitHub es la opción más segura, porque un ZIP de Rocket puede omitir parte de la configuración de la base de datos. En Rocket, la descarga de código y la sincronización con GitHub son funciones de pago; con el plan gratuito, describa su app (Camino 3).</p>
-<h3 class="text-lg font-bold text-gray-900 mb-2 mt-6">¿Pierdo mis datos de Supabase al mudarme?</h3>
-<p class="mt-2 text-gray-600">No. La base de datos, sus usuarios y sus archivos ya están en su propio proyecto de Supabase. La app se vuelve a conectar desde Think4Ever, así que sus datos no se mueven y siguen funcionando igual.</p>
-<h3 class="text-lg font-bold text-gray-900 mb-2 mt-6">¿Cuánto tarda la mudanza y se reconstruye mi app?</h3>
-<p class="mt-2 text-gray-600">Normalmente de uno a dos minutos. No se regenera nada desde cero: usted trae su código, pulsa Publicar y su app funciona en su nueva dirección con HTTPS.</p>
+<div class="space-y-4">
+<details class="group border border-gray-200 rounded-lg bg-white overflow-hidden">
+<summary class="flex justify-between items-center font-medium cursor-pointer list-none p-4 text-gray-900 hover:bg-gray-50 transition-colors">
+<span>¿Cuándo cierra Rocket.new y qué puedo hacer todavía?</span>
+<span class="transition group-open:rotate-180">
+<svg fill="none" height="24" shape-rendering="geometricPrecision" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24" width="24"><path d="M6 9l6 6 6-6"></path></svg>
+</span>
+</summary>
+<div class="p-4 text-gray-600 border-t border-gray-100">
+<p>Rocket.new cierra el 31 de diciembre de 2026. Su creación con IA terminó el 5 de diciembre, y los sitios alojados, incluidos los de dominios propios, se apagan cuando la plataforma cierra. Hasta el 31 de diciembre todavía puede exportar su código.</p>
+</div>
+</details>
+<details class="group border border-gray-200 rounded-lg bg-white overflow-hidden">
+<summary class="flex justify-between items-center font-medium cursor-pointer list-none p-4 text-gray-900 hover:bg-gray-50 transition-colors">
+<span>¿Cómo saco mi código de Rocket.new?</span>
+<span class="transition group-open:rotate-180">
+<svg fill="none" height="24" shape-rendering="geometricPrecision" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24" width="24"><path d="M6 9l6 6 6-6"></path></svg>
+</span>
+</summary>
+<div class="p-4 text-gray-600 border-t border-gray-100">
+<p>Descargue un ZIP de su proyecto de Rocket o use la sincronización con GitHub e importe el repositorio, público o privado. La sincronización con GitHub es la opción más segura, porque un ZIP de Rocket puede omitir parte de la configuración de la base de datos. En Rocket, la descarga de código y la sincronización con GitHub son funciones de pago; con el plan gratuito, describa su app (Camino 3).</p>
+</div>
+</details>
+<details class="group border border-gray-200 rounded-lg bg-white overflow-hidden">
+<summary class="flex justify-between items-center font-medium cursor-pointer list-none p-4 text-gray-900 hover:bg-gray-50 transition-colors">
+<span>¿Pierdo mis datos de Supabase al mudarme?</span>
+<span class="transition group-open:rotate-180">
+<svg fill="none" height="24" shape-rendering="geometricPrecision" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24" width="24"><path d="M6 9l6 6 6-6"></path></svg>
+</span>
+</summary>
+<div class="p-4 text-gray-600 border-t border-gray-100">
+<p>No. La base de datos, sus usuarios y sus archivos ya están en su propio proyecto de Supabase. La app se vuelve a conectar desde Think4Ever, así que sus datos no se mueven y siguen funcionando igual.</p>
+</div>
+</details>
+<details class="group border border-gray-200 rounded-lg bg-white overflow-hidden">
+<summary class="flex justify-between items-center font-medium cursor-pointer list-none p-4 text-gray-900 hover:bg-gray-50 transition-colors">
+<span>¿Cuánto tarda la mudanza y se reconstruye mi app?</span>
+<span class="transition group-open:rotate-180">
+<svg fill="none" height="24" shape-rendering="geometricPrecision" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24" width="24"><path d="M6 9l6 6 6-6"></path></svg>
+</span>
+</summary>
+<div class="p-4 text-gray-600 border-t border-gray-100">
+<p>Normalmente de uno a dos minutos. No se regenera nada desde cero: usted trae su código, pulsa Publicar y su app funciona en su nueva dirección con HTTPS.</p>
+</div>
+</details>
+</div>
 </section>

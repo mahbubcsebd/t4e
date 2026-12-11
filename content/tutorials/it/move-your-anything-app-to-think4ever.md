@@ -346,12 +346,50 @@ hideThumbnail: true
 
 <section data-faq>
 <h2 class="text-2xl font-bold text-gray-900 mb-4 mt-10">Domande frequenti</h2>
-<h3 class="text-lg font-bold text-gray-900 mb-2 mt-6">Quando chiude Anything?</h3>
-<p class="mt-2 text-gray-600">Anything (ex Create) spegne il suo hosting il 4 gennaio 2027 e il 4 marzo 2027 rimuove ciò che non è stato esportato. Esporti la sua app prima di allora.</p>
-<h3 class="text-lg font-bold text-gray-900 mb-2 mt-6">Cosa mi serve per spostare la mia app Anything?</h3>
-<p class="mt-2 text-gray-600">L'esportazione della sua app da Anything (un file ZIP), un database Postgres tutto suo su Neon (ne basta uno gratuito) e un account Think4Ever.</p>
-<h3 class="text-lg font-bold text-gray-900 mb-2 mt-6">I miei record vengono con l'app?</h3>
-<p class="mt-2 text-gray-600">Sì. Think4Ever inserisce i record della sua app nel suo database a partire dall'esportazione del database di Anything. Se l'app ha degli account, crea anche le tabelle per l'accesso.</p>
-<h3 class="text-lg font-bold text-gray-900 mb-2 mt-6">Quanto ci vuole per pubblicare un'app Anything?</h3>
-<p class="mt-2 text-gray-600">Circa un minuto dopo aver premuto Pubblica. Think4Ever controlla prima l'indirizzo del suo database, costruisce le pagine e le funzioni, dà all'app un indirizzo con HTTPS e chiede all'app pubblicata se è partita e se il suo database risponde.</p>
+<div class="space-y-4">
+<details class="group border border-gray-200 rounded-lg bg-white overflow-hidden">
+<summary class="flex justify-between items-center font-medium cursor-pointer list-none p-4 text-gray-900 hover:bg-gray-50 transition-colors">
+<span>Quando chiude Anything?</span>
+<span class="transition group-open:rotate-180">
+<svg fill="none" height="24" shape-rendering="geometricPrecision" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24" width="24"><path d="M6 9l6 6 6-6"></path></svg>
+</span>
+</summary>
+<div class="p-4 text-gray-600 border-t border-gray-100">
+<p>Anything (ex Create) spegne il suo hosting il 4 gennaio 2027 e il 4 marzo 2027 rimuove ciò che non è stato esportato. Esporti la sua app prima di allora.</p>
+</div>
+</details>
+<details class="group border border-gray-200 rounded-lg bg-white overflow-hidden">
+<summary class="flex justify-between items-center font-medium cursor-pointer list-none p-4 text-gray-900 hover:bg-gray-50 transition-colors">
+<span>Cosa mi serve per spostare la mia app Anything?</span>
+<span class="transition group-open:rotate-180">
+<svg fill="none" height="24" shape-rendering="geometricPrecision" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24" width="24"><path d="M6 9l6 6 6-6"></path></svg>
+</span>
+</summary>
+<div class="p-4 text-gray-600 border-t border-gray-100">
+<p>L'esportazione della sua app da Anything (un file ZIP), un database Postgres tutto suo su Neon (ne basta uno gratuito) e un account Think4Ever.</p>
+</div>
+</details>
+<details class="group border border-gray-200 rounded-lg bg-white overflow-hidden">
+<summary class="flex justify-between items-center font-medium cursor-pointer list-none p-4 text-gray-900 hover:bg-gray-50 transition-colors">
+<span>I miei record vengono con l'app?</span>
+<span class="transition group-open:rotate-180">
+<svg fill="none" height="24" shape-rendering="geometricPrecision" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24" width="24"><path d="M6 9l6 6 6-6"></path></svg>
+</span>
+</summary>
+<div class="p-4 text-gray-600 border-t border-gray-100">
+<p>Sì. Think4Ever inserisce i record della sua app nel suo database a partire dall'esportazione del database di Anything. Se l'app ha degli account, crea anche le tabelle per l'accesso.</p>
+</div>
+</details>
+<details class="group border border-gray-200 rounded-lg bg-white overflow-hidden">
+<summary class="flex justify-between items-center font-medium cursor-pointer list-none p-4 text-gray-900 hover:bg-gray-50 transition-colors">
+<span>Quanto ci vuole per pubblicare un'app Anything?</span>
+<span class="transition group-open:rotate-180">
+<svg fill="none" height="24" shape-rendering="geometricPrecision" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24" width="24"><path d="M6 9l6 6 6-6"></path></svg>
+</span>
+</summary>
+<div class="p-4 text-gray-600 border-t border-gray-100">
+<p>Circa un minuto dopo aver premuto Pubblica. Think4Ever controlla prima l'indirizzo del suo database, costruisce le pagine e le funzioni, dà all'app un indirizzo con HTTPS e chiede all'app pubblicata se è partita e se il suo database risponde.</p>
+</div>
+</details>
+</div>
 </section>

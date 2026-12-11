@@ -571,12 +571,50 @@ hideThumbnail: true
 
 <section data-faq>
 <h2 class="text-2xl font-bold text-gray-900 mb-4 mt-10">Sık sorulan sorular</h2>
-<h3 class="text-lg font-bold text-gray-900 mb-2 mt-6">Rocket.new ne zaman kapanıyor ve hâlâ ne yapabilirim?</h3>
-<p class="mt-2 text-gray-600">Rocket.new 31 Aralık 2026'da kapanıyor. Yapay zekâyla oluşturma 5 Aralık'ta sona erdi; özel alan adlı siteler dahil barındırılan siteler platform kapanınca çevrimdışı olur. 31 Aralık'a kadar kodunuzu hâlâ dışa aktarabilirsiniz.</p>
-<h3 class="text-lg font-bold text-gray-900 mb-2 mt-6">Kodumu Rocket.new'den nasıl çıkarırım?</h3>
-<p class="mt-2 text-gray-600">Rocket projenizden bir ZIP indirin ya da GitHub eşitlemesini kullanıp depoyu içe aktarın; genel veya özel olabilir. GitHub eşitlemesi daha güvenli bir seçimdir, çünkü Rocket'ten gelen bir ZIP veritabanı kurulumunun bir bölümünü içermeyebilir. Rocket'te kod indirme ve GitHub eşitlemesi ücretli plan özellikleridir; ücretsiz planda bunun yerine uygulamanızı tarif edin (Yol 3).</p>
-<h3 class="text-lg font-bold text-gray-900 mb-2 mt-6">Taşınırken Supabase verilerimi kaybeder miyim?</h3>
-<p class="mt-2 text-gray-600">Hayır. Veritabanı, kullanıcılarınız ve dosyalarınız zaten kendi Supabase projenizde duruyor. Uygulama Think4Ever'dan oraya yeniden bağlanır; verileriniz yerinden oynamaz ve aynı verilerle çalışmaya devam eder.</p>
-<h3 class="text-lg font-bold text-gray-900 mb-2 mt-6">Taşıma ne kadar sürer ve uygulamam yeniden mi oluşturulur?</h3>
-<p class="mt-2 text-gray-600">Genellikle bir ila iki dakika. Hiçbir şey sıfırdan yeniden üretilmez: kodunuzu getirirsiniz, Yayınlayın düğmesine basarsınız ve uygulamanız yeni adresinde HTTPS ile çalışır.</p>
+<div class="space-y-4">
+<details class="group border border-gray-200 rounded-lg bg-white overflow-hidden">
+<summary class="flex justify-between items-center font-medium cursor-pointer list-none p-4 text-gray-900 hover:bg-gray-50 transition-colors">
+<span>Rocket.new ne zaman kapanıyor ve hâlâ ne yapabilirim?</span>
+<span class="transition group-open:rotate-180">
+<svg fill="none" height="24" shape-rendering="geometricPrecision" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24" width="24"><path d="M6 9l6 6 6-6"></path></svg>
+</span>
+</summary>
+<div class="p-4 text-gray-600 border-t border-gray-100">
+<p>Rocket.new 31 Aralık 2026'da kapanıyor. Yapay zekâyla oluşturma 5 Aralık'ta sona erdi; özel alan adlı siteler dahil barındırılan siteler platform kapanınca çevrimdışı olur. 31 Aralık'a kadar kodunuzu hâlâ dışa aktarabilirsiniz.</p>
+</div>
+</details>
+<details class="group border border-gray-200 rounded-lg bg-white overflow-hidden">
+<summary class="flex justify-between items-center font-medium cursor-pointer list-none p-4 text-gray-900 hover:bg-gray-50 transition-colors">
+<span>Kodumu Rocket.new'den nasıl çıkarırım?</span>
+<span class="transition group-open:rotate-180">
+<svg fill="none" height="24" shape-rendering="geometricPrecision" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24" width="24"><path d="M6 9l6 6 6-6"></path></svg>
+</span>
+</summary>
+<div class="p-4 text-gray-600 border-t border-gray-100">
+<p>Rocket projenizden bir ZIP indirin ya da GitHub eşitlemesini kullanıp depoyu içe aktarın; genel veya özel olabilir. GitHub eşitlemesi daha güvenli bir seçimdir, çünkü Rocket'ten gelen bir ZIP veritabanı kurulumunun bir bölümünü içermeyebilir. Rocket'te kod indirme ve GitHub eşitlemesi ücretli plan özellikleridir; ücretsiz planda bunun yerine uygulamanızı tarif edin (Yol 3).</p>
+</div>
+</details>
+<details class="group border border-gray-200 rounded-lg bg-white overflow-hidden">
+<summary class="flex justify-between items-center font-medium cursor-pointer list-none p-4 text-gray-900 hover:bg-gray-50 transition-colors">
+<span>Taşınırken Supabase verilerimi kaybeder miyim?</span>
+<span class="transition group-open:rotate-180">
+<svg fill="none" height="24" shape-rendering="geometricPrecision" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24" width="24"><path d="M6 9l6 6 6-6"></path></svg>
+</span>
+</summary>
+<div class="p-4 text-gray-600 border-t border-gray-100">
+<p>Hayır. Veritabanı, kullanıcılarınız ve dosyalarınız zaten kendi Supabase projenizde duruyor. Uygulama Think4Ever'dan oraya yeniden bağlanır; verileriniz yerinden oynamaz ve aynı verilerle çalışmaya devam eder.</p>
+</div>
+</details>
+<details class="group border border-gray-200 rounded-lg bg-white overflow-hidden">
+<summary class="flex justify-between items-center font-medium cursor-pointer list-none p-4 text-gray-900 hover:bg-gray-50 transition-colors">
+<span>Taşıma ne kadar sürer ve uygulamam yeniden mi oluşturulur?</span>
+<span class="transition group-open:rotate-180">
+<svg fill="none" height="24" shape-rendering="geometricPrecision" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24" width="24"><path d="M6 9l6 6 6-6"></path></svg>
+</span>
+</summary>
+<div class="p-4 text-gray-600 border-t border-gray-100">
+<p>Genellikle bir ila iki dakika. Hiçbir şey sıfırdan yeniden üretilmez: kodunuzu getirirsiniz, Yayınlayın düğmesine basarsınız ve uygulamanız yeni adresinde HTTPS ile çalışır.</p>
+</div>
+</details>
+</div>
 </section>

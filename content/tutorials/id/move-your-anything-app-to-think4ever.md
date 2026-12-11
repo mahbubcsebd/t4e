@@ -346,12 +346,50 @@ hideThumbnail: true
 
 <section data-faq>
 <h2 class="text-2xl font-bold text-gray-900 mb-4 mt-10">Pertanyaan yang sering diajukan</h2>
-<h3 class="text-lg font-bold text-gray-900 mb-2 mt-6">Kapan Anything berhenti beroperasi?</h3>
-<p class="mt-2 text-gray-600">Anything (sebelumnya Create) mematikan hosting-nya pada 4 Januari 2027 dan menghapus yang belum diekspor pada 4 Maret 2027. Ekspor aplikasi Anda sebelum itu.</p>
-<h3 class="text-lg font-bold text-gray-900 mb-2 mt-6">Apa yang saya perlukan untuk memindahkan aplikasi Anything?</h3>
-<p class="mt-2 text-gray-600">Ekspor aplikasi Anda dari Anything (satu file ZIP), database Postgres milik Anda sendiri di Neon (yang gratis sudah cukup), dan akun Think4Ever.</p>
-<h3 class="text-lg font-bold text-gray-900 mb-2 mt-6">Apakah data (record) saya ikut berpindah?</h3>
-<p class="mt-2 text-gray-600">Ya. Think4Ever memasukkan record aplikasi Anda ke database Anda sendiri dari ekspor database Anything. Jika aplikasi punya akun, tabel untuk proses masuk juga dibuat.</p>
-<h3 class="text-lg font-bold text-gray-900 mb-2 mt-6">Berapa lama mempublikasikan aplikasi Anything?</h3>
-<p class="mt-2 text-gray-600">Sekitar satu menit setelah Anda menekan Publikasikan. Think4Ever lebih dulu memeriksa alamat database Anda, membangun halaman dan fungsinya, memberi aplikasi alamat dengan HTTPS, lalu menanyakan kepada aplikasi yang terbit apakah sudah berjalan dan apakah databasenya menjawab.</p>
+<div class="space-y-4">
+<details class="group border border-gray-200 rounded-lg bg-white overflow-hidden">
+<summary class="flex justify-between items-center font-medium cursor-pointer list-none p-4 text-gray-900 hover:bg-gray-50 transition-colors">
+<span>Kapan Anything berhenti beroperasi?</span>
+<span class="transition group-open:rotate-180">
+<svg fill="none" height="24" shape-rendering="geometricPrecision" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24" width="24"><path d="M6 9l6 6 6-6"></path></svg>
+</span>
+</summary>
+<div class="p-4 text-gray-600 border-t border-gray-100">
+<p>Anything (sebelumnya Create) mematikan hosting-nya pada 4 Januari 2027 dan menghapus yang belum diekspor pada 4 Maret 2027. Ekspor aplikasi Anda sebelum itu.</p>
+</div>
+</details>
+<details class="group border border-gray-200 rounded-lg bg-white overflow-hidden">
+<summary class="flex justify-between items-center font-medium cursor-pointer list-none p-4 text-gray-900 hover:bg-gray-50 transition-colors">
+<span>Apa yang saya perlukan untuk memindahkan aplikasi Anything?</span>
+<span class="transition group-open:rotate-180">
+<svg fill="none" height="24" shape-rendering="geometricPrecision" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24" width="24"><path d="M6 9l6 6 6-6"></path></svg>
+</span>
+</summary>
+<div class="p-4 text-gray-600 border-t border-gray-100">
+<p>Ekspor aplikasi Anda dari Anything (satu file ZIP), database Postgres milik Anda sendiri di Neon (yang gratis sudah cukup), dan akun Think4Ever.</p>
+</div>
+</details>
+<details class="group border border-gray-200 rounded-lg bg-white overflow-hidden">
+<summary class="flex justify-between items-center font-medium cursor-pointer list-none p-4 text-gray-900 hover:bg-gray-50 transition-colors">
+<span>Apakah data (record) saya ikut berpindah?</span>
+<span class="transition group-open:rotate-180">
+<svg fill="none" height="24" shape-rendering="geometricPrecision" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24" width="24"><path d="M6 9l6 6 6-6"></path></svg>
+</span>
+</summary>
+<div class="p-4 text-gray-600 border-t border-gray-100">
+<p>Ya. Think4Ever memasukkan record aplikasi Anda ke database Anda sendiri dari ekspor database Anything. Jika aplikasi punya akun, tabel untuk proses masuk juga dibuat.</p>
+</div>
+</details>
+<details class="group border border-gray-200 rounded-lg bg-white overflow-hidden">
+<summary class="flex justify-between items-center font-medium cursor-pointer list-none p-4 text-gray-900 hover:bg-gray-50 transition-colors">
+<span>Berapa lama mempublikasikan aplikasi Anything?</span>
+<span class="transition group-open:rotate-180">
+<svg fill="none" height="24" shape-rendering="geometricPrecision" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24" width="24"><path d="M6 9l6 6 6-6"></path></svg>
+</span>
+</summary>
+<div class="p-4 text-gray-600 border-t border-gray-100">
+<p>Sekitar satu menit setelah Anda menekan Publikasikan. Think4Ever lebih dulu memeriksa alamat database Anda, membangun halaman dan fungsinya, memberi aplikasi alamat dengan HTTPS, lalu menanyakan kepada aplikasi yang terbit apakah sudah berjalan dan apakah databasenya menjawab.</p>
+</div>
+</details>
+</div>
 </section>

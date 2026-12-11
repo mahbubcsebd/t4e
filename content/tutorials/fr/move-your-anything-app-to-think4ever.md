@@ -346,12 +346,50 @@ hideThumbnail: true
 
 <section data-faq>
 <h2 class="text-2xl font-bold text-gray-900 mb-4 mt-10">Questions fréquentes</h2>
-<h3 class="text-lg font-bold text-gray-900 mb-2 mt-6">Quand Anything s'arrête-t-il ?</h3>
-<p class="mt-2 text-gray-600">Anything (ex-Create) coupe son hébergement le 4 janvier 2027 et supprime ce qui n'a pas été exporté le 4 mars 2027. Exportez votre application avant.</p>
-<h3 class="text-lg font-bold text-gray-900 mb-2 mt-6">De quoi ai-je besoin pour transférer mon application Anything ?</h3>
-<p class="mt-2 text-gray-600">De l'export de votre application depuis Anything (un fichier ZIP), d'une base de données Postgres à vous chez Neon (une offre gratuite suffit) et d'un compte Think4Ever.</p>
-<h3 class="text-lg font-bold text-gray-900 mb-2 mt-6">Mes enregistrements suivent-ils l'application ?</h3>
-<p class="mt-2 text-gray-600">Oui. Think4Ever place les enregistrements de votre application dans votre propre base de données à partir de l'export de base de données d'Anything. Si l'application a des comptes, il crée aussi les tables de la connexion.</p>
-<h3 class="text-lg font-bold text-gray-900 mb-2 mt-6">Combien de temps faut-il pour publier une application Anything ?</h3>
-<p class="mt-2 text-gray-600">Environ une minute après avoir appuyé sur Publier. Think4Ever vérifie d'abord l'adresse de votre base de données, construit les pages et les fonctions, donne à l'application une adresse en HTTPS et demande à l'application publiée si elle a démarré et si sa base de données répond.</p>
+<div class="space-y-4">
+<details class="group border border-gray-200 rounded-lg bg-white overflow-hidden">
+<summary class="flex justify-between items-center font-medium cursor-pointer list-none p-4 text-gray-900 hover:bg-gray-50 transition-colors">
+<span>Quand Anything s'arrête-t-il ?</span>
+<span class="transition group-open:rotate-180">
+<svg fill="none" height="24" shape-rendering="geometricPrecision" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24" width="24"><path d="M6 9l6 6 6-6"></path></svg>
+</span>
+</summary>
+<div class="p-4 text-gray-600 border-t border-gray-100">
+<p>Anything (ex-Create) coupe son hébergement le 4 janvier 2027 et supprime ce qui n'a pas été exporté le 4 mars 2027. Exportez votre application avant.</p>
+</div>
+</details>
+<details class="group border border-gray-200 rounded-lg bg-white overflow-hidden">
+<summary class="flex justify-between items-center font-medium cursor-pointer list-none p-4 text-gray-900 hover:bg-gray-50 transition-colors">
+<span>De quoi ai-je besoin pour transférer mon application Anything ?</span>
+<span class="transition group-open:rotate-180">
+<svg fill="none" height="24" shape-rendering="geometricPrecision" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24" width="24"><path d="M6 9l6 6 6-6"></path></svg>
+</span>
+</summary>
+<div class="p-4 text-gray-600 border-t border-gray-100">
+<p>De l'export de votre application depuis Anything (un fichier ZIP), d'une base de données Postgres à vous chez Neon (une offre gratuite suffit) et d'un compte Think4Ever.</p>
+</div>
+</details>
+<details class="group border border-gray-200 rounded-lg bg-white overflow-hidden">
+<summary class="flex justify-between items-center font-medium cursor-pointer list-none p-4 text-gray-900 hover:bg-gray-50 transition-colors">
+<span>Mes enregistrements suivent-ils l'application ?</span>
+<span class="transition group-open:rotate-180">
+<svg fill="none" height="24" shape-rendering="geometricPrecision" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24" width="24"><path d="M6 9l6 6 6-6"></path></svg>
+</span>
+</summary>
+<div class="p-4 text-gray-600 border-t border-gray-100">
+<p>Oui. Think4Ever place les enregistrements de votre application dans votre propre base de données à partir de l'export de base de données d'Anything. Si l'application a des comptes, il crée aussi les tables de la connexion.</p>
+</div>
+</details>
+<details class="group border border-gray-200 rounded-lg bg-white overflow-hidden">
+<summary class="flex justify-between items-center font-medium cursor-pointer list-none p-4 text-gray-900 hover:bg-gray-50 transition-colors">
+<span>Combien de temps faut-il pour publier une application Anything ?</span>
+<span class="transition group-open:rotate-180">
+<svg fill="none" height="24" shape-rendering="geometricPrecision" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24" width="24"><path d="M6 9l6 6 6-6"></path></svg>
+</span>
+</summary>
+<div class="p-4 text-gray-600 border-t border-gray-100">
+<p>Environ une minute après avoir appuyé sur Publier. Think4Ever vérifie d'abord l'adresse de votre base de données, construit les pages et les fonctions, donne à l'application une adresse en HTTPS et demande à l'application publiée si elle a démarré et si sa base de données répond.</p>
+</div>
+</details>
+</div>
 </section>

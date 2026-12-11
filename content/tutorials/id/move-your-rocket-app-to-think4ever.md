@@ -571,12 +571,50 @@ hideThumbnail: true
 
 <section data-faq>
 <h2 class="text-2xl font-bold text-gray-900 mb-4 mt-10">Pertanyaan yang sering diajukan</h2>
-<h3 class="text-lg font-bold text-gray-900 mb-2 mt-6">Kapan Rocket.new tutup, dan apa yang masih bisa saya lakukan?</h3>
-<p class="mt-2 text-gray-600">Rocket.new tutup pada 31 Desember 2026. Pembuatan dengan AI berakhir pada 5 Desember, dan situs yang di-hosting, termasuk yang memakai domain kustom, offline saat platform ditutup. Hingga 31 Desember Anda masih bisa mengekspor kode Anda.</p>
-<h3 class="text-lg font-bold text-gray-900 mb-2 mt-6">Bagaimana cara mengambil kode dari Rocket.new?</h3>
-<p class="mt-2 text-gray-600">Unduh ZIP dari proyek Rocket Anda, atau gunakan sinkronisasi GitHub lalu impor repositorinya, publik maupun privat. Sinkronisasi GitHub adalah pilihan yang lebih aman, karena ZIP dari Rocket bisa kehilangan sebagian pengaturan database. Di Rocket, unduh kode dan sinkronisasi GitHub adalah fitur paket berbayar; di paket gratis, deskripsikan saja aplikasi Anda (Jalur 3).</p>
-<h3 class="text-lg font-bold text-gray-900 mb-2 mt-6">Apakah data Supabase saya hilang saat pindah?</h3>
-<p class="mt-2 text-gray-600">Tidak. Database, pengguna, dan file Anda sudah ada di proyek Supabase milik Anda sendiri. Aplikasi terhubung lagi ke sana dari Think4Ever, jadi data Anda tidak berpindah dan tetap berfungsi seperti semula.</p>
-<h3 class="text-lg font-bold text-gray-900 mb-2 mt-6">Berapa lama proses pindahnya, dan apakah aplikasi saya dibangun ulang?</h3>
-<p class="mt-2 text-gray-600">Biasanya satu hingga dua menit. Tidak ada yang dibuat ulang dari nol: Anda membawa kode, menekan Publikasikan, dan aplikasi berjalan di alamat barunya dengan HTTPS.</p>
+<div class="space-y-4">
+<details class="group border border-gray-200 rounded-lg bg-white overflow-hidden">
+<summary class="flex justify-between items-center font-medium cursor-pointer list-none p-4 text-gray-900 hover:bg-gray-50 transition-colors">
+<span>Kapan Rocket.new tutup, dan apa yang masih bisa saya lakukan?</span>
+<span class="transition group-open:rotate-180">
+<svg fill="none" height="24" shape-rendering="geometricPrecision" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24" width="24"><path d="M6 9l6 6 6-6"></path></svg>
+</span>
+</summary>
+<div class="p-4 text-gray-600 border-t border-gray-100">
+<p>Rocket.new tutup pada 31 Desember 2026. Pembuatan dengan AI berakhir pada 5 Desember, dan situs yang di-hosting, termasuk yang memakai domain kustom, offline saat platform ditutup. Hingga 31 Desember Anda masih bisa mengekspor kode Anda.</p>
+</div>
+</details>
+<details class="group border border-gray-200 rounded-lg bg-white overflow-hidden">
+<summary class="flex justify-between items-center font-medium cursor-pointer list-none p-4 text-gray-900 hover:bg-gray-50 transition-colors">
+<span>Bagaimana cara mengambil kode dari Rocket.new?</span>
+<span class="transition group-open:rotate-180">
+<svg fill="none" height="24" shape-rendering="geometricPrecision" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24" width="24"><path d="M6 9l6 6 6-6"></path></svg>
+</span>
+</summary>
+<div class="p-4 text-gray-600 border-t border-gray-100">
+<p>Unduh ZIP dari proyek Rocket Anda, atau gunakan sinkronisasi GitHub lalu impor repositorinya, publik maupun privat. Sinkronisasi GitHub adalah pilihan yang lebih aman, karena ZIP dari Rocket bisa kehilangan sebagian pengaturan database. Di Rocket, unduh kode dan sinkronisasi GitHub adalah fitur paket berbayar; di paket gratis, deskripsikan saja aplikasi Anda (Jalur 3).</p>
+</div>
+</details>
+<details class="group border border-gray-200 rounded-lg bg-white overflow-hidden">
+<summary class="flex justify-between items-center font-medium cursor-pointer list-none p-4 text-gray-900 hover:bg-gray-50 transition-colors">
+<span>Apakah data Supabase saya hilang saat pindah?</span>
+<span class="transition group-open:rotate-180">
+<svg fill="none" height="24" shape-rendering="geometricPrecision" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24" width="24"><path d="M6 9l6 6 6-6"></path></svg>
+</span>
+</summary>
+<div class="p-4 text-gray-600 border-t border-gray-100">
+<p>Tidak. Database, pengguna, dan file Anda sudah ada di proyek Supabase milik Anda sendiri. Aplikasi terhubung lagi ke sana dari Think4Ever, jadi data Anda tidak berpindah dan tetap berfungsi seperti semula.</p>
+</div>
+</details>
+<details class="group border border-gray-200 rounded-lg bg-white overflow-hidden">
+<summary class="flex justify-between items-center font-medium cursor-pointer list-none p-4 text-gray-900 hover:bg-gray-50 transition-colors">
+<span>Berapa lama proses pindahnya, dan apakah aplikasi saya dibangun ulang?</span>
+<span class="transition group-open:rotate-180">
+<svg fill="none" height="24" shape-rendering="geometricPrecision" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24" width="24"><path d="M6 9l6 6 6-6"></path></svg>
+</span>
+</summary>
+<div class="p-4 text-gray-600 border-t border-gray-100">
+<p>Biasanya satu hingga dua menit. Tidak ada yang dibuat ulang dari nol: Anda membawa kode, menekan Publikasikan, dan aplikasi berjalan di alamat barunya dengan HTTPS.</p>
+</div>
+</details>
+</div>
 </section>
