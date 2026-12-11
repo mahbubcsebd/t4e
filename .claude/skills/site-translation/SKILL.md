@@ -19,7 +19,7 @@ The single source of truth is `lib/i18n/config.js` (`LOCALES`). Never hardcode a
 |---|---|---|---|---|
 | en | English | Latin | ltr | source |
 | es | Spanish | Latin | ltr | live |
-| fr de it id tr vi da sv fi | French, German, Italian, Indonesian, Turkish, Vietnamese, Danish, Swedish, Finnish | Latin | ltr | planned |
+| fr de it id tr vi pt da sv fi | French, German, Italian, Indonesian, Turkish, Vietnamese, Portuguese (Brazil), Danish, Swedish, Finnish | Latin | ltr | planned |
 | bg | Bulgarian | Cyrillic | ltr | planned |
 | ja ko | Japanese, Korean | CJK | ltr | planned |
 | ar | Arabic | Arabic | **rtl** | planned (last) |

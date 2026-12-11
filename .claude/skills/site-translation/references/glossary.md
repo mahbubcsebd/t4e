@@ -53,20 +53,20 @@ Status: es terms come from the live site. All other languages are **proposed** a
 | tutorial | hướng dẫn | vejledning | guide | opas | ръководство |
 | What's New | Có gì mới | Nyheder | Nyheter | Uutta | Новости |
 
-| en | ja | ko | ar |
-|---|---|---|---|
-| living blueprint | 生きたブループリント | 살아 있는 블루프린트 | المخطط الحي |
-| blueprint | ブループリント | 블루프린트 | المخطط |
-| coding agent | コーディングエージェント | 코딩 에이전트 | وكيل البرمجة |
-| production-ready | 本番環境対応 | 프로덕션 준비 완료 | جاهز للإنتاج |
-| co-developer | 共同開発者 | 공동 개발자 | مطوّر مشارك |
-| codebase | コードベース | 코드베이스 | قاعدة الشيفرة |
-| AI app builder | AIアプリビルダー | AI 앱 빌더 | منشئ تطبيقات بالذكاء الاصطناعي |
-| hardening | ハードニング | 하드닝 | التحصين |
-| AI | AI | AI | الذكاء الاصطناعي |
-| customer stories | 導入事例 | 고객 사례 | قصص العملاء |
-| tutorial | チュートリアル | 튜토리얼 | دليل تعليمي |
-| What's New | 新着情報 | 새로운 소식 | ما الجديد |
+| en | ja | ko | ar | pt |
+|---|---|---|---|---|
+| living blueprint | 生きたブループリント | 살아 있는 블루프린트 | المخطط الحي | blueprint vivo |
+| blueprint | ブループリント | 블루프린트 | المخطط | blueprint |
+| coding agent | コーディングエージェント | 코딩 에이전트 | وكيل البرمجة | agente de código |
+| production-ready | 本番環境対応 | 프로덕션 준비 완료 | جاهز للإنتاج | pronto para produção |
+| co-developer | 共同開発者 | 공동 개발자 | مطوّر مشارك | codesenvolvedor |
+| codebase | コードベース | 코드베이스 | قاعدة الشيفرة | base de código |
+| AI app builder | AIアプリビルダー | AI 앱 빌더 | منشئ تطبيقات بالذكاء الاصطناعي | criador de apps com IA |
+| hardening | ハードニング | 하드닝 | التحصين | reforço (hardening) |
+| AI | AI | AI | الذكاء الاصطناعي | IA |
+| customer stories | 導入事例 | 고객 사례 | قصص العملاء | histórias de clientes |
+| tutorial | チュートリアル | 튜토리얼 | دليل تعليمي | tutorial |
+| What's New | 新着情報 | 새로운 소식 | ما الجديد | Novidades |
 
 ## Known inconsistency to fix
 In es, "Blueprint vivo" and "plano vivo" are both used. Use "plano vivo" everywhere when you touch those keys.

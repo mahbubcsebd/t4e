@@ -26,14 +26,14 @@ ErrorDocument 404 /404.html
   RewriteRule ^en/([^.]*[^./])/?$ /$1/ [R=301,L]
 
   # 1d. Duplicate blog slugs -> canonical article (every language; list = LOCALES in lib/i18n/config.js, checked by npm run i18n:check)
-  RewriteRule ^((?:es|fr|de|it|id|tr|vi|da|sv|fi|bg|ja|ko|ar)/)?blog/context-is-not-intent/?$ /$1blog/the-living-blueprint-as-a-system-of-record-for-ai-built-software/ [R=301,L]
-  RewriteRule ^((?:es|fr|de|it|id|tr|vi|da|sv|fi|bg|ja|ko|ar)/)?blog/the-living-blueprint-system-of-record/?$ /$1blog/the-living-blueprint-as-a-system-of-record-for-ai-built-software/ [R=301,L]
-  RewriteRule ^((?:es|fr|de|it|id|tr|vi|da|sv|fi|bg|ja|ko|ar)/)?blog/one-spec-every-agent-think4ever-mcp/?$ /$1blog/one-spec-every-agent-unifying-the-agentic-developer-ecosystem-via-think4ever-and-mcp/ [R=301,L]
-  RewriteRule ^((?:es|fr|de|it|id|tr|vi|da|sv|fi|bg|ja|ko|ar)/)?blog/think-design-redefining-ai-coding-harness/?$ /$1blog/white-paper-think-design-redefining-the-ai-coding-harness-for-enterprise-software-development/ [R=301,L]
+  RewriteRule ^((?:es|fr|de|it|id|tr|vi|da|sv|fi|bg|ja|ko|ar|pt)/)?blog/context-is-not-intent/?$ /$1blog/the-living-blueprint-as-a-system-of-record-for-ai-built-software/ [R=301,L]
+  RewriteRule ^((?:es|fr|de|it|id|tr|vi|da|sv|fi|bg|ja|ko|ar|pt)/)?blog/the-living-blueprint-system-of-record/?$ /$1blog/the-living-blueprint-as-a-system-of-record-for-ai-built-software/ [R=301,L]
+  RewriteRule ^((?:es|fr|de|it|id|tr|vi|da|sv|fi|bg|ja|ko|ar|pt)/)?blog/one-spec-every-agent-think4ever-mcp/?$ /$1blog/one-spec-every-agent-unifying-the-agentic-developer-ecosystem-via-think4ever-and-mcp/ [R=301,L]
+  RewriteRule ^((?:es|fr|de|it|id|tr|vi|da|sv|fi|bg|ja|ko|ar|pt)/)?blog/think-design-redefining-ai-coding-harness/?$ /$1blog/white-paper-think-design-redefining-the-ai-coding-harness-for-enterprise-software-development/ [R=301,L]
 
   # 1e. Tutorials have no index page (403) -> Resources page, which lists them
   RewriteRule ^tutorials/?$ /resources/ [R=301,L]
-  RewriteRule ^(es|fr|de|it|id|tr|vi|da|sv|fi|bg|ja|ko|ar)/tutorials/?$ /$1/resources/ [R=301,L]
+  RewriteRule ^(es|fr|de|it|id|tr|vi|da|sv|fi|bg|ja|ko|ar|pt)/tutorials/?$ /$1/resources/ [R=301,L]
 
   # 2. Redirect directory paths missing trailing slash to include trailing slash
   # Example: /pricing -> /pricing/ (matches trailingSlash: true)
@@ -42,7 +42,7 @@ ErrorDocument 404 /404.html
 
   # 2b. Legacy /pricing -> /price (canonical pricing page)
   RewriteRule ^pricing/?$ /price/ [R=301,L]
-  RewriteRule ^(es|fr|de|it|id|tr|vi|da|sv|fi|bg|ja|ko|ar)/pricing/?$ /$1/price/ [R=301,L]
+  RewriteRule ^(es|fr|de|it|id|tr|vi|da|sv|fi|bg|ja|ko|ar|pt)/pricing/?$ /$1/price/ [R=301,L]
 
   # 2b2. Old docs .html copies duplicate the folder pages
   RewriteRule ^docs/(onboarding|production_hardening)\.html$ /docs/$1/ [R=301,L]

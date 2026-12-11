@@ -92,3 +92,9 @@ All languages:
 - Do not add tatweel (ـ) or diacritics (tashkeel) except where needed to disambiguate.
 - Date: 10 ديسمبر 2026.
 - Check the rendered page: text is right-aligned, and lists, arrows and the menu are mirrored.
+
+## pt Portuguese (Brazil)
+- Register: **você** ("Cadastre-se", "seu projeto"). Formal B2B tone, direct and confident; do not use "tu".
+- Buttons: infinitive or polite imperative ("Começar", "Criar blueprint").
+- Quotes: double quotation marks " ".
+- Date: 10 de dezembro de 2026. Numbers: 1.000,50.
