@@ -1,0 +1,1453 @@
+{
+  "links": {
+    "tasks": "Dokumentaatio: Tehtävät",
+    "share": "Dokumentaatio: Katso ja jaa",
+    "skills": "Dokumentaatio: Agenttitaidot",
+    "mcp": "Dokumentaatio: Think MCP",
+    "mcpOverview": "Dokumentaatio: MCP-asennusoppaat",
+    "mcpCursor": "Dokumentaatio: Cursor",
+    "thinkp": "Dokumentaatio: Tuo .thinkp",
+    "api": "Dokumentaatio: Think API",
+    "agentDocs": "Dokumentaatio: Agenttien dokumentit",
+    "apps": "Hanki sovellukset",
+    "users": "Dokumentaatio: Käyttäjät",
+    "onboarding": "Dokumentaatio: Aloittaminen",
+    "market": "Dokumentaatio: Marketplace",
+    "lang": "Dokumentaatio: Kielet",
+    "hard": "Dokumentaatio: Tuotannon koventaminen",
+    "analyze": "Dokumentaatio: Takaisinmallinnus",
+    "create": "Dokumentaatio: Luo uusi projekti",
+    "reqDocs": "Dokumentaatio: Vaatimusdokumentit",
+    "quality": "Dokumentaatio: Koodin laatu",
+    "ui": "Dokumentaatio: Käyttöliittymäsuunnittelu",
+    "jira": "Dokumentaatio: Jira",
+    "theme": "Dokumentaatio: Teemat",
+    "sidekick": "Dokumentaatio: Sidekick",
+    "settings": "Dokumentaatio: Projektin asetukset",
+    "concept": "Dokumentaatio: Konsepti",
+    "eco": "Dokumentaatio: Integraatiot",
+    "integrations": "Kaikki integraatiot",
+    "dev": "Dokumentaatio: Kehittäjätila",
+    "run": "Dokumentaatio: Suorita sovellus",
+    "publicAccess": "Dokumentaatio: Julkinen pääsy",
+    "vscode": "Dokumentaatio: VS Code",
+    "intent": "Dokumentaatio: Suunnittele tavoitteesta",
+    "issues": "Dokumentaatio: Tiketit",
+    "kb": "Dokumentaatio: Tietopankki",
+    "feedback": "Dokumentaatio: Palaute",
+    "req": "Dokumentaatio: Vaatimukset",
+    "keys": "Dokumentaatio: API-avaimet",
+    "collab": "Dokumentaatio: Yhteistyö",
+    "others": "Dokumentaatio: Muutoshistoria",
+    "portal": "Dokumentaatio: Portaali",
+    "intro": "Dokumentaatio: Designer",
+    "roles": "Dokumentaatio: Roolit ja käyttöoikeudet",
+    "diagrams": "Dokumentaatio: Tekniset kaaviot",
+    "testing": "Dokumentaatio: Testaus",
+    "vc": "Dokumentaatio: Versionhallinta",
+    "summary": "Dokumentaatio: Konseptitiivistelmä",
+    "funcArch": "Dokumentaatio: Toiminnallinen arkkitehtuuri",
+    "tClaude": "Opas: Suunnittele Thinkissä, koodaa Claudessa",
+    "tCodex": "Opas: Suunnittele Thinkissä, koodaa Codexissa",
+    "tHarden": "Opas: Tee vibe-koodatuista sovelluksista tuotantovalmiita",
+    "tTeam": "Opas: Lisää kehittäjäkumppaneita",
+    "tExisting": "Opas: Muunna koodi blueprintiksi",
+    "tIntent": "Opas: Rakenna sovellus tavoitteesta",
+    "bCursor": "Blogi: Hallintapaneelimme rakennettuna Cursorilla",
+    "bMarket": "Blogi: Esittelyssä Marketplace",
+    "bHarden": "Blogi: Prototyypistä tuotantoon",
+    "bCodeViz": "Blogi: Koodin visualisointi todellisille koodikannoille",
+    "bOneSpec": "Blogi: Yksi määrittely, jokainen agentti",
+    "tRocket": "Opas: Siirrä Rocket-sovellus",
+    "tQuantum": "Opas: Kvanttiturvallinen tietoturvamigraatio"
+  },
+  "months": [
+    {
+      "id": "december-2026",
+      "month": "Joulukuu",
+      "year": 2026,
+      "count": 17,
+      "title": "Julkaise verkkoon. Säilytä jokainen versio.",
+      "summary": "Sovellukset menevät verkkoon omassa osoitteessaan — myös muissa tekoälyrakentajissa tehdyt. Tiedostojen jokainen versio tallennetaan, blueprint kirjoitetaan suoraan näkyville ja koodi voidaan valmistaa kvanttiturvallisiin standardeihin.",
+      "features": [
+        {
+          "category": "Run",
+          "title": "Publish App",
+          "description": "Vie verkkosovellus julkiseen osoitteeseensa (omannimi.thinkapp.ai) suoraan työtilasta. Ota se pois käytöstä tai julkaise uudelleen yhdellä painalluksella tai käytä omaa verkkotunnusta.",
+          "links": [
+            "publicAccess"
+          ]
+        },
+        {
+          "category": "Run",
+          "title": "Tuo sovellus Lovablesta, Rocketista tai Emergentistä",
+          "description": "Tuo toisella tekoälysovellusten rakennustyökalulla tehty sovellus. Alusta tunnistaa sen, yhdistää oman Supabasen tai MongoDB:n ja julkaisee kokonaisuuden palvelinosineen.",
+          "links": [
+            "tRocket"
+          ]
+        },
+        {
+          "category": "Build",
+          "title": "Tiedostojen jokainen versio säilytetään",
+          "description": "Versio tallentuu automaattisesti agenttien työskentelyn ja jokaisen julkaisun jälkeen. Avaa Versions ja palaa mihin tahansa niistä; nykyinen tila säilytetään ensin.",
+          "links": [
+            "vc"
+          ]
+        },
+        {
+          "category": "Security",
+          "title": "Kvanttiturvallinen tietoturvamigraatio",
+          "description": "Etsi koodista jokainen salauskohta, jonka kvanttitietokone murtaa, katso NIST- tai CNSA 2.0 -standardien mukaiset korvaajat ja anna agenttien muokata koodi perusteluineen.",
+          "links": [
+            "tQuantum"
+          ]
+        },
+        {
+          "category": "Plan",
+          "title": "Blueprint koodista kolmella tasolla",
+          "description": "Valitse Quick, Detailed tai Deep ennen olemassa olevan koodin muuntamista blueprintiksi. Deep-tasolla jokainen kohta tarkistetaan koodia vasten ja korjataan.",
+          "links": [
+            "analyze",
+            "tExisting"
+          ]
+        },
+        {
+          "category": "Plan",
+          "title": "Seuraa blueprintin kirjoittamista reaaliajassa",
+          "description": "Reaaliaikainen näkymä näyttää jokaisen näkymän, työnkulun ja säännön nimeltä kirjoituksen aikana. Chat-muutoksissa näkyy, mitä lisätään, muutetaan ja poistetaan.",
+          "links": [
+            "concept"
+          ]
+        },
+        {
+          "category": "Plan",
+          "title": "Valikot mukana blueprintissä",
+          "description": "Sovelluksen valikot näkyvät piirtoalustalla niiden avaavien näkymien rinnalla. Tuotu koodi tuo oikeat valikkonsa mukanaan, ja käyttöliittymä noudattaa niitä tarkasti.",
+          "links": [
+            "concept"
+          ]
+        },
+        {
+          "category": "Build",
+          "title": "Haaratyökalut: DEV:stä UAT:hen ja PROD:iin",
+          "description": "Vaihda projektin haaraa yhdellä toiminnolla ja siirrä muutoksia haarasta toiseen esikatselun kautta. Suojatut haarat pyytävät vahvistuksen ennen toimintoja.",
+          "links": [
+            "vc"
+          ]
+        },
+        {
+          "category": "Plan",
+          "title": "Projektisuunnitelma",
+          "description": "Blueprintistä syntyy tehtävätaululle suunnitelma: tehtävä per vaihe, tehtävä per kohde ja yksityiskohtaiset alatehtävät ensimmäiselle vaiheelle. Tulostettava asiakirja on valmiina.",
+          "links": [
+            "tasks"
+          ]
+        },
+        {
+          "category": "Plan",
+          "title": "Vaatimukset tarkastettuna koodia vasten",
+          "description": "Requirements Gap Analysis tarkistaa nyt jokaisen vaatimuksen myös koodista, näyttäen tiedostot ja rivinumerot todisteena. Näet mitä pyydettiin, mitä suunniteltiin ja mitä on oikeasti rakennettu.",
+          "links": [
+            "req"
+          ]
+        }
+      ],
+      "also": [
+        {
+          "text": "Palvelinfunktiot ja niiden avaimet"
+        },
+        {
+          "text": "Testausagentti julkaistuille sovelluksille"
+        },
+        {
+          "text": "Mistä kukin blueprint-kohde on peräisin"
+        },
+        {
+          "text": "Valikot ja julkaisu suoraan koodaustyökalusta",
+          "link": "mcp"
+        },
+        {
+          "text": "Koventamistarkastus nimeää haaransa",
+          "link": "hard"
+        },
+        {
+          "text": "Claude Fable 5.2"
+        },
+        {
+          "text": "Tuo projektitiedosto projektilistasta",
+          "link": "thinkp"
+        }
+      ]
+    },
+    {
+      "id": "november-2026",
+      "month": "Marraskuu",
+      "year": 2026,
+      "count": 20,
+      "title": "Tarkasta. Lukitse. Jaa.",
+      "summary": "Työkaluja työn tarkastamiseen ja suojaamiseen: näe paljonko suunnitelmasta on oikeasti koodissa, vertaa suunnitelmaa pyydettyyn, jäädytä sovittu suunnitelma ja jaa klikattava esikatselu.",
+      "features": [
+        {
+          "category": "Build",
+          "title": "Puuteanalyysi (Gap Analysis)",
+          "description": "Paljonko suunnitelmasta on oikeasti koodissa? Jokainen konseptikohde saa prosenttiosuuden, tiedon rakennetusta ja puuttuvasta sekä koodin todisteeksi.",
+          "links": [
+            "tasks"
+          ]
+        },
+        {
+          "category": "Build",
+          "title": "Havainnoista tehtäviksi",
+          "description": "Suorita analyysi yhdelle vaiheelle tai tehtävälle, muunna puutteet tehtäviksi ja vertaa tilannetta ennen ja jälkeen korjauksen.",
+          "links": [
+            "tasks"
+          ]
+        },
+        {
+          "category": "Plan",
+          "title": "Vaatimusten puuteanalyysi",
+          "description": "Lisää vaatimusdokumenttisi ja vertaa niitä blueprintiin. Saat kaksi listaa: mitä pyydettiin mutta puuttuu, ja mitä lisättiin ilman pyyntöä.",
+          "links": [
+            "req"
+          ]
+        },
+        {
+          "category": "Design",
+          "title": "Näkymien ulkoasutarkistus",
+          "description": "Jokaista suunniteltua näkymää verrataan käynnissä olevan sovelluksen vastaavaan näkymään. Merkitse korjattavat erot ja anna ne Developer Agentille.",
+          "links": [
+            "ui"
+          ]
+        },
+        {
+          "category": "Plan",
+          "title": "Lukitse suunnittelu (Lock Design)",
+          "description": "Jäädytä konsepti, käyttöliittymänäkymät ja vaatimukset. Kukaan tai mikään ei muuta niitä ennen lukituksen avaamista — ei tiimin jäsen eikä tekoäly.",
+          "links": []
+        },
+        {
+          "category": "Design",
+          "title": "Tuodut projektit saavat aidot näkymänsä",
+          "description": "Tuo olemassa oleva koodi sisään, ja alusta rakentaa sovelluksen omat näkymät uudelleen niiden alkuperäisessä ulkoasussa, kytkettyinä konseptiin.",
+          "links": [
+            "analyze",
+            "tExisting"
+          ]
+        },
+        {
+          "category": "Share",
+          "title": "Interaktiivinen esikatselulinkki",
+          "description": "Jaa koko näytön klikattava esikatselu pelkistä näkymistä. Painikkeet ja navigointi toimivat; mitään muuta ei näytetä.",
+          "links": [
+            "share"
+          ]
+        },
+        {
+          "category": "Team",
+          "title": "Yrityksen agenttitaidot",
+          "description": "Kirjoita yrityksen pysyvät ohjeet kerran. Jokainen agentti noudattaa niitä jokaisessa projektissa.",
+          "links": [
+            "skills"
+          ]
+        },
+        {
+          "category": "Connect",
+          "title": "Enemmän suoraan koodaustyökalusta",
+          "description": "Muokkaa konseptia kohta kohdalta, hallitse koko tehtävätaulua ja käynnistä puuteanalyysi Claude Codesta, Cursorista tai Codexista.",
+          "links": [
+            "mcp"
+          ]
+        },
+        {
+          "category": "Share",
+          "title": "Vienti sisältää koko suunnitelman",
+          "description": ".thinkp-tiedosto sisältää nyt tyylit, valikot, kuvat ja asiakirjat, ja sen voi tuoda uutena projektina.",
+          "links": [
+            "thinkp"
+          ]
+        },
+        {
+          "category": "Team",
+          "title": "Yhdeksän tiimiroolia, jotka pätevät kaikkialla",
+          "description": "Administratorista Vieweriin: rooli määrää nyt, mitä käyttäjä voi oikeasti tehdä työtilassa, Developer Modessa, Sidekickissä ja koodaustyökalusta. Kukin tiimi näkee vain omat projektinsa.",
+          "links": [
+            "roles"
+          ]
+        },
+        {
+          "category": "Build",
+          "title": "Valitse haarasi; Commit ei koskaan hukkaa työtä",
+          "description": "Valitse projektin käyttämä haara tai luo uusi. Update ja Commit pitävät sitomattoman työn turvassa silloinkin, kun tietovarasto on edennyt.",
+          "links": [
+            "vc"
+          ]
+        }
+      ],
+      "also": [
+        {
+          "text": "Koventamishavainnoista tulee tehtäviä",
+          "link": "hard"
+        },
+        {
+          "text": "Prosenttiosuus jokaiselle koventamistarkastukselle",
+          "link": "hard"
+        },
+        {
+          "text": "Uusi idea saa täyden analyysin ensin",
+          "link": "intent"
+        },
+        {
+          "text": "Developer Agent tuntee työtilan",
+          "link": "dev"
+        },
+        {
+          "text": "Hallinnoi tokeneita, lisää Cursoriin",
+          "link": "mcpCursor"
+        },
+        {
+          "text": "Selkeämmät vaiheet"
+        },
+        {
+          "text": "Asiakirjat kantavat projektin nimeä"
+        },
+        {
+          "text": "Explorer: kutista kaikki, laajenna kaikki"
+        }
+      ]
+    },
+    {
+      "id": "october-2026",
+      "month": "Lokakuu",
+      "year": 2026,
+      "count": 13,
+      "title": "Avoin omille työkaluille",
+      "summary": "Tekoälykoodaustyökalusi voi rakentaa ja ajaa sovelluksen Think4Ever-pilvessä, natiivisovellus kattaa lähes kaiken saman kuin verkkoalusta ja raportit lukevat kuin valmiit liiketoimintadokumentit.",
+      "features": [
+        {
+          "category": "Connect",
+          "title": "Rakenna ja aja omasta koodaustyökalustasi",
+          "description": "Claude Code, Cursor tai Codex voi kirjoittaa tiedostoja, asentaa paketteja, käynnistää sovelluksen, lukea lokit ja julkaista sen Think4Ever-pilvessä.",
+          "links": [
+            "mcp",
+            "tClaude",
+            "tCodex",
+            "bCursor"
+          ]
+        },
+        {
+          "category": "Connect",
+          "title": "Julkinen API 1.0",
+          "description": "API kattaa nyt lähes koko työtilan: koodin tuonnin, versionhallinnan, dokumentit, keskustelut, jakolinkit ja paljon muuta.",
+          "links": [
+            "api"
+          ]
+        },
+        {
+          "category": "AI",
+          "title": "Analyyttiset liiketoimintaraportit",
+          "description": "Yksitoista raporttityyppiä kaavioineen, taulukoineen ja johtopäätöksineen selkeällä liiketoimintakielellä. Jaa linkillä tai lataa PDF:nä.",
+          "links": [
+            "agentDocs"
+          ]
+        },
+        {
+          "category": "App",
+          "title": "Sovelluksesta tulee täysi asiakasohjelma",
+          "description": "Versio 1.0.1 kattaa lähes kaiken mitä verkkotyötila tekee, kahdeksalla kielellä ja Windows-asennusohjelmalla.",
+          "links": [
+            "apps"
+          ]
+        },
+        {
+          "category": "Team",
+          "title": "Kunnollinen tervetulotoivotus uusille tiimin jäsenille",
+          "description": "Uusi jäsen saa tervetulosähköpostin ja valitsee oman salasanansa ensimmäisellä kirjautumisella. Tiedot, roolit ja projektipääsy asetetaan yhdessä vaiheessa.",
+          "links": [
+            "users",
+            "tTeam"
+          ]
+        },
+        {
+          "category": "Account",
+          "title": "Aloita kysymyksestä ”Mitä haluat rakentaa?”",
+          "description": "Valitse polkusi etusivulla. Vastauksesi kulkee rekisteröitymisen läpi, ja työtila avautuu suoraan siihen vaiheeseen.",
+          "links": [
+            "onboarding"
+          ]
+        },
+        {
+          "category": "Account",
+          "title": "Kirjaudu sähköpostikoodilla",
+          "description": "Salasanaa ei tarvita: kuusinumeroinen koodi kirjaa sisään. Myös salasanasäännöt ovat aiempaa yksinkertaisempia.",
+          "links": []
+        },
+        {
+          "category": "Marketplace",
+          "title": "Täydellinen palkkaamisen työnkulku",
+          "description": "Palkkaa useita freelancereita samaan työhön, päivitä tarjouksia numeroituina versioina ja seuraa jaettua tapahtuma-aikajanaa chatissa.",
+          "links": [
+            "market",
+            "bMarket"
+          ]
+        }
+      ],
+      "also": [
+        {
+          "text": "Tuotu koodi luetaan kokonaan"
+        },
+        {
+          "text": "Vaiheittaiset oppaat"
+        },
+        {
+          "text": "Agenttitehtävät käyttävät omaa mallia"
+        },
+        {
+          "text": "Sidekick-lisäominaisuudet sovelluksessa"
+        },
+        {
+          "text": "Uusi logo; kuvat pysyvät paikoillaan"
+        }
+      ]
+    },
+    {
+      "id": "september-2026",
+      "month": "Syyskuu",
+      "year": 2026,
+      "count": 11,
+      "title": "Oma kieli. Valmis tuotantoon.",
+      "summary": "Koko tuote kahdeksalla kielellä, julkaisutarkastus olemassa olevalle koodille ja Marketplace, joka tuntee projektisi.",
+      "marker": "Kävitkö viimeksi kolme kuukautta sitten? Kaikki tämän viivan yläpuolella on uutta.",
+      "features": [
+        {
+          "category": "Workspace",
+          "title": "Kahdeksan kieltä",
+          "description": "Englanti, espanja, portugali, ranska, saksa, hindi, hollanti sekä arabia oikealta vasemmalle -asettelulla. Yksi valinta seuraa kaikkialle.",
+          "links": [
+            "lang"
+          ]
+        },
+        {
+          "category": "AI",
+          "title": "Tekoäly vastaa valitsemallasi kielellä",
+          "description": "Sidekick, rakennuschat ja suunnitteluchat vastaavat valitsemallasi kielellä. Myös sähköpostit ja ilmoitukset noudattavat sitä.",
+          "links": [
+            "lang"
+          ]
+        },
+        {
+          "category": "Build",
+          "title": "Tuotannon koventaminen",
+          "description": "Koodin julkaisutarkastus: 39 tarkastusta 9 alueella, pistemäärä ja arvosana A–E sekä todisteet ja korjausehdotus jokaiseen kohtaan.",
+          "links": [
+            "hard",
+            "tHarden",
+            "bHarden"
+          ]
+        },
+        {
+          "category": "Build",
+          "title": "Korjaa havainnot yhdellä klikkauksella",
+          "description": "Anna havainnot Think4Ever-agenteille tai kopioi valmis korjauspyyntö Claude Codelle, Cursorille tai Codexille. Lataa tarkastus PDF:nä.",
+          "links": [
+            "hard"
+          ]
+        },
+        {
+          "category": "Build",
+          "title": "Tuotu koodi ymmärretään paremmin",
+          "description": "Teknologia tunnistetaan suoraan koodista. React-, Next.js-, Remix-, Supabase- ja Firebase-projektit kuvataan oikein.",
+          "links": [
+            "analyze"
+          ]
+        },
+        {
+          "category": "Marketplace",
+          "title": "Palkkaaminen, joka tuntee projektin",
+          "description": "”Ask Think” luonnostelee työpaikkailmoituksen projektistasi, ja jokainen tarjous saa tekoälyn sopivuuspisteet vahvuuksineen ja huolenaiheineen.",
+          "links": [
+            "market"
+          ]
+        },
+        {
+          "category": "Marketplace",
+          "title": "Täsmälleen freelancerin tarvitsema pääsy",
+          "description": "Sopimus myöntää työtilakirjautumisen tai tokenin freelancerin omaan koodaustyökaluun valittuihin projekteihin. Pääsy päättyy automaattisesti.",
+          "links": [
+            "market"
+          ]
+        },
+        {
+          "category": "AI",
+          "title": "Claude Opus 5.5 ja nopea mallinvaihto",
+          "description": "Uusi huippumalli. Jos malli epäonnistuu toistuvasti, ponnahdusikkuna siirtää juuri kyseisen työn toiselle mallille kahdella klikkauksella.",
+          "links": [
+            "settings"
+          ]
+        }
+      ],
+      "also": [
+        {
+          "text": "Muokkaa tekstiä suunnittelun esikatselussa"
+        },
+        {
+          "text": "Profiilit, arvostelut ja tallennetut haut"
+        },
+        {
+          "text": "Marketplace suoraan työtilasta"
+        }
+      ]
+    },
+    {
+      "id": "august-2026",
+      "month": "Elokuu",
+      "year": 2026,
+      "count": 16,
+      "title": "Selkeä polku ideasta toimivaan sovellukseen",
+      "summary": "Aloitusvelho, ”What's next?” -taulu, jakolinkit omille asiakkaille, aidot PDF- ja Word-tiedostot sekä rakennukset, jotka keskeytyvät epäonnistumisen sijaan.",
+      "features": [
+        {
+          "category": "Workspace",
+          "title": "Aloitusvelho",
+          "description": "Uusi projekti kysyy yhden kysymyksen: analysoidaanko olemassa oleva koodi vai suunnitellaanko ideasta. Sen jälkeen se vie suoraan sinne.",
+          "links": [
+            "create"
+          ]
+        },
+        {
+          "category": "Workspace",
+          "title": "”What's next?” -taulu",
+          "description": "Viisi askelta konseptista toimivaan sovellukseen, jokainen merkittynä valmiiksi, käynnissä olevaksi tai odottavaksi. Aloita vaihe klikkaamalla.",
+          "links": []
+        },
+        {
+          "category": "Share",
+          "title": "Katso ja jaa (View & Share)",
+          "description": "Jaa selkeä vain luku -näkymä projektista linkillä ihmisille, joilla ei ole tiliä. Valitse osiot ja voimassaoloaika.",
+          "links": [
+            "share"
+          ]
+        },
+        {
+          "category": "Share",
+          "title": "Aidot PDF- ja Word-tiedostot",
+          "description": "Vie vaatimusdokumentit ja toiminnallinen arkkitehtuuri .pdf- ja .docx-muodossa sekä vaatimusteksti viidessä eri muodossa.",
+          "links": [
+            "reqDocs"
+          ]
+        },
+        {
+          "category": "Build",
+          "title": "Rakennukset, jotka keskeytyvät kaatumisen sijaan",
+          "description": "Sovelluksen rakentaminen suunnitelmasta on paljon nopeampaa, ja epäonnistunut vaihe keskeyttää suunnitelman jatkamista varten.",
+          "links": [
+            "tasks"
+          ]
+        },
+        {
+          "category": "Build",
+          "title": "Koodin laatutarkastus",
+          "description": "Skannaa projekti bugien, haavoittuvuuksien ja koodin hajujen varalta vakavuuden ja korjausajan kera. Lähetä havainnot agenteille korjattaviksi.",
+          "links": [
+            "quality"
+          ]
+        },
+        {
+          "category": "Build",
+          "title": "Sovellusarkkitehtuurin kartta",
+          "description": "Interaktiivinen kartta olemassa olevasta koodikannasta: sen osat, sisällä olevat komponentit ja niiden suhteet.",
+          "links": [
+            "bCodeViz"
+          ]
+        },
+        {
+          "category": "Design",
+          "title": "Pikkukuvat, katselutila ja sivuchat",
+          "description": "Näe todellinen kuva jokaisesta näkymästä, klikkaile suunnitelmia kuin vierailija ja kysy sivusta muuttamatta sitä.",
+          "links": [
+            "ui"
+          ]
+        }
+      ],
+      "also": [
+        {
+          "text": "Julkaise Jiraan",
+          "link": "jira"
+        },
+        {
+          "text": "Tehtävistä tehty yksinkertaisia"
+        },
+        {
+          "text": "Aja sovellus suunnittelutilasta"
+        },
+        {
+          "text": "Turvalliset lataukset"
+        },
+        {
+          "text": "Selkeämmät valikot, nopeampi avautuminen"
+        },
+        {
+          "text": "Käytettävissä puhelimella"
+        },
+        {
+          "text": "Näkymät ryhmiteltynä moduuleittain"
+        },
+        {
+          "text": "Kirjaudu suoraan työhön"
+        }
+      ]
+    },
+    {
+      "id": "july-2026",
+      "month": "Heinäkuu",
+      "year": 2026,
+      "count": 18,
+      "title": "173 teemaa ja tekoäly, joka kysyy ensin",
+      "summary": "Visuaalinen puoli kypsyi, tekoälyn kanssa työskentelystä tuli turvallisempaa ja vakaampaa, ja suuret ideat voitiin rakentaa vaiheittain.",
+      "features": [
+        {
+          "category": "Design",
+          "title": "173 valmista teemaa",
+          "description": "Valitse näkymiesi ulkoasu valmiiden teemojen valikoimasta, joista jokaisessa on kuvakaappaus ja live-demo.",
+          "links": [
+            "theme"
+          ]
+        },
+        {
+          "category": "Design",
+          "title": "Oma teema tai oman verkkosivuston tyyli",
+          "description": "Kuvaa ulkoasu ja tekoäly rakentaa teeman. Tai syötä verkkosivuston osoite ja käytä sen värejä, fontteja ja logoa.",
+          "links": [
+            "theme"
+          ]
+        },
+        {
+          "category": "AI",
+          "title": "Tekoäly kysyy ennen kuin muuttaa mitään",
+          "description": "Molemmissa chateissa tekoäly näyttää suunnittelemansa muutokset ja odottaa painiketta ”Confirm & Apply” tai ”Reject”.",
+          "links": [
+            "sidekick"
+          ]
+        },
+        {
+          "category": "Plan",
+          "title": "Vaiheet (Tiekartta)",
+          "description": "Jaa konsepti nimettyihin vaiheisiin, suodata piirtoalustaa vaiheen mukaan ja rakenna vaihe kerrallaan.",
+          "links": [
+            "concept"
+          ]
+        },
+        {
+          "category": "Build",
+          "title": "Rakenna meillä tai omalla työkalulla",
+          "description": "Paina Build ja valitse: Think4Ever-agentit tai Claude Code, Cursor, Codex ja kuusi muuta työkalua, jotka lukevat suunnitelmasi suoraan.",
+          "links": [
+            "mcp",
+            "bOneSpec"
+          ]
+        },
+        {
+          "category": "AI",
+          "title": "Projektin muisti",
+          "description": "Päätökset, rajoitteet ja mieltymykset muistetaan projektikohtaisesti ja otetaan käyttöön tulevissa istunnoissa. Voit tarkastella ja muokata niitä.",
+          "links": []
+        },
+        {
+          "category": "AI",
+          "title": "Valitse malli työtyypin mukaan",
+          "description": "Valitse malli erikseen konseptille, käyttöliittymäsuunnittelulle, kaavioille, chatille, rakentamiselle ja asiakirjoille. GLM-5.2 ja Kimi K3 liittyivät listalle.",
+          "links": [
+            "settings"
+          ]
+        },
+        {
+          "category": "Marketplace",
+          "title": "Freelance-markkinapaikka",
+          "description": "Julkaise töitä, lähetä tarjouksia, sovi sopimuksista ja keskustele livenä. Freelancer saa pääsyn sovittuun projektiin sopimuksen ajaksi.",
+          "links": [
+            "market",
+            "bMarket"
+          ]
+        }
+      ],
+      "also": [
+        {
+          "text": "Valitse mitkä sivut rakennetaan"
+        },
+        {
+          "text": "Yksi muutos kaikkiin näkymiin"
+        },
+        {
+          "text": "Palautuu itsestään"
+        },
+        {
+          "text": "Toiminnallinen arkkitehtuuri -sivu",
+          "link": "funcArch"
+        },
+        {
+          "text": "Ympäristömuuttujat-ikkuna"
+        },
+        {
+          "text": "Lataa projekti, vie tietokanta"
+        },
+        {
+          "text": "Sidekickin mukavuus"
+        },
+        {
+          "text": "Kuitti siitä, mitä tekoäly muutti"
+        },
+        {
+          "text": "Yksitoista aluetta rekisteröityessä"
+        },
+        {
+          "text": "Marketplace sovelluksessa"
+        }
+      ]
+    },
+    {
+      "id": "june-2026",
+      "month": "Kesäkuu",
+      "year": 2026,
+      "count": 18,
+      "title": "Sidekick ottaa ohjat",
+      "summary": "Työtila muutti muotoaan, avustaja alkoi tehdä työtä sen selostamisen sijaan, ja alusta avautui muille työkaluille.",
+      "marker": "Kävitkö viimeksi puoli vuotta sitten? Kaikki tämän viivan yläpuolella on uutta.",
+      "features": [
+        {
+          "category": "AI",
+          "title": "Sidekick tekee klikkaukset",
+          "description": "Avustaja vastaa livenä ja toimii: se muuttaa konseptia, luo tehtäviä, avaa oikean sivun ja suorittaa valikkotoimintoja puolestasi.",
+          "links": [
+            "sidekick"
+          ]
+        },
+        {
+          "category": "AI",
+          "title": "Rakenna, aja ja tuo chatista",
+          "description": "Pyydä Sidekickiä luomaan tai muuttamaan käyttöliittymänäkymiä, käynnistämään tai pysäyttämään sovellus, näyttämään lokit tai tuomaan koodia GitHubista.",
+          "links": [
+            "sidekick"
+          ]
+        },
+        {
+          "category": "Connect",
+          "title": "Suunnitelmasi Claude Codessa, Cursorissa ja Codexissa",
+          "description": "Tekoälykoodaustyökalut yhdistyvät MCP:n kautta ja työskentelevät saman konseptin, suunnitelmien ja tehtävien pohjalta. Asennusoppaat yhdeksälle työkalulle.",
+          "links": [
+            "mcpOverview",
+            "tClaude",
+            "tCodex"
+          ]
+        },
+        {
+          "category": "Connect",
+          "title": "Julkinen API",
+          "description": "Dokumentoidussa API:ssa on itse luotavat, rajattavat ja peruutettavat pääsytokenit sekä konsoli kutsujen kokeilemiseen.",
+          "links": [
+            "api"
+          ]
+        },
+        {
+          "category": "Plan",
+          "title": "Yksitoista konseptikerrosta",
+          "description": "Neljä uutta kerrosta: API Endpoints, State & Lifecycle, Events & Jobs, Environment & Config. Suunnitelma kattaa nyt koko tuotteen.",
+          "links": [
+            "concept"
+          ]
+        },
+        {
+          "category": "App",
+          "title": "Think4Ever-sovellus Windowsille ja Androidille",
+          "description": "Projektit, konseptipiirtoalusta, vaatimukset, käyttöliittymäesikatselut, Sidekick ja kehittäjätyötila natiivisovelluksessa.",
+          "links": [
+            "apps"
+          ]
+        },
+        {
+          "category": "Workspace",
+          "title": "Uusi asettelu, tumma teema",
+          "description": "Valikot yläreunassa, Sidekick telakoituna vasemmalle jokaisella sivulla ja tumma teema vaalea/tumma-kytkimellä.",
+          "links": []
+        },
+        {
+          "category": "Connect",
+          "title": "Kymmenen yhdistintä",
+          "description": "Jira, Confluence, Figma, GitHub, Slack, Notion, Linear, Sentry, Google Drive ja OneDrive. Liitä kohteita chattiin tai anna tekoälyn hakea niitä.",
+          "links": [
+            "eco",
+            "integrations"
+          ]
+        }
+      ],
+      "also": [
+        {
+          "text": "Uudet projektit alkavat keskusteluna"
+        },
+        {
+          "text": "Keskustelut mistä tahansa konseptikohteesta"
+        },
+        {
+          "text": "Muutoshistoria",
+          "link": "others"
+        },
+        {
+          "text": "Koko projekti yhdessä tiedostossa"
+        },
+        {
+          "text": "Hyväksy vaatimukset ennen rakentamista"
+        },
+        {
+          "text": "Arkkitehtuurinäkymä ja objektilista"
+        },
+        {
+          "text": "Rakennukset selviävät keskeytyksistä"
+        },
+        {
+          "text": "Chathistoria ja kysymysponnahdusikkunat"
+        },
+        {
+          "text": "Kehittäjätilan työkalut",
+          "link": "dev"
+        },
+        {
+          "text": "Jatka Google-tilillä"
+        }
+      ]
+    },
+    {
+      "id": "may-2026",
+      "month": "Toukokuu",
+      "year": 2026,
+      "count": 17,
+      "title": "Ideasta toimivaan koodiin yhdessä paikassa",
+      "summary": "Kuukausi, jolloin tuotteesta tuli yksi yhdistetty työkalu: suunnittele projekti, vaihda koodiin, anna agenttien rakentaa se vaihe vaiheelta, aja se ja jaa julkinen linkki.",
+      "features": [
+        {
+          "category": "Build",
+          "title": "Kehittäjätila liittyy työtilaan",
+          "description": "Yksi sisäänkirjautuminen, kaksi näkymää samaan projektiin. Vaihda suunnittelusta koodiin: tekoälykoodauschat, tiedostoeditori, pääte, tietokanta ja selain käynnissä olevalle sovellukselle.",
+          "links": [
+            "dev"
+          ]
+        },
+        {
+          "category": "Build",
+          "title": "Tavoitteet hyväksyttävällä suunnitelmalla",
+          "description": "Kuvaa mitä halutaan. Agentit luonnostelevat vaiheittaisen suunnitelman; tarkasta se, poista valintoja ja aja. Ohita, keskeytä tai peruuta milloin tahansa.",
+          "links": [
+            "tasks"
+          ]
+        },
+        {
+          "category": "Build",
+          "title": "Rakenna suunnitelmastasi",
+          "description": "”From Design” vertaa koodia konseptiin ja käyttöliittymäsuunnitelmiin ja suunnittelee työn aukon umpeen kuromiseksi.",
+          "links": []
+        },
+        {
+          "category": "Build",
+          "title": "Aja sovellusta ja jaa julkinen linkki",
+          "description": "Sovellus toimii työtilan sisällä. Yksi kytkin antaa sille julkisen osoitteen, jonka kuka tahansa voi avata.",
+          "links": [
+            "run",
+            "publicAccess"
+          ]
+        },
+        {
+          "category": "Plan",
+          "title": "Ratkaisumallikirjasto",
+          "description": "299 valmista lähtökohtaa 10 toimialalla. Hae, esikatsele ja ota käyttöön yhdellä klikkauksella: näkymät, työnkulut, data, roolit ja säännöt mukana.",
+          "links": []
+        },
+        {
+          "category": "Connect",
+          "title": "VS Code -laajennus",
+          "description": "Muokkaa projektin tiedostoja VS Codessa, pidä paikallinen kansio kaksisuuntaisessa synkronoinnissa, keskustele agenttien kanssa ja lähetä päätevirheet niille takaisin.",
+          "links": [
+            "vscode"
+          ]
+        },
+        {
+          "category": "Workspace",
+          "title": "Aloita kysymyksestä ”Mitä haluat rakentaa?”",
+          "description": "Kuvaa idea omin sanoin, liitä tiedostoja tai tuo olemassa oleva koodi GitHubista, ZIP-tiedostosta tai tietovarastosta.",
+          "links": [
+            "intent",
+            "tIntent"
+          ]
+        },
+        {
+          "category": "Team",
+          "title": "Yrityskäyttäjät rooleineen",
+          "description": "Lisää tiimin jäseniä, anna heille rooleja ja päätä projektikohtaisesti, kenellä on pääsy. Kukin jäsen näkee vain sen, minkä rooli sallii.",
+          "links": [
+            "users",
+            "tTeam"
+          ]
+        }
+      ],
+      "also": [
+        {
+          "text": "Koodista konseptiksi"
+        },
+        {
+          "text": "Sidekick vastaa muuttamatta mitään"
+        },
+        {
+          "text": "Konseptimuutokset ehdottavat tehtäviä"
+        },
+        {
+          "text": "Luo vain puuttuvat sivut"
+        },
+        {
+          "text": "Kaaviot kehotteesta"
+        },
+        {
+          "text": "Rajoita mitä agentti saa muuttaa"
+        },
+        {
+          "text": "Salasanan palautus sähköpostikoodilla"
+        },
+        {
+          "text": "Intian ja Australian alueet"
+        },
+        {
+          "text": "Mikä tahansa teknologiapino on tervetullut"
+        }
+      ]
+    },
+    {
+      "id": "april-2026",
+      "month": "Huhtikuu",
+      "year": 2026,
+      "count": 11,
+      "title": "Johda projektia siellä missä suunnittelet sen",
+      "summary": "Työtila kasvoi ”suunnittele ja rakenna” -paikasta paikaksi, jossa tiimi voi myös pyörittää projektia: tiketit, tietopankki, palautelomakkeet ja Jira-yhteys.",
+      "features": [
+        {
+          "category": "Team",
+          "title": "Tikettiseuranta",
+          "description": "Ilmoita ja seuraa bugeja, ominaisuuksia ja tehtäviä projektin sisällä: lista-, taulu- ja yhteenvetonäkymät, suodattimet, kommentit ja tiedostoliitteet.",
+          "links": [
+            "issues"
+          ]
+        },
+        {
+          "category": "Team",
+          "title": "Tietopankki",
+          "description": "Jokaisen projektin oma wiki lohkoeditorilla, automaattitallennuksella, versiohistorialla, mallipohjilla, tunnisteilla ja Markdown-viennillä.",
+          "links": [
+            "kb"
+          ]
+        },
+        {
+          "category": "Share",
+          "title": "Palautelomakkeet julkisella linkillä",
+          "description": "Rakenna kysely, äänestys tai palautelomake ja jaa se linkillä. Vastaajat eivät tarvitse tiliä; tulokset voi viedä CSV-tiedostoon.",
+          "links": [
+            "feedback"
+          ]
+        },
+        {
+          "category": "Plan",
+          "title": "Aloita konsepti asiakirjoistasi",
+          "description": "Liitä vaatimuksia, määrittelyjä tai muistiinpanoja. Tekoäly kirjoittaa vaatimukset niistä tai rakentaa koko konseptin.",
+          "links": [
+            "req"
+          ]
+        },
+        {
+          "category": "AI",
+          "title": "Lisää tekoälymalleja sekä Grok",
+          "description": "Uudemmat Claude-, GPT-, Gemini- ja DeepSeek-mallit sekä Grok uutena toimittajana. Pitkät vastaukset eivät enää katkea kesken.",
+          "links": []
+        },
+        {
+          "category": "Connect",
+          "title": "Jira-yhteys",
+          "description": "Yhdistä Jira-projekti ja tuo sen tiketit alustan tikettiseurantaan tilan ja prioriteetin kanssa.",
+          "links": [
+            "jira"
+          ]
+        },
+        {
+          "category": "AI",
+          "title": "Oma avain toimii kaikkialla",
+          "description": "Asiakirjat ja esitykset toimivat minkä tahansa toimittajan avaimella, ja useat agentit voivat työskennellä samalla avaimella samanaikaisesti.",
+          "links": [
+            "keys"
+          ]
+        },
+        {
+          "category": "Team",
+          "title": "Kommentit ja maininnat yhdessä paikassa",
+          "description": "Kaikki kommenttiketjut, @maininnat ja aktiiviset jakolinkit on koottu yhdelle sivulle.",
+          "links": [
+            "collab"
+          ]
+        }
+      ],
+      "also": [
+        {
+          "text": "Lisäohjeet rakennukseen"
+        },
+        {
+          "text": "Itsensä korjaava testidata"
+        },
+        {
+          "text": "Rikkaammat tietoturva- ja testitapausnäkymät"
+        }
+      ]
+    },
+    {
+      "id": "march-2026",
+      "month": "Maaliskuu",
+      "year": 2026,
+      "count": 15,
+      "title": "Muokkaa mitä tahansa, kumoa mitä tahansa",
+      "summary": "Suunnitelman ajan tasalla pitävät vaatimukset, askel taaksepäin -historia, suunnittelutyökalut jokaiselle elementille sekä ensimmäinen tiliportaali.",
+      "features": [
+        {
+          "category": "Plan",
+          "title": "Vaatimukset, jotka päivittävät suunnitelman",
+          "description": "Muokkaa vaatimuksia, ja tekoäly ehdottaa vastaavia konseptimuutoksia perusteluineen. Valitse haluamasi ja ota käyttöön.",
+          "links": [
+            "req"
+          ]
+        },
+        {
+          "category": "Plan",
+          "title": "Muutoshistoria yhden klikkauksen palautuksella",
+          "description": "Jokainen tekoälyn tekemä konseptimuutos listataan ajan ja kuvauksen kera. Yhdellä klikkauksella konsepti palautetaan ennen muutosta olleeseen tilaan.",
+          "links": [
+            "others"
+          ]
+        },
+        {
+          "category": "Design",
+          "title": "Muokkaa mitä tahansa elementtiä esikatselussa",
+          "description": "Napsauta elementtiä hiiren kakkospainikkeella muuttaaksesi tekstikokoa, värejä ja välistystä suoraan, tai valitse ”Ask AI to Change” juuri sille elementille.",
+          "links": [
+            "ui"
+          ]
+        },
+        {
+          "category": "Design",
+          "title": "20 sivuasettelua reaaliaikaisella esikatselulla",
+          "description": "Valitse sivurakenne ennen rakentamista: sivupalkki, hallintapaneeli, hero, ruudukko, jaettu näyttö ja muita, esikatseltuina tietokoneella, tabletilla ja puhelimella.",
+          "links": [
+            "ui"
+          ]
+        },
+        {
+          "category": "Design",
+          "title": "Omat kuvat mukaan suunnitteluun",
+          "description": "Lataa logo, kuvia tai mediaa ohjeella kuten ”use this as the main logo”, ja tekoäly sijoittaa ne paikoilleen.",
+          "links": [
+            "ui"
+          ]
+        },
+        {
+          "category": "Build",
+          "title": "Koodieditori ja ZIP-lataus",
+          "description": "Avaa mikä tahansa lähdetiedosto sisäänrakennetussa editorissa ja tuo olemassa oleva koodikanta enintään 500 Mt:n ZIP-tiedostona.",
+          "links": [
+            "analyze"
+          ]
+        },
+        {
+          "category": "Account",
+          "title": "Tiliportaali",
+          "description": "Rekisteröidy kerran ja siirry työtilaan yhdellä klikkauksella valmiiksi kirjautuneena. Myös profiili, asetukset ja tuki sijaitsevat siellä.",
+          "links": [
+            "portal"
+          ]
+        },
+        {
+          "category": "Plan",
+          "title": "Hae koko konseptin läpi",
+          "description": "Yksi hakukenttä löytää näkymät, työnkulut, dataobjektit, roolit, integraatiot ja säännöt sekä hyppää tulokseen.",
+          "links": [
+            "concept"
+          ]
+        }
+      ],
+      "also": [
+        {
+          "text": "Kirjallinen tiivistelmä jokaiselle näkymälle"
+        },
+        {
+          "text": "Yksi navigointi kaikkien sivujen yli"
+        },
+        {
+          "text": "Reaaliaikaiset ”AI is working” -ilmaisimet"
+        },
+        {
+          "text": "Kontit"
+        },
+        {
+          "text": "Commit-historia, diff ja palautus",
+          "link": "vc"
+        },
+        {
+          "text": "Tietokannan vienti"
+        },
+        {
+          "text": "Käyttöopas ja Oma profiili"
+        }
+      ]
+    },
+    {
+      "id": "february-2026",
+      "month": "Helmikuu",
+      "year": 2026,
+      "count": 11,
+      "title": "Yksi työtila, kuusi kerrosta",
+      "summary": "Konsepti kasvoi pelkistä näkymistä kokonaiskuvaksi tuotteesta, ja kaikki siirtyi yhden projektityötilan alle.",
+      "features": [
+        {
+          "category": "Plan",
+          "title": "Kuusikerroksinen konsepti",
+          "description": "Näkymien rinnalla: Business Flows, Data Objects, Roles & Permissions, Integrations ja Business Rules. Sidekick rakentaa ja muokkaa kaikkia kuutta.",
+          "links": [
+            "concept"
+          ]
+        },
+        {
+          "category": "Workspace",
+          "title": "Uusi projektityötila",
+          "description": "Yksi valikko kaikelle projektissa: konseptikerrokset, käyttöliittymäsuunnitelmat, kaaviot, asiakirjat, tehtävät, tietokanta, lähdekoodi ja versionhallinta.",
+          "links": [
+            "intro"
+          ]
+        },
+        {
+          "category": "Plan",
+          "title": "Tuo olemassa oleva koodi",
+          "description": "Osoita alusta koodikantaan, ja se kirjoittaa konseptin suoraan koodista reaaliaikaisen edistymisikkunan kanssa.",
+          "links": [
+            "analyze",
+            "tExisting",
+            "bCodeViz"
+          ]
+        },
+        {
+          "category": "Plan",
+          "title": "Näe konsepti yhden roolin läpi",
+          "description": "Valitse rooli, niin sen saavutettavat näkymät korostuvat. Kukin näkymä listaa, kenellä on pääsy.",
+          "links": [
+            "roles"
+          ]
+        },
+        {
+          "category": "Design",
+          "title": "Suunnitelmat ja kaaviot rakentuvat taustalla",
+          "description": "Käyttöliittymäsuunnitelmat ja arkkitehtuurikaaviot rakennetaan samalla kun työskentely jatkuu, ja ne ilmestyvät omille sivuilleen valmistuttuaan.",
+          "links": [
+            "diagrams"
+          ]
+        },
+        {
+          "category": "Team",
+          "title": "Käyttäjät, ryhmät ja käyttöoikeudet",
+          "description": "Lisää tiimin käyttäjiä, sijoita heidät valmiisiin ryhmiin ja päätä, mitä kukin ryhmä saa tehdä. Käyttöliittymä piilottaa toiminnot, joita käyttäjä ei saa käyttää.",
+          "links": [
+            "users"
+          ]
+        },
+        {
+          "category": "AI",
+          "title": "Käytä omia tekoälyavaimia",
+          "description": "Lisää oman toimittajan avaimet kohdassa My API Keys ja aja kaikki tekoälytyöt niillä.",
+          "links": [
+            "keys"
+          ]
+        },
+        {
+          "category": "Build",
+          "title": "Parempi rakennussuunnittelu ja tehtävien hallinta",
+          "description": "Suuremmat rakennukset suunnitellaan vaiheittain, Cancel todella pysäyttää tehtävän, ja tehtävälistassa on suodattimet, peruuta kaikki ja reaaliaikainen tila.",
+          "links": [
+            "tasks"
+          ]
+        }
+      ],
+      "also": [
+        {
+          "text": "Vie ja tuo konsepti"
+        },
+        {
+          "text": "Pika-aloitus tyhjällä konseptilla"
+        },
+        {
+          "text": "Projektichat vastaa kysymyksiin"
+        }
+      ]
+    },
+    {
+      "id": "january-2026",
+      "month": "Tammikuu",
+      "year": 2026,
+      "count": 6,
+      "title": "Valitse itse teknologia ja ulkoasu",
+      "summary": "Kaksi päätöstä, jotka tekoäly teki aiemmin yksin, siirtyivät käyttäjälle: millä tuote rakennetaan ja miltä se näyttää.",
+      "features": [
+        {
+          "category": "Build",
+          "title": "Teknologiapino",
+          "description": "Valitse taustajärjestelmä, tietokanta ja käyttöliittymä pitkistä listoista. Jokainen agentti ja jokainen asiakirja noudattaa valintaa.",
+          "links": [
+            "settings"
+          ]
+        },
+        {
+          "category": "Design",
+          "title": "Teemagalleria",
+          "description": "Valitse yksi 34 valmiista väriteemasta käyttöliittymäsuunnitelmaan ja esikatsele sitä ensin mallielementeillä. (Nykyään valikoimassa on 173 teemaa.)",
+          "links": [
+            "theme"
+          ]
+        },
+        {
+          "category": "AI",
+          "title": "Test Case Agent",
+          "description": "Koodista kirjoitetut testitapaukset: numeroidut vaiheet, kunkin vaiheen odotettu tulos, prioriteetit ja tunnisteet ryhmiteltyinä alueittain.",
+          "links": [
+            "testing"
+          ]
+        },
+        {
+          "category": "Build",
+          "title": "Luotettavammat Git-commitit",
+          "description": "Commit toimii nyt upouudessa kansiossa, valitsee oikean haaran ja hakee uusimmat muutokset ensin.",
+          "links": [
+            "vc"
+          ]
+        }
+      ],
+      "also": [
+        {
+          "text": "Konseptityökalupalkki kolmessa valikossa"
+        },
+        {
+          "text": "Developer Agent voi aloittaa tyhjästä"
+        }
+      ]
+    },
+    {
+      "id": "december-2025",
+      "month": "Joulukuu",
+      "year": 2025,
+      "count": 6,
+      "title": "Oma tietovarasto, omat asiakirjat",
+      "summary": "Kaksi asiaa, joita tiimit kysyvät varhain: yhteys omaan koodivarastoon ja konseptista kirjoitetut valmiit asiakirjat.",
+      "marker": "Kävitkö viimeksi vuosi sitten? Kaikki tämän viivan yläpuolella on uutta.",
+      "features": [
+        {
+          "category": "Build",
+          "title": "Versionhallinta",
+          "description": "Yhdistä projekti GitHubiin, GitLabiin, tavalliseen Gitiin tai SVN:ään. Tee committeja, päivitä ja lue täysi loki jokaisesta toiminnosta.",
+          "links": [
+            "vc"
+          ]
+        },
+        {
+          "category": "Build",
+          "title": "Developer Agent commitoi oman työnsä",
+          "description": "Onnistuneen koodaustehtävän jälkeen agentti commitoi muutokset tietovarastoon omalla selostuksellaan commit-viestinä.",
+          "links": [
+            "vc"
+          ]
+        },
+        {
+          "category": "Share",
+          "title": "Konseptista kirjoitetut asiakirjat",
+          "description": "Concept Summary, Functional Specification, Technical Specification ja Database Design Document — jokainen kansisivulla ja sisällysluettelolla.",
+          "links": [
+            "reqDocs",
+            "summary"
+          ]
+        },
+        {
+          "category": "Share",
+          "title": "Vie SVG- ja PNG-muodossa",
+          "description": "Lataa konsepti selkeänä vektoripiirroksena tai kuvana sekä mikä tahansa työnkulkukaavio kuvana.",
+          "links": []
+        }
+      ],
+      "also": [
+        {
+          "text": "Vaatimuskysymykset hyväksyvät vapaan tekstin"
+        },
+        {
+          "text": "Suoraan uuteen projektiin"
+        }
+      ]
+    },
+    {
+      "id": "november-2025",
+      "month": "Marraskuu",
+      "year": 2025,
+      "count": 4,
+      "title": "Tekoäly kysyy ennen kuin rakentaa",
+      "summary": "Alusta auttaa nyt selvittämään, mitä oikeasti tarvitaan, ennen kuin mitään piirretään.",
+      "features": [
+        {
+          "category": "Plan",
+          "title": "Analysoi vaatimukset",
+          "description": "Kuvaa karkea idea. Tekoäly esittää tarkentavia kysymyksiä ”Let AI decide” -vaihtoehdolla ja muuntaa vastaukset kirjallisiksi vaatimuksiksi ja konseptiksi.",
+          "links": [
+            "intent",
+            "req"
+          ]
+        },
+        {
+          "category": "Plan",
+          "title": "Vaatimukset pysyvät konseptin mukana",
+          "description": "Jokainen konsepti sisältää kirjallisen kuvauksen siitä, mitä järjestelmän tulee tehdä. Lue, muokkaa ja tallenna se milloin tahansa.",
+          "links": [
+            "req"
+          ]
+        },
+        {
+          "category": "Plan",
+          "title": "Card- ja Chart-elementit",
+          "description": "Konseptin näkymät voivat nyt sisältää kortteja ja kaavioita, ja tekoäly käyttää niitä sopivissa kohdissa.",
+          "links": []
+        },
+        {
+          "category": "AI",
+          "title": "Ääniavustaja antaa lauseen loppuun",
+          "description": "Lyhyt tauko ei enää katkaise puhetta: avustaja odottaa hetken pidempään ennen vastaamista.",
+          "links": []
+        }
+      ],
+      "also": []
+    },
+    {
+      "id": "october-2025",
+      "month": "Lokakuu",
+      "year": 2025,
+      "count": 11,
+      "title": "Konseptista klikattaviksi näkymiksi",
+      "summary": "Kuukausi, jolloin alusta oppi suunnittelemaan. Yksi painike muuntaa konseptin oikeiksi sivuiksi, joita voi klikkailla ja muuttaa kuvaamalla haluttua.",
+      "features": [
+        {
+          "category": "Design",
+          "title": "Build UI Design",
+          "description": "Yksi painike muuntaa konseptin täydeksi sarjaksi oikeita sivuja yhtenäisellä tyylillä ja toimivalla navigoinnilla niiden välillä.",
+          "links": [
+            "ui"
+          ]
+        },
+        {
+          "category": "Design",
+          "title": "Klikkaa suunnitelmaa kuin sovellusta",
+          "description": "Avaa suunnitellut sivut selaimen välilehdessä, siirry mille tahansa sivulle Pages-valikosta ja seuraa näkymien välisiä linkkejä.",
+          "links": [
+            "ui"
+          ]
+        },
+        {
+          "category": "Design",
+          "title": "Muuta sivua kuvaamalla sitä",
+          "description": "Modify Page -chatissa kerrotaan, mitä tulee muuttaa. Tekoäly näkee sivun samoin kuin käyttäjä ja muuttaa vain pyydetyn.",
+          "links": [
+            "ui"
+          ]
+        },
+        {
+          "category": "Design",
+          "title": "Kumoa ja versiohistoria jokaiselle sivulle",
+          "description": "Jokainen sivun muutos säilytetään. Palaa mihin tahansa aiempaan versioon yhdellä klikkauksella; mitään ei menetetä.",
+          "links": [
+            "ui"
+          ]
+        },
+        {
+          "category": "Plan",
+          "title": "Arkkitehtuurikaaviot yhdestä konseptista",
+          "description": "Yksi painike piirtää täyden sarjan kaavioita konseptista: käyttäjävirta, tietovirta, tietokantaskeema, sekvenssi, käyttöönotto, tietoturva ja muuta.",
+          "links": [
+            "diagrams"
+          ]
+        },
+        {
+          "category": "AI",
+          "title": "Security Agent",
+          "description": "Koodin tietoturvatarkastus: ongelmat vakavuuden mukaan vaikutuksen kohteena olevine tiedostoineen sekä viittaukset CWE:hen ja OWASP:iin. Lataa Word-raporttina.",
+          "links": [
+            "agentDocs"
+          ]
+        }
+      ],
+      "also": [
+        {
+          "text": "Työnkulkukaavioeditori omalla Sidekickillään"
+        },
+        {
+          "text": "Agentit rakentavat suunnitelmastasi"
+        },
+        {
+          "text": "Kokeile näkymää klikattavana mallina"
+        },
+        {
+          "text": "Vie konsepti kuvana"
+        },
+        {
+          "text": "Analytical Agent käsittelee suurempia tietoja"
+        }
+      ]
+    },
+    {
+      "id": "september-2025",
+      "month": "Syyskuu",
+      "year": 2025,
+      "count": 8,
+      "title": "Puhu ideasi suunnitelmaksi",
+      "summary": "Tästä tarina alkaa: työtila projekteilla, visuaalinen konseptipiirtoalusta, tekoälychat ja joukko tekoälyagentteja. Syyskuussa alusta oppi kuuntelemaan ja rakentamaan kuulemansa pohjalta.",
+      "features": [
+        {
+          "category": "AI",
+          "title": "Puhu ideasi konseptiksi",
+          "description": "Ääniavustaja kysyy mitä halutaan rakentaa, lukee tiivistelmän takaisin ja piirtää konseptin puolestasi.",
+          "links": []
+        },
+        {
+          "category": "Build",
+          "title": "Yhden klikkauksen rakennus",
+          "description": "Build-painike antaa konseptin tekoälyagenteille ja vie tehtävälistaan työn valmistuttua.",
+          "links": [
+            "tasks"
+          ]
+        },
+        {
+          "category": "AI",
+          "title": "Analytical Agent",
+          "description": "Esitä kysymys datastasi ja saa raportti taulukkoineen, kaavioineen ja johtopäätöksineen pelkästään todellisesta datasta rakennettuna.",
+          "links": []
+        },
+        {
+          "category": "Build",
+          "title": "Projekti, joka on valmis ensimmäisestä minuutista lähtien",
+          "description": "Jokainen uusi projekti saa oman kansion ja oman tietokannan automaattisesti. Mitään ei tarvitse asentaa käsin.",
+          "links": []
+        }
+      ],
+      "also": [
+        {
+          "text": "Tutustu Sidekickiin",
+          "link": "sidekick"
+        },
+        {
+          "text": "Turvallisemmat tekoälymuokkaukset konseptiin"
+        },
+        {
+          "text": "Projektin välilehdet pitävät paikkansa"
+        },
+        {
+          "text": "QA Agent selittää, miksi sovellus ei käynnistynyt"
+        }
+      ]
+    }
+  ]
+}
