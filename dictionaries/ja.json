@@ -1,0 +1,2067 @@
+{
+  "portalStart": {
+    "startHere": "ここから始める",
+    "titleA": "何を作りたい",
+    "titleB": "ですか？",
+    "subMobile": "説明するだけで、設計から構築まで行います。",
+    "subDesktop": "進め方を選んで概要を入力し、サインアップしてください。そのステップからすぐ始められる状態でワークスペースが開きます。",
+    "signup": "続行してサインアップ",
+    "haveAccount": "すでにアカウントをお持ちの方",
+    "haveAccountShort": "すでにアカウントをお持ちですか？",
+    "signIn": "サインイン",
+    "installApp": "またはアプリをインストール",
+    "send": "ブループリントを作成",
+    "orSignUp": "または無料でサインアップ",
+    "google": "Google",
+    "email": "メール",
+    "finePre": "続行することで、",
+    "terms": "利用規約",
+    "finePost": "および",
+    "privacy": "プライバシーポリシーに同意したものとみなされます。",
+    "perk": "500クレジット付き無料プラン",
+    "compactLine": "500クレジット付き無料プラン · クレジットカード不要 · EY、YogiFi、Insignian Homesが利用",
+    "phrases": {
+      "p1": "システムを設計",
+      "p2": "UX/UIを生成",
+      "p3": "コードをマップ化",
+      "p4": "生きたブループリント",
+      "p5": "お好みのAIで構築",
+      "p6": "コードを監査"
+    },
+    "modeLabel": "構築モード",
+    "modes": {
+      "design": {
+        "eyebrow": "意図 → システム設計",
+        "title": "意図から設計",
+        "description": "作りたいものを説明してください。Think4Everが役割、ワークフロー、ルール、受け入れ基準を備えたレビュー可能なブループリントに変換し、そこから構築します。",
+        "promptLabel": "何を作りたいですか？",
+        "placeholder": "技術者が案件を受け取り、部品を記録し、作業指示を完了できるフィールドサービスアプリ",
+        "preparing": "ブループリントを準備しています。サインアップして構築を始めましょう。",
+        "required": "作りたいものの入力は必須です。"
+      },
+      "analyze": {
+        "eyebrow": "コード → 理解",
+        "title": "既存コードを分析",
+        "description": "実際のプロジェクトを取り込みます。今すぐ公開GitHub URLを指定するか、登録後にZIPやリポジトリ連携を利用できます。システムを視覚的でレビューしやすい構造図にまとめます。",
+        "promptLabel": "重点領域またはリポジトリURLを入力",
+        "placeholder": "例: https://github.com/owner/repository または理解・可視化したいコードベースの領域を説明...",
+        "preparing": "リポジトリをマッピングしています。サインアップして進めましょう。",
+        "required": "重点領域またはリポジトリURLの入力は必須です。"
+      },
+      "harden": {
+        "eyebrow": "コード → 本番環境対応",
+        "title": "本番環境向けハードニング",
+        "description": "コードベースを取り込んでシステムを構造化した後、レビューエージェントがセキュリティ、構成、信頼性、データ、可観測性、デプロイなどのチェックリストで監査します。",
+        "promptLabel": "セキュリティやアーキテクチャ上の懸念事項を入力",
+        "placeholder": "例: セキュリティ、構成、信頼性、データ、可観測性、デプロイ準備の監査チェックリスト...",
+        "preparing": "本番環境レビューを準備しています。サインアップして進めましょう。",
+        "required": "セキュリティやアーキテクチャ上の懸念事項の入力は必須です。"
+      },
+      "prototype": {
+        "eyebrow": "アイデア → 動作するプロトタイプ",
+        "title": "高速プロトタイプ",
+        "description": "アイデアを説明するだけで、開発側から直接動作するプロトタイプを構築します。ハードニングや詳細な設計は後から進められます。",
+        "promptLabel": "プロトタイプにどのような機能が必要ですか？",
+        "placeholder": "毎日の継続記録と週次レビュー画面を備えた習慣トラッカー",
+        "preparing": "プロトタイプを準備しています。サインアップして構築を始めましょう。",
+        "required": "プロトタイプの要件の入力は必須です。"
+      }
+    },
+    "noCard": "クレジットカード不要",
+    "seoH1": "Think4Everは、アイデアやコードを生きたブループリントに変えます。",
+    "seeHowItWorks": "仕組みを見る",
+    "proofPre": "実績：",
+    "proofAnd": "および",
+    "proofPost": "の各チームがThink4Everで設計してから構築しています。",
+    "proofLink": "導入事例を読む"
+  },
+  "nav": {
+    "language": "言語",
+    "product": "製品",
+    "marketplace": "マーケットプレイス",
+    "howItWorks": "仕組み",
+    "howItWorksDesc": "連携、レビュー、変更",
+    "codeToDesign": "Code → Design",
+    "codeToDesignDesc": "コードを構造図へリバースエンジニアリング",
+    "designToCode": "Design → Code",
+    "designToCodeDesc": "システム設計を実装コードに変換",
+    "integrations": "連携機能",
+    "resources": "リソース",
+    "resourceLibrary": "リソースライブラリ",
+    "library": "リソースライブラリ",
+    "libraryDesc": "資料やガイドのコレクションをご覧いただけます。",
+    "resourceLibraryDesc": "資料やガイドのコレクションをご覧いただけます。",
+    "blog": "ブログ",
+    "blogDesc": "最新ニュースや技術記事をお読みいただけます。",
+    "productVideos": "製品紹介動画",
+    "whitePapers": "ホワイトペーパー・ガイド",
+    "docs": "ドキュメント",
+    "faq": "FAQ",
+    "faqDesc": "よくある質問。",
+    "tutorialsBack": "チュートリアル一覧へ戻る",
+    "recommendedTutorials": "おすすめのチュートリアル",
+    "pricing": "料金プラン",
+    "customers": "導入事例",
+    "more": "その他",
+    "showcase": "ショーケース",
+    "signIn": "サインイン",
+    "startFree": "無料で始める",
+    "docsMenu": {
+      "onboardingTitle": "顧客オンボーディング",
+      "onboardingDesc": "1 - Think4Everの基本ガイド。",
+      "designerTitle": "Think4Ever Designer",
+      "designerDesc": "7 - システム構造化の方法を学ぶ。",
+      "workspaceTitle": "顧客ワークスペース",
+      "workspaceDesc": "2 - ワークスペースの管理方法。",
+      "developerTitle": "Think4Ever Developer",
+      "developerDesc": "8 - 開発者向け技術ガイド。",
+      "createProjectTitle": "新規プロジェクトの作成",
+      "createProjectDesc": "3 - 新しいプロジェクトを作成する。",
+      "mcpTitle": "Think MCP",
+      "mcpDesc": "9 - Claude、Codex、Cursorとの連携。",
+      "reverseEngTitle": "既存プロジェクトの解析",
+      "reverseEngDesc": "4 - 既存のコードベースを取り込む。",
+      "apiTitle": "Think API",
+      "apiDesc": "11 - トークンをプログラムで管理。",
+      "productionHardeningTitle": "Production Hardening",
+      "productionHardeningDesc": "5 - 本番環境対応度を評価する。",
+      "portalTitle": "Think4Ever ポータル",
+      "portalDesc": "12 - チームダッシュボードを管理。",
+      "marketplaceTitle": "マーケットプレイス",
+      "marketplaceDesc": "6 - フリーランサーの採用や案件受注。",
+      "vscodeTitle": "VS Code プラグイン",
+      "vscodeDesc": "13 - VS Code内でT4Eを利用。",
+      "gapAnalysisTitle": "ギャップ分析",
+      "gapAnalysisDesc": "10 - 実装済みと未実装の部分を確認。",
+      "versionControlTitle": "バージョン管理",
+      "versionControlDesc": "14 - リポジトリ連携とブランチ運用。"
+    },
+    "tutorialsMenu": {
+      "title": "チュートリアル",
+      "designInThink": {
+        "title": "Thinkで設計し、Claudeで実装する",
+        "desc": "Claude Codeを連携してプロジェクトを構築"
+      },
+      "designInThinkCodex": {
+        "title": "Thinkで設計し、Codexで実装する",
+        "desc": "OpenAI Codexを連携してプロジェクトを構築"
+      },
+      "vibeCodedProductionReady": {
+        "title": "Vibe-Codedアプリを本番環境対応にする",
+        "desc": "AI生成コードを監査・強化して企業品質へ"
+      },
+      "addCoDevelopers": {
+        "title": "共同開発者とメンバーを追加する",
+        "desc": "チームメンバーを会社ユーザーとして追加"
+      },
+      "turnExistingCode": {
+        "title": "既存コードを生きたブループリントに変換",
+        "desc": "リポジトリを解析して設計成果物を生成"
+      },
+      "buildFromIntent": {
+        "title": "意図からアプリケーションを構築する",
+        "desc": "ビジネス成果を出発点にアプリを構築"
+      },
+      "designArtifactsGuide": {
+        "title": "ブループリントを現場で活用する",
+        "desc": "SDLC全体で設計成果物を活用する方法"
+      },
+      "moveRocketApp": {
+        "title": "RocketアプリをThink4Everへ移行",
+        "desc": "12月31日までにRocketのコードを取り込み公開"
+      },
+      "moveAnythingApp": {
+        "title": "AnythingアプリをThink4Everへ移行",
+        "desc": "AnythingアプリとPostgresデータを移行"
+      },
+      "postQuantumMigration": {
+        "title": "耐量子セキュリティ移行",
+        "desc": "量子計算に脆弱な暗号を検出・置換"
+      }
+    },
+    "apps": "アプリ",
+    "whatsNew": "新着情報",
+    "whatsNewDesc": "月ごとのすべての新機能アップデート。"
+  },
+  "hero": {
+    "eyebrow": "レガシーコードやAI生成コードは、誰にも見えない死角を生み出します。",
+    "titlePrefix": "システムを理解する。",
+    "titleHighlight": "自信を持って変更する。",
+    "subtitle": "数分でコードベースを共有・レビュー可能なシステムマップに変換し、あらゆる変更をビジネス上の意図と一致させ続けます。",
+    "ctaPrimary": "プロジェクトを分析 →",
+    "ctaSecondary": "デモを見る ↗",
+    "micro": "クレジットカード不要 · 既存のコーディングツールをそのまま利用",
+    "cardOneBadge": "CODE → DESIGN",
+    "cardOneTitle": "システムを理解し、可視化する。",
+    "cardOneRepoTag": "既存プロジェクト",
+    "cardOneRepoName": "appointment-platform",
+    "cardOneBlueprintTag": "生きたブループリント",
+    "cardOneBlueprintName": "連携されたシステム全体像",
+    "cardTwoBadge": "DESIGN → CODE",
+    "cardTwoTitle": "ビジネス意図に忠実なシステムを構築。",
+    "cardTwoIntentTag": "承認済みの目的",
+    "cardTwoIntentName": "返金処理はレビュー可能で、顧客にも状況が見える状態を保つ。",
+    "cardTwoImplTag": "実装",
+    "cardTwoImplName": "ルール、ワークフロー、受け入れ基準",
+    "cardTwoStatus": "✓ 目的を保持",
+    "tabOne": "CODE → DESIGN",
+    "tabTwo": "DESIGN → CODE",
+    "cardOneFooter": "リアルタイムで同期される生きたリポジトリマップ",
+    "cardTwoFooter": "コード実行前に承認済みの意図を強制",
+    "nodeBooking": "予約",
+    "nodePayments": "決済",
+    "nodeRefundRule": "返金ルール",
+    "nodeUI": "UI",
+    "watchDemo": "デモを見る"
+  },
+  "problem": {
+    "eyebrow": "コンテキストのギャップ",
+    "title": "AIがコードを書く速さに、チームの理解が追いついていません。スプリントごとに、",
+    "card1Tag": "コンテキストのリセット",
+    "card1Title": "すべてのタスクが断片から始まる",
+    "card1Desc": "エージェントのセッションごとにシステムの一部しか再構築されません。",
+    "card2Tag": "チーム間で異なる認識",
+    "card2Title": "知識がさまざまな場所に分散する",
+    "card2Desc": "コード、ワークフロー、ビジネスの意思決定が乖離していきます。",
+    "card3Tag": "影響の発覚が遅れる",
+    "card3Title": "局所的な変更がシステム全体の変更になる",
+    "card3Desc": "ひとつの判断がAPI、データ、ワークフロー、UI、テストに影響します。",
+    "titleHighlight": "その差は広がっていきます。"
+  },
+  "productModel": {
+    "eyebrow": "生きたブループリント",
+    "title": "ひとつのシステム。",
+    "subtitle": "エンジニアリング向けのアーキテクチャ。運用向けのワークフロー。プロダクト向けのビジネスルール。基盤となるひとつの連携モデル。",
+    "persp1Tag": "エンジニアリング",
+    "persp1Title": "アーキテクチャと依存関係",
+    "persp2Tag": "プロダクト",
+    "persp2Title": "ユーザージャーニーとビジネスルール",
+    "persp3Tag": "オペレーション",
+    "persp3Title": "ワークフローと例外処理",
+    "persp4Tag": "アーキテクチャとデータ",
+    "persp4Title": "サービス、API、情報の流れ",
+    "centerTag": "生きたブループリント",
+    "centerTitle": "システムとともに維持される共有コンテキスト。",
+    "titleHighlight": "あらゆる視点。"
+  },
+  "values": {
+    "card1Tag": "明確性",
+    "card1Title": "システム全体の仕組みを把握する。",
+    "card1Desc": "同じ理解の源泉につながった、各役割に必要なビューを提供します。",
+    "card2Tag": "一貫性",
+    "card2Title": "すべての変更を意図に沿わせる。",
+    "card2Desc": "提案された実装を承認済みのビジネスルールと比較し、システム全体への影響を確認します。",
+    "card3Tag": "統制",
+    "card3Title": "作業の進め方を自由に選ぶ。",
+    "card3Desc": "コーディングツールやモデル、実行環境をまたいで、レビュー済みのコンテキストを一貫して保ちます。",
+    "compatTitle": "使い慣れたツールをそのまま利用。",
+    "compatDesc": "Claude Code、Codex、Cursor、Windsurf、その他のMCPクライアントと同じレビュー済みコンテキストを共有できます。"
+  },
+  "coherence": {
+    "eyebrow": "一貫性チェックの実例",
+    "titlePrefix": "意図を承認し、",
+    "titleHighlight": "実行前に影響を確認する。",
+    "subtitle": "提案された変更が承認済みルールと競合する場合や、他にどこへ影響するかを事前に把握できます。",
+    "approvedTag": "承認済みのビジネス意図",
+    "approvedTitle": "支払いが確認された後にのみ注文を出荷する。",
+    "approvedDesc": "",
+    "proposedTag": "提案された実装",
+    "proposedTitle": "チェックアウト完了直後に注文を出荷対象として解放する。",
+    "proposedDesc": "",
+    "alertTag": "一貫性チェック",
+    "alertTitle": "この変更は承認済みの意図と競合しています。",
+    "alertDesc": "実行前に判断を調整してください。",
+    "impactTag": "変更の影響範囲",
+    "impactTitle": "この変更による影響",
+    "nodes": [
+      "返金ポリシー",
+      "決済API",
+      "顧客向けUI",
+      "通知機能",
+      "受け入れテスト"
+    ]
+  },
+  "persistent": {
+    "eyebrow": "人とエージェントのための永続的コンテキスト",
+    "title": "Think4Everで理解し、どこでも実装する。",
+    "subtitle": "すべてのコーディングエージェントに同じレビュー済みシステムコンテキストを提供します。"
+  },
+  "howItWorks": {
+    "eyebrow": "仕組み",
+    "title": "連携し、レビューし、",
+    "step1Num": "ステップ 1",
+    "step1Title": "連携",
+    "step1Desc": "リポジトリを連携するかプロジェクトをアップロードします。",
+    "step2Num": "ステップ 2",
+    "step2Title": "レビュー",
+    "step2Desc": "システムを熟知した担当者とともにシステムマップを検証します。",
+    "step3Num": "ステップ 3",
+    "step3Title": "変更",
+    "step3Desc": "Think4Ever内で開発するか、承認済みコンテキストをコーディングエージェントへ引き継ぎます。",
+    "titleHighlight": "変更する。"
+  },
+  "demo": {
+    "eyebrow": "製品を見る",
+    "title": "Think4Everの動作を",
+    "subtitle": "既存プロジェクトが検証可能なシステムモデルになる過程と、レビュー済み意図が実装を導く流れをご覧いただけます。",
+    "btnCodeToDesign": "Code → Design",
+    "btnDesignToCode": "Design → Code",
+    "titleHighlight": "両方向で確認。"
+  },
+  "cta": {
+    "title": "触るのが怖いコードベースをアップロードしてください。",
+    "subtitle": "数分で実際の動作と、あらゆる変更がどこに影響するかが見えてきます。",
+    "btn": "プロジェクトを分析 →"
+  },
+  "footer": {
+    "privacy": "プライバシー",
+    "terms": "利用規約",
+    "contact": "お問い合わせ",
+    "faq": "FAQ",
+    "trust": "信頼性とセキュリティ",
+    "copyright": "© 2026 Think4Ever™"
+  },
+  "howItWorksPage": {
+    "heroEyebrow": "仕組み",
+    "heroTitlePrefix": "コードから共通理解へ、",
+    "heroTitleHighlight": "そして一貫した変更へ。",
+    "heroSubtitle": "既存プロジェクトを連携するか、構築すべきシステムを定義します。ひとつのシステムマップをレビューし、共有コンテキストをもとに変更を進めます。",
+    "heroCtaPrimary": "無料で始める →",
+    "heroCtaSecondary": "Code → Designを見る",
+    "heroMicro": "クレジットカード不要 · お使いのエディタ、技術スタック、ツールをそのまま活用",
+    "twoWaysEyebrow": "2つの入口",
+    "twoWaysTitle": "コードまたは意図から始める。",
+    "twoWaysSubtitle": "どちらの道もひとつの生きたブループリントに収束し、人とコーディングエージェントの共有コンテキストになります。",
+    "explorePath1": "Code to Designを詳しく見る",
+    "explorePath2": "Design to Codeを詳しく見る",
+    "path1Tag": "Code → Design",
+    "path1Title": "既存プロジェクトを分析",
+    "path1Desc": "リポジトリを連携またはプロジェクトをアップロードすると、Think4Everが構造、依存関係、ワークフロー、ルールをマッピングします。",
+    "path1Pills": [
+      "アーキテクチャ",
+      "依存関係",
+      "ビジネスフロー"
+    ],
+    "path1BlogLink": "コードベース変更前にエンジニアが必要な5つのビューを見る",
+    "path2Tag": "Design → Code",
+    "path2Title": "新しいシステムを定義",
+    "path2Desc": "コードを書く前に目的、役割、ワークフロー、ルール、受け入れ基準を明確化します。",
+    "path2Pills": [
+      "ビジネス意図",
+      "意思決定",
+      "受け入れ基準"
+    ],
+    "controlEyebrow": "コントロールポイント",
+    "controlTitle": "意図を承認し、実行前に影響を確認する。",
+    "controlSubtitle": "提案された実装を承認済みルールと比較し、変更が波及する範囲を明らかにします。",
+    "controlList": [
+      "暗黙の前提を可視化する",
+      "意図と実装の矛盾を解消する",
+      "コーディングエージェントに根拠あるコンテキストを提供する"
+    ],
+    "approvedTag": "承認済みビジネスルール",
+    "approvedRule": "返金は24時間以内のレビューが必要",
+    "divergence": "実装案は48時間を提案 — レビューが必要です",
+    "proofPills": [
+      "人間による判断",
+      "基準の更新",
+      "エージェント用コンテキスト"
+    ],
+    "ctaTitle": "実際のプロジェクトひとつから始めましょう。",
+    "ctaSubtitle": "エージェントに変更を任せる前に、コードの背後にあるシステムを確認できます。",
+    "metaTitle": "Think4Everの仕組み — コードや意図から生きたブループリントへ",
+    "metaDesc": "Think4Everがコードと設計をつなぐ仕組みをご紹介します。既存のコードベースやビジネス意図から生きたブループリントを作成し、AIコーディングエージェントと開発チームが同じシステム理解を共有したまま正確にシステム変更を進められます。今すぐ無料で開始。"
+  },
+  "codeToDesignPage": {
+    "metaTitle": "あらゆるコードベースを可視化：コードから構成図を生成 | Think4Ever",
+    "metaDesc": "リポジトリを取り込むだけでアーキテクチャ、依存関係、ワークフロー、ビジネスルールの最新マップを自動生成します。複雑なあらゆるコードベースの全体像や変更による影響範囲を数分で正確に把握でき、日々の設計開発や保守、オンボーディングを劇的に効率化します。",
+    "heroEyebrow": "Code → Design",
+    "heroTitlePrefix": "あらゆるコードベースを数分で",
+    "heroTitleHighlight": "理解・可視化する。",
+    "heroSubtitle": "誰もコードを変更する前に、ファイル群をアーキテクチャ、ワークフロー、依存関係、ビジネスルールを備えた共有システムマップに変えます。",
+    "heroCtaPrimary": "無料で始める →",
+    "heroCtaSecondary": "製品デモを見る ↗",
+    "seeSystemEyebrow": "システムを見る",
+    "seeSystemTitle": "単なるコード要約ではなく、システムそのものを見る。",
+    "seeSystemSubtitle": "Think4Everは、リポジトリに散らばった構造と振る舞いをひとつのレビュー可能なモデルへ統合します。",
+    "seeSystemLinkText": "効果的なコードベース可視化が示すべき要素を学ぶ",
+    "seeSystemList": [
+      "アーキテクチャとサービス境界",
+      "依存関係とデータの流れ",
+      "ビジネスワークフローとルール",
+      "システム全体への変更影響"
+    ],
+    "whereHelpsEyebrow": "活用シーン",
+    "whereHelpsTitle": "変更を加える前にその影響を理解する。",
+    "card1Tag": "オンボーディング",
+    "card1Title": "立ち上がりを高速化",
+    "card1Desc": "エンジニアにコード発掘作業の代わりに分かりやすいシステムマップを渡せます。",
+    "card2Tag": "モダナイゼーション",
+    "card2Title": "システム全体への影響を可視化",
+    "card2Desc": "提案された変更が触れる依存関係、ワークフロー、ルールを事前に把握します。",
+    "card3Tag": "エージェント対応",
+    "card3Title": "エージェントにシステム理解を渡す",
+    "card3Desc": "チームがすでに使っているコーディングエージェントへレビュー済みシステムコンテキストを引き継げます。",
+    "quote": "生成された理解は、チームがそれを検証し、修正し、次の変更の指針として使えて初めて価値を持ちます。",
+    "proofPills": [
+      "リポジトリへのアクセスを管理",
+      "人間によるレビュー",
+      "エディタや技術スタックはそのまま"
+    ],
+    "ctaTitle": "プロジェクトの仕組みを推測するのは終わりにしましょう。",
+    "ctaSubtitle": "実際のプロジェクトを連携し、コードの背後にあるシステムを確認してください。"
+  },
+  "designToCodePage": {
+    "metaTitle": "Claude Code・Codex・Cursor向け仕様駆動開発 | Think4Ever",
+    "metaDesc": "承認済みのビジネス意図を生きた仕様へ変換し、Think MCPを通じてThink4EverまたはClaude CodeやCodex、Cursorなど使い慣れたコーディングエージェントで一貫性のある実装を進められます。手戻りを防ぐ開発フローを実現します。",
+    "heroEyebrow": "Design → Code",
+    "heroTitlePrefix": "承認された意図を",
+    "heroTitleHighlight": "一貫性のある実装へ。",
+    "heroSubtitle": "満たすべき要件を定義し、責任者とレビューした上で、共有コンテキストをもとに構築を進めます。",
+    "heroCtaPrimary": "無料で始める →",
+    "heroCtaSecondary": "製品デモを見る ↗",
+    "coherenceEyebrow": "一貫性",
+    "coherenceTitle": "エージェントにはプロンプト以上の情報が必要です。",
+    "coherenceSubtitle": "実装を始める前に、承認済みのルール、関連性、受け入れ基準を提供します。",
+    "coherenceList": [
+      "目的とビジネスルールをレビューする",
+      "アーキテクチャ上の判断を明文化する",
+      "受け入れ基準を実装に結びつける",
+      "実行前に認識のズレを解消する"
+    ],
+    "handoffEyebrow": "レビュー済みの引き継ぎ",
+    "handoffTitle": "システムを承認し、選んだツールで構築する。",
+    "step1Num": "01",
+    "step1Title": "意図を定義",
+    "step1Desc": "目的、役割、ワークフロー、ルール、受け入れ基準を整理します。",
+    "step2Num": "02",
+    "step2Title": "システムをレビュー",
+    "step2Desc": "コードだけが真実になる前に、エンジニアとビジネス責任者が同じシステムを承認します。",
+    "step3Num": "03",
+    "step3Title": "コンテキストをもとに変更",
+    "step3Desc": "Think4Ever内で開発するか、承認済みコンテキストをMCP対応コーディングエージェントへ渡します。",
+    "ctaTitle": "コーディングエージェントにシステム全体を渡しましょう。",
+    "ctaSubtitle": "目的から始め、ブループリントをレビューし、そこから構築を進めましょう。"
+  },
+  "integrationsPage": {
+    "metaTitle": "連携機能 — Think4Ever MCP、エージェントおよび開発ツール",
+    "metaDesc": "レビュー済みのThink4EverシステムコンテキストをClaude Code、Codex、Cursor、WindsurfなどのMCP対応開発ツールやVS Code拡張、APIへ連携し、セッションやモデルをまたいだ一貫した開発体験をすべてのチームに提供します。",
+    "heroEyebrow": "連携機能",
+    "heroTitlePrefix": "すべてのコーディングエージェントに",
+    "heroTitleHighlight": "同じシステムコンテキストを。",
+    "heroSubtitle": "エージェントやモデル、エディタが変わっても理解を一貫して保ちます。",
+    "heroCtaPrimary": "無料で始める →",
+    "heroCtaSecondary": "連携ガイドを見る ↗",
+    "chooseEyebrow": "連携方法を選ぶ",
+    "chooseTitle": "コンテキストはエージェントのセッションを超えて残るべきです。",
+    "card1Tag": "Think MCP",
+    "card1Title": "MCP経由のシステムコンテキスト",
+    "card1Desc": "コードを計画・変更する前に、対応するMCPクライアントへレビュー済みブループリントを公開します。",
+    "card1List": [
+      "Claude Code",
+      "Codex",
+      "CursorとWindsurf"
+    ],
+    "card2Tag": "VS Code",
+    "card2Title": "エディタ内でのシステム理解",
+    "card2Desc": "Think4Ever拡張機能を通じて、システムマップを開発作業のすぐそばに届けます。",
+    "card2List": [
+      "既存エディタのまま作業",
+      "レビュー済みコンテキストを利用",
+      "ワークフローの置き換え不要"
+    ],
+    "card3Tag": "Think API",
+    "card3Title": "ワークフローを連携する",
+    "card3Desc": "Think4EverのAPIと連携ポイントを使い、プロジェクト、ツール、企業プロセスを接続します。",
+    "card3List": [
+      "カスタムワークフロー",
+      "プロジェクト管理システム",
+      "エンタープライズ連携"
+    ],
+    "modelsEyebrow": "モデルの選択",
+    "modelsTitle": "システムを見失わずにモデルを選ぶ。",
+    "modelsSubtitle": "レビュー済みコンテキストを特定のモデルやハーネスから独立させ、適材適所でフロンティアモデルやオープンウェイトモデルを活用できます。",
+    "model1Tag": "フロンティア",
+    "model1Title": "高度な推論",
+    "model1Desc": "曖昧さやシステム全体の判断が求められる場面に適用します。",
+    "model2Tag": "オープンウェイト",
+    "model2Title": "反復可能な作業",
+    "model2Desc": "タスク要件や運用統制に適した領域で活用します。",
+    "ctaTitle": "ツールはそのままに、コンテキストの質を高める。",
+    "ctaSubtitle": "プロジェクトを連携し、ブループリントをレビューして、開発ワークフローに活かしましょう。"
+  },
+  "discoverRole": {
+    "eyebrow": "対象となる方",
+    "title": "あなたの役割を",
+    "highlight": "見つける",
+    "coverCount": "6",
+    "coverWord": "つの役割",
+    "coverText": "まだ気づいていないだけで、Think4Everを必要としています。",
+    "coverCta": "自分の役割を見る",
+    "roleLabel": "役割",
+    "useLabel": "Think4Everの活用方法",
+    "roles": [
+      {
+        "name": "プロダクトマネージャー",
+        "who": "プロダクトオーナー、ビジネスアナリスト、デリバリーマネージャー",
+        "desc": "意図を承認し、その通りに作られたと確信する。",
+        "question": "「リリースされるものは、私たちが承認した内容と一致しているだろうか？」",
+        "openFirst": [
+          "要件",
+          "ビジネスフロー",
+          "ビジネスルール",
+          "UIデザイン"
+        ],
+        "routine": [
+          "要件を承認し、スコープ外の項目のチェックを外します。",
+          "関係者とともに主要なフローとUIプレビューの画面遷移を確認します。",
+          "各ルールの重要度と違反時の挙動を確認し、フェーズごとに構築計画を承認します。"
+        ],
+        "outcome": "承認内容と出荷される製品が一致し、後からの手戻りが減り、ルールからコードまでの追跡が可能になります。",
+        "caption": "Think4Everでの要件レビュー：目標、ユーザー役割、エピックを項目ごとに選択できます。"
+      },
+      {
+        "name": "開発者",
+        "who": "Claude Code、Cursor、Codexなどのエージェントを使うエンジニア",
+        "desc": "すべてのエージェントに製品を説明し直すのをやめる。",
+        "question": "「なぜどのエージェントにも同じ製品の説明を繰り返しているのだろう？」",
+        "openFirst": [
+          "コンセプトマップと要約",
+          "データオブジェクト",
+          "ビジネスルール",
+          "UIデザイン"
+        ],
+        "routine": [
+          "MCP経由でClaude Code、Cursor、またはCodexをプロジェクトに一度接続します。",
+          "コードを書く前に、コンセプト、スキーマ、ルールを取得するようエージェントに指示します。",
+          "引き継いだリポジトリでは、まずブロック要約とフローを読みます。"
+        ],
+        "outcome": "プロンプトの打ち直しや手戻りが減り、エージェントが勝手にスキーマを作り出すのを防ぎ、普段お使いのエディタから未知のコードを1行ずつ読まずに把握できます。",
+        "caption": "VS Code、Cursor、Codex、Gemini CLI、Claude Codeへブループリントを提供するThink MCP Server。"
+      },
+      {
+        "name": "ソフトウェアアーキテクト",
+        "who": "アーキテクト、テックリード",
+        "desc": "あらゆるエージェントで設計方針を徹底する。",
+        "question": "「10体のエージェントがコードを書いているとき、どうすれば設計の一貫性を保てるか？」",
+        "openFirst": [
+          "技術アーキテクチャ",
+          "データオブジェクト",
+          "連携マップ",
+          "コンセプトマップ"
+        ],
+        "routine": [
+          "構築開始前にレイヤー別アーキテクチャとERDをレビューします。",
+          "チームのエージェントをMCPで接続し、全員が同じ仕様を読むようにします。",
+          "変更を承認する前にブループリントで影響を確認し、リリース前にハードニングを実行します。"
+        ],
+        "outcome": "文書化だけでなく実際に強制されるアーキテクチャと、レガシーシステムの安全なリファクタリング・モダナイゼーションを実現します。",
+        "caption": "レイヤー別の技術アーキテクチャ。各ブロックがソースファイルに紐づいています。"
+      },
+      {
+        "name": "経営層・リーダー",
+        "who": "CEO、CIO、CTO、CFO",
+        "desc": "開発内容の統制を失わずにAI開発を拡大する。",
+        "question": "「AI開発への投資に対して、十分な統制と成果を得られているだろうか？」",
+        "openFirst": [
+          "本番環境対応レポート",
+          "要件ドキュメント",
+          "ロードマップフェーズ"
+        ],
+        "routine": [
+          "各リリース候補の準備度スコアと評価ランクを確認します。",
+          "推進しているプログラムのコンセプト要約に目を通します。",
+          "予算確定後ではなく、予算策定前にロードマップフェーズを求めます。"
+        ],
+        "outcome": "チーム、ベンダー、エージェントをまたいだ統制された単一記録、社内に残るナレッジ、監査や顧客対応にすぐ提示できる証跡を手に入れられます。",
+        "caption": "準備度スコア57、不合格・警告・合格チェックを示した本番環境対応レポート。"
+      },
+      {
+        "name": "コンサルティングパートナー",
+        "who": "システムインテグレーター、デリバリーパートナー",
+        "desc": "キックオフから引き継ぎまで、コンテキストを失わない。",
+        "question": "「統制された成果物を納品し、きれいに引き継ぐにはどうすればよいか？」",
+        "openFirst": [
+          "機能アーキテクチャ",
+          "要件ドキュメント",
+          "構築計画"
+        ],
+        "routine": [
+          "最初の1週間で顧客の既存システムをマッピングします。",
+          "スライドではなくブループリント上でスコープとフェーズを合意します。",
+          "コードとともにブループリントと最新の仕様書を引き継ぎます。"
+        ],
+        "outcome": "理解・構造化・構築・統制という再現性のある提供手法を成果として販売できます。知識がチームと去るのではなく顧客企業に残ります。",
+        "caption": "レビュー可能な構築計画：各ステップで構築する画面、API、データと担当エージェントを明示。"
+      },
+      {
+        "name": "品質保証（QA）",
+        "who": "QA、セキュリティ、リスク・コンプライアンス担当",
+        "desc": "コード差分だけでなくシステム全体をレビューする。",
+        "question": "「このシステムは何をすべきなのか、そしてそれを証明できるだろうか？」",
+        "openFirst": [
+          "ビジネスフロー",
+          "ビジネスルール",
+          "役割と権限",
+          "準備度レポート"
+        ],
+        "routine": [
+          "フローの失敗パスとルール違反ケースからテストケースを導出します。",
+          "権限マトリクスに基づき、1つの役割ずつアクセスを検証します。",
+          "データフロー図、セキュリティ図、ハードニングレポートをレビュー証跡として活用します。"
+        ],
+        "outcome": "自分が書いていないコードについてもドキュメント、データフロー、関連ルールが得られ、スキャンログに埋もれることなく重要度順に指摘事項を把握できます。",
+        "caption": "平易な言葉と数式で表されたビジネスルール、重要度、違反時の挙動。"
+      }
+    ],
+    "sub": "ひとつの生きたブループリントに6つの入口。要件、フロー、ルール、データ、アーキテクチャ、画面がつながり続け、各役割がそれぞれの疑問に答えるビューから始められます。",
+    "coverBody": "承認を行うスポンサーからコードを書くエージェントまで、全員が同じレビュー済み記録に基づいて作業します。",
+    "guideLink": "読む：ブループリントを現場で活用する",
+    "panelAlt": "Concept Ready要約：ひとつの意図の段落から作成された75件のブループリント項目",
+    "moreLabel": "最初のクリック先を見る",
+    "openFirstLabel": "生きたブループリントで最初に開く項目",
+    "routineLabel": "簡単な手順",
+    "outcomeLabel": "得られる成果",
+    "startFree": "無料で始める",
+    "fullPlaybook": "詳細プレイブック",
+    "close": "閉じる"
+  },
+  "pricingPage": {
+    "metaTitle": "Think4Ever料金プラン — サブスク不要の従量課金",
+    "metaDesc": "Think4Everの料金体系：無料プランから始められ月額サブスク不要。保持プロジェクトごとに月90クレジットと使った分のAI利用料のみ。個人やフリーランサー向けのThink Newと最大25名対応のチーム向けThink Bigを提供しています。",
+    "heroEyebrow": "料金プラン",
+    "heroTitlePrefix": "触るのが怖いプロジェクトから",
+    "heroTitleHighlight": "始めましょう",
+    "heroSubtitle": "システムを分析し、ブループリントをレビューし、変更影響を確認します。無料で始めて、必要なときにクレジットを購入できます。個人で開発するならThink New、チーム全体をひとつのワークスペースにまとめるならThink Bigをお選びください。",
+    "heroNoFee": "サブスクリプション不要。保持するプロジェクトと利用したAI分だけお支払いいただけます。",
+    "heroCtaPrimary": "無料で始める →",
+    "heroMicro": "無料プランではクレジットカード不要",
+    "noFee": "月額サブスクリプション料金なし",
+    "plan1Tag": "THINK FREE",
+    "plan1Name": "Think Free",
+    "plan1Price": "無料",
+    "plan1Desc": "費用をかける前に、実際のプロダクトの構築、拡張、モダナイズをお試しいただけます。",
+    "plan1Limits": [
+      {
+        "val": "1",
+        "label": "ユーザー"
+      },
+      {
+        "val": "1",
+        "label": "プロジェクト"
+      },
+      {
+        "val": "500",
+        "label": "クレジット"
+      }
+    ],
+    "plan1List": [
+      "500オーケストレーションクレジット（初回のみ）",
+      "1プロジェクト無料",
+      "新規構築、機能拡張、レガシー刷新に対応",
+      "MCP経由でClaude Code、Cursor、Codexを連携",
+      "BYOK（独自モデルの持ち込み）対応",
+      "無料枠を超えたらいつでもアップグレード可能"
+    ],
+    "plan1Btn": "無料で始める",
+    "plan2Tag": "THINK NEW",
+    "plan2Badge": "人気",
+    "plan2Name": "Think New",
+    "plan2Price": "$0.05/クレジット",
+    "plan2Desc": "個人開発者、フリーランサー、スタートアップ創業者向け。",
+    "plan2FeeNote": "保持プロジェクトとAI利用分のみお支払い。1プロジェクトにつき毎月90クレジット（$4.50）",
+    "plan2Limits": [
+      {
+        "val": "1",
+        "label": "ユーザー"
+      },
+      {
+        "val": "10",
+        "label": "プロジェクト"
+      }
+    ],
+    "plan2PacksLabel": "1クレジットあたり$0.05のクレジットパック",
+    "plan2Packs": [
+      {
+        "price": "$25",
+        "credits": "500クレジット"
+      },
+      {
+        "price": "$50",
+        "credits": "1,000クレジット"
+      },
+      {
+        "price": "$75",
+        "credits": "1,500クレジット"
+      },
+      {
+        "price": "$100",
+        "credits": "2,000クレジット"
+      }
+    ],
+    "plan2List": [
+      "専用の企業ワークスペース",
+      "新規構築、機能拡張、レガシー刷新に対応",
+      "MCP経由でClaude Code、Cursor、Codexを連携",
+      "BYOK（独自モデルの持ち込み）対応",
+      "購入したクレジットは翌月へ繰り越し"
+    ],
+    "plan2Btn": "Think Newを始める",
+    "plan3Tag": "THINK BIG",
+    "plan3Badge": "チーム向け",
+    "plan3Name": "Think Big",
+    "plan3Price": "$0.06/クレジット",
+    "plan3Desc": "ひとつの共有ワークスペースで共同リリースする開発チーム向け。",
+    "plan3FeeNote": "保持プロジェクトとAI利用分のみお支払い。1プロジェクトにつき毎月90クレジット（$5.40）",
+    "plan3Limits": [
+      {
+        "val": "25",
+        "label": "ユーザー"
+      },
+      {
+        "val": "25",
+        "label": "プロジェクト"
+      }
+    ],
+    "plan3PacksLabel": "1クレジットあたり$0.06のクレジットパック",
+    "plan3Packs": [
+      {
+        "price": "$180",
+        "credits": "3,000クレジット"
+      },
+      {
+        "price": "$360",
+        "credits": "6,000クレジット"
+      },
+      {
+        "price": "$480",
+        "credits": "8,000クレジット"
+      },
+      {
+        "price": "$960",
+        "credits": "16,000クレジット"
+      }
+    ],
+    "plan3List": [
+      "Think Newのすべてをチーム全体で利用",
+      "25個の共有プロジェクトを持つ1つの企業ワークスペース",
+      "1つの共有プールでクレジットパックを管理",
+      "役割とプロジェクト別アクセス権付きの会社ユーザー追加",
+      "管理者による統制と利用上限設定",
+      "全メンバーがMCP経由で並列コーディング",
+      "優先システムオーケストレーション",
+      "購入したクレジットは翌月へ繰り越し"
+    ],
+    "plan3Btn": "Think Bigを始める",
+    "plan4Tag": "THINK BLUE",
+    "plan4Name": "Think Blue",
+    "plan4Price": "個別見積",
+    "plan4Desc": "高度な環境、大規模運用、専用デプロイを必要とする組織向け。",
+    "plan4Limits": [
+      {
+        "val": "カスタム",
+        "label": "ユーザー"
+      },
+      {
+        "val": "カスタム",
+        "label": "プロジェクト"
+      },
+      {
+        "val": "カスタム",
+        "label": "クレジット"
+      }
+    ],
+    "plan4List": [
+      "エンタープライズチーム規模へ拡張",
+      "プライベートデプロイオプション",
+      "カスタム利用枠とコスト管理",
+      "ステージゲートと信頼度スコアリング",
+      "専任サポートとオンボーディング"
+    ],
+    "plan4Btn": "営業へ問い合わせ",
+    "howEyebrow": "仕組み",
+    "howTitle": "1社につき、1ワークスペース。",
+    "howHighlight": "1つのクレジットプール。",
+    "howSubtitle": "Think NewとThink Bigは企業アカウントです。プロジェクト、ユーザー、クレジットが専用ワークスペースにまとめられるため、個人アカウントに分散しません。",
+    "howSteps": [
+      {
+        "num": "1",
+        "title": "サインアップ",
+        "desc": "登録した担当者が企業管理者になります。"
+      },
+      {
+        "num": "2",
+        "title": "ワークスペースを取得",
+        "desc": "企業専用のサーバーが用意され、すべてのプロジェクト、ユーザー、クレジットがそこに格納されます。"
+      },
+      {
+        "num": "3",
+        "title": "クレジットパックを購入",
+        "desc": "クレジットが必要なときにパックを選択します。各プロジェクトは月90クレジットを使用し、AI作業は実行分だけ消費され、購入クレジットは繰り越されます。"
+      },
+      {
+        "num": "4",
+        "title": "チームを追加",
+        "desc": "Think Bigでは、管理者が会社ユーザーを追加し、役割と閲覧可能なプロジェクトを指定します。全員が共有クレジットから利用します。"
+      }
+    ],
+    "teamsEyebrow": "Think Big",
+    "teamsHeadingHighlight": "Think Big:",
+    "teamsTitle": "同じシステムに取り組むチームのための設計",
+    "teamsSubtitle": "アカウントが分かれると、ワークスペースやクレジットも分断され、他の人がプロジェクトを開けなくなります。Think Bigはチーム全体をひとつの生きたブループリント上にまとめます。",
+    "teamsValues": [
+      {
+        "title": "プロジェクトごとに1つの共有ブループリント",
+        "desc": "全員が同じコンセプト、フロー、ルール、画面をもとに作業するため、設計が食い違いません。"
+      },
+      {
+        "title": "役割とプロジェクト単位のアクセス制御",
+        "desc": "開発者、PM、QAエンジニアなどの役割を割り当て、必要なプロジェクトだけを公開できます。無効化も即座に行えます。"
+      },
+      {
+        "title": "管理者上限付きの共有クレジットプール",
+        "desc": "稼働の多いメンバーは多く、少ないメンバーは少なく使えるため、他人のアカウントにクレジットが塩漬けになりません。"
+      },
+      {
+        "title": "お使いのツールでの並列コーディング",
+        "desc": "各メンバーが自分のClaude Code、Cursor、またはCodexセッションをThink MCPサーバー経由で同じプロジェクトへ接続できます。"
+      },
+      {
+        "title": "必要なときにフリーランサーを招く",
+        "desc": "Think4Ever Marketplaceから採用し、契約終了と同時に失効するプロジェクト限定のアクセス権を付与できます。"
+      }
+    ],
+    "teamsSideCard": {
+      "title": "8名チームの2つの運用方法",
+      "desc": "個別のThink Newアカウント8つと、1つのThink Bigワークスペースとの比較です。",
+      "col1": {
+        "title": "8 × Think New",
+        "workspaces": "8つに分離",
+        "credits": "8アカウントに分散",
+        "projects": "それぞれ個人に固定",
+        "admin": "チーム横断の管理なし",
+        "price": "$0.05"
+      },
+      "col2": {
+        "title": "Think Big",
+        "workspaces": "1つを共有",
+        "credits": "1つの共有プール",
+        "projects": "25個までチーム全体に公開",
+        "admin": "役割、アクセス、上限管理",
+        "price": "$0.06"
+      }
+    },
+    "labelWorkspaces": "ワークスペース",
+    "labelCredits": "クレジット",
+    "labelProjects": "プロジェクト",
+    "labelAdmin": "管理者機能",
+    "labelPrice": "クレジット単価",
+    "labelShared": "共有",
+    "estimateEyebrow": "費用を試算する",
+    "estimateTitle": "月間の見込み費用を確認",
+    "estimateSubtitle": "保持するプロジェクト数と毎月のAI作業量を選択してください。消費量は実際の作業内容と選択したモデルによって変わります。",
+    "estimateProjectsLabel": "保持するプロジェクト数",
+    "estimateProjectsOne": "{n}件のプロジェクト",
+    "estimateProjectsMany": "{n}件のプロジェクト",
+    "estimateProjectsHint": "各プロジェクトは月90クレジットを使用します。Think Freeには無料プロジェクト1件が含まれます。",
+    "estimateLabel": "毎月のAI作業クレジット数",
+    "estimateUnit": "クレジット",
+    "estimateHint": "試算はクレジット単価に基づきます。クレジットはパック単位で購入し、未使用分は繰り越されます。",
+    "estimateFree": "Think Free（1プロジェクト・初回500クレジット）",
+    "estimateNew": "Think New（1ユーザー・最大10プロジェクト）",
+    "estimateBig": "Think Big（最大25ユーザー・25プロジェクト）",
+    "estimateOverFree": "無料枠の上限を超過",
+    "estimateNewMax": "最大10プロジェクト",
+    "estimateNote": "Think NewおよびThink Bigの{projects}分として毎月{credits}クレジットが含まれます",
+    "estimatePerMonth": "/月",
+    "estimatePresets": "参考例",
+    "compareEyebrow": "プランを比較",
+    "compareTitle": "各プランに含まれる機能",
+    "compareColPlan": "プラン",
+    "compareGroupLimits": "プラン上限",
+    "compareValCustom": "カスタム",
+    "compareValNone": "なし",
+    "compareRowSubscription": "サブスクリプション",
+    "compareRowUsers": "ユーザー数",
+    "compareValNewUsers": "1（管理者）",
+    "compareValBigUsers": "最大25（管理者を含む）",
+    "compareRowProjects": "プロジェクト数",
+    "compareValNewProjects": "最大10",
+    "compareValBigProjects": "最大25（共有）",
+    "compareRowProjectFee": "プロジェクト利用料",
+    "compareValFree": "無料",
+    "compareValProjectFee": "各プロジェクト月90クレジット",
+    "compareGroupCredits": "クレジット",
+    "compareRowIncluded": "付属クレジット",
+    "compareValFreeCredits": "500（初回のみ）",
+    "compareRowPerCredit": "クレジット単価",
+    "compareValNewRate": "$0.05",
+    "compareValBigRate": "$0.06",
+    "compareRowPacks": "クレジットパック",
+    "compareValNewPacks": "$25, $50, $75, $100",
+    "compareValBigPacks": "$180, $360, $480, $960",
+    "compareRowPurchased": "購入済みクレジット",
+    "compareValRollOver": "毎月繰り越し",
+    "compareGroupDesign": "設計と構築",
+    "compareRowBuild": "新規構築、機能拡張、レガシー刷新",
+    "compareRowBlueprint": "生きたブループリント：コンセプト、フロー、ルール、データ、アーキテクチャ",
+    "compareRowByok": "BYOK（独自モデルの持ち込み）",
+    "compareRowMcp": "MCP経由でClaude Code、Cursor、Codexを連携",
+    "compareValForEveryMember": "✓ 全メンバー対象",
+    "compareGroupTeam": "チームと管理機能",
+    "compareRowWorkspace": "企業ワークスペース",
+    "compareRowUsersRoles": "役割付き会社ユーザー",
+    "compareRowProjectAccess": "プロジェクト別アクセス",
+    "compareRowSharedPool": "管理者上限付き共有クレジットプール",
+    "compareRowPriority": "優先システムオーケストレーション",
+    "compareGroupEnterprise": "エンタープライズ",
+    "compareRowPrivate": "プライベートデプロイオプション",
+    "compareRowStageGates": "ステージゲートと信頼度スコアリング",
+    "compareRowSupport": "専任サポートとオンボーディング",
+    "limitsEyebrow": "プロジェクト上限",
+    "limitsTitle": "プロジェクト上限に達した場合は次の選択肢があります。",
+    "limitsSubtitle": "ワークスペース内のすべてのプロジェクトは、作成者にかかわらずプラン上限に算入されます。上限はThink Freeが1件、Think Newが10件、Think Bigが25件で固定です。上限に達した際は次の操作が可能です。",
+    "limitsCards": [
+      {
+        "title": "プロジェクトを削除",
+        "desc": "不要になったプロジェクトを削除して枠を空けます。削除されたプロジェクトは6か月間アーカイブされ、課金対象から外れます。"
+      },
+      {
+        "title": "プランをアップグレード",
+        "desc": "Think Newから最大25プロジェクト対応のThink Bigへ移行するか、Think Blueについてご相談ください。"
+      }
+    ],
+    "costEyebrow": "コスト管理",
+    "costTitle": "コンテキストを失わずにモデル選択を統制する。",
+    "costSubtitle": "ブループリントを特定のプロバイダーから独立させます。対応キーを持ち込み、高度な推論は必要な作業だけに使いましょう。",
+    "card1Title": "オーケストレーションクレジット",
+    "card1Desc": "必要なときにパックでクレジットを購入できます。各プロジェクトは月90クレジットを消費し、AI作業は実行内容に応じて消費されます。購入したクレジットは翌月以降に繰り越されます。",
+    "card2Title": "独自のAPIキーを持ち込む",
+    "card2Desc": "すべてのモデル利用をひとつのバンドルに縛るのではなく、利用可能なプロバイダー認証情報を活用できます。",
+    "card3Title": "エンタープライズ統制",
+    "card3Desc": "プライベートデプロイ、カスタム利用統制、サポート要件についてThink4Everと相談できます。",
+    "faqEyebrow": "FAQ",
+    "faqTitle": "料金プランに関するご質問",
+    "faqLinkText": "チュートリアル：Thinkで設計し、Claudeで実装する",
+    "faqItems": [
+      {
+        "q": "月額サブスクリプションはありますか？",
+        "a": "いいえ。Think Free、Think New、Think Bigにサブスクリプションはありません。Think NewおよびThink Bigでは、保持するプロジェクトごとに毎月90クレジットを消費し、AI作業は利用した分だけクレジットを消費します。購入するクレジットパック料金のみお支払いいただきます。Think Freeの1プロジェクトは無料で、Think Blueは組織ごとの個別見積となります。"
+      },
+      {
+        "q": "プロジェクトが毎月クレジットを消費するのはなぜですか？",
+        "a": "各プロジェクトは貴社のホスト型ワークスペース上で稼働します。毎月のプロジェクトクレジットは、ホスティング、保管、チームがすぐ利用できる状態の維持費をカバーします。"
+      },
+      {
+        "q": "プロジェクトクレジットはいつ差し引かれますか？",
+        "a": "プロジェクト作成時にクレジットプールから90クレジットが差し引かれ、その後も毎月同額が差し引かれます。月の途中でプロジェクトを削除しても、日割りのクレジット返還はありません。"
+      },
+      {
+        "q": "アーカイブまたは削除したプロジェクトもクレジットを消費しますか？",
+        "a": "いいえ。アーカイブ済みおよび削除済みのプロジェクトには課金されません。削除したプロジェクトは6か月間アーカイブされます。"
+      },
+      {
+        "q": "クレジットパックの仕組みを教えてください。",
+        "a": "Think Newパックは$25、$50、$75、$100で、1クレジットあたり$0.05です。Think Bigパックは$180、$360、$480、$960で、1クレジットあたり$0.06です。クレジットが必要になったときにパックを購入してください。プロジェクト維持とAI作業の双方が購入したクレジットから消費されます。"
+      },
+      {
+        "q": "Think Bigのクレジット単価が高いのはなぜですか？",
+        "a": "Think Bigクレジットには、共有ワークスペースとクレジットプール、最大25ユーザー、役割とプロジェクト単位のアクセス権限、管理者統制など、チームの共同作業に必要な機能が含まれているためです。"
+      },
+      {
+        "q": "未使用のクレジットは繰り越されますか？",
+        "a": "はい。購入したクレジットは使い切るまで翌月以降へ繰り越されます。Think Freeの500クレジットは初回付与分であり、更新はされません。"
+      },
+      {
+        "q": "クレジットが不足するとどうなりますか？",
+        "a": "次のパックを購入するまでAI作業が一時停止します。プロジェクトの月額クレジットを賄う残高がない場合、そのプロジェクトはクレジットを追加するまで一時停止されます。Think Freeでクレジットを増やすにはThink NewまたはThink Bigへ移行してください。"
+      },
+      {
+        "q": "プロジェクト上限に達するとどうなりますか？",
+        "a": "プロジェクト上限は固定です。既存のプロジェクトを削除して新しく始めるか、上限の高いプランへアップグレードしてください。削除されたプロジェクトは6か月間アーカイブされます。"
+      },
+      {
+        "q": "管理者とは誰ですか？",
+        "a": "最初にサインアップした方です。管理者はユーザー、役割、プロジェクトアクセス、クレジットを管理でき、企業ワークスペース内のすべてのプロジェクトを閲覧できます。"
+      },
+      {
+        "q": "チームメンバーも各自のThink4Everアカウントが必要ですか？",
+        "a": "いいえ。Think Bigでは、管理者がワークスペース内でログインIDと仮パスワード付きの会社ユーザーを作成します。各ユーザーはメールを受け取り、初回サインイン時に自分のパスワードを設定します。個別のサインアップや支払いは不要です。"
+      },
+      {
+        "q": "各チームメンバーは何を見ることができますか？",
+        "a": "各ユーザーは、管理者から割り当てられたプロジェクトと自分が作成したプロジェクトのみ閲覧できます。管理者は会社の全プロジェクトを閲覧できます。"
+      },
+      {
+        "q": "AI利用料は誰が支払いますか？",
+        "a": "すべてのユーザーのAI作業は、会社の共有クレジットプールから支払われます。Think Bigでは、特定のユーザーやプロジェクトが上限を超えて使わないよう管理者が上限を設定できます。"
+      },
+      {
+        "q": "メンバーのアクセス権を削除するにはどうすればよいですか？",
+        "a": "管理者はいつでもユーザーを無効化でき、そのユーザーは即座にアクセス権を失います。"
+      },
+      {
+        "q": "自分のコーディングツールを使えますか？",
+        "a": "はい、すべてのプランで利用できます。Claude Code、Cursor、CodexなどのMCP対応ツールは、Think MCPサーバーを介してThink4Everの設計をもとにご自身のサブスクリプションで実装を行えます。詳細は{link}をご覧ください。"
+      },
+      {
+        "q": "独自のモデルを持ち込めますか？",
+        "a": "はい。すべてのプランがBYOKに対応しているため、すべてのモデル利用をひとつのパッケージにまとめる代わりに、対応プロバイダーの認証情報を利用できます。"
+      },
+      {
+        "q": "Think NewまたはThink Bigのサブスクリプションを利用中です。プランはどうなりますか？",
+        "a": "現在のプランは当面そのまま継続されます。変更が生じる場合は少なくとも60日前までにご連絡し、新料金体系でのお支払い額をご案内します。"
+      }
+    ],
+    "ctaEyebrow": "無料で始める",
+    "ctaTitle": "触るのが怖いコードベースをアップロードしてください。",
+    "ctaSubtitle": "数分で実際の動作と、あらゆる変更がどこに影響するかが見えてきます。",
+    "ctaBtnPrimary": "プロジェクトを分析 →",
+    "ctaBtnSecondary": "営業に相談する",
+    "customerQuote": {
+      "quote": "ソフトウェアを作ることは容易になってきましたが、それを統治（ガバナンス）することは難しくなっています。Think4Everはプロセス全体を透明化し、追跡可能で監査できる状態にします。",
+      "author": "Vernon A. Huerta",
+      "role": "Partner, EY Caribbean Technology Consulting Lead",
+      "link": "EYがThink4Everで一貫性のあるアプリをより迅速に構築する方法を読む"
+    }
+  },
+  "marketplacesPage": {
+    "metaTitle": "Think4Ever Marketplace：AI時代のための外注プラットフォーム",
+    "metaDesc": "AIを活用するフリーランサーとエンタープライズ企業が効率的にプロジェクトを前進させるプラットフォーム。単発タスクの実装からプロジェクト全体の一括外注まで依頼でき、ThinkBrainが要件に基づき作成した提案評価スコアを参考に人材を採用できます。"
+  },
+  "faqPage": {
+    "metaTitle": "Think4Ever FAQ — 生きたブループリント・コード理解・MCP",
+    "metaDesc": "Think4Everの生きたブループリント、Code to Design、Design to Code、変更影響分析、コーディングエージェントとのMCP連携、セキュリティ評価、および無料プランからの導入方法に関するよくある質問と詳しい回答をまとめています。",
+    "heroEyebrow": "よくある質問",
+    "heroTitlePrefix": "プロジェクトを連携する前の",
+    "heroTitleHighlight": "疑問に答えます。",
+    "heroSubtitle": "Think4Everがどのようにシステムの共有理解を作り出し、AI主導の変更へつなげるかをご紹介します。",
+    "heroCtaPrimary": "無料で始める",
+    "heroCtaSecondary": "仕組みを見る",
+    "items": [
+      {
+        "q": "Think4Everの生きたブループリントとは何ですか？",
+        "a": "生きたブループリントとは、永続的でレビュー可能なシステムマップです。アーキテクチャ、依存関係、ワークフロー、ビジネスルール、役割、受け入れ基準を人とコーディングエージェントの双方に向けて結びつけます。"
+      },
+      {
+        "q": "Code → Designとはどういう意味ですか？",
+        "a": "Code → Designは既存プロジェクトから始まります。Think4Everがその構造と関連性を分析し、ファイル間に散在していた理解を検証可能なモデルとして提示します。"
+      },
+      {
+        "q": "Design → Codeとはどういう意味ですか？",
+        "a": "「Design」とは画面デザインだけでなくシステム設計全体を指します。実装を導くべきアーキテクチャ、ワークフロー、データ、役割、ビジネスルール、受け入れ基準が含まれます。"
+      },
+      {
+        "q": "Think4EverはClaude Code、Codex、Cursor、Windsurfを置き換えますか？",
+        "a": "いいえ。チームはThink4Ever内で開発することも、レビュー済みのブループリントを対応する外部コーディングツールのコンテキストとして活用することもできます。"
+      },
+      {
+        "q": "Think4Everは変更影響分析にどのように役立ちますか？",
+        "a": "ブループリントがコンポーネント、依存関係、ワークフロー、ルールを接続しているため、実行前に提案された変更がどこに影響するかを把握できます。"
+      },
+      {
+        "q": "Think4Everはどのようにビジネスの意図を保持しますか？",
+        "a": "チームがビジネスルールと受け入れ基準を承認した上で、実行前に提案された実装とその意図を比較検証できます。"
+      },
+      {
+        "q": "Think MCPとは何ですか？",
+        "a": "Think MCPは、レビュー済みのThink4EverコンテキストをMCP対応コーディングクライアントで利用できるようにする連携レイヤーです。"
+      },
+      {
+        "q": "既存のリポジトリから始められますか？",
+        "a": "はい。Code → Designワークフローはまさに既存プロジェクトの理解と可視化のために設計されています。"
+      },
+      {
+        "q": "新しいビジネス目的から始めることはできますか？",
+        "a": "はい。Design → Codeワークフローは構築すべきシステム定義から始まり、実装前にレビュー済みコンテキストを確立します。"
+      },
+      {
+        "q": "セキュリティやデプロイ要件はどのように評価すればよいですか？",
+        "a": "リポジトリアクセス、モデルプロバイダーのデータフロー、デプロイ要件は環境により異なります。エンタープライズ向け詳細については信頼性とセキュリティの概要をご確認ください。"
+      }
+    ],
+    "ctaTitle": "実際のプロジェクトひとつから始めましょう。",
+    "ctaSubtitle": "既存のリポジトリを連携するか、新しいシステムの目的から始められます。"
+  },
+  "resourcesPage": {
+    "metaTitle": "Think4Ever リソース — 製品動画・ホワイトペーパー・ガイド",
+    "metaDesc": "ソフトウェアの内部構造を正確に理解し、ビジネス意図に沿ってシステムを設計し、レビュー済みの共有コンテキストをもとにAIコーディングエージェントと一貫した構築を進めるための製品デモ動画、技術ホワイトペーパー、および実践ガイド集をまとめてご覧いただけます。",
+    "heroEyebrow": "リソース",
+    "heroTitlePrefix": "コードの背後にある",
+    "heroTitleHighlight": "システムを理解する。",
+    "heroSubtitle": "コードがどのように共有システム理解へと変わり、そのコンテキストがAIによる変更の質をどう高めるかをご覧ください。",
+    "videosEyebrow": "製品紹介動画",
+    "videosTitle": "双方向での動作を動画で確認。",
+    "videosSubtitle": "概念だけの約束ではなく、実際の製品デモンストレーションをご覧いただけます。",
+    "video1Type": "製品デモ · Code → Design",
+    "video1Title": "既存プロジェクトを理解し可視化する",
+    "video1Desc": "Think4Everがソフトウェアコードを取り込み、その背後にあるシステム構造を明らかにする様子をご覧ください。",
+    "video1Link": "動画を見る ↗",
+    "video2Type": "製品デモ · Design → Code",
+    "video2Title": "設計済みシステムから構築する",
+    "video2Desc": "ビジネス上の意図とシステム設計がどのように実装へつながるかをご覧いただけます。",
+    "video2Link": "動画を見る ↗",
+    "thinkingEyebrow": "注目の考え方",
+    "thinkingTitle": "運用モデルを探る。",
+    "guide1Type": "ホワイトペーパー",
+    "guide1Title": "Think Design：エンタープライズ開発向けのAIコーディングハーネスを再定義する",
+    "guide1Desc": "プロンプトからコードへの直接生成を超え、構造化されレビューされたシステムコンテキストへ移行するためのフレームワーク。",
+    "guide1Link": "ホワイトペーパーを読む ↗",
+    "guide2Type": "MCPとエージェントエコシステム",
+    "guide2Title": "ひとつの仕様を、あらゆるエージェントへ",
+    "guide2Desc": "Think4EverとMCPがコーディングエージェント間で一貫したシステムモデルを提供する方法。",
+    "guide2Link": "記事を読む ↗",
+    "perspEyebrow": "エンジニアリングの視点",
+    "perspTitle": "コンテキストを失わずに複雑なソフトウェアを変更する。",
+    "card1Type": "視点",
+    "card1Title": "Think4Ever vs. vibe coding",
+    "card1Desc": "コード生成が容易になったからこそ、システム意図・レビュー・一貫性が重要になる理由。",
+    "card1Link": "記事を読む ↗",
+    "card2Type": "アーキテクチャ",
+    "card2Title": "アーキテクチャファーストのエージェント開発",
+    "card2Desc": "明示的なシステム構造を用いてエージェントによる実装を導く手法。",
+    "card2Link": "記事を読む ↗",
+    "card3Type": "はじめに",
+    "card3Title": "Think4Everの仕組み",
+    "card3Desc": "連携または説明し、ブループリントをレビューし、共有コンテキストで構築します。",
+    "card3Link": "ワークフローを見る →",
+    "card4Type": "エンジニアリングとアーキテクチャ",
+    "card4Title": "実際のコードベースのためのコード可視化",
+    "card4Desc": "複雑なシステムを変更する前にエンジニアが確認すべき5つのビュー。",
+    "card4Link": "ガイドを読む ↗",
+    "ctaTitle": "読む段階から「見る」段階へ進む準備はできましたか？",
+    "ctaSubtitle": "実際のプロジェクトをひとつ取り込み、コードの裏にあるシステムを確かめてみてください。",
+    "cardCaseStudiesType": "導入事例",
+    "cardCaseStudiesTitle": "導入事例",
+    "cardCaseStudiesDesc": "EY、YogiFi、Insignian Homes、そしてセキュリティアナリストがThink4Everで構築前に設計している事例。",
+    "cardCaseStudiesLink": "事例を読む"
+  },
+  "securityPage": {
+    "metaTitle": "Think4Everの信頼性とセキュリティ：統制されたエージェントコンテキスト",
+    "metaDesc": "リポジトリへのアクセス範囲を明確に審査し、人間による意思決定ループと承認プロセスを維持したまま好みの開発ツールを選定できます。モデルプロバイダー間のデータフロー統制やエンタープライズ環境向けの安全なプライベートデプロイ要件にも対応しています。",
+    "heroEyebrow": "信頼性とセキュリティ",
+    "heroTitlePrefix": "エージェントがコードを変更する前に",
+    "heroTitleHighlight": "何を知るかを統制する。",
+    "heroSubtitle": "リポジトリへのアクセス範囲を制限し、システムマップをレビューし、実行前に人間の承認ポイントを保持します。",
+    "heroCtaPrimary": "エンタープライズ要件を相談 →",
+    "heroCtaSecondary": "無料で始める",
+    "principlesEyebrow": "運用原則",
+    "principlesTitle": "コンテキスト、アクセス、実行を統治する。",
+    "card1Tag": "アクセス",
+    "card1Title": "リポジトリアクセスを審査",
+    "card1Desc": "プロジェクトへのアクセスを明示的な手順とし、作業に必要なソースのみを接続します。",
+    "card2Tag": "レビュー",
+    "card2Title": "実行前に意図を承認",
+    "card2Desc": "エージェントのコンテキストになる前に、ブループリントをレビューして修正します。",
+    "card3Tag": "選択の自由",
+    "card3Title": "ツール選択とコンテキストを分離",
+    "card3Desc": "Think4Everを利用するか、MCP経由でレビュー済みコンテキストを対応ツールへ共有します。",
+    "card4Tag": "デプロイ",
+    "card4Title": "プライベート環境について相談",
+    "card4Desc": "エンタープライズプランではプライベートデプロイ、利用統制、サポート要件に対応できます。",
+    "evalEyebrow": "エンタープライズ評価",
+    "evalTitle": "コード周辺の環境全体を評価する。",
+    "evalSubtitle": "運用要件に合わせて、リポジトリアクセス、モデルプロバイダー、デプロイ環境、チーム統制を評価いただけます。",
+    "evalList": [
+      "リポジトリとプロジェクトのアクセス制御",
+      "モデルプロバイダー間のデータフロー",
+      "デプロイトポロジー",
+      "利用統制とサポート体制"
+    ],
+    "reviewTitle": "チームの要件をお聞かせください。",
+    "reviewDesc": "導入前にリポジトリアクセス、モデルプロバイダー、データ取り扱い、デプロイ構成、サポート基準をご相談いただけます。",
+    "ctaTitle": "Think4Everの評価が必要ですか？",
+    "ctaSubtitle": "デプロイ、モデル、ガバナンスに関する要件をチームへお寄せください。"
+  },
+  "registerPage": {
+    "metaTitle": "アカウント作成 — Think4Ever",
+    "metaDesc": "Think4Everの無料アカウントを作成し、既存ソフトウェアプロジェクトのシステム構造解析やビジネス意図からの生きたブループリント設計・開発を今すぐ始めましょう。クレジットカードは不要で、プラン選択前に最初のシステムビューを確認できます。",
+    "title": "AIが変更する前に",
+    "titleHighlight": "システムを見極める。",
+    "subtitle": "アカウントを作成して、プロジェクトの分析またはビジネス意図からの設計を始めましょう。",
+    "benefit1Title": "既存プロジェクトを分析",
+    "benefit1Desc": "GitHub連携、ZIPアップロード、またはコードを共有せずに試せるサンプルから始められます。",
+    "benefit2Title": "ビジネス意図から始める",
+    "benefit2Desc": "満たすべき仕様を定義し、実装前にシステム全体をレビューできます。",
+    "benefit3Title": "お好みのツールで実装",
+    "benefit3Desc": "Claude Code、Codex、CursorなどのMCPクライアントへ承認済みコンテキストを引き継げます。",
+    "cardTitle": "アカウントを作成",
+    "cardSub": "クレジットカード不要。プランを選ぶ前に最初のシステムビューを確認できます。",
+    "btnGoogle": "Googleで続行",
+    "divider": "またはメールで登録",
+    "fullName": "氏名",
+    "workEmail": "勤務先メールアドレス",
+    "password": "パスワード",
+    "passwordHint": "大文字・小文字、数字、記号を含む10文字以上。",
+    "dataRegion": "データリージョン",
+    "termsCheck": "利用規約およびプライバシーポリシーに同意します。",
+    "marketingCheck": "製品アップデートや実践ガイドのメール配信を希望します（任意）。",
+    "btnSubmit": "無料アカウントを作成",
+    "alreadyAccount": "すでにアカウントをお持ちですか？",
+    "signIn": "サインイン"
+  },
+  "onboardingPage": {
+    "metaTitle": "はじめに — ワークフローを選択 | Think4Ever",
+    "metaDesc": "既存プロジェクトのソースコード解析、またはビジネス意図の定義から最適な開始ルートを選択してください。開発チームと各種AIコーディングエージェントが同じ仕様を参照・共有できる生きたブループリントの構築を、今すぐワークスペースで開始しましょう。",
+    "kicker": "Think4Everへようこそ",
+    "step1Title": "何を確認・変更しますか？",
+    "step1Sub": "有用なシステムビューに最も早く到達するルートを選んでください。後から変更できます。",
+    "path1Badge": "おすすめ",
+    "path1Tag": "コード → 理解",
+    "path1Title": "既存プロジェクトを分析",
+    "path1Desc": "プロジェクトを視覚的でレビューしやすいシステムマップに変換します。",
+    "path1Cta": "プロジェクトを分析 →",
+    "path2Tag": "意図 → システム設計",
+    "path2Title": "意図から設計",
+    "path2Desc": "満たすべき仕様を定義し、実装前にシステム全体をレビューします。",
+    "path2Cta": "システムを設計 →",
+    "back": "戻る",
+    "continue": "続行"
+  },
+  "contactPage": {
+    "heroEyebrow": "お問い合わせ",
+    "heroTitlePrefix": "Think4Everチームへ",
+    "heroTitleHighlight": "お問い合わせ。",
+    "heroSubtitle": "詳細をご入力ください。Think4Everの担当者より折り返しご連絡いたします。",
+    "segment": "区分",
+    "firstName": "名",
+    "lastName": "姓",
+    "email": "勤務先メールアドレス",
+    "companyName": "会社名",
+    "companySize": "企業規模",
+    "role": "役職",
+    "primaryNeed": "主な目的（上位5つまで）",
+    "interests": "最も関心のあるテーマは何ですか？",
+    "interestsPlaceholder": "具体的なユースケース、課題、確認したい機能などをお知らせください...",
+    "agree": "プライバシーポリシーに同意し、連絡を受けることに同意します。",
+    "btnSubmit": "お問い合わせを送信",
+    "sending": "送信中...",
+    "officeInfo": "オフィス情報",
+    "hq": "本社",
+    "hqAddress": "161 Bay Street, 27th Floor\nToronto, ON M5J2S1",
+    "emailTitle": "メール",
+    "emailVal": "info@think4ever.com",
+    "successTitle": "お問い合わせありがとうございます。",
+    "successMsg": "メッセージを受け付けました。担当者より追ってご連絡いたします。",
+    "okay": "OK",
+    "metaTitle": "お問い合わせ - Think4Ever",
+    "metaDesc": "コードベース全体の構造理解、生きたブループリントの運用、リアルタイムの変更影響分析、開発チームや各種AIコーディングエージェントとの共有コンテキスト活用、およびエンタープライズ環境への導入についてThink4Everへお気軽にご相談ください。"
+  },
+  "privacyPolicyPage": {
+    "metaTitle": "プライバシーポリシー - Think4Ever",
+    "metaDesc": "Think4Everがウェブサイトおよび各種AIプラットフォームを通じて取得するお客様の個人情報を、どのような目的で収集、利用、開示、保護し、業界標準の安全管理措置のもとで適切に管理するかについて詳しくご説明する公式プライバシーポリシーです。",
+    "heroEyebrow": "法務・プライバシー",
+    "heroTitlePrefix": "Think4Ever ",
+    "heroTitleHighlight": "プライバシーポリシー",
+    "heroSubtitle": "Think4Everのご利用時に当社がデータをどのように収集・利用・保護するかをご説明します。",
+    "effectiveDate": "発効日：2026年4月13日",
+    "lastUpdated": "最終更新日：2026年4月13日",
+    "intro1": "Think4Ever（以下「当社」）をご覧いただきありがとうございます。本プライバシーポリシーは、お客様が当社のウェブサイトを訪問またはサービスをご利用になる際に、当社が個人情報をどのように収集、利用、開示、保護するかを説明するものです。",
+    "intro2": "当サイトをご利用になることで、本プライバシーポリシーに記載された取り扱いに同意されたものとみなされます。本ポリシーをよくお読みください。内容に同意されない場合は、当サイトのご利用をお控えください。",
+    "sec1Title": "1. 収集する情報",
+    "sec1Sub1": "1.1 お客様が直接提供する情報",
+    "sec1Text1": "アカウント作成、お問い合わせフォームの送信、アーリーアクセスの申請、最新情報の購読、または当社との直接のやり取りの際に、お客様が任意で提供する情報を収集します。これには氏名、メールアドレス、企業情報、役職、プロジェクト要件が含まれます。",
+    "sec1Sub2": "1.2 自動的に収集される情報",
+    "sec1Text2": "お客様が当サイトを訪問すると、Cookieおよび類似技術を通じて、IPアドレス、ブラウザの種類、端末情報、OS、参照元URL、操作パターンなどの技術情報を自動的に収集します。",
+    "sec2Title": "2. 情報の利用目的",
+    "sec2Text": "収集した情報は、サービスの提供および改善、リクエストの処理、ユーザー体験の最適化、製品アップデートの通知、セキュリティおよび法令遵守の確保、ならびにアプリケーション性能の分析のために利用します。",
+    "sec3Title": "3. データの共有および開示",
+    "sec3Text": "当社はお客様の個人データを販売いたしません。プラットフォームの運営のみを目的として信頼できる第三者サービスプロバイダー（ホスティング、解析、認証パートナーなど）と共有する場合、または法令により開示が求められる場合に限り情報を共有することがあります。",
+    "sec4Title": "4. データセキュリティおよび保持",
+    "sec4Text": "不正アクセス、改ざん、破壊から個人データを保護するため、業界標準の管理的・技術的・物理的保護措置を実施しています。",
+    "sec5Title": "5. お問い合わせ",
+    "sec5Text": "本プライバシーポリシーに関するご質問やご懸念がある場合は、info@think4ever.com までご連絡ください。"
+  },
+  "termsPage": {
+    "metaTitle": "利用規約 - Think4Ever",
+    "metaDesc": "Think4Ever Global Inc.が提供する自律型ソフトウェア開発およびSDLC管理向けAIプラットフォームと各種サービスの適正な利用条件、知的財産権、コード所有権、品質保証について定めた利用規約です。ご利用開始前にご確認ください。",
+    "heroEyebrow": "法務・利用規約",
+    "heroTitlePrefix": "Think4Ever ",
+    "heroTitleHighlight": "利用規約",
+    "heroSubtitle": "Think4Everをご利用になる前に、本利用規約をよくお読みください。",
+    "effectiveDate": "発効日：2026年6月6日",
+    "lastUpdated": "最終更新日：2026年6月6日",
+    "sec1Title": "1. 規約への同意",
+    "sec1Text": "Think4Ever Global Inc.（以下「Think4Ever」または「当社」）が提供するAIアプリケーション群にアクセスまたは利用することにより、お客様は本利用規約に拘束されることに同意したものとみなされます。本規約に同意されない場合、本サービスにアクセスまたは利用することはできません。",
+    "sec2Title": "2. サービスの内容および適用範囲",
+    "sec2Text": "Think4Everは、ソフトウェア開発ライフサイクル（SDLC）の加速とエンジニアリングワークフローの強化を目的として設計された高度なエージェント型AIプラットフォームを提供します。本プラットフォームは自律的なソフトウェア開発およびSDLC管理専用に設計されています。",
+    "sec3Title": "3. インフラおよびサービス品質",
+    "sec3Text": "Think4Everは自律的な出力における品質の維持に努めています。当社の運用モデルは最上位クラスの大規模言語モデル（LLM）に依拠しており、運用コスト削減のために異なるLLM階層へ勝手に切り替えることはありません。",
+    "sec4Title": "4. ユーザーの義務および許可される利用",
+    "sec4Text": "お客様は適法な目的に限り本サービスを利用することに同意するものとします。悪意のあるコードの生成、エージェントアーキテクチャのリバースエンジニアリングの試み、または適切なエンタープライズ契約なしでの機密性の高い非暗号化個人データの入力を行ってはなりません。",
+    "sec5Title": "5. 知的財産権およびコードの所有権",
+    "sec5Text": "お客様がThink4Everに提供するコード、仕様、データ入力の所有権はすべてお客様に帰属します。システムブループリントおよび生成されたコード出力もお客様の知的財産として保持されます。",
+    "sec6Title": "6. お問い合わせ先",
+    "sec6Text": "本規約に関するご質問は、info@think4ever.com までお問い合わせください。"
+  },
+  "blogPage": {
+    "heroEyebrow": "エンジニアリング・アーキテクチャ",
+    "heroTitlePrefix": "技術考察・フレームワーク・",
+    "heroTitleHighlight": "ホワイトペーパー",
+    "heroSubtitle": "AIを用いたソフトウェア構築のための詳細な技術記事、アーキテクチャパターン、エンジニアリングガイドをご覧ください。",
+    "searchPlaceholder": "記事を検索...",
+    "readMore": "記事を読む →",
+    "readTutorial": "チュートリアルを読む →",
+    "backToArticles": "記事一覧へ戻る",
+    "recommendedReading": "おすすめの記事",
+    "categories": {
+      "all": "すべての記事",
+      "architecture": "アーキテクチャ",
+      "mcp": "Think MCP",
+      "whitepaper": "ホワイトペーパー"
+    },
+    "metaTitle": "Think4Ever ブログ — AIエンジニアリングの知見",
+    "metaDesc": "レビュー済みの共有コンテキストを活用したAI主導のソフトウェア開発に関する技術ホワイトペーパー、アーキテクチャ設計フレームワーク、本番環境対応のハードニング事例、および現場のエンジニアリング知見を深掘りした最新の技術記事を一覧でお読みいただけます。",
+    "zoomedImage": "拡大画像プレビュー"
+  },
+  "contact": {
+    "eyebrow": "お問い合わせ",
+    "titlePrefix": "ともに",
+    "titleHighlight": "構築しましょう。",
+    "title": "お問い合わせ",
+    "subtitle": "詳細をご入力ください。Think4Everの担当者より折り返しご連絡いたします。",
+    "segmentLabel": "区分",
+    "segmentPlaceholder": "区分を選択",
+    "firstNameLabel": "名",
+    "firstNamePlaceholder": "名を入力",
+    "lastNameLabel": "姓",
+    "lastNamePlaceholder": "姓を入力",
+    "emailLabel": "勤務先メールアドレス",
+    "emailPlaceholder": "you@company.com",
+    "companyLabel": "会社名",
+    "companyPlaceholder": "貴社名",
+    "sizeLabel": "企業規模",
+    "sizePlaceholder": "規模を選択",
+    "roleLabel": "役職",
+    "rolePlaceholder": "例：CTO、VP Engineering",
+    "needsLabel": "主な目的（5つまで選択）",
+    "interestsLabel": "最も関心のあるテーマは何ですか？",
+    "interestsPlaceholder": "具体的なユースケース、課題、確認したい機能などをお知らせください...",
+    "thankYou": "貴社のビジネス課題をお知らせいただきありがとうございます。",
+    "agreementPrefix": "当社の",
+    "privacyPolicy": "プライバシーポリシー",
+    "agreementSuffix": "に同意し、担当者からの連絡を受けることに同意します。",
+    "submitBtn": "送信する",
+    "submittingBtn": "送信中...",
+    "requiredError": "この項目は必須です",
+    "requiredSuffix": "は必須です",
+    "invalidEmail": "有効なメールアドレスを入力してください",
+    "minLength": "は最低次の文字数が必要です：",
+    "maxLength": "の上限文字数を超えることはできません：",
+    "characters": "文字",
+    "officeTitle": "オフィス情報",
+    "hqLabel": "本社",
+    "hqAddress": "161 Bay Street, 27th Floor",
+    "hqCity": "Toronto, ON M5J2S1",
+    "emailHeading": "メール",
+    "emailAddress": "info@think4ever.com",
+    "options": {
+      "segment": [
+        "個人開発者",
+        "スタートアップ・新規事業",
+        "ソフトウェア・SaaS企業",
+        "システムインテグレーター / コンサルタント",
+        "エンタープライズ・中堅企業"
+      ],
+      "size": [
+        "1 - 10",
+        "11 - 50",
+        "51 - 200",
+        "500+"
+      ],
+      "needs": [
+        "既存コードの修正と改善",
+        "開発初期段階での適切なアーキテクチャ設計",
+        "ツール統合によるSDLCスタックの簡素化",
+        "AIエージェントや自動化ワークフローの構築",
+        "複雑化してもシステムの一貫性を維持",
+        "システム依存関係と変更影響のリアルタイム把握",
+        "分断された開発による手戻りの削減",
+        "ガバナンス、承認プロセス、統制の強化",
+        "レガシーシステムの安全なモダナイゼーション",
+        "将来利用に向けたThink4Everの評価"
+      ]
+    },
+    "successTitle": "お問い合わせありがとうございます。",
+    "successMsg": "メッセージを受け付けました。担当者より追ってご連絡いたします。",
+    "okay": "OK"
+  },
+  "layout": {
+    "metaTitle": "Think4Ever：仕様駆動AI開発と生きたコードベースマップ",
+    "metaDesc": "アイデアや既存コードを生きたブループリントに変換。AIコーディングエージェントが厳守するアーキテクチャ、ワークフロー、ビジネスルールを一元管理し、Claude Code、Codex、Cursorともシームレスに連携。無料プランで今すぐ開始できます。",
+    "breadcrumbHome": "ホーム"
+  },
+  "notFoundPage": {
+    "eyebrow": "エラー 404",
+    "title": "ページが見つかりません",
+    "description": "お探しのページは存在しないか、移動されました。コードベースの理解と構築に戻りましょう。",
+    "ctaPrimary": "プロジェクトを分析",
+    "ctaSecondary": "ホームへ戻る"
+  },
+  "appsPage": {
+    "metaTitle": "Windows・Android・iOS向けThink4Everアプリ",
+    "metaDesc": "Windows、Android、iOS向けのネイティブThink4Everアプリを無料でダウンロード。お使いの端末上でローカル動作し、ブループリントの確認からビルド追跡、変更承認までWebプラットフォームと同等の全機能をご利用いただけます。",
+    "hero": {
+      "eyebrow": "Think4Everアプリ",
+      "title": "Think4Everをあなたの端末に",
+      "lead": "Windows、Android、iOS向けのネイティブアプリで、Think4Everプラットフォームの全機能をお使いの端末で利用できます。Webプラットフォームと同等の機能をローカルアプリとして実行できます。",
+      "note": "ダウンロード無料。サインインしてすぐ始められます。",
+      "getOnStore": "入手先：",
+      "getOnPlay": "入手先：",
+      "microsoftStore": "Microsoft Store",
+      "googlePlay": "Google Play",
+      "getOnAppStore": "ダウンロード：",
+      "appStore": "App Store",
+      "titlePrefix": "Think4Everを",
+      "titleHighlight": "あなたの端末に"
+    },
+    "benefits": {
+      "eyebrow": "アプリを使うメリット",
+      "title": "場所を問わず、プラットフォームのすべてを",
+      "subtitle": "コードベースの構造化からブループリントの承認まで、think4ever.comで行えるすべての操作がネイティブアプリで動作します。",
+      "items": [
+        {
+          "title": "ローカルでThink4Everを実行",
+          "desc": "ブラウザのタブではなく、お使いの端末上のネイティブアプリとしてThink4Everを利用できます。"
+        },
+        {
+          "title": "Webと同等の機能",
+          "desc": "意図からの設計、既存コードの分析、生きたブループリントのレビュー、変更検証までthink4ever.comと同様に実行できます。"
+        },
+        {
+          "title": "システム全体を見渡す",
+          "desc": "アーキテクチャと依存関係マップ、ワークフロー、UI画面、ビジネスルール、データフロー、API接続をひとつの画面で確認できます。"
+        },
+        {
+          "title": "変更を事前に検証",
+          "desc": "コードが書かれる前に一貫性チェック、影響分析、競合検出がリスクのある変更を警告します。"
+        },
+        {
+          "title": "コーディングエージェントと連携",
+          "desc": "Claude Code、Cursor、Windsurf、CodexなどのMCPクライアントと承認済みコンテキストを共有できます。"
+        },
+        {
+          "title": "外出先でもレビュー",
+          "desc": "Androidのスマートフォンやタブレットからブループリントの確認、ビルドの追跡、変更の承認が行えます。"
+        }
+      ]
+    },
+    "platforms": {
+      "eyebrow": "ダウンロード",
+      "title": "プラットフォームを選択",
+      "windows": {
+        "title": "Think4Ever for Windows",
+        "badge": "Microsoft Store · 無料",
+        "desc": "Windows PC上で動作するThink4Everの完全なマルチエージェント開発プラットフォーム。ツールを切り替えることなく、ひとつの視覚的ワークスペースでアイデアや既存コードを本番環境対応システムへ変えます。",
+        "features": [
+          "ネイティブWindowsアプリ",
+          "アプリの構築・連携・デプロイ状況を可視化",
+          "Webプラットフォームと同等の機能",
+          "Microsoft Store経由でインストールおよび自動更新"
+        ]
+      },
+      "android": {
+        "title": "Think4Ever for Android",
+        "badge": "Google Play · 無料",
+        "desc": "AndroidスマートフォンやタブレットでThink4Everを利用でき、デスクを離れていてもブループリントの確認やビルドの追跡、変更承認を行えます。",
+        "features": [
+          "スマートフォン・タブレット向けネイティブAndroidアプリ",
+          "Webプラットフォームと同等の機能",
+          "Playストアのデータ安全性：第三者とのデータ収集・共有なし"
+        ]
+      },
+      "ios": {
+        "title": "Think4Ever for iOS",
+        "badge": "App Store · 無料",
+        "desc": "iPhoneやiPadでThink4Everを利用でき、デスクを離れていてもブループリントの確認やビルドの追跡、変更承認を行えます。",
+        "features": [
+          "iPhone・iPad向けネイティブiOSアプリ",
+          "Webプラットフォームと同等の機能",
+          "App Storeで無料ダウンロード"
+        ]
+      }
+    },
+    "screenshots": {
+      "eyebrow": "スクリーンショット",
+      "title": "実際のアプリ画面を見る",
+      "subtitle": "各行を横にスクロールするとさらにご覧いただけます。",
+      "windowsTitle": "Windows",
+      "androidTitle": "Android",
+      "iosTitle": "iOS",
+      "windows": [
+        {
+          "src": "/images/apps/win-2.png",
+          "title": "コンセプトマップ"
+        },
+        {
+          "src": "/images/apps/win-3.png",
+          "title": "画面・ブロックアーキテクチャ"
+        },
+        {
+          "src": "/images/apps/win-4.png",
+          "title": "ビジネスフロー"
+        },
+        {
+          "src": "/images/apps/win-5.png",
+          "title": "役割と権限"
+        },
+        {
+          "src": "/images/apps/win-6.png",
+          "title": "UIデザイン"
+        },
+        {
+          "src": "/images/apps/win-7.png",
+          "title": "技術図解"
+        }
+      ],
+      "android": [
+        {
+          "src": "/images/apps/android-phone-1.png",
+          "title": "ビジネスフロー",
+          "type": "tall"
+        },
+        {
+          "src": "/images/apps/android-phone-2.png",
+          "title": "機能アーキテクチャ",
+          "type": "tall"
+        },
+        {
+          "src": "/images/apps/android-phone-3.png",
+          "title": "データオブジェクト",
+          "type": "tall"
+        },
+        {
+          "src": "/images/apps/android-phone-6.png",
+          "title": "コンセプトマップ",
+          "type": "tall"
+        },
+        {
+          "src": "/images/apps/android-phone-7.png",
+          "title": "UIデザイン",
+          "type": "tall"
+        },
+        {
+          "src": "/images/apps/android-tablet-2.png",
+          "title": "タブレット上のプロジェクト",
+          "type": "wide"
+        },
+        {
+          "src": "/images/apps/android-tablet-1.png",
+          "title": "タブレット上のビジネスフロー",
+          "type": "wide"
+        },
+        {
+          "src": "/images/apps/android-tablet-3.png",
+          "title": "タブレット上のコンセプト",
+          "type": "wide"
+        }
+      ],
+      "ios": [
+        {
+          "src": "/images/apps/ios-phone-1.jpg",
+          "title": "サインイン",
+          "type": "tall"
+        },
+        {
+          "src": "/images/apps/ios-phone-2.jpg",
+          "title": "コンセプトマップ",
+          "type": "tall"
+        },
+        {
+          "src": "/images/apps/ios-phone-3.jpg",
+          "title": "機能アーキテクチャ",
+          "type": "tall"
+        },
+        {
+          "src": "/images/apps/ios-phone-4.jpg",
+          "title": "ビジネスフロー",
+          "type": "tall"
+        },
+        {
+          "src": "/images/apps/ios-phone-5.jpg",
+          "title": "UIデザイン",
+          "type": "tall"
+        },
+        {
+          "src": "/images/apps/ios-phone-6.jpg",
+          "title": "データオブジェクト",
+          "type": "tall"
+        },
+        {
+          "src": "/images/apps/ios-phone-7.jpg",
+          "title": "技術図解",
+          "type": "tall"
+        },
+        {
+          "src": "/images/apps/ios-phone-8.jpg",
+          "title": "セキュリティアーキテクチャ",
+          "type": "tall"
+        },
+        {
+          "src": "/images/apps/ios-phone-9.jpg",
+          "title": "マーケットプレイス",
+          "type": "tall"
+        }
+      ]
+    },
+    "steps": {
+      "eyebrow": "はじめに",
+      "title": "3ステップですぐに開始",
+      "items": [
+        {
+          "num": "1",
+          "title": "ダウンロード",
+          "desc": "Microsoft Store、Google Play、またはApp StoreからThink4Everをインストールします。"
+        },
+        {
+          "num": "2",
+          "title": "サインイン",
+          "desc": "お持ちのThink4Everアカウントでサインインするか、無料アカウントを作成します。"
+        },
+        {
+          "num": "3",
+          "title": "プロジェクトを開始",
+          "desc": "リポジトリを連携するか作りたいものを入力し、Think4Everが生成したシステムマップをレビューします。"
+        }
+      ]
+    },
+    "faq": {
+      "eyebrow": "FAQ",
+      "title": "アプリに関するご質問",
+      "items": [
+        {
+          "question": "アプリはWebプラットフォームと同じことがすべてできますか？",
+          "answer": "はい。Windows、Android、iOSアプリはWeb版Think4Everと同じ機能を備えています。"
+        },
+        {
+          "question": "アプリの料金はいくらですか？",
+          "answer": "アプリのダウンロードは無料で、有料プラン向けのアプリ内課金に対応しています。プロジェクト数、ユーザー数、クレジット数はご契約のThink4Everプランに準じます。",
+          "pricingLink": "料金プランを見る。"
+        },
+        {
+          "question": "既存のThink4Everアカウントを使えますか？",
+          "answer": "はい。think4ever.comでお使いのアカウントでそのままサインインできます。"
+        },
+        {
+          "question": "Windows版のシステム要件は何ですか？",
+          "type": "table",
+          "rows": [
+            {
+              "label": "オペレーティングシステム",
+              "value": "Windows 10 バージョン 17763.0 以上"
+            },
+            {
+              "label": "メモリ",
+              "value": "8 GB"
+            },
+            {
+              "label": "ビデオメモリ",
+              "value": "1 GB"
+            },
+            {
+              "label": "DirectX",
+              "value": "バージョン 10"
+            },
+            {
+              "label": "ダウンロードサイズ",
+              "value": "約 41.4 MB"
+            },
+            {
+              "label": "インストール",
+              "value": "Microsoftアカウントにサインインした状態で最大10台のWindows端末にインストール可能"
+            }
+          ]
+        },
+        {
+          "question": "Android版のシステム要件は何ですか？",
+          "type": "table",
+          "rows": [
+            {
+              "label": "オペレーティングシステム",
+              "value": "Android 11 以上"
+            },
+            {
+              "label": "対応端末",
+              "value": "スマートフォンおよびタブレット"
+            }
+          ]
+        },
+        {
+          "question": "iPhoneおよびiPad版のシステム要件は何ですか？",
+          "type": "table",
+          "rows": [
+            {
+              "label": "オペレーティングシステム",
+              "value": "iOS 15.0以降、iPadOS 15.0以降"
+            },
+            {
+              "label": "対応端末",
+              "value": "iPhoneおよびiPad"
+            },
+            {
+              "label": "ダウンロードサイズ",
+              "value": "約 32 MB"
+            },
+            {
+              "label": "言語",
+              "value": "英語"
+            }
+          ]
+        }
+      ]
+    },
+    "cta": {
+      "eyebrow": "Think4Everをダウンロード",
+      "title": "システムを理解する。自信を持って変更する。",
+      "desc": "Windows、Android、またはiOSのネイティブアプリを入手して、今すぐ最初のプロジェクトの構造化を始めましょう。"
+    }
+  },
+  "showcasePage": {
+    "metaTitle": "Think4Everで構築：コミュニティ発アプリ | Think4Ever",
+    "metaDesc": "Think4Everの生きたブループリントをもとにコミュニティメンバーが構築した医療、教育、業務効率化など多彩な実運用アプリをご紹介します。ライブ環境で実際の動作を試し、開発背景や仕組みを確認し、ご自身のアプリもショーケースへ応募できます。"
+  },
+  "customersPage": {
+    "metaTitle": "導入事例 | Think4Ever",
+    "metaDesc": "グローバルコンサルティング企業、スタートアップ創業者、エンタープライズ輸出企業、セキュリティアナリストがThink4Everを活用し、開発前に設計を固めることで高品質かつ信頼して運用できる自社アプリケーションを構築している導入事例をご紹介します。",
+    "stories": {
+      "ey": {
+        "metaTitle": "EY Caribbeanが一貫したアプリを迅速に構築する方法 | 導入事例",
+        "metaDesc": "EY CaribbeanはThink4Everのマルチエージェント設計・開発プラットフォームを活用し、最初の商談からリリースされるコードまでビジネス意図、ポリシー、受け入れ基準を一貫して保持しながら顧客向けソフトウェアを迅速に提供しています。"
+      },
+      "insignianHomes": {
+        "metaTitle": "Insignian HomesがSaaSを自社製CRMへ置き換えた事例 | 導入事例",
+        "metaDesc": "ホームテキスタイル大手の輸出企業Insignian Homesは、Think4Everを用いてCRMを皮切りに既存SaaSツールの自社開発・統合を進め、ライセンス費用の上昇やツール乱立を抑えながら業務プロセスに合う自社システムを構築しています。"
+      },
+      "securityIncidentResponse": {
+        "metaTitle": "設計書ゼロからインシデント対応可能へ | 導入事例",
+        "metaDesc": "開発者兼セキュリティアナリストJake Williams氏が、仕様書のない社内アプリケーションに対するインシデント対応においてThink4Everを用い、コードベースから直接アーキテクチャ図やユーザーフロー・DFDを生成する実践事例をご紹介します。"
+      },
+      "yogifi": {
+        "metaTitle": "YogiFiがThink4Everで指導者ポータルを構築した方法 | 導入事例",
+        "metaDesc": "限られた開発リソースの中でYogiFiの創業者がThink4Everを活用し、Smart Yoga指導者ポータルを要件定義からアーキテクチャ・DB設計・実装・テスト・デプロイまで一貫して構築し、従来の約6倍の速さで市場検証へつなげた事例です。"
+      }
+    }
+  },
+  "contextGap": {
+    "eyebrow": "コンテキストのギャップ",
+    "titleBefore": "AIがコードを書く速さに、チームの",
+    "titleHighlight": "理解が追いついていない",
+    "titleAfter": "。",
+    "caption": "共有システムマップなしで作業する場合とThink4Everで作業する場合の比較",
+    "area": "領域",
+    "withoutTitle": "共有マップなし",
+    "withTitle": "Think4Everあり",
+    "compareShow": "共有マップなしでの作業と比較する",
+    "compareHide": "比較を隠す",
+    "rows": {
+      "context": {
+        "label": "コンテキスト",
+        "without": "すべてのタスクが断片から始まり、各エージェントがシステムの異なる切り口を受け取ります。",
+        "with": "すべてのコーディングエージェントが同じレビュー済みシステムコンテキストを受け取ります。"
+      },
+      "knowledge": {
+        "label": "知識",
+        "without": "コード、ワークフロー、ビジネス上の決定が別々の場所に置かれ、次第に乖離します。",
+        "with": "要件、ルール、フロー、アーキテクチャがひとつの連携モデルに統合されます。"
+      },
+      "changes": {
+        "label": "変更",
+        "without": "局所的な変更が気づかぬうちにシステム全体の変更になります。",
+        "with": "何かを実行する前に影響範囲を把握できます。"
+      },
+      "tools": {
+        "label": "ツール",
+        "without": "すべてのエージェントや新メンバーに製品の説明を繰り返すことになります。",
+        "with": "使い慣れたツールをそのまま利用できます。Claude Code、Cursor、Codexなどが同じブループリントを読み取ります。"
+      }
+    },
+    "cta": "無料で始める",
+    "note": "500クレジット付き無料プラン。クレジットカード不要。"
+  },
+  "whatsNewPage": {
+    "metaTitle": "Think4Everの新着情報 | Think4Ever",
+    "metaDesc": "2025年9月以降のThink4Everの進化を月別にまとめたリリース一覧です。AIを活用したソフトウェアの計画・設計・構築・本番環境対応・共有のために追加された202件におよぶ新機能アップデートを分野別および月別に分かりやすくご確認いただけます。",
+    "eyebrow": "2025年9月 – 2026年12月",
+    "titleLine1": "新着情報",
+    "titleLine2Prefix": "in ",
+    "lead": "以前にthink4everを試したことがありますか？それ以降にできるようになったことを月ごとに分かりやすくまとめました。",
+    "seeLatest": "最新を見る",
+    "downloadPdf": "PDFでダウンロード",
+    "chartAria": "月別の新機能数",
+    "chartHint": "各棒は1か月を表し、高さは追加された新機能の数を示します。棒をクリックするとその月に移動します。",
+    "chartTotal": "{months}か月で{total}件の新機能",
+    "newLabel": "新着",
+    "searchLabel": "機能を検索",
+    "searchPlaceholder": "機能を検索（例: Jira、テーマ、Cursor）",
+    "jumpLabel": "月へ移動",
+    "filterAria": "領域で絞り込み",
+    "filterAll": "すべて",
+    "alsoNew": "その他の新機能",
+    "emptyText": "検索に一致する項目がありません。別の言葉を試すか、",
+    "showEverything": "すべて表示",
+    "categories": {
+      "Run": "実行",
+      "Security": "セキュリティ",
+      "Build": "構築",
+      "Plan": "計画",
+      "Design": "設計",
+      "AI": "AI",
+      "Connect": "連携",
+      "Share": "共有",
+      "Team": "チーム",
+      "Workspace": "ワークスペース",
+      "Marketplace": "マーケットプレイス",
+      "App": "アプリ",
+      "Account": "アカウント"
+    },
+    "results": "{count}件の結果",
+    "clearSearch": "検索をクリア"
+  },
+  "newsTicker": {
+    "label": "最新",
+    "dismiss": "お知らせを閉じる",
+    "ariaLabel": "Think4Everからの最新情報",
+    "items": [
+      {
+        "tag": "移行",
+        "text": "Think4Everは**Anything**アプリの簡単な移行に対応しました",
+        "link": "/tutorials/move-your-anything-app-to-think4ever/"
+      },
+      {
+        "tag": "移行",
+        "text": "Think4Everは**Rocket**アプリの簡単な移行に対応しました",
+        "link": "/tutorials/move-your-rocket-app-to-think4ever/"
+      },
+      {
+        "tag": "新機能",
+        "text": "Think4Everは耐量子暗号（PQC）セキュリティ移行に対応しました",
+        "link": "/tutorials/post-quantum-security-migration/"
+      }
+    ]
+  },
+  "reviewedHandoff": {
+    "eyebrow": "Think4Everへようこそ",
+    "title": "何を確認・",
+    "titleHighlight": "変更しますか？",
+    "subtitle": "有用なシステムビューに最も早く到達するルートを選んでください。後から変更できます。",
+    "recommended": "おすすめ",
+    "steps": [
+      {
+        "category": "コード → 理解",
+        "title": "既存コードを分析",
+        "desc": "プロジェクトを視覚的でレビューしやすいシステムマップに変換します。"
+      },
+      {
+        "category": "コード → 本番環境対応",
+        "title": "本番環境向けハードニング",
+        "desc": "コードベースを取り込んでシステムを構造化した後、レビューエージェントがセキュリティ、構成、信頼性、データ、可観測性、デプロイなどのチェックリストで監査します。"
+      },
+      {
+        "category": "意図 → システム設計",
+        "title": "意図から設計",
+        "desc": "満たすべき仕様を定義し、実装前にシステム全体をレビューします。"
+      }
+    ]
+  },
+  "marketplace": {
+    "hero": {
+      "eyebrow": "Think4Ever Marketplace",
+      "titlePrefix": "AI時代のための",
+      "titleHighlight": "外注マーケットプレイス。",
+      "subtitle": "AIを活用するフリーランサーと企業が仕事を前に進める場所。単発タスクもプロジェクト全体もThink4Ever内で完結。ThinkBrainが募集要項の作成と提案の評価を行い、採用後はリポジトリ共有や環境構築なしで即座にプロジェクト内で作業を開始できます。",
+      "findTalent": "人材を探す",
+      "findWork": "仕事を探す",
+      "topExpertise": "主な専門領域",
+      "exp1": "AI開発",
+      "exp2": "デザイン",
+      "exp3": "システム設計",
+      "exp4": "データサイエンス",
+      "exp5": "マーケティング",
+      "imgAlt": "Think4Ever Marketplaceでのチームコラボレーション",
+      "feat1": "ThinkBrainが募集要項を作成",
+      "feat2": "要件に対して提案を自動スコアリング",
+      "feat3": "アクセス権を完全に統制し契約終了時に自動解除"
+    },
+    "cta": {
+      "g1": "Think Freeプランで無料参加可能",
+      "g2": "ThinkBrainが募集要項と選考質問を作成",
+      "g3": "要件に対して提案をスコアリング",
+      "g4": "アクセス権を統制し契約終了時に自動削除",
+      "eyebrow": "今すぐ始める",
+      "titlePrefix": "最初の求人投稿を",
+      "titleHighlight": "数分で。",
+      "startHiring": "採用を始める",
+      "apply": "人材として登録"
+    },
+    "twoWays": {
+      "title": "2つの",
+      "highlight": "働き方",
+      "card1Title": "タスク単位のフリーランス依頼",
+      "card1Desc": "バックログ項目、モジュールのリファクタリング、カスタムアプリ開発などのタスクを求人として公開し、専門家を採用できます。",
+      "card2Title": "プロジェクト全体の外注",
+      "card2Desc": "設計と開発のプロジェクト全体を外部チームやエージェンシーに委託できます。可視性、監査証跡、アクセス範囲の完全な統制を維持できます。"
+    },
+    "expertise": {
+      "eyebrow": "専門分野を探す",
+      "title": "あらゆる業務に最適な",
+      "highlight": "フリーランサーを見つける",
+      "desc": "AIを活用するフリーランサーやエージェンシーが、単発タスクからフルプロジェクトまであらゆる案件に提案を行います。",
+      "modalDesc": "専門分野を選択してフリーランサーを探す",
+      "cat": {
+        "1": "開発・IT",
+        "2": "AIサービス",
+        "3": "デザイン・クリエイティブ",
+        "4": "営業・マーケティング",
+        "5": "ライティング・翻訳",
+        "6": "管理・カスタマーサポート",
+        "7": "データサイエンス・分析",
+        "9": "エンジニアリング・設計"
+      },
+      "subs": {
+        "WebDevelopment": "Web開発",
+        "MobileDevelopment": "モバイルアプリ開発",
+        "EcommerceDevelopment": "ECサイト構築",
+        "DesktopApplicationDevelopment": "デスクトップアプリ開発",
+        "GameDesignDevelopment": "ゲーム設計・開発",
+        "ScriptsUtilities": "スクリプト・ユーティリティ",
+        "QATesting": "QA・テスト",
+        "WebMobileDesign": "Web・モバイルデザイン",
+        "ProductManagementScrum": "プロダクト管理・スクラム",
+        "BlockchainCryptocurrency": "ブロックチェーン・暗号資産",
+        "DatabaseManagementAdministration": "データベース管理・運用",
+        "ERPCRMSoftware": "ERP/CRMソフトウェア",
+        "InformationSecurityCompliance": "情報セキュリティ・コンプライアンス",
+        "NetworkSystemAdministration": "ネットワーク・システム管理",
+        "DevOpsSolutionArchitecture": "DevOps・ソリューションアーキテクチャ",
+        "AIAgentDevelopment": "AIエージェント開発",
+        "AIAppsIntegration": "AIアプリ・連携",
+        "AIChatbotDevelopment": "AIチャットボット開発",
+        "MachineLearningDeepLearning": "機械学習・深層学習",
+        "GenerativeAIModeling": "生成AIモデリング",
+        "PromptEngineering": "プロンプトエンジニアリング",
+        "AIDataAnnotationTraining": "AIデータアノテーション・学習",
+        "AIContentArt": "AIコンテンツ・アート",
+        "AIAutomationWorkflows": "AI自動化・ワークフロー",
+        "BrandingLogoDesign": "ブランディング・ロゴデザイン",
+        "GraphicEditorialPresentationDesign": "グラフィック・編集・資料デザイン",
+        "ArtIllustration": "アート・イラストレーション",
+        "WebAppDesignUIUX": "Web・アプリデザイン（UI/UX）",
+        "ProductDesign": "プロダクトデザイン",
+        "VideoAnimation": "動画・アニメーション",
+        "MotionGraphics": "モーショングラフィックス",
+        "AudioMusicProduction": "音声・音楽制作",
+        "Photography": "写真撮影",
+        "PerformingArts": "パフォーミングアーツ",
+        "NFTARVRGameArt": "NFT・AR/VR・ゲームアート",
+        "PackagingPrintDesign": "パッケージ・印刷デザイン",
+        "FashionMerchandise": "ファッション・グッズデザイン",
+        "DigitalMarketing": "デジタルマーケティング",
+        "SocialMediaMarketing": "SNSマーケティング",
+        "SEOSearchMarketing": "SEO・検索マーケティング",
+        "LeadGenerationTelemarketing": "リード獲得・テレマーケティング",
+        "MarketingPRBrandStrategy": "マーケティング・PR・ブランド戦略",
+        "EmailMarketingAutomation": "メール・マーケティングオートメーション",
+        "EcommerceMarketing": "ECマーケティング",
+        "MarketingAnalytics": "マーケティング分析",
+        "ContentWriting": "コンテンツ執筆",
+        "SalesMarketingCopywriting": "セールス・マーケティングコピー作成",
+        "EditingProofreading": "編集・校正",
+        "ProfessionalBusinessWriting": "専門・ビジネス文書作成",
+        "TechnicalWriting": "テクニカルライティング",
+        "BookeBookWriting": "書籍・電子書籍執筆",
+        "ScriptwritingCreativeWriting": "脚本・クリエイティブライティング",
+        "TranslationLocalization": "翻訳・ローカライズ",
+        "LanguageTutoringInterpretation": "語学指導・通訳",
+        "VirtualAssistance": "オンラインアシスタント",
+        "DataEntryTranscription": "データ入力・文字起こし",
+        "ProjectManagement": "プロジェクト管理",
+        "MarketResearchProductReviews": "市場調査・製品レビュー",
+        "CustomerServiceTechSupport": "カスタマーサービス・技術サポート",
+        "CommunityManagementModeration": "コミュニティ運営・モデレーション",
+        "EcommerceManagement": "EC店舗運営",
+        "DataAnalysisBusinessIntelligence": "データ分析・BI",
+        "DataVisualization": "データ可視化",
+        "DataExtractionETL": "データ抽出 / ETL",
+        "DataMiningManagement": "データマイニング・管理",
+        "ExperimentationTesting": "検証実験・テスト",
+        "BuildingLandscapeArchitecture": "建築・ランドスケープ設計",
+        "InteriorTradeShowDesign": "インテリア・展示会デザイン",
+        "3DModelingCAD": "3Dモデリング・CAD",
+        "CivilStructuralEngineering": "土木・構造設計",
+        "MechanicalEnergyEngineering": "機械・エネルギー工学",
+        "ElectricalElectronicEngineering": "電気・電子工学",
+        "ChemicalEngineering": "化学工学",
+        "PhysicalSciences": "理学・物理科学",
+        "ContractManufacturing": "受託製造"
+      }
+    },
+    "howItWorks": {
+      "eyebrow": "プラットフォームガイド",
+      "titlePrefix": "利用の",
+      "titleHighlight": "流れ",
+      "subtitle": "Think4Everから離れることなく、AIを活用するフリーランサーやエージェンシーの採用も、次の案件獲得も行えます。",
+      "tabHiring": "採用する方",
+      "tabFinding": "仕事を探す方",
+      "h1Title": "必要な内容を説明",
+      "h1Desc": "短い依頼文を入力すると、ThinkBrainが募集要項、予算、選考質問の草案を作成します。Think4Everプロジェクトを連携して正確な要項を作ることも可能です。プロジェクト連携だけでは誰にもアクセス権は付与されません。",
+      "h2Title": "スコア付きの提案を受領",
+      "h2Desc": "ThinkBrainが要件に対して各提案をスコアリングするため、最適な候補にすぐ辿り着けます。メッセージ送信、候補リスト追加、お見送りもワンクリックで行えます。",
+      "h3Title": "選択したアクセス権限付きで契約を提示",
+      "h3Desc": "フリーランサーの役割、アクセス可能なプロジェクト、アクセス方法（ワークスペースログイン、Claude Code・Codex・Cursor等のツール用プロジェクト限定MCPトークン、または両方）を選びます。プロジェクト接触が不要な業務はアクセス権なしにできます。",
+      "h4Title": "ワークスペース内で作業を完了",
+      "h4Desc": "構築されたすべての成果物は貴社のプロジェクト内に残ります。契約が終了するとアクセス権が削除され、トークンも自動的に失効します。",
+      "w1Title": "無料でサインアップ",
+      "w1Desc": "必要なのは無料のThink4Everアカウント（Think Free）だけです。",
+      "w2Title": "プロフィールを設定",
+      "w2Desc": "肩書き、スキル、経歴を登録します。送信するすべての提案の横にクライアント向けに表示されます。",
+      "w3Title": "案件を探して提案を送信",
+      "w3Desc": "カテゴリ、予算、経験レベルで案件を検索・絞り込みます。アプローチ方針、ご自身の希望単価と期間、選考質問への回答を送信します。",
+      "w4Title": "契約を承諾して開始",
+      "w4Desc": "アクセス環境が自動で準備されます。クライアントのワークスペース内で作業するか、契約に記載のMCP情報を使ってClaude Code、Codex、Cursorから接続します。"
+    },
+    "comparison": {
+      "title": "Think4Ever Marketplaceが選ばれる理由",
+      "col1": "一般的なフリーランス市場",
+      "col2": "Think4Ever Marketplace",
+      "f1": "求人投稿",
+      "t1": "手作業で作成され、曖昧になりがち",
+      "th1": "短いプロンプトからThinkBrainがスコープ・成果物・選考質問付きで起案",
+      "f2": "フリーランサーの選定",
+      "t2": "すべての提案を自分で読み比べる",
+      "th2": "ThinkBrainが要件に対して各提案を自動スコアリング",
+      "f3": "オンボーディング",
+      "t3": "リポジトリ共有と環境構築に数日かかる",
+      "th3": "選んだプロジェクトとツールへの即時アクセス",
+      "f4": "統制",
+      "t4": "外部リポジトリのため可視性が限定的",
+      "th4": "役割ベースアクセス、監査証跡、成果物は自社ワークスペース内に保持",
+      "f5": "料金見積",
+      "t5": "画一的な概算",
+      "th5": "フリーランサーが独自の単価と期間を設定"
+    },
+    "faq": {
+      "eyebrow": "疑問にお答えします",
+      "title": "よくある",
+      "highlight": "質問",
+      "desc": "Think4Ever Marketplaceでの採用と受注について知っておくべきすべての情報。",
+      "q1": "クライアントとフリーランサーの双方にThink4Everアカウントが必要ですか？",
+      "a1": "はい。投稿、応募、メッセージ、契約はすべてThink4Everアカウントを通じて行われます。フリーランサーは無料プランから始められます。",
+      "q2": "求人はどのように投稿しますか？",
+      "a2": "Marketplaceを開き、JobsからPost a jobをクリックします。ThinkBrainに必要な内容を伝えてApply to formをクリックし、詳細を確認して公開します。PRDや作業範囲記述書、デザインを添付することもできます。",
+      "q3": "Think4Everプロジェクトがなくても求人を投稿できますか？",
+      "a3": "はい。作業内容を説明するかPRDを添付して投稿できます。フリーランサーにアクセス権を付与する前に、成果物が保存されて貴社に帰属するようワークスペース内にプロジェクトを作成してください。",
+      "q4": "プロジェクトを求人に連携すると応募者に公開されますか？",
+      "a4": "いいえ。プロジェクト連携はThinkBrainが募集要項の作成と提案評価のために読み取るだけです。アクセス権付き契約を提示しフリーランサーが承諾するまで、誰もアクセスできません。",
+      "q5": "フリーランサーはどのように選ばれますか？",
+      "a5": "ThinkBrainが要件と連携プロジェクトに対してすべての提案を評価し、スコアの理由を説明します。最終決定は貴社が行います。",
+      "q6": "料金とスケジュールはどのように決まりますか？",
+      "a6": "フリーランサー自身が設定します。AIコーディングツールを使った作業速度を最も理解している本人が、画一的なAI試算ではなく独自の単価と期間を提示します。",
+      "q7": "支払いはどのように行われますか？",
+      "a7": "貴社とフリーランサー間で直接行われます。契約上の金額は双方の記録用であり、プラットフォームからの請求ではありません。",
+      "q8": "フリーランサーはどのようなアクセス権を得て、いつ終了しますか？",
+      "a8": "契約で指定した役割、プロジェクト、アクセス種別（ワークスペースログイン、プロジェクト限定MCPトークン、または両方）のみが付与されます。契約終了またはプロジェクト完了時にアクセス権とトークンは自動的に失効します。",
+      "q9": "プロジェクト全体をチームに外注できますか？",
+      "a9": "はい。プロジェクト全体の外注により、設計から開発までをエージェンシーやチームに一任しつつ、可視性・監査証跡・アクセス統制を維持できます。"
+    }
+  }
+}
