@@ -1,0 +1,2067 @@
+{
+  "portalStart": {
+    "startHere": "BÖRJA HÄR",
+    "titleA": "Vad vill du",
+    "titleB": "bygga?",
+    "subMobile": "Beskriv det. Vi designar det och bygger det.",
+    "subDesktop": "Välj en väg, berätta lite och skapa ett konto — din arbetsyta öppnas direkt på det steget, redo att köra.",
+    "signup": "Fortsätt och registrera dig",
+    "haveAccount": "Jag har redan ett konto",
+    "haveAccountShort": "Har du redan ett konto?",
+    "signIn": "Logga in",
+    "installApp": "Eller installera appen",
+    "send": "Skapa min blueprint",
+    "orSignUp": "eller skapa konto gratis med",
+    "google": "Google",
+    "email": "E-post",
+    "finePre": "Genom att fortsätta godkänner du",
+    "terms": "Villkoren",
+    "finePost": "och",
+    "privacy": "Integritetspolicyn",
+    "perk": "Gratisplan med 500 credits",
+    "compactLine": "Gratisplan med 500 credits · Inget kreditkort · Används av EY, YogiFi och Insignian Homes",
+    "phrases": {
+      "p1": "Designa ditt system",
+      "p2": "Generera din UX/UI",
+      "p3": "Kartlägg din kod",
+      "p4": "Levande blueprint",
+      "p5": "Bygg med din AI",
+      "p6": "Granska din kod"
+    },
+    "modeLabel": "Byggläge",
+    "modes": {
+      "design": {
+        "eyebrow": "Intent → Systemdesign",
+        "title": "Designa utifrån intent",
+        "description": "Beskriv vad du vill bygga. Think4Ever förvandlar det till en granskningsbar blueprint med roller, arbetsflöden, regler och acceptanskriterier — och bygger den sedan.",
+        "promptLabel": "Vad vill du bygga?",
+        "placeholder": "En fältserviceapp där tekniker tar emot uppdrag, registrerar reservdelar och avslutar arbetsordrar",
+        "preparing": "Perfekt — vi förbereder din blueprint. Registrera dig så sätter vi igång.",
+        "required": "Du måste ange vad du vill bygga."
+      },
+      "analyze": {
+        "eyebrow": "Kod → Förståelse",
+        "title": "Analysera befintlig kod",
+        "description": "Ta in ett verkligt projekt — en offentlig GitHub-URL nu, eller en ZIP / anslutet repository när du är inloggad. Vi importerar det och kartlägger systemet i en visuell, granskningsbar vy.",
+        "promptLabel": "Beskriv projektets fokusområden eller repository-URL",
+        "placeholder": "t.ex. https://github.com/owner/repository eller beskriv vilka delar av kodbasen du vill förstå och visualisera...",
+        "preparing": "Perfekt — vi kartlägger ditt repository. Registrera dig så sätter vi igång.",
+        "required": "Fokusområden för projektet eller repository-URL krävs."
+      },
+      "harden": {
+        "eyebrow": "Kod → Produktionsklar",
+        "title": "Produktionshärdning",
+        "description": "Importera din kodbas, kartlägg systemet och låt granskningsagenter revidera den mot en checklista för produktionsberedskap: säkerhet, konfiguration, tillförlitlighet, data, observerbarhet, driftsättning med mera.",
+        "promptLabel": "Beskriv särskilda säkerhets- eller arkitekturfrågor",
+        "placeholder": "t.ex. Granskningschecklista för säkerhet, konfiguration, tillförlitlighet, data, observerbarhet och driftsättningsberedskap...",
+        "preparing": "Perfekt — vi förbereder din produktionsgranskning. Registrera dig så sätter vi igång.",
+        "required": "Säkerhets- eller arkitekturfrågor krävs."
+      },
+      "prototype": {
+        "eyebrow": "Idé → Fungerande prototyp",
+        "title": "Snabb prototyp",
+        "description": "Beskriv idén och få en fungerande prototyp byggd direkt från utvecklarsidan. Produktionshärdning och djupare design kan följa senare.",
+        "promptLabel": "Vad ska prototypen göra?",
+        "placeholder": "En vanespårare med dagliga sviter och en veckovis översiktsvy",
+        "preparing": "Perfekt — vi förbereder din prototyp. Registrera dig så sätter vi igång.",
+        "required": "Du måste ange vad prototypen ska göra."
+      }
+    },
+    "noCard": "Inget kreditkort",
+    "seoH1": "Think4Ever förvandlar din idé eller din kod till en levande blueprint.",
+    "seeHowItWorks": "Se hur det fungerar",
+    "proofPre": "Team hos",
+    "proofAnd": "och",
+    "proofPost": "designar innan de bygger med Think4Ever.",
+    "proofLink": "Läs deras berättelser"
+  },
+  "nav": {
+    "language": "Språk",
+    "product": "Produkt",
+    "marketplace": "Marketplace",
+    "howItWorks": "Så fungerar det",
+    "howItWorksDesc": "Anslut, granska, ändra",
+    "codeToDesign": "Kod → Design",
+    "codeToDesignDesc": "Baklängeskonstruera kod till visuella vyer",
+    "designToCode": "Design → Kod",
+    "designToCodeDesc": "Omvandla system till riktig kod",
+    "integrations": "Integrationer",
+    "resources": "Resurser",
+    "resourceLibrary": "Resursbibliotek",
+    "library": "Resursbibliotek",
+    "libraryDesc": "Utforska vår samling av resurser.",
+    "resourceLibraryDesc": "Utforska vår samling av resurser.",
+    "blog": "Blogg",
+    "blogDesc": "Läs de senaste nyheterna och artiklarna.",
+    "productVideos": "Produktvideor",
+    "whitePapers": "White papers och guider",
+    "docs": "Dokumentation",
+    "faq": "Vanliga frågor",
+    "faqDesc": "Vanliga frågor och svar.",
+    "tutorialsBack": "Tillbaka till guider",
+    "recommendedTutorials": "Rekommenderade guider",
+    "pricing": "Priser",
+    "customers": "Kunder",
+    "more": "Mer",
+    "showcase": "Showcase",
+    "signIn": "Logga in",
+    "startFree": "Börja gratis",
+    "docsMenu": {
+      "onboardingTitle": "Kundonboarding",
+      "onboardingDesc": "1 - Kom igång med Think4ever.",
+      "designerTitle": "Think4ever Designer",
+      "designerDesc": "7 - Lär dig kartlägga system.",
+      "workspaceTitle": "Kundarbetsyta",
+      "workspaceDesc": "2 - Hantera din arbetsyta",
+      "developerTitle": "Think4ever Developer",
+      "developerDesc": "8 - Teknisk guide för utvecklare.",
+      "createProjectTitle": "Skapa ett nytt projekt",
+      "createProjectDesc": "3 - Skapa ditt nya projekt.",
+      "mcpTitle": "Think MCP",
+      "mcpDesc": "9 - Claude, Codex och Cursor.",
+      "reverseEngTitle": "Reverse engineering av ett projekt",
+      "reverseEngDesc": "4 - Importera din befintliga kodbas.",
+      "apiTitle": "Think API",
+      "apiDesc": "11 - Hantera tokens programmatiskt.",
+      "productionHardeningTitle": "Produktionshärdning",
+      "productionHardeningDesc": "5 - Bedöm ditt projekts produktionsberedskap.",
+      "portalTitle": "Think4ever Portal",
+      "portalDesc": "12 - Hantera din teamöversikt",
+      "marketplaceTitle": "Marketplace",
+      "marketplaceDesc": "6 - Hitta frilansare, anställ eller bli anställd.",
+      "vscodeTitle": "VS Code-tillägg",
+      "vscodeDesc": "13 - Få åtkomst till T4E i VS Code.",
+      "gapAnalysisTitle": "Gapanalys",
+      "gapAnalysisDesc": "10 - Se vad som är byggt och vad som saknas.",
+      "versionControlTitle": "Versionshantering",
+      "versionControlDesc": "14 - Anslut ett repository och arbeta med grenar."
+    },
+    "tutorialsMenu": {
+      "title": "Guider",
+      "designInThink": {
+        "title": "Designa i Think, koda i Claude",
+        "desc": "Anslut Claude Code och bygg ditt projekt"
+      },
+      "designInThinkCodex": {
+        "title": "Designa i Think, koda i Codex",
+        "desc": "Anslut OpenAI Codex och bygg ditt projekt"
+      },
+      "vibeCodedProductionReady": {
+        "title": "Gör vibe-kodade appar produktionsklara",
+        "desc": "Härda och granska AI-genererad kod för företag"
+      },
+      "addCoDevelopers": {
+        "title": "Lägg till medutvecklare och samarbetspartners",
+        "desc": "Lägg till teammedlemmar som företagsanvändare"
+      },
+      "turnExistingCode": {
+        "title": "Gör befintlig kod till en levande blueprint",
+        "desc": "Analysera ditt repository och skapa designartefakter"
+      },
+      "buildFromIntent": {
+        "title": "Bygg en applikation utifrån intent",
+        "desc": "Utgå från ett affärsresultat för att bygga en app"
+      },
+      "designArtifactsGuide": {
+        "title": "Sätt blueprinten i arbete",
+        "desc": "Så använder du Think4Evers designartefakter genom hela SDLC"
+      },
+      "moveRocketApp": {
+        "title": "Flytta din Rocket-app till Think4Ever",
+        "desc": "Ta med din Rocket-kod och publicera före 31 dec"
+      },
+      "moveAnythingApp": {
+        "title": "Flytta din Anything-app till Think4Ever",
+        "desc": "Ta över din Anything-app och dess Postgres-poster"
+      },
+      "postQuantumMigration": {
+        "title": "Post-kvantsäkerhetsmigrering",
+        "desc": "Hitta och ersätt kvantsårbar kryptografi"
+      }
+    },
+    "apps": "Appar",
+    "whatsNew": "Nyheter",
+    "whatsNewDesc": "Varje ny funktion, månad för månad."
+  },
+  "hero": {
+    "eyebrow": "Äldre kod eller AI-genererad kod skapar blinda fläckar som ingen ser.",
+    "titlePrefix": "Förstå systemet. ",
+    "titleHighlight": "Ändra det med tillförsikt.",
+    "subtitle": "Förvandla en kodbas till en gemensam, granskningsbar systemkarta på några minuter — och håll varje ändring i linje med affärsintent.",
+    "ctaPrimary": "Analysera ett projekt →",
+    "ctaSecondary": "Se demon ↗",
+    "micro": "Inget kreditkort · Behåll dina befintliga kodningsverktyg",
+    "cardOneBadge": "KOD → DESIGN",
+    "cardOneTitle": "Förstå och visualisera ditt system.",
+    "cardOneRepoTag": "BEFINTLIGT PROJEKT",
+    "cardOneRepoName": "appointment-platform",
+    "cardOneBlueprintTag": "LEVANDE BLUEPRINT",
+    "cardOneBlueprintName": "Det sammanlänkade systemet",
+    "cardTwoBadge": "DESIGN → KOD",
+    "cardTwoTitle": "Bygg system trogna mot affärsintent.",
+    "cardTwoIntentTag": "GODKÄNT MÅL",
+    "cardTwoIntentName": "Återbetalningar förblir granskningsbara och synliga för kunden.",
+    "cardTwoImplTag": "IMPLEMENTERING",
+    "cardTwoImplName": "Regel, arbetsflöde och acceptanskriterier",
+    "cardTwoStatus": "✓ mål bevarat",
+    "tabOne": "KOD → DESIGN",
+    "tabTwo": "DESIGN → KOD",
+    "cardOneFooter": "Levande repository-karta synkroniserad i realtid",
+    "cardTwoFooter": "Godkänd intent kontrollerad före kodkörning",
+    "nodeBooking": "Bokning",
+    "nodePayments": "Betalningar",
+    "nodeRefundRule": "Återbetalningsregel",
+    "nodeUI": "UI",
+    "watchDemo": "Se demo"
+  },
+  "problem": {
+    "eyebrow": "Kontextgapet",
+    "title": "AI skriver kod snabbare än ditt team hinner förstå den. Med varje sprint,",
+    "card1Tag": "Kontext nollställs",
+    "card1Title": "Varje uppgift börjar från fragment",
+    "card1Desc": "Varje agentsession återskapar bara en del av systemet.",
+    "card2Tag": "Team ser olika bilder",
+    "card2Title": "Kunskap finns på olika ställen",
+    "card2Desc": "Kod, arbetsflöden och affärsbeslut glider isär.",
+    "card3Tag": "Konsekvenser syns sent",
+    "card3Title": "En lokal ändring blir en systemändring",
+    "card3Desc": "Ett beslut kan påverka API:er, data, arbetsflöden, UI och tester.",
+    "titleHighlight": "växer gapet."
+  },
+  "productModel": {
+    "eyebrow": "Den levande blueprinten",
+    "title": "Ett system.",
+    "subtitle": "Arkitektur för utveckling. Arbetsflöden för drift. Affärsregler för produkt. En sammanhängande modell under ytan.",
+    "persp1Tag": "UTVECKLING",
+    "persp1Title": "Arkitektur och beroenden",
+    "persp2Tag": "PRODUKT",
+    "persp2Title": "Användarresor och affärsregler",
+    "persp3Tag": "DRIFT",
+    "persp3Title": "Arbetsflöden och undantag",
+    "persp4Tag": "ARKITEKTUR & DATA",
+    "persp4Title": "Tjänster, API:er och informationsflöden",
+    "centerTag": "LEVANDE BLUEPRINT",
+    "centerTitle": "Gemensam kontext som följer systemet.",
+    "titleHighlight": "Varje perspektiv."
+  },
+  "values": {
+    "card1Tag": "Tydlighet",
+    "card1Title": "Se hur hela systemet fungerar.",
+    "card1Desc": "Ge varje roll den vy den behöver, kopplad till samma källa till förståelse.",
+    "card2Tag": "Sammanhang",
+    "card2Title": "Håll varje ändring trogen mot intent.",
+    "card2Desc": "Jämför föreslagen implementering med godkända affärsregler och se påverkan på hela systemet.",
+    "card3Tag": "Kontroll",
+    "card3Title": "Välj hur arbetet utförs.",
+    "card3Desc": "Håll granskad kontext konsekvent i alla kodningsverktyg, modeller och körmiljöer.",
+    "compatTitle": "Behåll dina kodningsverktyg.",
+    "compatDesc": "Dela samma granskade kontext med Claude Code, Codex, Cursor, Windsurf och andra MCP-klienter."
+  },
+  "coherence": {
+    "eyebrow": "Sammanhang i praktiken",
+    "titlePrefix": "Godkänn intent. ",
+    "titleHighlight": "Se påverkan före körning.",
+    "subtitle": "Se när en föreslagen ändring krockar med en godkänd regel — och vad annat den påverkar.",
+    "approvedTag": "GODKÄND AFFÄRSINTENT",
+    "approvedTitle": "Skicka ordrar först efter att betalning har bekräftats.",
+    "approvedDesc": "",
+    "proposedTag": "FÖRESLAGEN IMPLEMENTERING",
+    "proposedTitle": "Släpp ordrar för leverans direkt när kassan slutförs.",
+    "proposedDesc": "",
+    "alertTag": "KONSEKVENSKONTROLL",
+    "alertTitle": "Denna ändring krockar med godkänd intent.",
+    "alertDesc": "Lös beslutet före körning.",
+    "impactTag": "ÄNDRINGSPÅVERKAN",
+    "impactTitle": "Berörs av denna ändring",
+    "nodes": [
+      "Återbetalningspolicy",
+      "Betalnings-API",
+      "Kund-UI",
+      "Aviseringar",
+      "Acceptanstester"
+    ]
+  },
+  "persistent": {
+    "eyebrow": "Beständig kontext för människor och agenter",
+    "title": "Förstå i Think4Ever. Koda var som helst.",
+    "subtitle": "Ge varje kodningsagent samma granskade systemkontext."
+  },
+  "howItWorks": {
+    "eyebrow": "Så fungerar det",
+    "title": "Anslut. Granska.",
+    "step1Num": "STEG 1",
+    "step1Title": "Anslut",
+    "step1Desc": "Koppla ett repository eller ladda upp ett projekt.",
+    "step2Num": "STEG 2",
+    "step2Title": "Granska",
+    "step2Desc": "Validera systemkartan tillsammans med dem som känner till den.",
+    "step3Num": "STEG 3",
+    "step3Title": "Ändra",
+    "step3Desc": "Bygg i Think4Ever eller ta med godkänd kontext in i din kodningsagent.",
+    "titleHighlight": "Ändra."
+  },
+  "demo": {
+    "eyebrow": "Se produkten",
+    "title": "Se Think4Ever arbeta i",
+    "subtitle": "Se ett befintligt projekt bli en inspekterbar systemmodell och se sedan granskad systemintent styra implementeringen.",
+    "btnCodeToDesign": "Kod → Design",
+    "btnDesignToCode": "Design → Kod",
+    "titleHighlight": "båda riktningarna."
+  },
+  "cta": {
+    "title": "Ladda upp kodbasen du är rädd för.",
+    "subtitle": "På några minuter ser du hur den faktiskt fungerar — och vad varje ändring skulle beröra.",
+    "btn": "Analysera ett projekt →"
+  },
+  "footer": {
+    "privacy": "Integritet",
+    "terms": "Villkor",
+    "contact": "Kontakt",
+    "faq": "Vanliga frågor",
+    "trust": "Förtroende & Säkerhet",
+    "copyright": "© 2026 Think4Ever™"
+  },
+  "howItWorksPage": {
+    "heroEyebrow": "Så fungerar det",
+    "heroTitlePrefix": "Från kod till gemensam förståelse ",
+    "heroTitleHighlight": "till sammanhängande ändringar.",
+    "heroSubtitle": "Anslut ett befintligt projekt eller definiera vad som ska byggas. Granska en systemkarta och ändra den sedan med gemensam kontext.",
+    "heroCtaPrimary": "Börja gratis →",
+    "heroCtaSecondary": "Utforska Kod → Design",
+    "heroMicro": "Inget kreditkort · Behåll din editor, teknikstack och dina kodningsverktyg",
+    "twoWaysEyebrow": "Två vägar in",
+    "twoWaysTitle": "Börja från kod eller intent.",
+    "twoWaysSubtitle": "Båda vägarna möts i en levande blueprint: gemensam kontext för människor och kodningsagenter.",
+    "explorePath1": "Utforska Kod till design",
+    "explorePath2": "Utforska Design till kod",
+    "path1Tag": "Kod → Design",
+    "path1Title": "Analysera befintligt projekt",
+    "path1Desc": "Anslut ett repository eller ladda upp ett projekt. Think4Ever kartlägger struktur, beroenden, arbetsflöden och regler.",
+    "path1Pills": [
+      "arkitektur",
+      "beroenden",
+      "affärsflöden"
+    ],
+    "path1BlogLink": "Se de fem vyer som utvecklare behöver innan de ändrar en kodbas",
+    "path2Tag": "Design → Kod",
+    "path2Title": "Definiera ett nytt system",
+    "path2Desc": "Fånga mål, roller, arbetsflöden, regler och acceptanskriterier före koden.",
+    "path2Pills": [
+      "affärsintent",
+      "beslut",
+      "acceptanskriterier"
+    ],
+    "controlEyebrow": "Kontrollpunkten",
+    "controlTitle": "Godkänn intent. Se påverkan före körning.",
+    "controlSubtitle": "Jämför föreslagen implementering med godkända regler och avslöja vad ändringen annars påverkar.",
+    "controlList": [
+      "Synliggör dolda antaganden",
+      "Lös konflikter mellan intent och implementering",
+      "Ge kodningsagenter förankrad kontext"
+    ],
+    "approvedTag": "Godkänd affärsregel",
+    "approvedRule": "Återbetalningar kräver granskning inom 24 timmar",
+    "divergence": "Implementeringen föreslår 48 timmar — granskning krävs",
+    "proofPills": [
+      "Mänskligt beslut",
+      "Uppdaterade kriterier",
+      "Agentkontext"
+    ],
+    "ctaTitle": "Börja med ett verkligt projekt.",
+    "ctaSubtitle": "Se systemet bakom koden innan du ber en agent ändra det.",
+    "metaTitle": "Så fungerar Think4Ever — Från kod till levande blueprint",
+    "metaDesc": "Se hur Think4Ever förenar kod och design: utgå från en befintlig kodbas eller affärsintent, skapa en levande blueprint och styr AI-ändringar med precision."
+  },
+  "codeToDesignPage": {
+    "metaTitle": "Visualisera valfri kodbas: arkitekturdiagram | Think4Ever",
+    "metaDesc": "Importera ett repository och få en alltid uppdaterad karta över arkitektur, beroenden, arbetsflöden och affärsregler. Förstå valfri kodbas på några minuter.",
+    "heroEyebrow": "Kod → Design",
+    "heroTitlePrefix": "Förstå och visualisera valfri kodbas ",
+    "heroTitleHighlight": "på några minuter.",
+    "heroSubtitle": "Förvandla filer till en gemensam systemkarta — arkitektur, arbetsflöden, beroenden och affärsregler — innan någon ändrar koden.",
+    "heroCtaPrimary": "Börja gratis →",
+    "heroCtaSecondary": "Se produktdemo ↗",
+    "seeSystemEyebrow": "Se systemet",
+    "seeSystemTitle": "Se systemet — inte ännu en kodsammanfattning.",
+    "seeSystemSubtitle": "Think4Ever binder samman strukturen och beteendet som är utspritt i hela repositoriet till en granskningsbar modell.",
+    "seeSystemLinkText": "Läs vad effektiv kodbasvisualisering bör visa",
+    "seeSystemList": [
+      "Arkitektur och tjänstegränser",
+      "Beroenden och datarörelser",
+      "Affärsarbetsflöden och regler",
+      "Ändringspåverkan över hela systemet"
+    ],
+    "whereHelpsEyebrow": "Var det hjälper",
+    "whereHelpsTitle": "Förstå påverkan av en ändring innan du gör den.",
+    "card1Tag": "Onboarding",
+    "card1Title": "Orientera dig snabbare",
+    "card1Desc": "Ge ingenjörer en systemkarta i stället för ännu en runda av repository-arkeologi.",
+    "card2Tag": "Modernisering",
+    "card2Title": "Avslöja systemomfattande påverkan",
+    "card2Desc": "Se beroenden, arbetsflöden och regler som en föreslagen ändring kan beröra.",
+    "card3Tag": "Agentberedskap",
+    "card3Title": "Ge agenter hela systemet",
+    "card3Desc": "Ta med granskad systemkontext in i den kodningsagent ditt team redan använder.",
+    "quote": "Genererad förståelse blir värdefull när teamet kan granska den, korrigera den och använda den för att styra nästa ändring.",
+    "proofPills": [
+      "Granska repository-åtkomst",
+      "Mänsklig granskning",
+      "Behåll editor och stack"
+    ],
+    "ctaTitle": "Sluta gissa hur projektet fungerar.",
+    "ctaSubtitle": "Anslut ett verkligt projekt och granska systemet bakom koden."
+  },
+  "designToCodePage": {
+    "metaTitle": "Spec-driven utveckling för Claude Code & Codex | Think4Ever",
+    "metaDesc": "Förvandla godkänd affärsintent till en levande specifikation och bygg sedan i Think4Ever eller din egen kodningsagent via Think MCP.",
+    "heroEyebrow": "Design → Kod",
+    "heroTitlePrefix": "Förvandla godkänd intent till ",
+    "heroTitleHighlight": "sammanhängande implementering.",
+    "heroSubtitle": "Definiera vad som måste gälla, granska det med ägarna och bygg sedan med gemensam kontext.",
+    "heroCtaPrimary": "Börja gratis →",
+    "heroCtaSecondary": "Se produktdemo ↗",
+    "coherenceEyebrow": "Sammanhang",
+    "coherenceTitle": "Agenter behöver mer än en prompt.",
+    "coherenceSubtitle": "Ge dem godkända regler, relationer och acceptanskriterier innan implementeringen börjar.",
+    "coherenceList": [
+      "Granska mål och affärsregler",
+      "Gör arkitekturbeslut explicita",
+      "Koppla acceptanskriterier till implementering",
+      "Lös avvikelser före körning"
+    ],
+    "handoffEyebrow": "En granskad överlämning",
+    "handoffTitle": "Godkänn systemet. Bygg i det verktyg du väljer.",
+    "step1Num": "01",
+    "step1Title": "Definiera intent",
+    "step1Desc": "Fånga målet, roller, arbetsflöden, regler och acceptanskriterier.",
+    "step2Num": "02",
+    "step2Title": "Granska systemet",
+    "step2Desc": "Låt teknik- och affärsägare godkänna samma system innan koden blir den enda sanningen.",
+    "step3Num": "03",
+    "step3Title": "Ändra med kontext",
+    "step3Desc": "Bygg i Think4Ever eller ta med godkänd kontext till en MCP-kompatibel kodningsagent.",
+    "ctaTitle": "Ge din kodningsagent hela systemet.",
+    "ctaSubtitle": "Börja med målet. Granska blueprinten. Bygg sedan."
+  },
+  "integrationsPage": {
+    "metaTitle": "Integrationer — Think4Ever MCP, agenter & verktyg",
+    "metaDesc": "Ta med granskad systemkontext från Think4Ever till Claude Code, Codex, Cursor, Windsurf och andra MCP-kompatibla kodningsverktyg.",
+    "heroEyebrow": "Integrationer",
+    "heroTitlePrefix": "Ge varje kodningsagent ",
+    "heroTitleHighlight": "samma systemkontext.",
+    "heroSubtitle": "Håll förståelsen stabil även när agenter, modeller och editorer byts ut.",
+    "heroCtaPrimary": "Börja gratis →",
+    "heroCtaSecondary": "Visa integrationsguider ↗",
+    "chooseEyebrow": "Välj anslutning",
+    "chooseTitle": "Kontext bör överleva agentsessionen.",
+    "card1Tag": "Think MCP",
+    "card1Title": "Systemkontext via MCP",
+    "card1Desc": "Gör den granskade blueprinten tillgänglig för MCP-klienter som stöds innan de planerar eller ändrar kod.",
+    "card1List": [
+      "Claude Code",
+      "Codex",
+      "Cursor och Windsurf"
+    ],
+    "card2Tag": "VS Code",
+    "card2Title": "Förståelse i editorn",
+    "card2Desc": "För systemkartan närmare utvecklingsarbetet med Think4Ever-tillägget.",
+    "card2List": [
+      "Stanna kvar i din editor",
+      "Använd granskad kontext",
+      "Slipp byta arbetsflöde"
+    ],
+    "card3Tag": "Think API",
+    "card3Title": "Anslut ditt arbetsflöde",
+    "card3Desc": "Använd Think4Evers API:er och integrationspunkter för att koppla ihop projekt, verktyg och företagsprocesser.",
+    "card3List": [
+      "Anpassade arbetsflöden",
+      "Projektsystem",
+      "Företagsintegration"
+    ],
+    "modelsEyebrow": "Modellval",
+    "modelsTitle": "Välj modeller utan att förlora systemet.",
+    "modelsSubtitle": "Håll granskad kontext oberoende av en enskild modell eller miljö; använd spetsmodeller eller open-weight-modeller där varje modell passar bäst.",
+    "model1Tag": "Frontier",
+    "model1Title": "Djupt resonemang",
+    "model1Desc": "Använd där tvetydighet och bedömning på systemnivå är avgörande.",
+    "model2Tag": "Open weight",
+    "model2Title": "Repeterbart arbete",
+    "model2Desc": "Använd där uppgiften och driftskontrollen stödjer det.",
+    "ctaTitle": "Behåll dina verktyg. Förbättra deras kontext.",
+    "ctaSubtitle": "Anslut ett projekt, granska blueprinten och ta med den in i ditt kodningsflöde."
+  },
+  "discoverRole": {
+    "eyebrow": "Vem det är till för",
+    "title": "Upptäck din",
+    "highlight": "Roll",
+    "coverCount": "6",
+    "coverWord": "roller",
+    "coverText": "som behöver Think4Ever utan att veta det ännu.",
+    "coverCta": "Hitta din roll",
+    "roleLabel": "Roll",
+    "useLabel": "Hur de använder Think4Ever",
+    "roles": [
+      {
+        "name": "Produktchefer",
+        "who": "Produktägare, affärsanalytiker, leveransansvariga",
+        "desc": "Godkänn intent. Vet att det blev byggt.",
+        "question": "“Kommer det som levereras att stämma med det vi godkände?”",
+        "openFirst": [
+          "Krav",
+          "Affärsflöden",
+          "Affärsregler",
+          "UI-design"
+        ],
+        "routine": [
+          "Godkänn krav och avmarkera det som ligger utanför omfattningen.",
+          "Gå igenom huvudflödena och klicka igenom UI-förhandsgranskningen med intressenter.",
+          "Granska varje regels allvarlighetsgrad och beteende vid överträdelse och godkänn sedan byggplanen fas för fas."
+        ],
+        "outcome": "Det som skeppas stämmer med det godkända, med färre sena överraskningar och spårbarhet från regel till kod.",
+        "caption": "Kravgranskning i Think4Ever: mål, användarroller och epiker, var och en klickbar."
+      },
+      {
+        "name": "Utvecklare",
+        "who": "Utvecklare som jobbar med Claude Code, Cursor, Codex och andra agenter",
+        "desc": "Sluta förklara din produkt om och om igen för varje agent.",
+        "question": "“Varför måste jag förklara denna produkt på nytt för varje agent?”",
+        "openFirst": [
+          "Konceptkarta & sammanfattningar",
+          "Dataobjekt",
+          "Affärsregler",
+          "UI-design"
+        ],
+        "routine": [
+          "Anslut Claude Code, Cursor eller Codex till projektet en gång via MCP.",
+          "Be agenten hämta koncept, schema och regler innan den skriver kod.",
+          "Läs blocksammanfattningar och flöden först i ett ärvt repository."
+        ],
+        "outcome": "Mindre ompromptande och omarbete, agenter som slutar hitta på scheman, och snabbare orientering i okänd kod i den editor du redan använder.",
+        "caption": "Think MCP Server som serverar blueprinten till VS Code, Cursor, Codex, Gemini CLI och Claude Code."
+      },
+      {
+        "name": "Mjukvaruarkitekter",
+        "who": "Arkitekter och tech leads",
+        "desc": "Din arkitektur, efterlevd i varje agent.",
+        "question": "“Hur håller jag ihop designen när tio agenter skriver kod?”",
+        "openFirst": [
+          "Teknisk arkitektur",
+          "Dataobjekt",
+          "Integrationskartor",
+          "Konceptkarta"
+        ],
+        "routine": [
+          "Granska arkitekturen lager för lager och ERD innan bygget börjar.",
+          "Anslut teamets agenter via MCP så att alla läser samma kontrakt.",
+          "Kontrollera påverkan i blueprinten innan du godkänner en ändring och kör härdning före varje release."
+        ],
+        "outcome": "Arkitektur som faktiskt efterlevs, inte bara dokumenteras, samt säker refaktorering och modernisering av äldre system.",
+        "caption": "Teknisk arkitektur per lager, där varje block är länkat till sina källfiler."
+      },
+      {
+        "name": "Företagsledare",
+        "who": "VD, CIO, CTO, CFO",
+        "desc": "Skala AI-utvecklingen utan att tappa kontrollen över vad som byggs.",
+        "question": "“Får vi kontroll och avkastning på det vi lägger på AI-utveckling?”",
+        "openFirst": [
+          "Produktionsberedskapsrapport",
+          "Kravdokument",
+          "Vägkartefaser"
+        ],
+        "routine": [
+          "Kontrollera beredskapspoäng och betyg för varje releasekandidat.",
+          "Läs konceptsammanfattningen för de program du sponsrar.",
+          "Be om vägkartefaser innan budgeten sätts, inte efteråt."
+        ],
+        "outcome": "En styrd historik över team, leverantörer och agenter, kunskap som stannar i bolaget och bevis redo när revisorer eller kunder frågar.",
+        "caption": "Produktionsberedskapsrapport med beredskapspoäng 57 och underkända, varnade samt godkända kontroller."
+      },
+      {
+        "name": "Konsultpartners",
+        "who": "Systemintegratörer och leveranspartners",
+        "desc": "Från kickoff till överlämning utan att förlora kontext.",
+        "question": "“Hur levererar jag ett styrt resultat och lämnar över det rent?”",
+        "openFirst": [
+          "Funktionell arkitektur",
+          "Kravdokument",
+          "Byggplan"
+        ],
+        "routine": [
+          "Kartlägg kundens befintliga system under första veckan.",
+          "Kom överens om omfattning och faser i blueprinten, inte i presentationer.",
+          "Lämna över blueprinten och uppdaterade specifikationer tillsammans med koden."
+        ],
+        "outcome": "En upprepningsbar leveransmetod du kan sälja som resultat: förstå, koda in, bygg, styr. Kunskapen stannar hos kunden i stället för att lämna med teamet.",
+        "caption": "Granskningsbar byggplan: varje steg anger sidor, API:er och data som byggs samt vilken agent som bygger."
+      },
+      {
+        "name": "Kvalitetssäkring (QA)",
+        "who": "QA, säkerhet, risk och efterlevnad",
+        "desc": "Granska systemet, inte bara kodändringarna.",
+        "question": "“Vad var det här tänkt att göra, och kan jag bevisa att det gör det?”",
+        "openFirst": [
+          "Affärsflöden",
+          "Affärsregler",
+          "Roller & behörigheter",
+          "Beredskapsrapport"
+        ],
+        "routine": [
+          "Härled testfall från flödens felvägar och regelbrott.",
+          "Testa åtkomst en roll i taget mot behörighetsmatrisen.",
+          "Använd dataflödesdiagram, säkerhetsdiagram och härdningsrapporten som granskningsbevis."
+        ],
+        "outcome": "Dokumentation, dataflöden och länkade regler för kod du inte skrivit själv, samt fynd rankade efter allvarlighetsgrad.",
+        "caption": "Affärsregler på klartext och som uttryck, med allvarlighetsgrad och vad som händer vid överträdelse."
+      }
+    ],
+    "sub": "En levande blueprint, sex vägar in. Krav, flöden, regler, data, arkitektur och vyer hålls sammanlänkade och varje roll startar i den vy som svarar på dess egna frågor.",
+    "coverBody": "Från sponsorn som godkänner till agenten som skriver koden arbetar alla utifrån samma granskade källa.",
+    "guideLink": "Läs: Sätt blueprinten i arbete",
+    "panelAlt": "Sammanfattning av Concept Ready: 75 blueprint-objekt skapade från ett stycke affärsintent",
+    "moreLabel": "Se deras första klick",
+    "openFirstLabel": "I den levande blueprinten, öppna först",
+    "routineLabel": "En kort rutin",
+    "outcomeLabel": "Vad de får",
+    "startFree": "Börja gratis",
+    "fullPlaybook": "Hela handboken",
+    "close": "Stäng"
+  },
+  "pricingPage": {
+    "metaTitle": "Priser för Think4Ever — Betala bara för det du använder",
+    "metaDesc": "Think4Ever priser: börja gratis utan abonnemang. 90 credits per månad och projekt plus AI-användning. Think New för solo, Think Big för upp till 25 personer.",
+    "heroEyebrow": "Priser",
+    "heroTitlePrefix": "Börja med projektet ",
+    "heroTitleHighlight": "du är rädd för att röra",
+    "heroSubtitle": "Analysera ett system, granska blueprinten och se ändringspåverkan. Börja gratis och köp credits vid behov. Bygg själv med Think New eller samla hela teamet i en arbetsyta med Think Big.",
+    "heroNoFee": "Inget abonnemang. Betala för de projekt du behåller och den AI du använder.",
+    "heroCtaPrimary": "Börja gratis →",
+    "heroMicro": "Inget kreditkort krävs för gratisplanen",
+    "noFee": "Inga månadsavgifter",
+    "plan1Tag": "THINK FREE",
+    "plan1Name": "Think Free",
+    "plan1Price": "Gratis",
+    "plan1Desc": "Bygg, bygg ut eller modernisera något verkligt innan du spenderar en krona.",
+    "plan1Limits": [
+      {
+        "val": "1",
+        "label": "Användare"
+      },
+      {
+        "val": "1",
+        "label": "Projekt"
+      },
+      {
+        "val": "500",
+        "label": "Credits"
+      }
+    ],
+    "plan1List": [
+      "500 orkestreringscredits, engångssumma",
+      "Ditt första projekt är gratis",
+      "Bygg nytt, bygg ut befintligt, modernisera äldre kod",
+      "Anslut Claude Code, Cursor eller Codex via MCP",
+      "BYOK (ta med din egen modell)",
+      "Uppgradera när du växer ur gratisgränserna"
+    ],
+    "plan1Btn": "Börja gratis",
+    "plan2Tag": "THINK NEW",
+    "plan2Badge": "POPULÄR",
+    "plan2Name": "Think New",
+    "plan2Price": "$0.05/credit",
+    "plan2Desc": "För soloutvecklare, frilansare och startup-grundare.",
+    "plan2FeeNote": "Betala för de projekt du behåller och den AI du använder. Varje projekt: 90 credits i månaden ($4.50)",
+    "plan2Limits": [
+      {
+        "val": "1",
+        "label": "Användare"
+      },
+      {
+        "val": "10",
+        "label": "Projekt"
+      }
+    ],
+    "plan2PacksLabel": "Creditpaket à $0.05 per credit",
+    "plan2Packs": [
+      {
+        "price": "$25",
+        "credits": "500 credits"
+      },
+      {
+        "price": "$50",
+        "credits": "1 000 credits"
+      },
+      {
+        "price": "$75",
+        "credits": "1 500 credits"
+      },
+      {
+        "price": "$100",
+        "credits": "2 000 credits"
+      }
+    ],
+    "plan2List": [
+      "Din egen företagsarbetsyta",
+      "Bygg nytt, bygg ut befintligt, modernisera äldre kod",
+      "Anslut Claude Code, Cursor eller Codex via MCP",
+      "BYOK (ta med din egen modell)",
+      "Köpta credits sparas till nästa månad"
+    ],
+    "plan2Btn": "Skaffa Think New",
+    "plan3Tag": "THINK BIG",
+    "plan3Badge": "FÖR TEAM",
+    "plan3Name": "Think Big",
+    "plan3Price": "$0.06/credit",
+    "plan3Desc": "För utvecklingsteam som levererar tillsammans i en gemensam arbetsyta.",
+    "plan3FeeNote": "Betala för de projekt du behåller och den AI du använder. Varje projekt: 90 credits i månaden ($5.40)",
+    "plan3Limits": [
+      {
+        "val": "25",
+        "label": "Användare"
+      },
+      {
+        "val": "25",
+        "label": "Projekt"
+      }
+    ],
+    "plan3PacksLabel": "Creditpaket à $0.06 per credit",
+    "plan3Packs": [
+      {
+        "price": "$180",
+        "credits": "3 000 credits"
+      },
+      {
+        "price": "$360",
+        "credits": "6 000 credits"
+      },
+      {
+        "price": "$480",
+        "credits": "8 000 credits"
+      },
+      {
+        "price": "$960",
+        "credits": "16 000 credits"
+      }
+    ],
+    "plan3List": [
+      "Allt i Think New, för hela teamet",
+      "En företagsarbetsyta med 25 gemensamma projekt",
+      "Creditpaket i en gemensam pott",
+      "Lägg till företagsanvändare med roller och projektåtkomst",
+      "Administratörskontroller och användningstak",
+      "Varje medlem kodar parallellt via MCP",
+      "Prioriterad systemorkestrering",
+      "Köpta credits sparas till nästa månad"
+    ],
+    "plan3Btn": "Skaffa Think Big",
+    "plan4Tag": "THINK BLUE",
+    "plan4Name": "Think Blue",
+    "plan4Price": "Anpassat",
+    "plan4Desc": "För organisationer med avancerade miljöer, större skala och skräddarsydd driftsättning.",
+    "plan4Limits": [
+      {
+        "val": "Anpassat",
+        "label": "Användare"
+      },
+      {
+        "val": "Anpassat",
+        "label": "Projekt"
+      },
+      {
+        "val": "Anpassat",
+        "label": "Credits"
+      }
+    ],
+    "plan4List": [
+      "Skala upp till företagsteam",
+      "Alternativ för privat driftsättning",
+      "Anpassade användningspooler och kostnadskontroll",
+      "Stage gates och konfidenspoäng",
+      "Dedikerad support och onboarding"
+    ],
+    "plan4Btn": "Kontakta sälj",
+    "howEyebrow": "Så fungerar det",
+    "howTitle": "Ett företag. En arbetsyta.",
+    "howHighlight": "En pott med credits.",
+    "howSubtitle": "Think New och Think Big är företagskonton. Era projekt, användare och credits bor tillsammans i er egen arbetsyta så inget sprids över personliga konton.",
+    "howSteps": [
+      {
+        "num": "1",
+        "title": "Registrera dig",
+        "desc": "Den som registrerar kontot blir företagsadministratör."
+      },
+      {
+        "num": "2",
+        "title": "Få er arbetsyta",
+        "desc": "Företaget får en egen server. Alla projekt, användare och credits ligger där."
+      },
+      {
+        "num": "3",
+        "title": "Köp ett creditpaket",
+        "desc": "Välj ett paket när du behöver credits. Varje projekt använder 90 credits i månaden, AI-arbete förbrukar löpande och köpta credits rullar vidare."
+      },
+      {
+        "num": "4",
+        "title": "Lägg till ditt team",
+        "desc": "I Think Big lägger administratören till användare, väljer roll och bestämmer vilka projekt var och en kan öppna. Alla drar ur den gemensamma potten."
+      }
+    ],
+    "teamsEyebrow": "Think Big",
+    "teamsHeadingHighlight": "Think Big:",
+    "teamsTitle": "Byggt för team som jobbar på samma system",
+    "teamsSubtitle": "Separata konton betyder separata arbetsytor, uppdelade credits och projekt ingen annan kan öppna. Think Big samlar hela teamet i en levande blueprint.",
+    "teamsValues": [
+      {
+        "title": "En delad blueprint per projekt",
+        "desc": "Alla arbetar utifrån samma koncept, flöden, regler och skärmar så att designen inte glider isär."
+      },
+      {
+        "title": "Roller och åtkomst per projekt",
+        "desc": "Ge varje person en roll som Utvecklare, Projektledare eller QA-ingenjör och öppna bara de projekt de behöver. Inaktivera vem som helst direkt."
+      },
+      {
+        "title": "Gemensam pott med tak",
+        "desc": "Aktiva medlemmar använder mer och lugnare mindre, så inga credits ligger låsta på någon annans konto."
+      },
+      {
+        "title": "Parallell kodning med dina verktyg",
+        "desc": "Varje medlem ansluter sin egen Claude Code-, Cursor- eller Codex-session till samma projekt via Think MCP-servern."
+      },
+      {
+        "title": "Ta in frilansare vid behov",
+        "desc": "Anlita via Think4Ever Marketplace och ge frilansare avgränsad åtkomst som upphör när kontraktet tar slut."
+      }
+    ],
+    "teamsSideCard": {
+      "title": "Ett team på 8, två vägar",
+      "desc": "Vad ert team får med separata Think New-konton jämfört med en gemensam Think Big-arbetsyta.",
+      "col1": {
+        "title": "8 × Think New",
+        "workspaces": "8 separata",
+        "credits": "Uppdelat på 8 konton",
+        "projects": "Varje låst till en person",
+        "admin": "Ingen över teamet",
+        "price": "$0.05"
+      },
+      "col2": {
+        "title": "Think Big",
+        "workspaces": "1 gemensam",
+        "credits": "En gemensam pott",
+        "projects": "25, öppna för hela teamet",
+        "admin": "Roller, åtkomst, tak",
+        "price": "$0.06"
+      }
+    },
+    "labelWorkspaces": "Arbetsytor",
+    "labelCredits": "Credits",
+    "labelProjects": "Projekt",
+    "labelAdmin": "Administratör",
+    "labelPrice": "Pris per credit",
+    "labelShared": "Delad",
+    "estimateEyebrow": "Beräkna din kostnad",
+    "estimateTitle": "Se vad du skulle betala per månad",
+    "estimateSubtitle": "Välj hur många projekt du behåller och hur mycket AI-arbete du gör. Förbrukningen beror på uppgiften och de modeller du väljer.",
+    "estimateProjectsLabel": "Projekt du behåller",
+    "estimateProjectsOne": "{n} projekt",
+    "estimateProjectsMany": "{n} projekt",
+    "estimateProjectsHint": "Varje projekt använder 90 credits i månaden. Think Free inkluderar 1 projekt kostnadsfritt.",
+    "estimateLabel": "Credits av AI-arbete per månad",
+    "estimateUnit": "credits",
+    "estimateHint": "Uppskattningar bygger på pris per credit. Du köper credits i paket, och oanvända rullar vidare.",
+    "estimateFree": "Think Free, 1 projekt och 500 credits en gång",
+    "estimateNew": "Think New, 1 användare, upp till 10 projekt",
+    "estimateBig": "Think Big, upp till 25 användare och 25 projekt",
+    "estimateOverFree": "Över gratisgränsen",
+    "estimateNewMax": "Upp till 10 projekt",
+    "estimateNote": "Inkluderar {credits} credits i månaden för {projects} i Think New och Think Big",
+    "estimatePerMonth": "/månad",
+    "estimatePresets": "Exempelbelopp",
+    "compareEyebrow": "Jämför planer",
+    "compareTitle": "Allt som ingår i varje plan",
+    "compareColPlan": "Plan",
+    "compareGroupLimits": "Plangränser",
+    "compareValCustom": "Anpassat",
+    "compareValNone": "Inga",
+    "compareRowSubscription": "Abonnemang",
+    "compareRowUsers": "Användare",
+    "compareValNewUsers": "1 (administratör)",
+    "compareValBigUsers": "Upp till 25, inklusive administratören",
+    "compareRowProjects": "Projekt",
+    "compareValNewProjects": "Upp till 10",
+    "compareValBigProjects": "Upp till 25, delade",
+    "compareRowProjectFee": "Projektavgift",
+    "compareValFree": "Gratis",
+    "compareValProjectFee": "90 credits per månad och projekt",
+    "compareGroupCredits": "Credits",
+    "compareRowIncluded": "Inkluderade credits",
+    "compareValFreeCredits": "500, engångsbelopp",
+    "compareRowPerCredit": "Pris per credit",
+    "compareValNewRate": "$0.05",
+    "compareValBigRate": "$0.06",
+    "compareRowPacks": "Creditpaket",
+    "compareValNewPacks": "$25, $50, $75, $100",
+    "compareValBigPacks": "$180, $360, $480, $960",
+    "compareRowPurchased": "Köpta credits",
+    "compareValRollOver": "Rullar vidare månad till månad",
+    "compareGroupDesign": "Design och bygge",
+    "compareRowBuild": "Bygg nytt, bygg ut befintligt, modernisera äldre kod",
+    "compareRowBlueprint": "Levande blueprint: koncept, flöden, regler, data, arkitektur",
+    "compareRowByok": "BYOK (ta med din egen modell)",
+    "compareRowMcp": "Anslut Claude Code, Cursor eller Codex via MCP",
+    "compareValForEveryMember": "✓ För varje medlem",
+    "compareGroupTeam": "Team och administration",
+    "compareRowWorkspace": "Företagsarbetsyta",
+    "compareRowUsersRoles": "Företagsanvändare med roller",
+    "compareRowProjectAccess": "Åtkomst per projekt",
+    "compareRowSharedPool": "Gemensam creditpott med admintak",
+    "compareRowPriority": "Prioriterad systemorkestrering",
+    "compareGroupEnterprise": "Enterprise",
+    "compareRowPrivate": "Alternativ för privat driftsättning",
+    "compareRowStageGates": "Stage gates och konfidenspoäng",
+    "compareRowSupport": "Dedikerad support och onboarding",
+    "limitsEyebrow": "Projektgränser",
+    "limitsTitle": "Nådde projektgränsen? Du har alternativ.",
+    "limitsSubtitle": "Varje projekt i din arbetsyta räknas mot planens gräns, oavsett vem som skapade det. Gränserna är fasta: 1 projekt i Think Free, 10 i Think New och 25 i Think Big. När du når din gräns kan du:",
+    "limitsCards": [
+      {
+        "title": "Ta bort ett projekt",
+        "desc": "Frigör en plats genom att ta bort ett projekt du inte längre behöver. Borttagna projekt arkiveras i 6 månader och debiteras inte längre."
+      },
+      {
+        "title": "Uppgradera din plan",
+        "desc": "Gå från Think New till Think Big för upp till 25 projekt, eller prata med oss om Think Blue."
+      }
+    ],
+    "costEyebrow": "Kostnadskontroll",
+    "costTitle": "Styr modellval utan att tappa kontext.",
+    "costSubtitle": "Håll blueprinten oberoende av en enda leverantör. Ta med egna API-nycklar och reservera dyrt resonemang till arbete som verkligen kräver det.",
+    "card1Title": "Orkestreringscredits",
+    "card1Desc": "Köp credits i paket när du behöver dem. Varje projekt använder 90 credits i månaden, och AI-arbete drar credits beroende på uppgiften. Köpta credits rullar vidare.",
+    "card2Title": "Ta med egna nycklar",
+    "card2Desc": "Använd egna leverantörsnycklar där det stöds i stället för att tvinga all modellanvändning in i ett paket.",
+    "card3Title": "Företagskontroller",
+    "card3Desc": "Diskutera privat driftsättning, anpassad användningskontroll och supportkrav med Think4Ever.",
+    "faqEyebrow": "Vanliga frågor",
+    "faqTitle": "Frågor om planerna",
+    "faqLinkText": "Så gör du: Designa i Think, koda i Claude",
+    "faqItems": [
+      {
+        "q": "Finns det något abonnemang?",
+        "a": "Nej. Think Free, Think New och Think Big har inget abonnemang. På Think New och Think Big drar varje aktivt projekt 90 credits i månaden och AI-arbete drar credits efterhand. Du betalar bara för de paket du köper. Ditt enda projekt på Think Free är gratis, och Think Blue prissätts per organisation."
+      },
+      {
+        "q": "Varför använder projekt credits varje månad?",
+        "a": "Varje projekt körs i företagets driftade arbetsyta. De månatliga projektcreditarna täcker drift, lagring och att hålla projektet redo för teamet."
+      },
+      {
+        "q": "När dras projektcreditarna?",
+        "a": "90 credits dras från potten när du skapar ett projekt och sedan varje månad därefter. Credits återbetalas inte för del av månad om ett projekt tas bort."
+      },
+      {
+        "q": "Förbrukar arkiverade eller borttagna projekt credits?",
+        "a": "Nej. Arkiverade och borttagna projekt debiteras inte. Borttagna projekt arkiveras i 6 månader."
+      },
+      {
+        "q": "Hur fungerar creditpaket?",
+        "a": "Think New-paket kostar $25, $50, $75 eller $100 till $0.05 per credit. Think Big-paket kostar $180, $360, $480 eller $960 till $0.06 per credit. Köp ett paket när du behöver fler credits. Både projekt och AI-arbete dras från köpta credits."
+      },
+      {
+        "q": "Varför kostar Think Big-credits mer?",
+        "a": "Think Big-credits inkluderar det som krävs för teamarbete: gemensam arbetsyta och creditpott, upp till 25 användare, roller, åtkomst per projekt och administratörskontroller."
+      },
+      {
+        "q": "Rullar oanvända credits vidare?",
+        "a": "Credits du köper rullar vidare månad till månad tills du använder dem. Think Frees 500 credits är en engångstilldelning och förnyas inte."
+      },
+      {
+        "q": "Vad händer om våra credits tar slut?",
+        "a": "AI-arbetet pausas tills du köper ett nytt paket. Om det saknas credits för ett projekts månadsavgift pausas det projektet tills du fyller på. På Think Free kan du uppgradera till Think New eller Think Big."
+      },
+      {
+        "q": "Vad händer när vi når projektgränsen?",
+        "a": "Projektgränserna är fasta. Ta bort ett projekt för att starta ett nytt eller uppgradera till en plan med högre gräns. Borttagna projekt arkiveras i 6 månader."
+      },
+      {
+        "q": "Vem är administratör?",
+        "a": "Den person som skapar kontot. Administratören hanterar användare, roller, projektåtkomst och credits och ser alla projekt i arbetsytan."
+      },
+      {
+        "q": "Behöver mina teammedlemmar egna Think4Ever-konton?",
+        "a": "Nej. I Think Big skapar administratören företagsanvändare inne i arbetsytan med inloggning och ett tillfälligt lösenord. Varje användare får ett mejl och väljer sitt lösenord vid första inloggningen."
+      },
+      {
+        "q": "Vad kan varje teammedlem se?",
+        "a": "Varje användare ser bara de projekt administratören tilldelat dem samt projekt de skapat själva. Administratören ser hela företagets projekt."
+      },
+      {
+        "q": "Vem betalar för AI-användningen?",
+        "a": "Allt AI-arbete från alla användare dras från företagets gemensamma creditpott. I Think Big kan administratören sätta tak så att ingen användare eller projekt använder mer än sin andel."
+      },
+      {
+        "q": "Hur tar jag bort någons åtkomst?",
+        "a": "Administratören kan när som helst inaktivera en användare, varpå åtkomsten upphör omedelbart."
+      },
+      {
+        "q": "Kan jag använda mina egna kodningsverktyg?",
+        "a": "Ja, på alla planer. Claude Code, Cursor, Codex och andra MCP-kompatibla verktyg kan bygga utifrån din Think4Ever-design via Think MCP-servern på ditt eget abonnemang. Se {link}."
+      },
+      {
+        "q": "Kan jag ta med en egen modell?",
+        "a": "Ja. Alla planer stöder BYOK, så du kan använda nycklar från leverantörer som stöds i stället för att låsa allt till ett paket."
+      },
+      {
+        "q": "Jag har ett abonnemang på Think New eller Think Big. Vad händer med min plan?",
+        "a": "Din nuvarande plan ligger kvar tills vidare. Vi kontaktar dig minst 60 dagar innan något ändras och visar vad du skulle betala under den nya prissättningen."
+      }
+    ],
+    "ctaEyebrow": "Börja gratis",
+    "ctaTitle": "Ladda upp kodbasen du är rädd för.",
+    "ctaSubtitle": "På några minuter ser du hur den faktiskt fungerar och vad varje ändring skulle beröra.",
+    "ctaBtnPrimary": "Analysera ett projekt →",
+    "ctaBtnSecondary": "Prata med sälj",
+    "customerQuote": {
+      "quote": "Att skapa mjukvara blir allt enklare. Att styra den blir svårare. Think4Ever gör hela resan transparent, spårbar och granskningsbar.",
+      "author": "Vernon A. Huerta",
+      "role": "Partner, EY Caribbean Technology Consulting Lead",
+      "link": "Läs hur EY bygger sammanhängande appar snabbare med Think4Ever"
+    }
+  },
+  "marketplacesPage": {
+    "metaTitle": "Think4Ever Marketplace: outsourcing för AI-eran",
+    "metaDesc": "Där AI-drivna frilansare och företag får jobbet gjort. Lägg ut en uppgift eller ett helt projekt och få förslag poängsatta av AI."
+  },
+  "faqPage": {
+    "metaTitle": "Vanliga frågor om Think4Ever — Blueprints, kodkartor & MCP",
+    "metaDesc": "Svar om levande blueprints i Think4Ever, Kod till design, Design till kod, konsekvensanalys, kodningsagenter, Think MCP och hur du snabbt kommer igång.",
+    "heroEyebrow": "Vanliga frågor",
+    "heroTitlePrefix": "Svar ",
+    "heroTitleHighlight": "innan du ansluter ett projekt.",
+    "heroSubtitle": "Hur Think4Ever skapar gemensam systemförståelse och för in den i AI-drivna ändringar.",
+    "heroCtaPrimary": "Börja gratis",
+    "heroCtaSecondary": "Se hur det fungerar",
+    "items": [
+      {
+        "q": "Vad är en levande blueprint i Think4Ever?",
+        "a": "En levande blueprint är en beständig, granskningsbar systemkarta. Den kopplar samman arkitektur, beroenden, arbetsflöden, affärsregler, roller och acceptanskriterier för människor och kodningsagenter."
+      },
+      {
+        "q": "Vad betyder Kod → Design?",
+        "a": "Kod → Design startar med ett befintligt projekt. Think4Ever analyserar strukturen och sambanden och presenterar systemet som en inspekterbar modell i stället för utspridd förståelse i filer."
+      },
+      {
+        "q": "Vad betyder Design → Kod?",
+        "a": "“Design” betyder systemdesign — inte bara gränssnittsdesign. Det omfattar arkitektur, arbetsflöden, data, roller, affärsregler och acceptanskriterier som styr implementeringen."
+      },
+      {
+        "q": "Ersätter Think4Ever Claude Code, Codex, Cursor eller Windsurf?",
+        "a": "Nej. Team kan bygga i Think4Ever eller använda dess granskade blueprint som kontext för externa kodningsverktyg som stöds."
+      },
+      {
+        "q": "Hur hjälper Think4Ever till med konsekvensanalys vid ändringar?",
+        "a": "Blueprinten kopplar samman komponenter, beroenden, arbetsflöden och regler så att team kan se vad en föreslagen ändring kan påverka innan den genomförs."
+      },
+      {
+        "q": "Hur bevarar Think4Ever affärsintent?",
+        "a": "Team godkänner affärsregler och acceptanskriterier och jämför sedan föreslagen implementering med denna intent innan körning."
+      },
+      {
+        "q": "Vad är Think MCP?",
+        "a": "Think MCP är integrationslagret som gör granskad systemkontext från Think4Ever tillgänglig för MCP-kompatibla kodningsklienter."
+      },
+      {
+        "q": "Kan jag börja med ett befintligt repository?",
+        "a": "Ja. Arbetsflödet Kod → Design är särskilt utformat för att förstå och visualisera ett befintligt projekt."
+      },
+      {
+        "q": "Kan jag börja med ett nytt affärsmål?",
+        "a": "Ja. Arbetsflödet Design → Kod utgår från systemet som ska byggas och etablerar granskad kontext före implementering."
+      },
+      {
+        "q": "Hur utvärderar jag säkerhets- och driftsättningskrav?",
+        "a": "Åtkomst till repository, dataflöden till modellleverantörer och driftsättningskrav varierar per miljö. Läs översikten Förtroende & Säkerhet för detaljer."
+      }
+    ],
+    "ctaTitle": "Börja med ett verkligt projekt.",
+    "ctaSubtitle": "Anslut ett befintligt repository eller börja med målet för ett nytt system."
+  },
+  "resourcesPage": {
+    "metaTitle": "Think4Ever Resurser — Produktvideor, white papers & guider",
+    "metaDesc": "Produktdemonstrationer, white papers och praktiska guider för att förstå mjukvara, designa system och bygga med gemensam kontext i teamet.",
+    "heroEyebrow": "Resurser",
+    "heroTitlePrefix": "Förstå systemet ",
+    "heroTitleHighlight": "bakom koden.",
+    "heroSubtitle": "Se hur kod blir gemensam systemförståelse — och hur den kontexten förbättrar AI-drivna ändringar.",
+    "videosEyebrow": "Produktvideor",
+    "videosTitle": "Se produkten arbeta i båda riktningarna.",
+    "videosSubtitle": "Verkliga produktdemonstrationer — inte konceptuella löften.",
+    "video1Type": "Produktdemo · Kod → Design",
+    "video1Title": "Förstå och visualisera ett befintligt projekt",
+    "video1Desc": "Se Think4Ever ta mjukvarukod och blottlägga systemstrukturen bakom den.",
+    "video1Link": "Se video ↗",
+    "video2Type": "Produktdemo · Design → Kod",
+    "video2Title": "Bygg utifrån ett designat system",
+    "video2Desc": "Se hur affärsintent och systemdesign övergår i implementering.",
+    "video2Link": "Se video ↗",
+    "thinkingEyebrow": "Utvalda tankar",
+    "thinkingTitle": "Utforska verksamhetsmodellen.",
+    "guide1Type": "White paper",
+    "guide1Title": "Think Design: Att omdefiniera AI-kodningsmiljön för företagsmjukvara",
+    "guide1Desc": "Ett ramverk för att gå från prompt-till-kod till strukturerad, granskad systemkontext.",
+    "guide1Link": "Läs white paper ↗",
+    "guide2Type": "MCP & agentekosystem",
+    "guide2Title": "En specifikation, varje agent",
+    "guide2Desc": "Hur Think4Ever och MCP kan ge en konsekvent systemmodell över olika kodningsagenter.",
+    "guide2Link": "Läs artikeln ↗",
+    "perspEyebrow": "Ingenjörsperspektiv",
+    "perspTitle": "Ändra komplex mjukvara utan att förlora kontext.",
+    "card1Type": "Perspektiv",
+    "card1Title": "Think4Ever kontra vibe coding",
+    "card1Desc": "Varför systemintent, granskning och sammanhang spelar roll när kodgenerering blir enkel.",
+    "card1Link": "Läs artikeln ↗",
+    "card2Type": "Arkitektur",
+    "card2Title": "Arkitektur-först agentdriven utveckling",
+    "card2Desc": "Använd explicit systemstruktur för att styra agentdriven implementering.",
+    "card2Link": "Läs artikeln ↗",
+    "card3Type": "Kom igång",
+    "card3Title": "Så fungerar Think4Ever",
+    "card3Desc": "Anslut eller beskriv, granska blueprinten och bygg med gemensam kontext.",
+    "card3Link": "Utforska arbetsflödet →",
+    "card4Type": "Teknik & Arkitektur",
+    "card4Title": "Kodvisualisering för verkliga kodbaser",
+    "card4Desc": "Fem vyer som utvecklare behöver för att förstå ett komplext system innan de ändrar det.",
+    "card4Link": "Läs guide ↗",
+    "ctaTitle": "Redo att gå från att läsa till att se?",
+    "ctaSubtitle": "Börja med ett verkligt projekt och inspektera systemet bakom koden.",
+    "cardCaseStudiesType": "Fallstudier",
+    "cardCaseStudiesTitle": "Kundberättelser",
+    "cardCaseStudiesDesc": "Hur EY, YogiFi, Insignian Homes och en säkerhetsanalytiker designar innan de bygger med Think4Ever.",
+    "cardCaseStudiesLink": "Läs berättelser"
+  },
+  "securityPage": {
+    "metaTitle": "Think4Ever Trust & Security: Kontrollerad agentkontext",
+    "metaDesc": "Granska repository-åtkomst, behåll människan i beslutsloopen, välj egna kodningsverktyg och diskutera privat driftsättning för företagsmiljöer.",
+    "heroEyebrow": "Förtroende & Säkerhet",
+    "heroTitlePrefix": "Kontrollera vad agenter vet ",
+    "heroTitleHighlight": "innan de ändrar koden.",
+    "heroSubtitle": "Begränsa åtkomst till repository, granska systemkartan och behåll en mänsklig beslutspunkt före körning.",
+    "heroCtaPrimary": "Diskutera företagsbehov →",
+    "heroCtaSecondary": "Börja gratis",
+    "principlesEyebrow": "Driftsprinciper",
+    "principlesTitle": "Styr kontext, åtkomst och körning.",
+    "card1Tag": "Åtkomst",
+    "card1Title": "Granska repository-åtkomst",
+    "card1Desc": "Gör projektåtkomst till ett tydligt steg och anslut bara de källor som arbetet kräver.",
+    "card2Tag": "Granskning",
+    "card2Title": "Godkänn intent före körning",
+    "card2Desc": "Granska och korrigera blueprinten innan den blir agentkontext.",
+    "card3Tag": "Valfrihet",
+    "card3Title": "Håll verktygsval åtskilt från kontext",
+    "card3Desc": "Använd Think4Ever eller dela granskad kontext med stödda verktyg via MCP.",
+    "card4Tag": "Driftsättning",
+    "card4Title": "Diskutera privata miljöer",
+    "card4Desc": "Företagsplaner kan omfatta privat driftsättning, användningskontroller och supportkrav.",
+    "evalEyebrow": "Företagsutvärdering",
+    "evalTitle": "Utvärdera miljön runt din kod.",
+    "evalSubtitle": "Utvärdera repository-åtkomst, modellleverantörer, driftsmiljöer och teamkontroller utifrån era driftskrav.",
+    "evalList": [
+      "Åtkomst till repository och projekt",
+      "Dataflöden för modellleverantörer",
+      "Driftsättningstopologi",
+      "Användningskontroller och support"
+    ],
+    "reviewTitle": "Ta med era krav till teamet.",
+    "reviewDesc": "Diskutera repository-åtkomst, modellleverantörer, datahantering, driftsättningstopologi och supportförväntningar före införande.",
+    "ctaTitle": "Behöver du utvärdera Think4Ever?",
+    "ctaSubtitle": "Ta med era krav på driftsättning, modeller och styrning till vårt team."
+  },
+  "registerPage": {
+    "metaTitle": "Skapa ditt konto — Think4Ever",
+    "metaDesc": "Skapa ditt Think4Ever-konto för att börja analysera mjukvaruprojekt eller designa system utifrån affärsintent och gemensam kontext.",
+    "title": "Se systemet ",
+    "titleHighlight": "innan AI ändrar det.",
+    "subtitle": "Skapa ett konto och analysera ett projekt eller starta från affärsintent.",
+    "benefit1Title": "Analysera ett befintligt projekt",
+    "benefit1Desc": "Anslut GitHub, ladda upp en ZIP eller prova ett exempel utan att dela egen kod.",
+    "benefit2Title": "Börja från affärsintent",
+    "benefit2Desc": "Definiera vad som måste gälla och granska systemet före implementering.",
+    "benefit3Title": "Koda i valfritt verktyg",
+    "benefit3Desc": "Ta med godkänd kontext till Claude Code, Codex, Cursor och andra MCP-klienter.",
+    "cardTitle": "Skapa ditt konto",
+    "cardSub": "Inget kreditkort. Nå din första systemvy innan du väljer plan.",
+    "btnGoogle": "Fortsätt med Google",
+    "divider": "eller använd e-post",
+    "fullName": "Fullständigt namn",
+    "workEmail": "Jobb-e-post",
+    "password": "Lösenord",
+    "passwordHint": "Minst 10 tecken med stora/små bokstäver, siffra och symbol.",
+    "dataRegion": "Dataregion",
+    "termsCheck": "Jag godkänner Villkoren och Integritetspolicyn.",
+    "marketingCheck": "Skicka produktuppdateringar och praktiska guider. Valfritt.",
+    "btnSubmit": "Skapa gratiskonto",
+    "alreadyAccount": "Har du redan ett konto?",
+    "signIn": "Logga in"
+  },
+  "onboardingPage": {
+    "metaTitle": "Kom igång — Välj ditt arbetsflöde | Think4Ever",
+    "metaDesc": "Välj din väg: analysera ett befintligt projekt eller definiera affärsintent för att börja bygga din levande blueprint i Think4Ever.",
+    "kicker": "Välkommen till Think4Ever",
+    "step1Title": "Vad behöver du förstå eller ändra?",
+    "step1Sub": "Välj den snabbaste vägen till en användbar systemvy. Du kan byta väg senare.",
+    "path1Badge": "Rekommenderad",
+    "path1Tag": "Kod → Förståelse",
+    "path1Title": "Analysera befintligt projekt",
+    "path1Desc": "Förvandla ett projekt till en visuell, granskningsbar systemkarta.",
+    "path1Cta": "Analysera ett projekt →",
+    "path2Tag": "Intent → Systemdesign",
+    "path2Title": "Designa utifrån intent",
+    "path2Desc": "Definiera vad som måste gälla och granska systemet före implementering.",
+    "path2Cta": "Designa ett system →",
+    "back": "Tillbaka",
+    "continue": "Fortsätt"
+  },
+  "contactPage": {
+    "heroEyebrow": "Kontakta oss",
+    "heroTitlePrefix": "Kom i kontakt med ",
+    "heroTitleHighlight": "Think4Ever-teamet.",
+    "heroSubtitle": "Fyll i dina uppgifter så återkommer någon i Think4Ever-teamet inom kort.",
+    "segment": "Ditt segment",
+    "firstName": "Förnamn",
+    "lastName": "Efternamn",
+    "email": "Jobb-e-post",
+    "companyName": "Företagsnamn",
+    "companySize": "Företagsstorlek",
+    "role": "Din roll",
+    "primaryNeed": "Primärt behov (rangordna upp till 5)",
+    "interests": "Vad är du mest intresserad av?",
+    "interestsPlaceholder": "Berätta om ditt specifika användningsfall, utmaningar eller vilka funktioner du vill se...",
+    "agree": "Jag godkänner Integritetspolicyn och samtycker till att bli kontaktad.",
+    "btnSubmit": "Kontakta oss",
+    "sending": "Skickar...",
+    "officeInfo": "Kontorsinformation",
+    "hq": "Huvudkontor",
+    "hqAddress": "161 Bay Street, 27th Floor\nToronto, ON M5J2S1",
+    "emailTitle": "E-post",
+    "emailVal": "info@think4ever.com",
+    "successTitle": "Tack för att du hörde av dig!",
+    "successMsg": "Vi har tagit emot ditt meddelande och återkommer inom kort.",
+    "okay": "OK",
+    "metaTitle": "Kontakta oss - Think4Ever",
+    "metaDesc": "Kontakta Think4Ever för att diskutera kodförståelse, levande blueprints, konsekvensanalys vid ändringar och gemensam kontext för team och agenter."
+  },
+  "privacyPolicyPage": {
+    "metaTitle": "Integritetspolicy - Think4Ever",
+    "metaDesc": "Läs om hur Think4Ever samlar in, använder, lämnar ut och skyddar dina personuppgifter när du besöker vår webbplats eller använder tjänsterna.",
+    "heroEyebrow": "Juridik & Integritet",
+    "heroTitlePrefix": "Think4Ever ",
+    "heroTitleHighlight": "Integritetspolicy",
+    "heroSubtitle": "Lär dig hur vi samlar in, använder och skyddar dina uppgifter när du använder Think4Ever.",
+    "effectiveDate": "Ikraftträdandedatum: 13 april 2026",
+    "lastUpdated": "Senast uppdaterad: 13 april 2026",
+    "intro1": "Tack för att du besöker Think4Ever (\"vi\", \"oss\" eller \"vår\"). Denna integritetspolicy förklarar hur vi samlar in, använder, lämnar ut och skyddar dina personuppgifter när du besöker vår webbplats eller använder våra tjänster.",
+    "intro2": "Genom att använda vår webbplats godkänner du de rutiner som beskrivs i denna integritetspolicy. Läs policyn noggrant. Om du inte godkänner villkoren i policyn, vänligen upphör att använda webbplatsen.",
+    "sec1Title": "1. Information vi samlar in",
+    "sec1Sub1": "1.1 Information som du lämnar direkt",
+    "sec1Text1": "Vi samlar in uppgifter du frivilligt lämnar när du skapar ett konto, skickar ett kontaktformulär, begär tidig åtkomst, prenumererar på uppdateringar eller kommunicerar direkt med oss. Det omfattar namn, e-postadress, företagsuppgifter, titel och projektkrav.",
+    "sec1Sub2": "1.2 Information som samlas in automatiskt",
+    "sec1Text2": "När du besöker vår webbplats samlar vi automatiskt in viss teknisk information, inklusive din IP-adress, webbläsartyp, enhetsinformation, operativsystem, hänvisande webbadresser och interaktionsmönster via cookies och liknande teknik.",
+    "sec2Title": "2. Hur vi använder dina uppgifter",
+    "sec2Text": "Vi använder uppgifterna vi samlar in för att tillhandahålla och förbättra våra tjänster, behandla förfrågningar, anpassa användarupplevelsen, kommunicera produktuppdateringar, säkerställa säkerhet och regelefterlevnad samt analysera applikationens prestanda.",
+    "sec3Title": "3. Delning och utlämnande av data",
+    "sec3Text": "Vi säljer inte dina personuppgifter. Vi kan dela information med betrodda tredjepartsleverantörer (såsom drift-, analys- och autentiseringspartners) enbart för att driva vår plattform, eller när lagen kräver det.",
+    "sec4Title": "4. Datasäkerhet & lagring",
+    "sec4Text": "Vi tillämpar branschstandardiserade administrativa, tekniska och fysiska skyddsåtgärder för att skydda dina personuppgifter mot obehörig åtkomst, ändring eller förstörelse.",
+    "sec5Title": "5. Kontakta oss",
+    "sec5Text": "Om du har frågor eller synpunkter om denna integritetspolicy är du välkommen att kontakta oss på info@think4ever.com."
+  },
+  "termsPage": {
+    "metaTitle": "Villkor och bestämmelser - Think4Ever",
+    "metaDesc": "Villkor och bestämmelser som reglerar användningen av Think4Evers plattformar, autonoma AI-agenttjänster och tjänster för företag.",
+    "heroEyebrow": "Juridik & Villkor",
+    "heroTitlePrefix": "Think4Ever ",
+    "heroTitleHighlight": "Villkor och bestämmelser",
+    "heroSubtitle": "Läs dessa villkor och bestämmelser noggrant innan du använder Think4Ever.",
+    "effectiveDate": "Ikraftträdandedatum: 6 juni 2026",
+    "lastUpdated": "Senast uppdaterad: 6 juni 2026",
+    "sec1Title": "1. Godkännande av villkor",
+    "sec1Text": "Genom att komma åt eller använda sviten av AI-applikationer som tillhandahålls av Think4Ever Global Inc. (\"Think4Ever\", \"vi\", \"oss\" eller \"vår\") godkänner du att vara bunden av dessa villkor. Om du inte godkänner dessa villkor får du inte använda Tjänsterna.",
+    "sec2Title": "2. Beskrivning av tjänster och omfattning",
+    "sec2Text": "Think4Ever tillhandahåller avancerade agentiska AI-plattformar utformade för att påskynda livscykeln för mjukvaruutveckling (SDLC) och stärka ingenjörsarbetsflöden. Plattformen är exklusivt utformad för autonom mjukvaruutveckling och SDLC-hantering.",
+    "sec3Title": "3. Infrastruktur och tjänstekvalitet",
+    "sec3Text": "Think4Ever förbinder sig att leverera hög kvalitet i sina autonoma resultat. Vår driftsmodell bygger på ledande stora språkmodeller (LLM). Vi växlar inte ned mellan olika LLM-nivåer för att spara driftskostnader.",
+    "sec4Title": "4. Användarens skyldigheter och tillåten användning",
+    "sec4Text": "Du förbinder dig att använda Tjänsterna endast för lagliga ändamål. Du får inte generera skadlig kod, försöka baklängeskonstruera agentiska arkitekturer eller mata in känsliga okrypterade personuppgifter utan lämpliga företagsavtal.",
+    "sec5Title": "5. Immateriella rättigheter & kodägande",
+    "sec5Text": "Du behåller full äganderätt till koden, specifikationerna och data som du förser Think4Ever med. Systemblueprints och genererad kod förblir din immateriella egendom.",
+    "sec6Title": "6. Kontaktinformation",
+    "sec6Text": "Vid frågor om dessa villkor, vänligen kontakta oss på info@think4ever.com."
+  },
+  "blogPage": {
+    "heroEyebrow": "Teknik & Arkitektur",
+    "heroTitlePrefix": "Insikter, ramverk och ",
+    "heroTitleHighlight": "white papers",
+    "heroSubtitle": "Utforska fördjupande tekniska artiklar, arkitekturmönster och guider för att bygga mjukvara med AI.",
+    "searchPlaceholder": "Sök artiklar...",
+    "readMore": "Läs artikeln →",
+    "readTutorial": "Läs guiden →",
+    "backToArticles": "Tillbaka till artiklar",
+    "recommendedReading": "Rekommenderad läsning",
+    "categories": {
+      "all": "Alla artiklar",
+      "architecture": "Arkitektur",
+      "mcp": "Think MCP",
+      "whitepaper": "White paper"
+    },
+    "metaTitle": "Think4Ever Blogg — Insikter om AI-utveckling",
+    "metaDesc": "Läs white papers, arkitekturramverk och tekniska insikter om AI-driven mjukvaruutveckling med gemensam systemkontext och levande blueprints.",
+    "zoomedImage": "Förstorad bildförhandsvisning"
+  },
+  "contact": {
+    "eyebrow": "Kontakta oss",
+    "titlePrefix": "Låt oss bygga ",
+    "titleHighlight": "tillsammans.",
+    "title": "Kontakta oss",
+    "subtitle": "Fyll i dina uppgifter så återkommer någon i Think4Ever-teamet inom kort.",
+    "segmentLabel": "Ditt segment",
+    "segmentPlaceholder": "Välj ditt segment",
+    "firstNameLabel": "Förnamn",
+    "firstNamePlaceholder": "Ange ditt förnamn",
+    "lastNameLabel": "Efternamn",
+    "lastNamePlaceholder": "Ange ditt efternamn",
+    "emailLabel": "Jobb-e-post",
+    "emailPlaceholder": "du@foretag.se",
+    "companyLabel": "Företagsnamn",
+    "companyPlaceholder": "Ditt företag",
+    "sizeLabel": "Företagsstorlek",
+    "sizePlaceholder": "Välj storlek",
+    "roleLabel": "Din roll",
+    "rolePlaceholder": "t.ex. CTO, VP Engineering",
+    "needsLabel": "Primärt behov (välj upp till 5)",
+    "interestsLabel": "Vad är du mest intresserad av?",
+    "interestsPlaceholder": "Berätta om ditt specifika användningsfall, utmaningar eller vilka funktioner du vill se...",
+    "thankYou": "Tack för att du hjälper oss att förstå ditt affärsbehov.",
+    "agreementPrefix": "Jag godkänner",
+    "privacyPolicy": "Integritetspolicyn",
+    "agreementSuffix": "och samtycker till att bli kontaktad.",
+    "submitBtn": "Skicka",
+    "submittingBtn": "Skickar...",
+    "requiredError": "Detta fält är obligatoriskt",
+    "requiredSuffix": "är obligatoriskt",
+    "invalidEmail": "Ange en giltig e-postadress",
+    "minLength": "måste vara minst",
+    "maxLength": "får inte överstiga",
+    "characters": "tecken",
+    "officeTitle": "Kontorsinformation",
+    "hqLabel": "Huvudkontor",
+    "hqAddress": "161 Bay Street, 27th Floor",
+    "hqCity": "Toronto, ON M5J2S1",
+    "emailHeading": "E-post",
+    "emailAddress": "info@think4ever.com",
+    "options": {
+      "segment": [
+        "Oberoende utvecklare",
+        "Startups & nya satsningar",
+        "Mjukvara & SaaS",
+        "Systemintegratörer / Konsulter",
+        "Stora och medelstora företag"
+      ],
+      "size": [
+        "1 - 10",
+        "11 - 50",
+        "51 - 200",
+        "500+"
+      ],
+      "needs": [
+        "Ändra och rätta befintlig kod",
+        "Designa rätt arkitektur från början",
+        "Förenkla SDLC-stacken med färre verktyg",
+        "Bygga AI-agenter eller automatiseringsflöden",
+        "Hålla system sammanlänkade när komplexiteten växer",
+        "Se systemberoenden och ändringspåverkan i realtid",
+        "Minska omarbete orsakat av splittrad leverans",
+        "Förbättra styrning, godkännanden och kontroll",
+        "Modernisera äldre system på ett säkert sätt",
+        "Utvärdera Think4Ever för framtida användning"
+      ]
+    },
+    "successTitle": "Tack för att du hörde av dig!",
+    "successMsg": "Vi har tagit emot ditt meddelande och återkommer inom kort.",
+    "okay": "OK"
+  },
+  "layout": {
+    "metaTitle": "Think4Ever: Spec-driven AI-utveckling & kodbas-blueprints",
+    "metaDesc": "Förvandla din idé eller kod till en levande blueprint: arkitektur, flöden och regler som AI-agenter följer. Fungerar med Claude Code, Codex och Cursor.",
+    "breadcrumbHome": "Hem"
+  },
+  "notFoundPage": {
+    "eyebrow": "Fel 404",
+    "title": "Sidan hittades inte",
+    "description": "Sidan du letar efter finns inte eller har flyttats. Låt oss ta dig tillbaka till att bygga och förstå din kodbas.",
+    "ctaPrimary": "Analysera ett projekt",
+    "ctaSecondary": "Tillbaka till startsidan"
+  },
+  "appsPage": {
+    "metaTitle": "Think4Ever-appar för Windows, Android och iOS",
+    "metaDesc": "Ladda ner Think4Ever för Windows, Android och iOS. Kör Think4Ever lokalt med samma funktioner och kraft som Think4Evers webbplattform.",
+    "hero": {
+      "eyebrow": "Think4Ever-appar",
+      "title": "Think4Ever, installerat på din enhet",
+      "lead": "Inbyggda appar för Windows, Android och iOS tar hela Think4Ever-plattformen till din egen enhet. Kör Think4Ever lokalt med samma funktioner som webbplattformen.",
+      "note": "Gratis att ladda ner. Logga in för att komma igång.",
+      "getOnStore": "Hämta från",
+      "getOnPlay": "Hämta på",
+      "microsoftStore": "Microsoft Store",
+      "googlePlay": "Google Play",
+      "getOnAppStore": "Ladda ner i",
+      "appStore": "App Store",
+      "titlePrefix": "Think4Ever, ",
+      "titleHighlight": "installerat på din enhet"
+    },
+    "benefits": {
+      "eyebrow": "Varför använda apparna",
+      "title": "Hela plattformen, var du än arbetar",
+      "subtitle": "Allt du gör på think4ever.com, från att kartlägga en kodbas till att godkänna en blueprint, körs nu i en inbyggd app.",
+      "items": [
+        {
+          "title": "Kör Think4Ever lokalt",
+          "desc": "Använd Think4Ever på din egen enhet som en inbyggd app i stället för en webbläsarflik."
+        },
+        {
+          "title": "Samma funktioner som webben",
+          "desc": "Designa utifrån intent, analysera befintlig kod, granska den levande blueprinten och validera ändringar precis som på think4ever.com."
+        },
+        {
+          "title": "Se hela ditt system",
+          "desc": "Arkitektur- och beroendekartor, arbetsflöden, UI-skärmar, affärsregler, dataflöden och API-anslutningar i en enda vy."
+        },
+        {
+          "title": "Validera ändringar först",
+          "desc": "Sammanhangskontroller, konsekvensanalys och konfliktdetektering flaggar riskfyllda ändringar innan kod skrivs."
+        },
+        {
+          "title": "Fungerar med dina kodningsagenter",
+          "desc": "Dela godkänd kontext med Claude Code, Cursor, Windsurf, Codex och andra MCP-klienter."
+        },
+        {
+          "title": "Granska på språng",
+          "desc": "Kontrollera en blueprint, följ ett bygge eller godkänn en ändring från din Android-telefon eller surfplatta."
+        }
+      ]
+    },
+    "platforms": {
+      "eyebrow": "Ladda ner",
+      "title": "Välj din plattform",
+      "windows": {
+        "title": "Think4Ever för Windows",
+        "badge": "Microsoft Store · Gratis",
+        "desc": "Hela Think4Evers plattform med flera agenter på din Windows-dator. Förvandla idéer och befintlig kod till produktionsklara system i en visuell arbetsyta utan att växla verktyg.",
+        "features": [
+          "Inbyggd Windows-app",
+          "Se hur dina applikationer byggs, ansluts och driftsätts",
+          "Samma funktioner som webbplattformen",
+          "Installeras och uppdateras via Microsoft Store"
+        ]
+      },
+      "android": {
+        "title": "Think4Ever för Android",
+        "badge": "Google Play · Gratis",
+        "desc": "Think4Ever på din Android-telefon eller surfplatta så att du kan granska blueprints, följa byggen och godkänna ändringar borta från skrivbordet.",
+        "features": [
+          "Inbyggd Android-app för telefoner och surfplattor",
+          "Samma funktioner som webbplattformen",
+          "Play Stores datasäkerhet: ingen data samlas in eller delas med tredje part"
+        ]
+      },
+      "ios": {
+        "title": "Think4Ever för iOS",
+        "badge": "App Store · Gratis",
+        "desc": "Think4Ever på din iPhone eller iPad så att du kan granska blueprints, följa byggen och godkänna ändringar borta från skrivbordet.",
+        "features": [
+          "Inbyggd iOS-app för iPhone och iPad",
+          "Samma funktioner som webbplattformen",
+          "Gratis att ladda ner i App Store"
+        ]
+      }
+    },
+    "screenshots": {
+      "eyebrow": "Skärmbilder",
+      "title": "Se apparna i aktion",
+      "subtitle": "Skrolla igenom varje rad för att se mer.",
+      "windowsTitle": "Windows",
+      "androidTitle": "Android",
+      "iosTitle": "iOS",
+      "windows": [
+        {
+          "src": "/images/apps/win-2.png",
+          "title": "Konceptkarta"
+        },
+        {
+          "src": "/images/apps/win-3.png",
+          "title": "Skärm- och blockarkitektur"
+        },
+        {
+          "src": "/images/apps/win-4.png",
+          "title": "Affärsflöden"
+        },
+        {
+          "src": "/images/apps/win-5.png",
+          "title": "Roller och behörigheter"
+        },
+        {
+          "src": "/images/apps/win-6.png",
+          "title": "UI-design"
+        },
+        {
+          "src": "/images/apps/win-7.png",
+          "title": "Tekniska diagram"
+        }
+      ],
+      "android": [
+        {
+          "src": "/images/apps/android-phone-1.png",
+          "title": "Affärsflöden",
+          "type": "tall"
+        },
+        {
+          "src": "/images/apps/android-phone-2.png",
+          "title": "Funktionell arkitektur",
+          "type": "tall"
+        },
+        {
+          "src": "/images/apps/android-phone-3.png",
+          "title": "Dataobjekt",
+          "type": "tall"
+        },
+        {
+          "src": "/images/apps/android-phone-6.png",
+          "title": "Konceptkarta",
+          "type": "tall"
+        },
+        {
+          "src": "/images/apps/android-phone-7.png",
+          "title": "UI-design",
+          "type": "tall"
+        },
+        {
+          "src": "/images/apps/android-tablet-2.png",
+          "title": "Dina projekt, på en surfplatta",
+          "type": "wide"
+        },
+        {
+          "src": "/images/apps/android-tablet-1.png",
+          "title": "Affärsflöden, på en surfplatta",
+          "type": "wide"
+        },
+        {
+          "src": "/images/apps/android-tablet-3.png",
+          "title": "Koncept, på en surfplatta",
+          "type": "wide"
+        }
+      ],
+      "ios": [
+        {
+          "src": "/images/apps/ios-phone-1.jpg",
+          "title": "Logga in",
+          "type": "tall"
+        },
+        {
+          "src": "/images/apps/ios-phone-2.jpg",
+          "title": "Konceptkarta",
+          "type": "tall"
+        },
+        {
+          "src": "/images/apps/ios-phone-3.jpg",
+          "title": "Funktionell arkitektur",
+          "type": "tall"
+        },
+        {
+          "src": "/images/apps/ios-phone-4.jpg",
+          "title": "Affärsflöden",
+          "type": "tall"
+        },
+        {
+          "src": "/images/apps/ios-phone-5.jpg",
+          "title": "UI-design",
+          "type": "tall"
+        },
+        {
+          "src": "/images/apps/ios-phone-6.jpg",
+          "title": "Dataobjekt",
+          "type": "tall"
+        },
+        {
+          "src": "/images/apps/ios-phone-7.jpg",
+          "title": "Tekniska diagram",
+          "type": "tall"
+        },
+        {
+          "src": "/images/apps/ios-phone-8.jpg",
+          "title": "Säkerhetsarkitektur",
+          "type": "tall"
+        },
+        {
+          "src": "/images/apps/ios-phone-9.jpg",
+          "title": "Marketplace",
+          "type": "tall"
+        }
+      ]
+    },
+    "steps": {
+      "eyebrow": "Kom igång",
+      "title": "Igång på tre steg",
+      "items": [
+        {
+          "num": "1",
+          "title": "Ladda ner",
+          "desc": "Installera Think4Ever från Microsoft Store, Google Play eller App Store."
+        },
+        {
+          "num": "2",
+          "title": "Logga in",
+          "desc": "Logga in med ditt Think4Ever-konto eller skapa ett gratis."
+        },
+        {
+          "num": "3",
+          "title": "Starta ett projekt",
+          "desc": "Anslut ett repository eller beskriv vad du vill bygga och granska systemkartan som Think4Ever genererar."
+        }
+      ]
+    },
+    "faq": {
+      "eyebrow": "Vanliga frågor",
+      "title": "Frågor om apparna",
+      "items": [
+        {
+          "question": "Kan apparna göra allt som webbplattformen gör?",
+          "answer": "Ja. Apparna för Windows, Android och iOS har samma funktioner som Think4Ever på webben."
+        },
+        {
+          "question": "Vad kostar apparna?",
+          "answer": "Apparna är gratis att ladda ner, med köp i appen för betalda planer. Din Think4Ever-plan styr dina projekt, användare och credits.",
+          "pricingLink": "Se priser."
+        },
+        {
+          "question": "Kan jag använda mitt befintliga Think4Ever-konto?",
+          "answer": "Ja. Logga in med samma konto som du använder på think4ever.com."
+        },
+        {
+          "question": "Vilka är systemkraven för Windows?",
+          "type": "table",
+          "rows": [
+            {
+              "label": "Operativsystem",
+              "value": "Windows 10 version 17763.0 eller högre"
+            },
+            {
+              "label": "Minne",
+              "value": "8 GB"
+            },
+            {
+              "label": "Grafikminne",
+              "value": "1 GB"
+            },
+            {
+              "label": "DirectX",
+              "value": "Version 10"
+            },
+            {
+              "label": "Hämtningsstorlek",
+              "value": "Cirka 41,4 MB"
+            },
+            {
+              "label": "Installation",
+              "value": "Installera på upp till tio Windows-enheter medan du är inloggad med ditt Microsoft-konto"
+            }
+          ]
+        },
+        {
+          "question": "Vilka är systemkraven för Android?",
+          "type": "table",
+          "rows": [
+            {
+              "label": "Operativsystem",
+              "value": "Android 11 och senare"
+            },
+            {
+              "label": "Enheter",
+              "value": "Telefoner och surfplattor"
+            }
+          ]
+        },
+        {
+          "question": "Vilka är systemkraven för iPhone och iPad?",
+          "type": "table",
+          "rows": [
+            {
+              "label": "Operativsystem",
+              "value": "iOS 15.0 eller senare, iPadOS 15.0 eller senare"
+            },
+            {
+              "label": "Enheter",
+              "value": "iPhone och iPad"
+            },
+            {
+              "label": "Hämtningsstorlek",
+              "value": "Cirka 32 MB"
+            },
+            {
+              "label": "Språk",
+              "value": "Engelska"
+            }
+          ]
+        }
+      ]
+    },
+    "cta": {
+      "eyebrow": "Ladda ner Think4Ever",
+      "title": "Förstå systemet. Ändra det med tillförsikt.",
+      "desc": "Hämta den inbyggda appen för Windows, Android eller iOS och börja kartlägga ditt första projekt i dag."
+    }
+  },
+  "showcasePage": {
+    "metaTitle": "Byggt med Think4Ever: Appar från vår community | Think4Ever",
+    "metaDesc": "Upptäck appar skapade på Think4Ever inom hälsa, utbildning, affärer och mer. Testa dem live, se hur de byggdes och skicka in din egen app."
+  },
+  "customersPage": {
+    "metaTitle": "Kundberättelser | Think4Ever",
+    "metaDesc": "Se hur konsultbolag, grundare, företag och säkerhetsteam använder Think4Ever för att designa systemet innan de börjar koda.",
+    "stories": {
+      "ey": {
+        "metaTitle": "Hur EY Caribbean bygger sammanhängande appar snabbare",
+        "metaDesc": "EY Caribbean använder Think4Ever för att leverera kundprojekt där affärsintent, policys och acceptanskriterier följer med från första samtal till kod."
+      },
+      "insignianHomes": {
+        "metaTitle": "Insignian Homes ersätter SaaS med eget CRM | Kundberättelse",
+        "metaDesc": "Hemtextilexportören Insignian Homes använder Think4Ever för att bygga egna versioner av sina SaaS-verktyg, med start i CRM, för lägre licenskostnader."
+      },
+      "securityIncidentResponse": {
+        "metaTitle": "Från noll dokumentation till incidentredo | Kundberättelse",
+        "metaDesc": "Utvecklaren och säkerhetsanalytikern Jake Williams använder Think4Ever för att generera arkitektur, användarflöden och DFD-diagram direkt ur kodbasen."
+      },
+      "yogifi": {
+        "metaTitle": "Hur YogiFi byggde sin lärarportal med Think4Ever",
+        "metaDesc": "Med begränsade resurser använde YogiFis grundare Think4Ever för att designa Smart Yoga-lärarportalen från krav till kod, testning och driftsättning."
+      }
+    }
+  },
+  "contextGap": {
+    "eyebrow": "Kontextgapet",
+    "titleBefore": "AI skriver kod snabbare än ditt team hinner",
+    "titleHighlight": "förstå den",
+    "titleAfter": ".",
+    "caption": "Att arbeta utan gemensam systemkarta jämfört med att arbeta i Think4Ever",
+    "area": "Område",
+    "withoutTitle": "Utan gemensam karta",
+    "withTitle": "Med Think4Ever",
+    "compareShow": "Jämför med att arbeta utan gemensam karta",
+    "compareHide": "Dölj jämförelsen",
+    "rows": {
+      "context": {
+        "label": "Kontext",
+        "without": "Varje uppgift börjar från fragment. Varje agent får sin egen bit av systemet.",
+        "with": "Varje kodningsagent får samma granskade systemkontext."
+      },
+      "knowledge": {
+        "label": "Kunskap",
+        "without": "Kod, arbetsflöden och affärsbeslut finns på olika ställen och glider isär.",
+        "with": "En sammanhållen modell av krav, regler, flöden och arkitektur."
+      },
+      "changes": {
+        "label": "Ändringar",
+        "without": "En lokal ändring blir i smyg en systemändring.",
+        "with": "Se påverkan innan någonting körs."
+      },
+      "tools": {
+        "label": "Verktyg",
+        "without": "Du förklarar produkten på nytt för varje agent och varje ny kollega.",
+        "with": "Behåll dina kodningsverktyg. Claude Code, Cursor, Codex med flera läser samma blueprint."
+      }
+    },
+    "cta": "Börja gratis",
+    "note": "Gratisplan med 500 credits. Inget kreditkort."
+  },
+  "whatsNewPage": {
+    "metaTitle": "Nyheter i think4ever | Think4Ever",
+    "metaDesc": "Allt think4ever har lärt sig sedan september 2025, månad för månad: 202 nya funktioner för att planera, designa, bygga och dela mjukvara med AI.",
+    "eyebrow": "September 2025 – december 2026",
+    "titleLine1": "Nyheter",
+    "titleLine2Prefix": "i ",
+    "lead": "Testat think4ever tidigare? Här är allt som hänt sedan dess, månad för månad, i klartext.",
+    "seeLatest": "Se det senaste",
+    "downloadPdf": "Ladda ner som PDF",
+    "chartAria": "Nya funktioner per månad",
+    "chartHint": "Varje stapel är en månad. Höjden visar antalet nya saker du kan göra. Klicka på en stapel för att hoppa till den månaden.",
+    "chartTotal": "{total} nyheter på {months} månader",
+    "newLabel": "ny",
+    "searchLabel": "Sök funktioner",
+    "searchPlaceholder": "Sök funktioner, t.ex. Jira, teman, Cursor",
+    "jumpLabel": "Hoppa till månad",
+    "filterAria": "Filtrera efter område",
+    "filterAll": "Alla",
+    "alsoNew": "Också nytt",
+    "emptyText": "Inget matchar den sökningen. Prova ett annat ord, eller",
+    "showEverything": "visa allt",
+    "categories": {
+      "Run": "Kör",
+      "Security": "Säkerhet",
+      "Build": "Bygg",
+      "Plan": "Planera",
+      "Design": "Designa",
+      "AI": "AI",
+      "Connect": "Anslut",
+      "Share": "Dela",
+      "Team": "Team",
+      "Workspace": "Arbetsyta",
+      "Marketplace": "Marketplace",
+      "App": "App",
+      "Account": "Konto"
+    },
+    "results": "{count} resultat",
+    "clearSearch": "Rensa sökning"
+  },
+  "newsTicker": {
+    "label": "Senaste",
+    "dismiss": "Stäng nyheter",
+    "ariaLabel": "Senaste nytt från Think4Ever",
+    "items": [
+      {
+        "tag": "Migrera",
+        "text": "Think4Ever stöder nu enkel migrering av **Anything**-appar",
+        "link": "/tutorials/move-your-anything-app-to-think4ever/"
+      },
+      {
+        "tag": "Migrera",
+        "text": "Think4Ever stöder nu enkel migrering av **Rocket**-appar",
+        "link": "/tutorials/move-your-rocket-app-to-think4ever/"
+      },
+      {
+        "tag": "Nytt",
+        "text": "Think4Ever stöder nu säkerhetsmigrering till post-kvantkryptografi",
+        "link": "/tutorials/post-quantum-security-migration/"
+      }
+    ]
+  },
+  "reviewedHandoff": {
+    "eyebrow": "Välkommen till Think4Ever",
+    "title": "Vad behöver du förstå",
+    "titleHighlight": "eller ändra?",
+    "subtitle": "Välj den snabbaste vägen till en användbar systemvy. Du kan byta väg senare.",
+    "recommended": "Rekommenderad",
+    "steps": [
+      {
+        "category": "KOD → FÖRSTÅELSE",
+        "title": "Analysera befintlig kod",
+        "desc": "Förvandla ett projekt till en visuell, granskningsbar systemkarta."
+      },
+      {
+        "category": "KOD → PRODUKTIONSKLAR",
+        "title": "Produktionshärdning",
+        "desc": "Importera din kodbas, kartlägg systemet och låt sedan granskningsagenter revidera den mot en checklista för produktionsberedskap: säkerhet, konfiguration, tillförlitlighet, data, observerbarhet, driftsättning med mera."
+      },
+      {
+        "category": "INTENT → SYSTEMDESIGN",
+        "title": "Designa utifrån intent",
+        "desc": "Definiera vad som måste gälla och granska systemet före implementering."
+      }
+    ]
+  },
+  "marketplace": {
+    "hero": {
+      "eyebrow": "Think4Ever Marketplace",
+      "titlePrefix": "Outsourcing-marknadsplatsen för ",
+      "titleHighlight": "AI-eran.",
+      "subtitle": "Där AI-drivna frilansare och företag får jobbet gjort. Lägg ut en enskild uppgift eller ett helt projekt direkt i Think4Ever: ThinkBrain skriver jobbannonsen och poängsätter förslag, och den du anlitar börjar direkt i ditt projekt utan repo-delning eller krångel.",
+      "findTalent": "Hitta talang",
+      "findWork": "Hitta uppdrag",
+      "topExpertise": "Efterfrågad expertis",
+      "exp1": "AI-utveckling",
+      "exp2": "Design",
+      "exp3": "Systemarkitektur",
+      "exp4": "Data Science",
+      "exp5": "Marknadsföring",
+      "imgAlt": "Teamsamarbete på Think4Ever Marketplace",
+      "feat1": "ThinkBrain skriver din jobbannons",
+      "feat2": "Förslag poängsatta mot dina krav",
+      "feat3": "Åtkomst du kontrollerar, tas bort när kontraktet slutar"
+    },
+    "cta": {
+      "g1": "Gratis att gå med på planen Think Free",
+      "g2": "ThinkBrain skriver din jobbannons och urvalsfrågor",
+      "g3": "Förslag poängsatta mot dina krav",
+      "g4": "Åtkomst du kontrollerar, tas bort automatiskt när kontraktet slutar",
+      "eyebrow": "Kom igång i dag",
+      "titlePrefix": "Lägg upp ditt första jobb på ",
+      "titleHighlight": "några minuter.",
+      "startHiring": "Börja anställa",
+      "apply": "Ansök som talang"
+    },
+    "twoWays": {
+      "title": "Två sätt",
+      "highlight": "att arbeta",
+      "card1Title": "Frilans på uppgifter",
+      "card1Desc": "Gör en backlogg-punkt, en modulrefaktorering, en anpassad applikation eller valfri uppgift till en jobbannons och anlita en specialist.",
+      "card2Title": "Outsourcing av hela projekt",
+      "card2Desc": "Lämna över ett helt design- och utvecklingsprojekt till ett externt team eller en byrå. Du behåller full insyn, revisionsspår och kontroll över exakt vad de når."
+    },
+    "expertise": {
+      "eyebrow": "Bläddra efter expertis",
+      "title": "Hitta frilansare för",
+      "highlight": "alla typer av uppdrag",
+      "desc": "AI-drivna frilansare och byråer skickar förslag för alla typer av arbete, från en enskild uppgift till ett helt projekt.",
+      "modalDesc": "Välj en inriktning för att hitta frilansare",
+      "cat": {
+        "1": "Utveckling & IT",
+        "2": "AI-tjänster",
+        "3": "Design & Kreativt",
+        "4": "Försäljning & Marknadsföring",
+        "5": "Skrivande & Översättning",
+        "6": "Admin & Kundsupport",
+        "7": "Data Science & Analys",
+        "9": "Teknik & Arkitektur"
+      },
+      "subs": {
+        "WebDevelopment": "Webbutveckling",
+        "MobileDevelopment": "Mobilutveckling",
+        "EcommerceDevelopment": "E-handelsutveckling",
+        "DesktopApplicationDevelopment": "Skrivbordsapplikationer",
+        "GameDesignDevelopment": "Speldesign & utveckling",
+        "ScriptsUtilities": "Skript & verktyg",
+        "QATesting": "QA & Testning",
+        "WebMobileDesign": "Webb- & mobildesign",
+        "ProductManagementScrum": "Produktledning & Scrum",
+        "BlockchainCryptocurrency": "Blockkedja & kryptovaluta",
+        "DatabaseManagementAdministration": "Databashantering & administration",
+        "ERPCRMSoftware": "ERP/CRM-programvara",
+        "InformationSecurityCompliance": "Informationssäkerhet & regelefterlevnad",
+        "NetworkSystemAdministration": "Nätverks- & systemadministration",
+        "DevOpsSolutionArchitecture": "DevOps & lösningsarkitektur",
+        "AIAgentDevelopment": "Utveckling av AI-agenter",
+        "AIAppsIntegration": "AI-appar & integration",
+        "AIChatbotDevelopment": "Utveckling av AI-chattbotar",
+        "MachineLearningDeepLearning": "Maskininlärning & djupinlärning",
+        "GenerativeAIModeling": "Generativ AI-modellering",
+        "PromptEngineering": "Prompt engineering",
+        "AIDataAnnotationTraining": "AI-dataannotering & träning",
+        "AIContentArt": "AI-innehåll & konst",
+        "AIAutomationWorkflows": "AI-automatisering & arbetsflöden",
+        "BrandingLogoDesign": "Varumärke & logotypdesign",
+        "GraphicEditorialPresentationDesign": "Grafisk, redaktionell & presentationsdesign",
+        "ArtIllustration": "Konst & illustration",
+        "WebAppDesignUIUX": "Webb- & appdesign (UI/UX)",
+        "ProductDesign": "Produktdesign",
+        "VideoAnimation": "Video & animation",
+        "MotionGraphics": "Motion graphics",
+        "AudioMusicProduction": "Ljud- & musikproduktion",
+        "Photography": "Fotografi",
+        "PerformingArts": "Scenkonst",
+        "NFTARVRGameArt": "NFT, AR/VR & spelkonst",
+        "PackagingPrintDesign": "Förpacknings- & tryckdesign",
+        "FashionMerchandise": "Mode & profilprodukter",
+        "DigitalMarketing": "Digital marknadsföring",
+        "SocialMediaMarketing": "Marknadsföring i sociala medier",
+        "SEOSearchMarketing": "SEO & sökmarknadsföring",
+        "LeadGenerationTelemarketing": "Leadgenerering & telemarketing",
+        "MarketingPRBrandStrategy": "Marknadsföring, PR & varumärkesstrategi",
+        "EmailMarketingAutomation": "E-postmarknadsföring & automatisering",
+        "EcommerceMarketing": "E-handelsmarknadsföring",
+        "MarketingAnalytics": "Marknadsanalys",
+        "ContentWriting": "Innehållsskrivande",
+        "SalesMarketingCopywriting": "Säljande & marknadsförande copywriting",
+        "EditingProofreading": "Redigering & korrekturläsning",
+        "ProfessionalBusinessWriting": "Professionellt & affärsmässigt skrivande",
+        "TechnicalWriting": "Tekniskt skrivande",
+        "BookeBookWriting": "Bok- & e-boksskrivande",
+        "ScriptwritingCreativeWriting": "Manusskrivande & kreativt skrivande",
+        "TranslationLocalization": "Översättning & lokalisering",
+        "LanguageTutoringInterpretation": "Språkundervisning & tolkning",
+        "VirtualAssistance": "Virtuell assistans",
+        "DataEntryTranscription": "Datainmatning & transkribering",
+        "ProjectManagement": "Projektledning",
+        "MarketResearchProductReviews": "Marknadsundersökning & produktrecensioner",
+        "CustomerServiceTechSupport": "Kundtjänst & teknisk support",
+        "CommunityManagementModeration": "Community-hantering & moderering",
+        "EcommerceManagement": "E-handelshantering",
+        "DataAnalysisBusinessIntelligence": "Dataanalys & Business Intelligence",
+        "DataVisualization": "Datavisualisering",
+        "DataExtractionETL": "Dataextrahering / ETL",
+        "DataMiningManagement": "Datautvinning & hantering",
+        "ExperimentationTesting": "Experimentering & testning",
+        "BuildingLandscapeArchitecture": "Byggnads- & landskapsarkitektur",
+        "InteriorTradeShowDesign": "Inrednings- & mässdesign",
+        "3DModelingCAD": "3D-modellering & CAD",
+        "CivilStructuralEngineering": "Väg-, vatten- & konstruktionsteknik",
+        "MechanicalEnergyEngineering": "Maskin- & energiteknik",
+        "ElectricalElectronicEngineering": "Elektro- & elektronikteknik",
+        "ChemicalEngineering": "Kemiteknik",
+        "PhysicalSciences": "Naturvetenskap",
+        "ContractManufacturing": "Legotillverkning"
+      }
+    },
+    "howItWorks": {
+      "eyebrow": "Plattformsguide",
+      "titlePrefix": "Så ",
+      "titleHighlight": "fungerar det",
+      "subtitle": "Anlita AI-drivna frilansare och byråer, eller hitta ditt nästa projekt, utan att lämna Think4Ever.",
+      "tabHiring": "För uppdragsgivare",
+      "tabFinding": "För att hitta uppdrag",
+      "h1Title": "Beskriv vad du behöver",
+      "h1Desc": "Skriv en kort förfrågan så gör ThinkBrain ett utkast till jobbannons, budget och urvalsfrågor åt dig. Du kan ansluta ett Think4Ever-projekt så att annonsen blir exakt. Att ansluta ett projekt ger ingen åtkomst.",
+      "h2Title": "Få poängsatta förslag",
+      "h2Desc": "ThinkBrain poängsätter varje förslag mot dina krav så att du går rakt på de bästa träffarna. Skicka meddelanden, välj ut eller tacka nej med ett klick.",
+      "h3Title": "Erbjud kontrakt med vald åtkomst",
+      "h3Desc": "Välj frilansarens roll, vilka projekt de får nå och åtkomsttyp: inloggning till arbetsytan, ett projektavgränsat MCP-token för Claude Code, Codex eller Cursor, eller båda. Arbete som inte berör ditt projekt behöver ingen åtkomst.",
+      "h4Title": "Få arbetet gjort i din arbetsyta",
+      "h4Desc": "Allt de bygger stannar i ditt projekt. När kontraktet avslutas tas åtkomsten bort och tokens återkallas automatiskt.",
+      "w1Title": "Registrera dig gratis",
+      "w1Desc": "Ett gratis Think4Ever-konto (Think Free) är allt du behöver.",
+      "w2Title": "Ställ in din profil",
+      "w2Desc": "Lägg till rubrik, kompetenser och erfarenhet. Kunder ser det bredvid varje förslag du skickar.",
+      "w3Title": "Hitta ett jobb och skicka förslag",
+      "w3Desc": "Sök och filtrera jobb efter kategori, budget och erfarenhetsnivå. Skicka ditt upplägg, eget pris, tidplan och svar på urvalsfrågorna.",
+      "w4Title": "Acceptera kontraktet och börja",
+      "w4Desc": "Din åtkomst ställs in automatiskt. Arbeta i kundens arbetsyta eller anslut från Claude Code, Codex eller Cursor med MCP-uppgifterna i kontraktet."
+    },
+    "comparison": {
+      "title": "Varför Think4Ever Marketplace",
+      "col1": "Vanliga frilansmarknadsplatser",
+      "col2": "Think4Ever Marketplace",
+      "f1": "Jobbannonser",
+      "t1": "Skrivs för hand, ofta vaga",
+      "th1": "Utkast skapat av ThinkBrain från en kort prompt, med omfattning, leveranser och urvalsfrågor",
+      "f2": "Välja frilansare",
+      "t2": "Läs varje förslag själv",
+      "th2": "ThinkBrain poängsätter varje förslag mot dina krav",
+      "f3": "Onboarding",
+      "t3": "Dagar av repo-delning och miljökonfiguration",
+      "th3": "Omedelbar åtkomst till de projekt och verktyg du väljer",
+      "f4": "Kontroll",
+      "t4": "Externa repon, begränsad insyn",
+      "th4": "Rollbaserad åtkomst, revisionsspår, arbetet stannar i din arbetsyta",
+      "f5": "Prissättning",
+      "t5": "Generiska uppskattningar",
+      "th5": "Frilansare sätter sitt eget pris och tidplan"
+    },
+    "faq": {
+      "eyebrow": "Frågor?",
+      "title": "Vanliga",
+      "highlight": "frågor",
+      "desc": "Allt du behöver veta om att anlita och arbeta via Think4Ever Marketplace.",
+      "q1": "Behöver både kunder och frilansare ett Think4Ever-konto?",
+      "a1": "Ja. Annonsering, ansökningar, meddelanden och kontrakt sköts via Think4Ever-konton. Frilansare kan börja på gratisplanen.",
+      "q2": "Hur lägger jag upp ett jobb?",
+      "a2": "Öppna Marketplace, gå till Jobs och klicka på Post a job. Beskriv vad du behöver för ThinkBrain, klicka på Apply to form, granska detaljerna och publicera. Du kan även bifoga PRD, arbetsbeskrivning eller design.",
+      "q3": "Kan jag lägga upp ett jobb utan ett Think4Ever-projekt?",
+      "a3": "Ja. Beskriv arbetet eller bifoga din PRD och publicera. Innan du ger en frilansare åtkomst skapar du ett projekt i din arbetsyta så att arbetet sparas där och tillhör dig.",
+      "q4": "Delas ett projekt med sökande om jag ansluter det till ett jobb?",
+      "a4": "Nej. Att ansluta ett projekt låter bara ThinkBrain läsa det för att skriva annonsen och poängsätta förslag. Ingen får åtkomst förrän du erbjuder ett kontrakt och frilansaren accepterar.",
+      "q5": "Hur väljs frilansare ut?",
+      "a5": "ThinkBrain poängsätter varje förslag mot dina krav och ditt anslutna projekt och förklarar betyget. Du tar det slutliga beslutet.",
+      "q6": "Hur bestäms priser och tidplaner?",
+      "a6": "Av frilansaren. Frilansare vet hur snabbt de arbetar med AI-kodningsverktyg och lämnar eget pris och egen tidplan i stället för en generisk uppskattning.",
+      "q7": "Hur fungerar betalningen?",
+      "a7": "Direkt mellan dig och frilansaren. Beloppet på kontraktet är dokumentation för er båda, inte en debitering.",
+      "q8": "Vilken åtkomst får en frilansare och när upphör den?",
+      "a8": "Endast den roll, de projekt och den åtkomsttyp du väljer i kontraktet: inloggning till din arbetsyta, ett projektavgränsat MCP-token eller båda. Åtkomsten tas bort och tokens återkallas automatiskt när kontraktet avslutas eller projektet är klart.",
+      "q9": "Kan jag lägga ut ett helt projekt på ett team?",
+      "a9": "Ja. Full-project outsourcing låter en byrå eller ett team sköta design och utveckling från start till mål medan du behåller full insyn, revisionsspår och kontroll över vad de når."
+    }
+  }
+}

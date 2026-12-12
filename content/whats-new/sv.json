@@ -1,0 +1,1453 @@
+{
+  "links": {
+    "tasks": "Dokumentation: Uppgifter",
+    "share": "Dokumentation: Visa och dela",
+    "skills": "Dokumentation: Agentfärdigheter",
+    "mcp": "Dokumentation: Think MCP",
+    "mcpOverview": "Dokumentation: MCP-installationsguider",
+    "mcpCursor": "Dokumentation: Cursor",
+    "thinkp": "Dokumentation: Importera .thinkp",
+    "api": "Dokumentation: Think API",
+    "agentDocs": "Dokumentation: Agentdokument",
+    "apps": "Hämta apparna",
+    "users": "Dokumentation: Användare",
+    "onboarding": "Dokumentation: Kom igång",
+    "market": "Dokumentation: Marketplace",
+    "lang": "Dokumentation: Språk",
+    "hard": "Dokumentation: Produktionshärdning",
+    "analyze": "Dokumentation: Reverse engineering",
+    "create": "Dokumentation: Bygg ett nytt projekt",
+    "reqDocs": "Dokumentation: Kravdokument",
+    "quality": "Dokumentation: Kodkvalitet",
+    "ui": "Dokumentation: UI-design",
+    "jira": "Dokumentation: Jira",
+    "theme": "Dokumentation: Teman",
+    "sidekick": "Dokumentation: Sidekick",
+    "settings": "Dokumentation: Projektinställningar",
+    "concept": "Dokumentation: Koncept",
+    "eco": "Dokumentation: Integrationer",
+    "integrations": "Alla integrationer",
+    "dev": "Dokumentation: Utvecklarläge",
+    "run": "Dokumentation: Kör appen",
+    "publicAccess": "Dokumentation: Offentlig åtkomst",
+    "vscode": "Dokumentation: VS Code",
+    "intent": "Dokumentation: Designa utifrån intent",
+    "issues": "Dokumentation: Ärenden",
+    "kb": "Dokumentation: Kunskapsbas",
+    "feedback": "Dokumentation: Feedback",
+    "req": "Dokumentation: Krav",
+    "keys": "Dokumentation: API-nycklar",
+    "collab": "Dokumentation: Samarbete",
+    "others": "Dokumentation: Ändringshistorik",
+    "portal": "Dokumentation: Portal",
+    "intro": "Dokumentation: Designer",
+    "roles": "Dokumentation: Roller och behörigheter",
+    "diagrams": "Dokumentation: Tekniska diagram",
+    "testing": "Dokumentation: Testning",
+    "vc": "Dokumentation: Versionshantering",
+    "summary": "Dokumentation: Konceptsammanfattning",
+    "funcArch": "Dokumentation: Funktionell arkitektur",
+    "tClaude": "Guide: Designa i Think, koda i Claude",
+    "tCodex": "Guide: Designa i Think, koda i Codex",
+    "tHarden": "Guide: Gör vibe-kodade appar produktionsklara",
+    "tTeam": "Guide: Lägg till medutvecklare",
+    "tExisting": "Guide: Gör befintlig kod till en blueprint",
+    "tIntent": "Guide: Bygg en app utifrån intent",
+    "bCursor": "Blogg: Vår översikt, byggd med Cursor",
+    "bMarket": "Blogg: Vi introducerar Marketplace",
+    "bHarden": "Blogg: Från prototyp till produktion",
+    "bCodeViz": "Blogg: Kodvisualisering för verkliga kodbaser",
+    "bOneSpec": "Blogg: En specifikation, varje agent",
+    "tRocket": "Guide: Flytta din Rocket-app",
+    "tQuantum": "Guide: Post-kvantsäkerhetsmigrering"
+  },
+  "months": [
+    {
+      "id": "december-2026",
+      "month": "December",
+      "year": 2026,
+      "count": 17,
+      "title": "Lägg den online. Spara varje version.",
+      "summary": "Appar går online på sin egen adress, även sådana som skapats i andra AI-byggare. Varje version av dina filer sparas, blueprinten skrivs framför dina ögon och din kod kan förberedas för post-kvantstandarder.",
+      "features": [
+        {
+          "category": "Run",
+          "title": "Publicera appen",
+          "description": "Lägg en webbapp online på sin egen adress, dittnamn.thinkapp.ai, direkt från arbetsytan. Ta den offline eller publicera igen med ett klick, eller använd din egen domän.",
+          "links": [
+            "publicAccess"
+          ]
+        },
+        {
+          "category": "Run",
+          "title": "Ta in din app från Lovable, Rocket eller Emergent",
+          "description": "Importera en app byggd i en annan AI-appbyggare. Plattformen känner igen den, ansluter din egen Supabase eller MongoDB och lägger den online komplett med serverdel.",
+          "links": [
+            "tRocket"
+          ]
+        },
+        {
+          "category": "Build",
+          "title": "Varje version av dina filer sparas",
+          "description": "En version sparas automatiskt efter att agenterna arbetat och efter varje publicering. Öppna Versioner och återgå till valfri version; det du har nu sparas först.",
+          "links": [
+            "vc"
+          ]
+        },
+        {
+          "category": "Security",
+          "title": "Post-kvantsäkerhetsmigrering",
+          "description": "Hitta all kryptering i koden som en kvantdator kan knäcka, se vad som ersätter den enligt NIST eller CNSA 2.0 och låt agenterna ändra koden med motivering för varje ändring.",
+          "links": [
+            "tQuantum"
+          ]
+        },
+        {
+          "category": "Plan",
+          "title": "Blueprint från kod i tre nivåer",
+          "description": "Välj Snabb, Detaljerad eller Djup innan befintlig kod görs om till en blueprint. I Djup kontrolleras varje post mot koden och korrigeras.",
+          "links": [
+            "analyze",
+            "tExisting"
+          ]
+        },
+        {
+          "category": "Plan",
+          "title": "Se blueprinten skrivas live",
+          "description": "En livevy visar varje skärm, flöde och regel vid namn medan den skrivs. Vid en ändring i chatten visas vad som läggs till, ändras och tas bort.",
+          "links": [
+            "concept"
+          ]
+        },
+        {
+          "category": "Plan",
+          "title": "Menyer i blueprinten",
+          "description": "Din applikations menyer visas på arbetsytan tillsammans med de skärmar de öppnar. Importerad kod tar med sina verkliga menyer och UI-bygget följer dem exakt.",
+          "links": [
+            "concept"
+          ]
+        },
+        {
+          "category": "Build",
+          "title": "Grenverktyg: DEV till UAT till PROD",
+          "description": "Byt gren för ett projekt med ett kommando och flytta ändringar från en gren till en annan med förhandsgranskning först. Skyddade grenar frågar innan något utförs.",
+          "links": [
+            "vc"
+          ]
+        },
+        {
+          "category": "Plan",
+          "title": "Projektplan",
+          "description": "Blueprinten blir en plan på uppgiftstavlan: en uppgift per fas, en uppgift per objekt och detaljerade deluppgifter för första fasen. Ett plandokument är klart för utskrift.",
+          "links": [
+            "tasks"
+          ]
+        },
+        {
+          "category": "Plan",
+          "title": "Krav kontrollerade mot koden",
+          "description": "Krav-gapanalysen slår nu även upp varje krav i koden med filer och rader som bevis. Du ser vad som begärts, vad som planerats och vad som faktiskt byggts.",
+          "links": [
+            "req"
+          ]
+        }
+      ],
+      "also": [
+        {
+          "text": "Serverfunktioner och deras nycklar"
+        },
+        {
+          "text": "En testagent för publicerade appar"
+        },
+        {
+          "text": "Var varje blueprint-objekt kommer ifrån"
+        },
+        {
+          "text": "Menyer och publicering från ditt kodningsverktyg",
+          "link": "mcp"
+        },
+        {
+          "text": "Härdningsgranskningen anger sin gren",
+          "link": "hard"
+        },
+        {
+          "text": "Claude Fable 5.2"
+        },
+        {
+          "text": "Importera en projektfil från projektlistan",
+          "link": "thinkp"
+        }
+      ]
+    },
+    {
+      "id": "november-2026",
+      "month": "November",
+      "year": 2026,
+      "count": 20,
+      "title": "Kontrollera den. Lås den. Dela den.",
+      "summary": "Verktyg för att kontrollera och skydda arbetet: se hur stor del av planen som verkligen finns i koden, jämför planen med det som beställts, frys en godkänd design och dela en klickbar förhandsgranskning.",
+      "features": [
+        {
+          "category": "Build",
+          "title": "Gapanalys",
+          "description": "Hur mycket av planen finns verkligen i koden? Varje konceptobjekt får en procentsats, vad som är byggt, vad som saknas och koden som bevis.",
+          "links": [
+            "tasks"
+          ]
+        },
+        {
+          "category": "Build",
+          "title": "Från fynd till uppgifter",
+          "description": "Kör analysen för en fas eller en uppgift, gör om det som saknas till uppgifter och jämför före och efter en rättelse.",
+          "links": [
+            "tasks"
+          ]
+        },
+        {
+          "category": "Plan",
+          "title": "Krav-gapanalys",
+          "description": "Lägg till dina kravdokument och jämför dem med blueprinten. Två listor kommer tillbaka: vad som efterfrågats men saknas, och vad som lagts till utan beställning.",
+          "links": [
+            "req"
+          ]
+        },
+        {
+          "category": "Design",
+          "title": "Visuell kontroll av skärmar",
+          "description": "Varje designad skärm jämförs med motsvarande skärm i den körande applikationen. Markera de avvikelser du vill åtgärda och skicka dem till utvecklaragenten.",
+          "links": [
+            "ui"
+          ]
+        },
+        {
+          "category": "Plan",
+          "title": "Lås design",
+          "description": "Frys koncept, UI-skärmar och krav. Ingen och inget kan ändra dem förrän du låser upp: varken kollegor eller AI.",
+          "links": []
+        },
+        {
+          "category": "Design",
+          "title": "Importerade projekt får sina verkliga skärmar",
+          "description": "Ta in befintlig kod så bygger plattformen om appens egna skärmar i deras ursprungliga utseende, kopplade till konceptet.",
+          "links": [
+            "analyze",
+            "tExisting"
+          ]
+        },
+        {
+          "category": "Share",
+          "title": "Interaktiv förhandsgranskningslänk",
+          "description": "Dela en klickbar helskärmsförhandsgranskning av enbart skärmarna. Knappar och navigering fungerar; inget annat visas.",
+          "links": [
+            "share"
+          ]
+        },
+        {
+          "category": "Team",
+          "title": "Företagets agentfärdigheter",
+          "description": "Skriv företagets stående instruktioner en gång. Varje agent följer dem i varje projekt.",
+          "links": [
+            "skills"
+          ]
+        },
+        {
+          "category": "Connect",
+          "title": "Mer från ditt kodningsverktyg",
+          "description": "Redigera konceptet objekt för objekt, styr hela uppgiftstavlan och starta en gapanalys från Claude Code, Cursor eller Codex.",
+          "links": [
+            "mcp"
+          ]
+        },
+        {
+          "category": "Share",
+          "title": "Export tar med hela designen",
+          "description": "En .thinkp-fil inkluderar nu stilar, menyer, bilder och dokument och kan importeras som ett nytt projekt.",
+          "links": [
+            "thinkp"
+          ]
+        },
+        {
+          "category": "Team",
+          "title": "Nio teamroller som gäller överallt",
+          "description": "Från administratör till betraktare: en roll styr nu vad en person verkligen kan göra i arbetsytan, i utvecklarläget, via Sidekick och från ett kodningsverktyg. Varje team ser bara sina egna projekt.",
+          "links": [
+            "roles"
+          ]
+        },
+        {
+          "category": "Build",
+          "title": "Välj din gren; Commit tappar aldrig arbete",
+          "description": "Välj vilken gren ett projekt arbetar på eller skapa en ny. Update och Commit skyddar dina ocommittade ändringar, även när repositoriet gått vidare.",
+          "links": [
+            "vc"
+          ]
+        }
+      ],
+      "also": [
+        {
+          "text": "Härdningsfynd blir uppgifter",
+          "link": "hard"
+        },
+        {
+          "text": "En procentsats för varje härdningskontroll",
+          "link": "hard"
+        },
+        {
+          "text": "En ny idé får en full analys först",
+          "link": "intent"
+        },
+        {
+          "text": "Utvecklaragenten känner till arbetsytan",
+          "link": "dev"
+        },
+        {
+          "text": "Hantera tokens, lägg till i Cursor",
+          "link": "mcpCursor"
+        },
+        {
+          "text": "Tydligare faser"
+        },
+        {
+          "text": "Dokument bär ditt projekts namn"
+        },
+        {
+          "text": "Utforskaren: fäll ihop allt, fäll ut allt"
+        }
+      ]
+    },
+    {
+      "id": "october-2026",
+      "month": "Oktober",
+      "year": 2026,
+      "count": 13,
+      "title": "Öppen för dina verktyg",
+      "summary": "Ditt AI-kodningsverktyg kan bygga och köra en app i think4ever-molnet, appen täcker nästan allt som webben gör och rapporter läses som färdiga affärsdokument.",
+      "features": [
+        {
+          "category": "Connect",
+          "title": "Bygg och kör från ditt kodningsverktyg",
+          "description": "Claude Code, Cursor eller Codex kan skriva filer, installera paket, starta appen, läsa loggar och publicera den i think4ever-molnet.",
+          "links": [
+            "mcp",
+            "tClaude",
+            "tCodex",
+            "bCursor"
+          ]
+        },
+        {
+          "category": "Connect",
+          "title": "Offentligt API 1.0",
+          "description": "API:et täcker nu nästan hela arbetsytan: kodimport, versionshantering, dokument, diskussioner, delningslänkar med mera.",
+          "links": [
+            "api"
+          ]
+        },
+        {
+          "category": "AI",
+          "title": "Analytiska affärsrapporter",
+          "description": "Elva rapporttyper med diagram, tabeller och slutsatser på tydlig affärssvenska. Dela med länk eller ladda ner som PDF.",
+          "links": [
+            "agentDocs"
+          ]
+        },
+        {
+          "category": "App",
+          "title": "Appen blir en fullständig klient",
+          "description": "Version 1.0.1 täcker nästan allt som webbarbetsytan gör, på åtta språk, med ett installationsprogram för Windows.",
+          "links": [
+            "apps"
+          ]
+        },
+        {
+          "category": "Team",
+          "title": "Ett riktigt välkomnande för nya teammedlemmar",
+          "description": "En ny medlem får ett välkomstmejl och väljer sitt eget lösenord vid första inloggningen. Uppgifter, roller och projektåtkomst anges i ett steg.",
+          "links": [
+            "users",
+            "tTeam"
+          ]
+        },
+        {
+          "category": "Account",
+          "title": "Starta med “Vad vill du bygga?”",
+          "description": "Välj din väg redan på första sidan. Ditt svar följer med genom registreringen och arbetsytan öppnas direkt på det steget.",
+          "links": [
+            "onboarding"
+          ]
+        },
+        {
+          "category": "Account",
+          "title": "Logga in med en mejlad kod",
+          "description": "Inget lösenord behövs: en sexsiffrig kod loggar in dig. Lösenordsreglerna är också enklare.",
+          "links": []
+        },
+        {
+          "category": "Marketplace",
+          "title": "Ett komplett rekryteringsflöde",
+          "description": "Anlita flera frilansare på ett uppdrag, revidera erbjudanden som numrerade versioner och följ en gemensam aktivitetstidslinje i chatten.",
+          "links": [
+            "market",
+            "bMarket"
+          ]
+        }
+      ],
+      "also": [
+        {
+          "text": "Importerad kod läses fullständigt"
+        },
+        {
+          "text": "Steg-för-steg-guider"
+        },
+        {
+          "text": "Agentuppgifter använder din modell"
+        },
+        {
+          "text": "Sidekick-tillägg i appen"
+        },
+        {
+          "text": "Ny logotyp; bilder ligger kvar"
+        }
+      ]
+    },
+    {
+      "id": "september-2026",
+      "month": "September",
+      "year": 2026,
+      "count": 11,
+      "title": "Ditt språk. Redo för produktion.",
+      "summary": "Hela produkten på åtta språk, en lanseringsgranskning för befintlig kod och en marknadsplats som förstår ditt projekt.",
+      "marker": "Senast här för tre månader sedan? Allt ovanför denna linje är nytt för dig.",
+      "features": [
+        {
+          "category": "Workspace",
+          "title": "Åtta språk",
+          "description": "Engelska, spanska, portugisiska, franska, tyska, hindi, nederländska och arabiska med höger-till-vänster-layout. Ditt val följer med överallt.",
+          "links": [
+            "lang"
+          ]
+        },
+        {
+          "category": "AI",
+          "title": "AI svarar på ditt språk",
+          "description": "Sidekick, byggchatten och designchatten svarar på det språk du valt. E-post och aviseringar följer också med.",
+          "links": [
+            "lang"
+          ]
+        },
+        {
+          "category": "Build",
+          "title": "Produktionshärdning",
+          "description": "En lanseringsgranskning av koden: 39 kontroller inom 9 områden, en poäng och betyg A–E, med bevis och rekommenderad rättelse per kontroll.",
+          "links": [
+            "hard",
+            "tHarden",
+            "bHarden"
+          ]
+        },
+        {
+          "category": "Build",
+          "title": "Åtgärda fynd med ett klick",
+          "description": "Lämna fynden till think4ever-agenter eller kopiera en färdig rättningsbegäran för Claude Code, Cursor eller Codex. Ladda ner rapporten som PDF.",
+          "links": [
+            "hard"
+          ]
+        },
+        {
+          "category": "Build",
+          "title": "Importerad kod förstås bättre",
+          "description": "Tekniken identifieras automatiskt från koden. Projekt i React, Next.js, Remix, Supabase och Firebase beskrivs korrekt.",
+          "links": [
+            "analyze"
+          ]
+        },
+        {
+          "category": "Marketplace",
+          "title": "Anlita med kunskap om ditt projekt",
+          "description": "“Ask Think” skriver utkast till jobbannonsen utifrån ditt projekt, och varje förslag får en AI-matchningspoäng med styrkor och risker.",
+          "links": [
+            "market"
+          ]
+        },
+        {
+          "category": "Marketplace",
+          "title": "Exakt den åtkomst en frilansare behöver",
+          "description": "Ett kontrakt ger en arbetsyteinloggning eller en token för frilansarens eget kodningsverktyg för valda projekt. Åtkomsten avslutas automatiskt.",
+          "links": [
+            "market"
+          ]
+        },
+        {
+          "category": "AI",
+          "title": "Claude Opus 5.5 och snabbt modellbyte",
+          "description": "En ny toppmodell. Om en modell upprepade gånger misslyckas flyttar en popup just den typen av arbete till en annan modell på två klick.",
+          "links": [
+            "settings"
+          ]
+        }
+      ],
+      "also": [
+        {
+          "text": "Redigera text i designförhandsgranskningen"
+        },
+        {
+          "text": "Profiler, recensioner och sparade sökningar"
+        },
+        {
+          "text": "Marketplace från arbetsytan"
+        }
+      ]
+    },
+    {
+      "id": "august-2026",
+      "month": "Augusti",
+      "year": 2026,
+      "count": 16,
+      "title": "En tydlig väg från idé till körande app",
+      "summary": "En startguide, en “Vad är nästa steg?”-tavla, delningslänkar för dina egna kunder, riktiga PDF- och Word-filer samt byggen som pausar i stället för att krascha.",
+      "features": [
+        {
+          "category": "Workspace",
+          "title": "Startguide",
+          "description": "Ett nytt projekt ställer en fråga: analysera befintlig kod eller designa utifrån en idé. Sedan tar den dig dit.",
+          "links": [
+            "create"
+          ]
+        },
+        {
+          "category": "Workspace",
+          "title": "Tavlan “Vad är nästa steg?”",
+          "description": "Fem steg från koncept till körande app, vart och ett märkt som klart, pågående eller redo. Klicka på ett steg för att starta det.",
+          "links": []
+        },
+        {
+          "category": "Share",
+          "title": "Visa och dela",
+          "description": "Dela en ren skrivskyddad vy av projektet med länk för personer utan konto. Du väljer avsnitt och utgångstid.",
+          "links": [
+            "share"
+          ]
+        },
+        {
+          "category": "Share",
+          "title": "Riktiga PDF- och Word-filer",
+          "description": "Exportera kravdokument och funktionell arkitektur som .pdf och .docx, samt kravtext i fem format.",
+          "links": [
+            "reqDocs"
+          ]
+        },
+        {
+          "category": "Build",
+          "title": "Byggen som pausar i stället för att misslyckas",
+          "description": "Att bygga en app från en design går mycket snabbare, och ett steg som fallerar pausar planen så att du kan återuppta den.",
+          "links": [
+            "tasks"
+          ]
+        },
+        {
+          "category": "Build",
+          "title": "Skanning av kodkvalitet",
+          "description": "Skanna projektet efter buggar, sårbarheter och kodlukt med allvarlighetsgrad och tidsåtgång. Skicka fynd till agenterna för rättelse.",
+          "links": [
+            "quality"
+          ]
+        },
+        {
+          "category": "Build",
+          "title": "Karta över applikationsarkitektur",
+          "description": "En interaktiv karta över en befintlig kodbas: dess delar, komponenterna inuti dem och hur de hänger ihop.",
+          "links": [
+            "bCodeViz"
+          ]
+        },
+        {
+          "category": "Design",
+          "title": "Miniatyrer, visningsläge och sidchatt",
+          "description": "Se en riktig bild av varje skärm, klicka igenom design som en besökare och ställ frågor om en sida utan att ändra den.",
+          "links": [
+            "ui"
+          ]
+        }
+      ],
+      "also": [
+        {
+          "text": "Publicera till Jira",
+          "link": "jira"
+        },
+        {
+          "text": "Enklare uppgifter"
+        },
+        {
+          "text": "Kör app från designläget"
+        },
+        {
+          "text": "Säkra uppladdningar"
+        },
+        {
+          "text": "Enklare menyer, snabbare öppning"
+        },
+        {
+          "text": "Användbar på mobilen"
+        },
+        {
+          "text": "Skärmar grupperade efter modul"
+        },
+        {
+          "text": "Logga in rakt in i arbetet"
+        }
+      ]
+    },
+    {
+      "id": "july-2026",
+      "month": "Juli",
+      "year": 2026,
+      "count": 18,
+      "title": "173 teman, och en AI som frågar först",
+      "summary": "Den visuella sidan växte upp, AI:n blev tryggare och stabilare att arbeta med och stora idéer kunde byggas i faser.",
+      "features": [
+        {
+          "category": "Design",
+          "title": "173 färdiga teman",
+          "description": "Välj utseende för dina skärmar från en katalog med kompletta teman, vart och ett med skärmdump och livedemo.",
+          "links": [
+            "theme"
+          ]
+        },
+        {
+          "category": "Design",
+          "title": "Ditt eget tema, eller stilen från din webbplats",
+          "description": "Beskriv ett utseende så bygger AI:n temat. Eller ange en webbadress och återanvänd dess färger, typsnitt och logotyp.",
+          "links": [
+            "theme"
+          ]
+        },
+        {
+          "category": "AI",
+          "title": "AI:n frågar innan den ändrar något",
+          "description": "I båda chattarna visar AI:n vad den planerar att ändra och inväntar “Confirm & Apply” eller “Reject”.",
+          "links": [
+            "sidekick"
+          ]
+        },
+        {
+          "category": "Plan",
+          "title": "Faser (Roadmap)",
+          "description": "Dela upp ett koncept i namngivna faser, filtrera arbetsytan efter fas och bygg en fas i taget.",
+          "links": [
+            "concept"
+          ]
+        },
+        {
+          "category": "Build",
+          "title": "Bygg med oss eller med ditt eget verktyg",
+          "description": "Tryck på Bygg och välj: think4ever-agenter, eller Claude Code, Cursor, Codex och sex andra verktyg som läser din design direkt.",
+          "links": [
+            "mcp",
+            "bOneSpec"
+          ]
+        },
+        {
+          "category": "AI",
+          "title": "Projektminne",
+          "description": "Beslut, begränsningar och preferenser koms ihåg per projekt och används i senare sessioner. Du kan visa och redigera dem.",
+          "links": []
+        },
+        {
+          "category": "AI",
+          "title": "Välj modell per typ av arbete",
+          "description": "Välj en modell separat för koncept, UI-design, diagram, chatt, bygge och dokument. GLM-5.2 och Kimi K3 har lagts till.",
+          "links": [
+            "settings"
+          ]
+        },
+        {
+          "category": "Marketplace",
+          "title": "Frilansmarknadsplats",
+          "description": "Lägg upp jobb, skicka förslag, avtala kontrakt och chatta live. Frilansaren får åtkomst till det överenskomna projektet under kontraktsperioden.",
+          "links": [
+            "market",
+            "bMarket"
+          ]
+        }
+      ],
+      "also": [
+        {
+          "text": "Välj vilka sidor som ska byggas"
+        },
+        {
+          "text": "En ändring över alla skärmar"
+        },
+        {
+          "text": "Återhämtar sig själv"
+        },
+        {
+          "text": "Sidan Funktionell arkitektur",
+          "link": "funcArch"
+        },
+        {
+          "text": "Fönstret Miljövariabler"
+        },
+        {
+          "text": "Ladda ner projektet, exportera databasen"
+        },
+        {
+          "text": "Bekvämare Sidekick"
+        },
+        {
+          "text": "Ett kvitto på vad AI:n ändrade"
+        },
+        {
+          "text": "Elva regioner vid registrering"
+        },
+        {
+          "text": "Marketplace i appen"
+        }
+      ]
+    },
+    {
+      "id": "june-2026",
+      "month": "Juni",
+      "year": 2026,
+      "count": 18,
+      "title": "Sidekick tar ratten",
+      "summary": "Arbetsytan fick ny form, assistenten började utföra arbetet i stället för att beskriva det och plattformen öppnade upp för andra verktyg.",
+      "marker": "Senast här för sex månader sedan? Allt ovanför denna linje är nytt för dig.",
+      "features": [
+        {
+          "category": "AI",
+          "title": "Sidekick sköter klicken",
+          "description": "Assistenten svarar i realtid och handlar: ändrar konceptet, skapar uppgifter, öppnar rätt sida och kör menyåtgärder åt dig.",
+          "links": [
+            "sidekick"
+          ]
+        },
+        {
+          "category": "AI",
+          "title": "Bygg, kör och importera från chatten",
+          "description": "Be Sidekick skapa eller ändra UI-skärmar, starta eller stoppa din app, visa loggar eller importera kod från GitHub.",
+          "links": [
+            "sidekick"
+          ]
+        },
+        {
+          "category": "Connect",
+          "title": "Din plan inne i Claude Code, Cursor och Codex",
+          "description": "AI-kodningsverktyg ansluter via MCP och arbetar utifrån samma koncept, design och uppgifter. Installationsguider för nio verktyg.",
+          "links": [
+            "mcpOverview",
+            "tClaude",
+            "tCodex"
+          ]
+        },
+        {
+          "category": "Connect",
+          "title": "Offentligt API",
+          "description": "Ett dokumenterat API med åtkomsttokens som du själv skapar, begränsar och återkallar, samt en konsol för att testa anrop.",
+          "links": [
+            "api"
+          ]
+        },
+        {
+          "category": "Plan",
+          "title": "Elva konceptlager",
+          "description": "Fyra nya lager: API-ändpunkter, Tillstånd & livscykel, Händelser & jobb samt Miljö & konfiguration. Planen täcker nu hela produkten.",
+          "links": [
+            "concept"
+          ]
+        },
+        {
+          "category": "App",
+          "title": "think4ever-appen för Windows och Android",
+          "description": "Projekt, konceptkarta, krav, UI-förhandsgranskningar, Sidekick och utvecklararbetsyta i en inbyggd app.",
+          "links": [
+            "apps"
+          ]
+        },
+        {
+          "category": "Workspace",
+          "title": "Ny layout, mörkt tema",
+          "description": "Menyer upptill, Sidekick dockad till vänster på varje sida samt ett mörkt tema med växlare mellan ljust och mörkt.",
+          "links": []
+        },
+        {
+          "category": "Connect",
+          "title": "Tio kopplingar",
+          "description": "Jira, Confluence, Figma, GitHub, Slack, Notion, Linear, Sentry, Google Drive och OneDrive. Bifoga objekt i chatten eller låt AI söka i dem.",
+          "links": [
+            "eco",
+            "integrations"
+          ]
+        }
+      ],
+      "also": [
+        {
+          "text": "Nya projekt börjar som en konversation"
+        },
+        {
+          "text": "Diskussioner på valfritt konceptobjekt"
+        },
+        {
+          "text": "Ändringshistorik",
+          "link": "others"
+        },
+        {
+          "text": "Hela projektet i en enda fil"
+        },
+        {
+          "text": "Godkänn krav innan bygget"
+        },
+        {
+          "text": "Arkitekturvy och objektlista"
+        },
+        {
+          "text": "Byggen överlever avbrott"
+        },
+        {
+          "text": "Chatthistorik och fråge-popuper"
+        },
+        {
+          "text": "Verktyg för utvecklarläget",
+          "link": "dev"
+        },
+        {
+          "text": "Fortsätt med Google"
+        }
+      ]
+    },
+    {
+      "id": "may-2026",
+      "month": "Maj",
+      "year": 2026,
+      "count": 17,
+      "title": "Från idé till körande kod på ett ställe",
+      "summary": "Månaden då produkten blev ett sammanlänkat verktyg: planera projektet, växla till kod, låt agenterna bygga det steg för steg, kör det och dela en offentlig länk.",
+      "features": [
+        {
+          "category": "Build",
+          "title": "Utvecklarläget tar plats i arbetsytan",
+          "description": "En inloggning, två vyer av samma projekt. Växla från design till kod: AI-kodningschatt, fileditor, terminal, databas och en webbläsare för din körande app.",
+          "links": [
+            "dev"
+          ]
+        },
+        {
+          "category": "Build",
+          "title": "Mål med en plan du godkänner",
+          "description": "Beskriv vad du vill ha. Agenterna tar fram en steg-för-steg-plan; du granskar den, avmarkerar steg och kör. Hoppa över, pausa eller avbryt när som helst.",
+          "links": [
+            "tasks"
+          ]
+        },
+        {
+          "category": "Build",
+          "title": "Bygg utifrån din design",
+          "description": "“From Design” jämför koden med ditt koncept och dina UI-designer och planerar arbetet för att stänga gapet.",
+          "links": []
+        },
+        {
+          "category": "Build",
+          "title": "Kör din app och dela en offentlig länk",
+          "description": "Appen körs inuti arbetsytan. En växlare ger den en offentlig adress som vem som helst kan öppna.",
+          "links": [
+            "run",
+            "publicAccess"
+          ]
+        },
+        {
+          "category": "Plan",
+          "title": "Bibliotek med lösningsdesigner",
+          "description": "299 färdiga startpunkter i 10 branscher. Sök, förhandsgranska och applicera en med ett klick: skärmar, flöden, data, roller och regler ingår.",
+          "links": []
+        },
+        {
+          "category": "Connect",
+          "title": "VS Code-tillägg",
+          "description": "Redigera projektfiler i VS Code, håll en lokal mapp i tvåvägssynk, prata med agenterna och skicka terminalfel tillbaka till dem.",
+          "links": [
+            "vscode"
+          ]
+        },
+        {
+          "category": "Workspace",
+          "title": "Börja med “Vad vill du bygga?”",
+          "description": "Beskriv idén med egna ord, bifoga filer eller importera befintlig kod från GitHub, en ZIP eller ditt repository.",
+          "links": [
+            "intent",
+            "tIntent"
+          ]
+        },
+        {
+          "category": "Team",
+          "title": "Företagsanvändare med roller",
+          "description": "Lägg till teammedlemmar, tilldela roller och styr per projekt vem som har åtkomst. Varje medlem ser bara vad rollen tillåter.",
+          "links": [
+            "users",
+            "tTeam"
+          ]
+        }
+      ],
+      "also": [
+        {
+          "text": "Kod till koncept"
+        },
+        {
+          "text": "Sidekick svarar utan att ändra något"
+        },
+        {
+          "text": "Konceptändringar föreslår uppgifter"
+        },
+        {
+          "text": "Skapa bara de sidor som saknas"
+        },
+        {
+          "text": "Diagram från en prompt"
+        },
+        {
+          "text": "Begränsa vad en agent får ändra"
+        },
+        {
+          "text": "Lösenordsåterställning med mejlkod"
+        },
+        {
+          "text": "Regionerna Indien och Australien"
+        },
+        {
+          "text": "Alla teknikstackar är välkomna"
+        }
+      ]
+    },
+    {
+      "id": "april-2026",
+      "month": "April",
+      "year": 2026,
+      "count": 11,
+      "title": "Styr projektet där du planerar det",
+      "summary": "Arbetsytan växte från “planera och bygg” till en plats där teamet även kan driva projektet: ärenden, kunskapsbas, feedbackformulär och Jira-koppling.",
+      "features": [
+        {
+          "category": "Team",
+          "title": "Ärendehantering",
+          "description": "Rapportera och följ buggar, funktioner och uppgifter i projektet: list-, tavla- och översiktsvyer, filter, kommentarer och filbilagor.",
+          "links": [
+            "issues"
+          ]
+        },
+        {
+          "category": "Team",
+          "title": "Kunskapsbas",
+          "description": "En wiki för varje projekt med blockredigerare, autospar, versionshistorik, mallar, taggar och Markdown-export.",
+          "links": [
+            "kb"
+          ]
+        },
+        {
+          "category": "Share",
+          "title": "Feedbackformulär via offentlig länk",
+          "description": "Skapa en enkät, omröstning eller feedbackformulär och dela via länk. Folk svarar utan konto och resultat exporteras till CSV.",
+          "links": [
+            "feedback"
+          ]
+        },
+        {
+          "category": "Plan",
+          "title": "Starta ett koncept från dina dokument",
+          "description": "Bifoga krav, specifikationer eller anteckningar. AI:n skriver kraven utifrån dem eller bygger hela konceptet.",
+          "links": [
+            "req"
+          ]
+        },
+        {
+          "category": "AI",
+          "title": "Fler AI-modeller, plus Grok",
+          "description": "Nyare Claude-, GPT-, Gemini- och DeepSeek-modeller samt Grok som ny leverantör. Långa svar klipps inte längre av.",
+          "links": []
+        },
+        {
+          "category": "Connect",
+          "title": "Jira-anslutning",
+          "description": "Anslut ett Jira-projekt och ta in ärendena i plattformens ärendehantering med matchad status och prioritet.",
+          "links": [
+            "jira"
+          ]
+        },
+        {
+          "category": "AI",
+          "title": "Din egen nyckel fungerar överallt",
+          "description": "Dokument och presentationer fungerar med valfri leverantörs nyckel och flera agenter kan arbeta på samma nyckel samtidigt.",
+          "links": [
+            "keys"
+          ]
+        },
+        {
+          "category": "Team",
+          "title": "Kommentarer och omnämnanden samlade",
+          "description": "Alla kommentarstrådar, dina @omnämnanden och varje aktiv delningslänk finns samlade på en enda sida.",
+          "links": [
+            "collab"
+          ]
+        }
+      ],
+      "also": [
+        {
+          "text": "Extra instruktioner för ett bygge"
+        },
+        {
+          "text": "Testdata som lagar sig självt"
+        },
+        {
+          "text": "Rikare vyer för säkerhet och testfall"
+        }
+      ]
+    },
+    {
+      "id": "march-2026",
+      "month": "Mars",
+      "year": 2026,
+      "count": 15,
+      "title": "Redigera vad som helst, ångra vad som helst",
+      "summary": "Krav som håller planen i takt, en historik du kan backa i, designverktyg för varje element och den första kontoportalen.",
+      "features": [
+        {
+          "category": "Plan",
+          "title": "Krav som uppdaterar planen",
+          "description": "Redigera kraven så föreslår AI:n motsvarande konceptändringar med motivering. Markera dem du vill ha och applicera.",
+          "links": [
+            "req"
+          ]
+        },
+        {
+          "category": "Plan",
+          "title": "Ändringshistorik med återställning på ett klick",
+          "description": "Varje AI-ändring av konceptet listas med tidpunkt och beskrivning. Ett klick återställer konceptet till före ändringen.",
+          "links": [
+            "others"
+          ]
+        },
+        {
+          "category": "Design",
+          "title": "Redigera valfritt element i designförhandsgranskningen",
+          "description": "Högerklicka på ett element för att ändra textstorlek, färger och mellanrum direkt, eller välj “Ask AI to Change” för just det elementet.",
+          "links": [
+            "ui"
+          ]
+        },
+        {
+          "category": "Design",
+          "title": "20 sidlayouter med live-förhandsgranskning",
+          "description": "Välj sidstruktur före bygget: sidopanel, översikt, hero, rutnät, delad skärm med mera, förhandsgranskat för dator, surfplatta och mobil.",
+          "links": [
+            "ui"
+          ]
+        },
+        {
+          "category": "Design",
+          "title": "Dina egna bilder i designen",
+          "description": "Ladda upp en logotyp, bilder eller media med en instruktion som “använd denna som huvudlogotyp” så placerar AI:n ut dem.",
+          "links": [
+            "ui"
+          ]
+        },
+        {
+          "category": "Build",
+          "title": "Kodeditor och ZIP-uppladdning",
+          "description": "Öppna valfri källfil i en inbyggd editor och ta in en befintlig kodbas som en ZIP på upp till 500 MB.",
+          "links": [
+            "analyze"
+          ]
+        },
+        {
+          "category": "Account",
+          "title": "Kontoportalen",
+          "description": "Registrera dig en gång och kliv in i arbetsytan med ett klick, redan inloggad. Profil, inställningar och support finns också där.",
+          "links": [
+            "portal"
+          ]
+        },
+        {
+          "category": "Plan",
+          "title": "Sök i hela konceptet",
+          "description": "Ett sökfält hittar skärmar, flöden, dataobjekt, roller, integrationer och regler och hoppar direkt till träffen.",
+          "links": [
+            "concept"
+          ]
+        }
+      ],
+      "also": [
+        {
+          "text": "En skriven sammanfattning för varje skärm"
+        },
+        {
+          "text": "En gemensam navigering över alla sidor"
+        },
+        {
+          "text": "Live-indikatorer för “AI arbetar”"
+        },
+        {
+          "text": "Containrar"
+        },
+        {
+          "text": "Commit-historik, diff och återställning",
+          "link": "vc"
+        },
+        {
+          "text": "Databasexport"
+        },
+        {
+          "text": "Användarguide och Min profil"
+        }
+      ]
+    },
+    {
+      "id": "february-2026",
+      "month": "Februari",
+      "year": 2026,
+      "count": 11,
+      "title": "En arbetsyta, sex lager",
+      "summary": "Konceptet växte från enbart skärmar till en komplett bild av produkten och allt flyttade in i en gemensam projektarbetsyta.",
+      "features": [
+        {
+          "category": "Plan",
+          "title": "Ett koncept med sex lager",
+          "description": "Vid sidan av skärmar: Affärsflöden, Dataobjekt, Roller & behörigheter, Integrationer och Affärsregler. Sidekick bygger och redigerar alla sex.",
+          "links": [
+            "concept"
+          ]
+        },
+        {
+          "category": "Workspace",
+          "title": "Nya projektarbetsytan",
+          "description": "En meny för allt i ett projekt: konceptlager, UI-designer, diagram, dokument, uppgifter, databas, källkod och versionshantering.",
+          "links": [
+            "intro"
+          ]
+        },
+        {
+          "category": "Plan",
+          "title": "Ta med din befintliga kod",
+          "description": "Peka plattformen mot en kodbas så skriver den konceptet utifrån koden med ett live-fönster för förloppet.",
+          "links": [
+            "analyze",
+            "tExisting",
+            "bCodeViz"
+          ]
+        },
+        {
+          "category": "Plan",
+          "title": "Se konceptet genom en roll",
+          "description": "Välj en roll så markeras de skärmar den når. Varje skärm visar vilka som har åtkomst.",
+          "links": [
+            "roles"
+          ]
+        },
+        {
+          "category": "Design",
+          "title": "Designer och diagram byggs i bakgrunden",
+          "description": "UI-designer och arkitekturdiagram skapas medan du jobbar vidare och dyker upp på sina egna sidor när de är klara.",
+          "links": [
+            "diagrams"
+          ]
+        },
+        {
+          "category": "Team",
+          "title": "Användare, grupper och behörigheter",
+          "description": "Lägg till teamanvändare, placera dem i färdiga grupper och bestäm vad varje grupp får göra. Gränssnittet döljer det en användare inte får nyttja.",
+          "links": [
+            "users"
+          ]
+        },
+        {
+          "category": "AI",
+          "title": "Använd egna AI-nycklar",
+          "description": "Lägg till egna leverantörsnycklar under Mina API-nycklar och kör allt AI-arbete på dem.",
+          "links": [
+            "keys"
+          ]
+        },
+        {
+          "category": "Build",
+          "title": "Bättre byggplanering och uppgiftskontroll",
+          "description": "Större byggen planeras i etapper, Avbryt stoppar verkligen en uppgift och uppgiftslistan har filter, avbryt alla samt livestatus.",
+          "links": [
+            "tasks"
+          ]
+        }
+      ],
+      "also": [
+        {
+          "text": "Exportera och importera ett koncept"
+        },
+        {
+          "text": "Snabbstart på ett tomt koncept"
+        },
+        {
+          "text": "Projektchatten svarar på frågor"
+        }
+      ]
+    },
+    {
+      "id": "january-2026",
+      "month": "Januari",
+      "year": 2026,
+      "count": 6,
+      "title": "Du väljer tekniken och utseendet",
+      "summary": "Två beslut som AI:n brukade ta ensam blev dina: vad produkten byggs med och hur den ser ut.",
+      "features": [
+        {
+          "category": "Build",
+          "title": "Teknikstack",
+          "description": "Välj backend, databas och frontend från långa listor. Varje agent och varje dokument följer sedan ditt val.",
+          "links": [
+            "settings"
+          ]
+        },
+        {
+          "category": "Design",
+          "title": "Temagalleri",
+          "description": "Välj ett av 34 färdiga färgteman för din UI-design och förhandsgranska det på exempelelement först. (I dag innehåller katalogen 173 stycken.)",
+          "links": [
+            "theme"
+          ]
+        },
+        {
+          "category": "AI",
+          "title": "Testfallagent",
+          "description": "Testfall skrivna utifrån din kod: numrerade steg, förväntat resultat för varje steg, prioriteringar och taggar grupperade per område.",
+          "links": [
+            "testing"
+          ]
+        },
+        {
+          "category": "Build",
+          "title": "Mer pålitliga Git-commits",
+          "description": "Att committa fungerar nu i en helt ny mapp, väljer rätt gren och hämtar de senaste ändringarna först.",
+          "links": [
+            "vc"
+          ]
+        }
+      ],
+      "also": [
+        {
+          "text": "Konceptets verktygsfält i tre menyer"
+        },
+        {
+          "text": "Utvecklaragenten kan börja från noll"
+        }
+      ]
+    },
+    {
+      "id": "december-2025",
+      "month": "December",
+      "year": 2025,
+      "count": 6,
+      "title": "Ditt repository, dina dokument",
+      "summary": "Två saker team efterfrågar tidigt: koppling till eget kodrepository och färdiga dokument skrivna utifrån konceptet.",
+      "marker": "Senast här för ett år sedan? Allt ovanför denna linje är nytt för dig.",
+      "features": [
+        {
+          "category": "Build",
+          "title": "Versionshantering",
+          "description": "Anslut ett projekt till GitHub, GitLab, vanlig Git eller SVN. Committa, uppdatera och läs hela loggen för varje åtgärd.",
+          "links": [
+            "vc"
+          ]
+        },
+        {
+          "category": "Build",
+          "title": "Utvecklaragenten committar sitt eget arbete",
+          "description": "Efter en lyckad kodningsuppgift committar agenten ändringarna till ditt repository med sin egen förklaring som meddelande.",
+          "links": [
+            "vc"
+          ]
+        },
+        {
+          "category": "Share",
+          "title": "Dokument skrivna från ditt koncept",
+          "description": "Konceptsammanfattning, Funktionsspecifikation, Teknisk specifikation och Databasdesign-dokument, vart och ett med försättsblad och innehållsförteckning.",
+          "links": [
+            "reqDocs",
+            "summary"
+          ]
+        },
+        {
+          "category": "Share",
+          "title": "Exportera som SVG och PNG",
+          "description": "Ladda ner konceptet som en ren vektorritning eller bild samt valfritt flödesdiagram som bild.",
+          "links": []
+        }
+      ],
+      "also": [
+        {
+          "text": "Kravfrågor accepterar fritext"
+        },
+        {
+          "text": "Rakt in i det nya projektet"
+        }
+      ]
+    },
+    {
+      "id": "november-2025",
+      "month": "November",
+      "year": 2025,
+      "count": 4,
+      "title": "AI:n frågar innan den bygger",
+      "summary": "Plattformen hjälper dig nu att komma fram till vad du faktiskt vill ha innan något ritas upp.",
+      "features": [
+        {
+          "category": "Plan",
+          "title": "Analysera krav",
+          "description": "Beskriv en grov idé. AI:n ställer förtydligande frågor med valet “Låt AI bestämma” och gör dina svar till skrivna krav och ett koncept.",
+          "links": [
+            "intent",
+            "req"
+          ]
+        },
+        {
+          "category": "Plan",
+          "title": "Kraven följer konceptet",
+          "description": "Varje koncept har en skriven beskrivning av vad systemet ska göra. Läs, redigera och spara den när som helst.",
+          "links": [
+            "req"
+          ]
+        },
+        {
+          "category": "Plan",
+          "title": "Kort- och diagramelement",
+          "description": "Skärmar i ett koncept kan nu innehålla kort och diagram och AI:n använder dem när de passar.",
+          "links": []
+        },
+        {
+          "category": "AI",
+          "title": "Röstassistenten låter dig tala till punkt",
+          "description": "En kort paus klipper dig inte längre: assistenten väntar en stund extra innan den svarar.",
+          "links": []
+        }
+      ],
+      "also": []
+    },
+    {
+      "id": "october-2025",
+      "month": "Oktober",
+      "year": 2025,
+      "count": 11,
+      "title": "Från koncept till klickbara skärmar",
+      "summary": "Månaden då plattformen lärde sig designa. En knapp gör ett koncept till riktiga sidor du kan klicka igenom och ändra genom att beskriva vad du vill ha.",
+      "features": [
+        {
+          "category": "Design",
+          "title": "Skapa UI-design",
+          "description": "En knapp förvandlar konceptet till en komplett uppsättning riktiga sidor med enhetlig stil och fungerande navigering dem emellan.",
+          "links": [
+            "ui"
+          ]
+        },
+        {
+          "category": "Design",
+          "title": "Klicka igenom din design som en app",
+          "description": "Öppna de designade sidorna i en webbläsarflik, hoppa till valfri sida från menyn Pages och följ länkarna mellan skärmar.",
+          "links": [
+            "ui"
+          ]
+        },
+        {
+          "category": "Design",
+          "title": "Ändra en sida genom att beskriva den",
+          "description": "I chatten Modify Page säger du vad som ska ändras. AI:n ser sidan som du ser den och ändrar bara det du bett om.",
+          "links": [
+            "ui"
+          ]
+        },
+        {
+          "category": "Design",
+          "title": "Ångra och versionshistorik för varje sida",
+          "description": "Varje ändring på en sida sparas. Gå tillbaka till valfri tidigare version med ett klick; inget går förlorat.",
+          "links": [
+            "ui"
+          ]
+        },
+        {
+          "category": "Plan",
+          "title": "Arkitekturdiagram från ett koncept",
+          "description": "En knapp ritar en komplett svit diagram utifrån ditt koncept: användarflöde, dataflöde, databasschema, sekvens, driftsättning, säkerhet med mera.",
+          "links": [
+            "diagrams"
+          ]
+        },
+        {
+          "category": "AI",
+          "title": "Säkerhetsagent",
+          "description": "En säkerhetsgranskning av din kod: problem ordnade efter allvarlighetsgrad med berörda filer samt CWE- och OWASP-referenser. Ladda ner som Word-rapport.",
+          "links": [
+            "agentDocs"
+          ]
+        }
+      ],
+      "also": [
+        {
+          "text": "Flödesdiagrameditor med egen Sidekick"
+        },
+        {
+          "text": "Agenter bygger utifrån din plan"
+        },
+        {
+          "text": "Testa en skärm som klickbar prototyp"
+        },
+        {
+          "text": "Exportera konceptet som bild"
+        },
+        {
+          "text": "Analysagenten hanterar större data"
+        }
+      ]
+    },
+    {
+      "id": "september-2025",
+      "month": "September",
+      "year": 2025,
+      "count": 8,
+      "title": "Prata fram din idé till en plan",
+      "summary": "Här börjar berättelsen: en arbetsyta med projekt, en visuell konceptyta, en AI-chatt och ett team av AI-agenter. I september lärde sig plattformen att lyssna och bygga utifrån det den hörde.",
+      "features": [
+        {
+          "category": "AI",
+          "title": "Prata in din idé till ett koncept",
+          "description": "Röstassistenten frågar vad du vill bygga, läser upp en sammanfattning och ritar konceptet åt dig.",
+          "links": []
+        },
+        {
+          "category": "Build",
+          "title": "Bygg med ett klick",
+          "description": "En Bygg-knapp lämnar över ditt koncept till AI-agenterna och tar dig till uppgiftslistan när arbetet är klart.",
+          "links": [
+            "tasks"
+          ]
+        },
+        {
+          "category": "AI",
+          "title": "Analysagent",
+          "description": "Ställ en fråga om dina data och få en rapport med tabeller, diagram och slutsatser, skapad enbart från dina verkliga data.",
+          "links": []
+        },
+        {
+          "category": "Build",
+          "title": "Ett projekt som är redo från första minuten",
+          "description": "Varje nytt projekt får sin egen mapp och sin egen databas automatiskt. Inget att konfigurera för hand.",
+          "links": []
+        }
+      ],
+      "also": [
+        {
+          "text": "Möt Sidekick",
+          "link": "sidekick"
+        },
+        {
+          "text": "Tryggare AI-ändringar i ett koncept"
+        },
+        {
+          "text": "Projektflikar behåller sin plats"
+        },
+        {
+          "text": "QA-agenten förklarar varför en app inte startade"
+        }
+      ]
+    }
+  ]
+}
