@@ -46,7 +46,7 @@ export function ZoomableImage({
             {/* Custom Close Button Outside of the Image (relative to tight image boundary) */}
             <button
               onClick={() => setIsOpen(false)}
-              className="absolute -top-3.5 -right-3.5 text-white/90 hover:text-white bg-black/50 hover:bg-black/70 p-2 rounded-full transition-all duration-200 cursor-pointer z-50 shadow-md border border-white/10"
+              className="absolute -top-3.5 -end-3.5 text-white/90 hover:text-white bg-black/50 hover:bg-black/70 p-2 rounded-full transition-all duration-200 cursor-pointer z-50 shadow-md border border-white/10"
               aria-label="Close dialog"
             >
               <svg

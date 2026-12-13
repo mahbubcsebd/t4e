@@ -28,7 +28,7 @@ export default function PricingCustomerQuote() {
                 className="inline-flex items-center gap-1.5 text-xs sm:text-sm font-bold text-primary hover:underline"
               >
                 {t("pricingPage.customerQuote.link")}
-                <ArrowRight className="w-3.5 h-3.5" />
+                <ArrowRight className="w-3.5 h-3.5 rtl:rotate-180" />
               </Link>
             </div>
           </div>

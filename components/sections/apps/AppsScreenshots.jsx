@@ -63,8 +63,9 @@ export default function AppsScreenshots() {
 
   const scroll = (direction) => {
     if (scrollRef.current) {
-      const scrollAmount = direction === "left" ? -400 : 400;
-      scrollRef.current.scrollBy({ left: scrollAmount, behavior: "smooth" });
+      const isRtl = getComputedStyle(scrollRef.current).direction === "rtl";
+      const step = direction === "left" ? -400 : 400;
+      scrollRef.current.scrollBy({ left: isRtl ? -step : step, behavior: "smooth" });
     }
   };
 
@@ -151,14 +152,14 @@ export default function AppsScreenshots() {
                 className="w-9 h-9 rounded-full bg-card hover:bg-muted border border-border flex items-center justify-center text-foreground transition-colors shadow-sm cursor-pointer"
                 aria-label="Scroll left"
               >
-                <ChevronLeft className="w-5 h-5" />
+                <ChevronLeft className="w-5 h-5 rtl:rotate-180" />
               </button>
               <button
                 onClick={() => scroll("right")}
                 className="w-9 h-9 rounded-full bg-card hover:bg-muted border border-border flex items-center justify-center text-foreground transition-colors shadow-sm cursor-pointer"
                 aria-label="Scroll right"
               >
-                <ChevronRight className="w-5 h-5" />
+                <ChevronRight className="w-5 h-5 rtl:rotate-180" />
               </button>
             </div>
           </div>

@@ -17,7 +17,6 @@ const REDIRECTS = [
   `${SITE}/en/`,
   `${SITE}/en/price/`,
   `${SITE}/pricing/`,
-  `${SITE}/nl/`,
   `${SITE}/docs/onboarding.html`,
   `${SITE}/docs/production_hardening.html`,
 ];

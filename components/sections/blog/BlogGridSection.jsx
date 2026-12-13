@@ -18,8 +18,8 @@ const getCategoryIcon = (cat) => {
 const getCategoryId = (categoryStr) => {
   if (!categoryStr) return "";
   const str = categoryStr.toLowerCase();
-  if (str.includes("whitepaper") || str.includes("white paper") || str.includes("libro blanco")) return "whitepaper";
-  if (str.includes("architecture") || str.includes("arquitectura") || str.includes("architectuur")) return "architecture";
+  if (str.includes("whitepaper") || str.includes("white paper") || str.includes("libro blanco") || str.includes("白皮书")) return "whitepaper";
+  if (str.includes("architecture") || str.includes("arquitectura") || str.includes("architectuur") || str.includes("架构") || str.includes("αρχιτεκτονική")) return "architecture";
   if (str.includes("mcp")) return "mcp";
   return "";
 };
@@ -104,7 +104,7 @@ export default function BlogGridSection({ posts }) {
                   onChange={(e) => setSearch(e.target.value)}
                   className="w-full ps-11 pe-5 py-3.5 rounded-xl border border-border/80 bg-white/50 backdrop-blur-sm text-sm focus:outline-none focus:border-primary focus:ring-4 focus:ring-primary/10 transition-all shadow-sm placeholder:text-muted-foreground/60"
                 />
-                <Search className="w-5 h-5 text-foreground absolute left-4 top-3.5 group-focus-within:text-foreground transition-colors" />
+                <Search className="w-5 h-5 text-foreground absolute start-4 top-3.5 group-focus-within:text-foreground transition-colors" />
               </div>
             </div>
 

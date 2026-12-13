@@ -76,7 +76,7 @@ export default function CustomersIndexContent({ copy }) {
                 <Button asChild size="lg" className="rounded-full">
                   <a href={localizeHref("/customers/ey/")}>
                     {t.featuredBtn}
-                    <ArrowRight className="w-4 h-4 ms-1" />
+                    <ArrowRight className="w-4 h-4 ms-1 rtl:rotate-180" />
                   </a>
                 </Button>
               </div>

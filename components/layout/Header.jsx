@@ -452,7 +452,7 @@ export default function Header() {
               <ChevronDown className="w-3.5 h-3.5 xl:w-4 xl:h-4 text-white/80 group-hover:text-white group-hover:rotate-180 transition-transform" />
             </button>
             <div
-              className={`absolute top-full left-0 w-64 bg-card rounded-2xl shadow-2xl border border-border py-2 transition-all duration-200 z-50 ${
+              className={`absolute top-full start-0 w-64 bg-card rounded-2xl shadow-2xl border border-border py-2 transition-all duration-200 z-50 ${
                 howItWorksOpen
                   ? 'opacity-100 visible translate-y-0'
                   : 'opacity-0 invisible -translate-y-2'
@@ -607,7 +607,7 @@ export default function Header() {
               <ChevronDown className="w-3.5 h-3.5 xl:w-4 xl:h-4 text-white/80 group-hover:text-white group-hover:rotate-180 transition-transform" />
             </button>
             <div
-              className={`absolute top-full -right-24 xl:left-1/2 xl:-translate-x-1/2 xl:right-auto w-[520px] xl:w-[580px] 2xl:w-[590px] bg-card rounded-2xl shadow-2xl border border-border p-3 transition-all duration-200 z-50 grid grid-cols-2 gap-2 ${
+              className={`absolute top-full -end-24 xl:left-1/2 xl:-translate-x-1/2 xl:end-auto w-[520px] xl:w-[580px] 2xl:w-[590px] bg-card rounded-2xl shadow-2xl border border-border p-3 transition-all duration-200 z-50 grid grid-cols-2 gap-2 ${
                 docsOpen
                   ? 'opacity-100 visible translate-y-0'
                   : 'opacity-0 invisible -translate-y-2'
@@ -652,7 +652,7 @@ export default function Header() {
               <ChevronDown className="w-3.5 h-3.5 xl:w-4 xl:h-4 text-white/80 group-hover:text-white group-hover:rotate-180 transition-transform" />
             </button>
             <div
-              className={`absolute top-full right-0 xl:right-[-60px] 2xl:left-1/2 2xl:-translate-x-1/2 2xl:right-auto w-[520px] xl:w-[580px] 2xl:w-[590px] bg-card rounded-2xl shadow-2xl border border-border p-3 transition-all duration-200 z-50 grid grid-cols-2 gap-2 ${
+              className={`absolute top-full end-0 xl:end-[-60px] 2xl:left-1/2 2xl:-translate-x-1/2 2xl:end-auto w-[520px] xl:w-[580px] 2xl:w-[590px] bg-card rounded-2xl shadow-2xl border border-border p-3 transition-all duration-200 z-50 grid grid-cols-2 gap-2 ${
                 tutorialsOpen
                   ? 'opacity-100 visible translate-y-0'
                   : 'opacity-0 invisible -translate-y-2'
@@ -707,7 +707,7 @@ export default function Header() {
               <span>{t('nav.more', 'More')}</span>
               <ChevronDown className="w-3.5 h-3.5 xl:w-4 xl:h-4 text-white/80 group-hover:text-white group-hover:rotate-180 transition-transform" />
             </button>
-            <div className="absolute top-full right-0 w-[200px] bg-card rounded-2xl shadow-2xl border border-border p-2 z-50 flex flex-col opacity-0 invisible -translate-y-2 group-hover:opacity-100 group-hover:visible group-hover:translate-y-0 group-focus-within:opacity-100 group-focus-within:visible group-focus-within:translate-y-0 transition-all duration-200">
+            <div className="absolute top-full end-0 w-[200px] bg-card rounded-2xl shadow-2xl border border-border p-2 z-50 flex flex-col opacity-0 invisible -translate-y-2 group-hover:opacity-100 group-hover:visible group-hover:translate-y-0 group-focus-within:opacity-100 group-focus-within:visible group-focus-within:translate-y-0 transition-all duration-200">
               {[
                 ['/integrations', t('nav.integrations')],
                 ['/apps', t('nav.apps', 'Apps')],
@@ -748,7 +748,7 @@ export default function Header() {
             </button>
 
             <div
-              className={`absolute right-0 top-full mt-1 ${availableLanguages.length > LANG_COLUMNS_THRESHOLD ? 'w-96 grid grid-cols-2' : 'w-36'} max-h-[70vh] overflow-y-auto bg-white rounded-2xl shadow-[0_8px_30px_rgb(0,0,0,0.08)] border border-border py-2 z-50 transition-all duration-200 ${
+              className={`absolute end-0 top-full mt-1 ${availableLanguages.length > LANG_COLUMNS_THRESHOLD ? 'w-96 grid grid-cols-2' : 'w-36'} max-h-[70vh] overflow-y-auto bg-white rounded-2xl shadow-[0_8px_30px_rgb(0,0,0,0.08)] border border-border py-2 z-50 transition-all duration-200 ${
                 langDropdownOpen
                   ? 'opacity-100 visible translate-y-0'
                   : 'opacity-0 invisible -translate-y-2'
@@ -850,7 +850,7 @@ export default function Header() {
 </div>
               </button>
               <Collapse open={mobileHowItWorksOpen}>
-                    <div className="flex flex-col gap-3 ps-4 border-l-2 border-border/50 ms-1 pb-2 pt-1">
+                    <div className="flex flex-col gap-3 ps-4 border-s-2 border-border/50 ms-1 pb-2 pt-1">
                       <Link
                         href={localizeHref('/how-it-works')}
                         onClick={() => setMobileMenuOpen(false)}
@@ -934,7 +934,7 @@ export default function Header() {
 </div>
               </button>
               <Collapse open={mobileResourcesOpen}>
-                    <div className="flex flex-col gap-3 ps-4 border-l-2 border-border/50 ms-1 pb-2 pt-1">
+                    <div className="flex flex-col gap-3 ps-4 border-s-2 border-border/50 ms-1 pb-2 pt-1">
                       {/* Resource Library link removed per request */}
                       <Link
                         href={localizeHref('/customers')}
@@ -980,7 +980,7 @@ export default function Header() {
 </div>
               </button>
               <Collapse open={mobileDocsOpen}>
-                    <div className="flex flex-col gap-3 ps-4 border-l-2 border-border/50 ms-1 pb-2 pt-1">
+                    <div className="flex flex-col gap-3 ps-4 border-s-2 border-border/50 ms-1 pb-2 pt-1">
                       {docsLinks.map((doc, idx) => (
                         <Link
                           key={idx}
@@ -1009,7 +1009,7 @@ export default function Header() {
 </div>
               </button>
               <Collapse open={mobileTutorialsOpen}>
-                    <div className="flex flex-col gap-3 ps-4 border-l-2 border-border/50 ms-1 pb-2 pt-1">
+                    <div className="flex flex-col gap-3 ps-4 border-s-2 border-border/50 ms-1 pb-2 pt-1">
                       {tutorialsLinks.map((tut, idx) => (
                         <a
                           key={idx}

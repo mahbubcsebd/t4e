@@ -40,7 +40,7 @@ export default function SecurityStoryContent({ copy }) {
                   href={localizeHref("/customers/")}
                   className="hover:text-primary underline underline-offset-4 flex items-center gap-1 font-bold text-primary"
                 >
-                  <ArrowLeft className="w-3.5 h-3.5" />
+                  <ArrowLeft className="w-3.5 h-3.5 rtl:rotate-180" />
                   {common.breadcrumbCustomers}
                 </a>
                 <span>/</span>

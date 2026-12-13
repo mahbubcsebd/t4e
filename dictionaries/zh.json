@@ -1,0 +1,2067 @@
+{
+  "portalStart": {
+    "startHere": "从这里开始",
+    "titleA": "您想要构建",
+    "titleB": "什么？",
+    "subMobile": "描述需求，我们先设计，再构建。",
+    "subDesktop": "选择一条路径，简单告诉我们您的想法并完成注册——您的工作区将直接从这一步开始，随时可用。",
+    "signup": "继续并注册",
+    "haveAccount": "我已有账户",
+    "haveAccountShort": "已有账户？",
+    "signIn": "登录",
+    "installApp": "或安装应用",
+    "send": "创建我的蓝图",
+    "orSignUp": "或使用以下方式免费注册",
+    "google": "Google",
+    "email": "邮箱",
+    "finePre": "继续即表示您接受",
+    "terms": "服务条款",
+    "finePost": "和",
+    "privacy": "隐私政策",
+    "perk": "免费方案，含 500 积分",
+    "compactLine": "免费方案，含 500 积分 · 无需信用卡 · 已被 EY、YogiFi 和 Insignian Homes 采用",
+    "phrases": {
+      "p1": "设计您的系统",
+      "p2": "生成您的 UX/UI",
+      "p3": "梳理您的代码",
+      "p4": "活蓝图",
+      "p5": "用您的 AI 构建",
+      "p6": "审计您的代码"
+    },
+    "modeLabel": "构建模式",
+    "modes": {
+      "design": {
+        "eyebrow": "意图 → 系统设计",
+        "title": "从意图开始设计",
+        "description": "描述您想要构建的内容。Think4Ever 会将其转化为可审阅的蓝图，涵盖角色、工作流、规则和验收标准，然后进行构建。",
+        "promptLabel": "您想要构建什么？",
+        "placeholder": "一款现场服务应用，技术人员可接收任务、记录零件并关闭工单",
+        "preparing": "太好了——我们正在准备您的蓝图。请注册，开始构建吧。",
+        "required": "请填写您想要构建的内容。"
+      },
+      "analyze": {
+        "eyebrow": "代码 → 理解",
+        "title": "分析现有代码",
+        "description": "导入真实项目——现在可使用公开的 GitHub URL，登录后还可使用 ZIP 或已连接的代码仓库。我们会导入项目，并将系统梳理为可视化、可审阅的视图。",
+        "promptLabel": "描述项目关注点或代码仓库 URL",
+        "placeholder": "例如 https://github.com/owner/repository，或描述您希望理解并可视化的代码库部分……",
+        "preparing": "太好了——我们正在梳理您的代码仓库。请注册，开始构建吧。",
+        "required": "请填写项目关注点或代码仓库 URL。"
+      },
+      "harden": {
+        "eyebrow": "代码 → 可投入生产",
+        "title": "生产环境加固",
+        "description": "导入您的代码库并梳理系统，然后由审查智能体对照生产就绪清单进行审计：安全、配置、可靠性、数据、可观测性、部署等。",
+        "promptLabel": "描述具体的安全或架构方面的顾虑",
+        "placeholder": "例如：针对安全、配置、可靠性、数据、可观测性和部署就绪度的审计清单……",
+        "preparing": "太好了——我们正在准备您的生产评审。请注册，开始构建吧。",
+        "required": "请填写安全或架构方面的顾虑。"
+      },
+      "prototype": {
+        "eyebrow": "创意 → 可运行原型",
+        "title": "快速原型",
+        "description": "描述您的创意，即可直接从开发端获得可运行的原型。生产环境加固和更深入的设计可以稍后进行。",
+        "promptLabel": "原型需要实现什么功能？",
+        "placeholder": "一款习惯追踪应用，支持每日连续打卡和每周回顾页面",
+        "preparing": "太好了——我们正在准备您的原型。请注册，开始构建吧。",
+        "required": "请填写原型需要实现的功能。"
+      }
+    },
+    "noCard": "无需信用卡",
+    "seoH1": "Think4Ever 将您的创意或代码转化为活蓝图。",
+    "seeHowItWorks": "了解工作原理",
+    "proofPre": "团队包括",
+    "proofAnd": "和",
+    "proofPost": "，他们都在使用 Think4Ever 先设计，再构建。",
+    "proofLink": "阅读他们的故事"
+  },
+  "nav": {
+    "language": "语言",
+    "product": "产品",
+    "marketplace": "Marketplace",
+    "howItWorks": "工作原理",
+    "howItWorksDesc": "连接、审阅、变更",
+    "codeToDesign": "代码 → 设计",
+    "codeToDesignDesc": "将代码逆向还原为可视化图示",
+    "designToCode": "设计 → 代码",
+    "designToCodeDesc": "将系统转化为真实代码",
+    "integrations": "集成",
+    "resources": "资源",
+    "resourceLibrary": "资源库",
+    "library": "资源库",
+    "libraryDesc": "浏览我们的资源合集。",
+    "resourceLibraryDesc": "浏览我们的资源合集。",
+    "blog": "博客",
+    "blogDesc": "阅读最新资讯和文章。",
+    "productVideos": "产品视频",
+    "whitePapers": "白皮书与指南",
+    "docs": "文档",
+    "faq": "常见问题",
+    "faqDesc": "常见问题解答。",
+    "tutorialsBack": "返回教程",
+    "recommendedTutorials": "推荐教程",
+    "pricing": "定价",
+    "customers": "客户",
+    "more": "更多",
+    "showcase": "案例展示",
+    "signIn": "登录",
+    "startFree": "免费开始",
+    "docsMenu": {
+      "onboardingTitle": "客户上手指南",
+      "onboardingDesc": "1 - 开始使用 Think4ever。",
+      "designerTitle": "Think4ever Designer",
+      "designerDesc": "7 - 了解如何梳理系统。",
+      "workspaceTitle": "客户工作区",
+      "workspaceDesc": "2 - 管理您的工作区",
+      "developerTitle": "Think4ever Developer",
+      "developerDesc": "8 - 面向开发者的技术指南。",
+      "createProjectTitle": "构建新项目",
+      "createProjectDesc": "3 - 创建您的新项目。",
+      "mcpTitle": "Think MCP",
+      "mcpDesc": "9 - Claude、Codex 和 Cursor。",
+      "reverseEngTitle": "逆向工程现有项目",
+      "reverseEngDesc": "4 - 导入您现有的代码库。",
+      "apiTitle": "Think API",
+      "apiDesc": "11 - 以编程方式管理令牌。",
+      "productionHardeningTitle": "生产环境加固",
+      "productionHardeningDesc": "5 - 评估项目的生产就绪度。",
+      "portalTitle": "Think4ever Portal",
+      "portalDesc": "12 - 管理您的团队仪表盘",
+      "marketplaceTitle": "Marketplace",
+      "marketplaceDesc": "6 - 寻找自由职业者、雇用或接单。",
+      "vscodeTitle": "VS Code 插件",
+      "vscodeDesc": "13 - 在 VS Code 中使用 T4E。",
+      "gapAnalysisTitle": "差距分析",
+      "gapAnalysisDesc": "10 - 查看已构建和缺失的部分。",
+      "versionControlTitle": "版本控制",
+      "versionControlDesc": "14 - 连接代码仓库并使用分支协作。"
+    },
+    "tutorialsMenu": {
+      "title": "教程",
+      "designInThink": {
+        "title": "在 Think 中设计，在 Claude 中编码",
+        "desc": "连接 Claude Code 并构建您的项目"
+      },
+      "designInThinkCodex": {
+        "title": "在 Think 中设计，在 Codex 中编码",
+        "desc": "连接 OpenAI Codex 并构建您的项目"
+      },
+      "vibeCodedProductionReady": {
+        "title": "让 Vibe Coding 应用可投入生产",
+        "desc": "为企业加固并审计 AI 生成的代码"
+      },
+      "addCoDevelopers": {
+        "title": "添加协同开发者和协作者",
+        "desc": "将团队成员添加为公司用户"
+      },
+      "turnExistingCode": {
+        "title": "将现有代码转化为活蓝图",
+        "desc": "分析您的代码仓库并创建设计制品"
+      },
+      "buildFromIntent": {
+        "title": "从意图开始构建应用",
+        "desc": "从业务成果出发构建应用"
+      },
+      "designArtifactsGuide": {
+        "title": "让蓝图发挥作用",
+        "desc": "如何在整个 SDLC 中使用 Think4Ever 设计制品"
+      },
+      "moveRocketApp": {
+        "title": "将您的 Rocket 应用迁移到 Think4Ever",
+        "desc": "导入您的 Rocket 代码，并在 12 月 31 日前发布"
+      },
+      "moveAnythingApp": {
+        "title": "将您的 Anything 应用迁移到 Think4Ever",
+        "desc": "迁入您的 Anything 应用及其 Postgres 数据记录"
+      },
+      "postQuantumMigration": {
+        "title": "后量子安全迁移",
+        "desc": "发现并替换易受量子攻击的加密算法"
+      }
+    },
+    "apps": "应用",
+    "whatsNew": "最新动态",
+    "whatsNewDesc": "每月新增的全部功能。"
+  },
+  "hero": {
+    "eyebrow": "遗留代码或 AI 生成的代码，会形成无人察觉的盲区。",
+    "titlePrefix": "理解系统，",
+    "titleHighlight": "放心地进行变更。",
+    "subtitle": "几分钟内将代码库转化为可共享、可审阅的系统图——并让每一次变更始终与业务意图保持一致。",
+    "ctaPrimary": "分析项目 →",
+    "ctaSecondary": "观看演示 ↗",
+    "micro": "无需信用卡 · 保留您现有的编码工具",
+    "cardOneBadge": "代码 → 设计",
+    "cardOneTitle": "理解并可视化您的系统。",
+    "cardOneRepoTag": "现有项目",
+    "cardOneRepoName": "appointment-platform",
+    "cardOneBlueprintTag": "活蓝图",
+    "cardOneBlueprintName": "互联的系统",
+    "cardTwoBadge": "设计 → 代码",
+    "cardTwoTitle": "构建忠于业务意图的系统。",
+    "cardTwoIntentTag": "已批准的目标",
+    "cardTwoIntentName": "退款保持可审阅，且对客户可见。",
+    "cardTwoImplTag": "实现",
+    "cardTwoImplName": "规则、工作流和验收标准",
+    "cardTwoStatus": "✓ 目标已保留",
+    "tabOne": "代码 → 设计",
+    "tabTwo": "设计 → 代码",
+    "cardOneFooter": "实时同步的代码仓库图",
+    "cardTwoFooter": "代码执行前强制落实已批准的意图",
+    "nodeBooking": "预订",
+    "nodePayments": "支付",
+    "nodeRefundRule": "退款规则",
+    "nodeUI": "UI",
+    "watchDemo": "观看演示"
+  },
+  "problem": {
+    "eyebrow": "上下文差距",
+    "title": "AI 编写代码的速度，快过团队理解代码的速度。随着每一次迭代，",
+    "card1Tag": "上下文重置",
+    "card1Title": "每项任务都从碎片开始",
+    "card1Desc": "每次智能体会话只能还原系统的一部分。",
+    "card2Tag": "团队看到的画面各不相同",
+    "card2Title": "知识分散在不同的地方",
+    "card2Desc": "代码、工作流和业务决策逐渐脱节。",
+    "card3Tag": "影响姗姗来迟",
+    "card3Title": "局部变更演变为系统级变更",
+    "card3Desc": "一个决策就可能改变 API、数据、工作流、UI 和测试。",
+    "titleHighlight": "差距越来越大。"
+  },
+  "productModel": {
+    "eyebrow": "活蓝图",
+    "title": "一个系统。",
+    "subtitle": "为工程提供架构，为运营提供工作流，为产品提供业务规则。底层是同一个互联的模型。",
+    "persp1Tag": "工程",
+    "persp1Title": "架构与依赖关系",
+    "persp2Tag": "产品",
+    "persp2Title": "用户旅程与业务规则",
+    "persp3Tag": "运营",
+    "persp3Title": "工作流与异常情况",
+    "persp4Tag": "架构与数据",
+    "persp4Title": "服务、API 与信息流",
+    "centerTag": "活蓝图",
+    "centerTitle": "与系统同在的共享上下文。",
+    "titleHighlight": "每一种视角。"
+  },
+  "values": {
+    "card1Tag": "清晰",
+    "card1Title": "看清整个系统如何运转。",
+    "card1Desc": "为每个角色提供所需的视图，并连接到同一个认知来源。",
+    "card2Tag": "一致",
+    "card2Title": "让每一次变更忠于意图。",
+    "card2Desc": "将拟议的实现与已批准的业务规则对比，并查看其对整个系统的影响。",
+    "card3Tag": "掌控",
+    "card3Title": "自主选择工作的完成方式。",
+    "card3Desc": "在不同的编码工具、模型和执行环境之间，保持已审阅的上下文一致。",
+    "compatTitle": "保留您的编码工具。",
+    "compatDesc": "与 Claude Code、Codex、Cursor、Windsurf 及其他 MCP 客户端共享同一份已审阅的上下文。"
+  },
+  "coherence": {
+    "eyebrow": "一致性实战",
+    "titlePrefix": "批准意图，",
+    "titleHighlight": "在执行前查看影响。",
+    "subtitle": "了解拟议的变更何时与已批准的规则冲突，以及它还会影响哪些内容。",
+    "approvedTag": "已批准的业务意图",
+    "approvedTitle": "仅在确认付款后才发货。",
+    "approvedDesc": "",
+    "proposedTag": "拟议的实现",
+    "proposedTitle": "结账完成后立即放行订单发货。",
+    "proposedDesc": "",
+    "alertTag": "一致性检查",
+    "alertTitle": "此变更与已批准的意图冲突。",
+    "alertDesc": "请在执行前解决该决策。",
+    "impactTag": "变更影响",
+    "impactTitle": "受此变更影响的部分",
+    "nodes": [
+      "退款政策",
+      "支付 API",
+      "客户界面",
+      "通知",
+      "验收测试"
+    ]
+  },
+  "persistent": {
+    "eyebrow": "为人和智能体持续保留的上下文",
+    "title": "在 Think4Ever 中理解，在任何地方编码。",
+    "subtitle": "让每个编码智能体都获得同一份已审阅的系统上下文。"
+  },
+  "howItWorks": {
+    "eyebrow": "工作原理",
+    "title": "连接。审阅。",
+    "step1Num": "第 1 步",
+    "step1Title": "连接",
+    "step1Desc": "关联代码仓库或上传项目。",
+    "step2Num": "第 2 步",
+    "step2Title": "审阅",
+    "step2Desc": "与最了解系统的人一起验证系统图。",
+    "step3Num": "第 3 步",
+    "step3Title": "变更",
+    "step3Desc": "在 Think4Ever 中构建，或将已批准的上下文带入您的编码智能体。",
+    "titleHighlight": "变更。"
+  },
+  "demo": {
+    "eyebrow": "了解产品",
+    "title": "观看 Think4Ever 在",
+    "subtitle": "看现有项目如何变成可检视的系统模型，再看已审阅的系统意图如何指导实现。",
+    "btnCodeToDesign": "代码 → 设计",
+    "btnDesignToCode": "设计 → 代码",
+    "titleHighlight": "两个方向上的表现。"
+  },
+  "cta": {
+    "title": "上传那个让您担心的代码库。",
+    "subtitle": "几分钟内，您就能看清它的真实运作方式，以及每次变更会牵动哪些部分。",
+    "btn": "分析项目 →"
+  },
+  "footer": {
+    "privacy": "隐私",
+    "terms": "条款",
+    "contact": "联系我们",
+    "faq": "常见问题",
+    "trust": "信任与安全",
+    "copyright": "© 2026 Think4Ever™"
+  },
+  "howItWorksPage": {
+    "heroEyebrow": "工作原理",
+    "heroTitlePrefix": "从代码到共同理解，",
+    "heroTitleHighlight": "再到一致的变更。",
+    "heroSubtitle": "连接现有项目，或定义要构建的内容。审阅同一张系统图，然后基于共享上下文进行变更。",
+    "heroCtaPrimary": "免费开始 →",
+    "heroCtaSecondary": "探索代码 → 设计",
+    "heroMicro": "无需信用卡 · 保留您的编辑器、技术栈和编码工具",
+    "twoWaysEyebrow": "两种入口",
+    "twoWaysTitle": "从代码或意图开始。",
+    "twoWaysSubtitle": "两条路径汇聚到同一份活蓝图：为人和编码智能体提供的共享上下文。",
+    "explorePath1": "探索代码到设计",
+    "explorePath2": "探索设计到代码",
+    "path1Tag": "代码 → 设计",
+    "path1Title": "分析现有项目",
+    "path1Desc": "连接代码仓库或上传项目。Think4Ever 会梳理结构、依赖关系、工作流和规则。",
+    "path1Pills": [
+      "架构",
+      "依赖关系",
+      "业务流程"
+    ],
+    "path1BlogLink": "了解工程师在修改代码库之前所需的五种视图",
+    "path2Tag": "设计 → 代码",
+    "path2Title": "定义新系统",
+    "path2Desc": "在编写代码之前，先明确目标、角色、工作流、规则和验收标准。",
+    "path2Pills": [
+      "业务意图",
+      "决策",
+      "验收标准"
+    ],
+    "controlEyebrow": "控制点",
+    "controlTitle": "批准意图，在执行前查看影响。",
+    "controlSubtitle": "将拟议的实现与已批准的规则对比，并揭示变更还会影响哪些内容。",
+    "controlList": [
+      "让隐藏的假设显现出来",
+      "化解意图与实现之间的冲突",
+      "为编码智能体提供可靠的上下文"
+    ],
+    "approvedTag": "已批准的业务规则",
+    "approvedRule": "退款须在 24 小时内完成审核",
+    "divergence": "实现方案建议为 48 小时——需要审阅",
+    "proofPills": [
+      "人工决策",
+      "更新后的标准",
+      "智能体上下文"
+    ],
+    "ctaTitle": "从一个真实项目开始。",
+    "ctaSubtitle": "在让智能体修改代码之前，先看清代码背后的系统。",
+    "metaTitle": "Think4Ever 如何运作——从代码或意图到活蓝图",
+    "metaDesc": "了解 Think4Ever 如何连接代码与设计：从现有代码库或业务意图出发，创建活蓝图，并精准引导 AI 进行变更。"
+  },
+  "codeToDesignPage": {
+    "metaTitle": "可视化任何代码库：从代码生成架构图 | Think4Ever",
+    "metaDesc": "导入代码仓库，即可获得始终保持最新的架构、依赖关系、工作流和业务规则图。几分钟内理解任何代码库。",
+    "heroEyebrow": "代码 → 设计",
+    "heroTitlePrefix": "几分钟内理解并可视化",
+    "heroTitleHighlight": "任何代码库。",
+    "heroSubtitle": "在任何人修改代码之前，先将文件转化为共享的系统图——包括架构、工作流、依赖关系和业务规则。",
+    "heroCtaPrimary": "免费开始 →",
+    "heroCtaSecondary": "观看产品演示 ↗",
+    "seeSystemEyebrow": "看清系统",
+    "seeSystemTitle": "看清系统，而不只是又一份代码摘要。",
+    "seeSystemSubtitle": "Think4Ever 将分散在代码仓库中的结构与行为，连接成一个可审阅的模型。",
+    "seeSystemLinkText": "了解高效的代码库可视化应当呈现什么",
+    "seeSystemList": [
+      "架构与服务边界",
+      "依赖关系与数据流转",
+      "业务工作流与规则",
+      "变更对整个系统的影响"
+    ],
+    "whereHelpsEyebrow": "适用场景",
+    "whereHelpsTitle": "在变更之前，先了解其影响。",
+    "card1Tag": "新人上手",
+    "card1Title": "更快熟悉系统",
+    "card1Desc": "为工程师提供系统图，而不是又一轮的代码仓库考古。",
+    "card2Tag": "现代化改造",
+    "card2Title": "揭示系统级影响",
+    "card2Desc": "查看拟议变更可能涉及的依赖关系、工作流和规则。",
+    "card3Tag": "智能体就绪",
+    "card3Title": "让智能体了解整个系统",
+    "card3Desc": "将已审阅的系统上下文带入团队正在使用的编码智能体。",
+    "quote": "当团队能够检视、修正并以此指导下一次变更时，生成的理解才真正有用。",
+    "proofPills": [
+      "审核代码仓库访问权限",
+      "人工审阅",
+      "保留您的编辑器和技术栈"
+    ],
+    "ctaTitle": "别再猜测项目是如何运作的。",
+    "ctaSubtitle": "连接一个真实项目，审阅代码背后的系统。"
+  },
+  "designToCodePage": {
+    "metaTitle": "面向 Claude Code、Codex 和 Cursor 的规范驱动开发 | Think4Ever",
+    "metaDesc": "将已批准的业务意图转化为活规范，然后通过 Think MCP，使用 Think4Ever 或您自己的编码智能体进行构建。",
+    "heroEyebrow": "设计 → 代码",
+    "heroTitlePrefix": "将已批准的意图转化为",
+    "heroTitleHighlight": "一致的实现。",
+    "heroSubtitle": "定义必须成立的事项，与负责人一起审阅，然后基于共享上下文进行构建。",
+    "heroCtaPrimary": "免费开始 →",
+    "heroCtaSecondary": "观看产品演示 ↗",
+    "coherenceEyebrow": "一致性",
+    "coherenceTitle": "智能体需要的不只是一条提示词。",
+    "coherenceSubtitle": "在开始实现之前，为它们提供已批准的规则、关系和验收标准。",
+    "coherenceList": [
+      "审阅目标和业务规则",
+      "明确架构决策",
+      "将验收标准与实现关联",
+      "在执行前化解分歧"
+    ],
+    "handoffEyebrow": "经过审阅的交接",
+    "handoffTitle": "批准系统，在您选择的工具中构建。",
+    "step1Num": "01",
+    "step1Title": "定义意图",
+    "step1Desc": "明确目标、角色、工作流、规则和验收标准。",
+    "step2Num": "02",
+    "step2Title": "审阅系统",
+    "step2Desc": "在代码成为唯一事实来源之前，让工程团队和业务负责人批准同一个系统。",
+    "step3Num": "03",
+    "step3Title": "带着上下文变更",
+    "step3Desc": "在 Think4Ever 中构建，或将已批准的上下文带入兼容 MCP 的编码智能体。",
+    "ctaTitle": "让您的编码智能体了解整个系统。",
+    "ctaSubtitle": "从目标开始，审阅蓝图，然后构建。"
+  },
+  "integrationsPage": {
+    "metaTitle": "集成——Think4Ever MCP、编码智能体与开发者工具",
+    "metaDesc": "将经过审阅的 Think4Ever 系统上下文带入 Claude Code、Codex、Cursor、Windsurf 及其他兼容 MCP 的工具。",
+    "heroEyebrow": "集成",
+    "heroTitlePrefix": "让每个编码智能体都获得",
+    "heroTitleHighlight": "同一份系统上下文。",
+    "heroSubtitle": "即使智能体、模型和编辑器不断更换，也能保持理解稳定。",
+    "heroCtaPrimary": "免费开始 →",
+    "heroCtaSecondary": "查看集成指南 ↗",
+    "chooseEyebrow": "选择连接方式",
+    "chooseTitle": "上下文应当比智能体会话更持久。",
+    "card1Tag": "Think MCP",
+    "card1Title": "通过 MCP 获取系统上下文",
+    "card1Desc": "在受支持的 MCP 客户端规划或修改代码之前，向其开放经过审阅的蓝图。",
+    "card1List": [
+      "Claude Code",
+      "Codex",
+      "Cursor 和 Windsurf"
+    ],
+    "card2Tag": "VS Code",
+    "card2Title": "在编辑器中获得理解",
+    "card2Desc": "通过 Think4Ever 扩展，让系统图更贴近开发工作。",
+    "card2List": [
+      "留在现有的编辑器中",
+      "使用已审阅的上下文",
+      "无需更换工作流程"
+    ],
+    "card3Tag": "Think API",
+    "card3Title": "连接您的工作流",
+    "card3Desc": "使用 Think4Ever API 和集成点，连接项目、工具和企业流程。",
+    "card3List": [
+      "自定义工作流",
+      "项目系统",
+      "企业集成"
+    ],
+    "modelsEyebrow": "模型选择",
+    "modelsTitle": "自由选择模型，不丢失系统。",
+    "modelsSubtitle": "让已审阅的上下文独立于任何模型或运行框架；在合适的场景使用前沿模型或开放权重模型。",
+    "model1Tag": "前沿模型",
+    "model1Title": "深度推理",
+    "model1Desc": "适用于存在歧义、需要系统级判断的场景。",
+    "model2Tag": "开放权重",
+    "model2Title": "重复性工作",
+    "model2Desc": "适用于任务和运行管控都能支持的场景。",
+    "ctaTitle": "保留您的工具，提升它们的上下文。",
+    "ctaSubtitle": "连接项目，审阅蓝图，并将其带入您的编码工作流。"
+  },
+  "discoverRole": {
+    "eyebrow": "适用人群",
+    "title": "找到您的",
+    "highlight": "角色",
+    "coverCount": "6",
+    "coverWord": "种角色",
+    "coverText": "都需要 Think4Ever，只是尚未意识到。",
+    "coverCta": "找到您的角色",
+    "roleLabel": "角色",
+    "useLabel": "他们如何使用 Think4Ever",
+    "roles": [
+      {
+        "name": "产品经理",
+        "who": "产品负责人、业务分析师、交付经理",
+        "desc": "批准意图，确认它已被构建。",
+        "question": "“最终交付的内容会与我们批准的一致吗？”",
+        "openFirst": [
+          "需求",
+          "业务流程",
+          "业务规则",
+          "UI 设计"
+        ],
+        "routine": [
+          "批准需求，并取消勾选超出范围的内容。",
+          "与相关方一起走查主要流程，并点击浏览 UI 预览。",
+          "审阅每条规则的严重程度和违规时的处理方式，然后按阶段批准构建计划。"
+        ],
+        "outcome": "交付内容与已批准的内容一致，后期意外更少，并且从规则到代码的链路可追溯。",
+        "caption": "Think4Ever 中的需求审阅：目标、用户角色和史诗，每一项均可勾选。"
+      },
+      {
+        "name": "开发者",
+        "who": "使用 Claude Code、Cursor、Codex 及其他智能体的工程师",
+        "desc": "不必再向每个智能体重复解释您的产品。",
+        "question": "“为什么我要向每个智能体重复解释这个产品？”",
+        "openFirst": [
+          "概念图与摘要",
+          "数据对象",
+          "业务规则",
+          "UI 设计"
+        ],
+        "routine": [
+          "通过 MCP 将 Claude Code、Cursor 或 Codex 一次性连接到项目。",
+          "让智能体在编写代码前先拉取概念、数据结构和规则。",
+          "接手现有代码仓库时，先阅读模块摘要和流程。"
+        ],
+        "outcome": "减少重复提示和返工，智能体不再凭空捏造数据结构；无需逐行阅读，即可在您已在使用的编辑器中上手陌生代码。",
+        "caption": "Think MCP Server 向 VS Code、Cursor、Codex、Gemini CLI 和 Claude Code 提供蓝图。"
+      },
+      {
+        "name": "软件架构师",
+        "who": "架构师和技术负责人",
+        "desc": "让您的架构在每个智能体中得到贯彻。",
+        "question": "“当十个智能体同时编写代码时，如何保持设计完整？”",
+        "openFirst": [
+          "技术架构",
+          "数据对象",
+          "集成图",
+          "概念图"
+        ],
+        "routine": [
+          "在开始构建之前，按层审阅架构和 ERD。",
+          "通过 MCP 连接团队的智能体，让它们读取相同的契约。",
+          "批准变更之前，先在蓝图中检查影响；每次发布前运行安全加固。"
+        ],
+        "outcome": "架构不只是写在文档里，而是真正得到贯彻；并能安全地重构和现代化遗留系统。",
+        "caption": "按层展示的技术架构，每个模块都链接到其源文件。"
+      },
+      {
+        "name": "企业管理者",
+        "who": "CEO、CIO、CTO、CFO",
+        "desc": "在扩大 AI 开发规模的同时，不失去对构建内容的掌控。",
+        "question": "“我们在 AI 开发上的投入，是否带来了掌控力和回报？”",
+        "openFirst": [
+          "生产就绪度报告",
+          "需求文档",
+          "路线图阶段"
+        ],
+        "routine": [
+          "查看每个候选发布版本的就绪度得分和等级。",
+          "阅读您所赞助项目的概念摘要。",
+          "先要路线图阶段，再谈预算，而不是反过来。"
+        ],
+        "outcome": "跨团队、供应商和智能体的统一受管记录，知识留在公司内部，并在审计方或客户询问时随时提供证据。",
+        "caption": "生产就绪度报告，就绪度得分为 57，包含未通过、警告和已通过的检查项。"
+      },
+      {
+        "name": "咨询合作伙伴",
+        "who": "系统集成商和交付合作伙伴",
+        "desc": "从启动到交接，不丢失上下文。",
+        "question": "“如何交付受管的成果，并顺利完成交接？”",
+        "openFirst": [
+          "功能架构",
+          "需求文档",
+          "构建计划"
+        ],
+        "routine": [
+          "第一周就梳理客户现有的系统。",
+          "基于蓝图而不是幻灯片来商定范围和阶段。",
+          "将蓝图和重建后的规范连同代码一并交接。"
+        ],
+        "outcome": "一套可重复的交付方法，可作为成果对外销售：理解、沉淀、构建、治理。知识将转移给客户，而不是随团队离开。",
+        "caption": "可审阅的构建计划：每一步都列明所构建的页面、API 和数据，以及负责构建的智能体。"
+      },
+      {
+        "name": "质量保证（QA）",
+        "who": "QA、安全、风险与合规",
+        "desc": "审查整个系统，而不仅仅是代码变更。",
+        "question": "“它本应做什么？我能证明它做到了吗？”",
+        "openFirst": [
+          "业务流程",
+          "业务规则",
+          "角色与权限",
+          "就绪度报告"
+        ],
+        "routine": [
+          "从流程失败路径和规则违规中推导测试用例。",
+          "对照权限矩阵，逐个角色测试访问权限。",
+          "将数据流图、安全图和加固报告作为审阅证据。"
+        ],
+        "outcome": "为非您所写的代码提供文档、数据流和关联规则，并按严重程度对发现的问题排序，而不是埋没在扫描日志里。",
+        "caption": "以通俗语言和表达式呈现的业务规则，含严重程度及违规时的处理方式。"
+      }
+    ],
+    "sub": "一份活蓝图，六种入口。需求、流程、规则、数据、架构和界面始终相互关联，每个角色都从能回答自身问题的视图开始。",
+    "coverBody": "从签字批准的出资人，到编写代码的智能体，所有人都基于同一份经过审阅的记录开展工作。",
+    "guideLink": "阅读：让蓝图发挥作用",
+    "panelAlt": "概念就绪摘要：由一段意图生成了 75 个蓝图条目",
+    "moreLabel": "查看他们的第一步",
+    "openFirstLabel": "在活蓝图中，首先打开",
+    "routineLabel": "简短的日常流程",
+    "outcomeLabel": "他们的收获",
+    "startFree": "免费开始",
+    "fullPlaybook": "完整手册",
+    "close": "关闭"
+  },
+  "pricingPage": {
+    "metaTitle": "Think4Ever 定价——无需订阅，按需付费",
+    "metaDesc": "Think4Ever 定价：免费开始，无需订阅。每个保留的项目每月 90 积分，外加您使用的 AI。Think New 适合个人，Think Big 最多支持 25 人。",
+    "heroEyebrow": "定价",
+    "heroTitlePrefix": "从那个您",
+    "heroTitleHighlight": "不敢触碰的项目开始",
+    "heroSubtitle": "分析系统，审阅蓝图，查看变更影响。免费开始，之后按需购买积分。使用 Think New 独立构建，或通过 Think Big 让整个团队共用一个工作区。",
+    "heroNoFee": "无需订阅。只为您保留的项目和使用的 AI 付费。",
+    "heroCtaPrimary": "免费开始 →",
+    "heroMicro": "免费方案无需信用卡",
+    "noFee": "无月度订阅费",
+    "plan1Tag": "THINK FREE",
+    "plan1Name": "Think Free",
+    "plan1Price": "免费",
+    "plan1Desc": "在花一分钱之前，先构建、扩展或现代化一个真实的项目。",
+    "plan1Limits": [
+      {
+        "val": "1",
+        "label": "用户"
+      },
+      {
+        "val": "1",
+        "label": "项目"
+      },
+      {
+        "val": "500",
+        "label": "积分"
+      }
+    ],
+    "plan1List": [
+      "500 个编排积分，一次性发放",
+      "您的 1 个项目免费",
+      "构建新项目、扩展现有项目、现代化遗留系统",
+      "通过 MCP 连接 Claude Code、Cursor 或 Codex",
+      "BYOK（自带模型）",
+      "超出免费额度时随时升级"
+    ],
+    "plan1Btn": "免费开始",
+    "plan2Tag": "THINK NEW",
+    "plan2Badge": "热门",
+    "plan2Name": "Think New",
+    "plan2Price": "$0.05/积分",
+    "plan2Desc": "适合独立开发者、自由职业者和创业者。",
+    "plan2FeeNote": "只为您保留的项目和使用的 AI 付费。每个项目：每月 90 积分（$4.50）",
+    "plan2Limits": [
+      {
+        "val": "1",
+        "label": "用户"
+      },
+      {
+        "val": "10",
+        "label": "项目"
+      }
+    ],
+    "plan2PacksLabel": "积分包，每积分 $0.05",
+    "plan2Packs": [
+      {
+        "price": "$25",
+        "credits": "500 积分"
+      },
+      {
+        "price": "$50",
+        "credits": "1,000 积分"
+      },
+      {
+        "price": "$75",
+        "credits": "1,500 积分"
+      },
+      {
+        "price": "$100",
+        "credits": "2,000 积分"
+      }
+    ],
+    "plan2List": [
+      "专属的公司工作区",
+      "构建新项目、扩展现有项目、现代化遗留系统",
+      "通过 MCP 连接 Claude Code、Cursor 或 Codex",
+      "BYOK（自带模型）",
+      "已购买的积分可结转"
+    ],
+    "plan2Btn": "选择 Think New",
+    "plan3Tag": "THINK BIG",
+    "plan3Badge": "适合团队",
+    "plan3Name": "Think Big",
+    "plan3Price": "$0.06/积分",
+    "plan3Desc": "适合在同一个共享工作区中协同交付的开发团队。",
+    "plan3FeeNote": "只为您保留的项目和使用的 AI 付费。每个项目：每月 90 积分（$5.40）",
+    "plan3Limits": [
+      {
+        "val": "25",
+        "label": "用户"
+      },
+      {
+        "val": "25",
+        "label": "项目"
+      }
+    ],
+    "plan3PacksLabel": "积分包，每积分 $0.06",
+    "plan3Packs": [
+      {
+        "price": "$180",
+        "credits": "3,000 积分"
+      },
+      {
+        "price": "$360",
+        "credits": "6,000 积分"
+      },
+      {
+        "price": "$480",
+        "credits": "8,000 积分"
+      },
+      {
+        "price": "$960",
+        "credits": "16,000 积分"
+      }
+    ],
+    "plan3List": [
+      "包含 Think New 的全部功能，面向整个团队",
+      "一个公司工作区，含 25 个共享项目",
+      "积分包汇入同一个共享池",
+      "添加公司用户，并设置角色和按项目授权的访问权限",
+      "管理员控制和用量上限",
+      "每位成员通过 MCP 并行编码",
+      "优先系统编排",
+      "已购买的积分可结转"
+    ],
+    "plan3Btn": "选择 Think Big",
+    "plan4Tag": "THINK BLUE",
+    "plan4Name": "Think Blue",
+    "plan4Price": "定制",
+    "plan4Desc": "适合环境复杂、规模更大、需要定制部署的组织。",
+    "plan4Limits": [
+      {
+        "val": "定制",
+        "label": "用户"
+      },
+      {
+        "val": "定制",
+        "label": "项目"
+      },
+      {
+        "val": "定制",
+        "label": "积分"
+      }
+    ],
+    "plan4List": [
+      "可扩展至企业级团队",
+      "私有化部署选项",
+      "自定义用量池和成本控制",
+      "阶段关卡和置信度评分",
+      "专属支持与上手服务"
+    ],
+    "plan4Btn": "联系销售",
+    "howEyebrow": "工作原理",
+    "howTitle": "一家公司，一个工作区，",
+    "howHighlight": "一个积分池。",
+    "howSubtitle": "Think New 和 Think Big 均为公司账户。您的项目、用户和积分都集中在自己的工作区中，不会分散在各个个人账户里。",
+    "howSteps": [
+      {
+        "num": "1",
+        "title": "注册",
+        "desc": "完成注册的人将成为公司管理员。"
+      },
+      {
+        "num": "2",
+        "title": "获得您的工作区",
+        "desc": "您的公司将拥有专属服务器，所有项目、用户和积分都在其中。"
+      },
+      {
+        "num": "3",
+        "title": "购买积分包",
+        "desc": "需要积分时选择一个积分包。每个项目每月使用 90 积分，AI 工作按实际使用扣除积分，已购买的积分可结转。"
+      },
+      {
+        "num": "4",
+        "title": "添加您的团队",
+        "desc": "在 Think Big 中，管理员可添加公司用户，为每个人指定角色，并选择其可以打开的项目。所有人共用同一个积分池。"
+      }
+    ],
+    "teamsEyebrow": "Think Big",
+    "teamsHeadingHighlight": "Think Big：",
+    "teamsTitle": "专为协作处理同一系统的团队打造",
+    "teamsSubtitle": "各自独立的账户意味着各自独立的工作区、被拆分的积分，以及其他人无法打开的项目。Think Big 让整个团队共用一份活蓝图。",
+    "teamsValues": [
+      {
+        "title": "每个项目一份共享蓝图",
+        "desc": "所有人基于相同的概念、流程、规则和界面工作，设计不会各自走样。"
+      },
+      {
+        "title": "角色与按项目授权的访问权限",
+        "desc": "为每个人分配开发者、项目经理或 QA 工程师等角色，只开放其所需的项目。可随时停用任何人。"
+      },
+      {
+        "title": "积分池，管理员可设上限",
+        "desc": "忙碌的成员多用，清闲的成员少用，不会有积分闲置在别人的账户里。"
+      },
+      {
+        "title": "使用您的工具并行编码",
+        "desc": "每位成员都可通过 Think MCP 服务器，将自己的 Claude Code、Cursor 或 Codex 会话连接到同一个项目。"
+      },
+      {
+        "title": "需要时引入自由职业者",
+        "desc": "通过 Think4Ever Marketplace 雇用自由职业者，并授予其限定范围的项目访问权限，合同结束后权限随之终止。"
+      }
+    ],
+    "teamsSideCard": {
+      "title": "8 人团队，两种方式",
+      "desc": "对比使用各自独立的 Think New 账户与使用一个 Think Big 工作区，团队分别能获得什么。",
+      "col1": {
+        "title": "8 × Think New",
+        "workspaces": "8 个独立工作区",
+        "credits": "分散在 8 个账户",
+        "projects": "每个项目仅限一人使用",
+        "admin": "整个团队无统一管理",
+        "price": "$0.05"
+      },
+      "col2": {
+        "title": "Think Big",
+        "workspaces": "1 个共享工作区",
+        "credits": "一个共享池",
+        "projects": "25 个，全团队可访问",
+        "admin": "角色、访问权限、上限",
+        "price": "$0.06"
+      }
+    },
+    "labelWorkspaces": "工作区",
+    "labelCredits": "积分",
+    "labelProjects": "项目",
+    "labelAdmin": "管理员",
+    "labelPrice": "每积分价格",
+    "labelShared": "共享",
+    "estimateEyebrow": "估算您的费用",
+    "estimateTitle": "看看您每月需要支付多少",
+    "estimateSubtitle": "选择您保留的项目数量和 AI 工作量。用量取决于实际完成的工作和您选择的模型。",
+    "estimateProjectsLabel": "您保留的项目",
+    "estimateProjectsOne": "{n} 个项目",
+    "estimateProjectsMany": "{n} 个项目",
+    "estimateProjectsHint": "每个项目每月使用 90 积分。Think Free 包含 1 个免费项目。",
+    "estimateLabel": "每月 AI 工作所需积分",
+    "estimateUnit": "积分",
+    "estimateHint": "估算按每积分价格计算。积分以积分包形式购买，未用完的部分可结转。",
+    "estimateFree": "Think Free，1 个项目，一次性 500 积分",
+    "estimateNew": "Think New，1 位用户，最多 10 个项目",
+    "estimateBig": "Think Big，最多 25 位用户和 25 个项目",
+    "estimateOverFree": "超出免费额度",
+    "estimateNewMax": "最多 10 个项目",
+    "estimateNote": "Think New 和 Think Big 中，{projects}每月含 {credits} 积分",
+    "estimatePerMonth": "/月",
+    "estimatePresets": "示例数额",
+    "compareEyebrow": "对比方案",
+    "compareTitle": "每个方案包含的全部内容",
+    "compareColPlan": "方案",
+    "compareGroupLimits": "方案限制",
+    "compareValCustom": "定制",
+    "compareValNone": "无",
+    "compareRowSubscription": "订阅",
+    "compareRowUsers": "用户",
+    "compareValNewUsers": "1（管理员）",
+    "compareValBigUsers": "最多 25 位，含管理员",
+    "compareRowProjects": "项目",
+    "compareValNewProjects": "最多 10 个",
+    "compareValBigProjects": "最多 25 个，共享",
+    "compareRowProjectFee": "项目费用",
+    "compareValFree": "免费",
+    "compareValProjectFee": "每个项目每月 90 积分",
+    "compareGroupCredits": "积分",
+    "compareRowIncluded": "内含积分",
+    "compareValFreeCredits": "500，一次性",
+    "compareRowPerCredit": "每积分价格",
+    "compareValNewRate": "$0.05",
+    "compareValBigRate": "$0.06",
+    "compareRowPacks": "积分包",
+    "compareValNewPacks": "$25、$50、$75、$100",
+    "compareValBigPacks": "$180、$360、$480、$960",
+    "compareRowPurchased": "已购买的积分",
+    "compareValRollOver": "逐月结转",
+    "compareGroupDesign": "设计与构建",
+    "compareRowBuild": "构建新项目、扩展现有项目、现代化遗留系统",
+    "compareRowBlueprint": "活蓝图：概念、流程、规则、数据、架构",
+    "compareRowByok": "BYOK（自带模型）",
+    "compareRowMcp": "通过 MCP 连接 Claude Code、Cursor 或 Codex",
+    "compareValForEveryMember": "✓ 每位成员均可使用",
+    "compareGroupTeam": "团队与管理",
+    "compareRowWorkspace": "公司工作区",
+    "compareRowUsersRoles": "带角色的公司用户",
+    "compareRowProjectAccess": "按项目授权的访问权限",
+    "compareRowSharedPool": "共享积分池，管理员可设上限",
+    "compareRowPriority": "优先系统编排",
+    "compareGroupEnterprise": "企业版",
+    "compareRowPrivate": "私有化部署选项",
+    "compareRowStageGates": "阶段关卡和置信度评分",
+    "compareRowSupport": "专属支持与上手服务",
+    "limitsEyebrow": "项目限制",
+    "limitsTitle": "已达到项目上限？您有几种选择。",
+    "limitsSubtitle": "工作区中的每个项目，无论由谁创建，都计入方案的上限。上限是固定的：Think Free 为 1 个项目，Think New 为 10 个，Think Big 为 25 个。达到上限后，您可以：",
+    "limitsCards": [
+      {
+        "title": "删除项目",
+        "desc": "删除不再需要的项目以腾出名额。已删除的项目会归档 6 个月，且不再计费。"
+      },
+      {
+        "title": "升级方案",
+        "desc": "从 Think New 升级到 Think Big，最多可有 25 个项目，或与我们洽谈 Think Blue。"
+      }
+    ],
+    "costEyebrow": "成本控制",
+    "costTitle": "控制模型选择，同时不丢失上下文。",
+    "costSubtitle": "让蓝图独立于任何单一供应商。自带受支持的密钥，把昂贵的推理留给真正需要的工作。",
+    "card1Title": "编排积分",
+    "card1Desc": "需要时按积分包购买积分。每个项目每月使用 90 积分，AI 工作则根据所完成的工作扣除积分。已购买的积分逐月结转。",
+    "card2Title": "自带密钥",
+    "card2Desc": "在可用的情况下使用受支持的供应商凭证，而不必把所有模型用量都捆绑在一起。",
+    "card3Title": "企业级控制",
+    "card3Desc": "与 Think4Ever 洽谈私有化部署、自定义用量控制和支持需求。",
+    "faqEyebrow": "常见问题",
+    "faqTitle": "关于方案的问题",
+    "faqLinkText": "操作指南：在 Think 中设计，在 Claude 中编码",
+    "faqItems": [
+      {
+        "q": "需要订阅吗？",
+        "a": "不需要。Think Free、Think New 和 Think Big 均无需订阅。在 Think New 和 Think Big 中，您保留的每个项目每月使用 90 积分，AI 工作按实际使用扣除积分。您只需为购买的积分包付费。Think Free 的 1 个项目免费，Think Blue 则按组织单独定价。"
+      },
+      {
+        "q": "为什么项目每月都要使用积分？",
+        "a": "每个项目都运行在您公司的托管工作区中。每月的项目积分用于承担托管、存储，并让项目随时可供团队使用。"
+      },
+      {
+        "q": "项目积分何时扣除？",
+        "a": "创建项目时会从您的积分池中扣除 90 积分，此后每月再扣除一次。如果在月中删除项目，已扣除的积分不予退还。"
+      },
+      {
+        "q": "已归档或已删除的项目会使用积分吗？",
+        "a": "不会。已归档和已删除的项目不计费。已删除的项目会归档 6 个月。"
+      },
+      {
+        "q": "积分包如何运作？",
+        "a": "Think New 的积分包为 $25、$50、$75 或 $100，每积分 $0.05。Think Big 的积分包为 $180、$360、$480 或 $960，每积分 $0.06。需要更多积分时随时购买。您的项目和 AI 工作都从所购买的积分中扣除。"
+      },
+      {
+        "q": "为什么 Think Big 的积分更贵？",
+        "a": "Think Big 的积分包含了团队协作所需的一切：共享工作区和积分池、最多 25 位用户、角色和按项目授权的访问权限，以及管理员控制。"
+      },
+      {
+        "q": "未使用的积分会结转吗？",
+        "a": "您购买的积分会逐月结转，直到用完为止。Think Free 的 500 积分是一次性发放，不会续期。"
+      },
+      {
+        "q": "积分用完了会怎样？",
+        "a": "AI 工作会暂停，直到您购买新的积分包。如果积分不足以支付某个项目的月度费用，该项目将暂停，直到您补充积分。使用 Think Free 的用户，可升级到 Think New 或 Think Big 以获得更多积分。"
+      },
+      {
+        "q": "达到项目上限会怎样？",
+        "a": "项目上限是固定的。请删除一个项目以创建新项目，或升级到上限更高的方案。已删除的项目会归档 6 个月。"
+      },
+      {
+        "q": "谁是管理员？",
+        "a": "完成注册的人。管理员负责管理用户、角色、项目访问权限和积分，并可查看公司工作区中的所有项目。"
+      },
+      {
+        "q": "团队成员需要自己的 Think4Ever 账户吗？",
+        "a": "不需要。在 Think Big 中，管理员会在您的工作区内创建公司用户，并设置登录名和临时密码。每位用户会收到一封邮件，并在首次登录时设置自己的密码。他们无需单独注册或付费。"
+      },
+      {
+        "q": "每位团队成员能看到什么？",
+        "a": "每位用户只能看到管理员分配给他们的项目，以及自己创建的项目。管理员可查看公司的所有项目。"
+      },
+      {
+        "q": "谁来支付 AI 用量？",
+        "a": "所有用户的 AI 工作都从公司共享的积分池中扣除。在 Think Big 中，管理员可以设置上限，确保任何单个用户或项目的用量都不会超出其份额。"
+      },
+      {
+        "q": "如何移除某人的访问权限？",
+        "a": "管理员可随时停用用户，该用户将立即失去访问权限。"
+      },
+      {
+        "q": "我可以使用自己的编码工具吗？",
+        "a": "可以，所有方案均支持。Claude Code、Cursor、Codex 及其他兼容 MCP 的工具，可通过 Think MCP 服务器，基于您的 Think4Ever 设计进行构建，使用的是您自己的订阅。请参阅{link}。"
+      },
+      {
+        "q": "我可以自带模型吗？",
+        "a": "可以。所有方案都支持 BYOK，您可以使用受支持的供应商凭证，而不必把所有模型用量都捆绑在一起。"
+      },
+      {
+        "q": "我目前订阅了 Think New 或 Think Big，我的方案会怎样？",
+        "a": "您当前的方案暂时保持不变。在任何变更生效前至少 60 天，我们会联系您，并向您说明新定价下需要支付的费用。"
+      }
+    ],
+    "ctaEyebrow": "免费开始",
+    "ctaTitle": "上传那个让您担心的代码库。",
+    "ctaSubtitle": "几分钟内，您就能看清它的真实运作方式，以及每次变更会牵动哪些部分。",
+    "ctaBtnPrimary": "分析项目 →",
+    "ctaBtnSecondary": "联系销售",
+    "customerQuote": {
+      "quote": "创建软件越来越容易，而治理软件却越来越难。Think4Ever 让整个过程透明、可追溯、可审计。",
+      "author": "Vernon A. Huerta",
+      "role": "EY 加勒比地区技术咨询业务负责人，合伙人",
+      "link": "了解 EY 如何借助 Think4Ever 更快构建一致的应用"
+    }
+  },
+  "marketplacesPage": {
+    "metaTitle": "Think4Ever Marketplace：AI 时代的外包市场",
+    "metaDesc": "AI 赋能的自由职业者与企业在此完成工作。外包单项任务或整个项目，并获得经 AI 评分的方案。"
+  },
+  "faqPage": {
+    "metaTitle": "Think4Ever 常见问题——活蓝图、代码理解与 MCP",
+    "metaDesc": "解答有关 Think4Ever 活蓝图、代码到设计、设计到代码、变更影响分析、编码智能体、MCP 以及如何开始使用的问题。",
+    "heroEyebrow": "常见问题",
+    "heroTitlePrefix": "在连接项目之前，",
+    "heroTitleHighlight": "先看这些解答。",
+    "heroSubtitle": "了解 Think4Ever 如何形成对系统的共同理解，并将其带入 AI 驱动的变更。",
+    "heroCtaPrimary": "免费开始",
+    "heroCtaSecondary": "了解工作原理",
+    "items": [
+      {
+        "q": "什么是 Think4Ever 活蓝图？",
+        "a": "活蓝图是一份持久、可审阅的系统图。它为人和编码智能体连接起架构、依赖关系、工作流、业务规则、角色和验收标准。"
+      },
+      {
+        "q": "“代码 → 设计”是什么意思？",
+        "a": "“代码 → 设计”从现有项目出发。Think4Ever 会分析其结构和关系，并将系统呈现为可检视的模型，而不是让理解散落在各个文件中。"
+      },
+      {
+        "q": "“设计 → 代码”是什么意思？",
+        "a": "“设计”指的是系统设计，而不仅仅是界面设计。它包括应当指导实现的架构、工作流、数据、角色、业务规则和验收标准。"
+      },
+      {
+        "q": "Think4Ever 会取代 Claude Code、Codex、Cursor 或 Windsurf 吗？",
+        "a": "不会。团队既可以在 Think4Ever 中构建，也可以将其经过审阅的蓝图作为上下文，提供给受支持的外部编码工具。"
+      },
+      {
+        "q": "Think4Ever 如何帮助进行变更影响分析？",
+        "a": "蓝图将组件、依赖关系、工作流和规则连接在一起，让团队在执行前就能看到拟议的变更可能影响哪些内容。"
+      },
+      {
+        "q": "Think4Ever 如何保留业务意图？",
+        "a": "团队批准业务规则和验收标准，然后在执行前将拟议的实现与该意图进行对比。"
+      },
+      {
+        "q": "什么是 Think MCP？",
+        "a": "Think MCP 是一个集成层，用于将经过审阅的 Think4Ever 上下文提供给受支持的、兼容 MCP 的编码客户端。"
+      },
+      {
+        "q": "我可以从现有的代码仓库开始吗？",
+        "a": "可以。“代码 → 设计”工作流正是为理解和可视化现有项目而设计的。"
+      },
+      {
+        "q": "我可以从新的业务目标开始吗？",
+        "a": "可以。“设计 → 代码”工作流从需要构建的系统开始，并在实现之前建立经过审阅的上下文。"
+      },
+      {
+        "q": "如何评估安全和部署要求？",
+        "a": "代码仓库访问权限、模型供应商的数据流以及部署要求因环境而异。有关企业级详情，请查看“信任与安全”概览。"
+      }
+    ],
+    "ctaTitle": "从一个真实项目开始。",
+    "ctaSubtitle": "连接现有的代码仓库，或从新系统的目标开始。"
+  },
+  "resourcesPage": {
+    "metaTitle": "Think4Ever 资源——产品视频、白皮书与指南",
+    "metaDesc": "产品演示、白皮书和实用指南，帮助您理解软件、设计系统，并基于共享上下文进行构建。",
+    "heroEyebrow": "资源",
+    "heroTitlePrefix": "看懂",
+    "heroTitleHighlight": "代码背后的系统。",
+    "heroSubtitle": "了解代码如何转化为对系统的共同理解，以及这种上下文如何改进 AI 驱动的变更。",
+    "videosEyebrow": "产品视频",
+    "videosTitle": "观看产品在两个方向上的表现。",
+    "videosSubtitle": "真实的产品演示，而非概念性的功能承诺。",
+    "video1Type": "产品演示 · 代码 → 设计",
+    "video1Title": "理解并可视化现有项目",
+    "video1Desc": "看 Think4Ever 如何读取软件代码，并呈现其背后的系统结构。",
+    "video1Link": "观看视频 ↗",
+    "video2Type": "产品演示 · 设计 → 代码",
+    "video2Title": "基于设计好的系统进行构建",
+    "video2Desc": "看业务意图和系统设计如何一步步走向实现。",
+    "video2Link": "观看视频 ↗",
+    "thinkingEyebrow": "精选观点",
+    "thinkingTitle": "探索这套运作模式。",
+    "guide1Type": "白皮书",
+    "guide1Title": "Think Design：为企业软件开发重新定义 AI 编码框架",
+    "guide1Desc": "一个框架，帮助您从“提示词到代码”转向结构化、经过审阅的系统上下文。",
+    "guide1Link": "阅读白皮书 ↗",
+    "guide2Type": "MCP 与智能体生态",
+    "guide2Title": "一份规范，所有智能体",
+    "guide2Desc": "Think4Ever 与 MCP 如何为各个编码智能体提供一致的系统模型。",
+    "guide2Link": "阅读文章 ↗",
+    "perspEyebrow": "工程视角",
+    "perspTitle": "变更复杂的软件，不丢失上下文。",
+    "card1Type": "观点",
+    "card1Title": "Think4Ever 与 vibe coding 的对比",
+    "card1Desc": "当生成变得轻而易举时，为什么系统意图、审阅和一致性依然重要。",
+    "card1Link": "阅读文章 ↗",
+    "card2Type": "架构",
+    "card2Title": "架构优先的智能体开发",
+    "card2Desc": "用明确的系统结构来指导智能体的实现。",
+    "card2Link": "阅读文章 ↗",
+    "card3Type": "快速入门",
+    "card3Title": "Think4Ever 如何运作",
+    "card3Desc": "连接或描述项目，审阅蓝图，并基于共享上下文进行构建。",
+    "card3Link": "探索工作流 →",
+    "card4Type": "工程与架构",
+    "card4Title": "面向真实代码库的代码可视化",
+    "card4Desc": "工程师在修改复杂系统之前，理解它所需要的五种视图。",
+    "card4Link": "阅读指南 ↗",
+    "ctaTitle": "准备好从阅读转向看见了吗？",
+    "ctaSubtitle": "从一个真实项目开始，检视代码背后的系统。",
+    "cardCaseStudiesType": "案例研究",
+    "cardCaseStudiesTitle": "客户案例",
+    "cardCaseStudiesDesc": "EY、YogiFi、Insignian Homes 和一位安全分析师如何借助 Think4Ever 先设计，再构建。",
+    "cardCaseStudiesLink": "阅读案例"
+  },
+  "securityPage": {
+    "metaTitle": "Think4Ever 信任与安全：受控的智能体上下文",
+    "metaDesc": "审核代码仓库访问权限，让人工始终参与决策，自主选择编码工具，并洽谈面向企业环境的私有化部署。",
+    "heroEyebrow": "信任与安全",
+    "heroTitlePrefix": "在智能体修改代码之前，",
+    "heroTitleHighlight": "掌控它们所了解的内容。",
+    "heroSubtitle": "限制代码仓库访问权限，审阅系统图，并在执行前保留人工决策节点。",
+    "heroCtaPrimary": "洽谈企业需求 →",
+    "heroCtaSecondary": "免费开始",
+    "principlesEyebrow": "运作原则",
+    "principlesTitle": "治理上下文、访问权限和执行。",
+    "card1Tag": "访问",
+    "card1Title": "审核代码仓库访问权限",
+    "card1Desc": "将项目访问设为明确的步骤，只连接工作所需的来源。",
+    "card2Tag": "审阅",
+    "card2Title": "在执行前批准意图",
+    "card2Desc": "在蓝图成为智能体上下文之前，先审阅并修正。",
+    "card3Tag": "选择",
+    "card3Title": "让工具选择与上下文相互独立",
+    "card3Desc": "使用 Think4Ever，或通过 MCP 与受支持的工具共享经过审阅的上下文。",
+    "card4Tag": "部署",
+    "card4Title": "洽谈私有环境",
+    "card4Desc": "企业方案可满足私有化部署、用量控制和支持方面的需求。",
+    "evalEyebrow": "企业评估",
+    "evalTitle": "评估代码周边的环境。",
+    "evalSubtitle": "根据您的运营要求，评估代码仓库访问权限、模型供应商、部署环境和团队控制措施。",
+    "evalList": [
+      "代码仓库和项目访问权限",
+      "模型供应商的数据流",
+      "部署拓扑",
+      "用量控制与支持"
+    ],
+    "reviewTitle": "向团队说明您的要求。",
+    "reviewDesc": "在上线之前，洽谈代码仓库访问权限、模型供应商、数据处理、部署拓扑和支持预期。",
+    "ctaTitle": "需要评估 Think4Ever？",
+    "ctaSubtitle": "向团队说明您的部署、模型和治理要求。"
+  },
+  "registerPage": {
+    "metaTitle": "创建您的账户——Think4Ever",
+    "metaDesc": "创建 Think4Ever 账户，开始分析软件项目，或从业务意图出发设计系统。",
+    "title": "在 AI 修改系统之前，",
+    "titleHighlight": "先看清系统。",
+    "subtitle": "创建账户，然后分析项目，或从业务意图开始。",
+    "benefit1Title": "分析现有项目",
+    "benefit1Desc": "连接 GitHub、上传 ZIP，或试用示例，无需分享代码。",
+    "benefit2Title": "从业务意图开始",
+    "benefit2Desc": "定义必须成立的事项，并在实现之前审阅系统。",
+    "benefit3Title": "在您选择的工具中编码",
+    "benefit3Desc": "将已批准的上下文带入 Claude Code、Codex、Cursor 及其他 MCP 客户端。",
+    "cardTitle": "创建您的账户",
+    "cardSub": "无需信用卡。在选择方案之前，即可看到您的首个系统视图。",
+    "btnGoogle": "使用 Google 继续",
+    "divider": "或使用邮箱",
+    "fullName": "姓名",
+    "workEmail": "工作邮箱",
+    "password": "密码",
+    "passwordHint": "至少 10 个字符，须包含大小写字母、数字和符号。",
+    "dataRegion": "数据区域",
+    "termsCheck": "我同意服务条款和隐私政策。",
+    "marketingCheck": "向我发送产品更新和实用指南（可选）。",
+    "btnSubmit": "创建免费账户",
+    "alreadyAccount": "已有账户？",
+    "signIn": "登录"
+  },
+  "onboardingPage": {
+    "metaTitle": "快速入门——选择您的工作流 | Think4Ever",
+    "metaDesc": "选择您的路径：分析现有项目，或定义业务意图，开始构建您的活蓝图。",
+    "kicker": "欢迎使用 Think4Ever",
+    "step1Title": "您需要理解或变更什么？",
+    "step1Sub": "选择最快获得有用系统视图的路径。您之后可以随时切换。",
+    "path1Badge": "推荐",
+    "path1Tag": "代码 → 理解",
+    "path1Title": "分析现有项目",
+    "path1Desc": "将项目转化为可视化、可审阅的系统图。",
+    "path1Cta": "分析项目 →",
+    "path2Tag": "意图 → 系统设计",
+    "path2Title": "从意图开始设计",
+    "path2Desc": "定义必须成立的事项，并在实现之前审阅系统。",
+    "path2Cta": "设计系统 →",
+    "back": "返回",
+    "continue": "继续"
+  },
+  "contactPage": {
+    "heroEyebrow": "联系我们",
+    "heroTitlePrefix": "与 ",
+    "heroTitleHighlight": "Think4Ever 团队取得联系。",
+    "heroSubtitle": "请填写您的信息，Think4Ever 团队成员会尽快与您联系。",
+    "segment": "您的所属领域",
+    "firstName": "名",
+    "lastName": "姓",
+    "email": "工作邮箱",
+    "companyName": "公司名称",
+    "companySize": "公司规模",
+    "role": "您的职位",
+    "primaryNeed": "主要需求（最多可排序 5 项）",
+    "interests": "您最感兴趣的是什么？",
+    "interestsPlaceholder": "请告诉我们您的具体使用场景、面临的挑战，或您希望看到的功能……",
+    "agree": "我同意隐私政策，并同意被联系。",
+    "btnSubmit": "联系我们",
+    "sending": "发送中……",
+    "officeInfo": "办公室信息",
+    "hq": "总部",
+    "hqAddress": "161 Bay Street, 27th Floor\nToronto, ON M5J2S1",
+    "emailTitle": "邮箱",
+    "emailVal": "info@think4ever.com",
+    "successTitle": "感谢您的来信！",
+    "successMsg": "我们已收到您的留言，会尽快回复您。",
+    "okay": "好的",
+    "metaTitle": "联系我们 - Think4Ever",
+    "metaDesc": "联系 Think4Ever，探讨代码理解、活蓝图、变更影响分析，以及面向人和编码智能体的共享上下文。"
+  },
+  "privacyPolicyPage": {
+    "metaTitle": "隐私政策 - Think4Ever",
+    "metaDesc": "了解 Think4Ever 如何收集、使用、披露和保护您的个人信息。",
+    "heroEyebrow": "法律与隐私",
+    "heroTitlePrefix": "Think4Ever ",
+    "heroTitleHighlight": "隐私政策",
+    "heroSubtitle": "了解您使用 Think4Ever 时，我们如何收集、使用和保护您的数据。",
+    "effectiveDate": "生效日期：2026年4月13日",
+    "lastUpdated": "最后更新：2026年4月13日",
+    "intro1": "感谢您访问 Think4Ever（以下简称“我们”）。本隐私政策说明了当您访问我们的网站或使用我们的服务时，我们如何收集、使用、披露和保护您的个人信息。",
+    "intro2": "使用本网站即表示您同意本隐私政策所述的做法。请仔细阅读本政策。如果您不同意本隐私政策的条款，请停止使用本网站。",
+    "sec1Title": "1. 我们收集的信息",
+    "sec1Sub1": "1.1 您直接提供的信息",
+    "sec1Text1": "当您创建账户、提交联系表单、申请抢先体验、订阅更新或直接与我们沟通时，我们会收集您自愿提供的信息，包括您的姓名、电子邮件地址、公司详情、职位和项目需求。",
+    "sec1Sub2": "1.2 自动收集的信息",
+    "sec1Text2": "当您访问本网站时，我们会自动收集某些技术信息，包括您的 IP 地址、浏览器类型、设备信息、操作系统、来源 URL，以及通过 Cookie 和类似技术获取的交互模式。",
+    "sec2Title": "2. 我们如何使用您的信息",
+    "sec2Text": "我们使用所收集的信息来提供和改进服务、处理请求、个性化用户体验、沟通产品更新、确保安全与合规，以及分析应用性能。",
+    "sec3Title": "3. 数据共享与披露",
+    "sec3Text": "我们不会出售您的个人数据。我们可能会与值得信赖的第三方服务提供商（例如托管、分析和身份验证合作伙伴）共享信息，但仅限于运营我们的平台所需，或在法律要求时。",
+    "sec4Title": "4. 数据安全与保留",
+    "sec4Text": "我们采用行业标准的管理、技术和物理保护措施，保护您的个人数据免遭未经授权的访问、篡改或破坏。",
+    "sec5Title": "5. 联系我们",
+    "sec5Text": "如果您对本隐私政策有任何疑问或顾虑，请通过 info@think4ever.com 联系我们。"
+  },
+  "termsPage": {
+    "metaTitle": "条款与条件 - Think4Ever",
+    "metaDesc": "规范 Think4Ever 平台和服务使用的条款与条件。",
+    "heroEyebrow": "法律与条款",
+    "heroTitlePrefix": "Think4Ever ",
+    "heroTitleHighlight": "条款与条件",
+    "heroSubtitle": "在使用 Think4Ever 之前，请仔细阅读这些条款与条件。",
+    "effectiveDate": "生效日期：2026年6月6日",
+    "lastUpdated": "最后更新：2026年6月6日",
+    "sec1Title": "1. 接受条款",
+    "sec1Text": "访问或使用 Think4Ever Global Inc.（以下简称“Think4Ever”或“我们”）提供的 AI 应用套件，即表示您同意受本条款与条件的约束。如果您不同意这些条款，则不得访问或使用本服务。",
+    "sec2Title": "2. 服务说明与范围",
+    "sec2Text": "Think4Ever 提供先进的智能体 AI 平台，旨在加速软件开发生命周期（SDLC）并增强工程工作流。该平台专为自主软件开发和 SDLC 管理而设计。",
+    "sec3Title": "3. 基础设施与服务质量",
+    "sec3Text": "Think4Ever 致力于保证自主输出的质量。我们的运营模式依赖顶级大语言模型（LLM），我们不会为节省运营成本而在不同等级的 LLM 之间切换。",
+    "sec4Title": "4. 用户义务与允许的使用",
+    "sec4Text": "您同意仅将本服务用于合法目的。您不得生成恶意代码，不得试图对智能体架构进行逆向工程，也不得在没有适当企业协议的情况下输入敏感的未加密个人数据。",
+    "sec5Title": "5. 知识产权与代码所有权",
+    "sec5Text": "您对提供给 Think4Ever 的代码、规范和数据输入保有全部所有权。系统蓝图和生成的代码输出仍属于您的知识产权。",
+    "sec6Title": "6. 联系方式",
+    "sec6Text": "如对这些条款有任何疑问，请通过 info@think4ever.com 联系我们。"
+  },
+  "blogPage": {
+    "heroEyebrow": "工程与架构",
+    "heroTitlePrefix": "洞察、框架与",
+    "heroTitleHighlight": "白皮书",
+    "heroSubtitle": "探索深度技术文章、架构模式和工程指南，了解如何借助 AI 构建软件。",
+    "searchPlaceholder": "搜索文章……",
+    "readMore": "阅读文章 →",
+    "readTutorial": "阅读教程 →",
+    "backToArticles": "返回文章列表",
+    "recommendedReading": "推荐阅读",
+    "categories": {
+      "all": "全部文章",
+      "architecture": "架构",
+      "mcp": "Think MCP",
+      "whitepaper": "白皮书"
+    },
+    "metaTitle": "Think4Ever 博客——AI 工程洞察",
+    "metaDesc": "阅读白皮书、架构框架，以及基于共享上下文的 AI 驱动软件开发的工程洞察。",
+    "zoomedImage": "放大图片预览"
+  },
+  "contact": {
+    "eyebrow": "联系我们",
+    "titlePrefix": "让我们",
+    "titleHighlight": "携手共建。",
+    "title": "联系我们",
+    "subtitle": "请填写您的信息，Think4Ever 团队成员会尽快与您联系。",
+    "segmentLabel": "您的所属领域",
+    "segmentPlaceholder": "选择您的所属领域",
+    "firstNameLabel": "名",
+    "firstNamePlaceholder": "请输入您的名",
+    "lastNameLabel": "姓",
+    "lastNamePlaceholder": "请输入您的姓",
+    "emailLabel": "工作邮箱",
+    "emailPlaceholder": "you@company.com",
+    "companyLabel": "公司名称",
+    "companyPlaceholder": "您的公司",
+    "sizeLabel": "公司规模",
+    "sizePlaceholder": "选择规模",
+    "roleLabel": "您的职位",
+    "rolePlaceholder": "例如：CTO、工程副总裁",
+    "needsLabel": "主要需求（最多选择 5 项）",
+    "interestsLabel": "您最感兴趣的是什么？",
+    "interestsPlaceholder": "请告诉我们您的具体使用场景、面临的挑战，或您希望看到的功能……",
+    "thankYou": "感谢您帮助我们了解您的业务需求。",
+    "agreementPrefix": "我同意",
+    "privacyPolicy": "隐私政策",
+    "agreementSuffix": "，并同意被联系。",
+    "submitBtn": "提交",
+    "submittingBtn": "发送中……",
+    "requiredError": "此项为必填",
+    "requiredSuffix": "为必填项",
+    "invalidEmail": "请输入有效的电子邮件地址",
+    "minLength": "长度至少为",
+    "maxLength": "不得超过",
+    "characters": "个字符",
+    "officeTitle": "办公室信息",
+    "hqLabel": "总部",
+    "hqAddress": "161 Bay Street, 27th Floor",
+    "hqCity": "Toronto, ON M5J2S1",
+    "emailHeading": "邮箱",
+    "emailAddress": "info@think4ever.com",
+    "options": {
+      "segment": [
+        "独立开发者",
+        "初创公司与新业务",
+        "软件与 SaaS",
+        "系统集成商 / 咨询公司",
+        "大型企业与中型企业"
+      ],
+      "size": [
+        "1 - 10",
+        "11 - 50",
+        "51 - 200",
+        "500+"
+      ],
+      "needs": [
+        "修改并修复现有代码",
+        "预先设计合理的架构",
+        "用更少的工具简化 SDLC 技术栈",
+        "构建 AI 智能体或自动化工作流",
+        "在复杂度上升时保持系统一致",
+        "实时查看系统依赖关系和变更影响",
+        "减少因交付割裂造成的返工",
+        "改进治理、审批和控制",
+        "安全地现代化遗留系统",
+        "评估 Think4Ever 以备日后使用"
+      ]
+    },
+    "successTitle": "感谢您的来信！",
+    "successMsg": "我们已收到您的留言，会尽快回复您。",
+    "okay": "好的"
+  },
+  "layout": {
+    "metaTitle": "Think4Ever：规范驱动的 AI 开发与活的代码库图",
+    "metaDesc": "将您的创意或现有代码转化为活蓝图：让您的 AI 编码智能体遵循的架构、工作流和规则。适用于 Claude Code、Codex 和 Cursor。免费开始。",
+    "breadcrumbHome": "首页"
+  },
+  "notFoundPage": {
+    "eyebrow": "错误 404",
+    "title": "页面未找到",
+    "description": "您要查找的页面不存在或已被移动。让我们带您回到构建和理解代码库的路上。",
+    "ctaPrimary": "分析项目",
+    "ctaSecondary": "返回首页"
+  },
+  "appsPage": {
+    "metaTitle": "适用于 Windows、Android 和 iOS 的 Think4Ever 应用",
+    "metaDesc": "下载适用于 Windows、Android 和 iOS 的 Think4Ever。在本地运行 Think4Ever，功能与 Think4Ever 网页平台相同。",
+    "hero": {
+      "eyebrow": "Think4Ever 应用",
+      "title": "Think4Ever，安装在您的设备上",
+      "lead": "适用于 Windows、Android 和 iOS 的原生应用，将完整的 Think4Ever 平台带到您自己的设备上。在本地运行 Think4Ever，功能与网页平台相同。",
+      "note": "免费下载。登录即可开始使用。",
+      "getOnStore": "从以下渠道获取",
+      "getOnPlay": "前往获取",
+      "microsoftStore": "Microsoft Store",
+      "googlePlay": "Google Play",
+      "getOnAppStore": "从以下渠道下载",
+      "appStore": "App Store",
+      "titlePrefix": "Think4Ever，",
+      "titleHighlight": "安装在您的设备上"
+    },
+    "benefits": {
+      "eyebrow": "为什么使用应用",
+      "title": "完整的平台，随您工作的地方而行",
+      "subtitle": "您在 think4ever.com 上所做的一切，从梳理代码库到批准蓝图，现在都能在原生应用中完成。",
+      "items": [
+        {
+          "title": "在本地运行 Think4Ever",
+          "desc": "在您自己的设备上使用 Think4Ever，以原生应用的方式，而不是浏览器标签页。"
+        },
+        {
+          "title": "与网页版功能相同",
+          "desc": "从意图开始设计、分析现有代码、审阅活蓝图并验证变更，与您在 think4ever.com 上的操作完全一致。"
+        },
+        {
+          "title": "纵览整个系统",
+          "desc": "在同一视图中查看架构与依赖关系图、工作流、UI 界面、业务规则、数据流和 API 连接。"
+        },
+        {
+          "title": "先验证变更",
+          "desc": "在编写任何代码之前，通过一致性检查、影响分析和冲突检测来标记有风险的变更。"
+        },
+        {
+          "title": "与您的编码智能体协同",
+          "desc": "与 Claude Code、Cursor、Windsurf、Codex 及其他 MCP 客户端共享已批准的上下文。"
+        },
+        {
+          "title": "随时随地审阅",
+          "desc": "在 Android 手机或平板上查看蓝图、跟进构建进度或批准变更。"
+        }
+      ]
+    },
+    "platforms": {
+      "eyebrow": "下载",
+      "title": "选择您的平台",
+      "windows": {
+        "title": "适用于 Windows 的 Think4Ever",
+        "badge": "Microsoft Store · 免费",
+        "desc": "在您的 Windows 电脑上使用完整的 Think4Ever 多智能体开发平台。在一个可视化工作区中，将创意和现有代码转化为可投入生产的系统，无需在不同工具之间来回切换。",
+        "features": [
+          "原生 Windows 应用",
+          "查看您的应用是如何构建、连接和部署的",
+          "功能与网页平台相同",
+          "通过 Microsoft Store 安装和更新"
+        ]
+      },
+      "android": {
+        "title": "适用于 Android 的 Think4Ever",
+        "badge": "Google Play · 免费",
+        "desc": "在您的 Android 手机或平板上使用 Think4Ever，离开办公桌也能审阅蓝图、跟进构建并批准变更。",
+        "features": [
+          "适用于手机和平板的原生 Android 应用",
+          "功能与网页平台相同",
+          "Google Play 数据安全：不收集数据，也不与第三方共享"
+        ]
+      },
+      "ios": {
+        "title": "适用于 iOS 的 Think4Ever",
+        "badge": "App Store · 免费",
+        "desc": "在您的 iPhone 或 iPad 上使用 Think4Ever，离开办公桌也能审阅蓝图、跟进构建并批准变更。",
+        "features": [
+          "适用于 iPhone 和 iPad 的原生 iOS 应用",
+          "功能与网页平台相同",
+          "可在 App Store 免费下载"
+        ]
+      }
+    },
+    "screenshots": {
+      "eyebrow": "截图",
+      "title": "看看应用的实际效果",
+      "subtitle": "滚动每一行，查看更多内容。",
+      "windowsTitle": "Windows",
+      "androidTitle": "Android",
+      "iosTitle": "iOS",
+      "windows": [
+        {
+          "src": "/images/apps/win-2.png",
+          "title": "概念图"
+        },
+        {
+          "src": "/images/apps/win-3.png",
+          "title": "界面与模块架构"
+        },
+        {
+          "src": "/images/apps/win-4.png",
+          "title": "业务流程"
+        },
+        {
+          "src": "/images/apps/win-5.png",
+          "title": "角色与权限"
+        },
+        {
+          "src": "/images/apps/win-6.png",
+          "title": "UI 设计"
+        },
+        {
+          "src": "/images/apps/win-7.png",
+          "title": "技术图表"
+        }
+      ],
+      "android": [
+        {
+          "src": "/images/apps/android-phone-1.png",
+          "title": "业务流程",
+          "type": "tall"
+        },
+        {
+          "src": "/images/apps/android-phone-2.png",
+          "title": "功能架构",
+          "type": "tall"
+        },
+        {
+          "src": "/images/apps/android-phone-3.png",
+          "title": "数据对象",
+          "type": "tall"
+        },
+        {
+          "src": "/images/apps/android-phone-6.png",
+          "title": "概念图",
+          "type": "tall"
+        },
+        {
+          "src": "/images/apps/android-phone-7.png",
+          "title": "UI 设计",
+          "type": "tall"
+        },
+        {
+          "src": "/images/apps/android-tablet-2.png",
+          "title": "平板上的项目",
+          "type": "wide"
+        },
+        {
+          "src": "/images/apps/android-tablet-1.png",
+          "title": "平板上的业务流程",
+          "type": "wide"
+        },
+        {
+          "src": "/images/apps/android-tablet-3.png",
+          "title": "平板上的概念",
+          "type": "wide"
+        }
+      ],
+      "ios": [
+        {
+          "src": "/images/apps/ios-phone-1.jpg",
+          "title": "登录",
+          "type": "tall"
+        },
+        {
+          "src": "/images/apps/ios-phone-2.jpg",
+          "title": "概念图",
+          "type": "tall"
+        },
+        {
+          "src": "/images/apps/ios-phone-3.jpg",
+          "title": "功能架构",
+          "type": "tall"
+        },
+        {
+          "src": "/images/apps/ios-phone-4.jpg",
+          "title": "业务流程",
+          "type": "tall"
+        },
+        {
+          "src": "/images/apps/ios-phone-5.jpg",
+          "title": "UI 设计",
+          "type": "tall"
+        },
+        {
+          "src": "/images/apps/ios-phone-6.jpg",
+          "title": "数据对象",
+          "type": "tall"
+        },
+        {
+          "src": "/images/apps/ios-phone-7.jpg",
+          "title": "技术图表",
+          "type": "tall"
+        },
+        {
+          "src": "/images/apps/ios-phone-8.jpg",
+          "title": "安全架构",
+          "type": "tall"
+        },
+        {
+          "src": "/images/apps/ios-phone-9.jpg",
+          "title": "Marketplace",
+          "type": "tall"
+        }
+      ]
+    },
+    "steps": {
+      "eyebrow": "开始使用",
+      "title": "三步即可上手",
+      "items": [
+        {
+          "num": "1",
+          "title": "下载",
+          "desc": "从 Microsoft Store、Google Play 或 App Store 安装 Think4Ever。"
+        },
+        {
+          "num": "2",
+          "title": "登录",
+          "desc": "使用您的 Think4Ever 账户登录，或免费创建一个账户。"
+        },
+        {
+          "num": "3",
+          "title": "开始项目",
+          "desc": "连接代码仓库或描述您想要构建的内容，然后审阅 Think4Ever 生成的系统图。"
+        }
+      ]
+    },
+    "faq": {
+      "eyebrow": "常见问题",
+      "title": "关于应用的问题",
+      "items": [
+        {
+          "question": "应用能做网页平台所能做的一切吗？",
+          "answer": "可以。Windows、Android 和 iOS 应用的功能与网页版 Think4Ever 相同。"
+        },
+        {
+          "question": "应用的费用是多少？",
+          "answer": "应用可免费下载，付费方案可在应用内购买。您的项目、用户和积分由您的 Think4Ever 方案决定。",
+          "pricingLink": "查看定价。"
+        },
+        {
+          "question": "我可以使用现有的 Think4Ever 账户吗？",
+          "answer": "可以。使用您在 think4ever.com 上所用的同一个账户登录即可。"
+        },
+        {
+          "question": "Windows 的系统要求是什么？",
+          "type": "table",
+          "rows": [
+            {
+              "label": "操作系统",
+              "value": "Windows 10 版本 17763.0 或更高"
+            },
+            {
+              "label": "内存",
+              "value": "8 GB"
+            },
+            {
+              "label": "显存",
+              "value": "1 GB"
+            },
+            {
+              "label": "DirectX",
+              "value": "版本 10"
+            },
+            {
+              "label": "下载大小",
+              "value": "约 41.4 MB"
+            },
+            {
+              "label": "安装",
+              "value": "登录 Microsoft 账户后，最多可安装在十台 Windows 设备上"
+            }
+          ]
+        },
+        {
+          "question": "Android 的系统要求是什么？",
+          "type": "table",
+          "rows": [
+            {
+              "label": "操作系统",
+              "value": "Android 11 及以上"
+            },
+            {
+              "label": "设备",
+              "value": "手机和平板"
+            }
+          ]
+        },
+        {
+          "question": "iPhone 和 iPad 的系统要求是什么？",
+          "type": "table",
+          "rows": [
+            {
+              "label": "操作系统",
+              "value": "iOS 15.0 或更高版本，iPadOS 15.0 或更高版本"
+            },
+            {
+              "label": "设备",
+              "value": "iPhone 和 iPad"
+            },
+            {
+              "label": "下载大小",
+              "value": "约 32 MB"
+            },
+            {
+              "label": "语言",
+              "value": "英语"
+            }
+          ]
+        }
+      ]
+    },
+    "cta": {
+      "eyebrow": "下载 Think4Ever",
+      "title": "理解系统，放心地进行变更。",
+      "desc": "获取适用于 Windows、Android 或 iOS 的原生应用，今天就开始梳理您的第一个项目。"
+    }
+  },
+  "showcasePage": {
+    "metaTitle": "用 Think4Ever 构建：社区打造的应用 | Think4Ever",
+    "metaDesc": "探索大家在 Think4Ever 上构建的应用：健康、教育、商业等。在线试用，了解它们是如何制作的，并提交您自己的作品。"
+  },
+  "customersPage": {
+    "metaTitle": "客户案例 | Think4Ever",
+    "metaDesc": "咨询公司、创始人、企业和安全团队如何使用 Think4Ever，先设计，再构建。",
+    "stories": {
+      "ey": {
+        "metaTitle": "EY 加勒比如何更快构建一致的应用 | 客户案例",
+        "metaDesc": "EY 加勒比使用 Think4Ever 交付客户软件，将业务意图、政策和验收标准从第一次沟通一直贯穿到发布的代码。"
+      },
+      "insignianHomes": {
+        "metaTitle": "Insignian Homes 如何以自有 CRM 取代 SaaS | 客户案例",
+        "metaDesc": "家用纺织品出口商 Insignian Homes 使用 Think4Ever 自建其 SaaS 应用的内部版本，从 CRM 开始，以降低订阅成本并减少 SaaS 泛滥。"
+      },
+      "securityIncidentResponse": {
+        "metaTitle": "借助 Think4Ever，从零文档到具备事件响应能力 | 客户案例",
+        "metaDesc": "开发者兼安全分析师 Jake Williams 使用 Think4Ever，直接从代码库生成架构图、用户流程图和数据流图。"
+      },
+      "yogifi": {
+        "metaTitle": "YogiFi 如何用 Think4Ever 构建教师门户 | 客户案例",
+        "metaDesc": "在资源有限的情况下，YogiFi 的创始人使用 Think4Ever 设计了 Smart Yoga 教师门户，并将其从需求一路推进到代码、测试和部署。"
+      }
+    }
+  },
+  "contextGap": {
+    "eyebrow": "上下文差距",
+    "titleBefore": "AI 编写代码的速度，快过团队",
+    "titleHighlight": "理解代码",
+    "titleAfter": "的速度。",
+    "caption": "没有共享系统图的工作方式与使用 Think4Ever 的工作方式对比",
+    "area": "方面",
+    "withoutTitle": "没有共享系统图",
+    "withTitle": "使用 Think4Ever",
+    "compareShow": "与没有共享系统图的工作方式对比",
+    "compareHide": "隐藏对比",
+    "rows": {
+      "context": {
+        "label": "上下文",
+        "without": "每项任务都从碎片开始。每个智能体只得到系统的一部分。",
+        "with": "每个编码智能体都获得同一份经过审阅的系统上下文。"
+      },
+      "knowledge": {
+        "label": "知识",
+        "without": "代码、工作流和业务决策分散在不同的地方，逐渐脱节。",
+        "with": "需求、规则、流程和架构融为一个互联的模型。"
+      },
+      "changes": {
+        "label": "变更",
+        "without": "局部变更悄然演变为系统级变更。",
+        "with": "在执行任何操作之前，先看到影响。"
+      },
+      "tools": {
+        "label": "工具",
+        "without": "您需要向每个智能体和每位新同事重新解释产品。",
+        "with": "保留您的编码工具。Claude Code、Cursor、Codex 等都读取同一份蓝图。"
+      }
+    },
+    "cta": "免费开始",
+    "note": "免费方案含 500 积分。无需信用卡。"
+  },
+  "whatsNewPage": {
+    "metaTitle": "think4ever 最新动态 | Think4Ever",
+    "metaDesc": "自 2025 年 9 月以来 think4ever 的全部进展，按月呈现：202 项新功能，助您借助 AI 规划、设计、构建和分享软件。",
+    "eyebrow": "2025年9月 – 2026年12月",
+    "titleLine1": "最新动态",
+    "titleLine2Prefix": "尽在 ",
+    "lead": "以前试用过 think4ever？这里用通俗的语言，按月列出它此后新增的一切。",
+    "seeLatest": "查看最新内容",
+    "downloadPdf": "下载 PDF",
+    "chartAria": "每月新增功能",
+    "chartHint": "每根柱子代表一个月，高度表示新增功能的数量。点击柱子即可跳转到对应月份。",
+    "chartTotal": "{months} 个月新增 {total} 项功能",
+    "newLabel": "新增",
+    "searchLabel": "搜索功能",
+    "searchPlaceholder": "搜索功能，例如 Jira、主题、Cursor",
+    "jumpLabel": "跳转到月份",
+    "filterAria": "按领域筛选",
+    "filterAll": "全部",
+    "alsoNew": "其他新增",
+    "emptyText": "没有与搜索匹配的内容。请换个关键词试试，或",
+    "showEverything": "显示全部",
+    "categories": {
+      "Run": "运行",
+      "Security": "安全",
+      "Build": "构建",
+      "Plan": "规划",
+      "Design": "设计",
+      "AI": "AI",
+      "Connect": "连接",
+      "Share": "分享",
+      "Team": "团队",
+      "Workspace": "工作区",
+      "Marketplace": "Marketplace",
+      "App": "应用",
+      "Account": "账户"
+    },
+    "results": "{count} 条结果",
+    "clearSearch": "清除搜索"
+  },
+  "newsTicker": {
+    "label": "最新",
+    "dismiss": "关闭新闻",
+    "ariaLabel": "Think4Ever 最新消息",
+    "items": [
+      {
+        "tag": "迁移",
+        "text": "Think4Ever 现已支持轻松迁移 **Anything** 应用",
+        "link": "/tutorials/move-your-anything-app-to-think4ever/"
+      },
+      {
+        "tag": "迁移",
+        "text": "Think4Ever 现已支持轻松迁移 **Rocket** 应用",
+        "link": "/tutorials/move-your-rocket-app-to-think4ever/"
+      },
+      {
+        "tag": "新增",
+        "text": "Think4Ever 现已支持后量子密码学安全迁移",
+        "link": "/tutorials/post-quantum-security-migration/"
+      }
+    ]
+  },
+  "reviewedHandoff": {
+    "eyebrow": "欢迎使用 Think4Ever",
+    "title": "您需要理解",
+    "titleHighlight": "或变更什么？",
+    "subtitle": "选择最快获得有用系统视图的路径。您之后可以随时切换。",
+    "recommended": "推荐",
+    "steps": [
+      {
+        "category": "代码 → 理解",
+        "title": "分析现有代码",
+        "desc": "将项目转化为可视化、可审阅的系统图。"
+      },
+      {
+        "category": "代码 → 可投入生产",
+        "title": "生产环境加固",
+        "desc": "导入您的代码库并梳理系统，然后由审查智能体对照生产就绪清单进行审计：安全、配置、可靠性、数据、可观测性、部署等。"
+      },
+      {
+        "category": "意图 → 系统设计",
+        "title": "从意图开始设计",
+        "desc": "定义必须成立的事项，并在实现之前审阅系统。"
+      }
+    ]
+  },
+  "marketplace": {
+    "hero": {
+      "eyebrow": "Think4Ever Marketplace",
+      "titlePrefix": "面向",
+      "titleHighlight": "AI 时代的外包市场。",
+      "subtitle": "AI 赋能的自由职业者与企业在此完成工作。直接在 Think4Ever 中外包单项任务或整个项目：ThinkBrain 为您撰写职位发布并为提案评分，您雇用的人才直接在您的项目中开始工作，无需共享代码仓库，也无需额外配置。",
+      "findTalent": "寻找人才",
+      "findWork": "寻找工作",
+      "topExpertise": "热门专长",
+      "exp1": "AI 开发",
+      "exp2": "设计",
+      "exp3": "系统架构",
+      "exp4": "数据科学",
+      "exp5": "营销",
+      "imgAlt": "Think4Ever Marketplace 上的团队协作",
+      "feat1": "ThinkBrain 为您撰写职位发布",
+      "feat2": "根据您的要求为提案评分",
+      "feat3": "访问权限由您掌控，合同结束时自动移除"
+    },
+    "cta": {
+      "g1": "在 Think Free 方案中免费加入",
+      "g2": "ThinkBrain 为您撰写职位发布和筛选问题",
+      "g3": "根据您的要求为提案评分",
+      "g4": "访问权限由您掌控，合同结束时自动移除",
+      "eyebrow": "立即开始",
+      "titlePrefix": "几分钟内发布您的第一个职位，",
+      "titleHighlight": "就是这么快。",
+      "startHiring": "开始招聘",
+      "apply": "以人才身份申请"
+    },
+    "twoWays": {
+      "title": "两种工作方式，",
+      "highlight": "任您选择",
+      "card1Title": "单项任务外包",
+      "card1Desc": "将待办事项、模块重构、定制应用或任何其他任务发布为职位，并为其雇用一位专家。",
+      "card2Title": "整个项目外包",
+      "card2Desc": "将整个设计与开发项目交给外部团队或机构。您始终保有完整的可见性、审计记录，并能精确控制他们可访问的内容。"
+    },
+    "expertise": {
+      "eyebrow": "浏览专长",
+      "title": "为",
+      "highlight": "各类工作寻找自由职业者",
+      "desc": "AI 赋能的自由职业者和机构会针对各类工作提交方案，从单项任务到整个项目。",
+      "modalDesc": "选择一个专业方向以寻找自由职业者",
+      "cat": {
+        "1": "开发与 IT",
+        "2": "AI 服务",
+        "3": "设计与创意",
+        "4": "销售与营销",
+        "5": "写作与翻译",
+        "6": "行政与客户支持",
+        "7": "数据科学与分析",
+        "9": "工程与架构"
+      },
+      "subs": {
+        "WebDevelopment": "网站开发",
+        "MobileDevelopment": "移动应用开发",
+        "EcommerceDevelopment": "电商开发",
+        "DesktopApplicationDevelopment": "桌面应用开发",
+        "GameDesignDevelopment": "游戏设计与开发",
+        "ScriptsUtilities": "脚本与实用工具",
+        "QATesting": "QA 与测试",
+        "WebMobileDesign": "网页与移动设计",
+        "ProductManagementScrum": "产品管理与 Scrum",
+        "BlockchainCryptocurrency": "区块链与加密货币",
+        "DatabaseManagementAdministration": "数据库管理与运维",
+        "ERPCRMSoftware": "ERP/CRM 软件",
+        "InformationSecurityCompliance": "信息安全与合规",
+        "NetworkSystemAdministration": "网络与系统管理",
+        "DevOpsSolutionArchitecture": "DevOps 与解决方案架构",
+        "AIAgentDevelopment": "AI 智能体开发",
+        "AIAppsIntegration": "AI 应用与集成",
+        "AIChatbotDevelopment": "AI 聊天机器人开发",
+        "MachineLearningDeepLearning": "机器学习与深度学习",
+        "GenerativeAIModeling": "生成式 AI 建模",
+        "PromptEngineering": "提示词工程",
+        "AIDataAnnotationTraining": "AI 数据标注与训练",
+        "AIContentArt": "AI 内容与艺术",
+        "AIAutomationWorkflows": "AI 自动化与工作流",
+        "BrandingLogoDesign": "品牌与标志设计",
+        "GraphicEditorialPresentationDesign": "平面、编辑与演示文稿设计",
+        "ArtIllustration": "艺术与插画",
+        "WebAppDesignUIUX": "网页与应用设计（UI/UX）",
+        "ProductDesign": "产品设计",
+        "VideoAnimation": "视频与动画",
+        "MotionGraphics": "动态图形",
+        "AudioMusicProduction": "音频与音乐制作",
+        "Photography": "摄影",
+        "PerformingArts": "表演艺术",
+        "NFTARVRGameArt": "NFT、AR/VR 与游戏美术",
+        "PackagingPrintDesign": "包装与印刷设计",
+        "FashionMerchandise": "时尚与周边商品",
+        "DigitalMarketing": "数字营销",
+        "SocialMediaMarketing": "社交媒体营销",
+        "SEOSearchMarketing": "SEO 与搜索营销",
+        "LeadGenerationTelemarketing": "线索获取与电话营销",
+        "MarketingPRBrandStrategy": "营销、公关与品牌战略",
+        "EmailMarketingAutomation": "邮件与营销自动化",
+        "EcommerceMarketing": "电商营销",
+        "MarketingAnalytics": "营销分析",
+        "ContentWriting": "内容写作",
+        "SalesMarketingCopywriting": "销售与营销文案",
+        "EditingProofreading": "编辑与校对",
+        "ProfessionalBusinessWriting": "专业与商务写作",
+        "TechnicalWriting": "技术写作",
+        "BookeBookWriting": "图书与电子书写作",
+        "ScriptwritingCreativeWriting": "剧本与创意写作",
+        "TranslationLocalization": "翻译与本地化",
+        "LanguageTutoringInterpretation": "语言辅导与口译",
+        "VirtualAssistance": "虚拟助理",
+        "DataEntryTranscription": "数据录入与转录",
+        "ProjectManagement": "项目管理",
+        "MarketResearchProductReviews": "市场调研与产品评测",
+        "CustomerServiceTechSupport": "客户服务与技术支持",
+        "CommunityManagementModeration": "社区管理与审核",
+        "EcommerceManagement": "电商运营",
+        "DataAnalysisBusinessIntelligence": "数据分析与商业智能",
+        "DataVisualization": "数据可视化",
+        "DataExtractionETL": "数据提取 / ETL",
+        "DataMiningManagement": "数据挖掘与管理",
+        "ExperimentationTesting": "实验与测试",
+        "BuildingLandscapeArchitecture": "建筑与景观设计",
+        "InteriorTradeShowDesign": "室内与展会设计",
+        "3DModelingCAD": "3D 建模与 CAD",
+        "CivilStructuralEngineering": "土木与结构工程",
+        "MechanicalEnergyEngineering": "机械与能源工程",
+        "ElectricalElectronicEngineering": "电气与电子工程",
+        "ChemicalEngineering": "化学工程",
+        "PhysicalSciences": "物理科学",
+        "ContractManufacturing": "合同制造"
+      }
+    },
+    "howItWorks": {
+      "eyebrow": "平台指南",
+      "titlePrefix": "工作",
+      "titleHighlight": "原理",
+      "subtitle": "无需离开 Think4Ever，即可雇用 AI 赋能的自由职业者和机构，或寻找您的下一个项目。",
+      "tabHiring": "我要招聘",
+      "tabFinding": "我要找工作",
+      "h1Title": "描述您的需求",
+      "h1Desc": "输入一段简短的需求，ThinkBrain 会为您起草职位发布、预算和筛选问题。您可以关联一个 Think4Ever 项目，让发布内容更精准。关联项目并不会让任何人获得访问权限。",
+      "h2Title": "获得评分后的提案",
+      "h2Desc": "ThinkBrain 会根据您的要求为每份提案评分，让您直接锁定最合适的人选。一键即可沟通、加入候选名单或婉拒。",
+      "h3Title": "以您选定的访问权限发出合同",
+      "h3Desc": "选择自由职业者的角色、可访问的项目以及访问类型：登录您工作区的账号、适用于 Claude Code、Codex 或 Cursor 等工具的项目级 MCP 令牌，或两者兼有。无需接触您项目的工作可以完全不授予访问权限。",
+      "h4Title": "在您的工作区中完成工作",
+      "h4Desc": "他们构建的所有内容都保留在您的项目中。合同结束时，访问权限将被自动移除，令牌也会被吊销。",
+      "w1Title": "免费注册",
+      "w1Desc": "只需一个免费的 Think4Ever 账户（Think Free）即可。",
+      "w2Title": "完善您的个人资料",
+      "w2Desc": "添加您的标题、技能和经验。客户会在您提交的每份提案旁看到这些信息。",
+      "w3Title": "寻找职位并提交提案",
+      "w3Desc": "按类别、预算和经验水平搜索并筛选职位。提交您的方案、您自己的报价和时间安排，并回答筛选问题。",
+      "w4Title": "接受合同并开始工作",
+      "w4Desc": "您的访问权限会自动配置。您可以在客户的工作区中工作，也可以使用合同上的 MCP 信息，从 Claude Code、Codex 或 Cursor 连接。"
+    },
+    "comparison": {
+      "title": "为什么选择 Think4Ever Marketplace",
+      "col1": "典型的自由职业者平台",
+      "col2": "Think4Ever Marketplace",
+      "f1": "职位发布",
+      "t1": "人工撰写，往往含糊不清",
+      "th1": "由 ThinkBrain 根据简短提示起草，包含范围、交付物和筛选问题",
+      "f2": "选择自由职业者",
+      "t2": "需要自己阅读每一份提案",
+      "th2": "ThinkBrain 根据您的要求为每份提案评分",
+      "f3": "入职上手",
+      "t3": "需要数天来共享代码仓库并配置环境",
+      "th3": "即时访问您所选的项目和工具",
+      "f4": "控制",
+      "t4": "外部代码仓库，可见性有限",
+      "th4": "基于角色的访问权限、审计记录，工作成果保留在您的工作区",
+      "f5": "工作定价",
+      "t5": "笼统的估算",
+      "th5": "自由职业者自行设定报价和时间安排"
+    },
+    "faq": {
+      "eyebrow": "有疑问？",
+      "title": "常见",
+      "highlight": "问题",
+      "desc": "关于通过 Think4Ever Marketplace 招聘和工作，您需要了解的一切。",
+      "q1": "客户和自由职业者都需要 Think4Ever 账户吗？",
+      "a1": "需要。发布职位、提交申请、消息沟通和合同都通过 Think4Ever 账户进行。自由职业者可以从免费方案开始。",
+      "q2": "如何发布职位？",
+      "a2": "打开 Marketplace，进入“职位”，点击 Post a job。向 ThinkBrain 描述您的需求，点击 Apply to form，检查详情后发布。您也可以附上 PRD、工作说明书或设计稿。",
+      "q3": "没有 Think4Ever 项目也能发布职位吗？",
+      "a3": "可以。描述工作内容，或附上您的 PRD 后发布即可。在授予自由职业者访问权限之前，请先在工作区中创建一个项目，这样他们的工作成果会保存在那里，并归您所有。",
+      "q4": "将项目关联到职位，会向申请者共享该项目吗？",
+      "a4": "不会。关联项目仅让 ThinkBrain 读取它，以便撰写发布内容并为提案评分。在您发出包含访问权限的合同、且自由职业者接受之前，任何人都无法获得访问权限。",
+      "q5": "如何挑选自由职业者？",
+      "a5": "ThinkBrain 会根据您的要求和已关联的项目为每份提案评分，并说明评分依据。最终由您做出选择。",
+      "q6": "价格和时间安排如何确定？",
+      "a6": "由自由职业者自行确定。自由职业者了解自己使用 AI 编码工具时的效率，因此会给出自己的报价和时间安排，而不是笼统的估算。",
+      "q7": "如何付款？",
+      "a7": "由您和自由职业者直接结算。合同上的金额只是双方的记录，并不是一笔扣费。",
+      "q8": "自由职业者能获得什么访问权限？何时结束？",
+      "a8": "仅限您在合同中选定的角色、项目和访问类型：登录您工作区的账号、项目级 MCP 令牌，或两者兼有。合同结束或项目完成时，访问权限将被自动移除，令牌也会被吊销。",
+      "q9": "我可以把整个项目外包给一个团队吗？",
+      "a9": "可以。整个项目外包让机构或团队负责从头到尾的设计与开发，同时您始终保有可见性、审计记录，并控制他们可访问的内容。"
+    }
+  }
+}

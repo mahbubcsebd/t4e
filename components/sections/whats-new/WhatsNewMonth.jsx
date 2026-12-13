@@ -88,11 +88,11 @@ export default function WhatsNewMonth({ month, query, isLatest, showMarker }) {
       <section
         id={month.id}
         aria-labelledby={`${month.id}-heading`}
-        className="relative ms-2 scroll-mt-48 border-l-2 border-border pb-11 ps-6 sm:ms-2.5 sm:ps-10"
+        className="relative ms-2 scroll-mt-48 border-s-2 border-border pb-11 ps-6 sm:ms-2.5 sm:ps-10"
       >
         <span
           aria-hidden="true"
-          className="absolute -left-[13px] top-2.5 flex h-3.5 w-6 items-center rounded-full bg-brand-blue ps-1.5"
+          className="absolute -start-[13px] top-2.5 flex h-3.5 w-6 items-center rounded-full bg-brand-blue ps-1.5"
         >
           <span className="h-2 w-2 rounded-full bg-white ring-[2.5px] ring-inset ring-primary" />
         </span>

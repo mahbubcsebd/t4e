@@ -219,7 +219,7 @@ export default function MarketplaceExpertise() {
                       className="w-6 h-6 text-foreground transition-transform duration-300 group-hover:scale-110"
                       strokeWidth={1.5}
                     />
-                    <ArrowRight className="w-4 h-4 text-foreground opacity-0 -translate-x-2 group-hover:opacity-100 group-hover:translate-x-0 transition-all duration-300" />
+                    <ArrowRight className="w-4 h-4 text-foreground opacity-0 -translate-x-2 rtl:translate-x-2 rtl:rotate-180 group-hover:opacity-100 group-hover:translate-x-0 transition-all duration-300" />
                   </div>
 
                   <h3 className="text-[15px] font-medium text-foreground transition-colors duration-300 pe-4 leading-tight">

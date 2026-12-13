@@ -132,7 +132,7 @@ export default function WhatsNewExplorer({ months, total }) {
             <label className="relative min-w-[200px] flex-1">
               <span className="sr-only">{t("whatsNewPage.searchLabel")}</span>
               <Search
-                className="pointer-events-none absolute left-3 top-1/2 h-[18px] w-[18px] -translate-y-1/2 text-muted-foreground"
+                className="pointer-events-none absolute start-3 top-1/2 h-[18px] w-[18px] -translate-y-1/2 text-muted-foreground"
                 aria-hidden="true"
               />
               <input
@@ -155,7 +155,7 @@ export default function WhatsNewExplorer({ months, total }) {
                     hasInteracted.current = true;
                     setDraftQuery("");
                   }}
-                  className="absolute right-2.5 top-1/2 flex h-6 w-6 -translate-y-1/2 cursor-pointer items-center justify-center rounded-full text-muted-foreground hover:bg-muted hover:text-foreground"
+                  className="absolute end-2.5 top-1/2 flex h-6 w-6 -translate-y-1/2 cursor-pointer items-center justify-center rounded-full text-muted-foreground hover:bg-muted hover:text-foreground"
                 >
                   <X className="h-4 w-4" aria-hidden="true" />
                 </button>

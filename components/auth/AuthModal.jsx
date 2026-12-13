@@ -760,7 +760,7 @@ export default function AuthModal({
               }}
               className="inline-flex items-center gap-1.5 text-xs font-semibold text-foreground/60 hover:text-foreground mb-4 cursor-pointer"
             >
-              <ArrowLeft className="w-3.5 h-3.5" />
+              <ArrowLeft className="w-3.5 h-3.5 rtl:rotate-180" />
               Back
             </button>
 
@@ -864,7 +864,7 @@ export default function AuthModal({
               <Button asChild size="lg" className="rounded-full">
                 <a href={`${PORTAL_CONFIG.PORTAL}/`}>
                   Go to the portal
-                  <ArrowRight className="w-4 h-4 ms-2" />
+                  <ArrowRight className="w-4 h-4 ms-2 rtl:rotate-180" />
                 </a>
               </Button>
             </div>

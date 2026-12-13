@@ -66,7 +66,7 @@ function CoverTile({ t, guideHref }) {
           >
             {t('discoverRole.coverCta', 'Find yours')}
             <ArrowRight
-              className="w-4 h-4 rotate-90 lg:rotate-0"
+              className="w-4 h-4 rotate-90 lg:rotate-0 rtl:lg:rotate-180"
               aria-hidden="true"
             />
           </a>
@@ -75,7 +75,7 @@ function CoverTile({ t, guideHref }) {
             className="inline-flex w-max max-w-full items-center gap-1.5 text-sm font-medium text-[#d6e3ff] hover:text-white hover:underline underline-offset-4"
           >
             {t('discoverRole.guideLink')}
-            <ArrowRight className="w-4 h-4" aria-hidden="true" />
+            <ArrowRight className="w-4 h-4 rtl:rotate-180" aria-hidden="true" />
           </a>
         </div>
       </div>
@@ -99,7 +99,7 @@ function RoleCard({ role, index, roleLabel, useLabel, moreLabel, onOpen }) {
     <div className="group relative pt-4">
       {/* Folder tab */}
       <span
-        className="absolute top-0 left-5 h-5 w-20 rounded-t-lg bg-[#f4ead7] border border-b-0 border-[#e6d6b8]"
+        className="absolute top-0 start-5 h-5 w-20 rounded-t-lg bg-[#f4ead7] border border-b-0 border-[#e6d6b8]"
         aria-hidden="true"
       />
 
@@ -107,7 +107,7 @@ function RoleCard({ role, index, roleLabel, useLabel, moreLabel, onOpen }) {
         type="button"
         onClick={() => onOpen(index)}
         aria-haspopup="dialog"
-        className="relative h-full w-full text-start cursor-pointer rounded-xl rounded-tl-none bg-[#fbf6ec] border border-[#e6d6b8] p-5 sm:p-6 flex flex-col transition-all duration-300 group-hover:-translate-y-1 group-hover:shadow-xl group-hover:shadow-[#093cad]/10 group-hover:border-primary/40 focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-primary"
+        className="relative h-full w-full text-start cursor-pointer rounded-xl rounded-ss-none bg-[#fbf6ec] border border-[#e6d6b8] p-5 sm:p-6 flex flex-col transition-all duration-300 group-hover:-translate-y-1 group-hover:shadow-xl group-hover:shadow-[#093cad]/10 group-hover:border-primary/40 focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-primary"
       >
         <span className="flex items-start justify-between gap-4 mb-5">
           <span>
@@ -123,7 +123,7 @@ function RoleCard({ role, index, roleLabel, useLabel, moreLabel, onOpen }) {
             className={`relative shrink-0 transition-transform duration-500 group-hover:rotate-0 ${TILTS[index % TILTS.length]}`}
           >
             <Paperclip
-              className="absolute -top-3 right-3 z-10 w-5 h-5 text-slate-400 -rotate-12"
+              className="absolute -top-3 end-3 z-10 w-5 h-5 text-slate-400 -rotate-12"
               aria-hidden="true"
             />
             <span className="relative block w-20 h-24 sm:w-24 sm:h-28 rounded-md overflow-hidden bg-white p-1 shadow-md ring-1 ring-black/5">
@@ -157,7 +157,7 @@ function RoleCard({ role, index, roleLabel, useLabel, moreLabel, onOpen }) {
         <span className="mt-auto pt-3 inline-flex items-center gap-1.5 text-sm font-bold text-[#093cad]">
           {moreLabel}
           <ArrowRight
-            className="w-3.5 h-3.5 transition-transform group-hover:translate-x-0.5"
+            className="w-3.5 h-3.5 transition-transform group-hover:translate-x-0.5 rtl:rotate-180 rtl:group-hover:-translate-x-0.5"
             aria-hidden="true"
           />
         </span>
@@ -177,7 +177,7 @@ function RoleSwipeCard({ role, index, moreLabel, onOpen }) {
     >
       {/* Oversized number as a quiet backdrop gives each card a clear identity */}
       <span
-        className="pointer-events-none absolute -right-1 -top-3 select-none text-[84px] font-extrabold leading-none tracking-tighter text-primary/10 before:content-[attr(data-n)]"
+        className="pointer-events-none absolute -end-1 -top-3 select-none text-[84px] font-extrabold leading-none tracking-tighter text-primary/10 before:content-[attr(data-n)]"
         data-n={formatNumber(index)}
         aria-hidden="true"
       />
@@ -189,7 +189,7 @@ function RoleSwipeCard({ role, index, moreLabel, onOpen }) {
       </span>
       <span className="relative mt-auto flex items-center gap-1 pt-3 text-sm font-bold text-primary">
         {moreLabel}
-        <ArrowRight className="h-3.5 w-3.5 transition-transform group-active:translate-x-0.5" aria-hidden="true" />
+        <ArrowRight className="h-3.5 w-3.5 transition-transform group-active:translate-x-0.5 rtl:rotate-180 rtl:group-active:-translate-x-0.5" aria-hidden="true" />
       </span>
     </button>
   );
@@ -234,7 +234,7 @@ function RoleSwipeRow({ roleList, moreLabel, onOpen }) {
           ))}
         </div>
         <div
-          className="pointer-events-none absolute inset-y-0 -right-4 w-8 bg-gradient-to-l from-background to-transparent"
+          className="pointer-events-none absolute inset-y-0 -end-4 w-8 bg-gradient-to-l rtl:bg-gradient-to-r from-background to-transparent"
           aria-hidden="true"
         />
       </div>
@@ -300,7 +300,7 @@ function RoleDialog({ role, index, t, guideHref, onStart, onOpenChange }) {
             </button>
           </div>
 
-          <blockquote className="border-l-[3px] border-primary py-1 ps-3.5 text-base sm:text-lg font-medium text-foreground">
+          <blockquote className="border-s-[3px] border-primary py-1 ps-3.5 text-base sm:text-lg font-medium text-foreground">
             {role.question}
           </blockquote>
 
@@ -332,7 +332,7 @@ function RoleDialog({ role, index, t, guideHref, onStart, onOpenChange }) {
           </div>
         </div>
 
-        <div className="grid content-start gap-5 border-t border-[#e6d6b8] bg-[#fbf6ec] p-6 sm:p-8 md:border-l md:border-t-0">
+        <div className="grid content-start gap-5 border-t border-[#e6d6b8] bg-[#fbf6ec] p-6 sm:p-8 md:border-s md:border-t-0">
           <figure>
             <Image
               src={ROLE_IMAGES[index]}
@@ -364,7 +364,7 @@ function RoleDialog({ role, index, t, guideHref, onStart, onOpenChange }) {
               className="inline-flex cursor-pointer items-center gap-2 rounded-full bg-[#093cad] px-5 py-2.5 text-sm font-bold text-white transition-colors hover:bg-[#0b4bd6]"
             >
               {t('discoverRole.startFree')}
-              <ArrowRight className="w-4 h-4" aria-hidden="true" />
+              <ArrowRight className="w-4 h-4 rtl:rotate-180" aria-hidden="true" />
             </button>
             <a
               href={guideHref}

@@ -115,7 +115,7 @@ export default function MarketplaceTestimonials() {
                 className="group relative flex flex-col justify-between h-full p-6 lg:p-8 rounded-2xl bg-background border border-border/60 shadow-sm hover:shadow-md transition-all duration-300"
               >
                 {/* Decorative Quote Icon */}
-                <Quote className="absolute top-6 right-6 w-8 h-8 text-foreground rotate-180 transition-transform duration-300 group-hover:scale-110" strokeWidth={1.5} />
+                <Quote className="absolute top-6 end-6 w-8 h-8 text-foreground rotate-180 transition-transform duration-300 group-hover:scale-110" strokeWidth={1.5} />
 
                 <div className="relative z-10">
                   {/* Rating */}

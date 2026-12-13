@@ -48,10 +48,10 @@ export default function MarketplaceComparison() {
               <thead>
                 <tr className="bg-muted/50 border-b border-border/70">
                   <th className="p-4 md:p-6 font-semibold text-foreground w-1/4"><span className="sr-only">Feature</span></th>
-                  <th className="p-4 md:p-6 font-semibold text-muted-foreground w-[37.5%] border-l border-border/70">
+                  <th className="p-4 md:p-6 font-semibold text-muted-foreground w-[37.5%] border-s border-border/70">
                     {t('marketplace.comparison.col1', 'Typical freelance marketplaces')}
                   </th>
-                  <th className="p-4 md:p-6 font-bold text-primary w-[37.5%] border-l border-border/70 bg-primary/5">
+                  <th className="p-4 md:p-6 font-bold text-primary w-[37.5%] border-s border-border/70 bg-primary/5">
                     {t('marketplace.comparison.col2', 'Think4Ever Marketplace')}
                   </th>
                 </tr>
@@ -62,13 +62,13 @@ export default function MarketplaceComparison() {
                     <th scope="row" className="p-4 md:p-6 font-medium text-foreground align-top text-start">
                       {row.feature}
                     </th>
-                    <td className="p-4 md:p-6 text-muted-foreground align-top border-l border-border/70">
+                    <td className="p-4 md:p-6 text-muted-foreground align-top border-s border-border/70">
                       <div className="flex items-start gap-3">
                         <XCircle className="w-5 h-5 text-destructive/70 shrink-0 mt-0.5" />
                         <span className="leading-relaxed">{row.typical}</span>
                       </div>
                     </td>
-                    <td className="p-4 md:p-6 text-foreground font-medium align-top border-l border-border/70 bg-primary/5">
+                    <td className="p-4 md:p-6 text-foreground font-medium align-top border-s border-border/70 bg-primary/5">
                       <div className="flex items-start gap-3">
                         <CheckCircle2 className="w-5 h-5 text-primary shrink-0 mt-0.5" />
                         <span className="leading-relaxed">{row.think4ever}</span>

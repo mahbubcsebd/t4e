@@ -102,7 +102,7 @@ export default function PricingTiers() {
               >
                 {/* Badge */}
                 {plan.badge && (
-                  <div className="absolute -top-3.5 right-6 z-20">
+                  <div className="absolute -top-3.5 end-6 z-20">
                     <span className="text-[10px] font-extrabold uppercase px-3 py-1 rounded-full tracking-wider shadow-lg bg-amber-700 text-white shadow-amber-600/30">
                       {plan.badge}
                     </span>

@@ -1,0 +1,1453 @@
+{
+  "links": {
+    "tasks": "文档：任务",
+    "share": "文档：查看与分享",
+    "skills": "文档：智能体技能",
+    "mcp": "文档：Think MCP",
+    "mcpOverview": "文档：MCP 设置指南",
+    "mcpCursor": "文档：Cursor",
+    "thinkp": "文档：导入 .thinkp",
+    "api": "文档：Think API",
+    "agentDocs": "文档：智能体文档",
+    "apps": "获取应用",
+    "users": "文档：用户",
+    "onboarding": "文档：快速入门",
+    "market": "文档：Marketplace",
+    "lang": "文档：语言",
+    "hard": "文档：Production Hardening",
+    "analyze": "文档：逆向工程",
+    "create": "文档：构建新项目",
+    "reqDocs": "文档：需求文档",
+    "quality": "文档：代码质量",
+    "ui": "文档：UI 设计",
+    "jira": "文档：Jira",
+    "theme": "文档：主题",
+    "sidekick": "文档：Sidekick",
+    "settings": "文档：项目设置",
+    "concept": "文档：概念",
+    "eco": "文档：集成",
+    "integrations": "全部集成",
+    "dev": "文档：Developer Mode",
+    "run": "文档：运行应用",
+    "publicAccess": "文档：公开访问",
+    "vscode": "文档：VS Code",
+    "intent": "文档：从意图开始设计",
+    "issues": "文档：问题",
+    "kb": "文档：知识库",
+    "feedback": "文档：反馈",
+    "req": "文档：需求",
+    "keys": "文档：API 密钥",
+    "collab": "文档：协作",
+    "others": "文档：变更历史",
+    "portal": "文档：门户",
+    "intro": "文档：Designer",
+    "roles": "文档：角色与权限",
+    "diagrams": "文档：技术图表",
+    "testing": "文档：测试",
+    "vc": "文档：版本控制",
+    "summary": "文档：概念摘要",
+    "funcArch": "文档：功能架构",
+    "tClaude": "教程：在 Think 中设计，在 Claude 中编码",
+    "tCodex": "教程：在 Think 中设计，在 Codex 中编码",
+    "tHarden": "教程：让 Vibe Coding 应用可投入生产",
+    "tTeam": "教程：添加协同开发者",
+    "tExisting": "教程：将现有代码转化为蓝图",
+    "tIntent": "教程：从意图开始构建应用",
+    "bCursor": "博客：用 Cursor 构建的我们的仪表盘",
+    "bMarket": "博客：Marketplace 隆重登场",
+    "bHarden": "博客：从原型到生产",
+    "bCodeViz": "博客：面向真实代码库的代码可视化",
+    "bOneSpec": "博客：一份规范，所有智能体",
+    "tRocket": "教程：迁移您的 Rocket 应用",
+    "tQuantum": "教程：后量子安全迁移"
+  },
+  "months": [
+    {
+      "id": "december-2026",
+      "month": "12月",
+      "year": 2026,
+      "count": 17,
+      "title": "上线发布，保留每个版本。",
+      "summary": "应用可以在自己的专属地址上线，包括在其他 AI 构建工具中制作的应用。您文件的每个版本都会被保留，蓝图在您眼前逐步生成，您的代码也可以为后量子标准做好准备。",
+      "features": [
+        {
+          "category": "Run",
+          "title": "Publish App",
+          "description": "直接从工作区将网页应用发布到专属地址 yourname.thinkapp.ai。一键即可下线或重新发布，也可以使用您自己的域名。",
+          "links": [
+            "publicAccess"
+          ]
+        },
+        {
+          "category": "Run",
+          "title": "迁入来自 Lovable、Rocket 或 Emergent 的应用",
+          "description": "导入在其他 AI 构建工具中制作的应用。平台会自动识别，连接您自己的 Supabase 或 MongoDB，并将应用连同服务端部分完整上线。",
+          "links": [
+            "tRocket"
+          ]
+        },
+        {
+          "category": "Build",
+          "title": "文件的每个版本都会被保留",
+          "description": "智能体完成工作后以及每次发布后，系统都会自动保存一个版本。打开 Versions 即可回到任意版本；您当前的内容会被优先保留。",
+          "links": [
+            "vc"
+          ]
+        },
+        {
+          "category": "Security",
+          "title": "后量子安全迁移",
+          "description": "找出代码中所有会被量子计算机破解的加密用法，了解 NIST 或 CNSA 2.0 下的替代方案，并让智能体修改代码，同时说明每处改动的原因。",
+          "links": [
+            "tQuantum"
+          ]
+        },
+        {
+          "category": "Plan",
+          "title": "三个层级的代码生成蓝图",
+          "description": "在将现有代码转化为蓝图之前，可选择 Quick、Detailed 或 Deep。在 Deep 模式下，每个条目都会对照代码进行核对和修正。",
+          "links": [
+            "analyze",
+            "tExisting"
+          ]
+        },
+        {
+          "category": "Plan",
+          "title": "实时观看蓝图的生成",
+          "description": "实时视图会在生成过程中按名称显示每个界面、流程和规则。通过聊天进行修改时，它会显示正在新增、更改和删除的内容。",
+          "links": [
+            "concept"
+          ]
+        },
+        {
+          "category": "Plan",
+          "title": "蓝图中的菜单",
+          "description": "应用的菜单连同它们所打开的界面一起显示在画布上。导入的代码会带来真实的菜单，UI 构建也会严格遵循这些菜单。",
+          "links": [
+            "concept"
+          ]
+        },
+        {
+          "category": "Build",
+          "title": "分支工具：DEV 到 UAT 再到 PROD",
+          "description": "一键切换项目的分支，并在预览后将变更从一个分支合并到另一个分支。受保护的分支在执行任何操作前都会先询问。",
+          "links": [
+            "vc"
+          ]
+        },
+        {
+          "category": "Plan",
+          "title": "项目计划",
+          "description": "蓝图会在任务看板上变成一份计划：每个阶段一个任务，每个条目一个任务，第一阶段还有详细的子任务。计划文档可直接打印。",
+          "links": [
+            "tasks"
+          ]
+        },
+        {
+          "category": "Plan",
+          "title": "对照代码检查需求",
+          "description": "需求差距分析现在也会在代码中查找每一条需求，并以文件和行号作为证据。您可以看到哪些是被要求的、哪些是已规划的，以及哪些是真正已构建的。",
+          "links": [
+            "req"
+          ]
+        }
+      ],
+      "also": [
+        {
+          "text": "服务器函数及其密钥"
+        },
+        {
+          "text": "适用于已发布应用的测试智能体"
+        },
+        {
+          "text": "每个蓝图条目的来源"
+        },
+        {
+          "text": "在编码工具中使用菜单和发布",
+          "link": "mcp"
+        },
+        {
+          "text": "加固审查会注明所在分支",
+          "link": "hard"
+        },
+        {
+          "text": "Claude Fable 5.2"
+        },
+        {
+          "text": "从项目列表导入项目文件",
+          "link": "thinkp"
+        }
+      ]
+    },
+    {
+      "id": "november-2026",
+      "month": "11月",
+      "year": 2026,
+      "count": 20,
+      "title": "检查，锁定，分享。",
+      "summary": "用于检查和保护工作成果的工具：查看计划有多少真正落实在代码中，将计划与最初的要求对比，冻结已达成一致的设计，并分享可点击的预览。",
+      "features": [
+        {
+          "category": "Build",
+          "title": "差距分析",
+          "description": "计划有多少真正落实在代码中？每个概念条目都会得到一个百分比，显示已构建的内容、缺失的内容，并以代码作为证据。",
+          "links": [
+            "tasks"
+          ]
+        },
+        {
+          "category": "Build",
+          "title": "从发现到任务",
+          "description": "针对某个阶段或某项任务运行分析，将缺失的内容转化为任务，并在修复后对比修复前后的情况。",
+          "links": [
+            "tasks"
+          ]
+        },
+        {
+          "category": "Plan",
+          "title": "需求差距分析",
+          "description": "添加您的需求文档，并将其与蓝图对比。系统会返回两份清单：被要求但缺失的内容，以及无人要求却被加入的内容。",
+          "links": [
+            "req"
+          ]
+        },
+        {
+          "category": "Design",
+          "title": "界面外观检查",
+          "description": "将每个设计好的界面与运行中应用的同一界面进行对比。勾选您希望修复的差异，并交给 Developer Agent 处理。",
+          "links": [
+            "ui"
+          ]
+        },
+        {
+          "category": "Plan",
+          "title": "锁定设计",
+          "description": "冻结概念、UI 界面和需求。在您解锁之前，任何人、任何事物都无法更改：无论是团队成员还是 AI。",
+          "links": []
+        },
+        {
+          "category": "Design",
+          "title": "导入的项目获得真实的界面",
+          "description": "导入现有代码后，平台会以原有外观重建应用自身的界面，并与概念关联。",
+          "links": [
+            "analyze",
+            "tExisting"
+          ]
+        },
+        {
+          "category": "Share",
+          "title": "可交互的预览链接",
+          "description": "分享仅包含界面的全屏可点击预览。按钮和导航均可使用，不会显示其他任何内容。",
+          "links": [
+            "share"
+          ]
+        },
+        {
+          "category": "Team",
+          "title": "公司智能体技能",
+          "description": "只需编写一次公司的常设指令，每个智能体在每个项目中都会遵循。",
+          "links": [
+            "skills"
+          ]
+        },
+        {
+          "category": "Connect",
+          "title": "在您的编码工具中做更多事",
+          "description": "在 Claude Code、Cursor 或 Codex 中逐条编辑概念、运行整个任务看板并启动差距分析。",
+          "links": [
+            "mcp"
+          ]
+        },
+        {
+          "category": "Share",
+          "title": "导出内容包含完整设计",
+          "description": ".thinkp 文件现在包含样式、菜单、图片和文档，并可作为新项目导入。",
+          "links": [
+            "thinkp"
+          ]
+        },
+        {
+          "category": "Team",
+          "title": "九种团队角色，处处生效",
+          "description": "从 Administrator 到 Viewer：角色现在决定一个人真正能做什么，无论是在工作区、Developer Mode、通过 Sidekick，还是在编码工具中。每个团队只能看到自己的项目。",
+          "links": [
+            "roles"
+          ]
+        },
+        {
+          "category": "Build",
+          "title": "选择您的分支；Commit 绝不丢失工作",
+          "description": "选择项目所用的分支，或创建一个新分支。即使代码仓库已有新的变更，Update 和 Commit 也会妥善保护您尚未提交的工作。",
+          "links": [
+            "vc"
+          ]
+        }
+      ],
+      "also": [
+        {
+          "text": "加固发现项转化为任务",
+          "link": "hard"
+        },
+        {
+          "text": "每项加固检查都有百分比",
+          "link": "hard"
+        },
+        {
+          "text": "新想法先进行完整分析",
+          "link": "intent"
+        },
+        {
+          "text": "Developer Agent 了解工作区",
+          "link": "dev"
+        },
+        {
+          "text": "管理令牌，添加到 Cursor",
+          "link": "mcpCursor"
+        },
+        {
+          "text": "更清晰的阶段"
+        },
+        {
+          "text": "文档带有您的项目名称"
+        },
+        {
+          "text": "资源管理器：全部折叠、全部展开"
+        }
+      ]
+    },
+    {
+      "id": "october-2026",
+      "month": "10月",
+      "year": 2026,
+      "count": 13,
+      "title": "向您的工具开放",
+      "summary": "您的 AI 编码工具可以在 think4ever 云端构建并运行应用，应用几乎涵盖网页版的全部功能，报告读起来就像精心准备的商务文档。",
+      "features": [
+        {
+          "category": "Connect",
+          "title": "在编码工具中构建并运行",
+          "description": "Claude Code、Cursor 或 Codex 可以编写文件、安装软件包、启动应用、读取其日志，并将其发布到 think4ever 云端。",
+          "links": [
+            "mcp",
+            "tClaude",
+            "tCodex",
+            "bCursor"
+          ]
+        },
+        {
+          "category": "Connect",
+          "title": "Public API 1.0",
+          "description": "API 现在几乎覆盖整个工作区：代码导入、版本控制、文档、讨论、分享链接等。",
+          "links": [
+            "api"
+          ]
+        },
+        {
+          "category": "AI",
+          "title": "分析型商务报告",
+          "description": "十一种报告类型，包含图表、表格和用通俗商务语言撰写的结论。可通过链接分享，也可下载为 PDF。",
+          "links": [
+            "agentDocs"
+          ]
+        },
+        {
+          "category": "App",
+          "title": "应用成为完整的客户端",
+          "description": "1.0.1 版本涵盖网页工作区几乎所有的功能，支持八种语言，并提供 Windows 安装程序。",
+          "links": [
+            "apps"
+          ]
+        },
+        {
+          "category": "Team",
+          "title": "为新团队成员提供周到的欢迎",
+          "description": "新成员会收到欢迎邮件，并在首次登录时自行设置密码。详细信息、角色和项目访问权限可一步完成设置。",
+          "links": [
+            "users",
+            "tTeam"
+          ]
+        },
+        {
+          "category": "Account",
+          "title": "从“您想要构建什么？”开始",
+          "description": "在首页选择您的路径。您的回答会贯穿注册流程，工作区也会直接打开到该步骤。",
+          "links": [
+            "onboarding"
+          ]
+        },
+        {
+          "category": "Account",
+          "title": "使用邮件验证码登录",
+          "description": "无需密码：六位数验证码即可登录。密码规则也更简单了。",
+          "links": []
+        },
+        {
+          "category": "Marketplace",
+          "title": "完整的招聘工作流",
+          "description": "在一个职位上雇用多位自由职业者，以编号版本修订报价，并在聊天中跟进共享的活动时间线。",
+          "links": [
+            "market",
+            "bMarket"
+          ]
+        }
+      ],
+      "also": [
+        {
+          "text": "导入的代码被完整读取"
+        },
+        {
+          "text": "分步指南"
+        },
+        {
+          "text": "智能体任务使用您的模型"
+        },
+        {
+          "text": "应用内的 Sidekick 增强功能"
+        },
+        {
+          "text": "新标志；图片保持原位"
+        }
+      ]
+    },
+    {
+      "id": "september-2026",
+      "month": "9月",
+      "year": 2026,
+      "count": 11,
+      "title": "您的语言。可投入生产。",
+      "summary": "整个产品支持八种语言，为现有代码提供上线前审查，并配备了解您项目的 Marketplace。",
+      "marker": "三个月前来过？这条线以上的所有内容对您来说都是新的。",
+      "features": [
+        {
+          "category": "Workspace",
+          "title": "八种语言",
+          "description": "英语、西班牙语、葡萄牙语、法语、德语、印地语、荷兰语和采用从右至左布局的阿拉伯语。一次选择，处处生效。",
+          "links": [
+            "lang"
+          ]
+        },
+        {
+          "category": "AI",
+          "title": "AI 用您的语言回答",
+          "description": "Sidekick、构建聊天和设计聊天都会以您选择的语言回复。邮件和通知也会随之使用该语言。",
+          "links": [
+            "lang"
+          ]
+        },
+        {
+          "category": "Build",
+          "title": "生产环境加固",
+          "description": "对您的代码进行上线前审查：涵盖 9 个方面的 39 项检查，给出得分和 A–E 等级，每项检查都附有证据和建议的修复方案。",
+          "links": [
+            "hard",
+            "tHarden",
+            "bHarden"
+          ]
+        },
+        {
+          "category": "Build",
+          "title": "一键修复发现的问题",
+          "description": "将发现的问题交给 think4ever 智能体，或复制现成的修复请求，用于 Claude Code、Cursor 或 Codex。可将审查结果下载为 PDF。",
+          "links": [
+            "hard"
+          ]
+        },
+        {
+          "category": "Build",
+          "title": "对导入代码的理解更到位",
+          "description": "系统会从您的代码中检测所用技术。React、Next.js、Remix、Supabase 和 Firebase 项目都能得到准确的描述。",
+          "links": [
+            "analyze"
+          ]
+        },
+        {
+          "category": "Marketplace",
+          "title": "了解您项目的招聘",
+          "description": "“Ask Think”会根据您的项目起草职位发布，每份提案都会获得 AI 匹配度评分，并列出优势和顾虑。",
+          "links": [
+            "market"
+          ]
+        },
+        {
+          "category": "Marketplace",
+          "title": "恰好满足自由职业者所需的访问权限",
+          "description": "合同可为选定的项目授予工作区登录权限，或授予自由职业者自有编码工具使用的令牌。合同到期后自动终止。",
+          "links": [
+            "market"
+          ]
+        },
+        {
+          "category": "AI",
+          "title": "Claude Opus 5.5，以及快速切换模型",
+          "description": "全新的顶级模型。如果某个模型持续失败，弹窗会让您两次点击就把这类工作切换到另一个模型。",
+          "links": [
+            "settings"
+          ]
+        }
+      ],
+      "also": [
+        {
+          "text": "在设计预览中编辑文字"
+        },
+        {
+          "text": "个人资料、评价和已保存的搜索"
+        },
+        {
+          "text": "从工作区进入 Marketplace"
+        }
+      ]
+    },
+    {
+      "id": "august-2026",
+      "month": "8月",
+      "year": 2026,
+      "count": 16,
+      "title": "从创意到运行中应用的清晰路径",
+      "summary": "启动向导、“What's next?”看板、面向您自己客户的分享链接、真正的 PDF 和 Word 文件，以及遇到问题时暂停而不是失败的构建。",
+      "features": [
+        {
+          "category": "Workspace",
+          "title": "启动向导",
+          "description": "新项目只问一个问题：分析现有代码，还是从创意开始设计。然后带您前往相应的路径。",
+          "links": [
+            "create"
+          ]
+        },
+        {
+          "category": "Workspace",
+          "title": "“What's next?”看板",
+          "description": "从概念到运行中应用的五个步骤，每一步都标有已完成、进行中或可开始。点击某个步骤即可开始。",
+          "links": []
+        },
+        {
+          "category": "Share",
+          "title": "查看与分享",
+          "description": "通过链接向没有账户的人分享项目的简洁只读视图。您可以选择要展示的部分和过期时间。",
+          "links": [
+            "share"
+          ]
+        },
+        {
+          "category": "Share",
+          "title": "真正的 PDF 和 Word 文件",
+          "description": "可将需求文档和功能架构导出为 .pdf 和 .docx，并将需求文本导出为五种格式。",
+          "links": [
+            "reqDocs"
+          ]
+        },
+        {
+          "category": "Build",
+          "title": "暂停而不是失败的构建",
+          "description": "根据设计构建应用的速度大幅提升，某个步骤失败时会暂停计划，方便您随后继续。",
+          "links": [
+            "tasks"
+          ]
+        },
+        {
+          "category": "Build",
+          "title": "代码质量扫描",
+          "description": "扫描项目中的缺陷、漏洞和代码异味，并给出严重程度和修复耗时。可将发现的问题交给智能体修复。",
+          "links": [
+            "quality"
+          ]
+        },
+        {
+          "category": "Build",
+          "title": "应用架构图",
+          "description": "现有代码库的交互式图示：其组成部分、其中的组件以及它们之间的关系。",
+          "links": [
+            "bCodeViz"
+          ]
+        },
+        {
+          "category": "Design",
+          "title": "缩略图、查看模式和页面聊天",
+          "description": "查看每个界面的真实图片，像访客一样点击浏览设计，并就某个页面提问而不改变它。",
+          "links": [
+            "ui"
+          ]
+        }
+      ],
+      "also": [
+        {
+          "text": "发布到 Jira",
+          "link": "jira"
+        },
+        {
+          "text": "简化的任务"
+        },
+        {
+          "text": "在设计模式下运行应用"
+        },
+        {
+          "text": "安全上传"
+        },
+        {
+          "text": "更简洁的菜单，更快的打开速度"
+        },
+        {
+          "text": "可在手机上使用"
+        },
+        {
+          "text": "按模块分组的界面"
+        },
+        {
+          "text": "登录后直接开始工作"
+        }
+      ]
+    },
+    {
+      "id": "july-2026",
+      "month": "7月",
+      "year": 2026,
+      "count": 18,
+      "title": "173 套主题，以及先询问再行动的 AI",
+      "summary": "视觉层面更加成熟，AI 变得更安全、更稳定，大型创意也可以分阶段构建。",
+      "features": [
+        {
+          "category": "Design",
+          "title": "173 套现成主题",
+          "description": "从完整的主题目录中为您的界面挑选外观，每套主题都附有截图和在线演示。",
+          "links": [
+            "theme"
+          ]
+        },
+        {
+          "category": "Design",
+          "title": "您自己的主题，或您网站的风格",
+          "description": "描述一种外观，AI 就会生成主题。或输入网站地址，复用其配色、字体和标志。",
+          "links": [
+            "theme"
+          ]
+        },
+        {
+          "category": "AI",
+          "title": "AI 在更改任何内容之前先询问",
+          "description": "在两种聊天中，AI 都会展示它计划更改的内容，并等待您点击 Confirm & Apply 或 Reject。",
+          "links": [
+            "sidekick"
+          ]
+        },
+        {
+          "category": "Plan",
+          "title": "阶段（路线图）",
+          "description": "将概念拆分为命名的阶段，按阶段筛选画布，并一次构建一个阶段。",
+          "links": [
+            "concept"
+          ]
+        },
+        {
+          "category": "Build",
+          "title": "与我们一起构建，或使用您自己的工具",
+          "description": "点击 Build 后选择：think4ever 智能体，或 Claude Code、Cursor、Codex 及另外六种可直接读取您设计的工具。",
+          "links": [
+            "mcp",
+            "bOneSpec"
+          ]
+        },
+        {
+          "category": "AI",
+          "title": "项目记忆",
+          "description": "决策、约束和偏好会按项目记住，并用于之后的会话。您可以查看和编辑它们。",
+          "links": []
+        },
+        {
+          "category": "AI",
+          "title": "按工作类型选择模型",
+          "description": "为概念、UI 设计、图表、聊天、构建和文档分别选择模型。GLM-5.2 和 Kimi K3 已加入列表。",
+          "links": [
+            "settings"
+          ]
+        },
+        {
+          "category": "Marketplace",
+          "title": "自由职业者 Marketplace",
+          "description": "发布职位、提交提案、签订合同并实时聊天。合同有效期间，自由职业者可访问约定的项目。",
+          "links": [
+            "market",
+            "bMarket"
+          ]
+        }
+      ],
+      "also": [
+        {
+          "text": "选择要构建的页面"
+        },
+        {
+          "text": "一次更改，应用于所有界面"
+        },
+        {
+          "text": "自动恢复"
+        },
+        {
+          "text": "功能架构页面",
+          "link": "funcArch"
+        },
+        {
+          "text": "环境变量窗口"
+        },
+        {
+          "text": "下载项目，导出数据库"
+        },
+        {
+          "text": "Sidekick 使用更舒适"
+        },
+        {
+          "text": "AI 更改内容的回执"
+        },
+        {
+          "text": "注册时提供十一个区域"
+        },
+        {
+          "text": "应用内的 Marketplace"
+        }
+      ]
+    },
+    {
+      "id": "june-2026",
+      "month": "6月",
+      "year": 2026,
+      "count": 18,
+      "title": "Sidekick 接管操作",
+      "summary": "工作区焕然一新，助手开始亲自完成工作，而不只是描述工作，平台也向其他工具敞开了大门。",
+      "marker": "六个月前来过？这条线以上的所有内容对您来说都是新的。",
+      "features": [
+        {
+          "category": "AI",
+          "title": "Sidekick 替您操作",
+          "description": "助手实时回答并采取行动：它会更改概念、创建任务、打开正确的页面，并为您执行菜单操作。",
+          "links": [
+            "sidekick"
+          ]
+        },
+        {
+          "category": "AI",
+          "title": "在聊天中构建、运行和导入",
+          "description": "让 Sidekick 创建或更改 UI 界面、启动或停止应用、显示其日志，或从 GitHub 导入代码。",
+          "links": [
+            "sidekick"
+          ]
+        },
+        {
+          "category": "Connect",
+          "title": "您的计划，进入 Claude Code、Cursor 和 Codex",
+          "description": "AI 编码工具通过 MCP 连接，并基于同一份概念、设计和任务工作。提供九种工具的设置指南。",
+          "links": [
+            "mcpOverview",
+            "tClaude",
+            "tCodex"
+          ]
+        },
+        {
+          "category": "Connect",
+          "title": "Public API",
+          "description": "一套有文档的 API，访问令牌由您自己创建、限制和吊销，并提供可试用调用的控制台。",
+          "links": [
+            "api"
+          ]
+        },
+        {
+          "category": "Plan",
+          "title": "十一个概念层",
+          "description": "新增四个层：API Endpoints、State & Lifecycle、Events & Jobs、Environment & Config。计划现在涵盖整个产品。",
+          "links": [
+            "concept"
+          ]
+        },
+        {
+          "category": "App",
+          "title": "适用于 Windows 和 Android 的 think4ever 应用",
+          "description": "在原生应用中提供项目、概念画布、需求、UI 预览、Sidekick 和开发者工作区。",
+          "links": [
+            "apps"
+          ]
+        },
+        {
+          "category": "Workspace",
+          "title": "全新布局，深色主题",
+          "description": "菜单置于顶部，Sidekick 在每个页面停靠在左侧，并提供可切换浅色/深色的深色主题。",
+          "links": []
+        },
+        {
+          "category": "Connect",
+          "title": "十个连接器",
+          "description": "Jira、Confluence、Figma、GitHub、Slack、Notion、Linear、Sentry、Google Drive 和 OneDrive。可将条目附加到聊天，或让 AI 搜索它们。",
+          "links": [
+            "eco",
+            "integrations"
+          ]
+        }
+      ],
+      "also": [
+        {
+          "text": "新项目以对话开始"
+        },
+        {
+          "text": "可对任意概念条目展开讨论"
+        },
+        {
+          "text": "变更历史",
+          "link": "others"
+        },
+        {
+          "text": "整个项目合为一个文件"
+        },
+        {
+          "text": "构建前批准需求"
+        },
+        {
+          "text": "架构视图和对象列表"
+        },
+        {
+          "text": "构建在中断后依然保留"
+        },
+        {
+          "text": "聊天记录和提问弹窗"
+        },
+        {
+          "text": "Developer Mode 工具",
+          "link": "dev"
+        },
+        {
+          "text": "使用 Google 继续"
+        }
+      ]
+    },
+    {
+      "id": "may-2026",
+      "month": "5月",
+      "year": 2026,
+      "count": 17,
+      "title": "从创意到运行中的代码，尽在一处",
+      "summary": "这个月，产品成为一个互联的整体工具：规划项目，切换到代码，让智能体逐步构建，运行并分享公开链接。",
+      "features": [
+        {
+          "category": "Build",
+          "title": "Developer Mode 加入工作区",
+          "description": "一次登录，同一项目的两种视图。从设计切换到代码：AI 编码聊天、文件编辑器、终端、数据库，以及用于运行中应用的浏览器。",
+          "links": [
+            "dev"
+          ]
+        },
+        {
+          "category": "Build",
+          "title": "目标与您批准的计划",
+          "description": "描述您的想法。智能体会起草分步计划；您审阅、取消勾选某些步骤，然后运行。随时可跳过、暂停或取消。",
+          "links": [
+            "tasks"
+          ]
+        },
+        {
+          "category": "Build",
+          "title": "根据设计构建",
+          "description": "“From Design”会将代码与您的概念和 UI 设计对比，并规划弥合差距的工作。",
+          "links": []
+        },
+        {
+          "category": "Build",
+          "title": "运行您的应用并分享公开链接",
+          "description": "应用在工作区内运行。一个开关即可为它提供任何人都能打开的公开地址。",
+          "links": [
+            "run",
+            "publicAccess"
+          ]
+        },
+        {
+          "category": "Plan",
+          "title": "解决方案设计库",
+          "description": "覆盖 10 个行业的 299 个现成起点。一键搜索、预览并应用：界面、流程、数据、角色和规则一应俱全。",
+          "links": []
+        },
+        {
+          "category": "Connect",
+          "title": "VS Code 扩展",
+          "description": "在 VS Code 中编辑项目文件，让本地文件夹保持双向同步，与智能体对话，并将终端错误回传给它们。",
+          "links": [
+            "vscode"
+          ]
+        },
+        {
+          "category": "Workspace",
+          "title": "从“您想要构建什么？”开始",
+          "description": "用自己的话描述创意，附加文件，或从 GitHub、ZIP 或您的代码仓库导入现有代码。",
+          "links": [
+            "intent",
+            "tIntent"
+          ]
+        },
+        {
+          "category": "Team",
+          "title": "带角色的公司用户",
+          "description": "添加团队成员，为他们分配角色，并按项目决定谁有访问权限。每位成员只能看到其角色所允许的内容。",
+          "links": [
+            "users",
+            "tTeam"
+          ]
+        }
+      ],
+      "also": [
+        {
+          "text": "代码到概念"
+        },
+        {
+          "text": "Sidekick 回答问题而不更改任何内容"
+        },
+        {
+          "text": "概念变更会提出任务"
+        },
+        {
+          "text": "只创建缺失的页面"
+        },
+        {
+          "text": "根据提示词生成图表"
+        },
+        {
+          "text": "限制智能体可更改的内容"
+        },
+        {
+          "text": "通过邮件验证码重置密码"
+        },
+        {
+          "text": "印度和澳大利亚区域"
+        },
+        {
+          "text": "欢迎任何技术栈"
+        }
+      ]
+    },
+    {
+      "id": "april-2026",
+      "month": "4月",
+      "year": 2026,
+      "count": 11,
+      "title": "在规划的地方运行项目",
+      "summary": "工作区从“规划与构建”发展为团队也能运行项目的场所：问题跟踪、知识库、反馈表单和 Jira 连接。",
+      "features": [
+        {
+          "category": "Team",
+          "title": "问题跟踪器",
+          "description": "在项目内报告并跟进缺陷、功能和任务：列表、看板和汇总视图，以及筛选、评论和文件附件。",
+          "links": [
+            "issues"
+          ]
+        },
+        {
+          "category": "Team",
+          "title": "知识库",
+          "description": "为每个项目提供一个维基，带有块编辑器、自动保存、版本历史、模板、标签和 Markdown 导出。",
+          "links": [
+            "kb"
+          ]
+        },
+        {
+          "category": "Share",
+          "title": "通过公开链接收集反馈表单",
+          "description": "创建调查、投票或反馈表单，并通过链接分享。人们无需账户即可作答；结果可导出为 CSV。",
+          "links": [
+            "feedback"
+          ]
+        },
+        {
+          "category": "Plan",
+          "title": "从您的文档开始构建概念",
+          "description": "附加需求、规范或笔记。AI 会据此撰写需求，或构建完整的概念。",
+          "links": [
+            "req"
+          ]
+        },
+        {
+          "category": "AI",
+          "title": "更多 AI 模型，新增 Grok",
+          "description": "更新的 Claude、GPT、Gemini 和 DeepSeek 模型，以及新供应商 Grok。较长的回答不再被截断。",
+          "links": []
+        },
+        {
+          "category": "Connect",
+          "title": "Jira 连接",
+          "description": "连接 Jira 项目，并将其问题导入平台的问题跟踪器，状态和优先级自动对应。",
+          "links": [
+            "jira"
+          ]
+        },
+        {
+          "category": "AI",
+          "title": "您自己的密钥，处处可用",
+          "description": "文档和演示文稿可使用任意供应商的密钥，多个智能体也可同时使用同一个密钥工作。",
+          "links": [
+            "keys"
+          ]
+        },
+        {
+          "category": "Team",
+          "title": "评论和提及，集中一处",
+          "description": "所有评论线程、您的 @提及以及每个有效的分享链接，都汇集在同一个页面上。",
+          "links": [
+            "collab"
+          ]
+        }
+      ],
+      "also": [
+        {
+          "text": "为构建提供额外指令"
+        },
+        {
+          "text": "可自行修复的测试数据"
+        },
+        {
+          "text": "更丰富的安全和测试用例视图"
+        }
+      ]
+    },
+    {
+      "id": "march-2026",
+      "month": "3月",
+      "year": 2026,
+      "count": 15,
+      "title": "任意编辑，随时撤销",
+      "summary": "让计划保持同步的需求、可以逐步回溯的历史记录、适用于每个元素的设计工具，以及首个账户门户。",
+      "features": [
+        {
+          "category": "Plan",
+          "title": "可更新计划的需求",
+          "description": "编辑需求后，AI 会提出相应的概念变更，并说明各自的理由。勾选您想要的变更并应用。",
+          "links": [
+            "req"
+          ]
+        },
+        {
+          "category": "Plan",
+          "title": "一键还原的变更历史",
+          "description": "AI 对概念所做的每次更改都会列出时间和说明。一键即可将概念恢复到该更改之前的状态。",
+          "links": [
+            "others"
+          ]
+        },
+        {
+          "category": "Design",
+          "title": "在设计预览中编辑任意元素",
+          "description": "右键点击某个元素，可直接更改其文字大小、颜色和间距，或选择 Ask AI to Change，仅针对该元素进行修改。",
+          "links": [
+            "ui"
+          ]
+        },
+        {
+          "category": "Design",
+          "title": "20 种页面布局，实时预览",
+          "description": "在构建前选择页面结构：侧边栏、仪表盘、主视觉、网格、分屏等，并可在桌面、平板和手机上预览。",
+          "links": [
+            "ui"
+          ]
+        },
+        {
+          "category": "Design",
+          "title": "在设计中使用您自己的图片",
+          "description": "上传标志、图片或媒体，并附上“将其用作主标志”之类的指令，AI 就会将其放置到位。",
+          "links": [
+            "ui"
+          ]
+        },
+        {
+          "category": "Build",
+          "title": "代码编辑器与 ZIP 上传",
+          "description": "在内置编辑器中打开任意源文件，并可将最大 500 MB 的现有代码库以 ZIP 形式导入。",
+          "links": [
+            "analyze"
+          ]
+        },
+        {
+          "category": "Account",
+          "title": "账户门户",
+          "description": "一次注册，一键进入工作区，并保持登录状态。您的个人资料、设置和支持也都在那里。",
+          "links": [
+            "portal"
+          ]
+        },
+        {
+          "category": "Plan",
+          "title": "在整个概念中搜索",
+          "description": "一个搜索框即可找到界面、流程、数据对象、角色、集成和规则，并直接跳转到结果。",
+          "links": [
+            "concept"
+          ]
+        }
+      ],
+      "also": [
+        {
+          "text": "每个界面都有书面摘要"
+        },
+        {
+          "text": "所有页面统一导航"
+        },
+        {
+          "text": "实时的“AI 正在工作”指示"
+        },
+        {
+          "text": "容器"
+        },
+        {
+          "text": "提交历史、差异对比与还原",
+          "link": "vc"
+        },
+        {
+          "text": "数据库导出"
+        },
+        {
+          "text": "用户指南和我的个人资料"
+        }
+      ]
+    },
+    {
+      "id": "february-2026",
+      "month": "2月",
+      "year": 2026,
+      "count": 11,
+      "title": "一个工作区，六个层次",
+      "summary": "概念从仅有界面，发展为产品的完整全貌，所有内容都迁入了同一个项目工作区。",
+      "features": [
+        {
+          "category": "Plan",
+          "title": "拥有六个层次的概念",
+          "description": "除界面之外：Business Flows、Data Objects、Roles & Permissions、Integrations 和 Business Rules。Sidekick 可构建并编辑全部六个层次。",
+          "links": [
+            "concept"
+          ]
+        },
+        {
+          "category": "Workspace",
+          "title": "全新的项目工作区",
+          "description": "项目中的一切都集中在一个菜单里：概念层、UI 设计、图表、文档、任务、数据库、源代码和版本控制。",
+          "links": [
+            "intro"
+          ]
+        },
+        {
+          "category": "Plan",
+          "title": "导入您现有的代码",
+          "description": "让平台指向某个代码库，它就会根据代码撰写概念，并显示实时进度窗口。",
+          "links": [
+            "analyze",
+            "tExisting",
+            "bCodeViz"
+          ]
+        },
+        {
+          "category": "Plan",
+          "title": "从单一角色的视角查看概念",
+          "description": "选择一个角色，该角色可访问的界面会被高亮显示。每个界面都会列出谁有访问权限。",
+          "links": [
+            "roles"
+          ]
+        },
+        {
+          "category": "Design",
+          "title": "设计和图表在后台构建",
+          "description": "UI 设计和架构图会在您继续工作的同时构建，完成后出现在各自的页面中。",
+          "links": [
+            "diagrams"
+          ]
+        },
+        {
+          "category": "Team",
+          "title": "用户、分组和权限",
+          "description": "添加团队用户，将他们加入现成的分组，并决定每个分组可以做什么。界面会隐藏用户无权使用的内容。",
+          "links": [
+            "users"
+          ]
+        },
+        {
+          "category": "AI",
+          "title": "使用您自己的 AI 密钥",
+          "description": "在 My API Keys 下添加您自己的供应商密钥，并让所有 AI 工作都使用这些密钥运行。",
+          "links": [
+            "keys"
+          ]
+        },
+        {
+          "category": "Build",
+          "title": "更完善的构建规划与任务控制",
+          "description": "较大的构建会分阶段规划，Cancel 会真正停止任务，任务列表则提供筛选、全部取消和实时状态。",
+          "links": [
+            "tasks"
+          ]
+        }
+      ],
+      "also": [
+        {
+          "text": "导出和导入概念"
+        },
+        {
+          "text": "在空白概念上快速开始"
+        },
+        {
+          "text": "项目聊天可回答问题"
+        }
+      ]
+    },
+    {
+      "id": "january-2026",
+      "month": "1月",
+      "year": 2026,
+      "count": 6,
+      "title": "技术和外观，由您选择",
+      "summary": "过去由 AI 独自决定的两件事，现在交由您决定：产品使用什么技术构建，以及它的外观如何。",
+      "features": [
+        {
+          "category": "Build",
+          "title": "技术栈",
+          "description": "从丰富的列表中选择您的后端、数据库和前端。之后每个智能体和每份文档都会遵循您的选择。",
+          "links": [
+            "settings"
+          ]
+        },
+        {
+          "category": "Design",
+          "title": "主题库",
+          "description": "为您的 UI 设计从 34 套现成的配色主题中挑选一套，并先在示例元素上预览。（目前目录中已有 173 套。）",
+          "links": [
+            "theme"
+          ]
+        },
+        {
+          "category": "AI",
+          "title": "测试用例智能体",
+          "description": "根据您的代码编写测试用例：带编号的步骤、每一步的预期结果、优先级和标签，并按领域分组。",
+          "links": [
+            "testing"
+          ]
+        },
+        {
+          "category": "Build",
+          "title": "更可靠的 Git 提交",
+          "description": "提交现在可在全新的文件夹上使用，会选择正确的分支，并先拉取最新的变更。",
+          "links": [
+            "vc"
+          ]
+        }
+      ],
+      "also": [
+        {
+          "text": "概念工具栏整合为三个菜单"
+        },
+        {
+          "text": "Developer Agent 可从零开始"
+        }
+      ]
+    },
+    {
+      "id": "december-2025",
+      "month": "12月",
+      "year": 2025,
+      "count": 6,
+      "title": "您的代码仓库，您的文档",
+      "summary": "团队很早就会提出的两个需求：连接自己的代码仓库，以及根据概念撰写的成品文档。",
+      "marker": "一年前来过？这条线以上的所有内容对您来说都是新的。",
+      "features": [
+        {
+          "category": "Build",
+          "title": "版本控制",
+          "description": "将项目连接到 GitHub、GitLab、普通 Git 或 SVN。可提交、更新，并查看每项操作的完整日志。",
+          "links": [
+            "vc"
+          ]
+        },
+        {
+          "category": "Build",
+          "title": "Developer Agent 提交自己的工作",
+          "description": "编码任务成功完成后，智能体会将变更提交到您的代码仓库，并以自己撰写的说明作为提交信息。",
+          "links": [
+            "vc"
+          ]
+        },
+        {
+          "category": "Share",
+          "title": "根据概念撰写的文档",
+          "description": "概念摘要、功能规格说明、技术规格说明和数据库设计文档，均带有封面和目录。",
+          "links": [
+            "reqDocs",
+            "summary"
+          ]
+        },
+        {
+          "category": "Share",
+          "title": "导出为 SVG 和 PNG",
+          "description": "将概念下载为清晰的矢量图或图片，任何流程图也可下载为图片。",
+          "links": []
+        }
+      ],
+      "also": [
+        {
+          "text": "需求问题支持自由文本"
+        },
+        {
+          "text": "直接进入新项目"
+        }
+      ]
+    },
+    {
+      "id": "november-2025",
+      "month": "11月",
+      "year": 2025,
+      "count": 4,
+      "title": "AI 先问，再构建",
+      "summary": "在绘制任何内容之前，平台现在会先帮助您理清自己真正想要什么。",
+      "features": [
+        {
+          "category": "Plan",
+          "title": "分析需求",
+          "description": "描述一个粗略的想法。AI 会提出澄清性问题，并提供“Let AI decide”选项，然后将您的回答转化为书面需求和概念。",
+          "links": [
+            "intent",
+            "req"
+          ]
+        },
+        {
+          "category": "Plan",
+          "title": "需求与概念同在",
+          "description": "每个概念都附有对系统应做什么的书面描述。您可以随时阅读、编辑和保存。",
+          "links": [
+            "req"
+          ]
+        },
+        {
+          "category": "Plan",
+          "title": "卡片和图表元素",
+          "description": "概念中的界面现在可以包含卡片和图表，AI 会在合适的时候使用它们。",
+          "links": []
+        },
+        {
+          "category": "AI",
+          "title": "语音助手让您把话说完",
+          "description": "短暂的停顿不再会打断您：助手会多等片刻再回答。",
+          "links": []
+        }
+      ],
+      "also": []
+    },
+    {
+      "id": "october-2025",
+      "month": "10月",
+      "year": 2025,
+      "count": 11,
+      "title": "从概念到可点击的界面",
+      "summary": "这个月，平台学会了设计。一个按钮就能将概念变成真实的页面，您可以点击浏览，并通过描述需求来修改。",
+      "features": [
+        {
+          "category": "Design",
+          "title": "构建 UI 设计",
+          "description": "一个按钮即可将您的概念变成一整套真实页面，风格统一，页面之间的导航也可正常使用。",
+          "links": [
+            "ui"
+          ]
+        },
+        {
+          "category": "Design",
+          "title": "像使用应用一样点击浏览您的设计",
+          "description": "在浏览器标签页中打开设计好的页面，通过 Pages 菜单跳转到任意页面，并沿着界面之间的链接浏览。",
+          "links": [
+            "ui"
+          ]
+        },
+        {
+          "category": "Design",
+          "title": "通过描述来修改页面",
+          "description": "在 Modify Page 聊天中说明需要更改的内容。AI 看到的页面和您看到的一样，并且只修改您要求的部分。",
+          "links": [
+            "ui"
+          ]
+        },
+        {
+          "category": "Design",
+          "title": "每个页面都有撤销和版本历史",
+          "description": "对页面的每次更改都会被保留。一键即可回到任意更早的版本，不会丢失任何内容。",
+          "links": [
+            "ui"
+          ]
+        },
+        {
+          "category": "Plan",
+          "title": "根据一个概念生成架构图",
+          "description": "一个按钮即可根据您的概念绘制整套图表：用户流程、数据流、数据库结构、时序、部署、安全等。",
+          "links": [
+            "diagrams"
+          ]
+        },
+        {
+          "category": "AI",
+          "title": "安全智能体",
+          "description": "对您的代码进行安全审查：按严重程度列出问题，附带受影响的文件，以及对 CWE 和 OWASP 的引用。可下载为 Word 报告。",
+          "links": [
+            "agentDocs"
+          ]
+        }
+      ],
+      "also": [
+        {
+          "text": "自带 Sidekick 的流程图编辑器"
+        },
+        {
+          "text": "智能体根据您的计划构建"
+        },
+        {
+          "text": "将界面作为可点击的原型试用"
+        },
+        {
+          "text": "将概念导出为图片"
+        },
+        {
+          "text": "分析智能体可处理更大的数据"
+        }
+      ]
+    },
+    {
+      "id": "september-2025",
+      "month": "9月",
+      "year": 2025,
+      "count": 8,
+      "title": "把您的想法说成计划",
+      "summary": "故事从这里开始：一个包含项目、可视化概念画布、AI 聊天和 AI 智能体团队的工作区。9 月，平台学会了倾听，并根据听到的内容进行构建。",
+      "features": [
+        {
+          "category": "AI",
+          "title": "把您的想法说成概念",
+          "description": "语音助手会询问您想要构建什么，复述一份摘要，并为您绘制概念。",
+          "links": []
+        },
+        {
+          "category": "Build",
+          "title": "一键构建",
+          "description": "Build 按钮会将您的概念交给 AI 智能体，并在工作完成后带您进入任务列表。",
+          "links": [
+            "tasks"
+          ]
+        },
+        {
+          "category": "AI",
+          "title": "分析智能体",
+          "description": "就您的数据提出问题，即可获得包含表格、图表和结论的报告，且仅基于您的真实数据生成。",
+          "links": []
+        },
+        {
+          "category": "Build",
+          "title": "第一分钟起就绪的项目",
+          "description": "每个新项目都会自动获得专属文件夹和专属数据库。无需手动设置任何内容。",
+          "links": []
+        }
+      ],
+      "also": [
+        {
+          "text": "认识 Sidekick",
+          "link": "sidekick"
+        },
+        {
+          "text": "更安全的 AI 概念编辑"
+        },
+        {
+          "text": "项目标签页保持原位"
+        },
+        {
+          "text": "QA 智能体解释应用无法启动的原因"
+        }
+      ]
+    }
+  ]
+}

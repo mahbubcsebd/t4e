@@ -76,7 +76,7 @@ export default function TwoWaysIn() {
                       className="inline-flex items-start gap-1.5 text-primary font-bold hover:text-primary/80 transition-colors text-[13px] group leading-tight"
                     >
                       <span className="flex-1">{t('howItWorksPage.path1BlogLink') || 'See the five views engineers need before changing a codebase'}</span>
-                      <ArrowRight className="w-3.5 h-3.5 mt-0.5 group-hover:translate-x-1 transition-transform shrink-0" />
+                      <ArrowRight className="w-3.5 h-3.5 mt-0.5 group-hover:translate-x-1 rtl:rotate-180 rtl:group-hover:-translate-x-1 transition-transform shrink-0" />
                     </a>
                   </div>
 
@@ -87,7 +87,7 @@ export default function TwoWaysIn() {
                     <Link href={localizeHref("/code-to-design/")}>
                       {t("howItWorksPage.explorePath1") ||
                         "Explore Code to Design"}
-                      <ArrowRight className="w-4 h-4 ms-2" />
+                      <ArrowRight className="w-4 h-4 ms-2 rtl:rotate-180" />
                     </Link>
                   </Button>
                 </div>
@@ -153,7 +153,7 @@ export default function TwoWaysIn() {
                     <Link href={localizeHref("/design-to-code/")}>
                       {t("howItWorksPage.explorePath2") ||
                         "Explore Design to Code"}
-                      <ArrowRight className="w-4 h-4 ms-2" />
+                      <ArrowRight className="w-4 h-4 ms-2 rtl:rotate-180" />
                     </Link>
                   </Button>
                 </div>

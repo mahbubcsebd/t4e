@@ -50,7 +50,7 @@ export default function MarketplaceHero() {
                 className="w-full sm:w-auto cursor-pointer"
               >
                 {t('marketplace.hero.findTalent', 'Find Talent')}
-                <ArrowRight className="w-4 h-4 ms-1.5 inline" />
+                <ArrowRight className="w-4 h-4 ms-1.5 inline rtl:rotate-180" />
               </Button>
 
               <Button
@@ -103,7 +103,7 @@ export default function MarketplaceHero() {
             </div>
 
             <div
-               style={{ "--delay": "0.60s" }} className="animate-fade-up absolute -bottom-5 -left-4 sm:-left-6 lg:-left-8 bg-card border border-border shadow-2xl shadow-black/10 rounded-2xl p-5 w-[260px] sm:w-[300px] z-20"
+               style={{ "--delay": "0.60s" }} className="animate-fade-up absolute -bottom-5 -start-4 sm:-start-6 lg:-start-8 bg-card border border-border shadow-2xl shadow-black/10 rounded-2xl p-5 w-[260px] sm:w-[300px] z-20"
             >
               <ul className="space-y-3">
                 {[

@@ -10,12 +10,7 @@
   "redirects": [
     { "source": "/pricing", "destination": "/price/", "permanent": true },
     { "source": "/pricing/", "destination": "/price/", "permanent": true },
-    { "source": "/:lang(es|fr|de|it|id|tr|vi|da|sv|fi|bg|ja|ko|ar|pt)/pricing", "destination": "/:lang/price/", "permanent": true },
-    { "source": "/:lang(es|fr|de|it|id|tr|vi|da|sv|fi|bg|ja|ko|ar|pt)/pricing/", "destination": "/:lang/price/", "permanent": true },
-    { "source": "/nl/pricing", "destination": "/price/", "permanent": true },
-    { "source": "/nl/pricing/", "destination": "/price/", "permanent": true },
-    { "source": "/nl", "destination": "/", "permanent": true },
-    { "source": "/nl/", "destination": "/", "permanent": true },
-    { "source": "/nl/:path+", "destination": "/:path", "permanent": true }
+    { "source": "/:lang(es|fr|de|it|id|tr|vi|da|sv|fi|bg|ru|hr|el|ja|zh|ko|ar|pt|nl)/pricing", "destination": "/:lang/price/", "permanent": true },
+    { "source": "/:lang(es|fr|de|it|id|tr|vi|da|sv|fi|bg|ru|hr|el|ja|zh|ko|ar|pt|nl)/pricing/", "destination": "/:lang/price/", "permanent": true }
   ]
 }

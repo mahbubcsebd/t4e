@@ -1,0 +1,1453 @@
+{
+  "links": {
+    "tasks": "Dokumentacija: Zadaci",
+    "share": "Dokumentacija: View & Share",
+    "skills": "Dokumentacija: Agent Skills",
+    "mcp": "Dokumentacija: Think MCP",
+    "mcpOverview": "Dokumentacija: vodiči za postavljanje MCP-a",
+    "mcpCursor": "Dokumentacija: Cursor",
+    "thinkp": "Dokumentacija: uvoz .thinkp",
+    "api": "Dokumentacija: Think API",
+    "agentDocs": "Dokumentacija: dokumenti agenata",
+    "apps": "Preuzmite aplikacije",
+    "users": "Dokumentacija: Korisnici",
+    "onboarding": "Dokumentacija: Početak rada",
+    "market": "Dokumentacija: Marketplace",
+    "lang": "Dokumentacija: Jezici",
+    "hard": "Dokumentacija: jačanje sigurnosti za produkciju",
+    "analyze": "Dokumentacija: obrnuti inženjering",
+    "create": "Dokumentacija: izrada novog projekta",
+    "reqDocs": "Dokumentacija: dokumenti zahtjeva",
+    "quality": "Dokumentacija: kvaliteta koda",
+    "ui": "Dokumentacija: UI dizajn",
+    "jira": "Dokumentacija: Jira",
+    "theme": "Dokumentacija: Teme",
+    "sidekick": "Dokumentacija: Sidekick",
+    "settings": "Dokumentacija: postavke projekta",
+    "concept": "Dokumentacija: Koncept",
+    "eco": "Dokumentacija: Integracije",
+    "integrations": "Sve integracije",
+    "dev": "Dokumentacija: Developer Mode",
+    "run": "Dokumentacija: pokretanje aplikacije",
+    "publicAccess": "Dokumentacija: javni pristup",
+    "vscode": "Dokumentacija: VS Code",
+    "intent": "Dokumentacija: dizajn iz namjere",
+    "issues": "Dokumentacija: Problemi",
+    "kb": "Dokumentacija: baza znanja",
+    "feedback": "Dokumentacija: povratne informacije",
+    "req": "Dokumentacija: Zahtjevi",
+    "keys": "Dokumentacija: API ključevi",
+    "collab": "Dokumentacija: suradnja",
+    "others": "Dokumentacija: povijest promjena",
+    "portal": "Dokumentacija: Portal",
+    "intro": "Dokumentacija: Designer",
+    "roles": "Dokumentacija: uloge i dopuštenja",
+    "diagrams": "Dokumentacija: tehnički dijagrami",
+    "testing": "Dokumentacija: testiranje",
+    "vc": "Dokumentacija: kontrola verzija",
+    "summary": "Dokumentacija: sažetak koncepta",
+    "funcArch": "Dokumentacija: funkcionalna arhitektura",
+    "tClaude": "Vodič: dizajn u Thinku, kod u Claudeu",
+    "tCodex": "Vodič: dizajn u Thinku, kod u Codexu",
+    "tHarden": "Vodič: aplikacije izrađene vibe codingom spremne za produkciju",
+    "tTeam": "Vodič: dodajte suradnike u razvoju",
+    "tExisting": "Vodič: pretvorite postojeći kod u nacrt",
+    "tIntent": "Vodič: izgradite aplikaciju iz namjere",
+    "bCursor": "Blog: Naša nadzorna ploča, izgrađena s Cursorom",
+    "bMarket": "Blog: Predstavljamo Marketplace",
+    "bHarden": "Blog: Od prototipa do produkcije",
+    "bCodeViz": "Blog: Vizualizacija koda za stvarne baze koda",
+    "bOneSpec": "Blog: Jedna specifikacija, svaki agent",
+    "tRocket": "Vodič: prebacite svoju Rocket aplikaciju",
+    "tQuantum": "Vodič: migracija na postkvantnu sigurnost"
+  },
+  "months": [
+    {
+      "id": "december-2026",
+      "month": "Prosinac",
+      "year": 2026,
+      "count": 17,
+      "title": "Objavite na webu. Sačuvajte svaku verziju.",
+      "summary": "Aplikacije idu online na vlastitoj adresi, i one izrađene u drugim AI graditeljima. Svaka verzija vaših datoteka se čuva, nacrt se piše pred vašim očima, a vaš kod može se pripremiti za postkvantne standarde.",
+      "features": [
+        {
+          "category": "Pokretanje",
+          "title": "Objava aplikacije",
+          "description": "Objavite web-aplikaciju na vlastitoj adresi, yourname.thinkapp.ai, izravno iz radnog prostora. Isključite je ili ponovno objavite jednim pritiskom ili koristite vlastitu domenu.",
+          "links": [
+            "publicAccess"
+          ]
+        },
+        {
+          "category": "Pokretanje",
+          "title": "Donesite svoju aplikaciju iz Lovablea, Rocketa ili Emergenta",
+          "description": "Uvezite aplikaciju izrađenu u drugom AI graditelju. Platforma je prepoznaje, povezuje vaš Supabase ili MongoDB i objavljuje je cijelu, uključujući poslužiteljski dio.",
+          "links": [
+            "tRocket"
+          ]
+        },
+        {
+          "category": "Izrada",
+          "title": "Svaka verzija vaših datoteka se čuva",
+          "description": "Verzija se sprema sama nakon rada agenata i nakon svake objave. Otvorite Versions i vratite se na bilo koju; ono što trenutno imate prvo se sačuva.",
+          "links": [
+            "vc"
+          ]
+        },
+        {
+          "category": "Sigurnost",
+          "title": "Migracija na postkvantnu sigurnost",
+          "description": "Pronađite svaku upotrebu enkripcije u kodu koju kvantno računalo može razbiti, pogledajte što je zamjenjuje prema NIST-u ili CNSA 2.0 i pustite agente da promijene kod, uz razlog za svaku promjenu.",
+          "links": [
+            "tQuantum"
+          ]
+        },
+        {
+          "category": "Plan",
+          "title": "Nacrt iz koda u tri razine",
+          "description": "Odaberite Quick, Detailed ili Deep prije nego što se postojeći kod pretvori u nacrt. U razini Deep svaka se stavka provjerava prema kodu i ispravlja.",
+          "links": [
+            "analyze",
+            "tExisting"
+          ]
+        },
+        {
+          "category": "Plan",
+          "title": "Gledajte kako se nacrt piše",
+          "description": "Prikaz uživo pokazuje svaki ekran, tijek i pravilo imenom dok se piše. Kod promjene putem chata prikazuje što se dodaje, mijenja i uklanja.",
+          "links": [
+            "concept"
+          ]
+        },
+        {
+          "category": "Plan",
+          "title": "Izbornici u nacrtu",
+          "description": "Izbornici vaše aplikacije prikazuju se na platnu zajedno s ekranima koje otvaraju. Uvezeni kod donosi svoje stvarne izbornike, a izrada UI-ja slijedi ih točno.",
+          "links": [
+            "concept"
+          ]
+        },
+        {
+          "category": "Izrada",
+          "title": "Alati za grane: DEV, UAT, PROD",
+          "description": "Promijenite granu projekta jednom radnjom i prenesite promjene iz jedne grane u drugu uz prethodni pregled. Zaštićene grane pitaju prije bilo kakve radnje.",
+          "links": [
+            "vc"
+          ]
+        },
+        {
+          "category": "Plan",
+          "title": "Plan projekta",
+          "description": "Nacrt postaje plan na ploči zadataka: zadatak po fazi, zadatak po stavci i detaljni podzadaci za prvu fazu. Dokument plana spreman je za ispis.",
+          "links": [
+            "tasks"
+          ]
+        },
+        {
+          "category": "Plan",
+          "title": "Zahtjevi provjereni prema kodu",
+          "description": "Analiza praznina u zahtjevima sada svaki zahtjev traži i u kodu, s datotekama i recima kao dokazom. Vidite što se traži, što je planirano i što je zaista izgrađeno.",
+          "links": [
+            "req"
+          ]
+        }
+      ],
+      "also": [
+        {
+          "text": "Poslužiteljske funkcije i njihovi ključevi"
+        },
+        {
+          "text": "Tester agent za objavljene aplikacije"
+        },
+        {
+          "text": "Odakle dolazi svaka stavka nacrta"
+        },
+        {
+          "text": "Izbornici i objava iz vašeg alata za kodiranje",
+          "link": "mcp"
+        },
+        {
+          "text": "Pregled jačanja sigurnosti navodi svoju granu",
+          "link": "hard"
+        },
+        {
+          "text": "Claude Fable 5.2"
+        },
+        {
+          "text": "Uvoz datoteke projekta s popisa projekata",
+          "link": "thinkp"
+        }
+      ]
+    },
+    {
+      "id": "november-2026",
+      "month": "Studeni",
+      "year": 2026,
+      "count": 20,
+      "title": "Provjerite. Zaključajte. Podijelite.",
+      "summary": "Alati za provjeru i zaštitu posla: vidite koliko je plana zaista u kodu, usporedite plan s onim što je traženo, zamrznite dogovoreni dizajn i podijelite pregled na koji se može kliknuti.",
+      "features": [
+        {
+          "category": "Izrada",
+          "title": "Analiza praznina",
+          "description": "Koliko je plana zaista u kodu? Svaka stavka koncepta dobiva postotak, što je izgrađeno, što nedostaje i kod kao dokaz.",
+          "links": [
+            "tasks"
+          ]
+        },
+        {
+          "category": "Izrada",
+          "title": "Od nalaza do zadataka",
+          "description": "Pokrenite analizu za jednu fazu ili jedan zadatak, pretvorite ono što nedostaje u zadatke i usporedite prije i sada nakon popravka.",
+          "links": [
+            "tasks"
+          ]
+        },
+        {
+          "category": "Plan",
+          "title": "Analiza praznina u zahtjevima",
+          "description": "Dodajte dokumente zahtjeva i usporedite ih s nacrtom. Dobivate dva popisa: što je traženo, a nedostaje, i što je dodano, a nitko nije tražio.",
+          "links": [
+            "req"
+          ]
+        },
+        {
+          "category": "Dizajn",
+          "title": "Provjera izgleda ekrana",
+          "description": "Svaki dizajnirani ekran uspoređuje se s istim ekranom pokrenute aplikacije. Označite razlike koje želite popraviti i predajte ih Developer Agentu.",
+          "links": [
+            "ui"
+          ]
+        },
+        {
+          "category": "Plan",
+          "title": "Zaključavanje dizajna",
+          "description": "Zamrznite koncept, UI ekrane i zahtjeve. Nitko i ništa ih ne mijenja dok ne otključate: ni član tima ni AI.",
+          "links": []
+        },
+        {
+          "category": "Dizajn",
+          "title": "Uvezeni projekti dobivaju svoje stvarne ekrane",
+          "description": "Uvezite postojeći kod, a platforma obnavlja vlastite ekrane aplikacije u izvornom izgledu, povezane s konceptom.",
+          "links": [
+            "analyze",
+            "tExisting"
+          ]
+        },
+        {
+          "category": "Dijeljenje",
+          "title": "Poveznica na interaktivni pregled",
+          "description": "Podijelite pregled samo ekrana preko cijelog zaslona na koji se može kliknuti. Gumbi i navigacija rade; ništa drugo se ne prikazuje.",
+          "links": [
+            "share"
+          ]
+        },
+        {
+          "category": "Tim",
+          "title": "Agent Skills tvrtke",
+          "description": "Jednom napišite trajne upute svoje tvrtke. Svaki agent ih slijedi u svakom projektu.",
+          "links": [
+            "skills"
+          ]
+        },
+        {
+          "category": "Povezivanje",
+          "title": "Više iz vašeg alata za kodiranje",
+          "description": "Uređujte koncept stavku po stavku, pokrenite cijelu ploču zadataka i pokrenite analizu praznina iz Claude Codea, Cursora ili Codexa.",
+          "links": [
+            "mcp"
+          ]
+        },
+        {
+          "category": "Dijeljenje",
+          "title": "Izvoz nosi cijeli dizajn",
+          "description": "Datoteka .thinkp sada uključuje stilove, izbornike, slike i dokumente te se može uvesti kao novi projekt.",
+          "links": [
+            "thinkp"
+          ]
+        },
+        {
+          "category": "Tim",
+          "title": "Devet timskih uloga koje vrijede posvuda",
+          "description": "Od administratora do preglednika: uloga sada određuje što osoba zaista može, u radnom prostoru, u Developer Modeu, putem Sidekicka i iz alata za kodiranje. Svaki tim vidi samo svoje projekte.",
+          "links": [
+            "roles"
+          ]
+        },
+        {
+          "category": "Izrada",
+          "title": "Odaberite svoju granu; Commit nikad ne gubi rad",
+          "description": "Odaberite granu na kojoj projekt radi ili izradite novu. Update i Commit čuvaju vaš nepotvrđeni rad, i kada se repozitorij u međuvremenu promijenio.",
+          "links": [
+            "vc"
+          ]
+        }
+      ],
+      "also": [
+        {
+          "text": "Nalazi jačanja sigurnosti postaju zadaci",
+          "link": "hard"
+        },
+        {
+          "text": "Postotak za svaku provjeru jačanja sigurnosti",
+          "link": "hard"
+        },
+        {
+          "text": "Nova ideja prvo dobiva potpunu analizu",
+          "link": "intent"
+        },
+        {
+          "text": "Developer Agent poznaje radni prostor",
+          "link": "dev"
+        },
+        {
+          "text": "Upravljanje tokenima, dodavanje u Cursor",
+          "link": "mcpCursor"
+        },
+        {
+          "text": "Jasnije faze"
+        },
+        {
+          "text": "Dokumenti nose naziv vašeg projekta"
+        },
+        {
+          "text": "Explorer: sažmi sve, proširi sve"
+        }
+      ]
+    },
+    {
+      "id": "october-2026",
+      "month": "Listopad",
+      "year": 2026,
+      "count": 13,
+      "title": "Otvoreno za vaše alate",
+      "summary": "Vaš AI alat za kodiranje može izgraditi i pokrenuti aplikaciju u think4ever oblaku, aplikacija pokriva gotovo sve što i web, a izvješća se čitaju kao pripremljeni poslovni dokumenti.",
+      "features": [
+        {
+          "category": "Povezivanje",
+          "title": "Izrada i pokretanje iz vašeg alata za kodiranje",
+          "description": "Claude Code, Cursor ili Codex mogu pisati datoteke, instalirati pakete, pokrenuti aplikaciju, čitati njezine zapisnike i objaviti je u think4ever oblaku.",
+          "links": [
+            "mcp",
+            "tClaude",
+            "tCodex",
+            "bCursor"
+          ]
+        },
+        {
+          "category": "Povezivanje",
+          "title": "Javni API 1.0",
+          "description": "API sada pokriva gotovo cijeli radni prostor: uvoz koda, kontrolu verzija, dokumente, rasprave, poveznice za dijeljenje i više.",
+          "links": [
+            "api"
+          ]
+        },
+        {
+          "category": "AI",
+          "title": "Analitička poslovna izvješća",
+          "description": "Jedanaest vrsta izvješća s grafikonima, tablicama i zaključcima jednostavnim poslovnim jezikom. Podijelite poveznicom ili preuzmite kao PDF.",
+          "links": [
+            "agentDocs"
+          ]
+        },
+        {
+          "category": "Aplikacija",
+          "title": "Aplikacija postaje potpuni klijent",
+          "description": "Verzija 1.0.1 pokriva gotovo sve što radi web radni prostor, na osam jezika, uz Windows instalacijski program.",
+          "links": [
+            "apps"
+          ]
+        },
+        {
+          "category": "Tim",
+          "title": "Pravi doček za nove članove tima",
+          "description": "Novi član dobiva e-poruku dobrodošlice i pri prvoj prijavi bira vlastitu lozinku. Podaci, uloge i pristup projektima postavljaju se u jednom koraku.",
+          "links": [
+            "users",
+            "tTeam"
+          ]
+        },
+        {
+          "category": "Račun",
+          "title": "Krenite od „Što želite izgraditi?”",
+          "description": "Odaberite svoj put na prvoj stranici. Vaš odgovor putuje kroz registraciju, a radni prostor se otvara na tom koraku.",
+          "links": [
+            "onboarding"
+          ]
+        },
+        {
+          "category": "Račun",
+          "title": "Prijava kodom iz e-pošte",
+          "description": "Lozinka nije potrebna: šesteroznamenkasti kod prijavljuje vas. Pravila za lozinke su također jednostavnija.",
+          "links": []
+        },
+        {
+          "category": "Marketplace",
+          "title": "Potpuni tijek zapošljavanja",
+          "description": "Zaposlite više freelancera na jednom poslu, revidirajte ponude kao numerirane verzije i pratite zajedničku vremensku crtu aktivnosti u chatu.",
+          "links": [
+            "market",
+            "bMarket"
+          ]
+        }
+      ],
+      "also": [
+        {
+          "text": "Uvezeni kod čita se u cijelosti"
+        },
+        {
+          "text": "Vodiči korak po korak"
+        },
+        {
+          "text": "Zadaci agenata koriste vaš model"
+        },
+        {
+          "text": "Dodaci za Sidekick u aplikaciji"
+        },
+        {
+          "text": "Novi logotip; slike ostaju na mjestu"
+        }
+      ]
+    },
+    {
+      "id": "september-2026",
+      "month": "Rujan",
+      "year": 2026,
+      "count": 11,
+      "title": "Vaš jezik. Spremno za produkciju.",
+      "summary": "Cijeli proizvod na osam jezika, pregled spremnosti za objavu za postojeći kod i marketplace koji poznaje vaš projekt.",
+      "marker": "Last here three months ago? Everything above this line is new for you.",
+      "features": [
+        {
+          "category": "Radni prostor",
+          "title": "Osam jezika",
+          "description": "Engleski, španjolski, portugalski, francuski, njemački, hindski, nizozemski i arapski s rasporedom zdesna nalijevo. Jedan izbor prati vas posvuda.",
+          "links": [
+            "lang"
+          ]
+        },
+        {
+          "category": "AI",
+          "title": "AI odgovara na vašem jeziku",
+          "description": "Sidekick, chat za izradu i chat za dizajn odgovaraju na jeziku koji ste odabrali. E-poruke i obavijesti također ga slijede.",
+          "links": [
+            "lang"
+          ]
+        },
+        {
+          "category": "Izrada",
+          "title": "Jačanje sigurnosti za produkciju",
+          "description": "Pregled spremnosti vašeg koda za objavu: 39 provjera u 9 područja, ocjena i razred od A do E, s dokazima i preporučenim popravkom za svaku provjeru.",
+          "links": [
+            "hard",
+            "tHarden",
+            "bHarden"
+          ]
+        },
+        {
+          "category": "Izrada",
+          "title": "Popravite nalaze jednim klikom",
+          "description": "Predajte nalaze think4ever agentima ili kopirajte gotov zahtjev za popravak za Claude Code, Cursor ili Codex. Preuzmite pregled kao PDF.",
+          "links": [
+            "hard"
+          ]
+        },
+        {
+          "category": "Izrada",
+          "title": "Uvezeni kod se bolje razumije",
+          "description": "Tehnologija se prepoznaje iz vašeg koda. Projekti u Reactu, Next.js-u, Remixu, Supabaseu i Firebaseu opisuju se ispravno.",
+          "links": [
+            "analyze"
+          ]
+        },
+        {
+          "category": "Marketplace",
+          "title": "Zapošljavanje koje poznaje vaš projekt",
+          "description": "„Ask Think” sastavlja oglas za posao iz vašeg projekta, a svaka ponuda dobiva AI ocjenu usklađenosti sa snagama i zabrinutostima.",
+          "links": [
+            "market"
+          ]
+        },
+        {
+          "category": "Marketplace",
+          "title": "Točno onaj pristup koji freelanceru treba",
+          "description": "Ugovor daje prijavu u radni prostor ili token za freelancerov vlastiti alat za kodiranje, za odabrane projekte. Završava sam od sebe.",
+          "links": [
+            "market"
+          ]
+        },
+        {
+          "category": "AI",
+          "title": "Claude Opus 5.5 i brza zamjena modela",
+          "description": "Novi vrhunski model. Ako model stalno zakazuje, skočni prozor premješta samo tu vrstu posla na drugi model u dva klika.",
+          "links": [
+            "settings"
+          ]
+        }
+      ],
+      "also": [
+        {
+          "text": "Uređivanje teksta u pregledu dizajna"
+        },
+        {
+          "text": "Profili, recenzije i spremljene pretrage"
+        },
+        {
+          "text": "Marketplace iz radnog prostora"
+        }
+      ]
+    },
+    {
+      "id": "august-2026",
+      "month": "Kolovoz",
+      "year": 2026,
+      "count": 16,
+      "title": "Jasan put od ideje do aplikacije koja radi",
+      "summary": "Čarobnjak za početak, ploča „Što je sljedeće?”, poveznice za dijeljenje za vaše vlastite klijente, pravi PDF i Word dokumenti te izrade koje se pauziraju umjesto da zakažu.",
+      "features": [
+        {
+          "category": "Radni prostor",
+          "title": "Čarobnjak za početak",
+          "description": "Novi projekt postavlja jedno pitanje: analizirati postojeći kod ili dizajnirati iz ideje. Zatim vas vodi tamo.",
+          "links": [
+            "create"
+          ]
+        },
+        {
+          "category": "Radni prostor",
+          "title": "Ploča „Što je sljedeće?”",
+          "description": "Pet koraka od koncepta do aplikacije koja radi, svaki označen kao gotov, u tijeku ili spreman. Kliknite korak da ga započnete.",
+          "links": []
+        },
+        {
+          "category": "Dijeljenje",
+          "title": "View & Share",
+          "description": "Podijelite čist prikaz projekta samo za čitanje poveznicom, za ljude bez računa. Vi birate odjeljke i rok isteka.",
+          "links": [
+            "share"
+          ]
+        },
+        {
+          "category": "Dijeljenje",
+          "title": "Pravi PDF i Word dokumenti",
+          "description": "Izvezite dokumente zahtjeva i funkcionalnu arhitekturu kao .pdf i .docx, a tekst zahtjeva u pet formata.",
+          "links": [
+            "reqDocs"
+          ]
+        },
+        {
+          "category": "Izrada",
+          "title": "Izrade koje se pauziraju umjesto da zakažu",
+          "description": "Izrada aplikacije iz dizajna puno je brža, a korak koji zakaže pauzira plan kako biste ga mogli nastaviti.",
+          "links": [
+            "tasks"
+          ]
+        },
+        {
+          "category": "Izrada",
+          "title": "Skeniranje kvalitete koda",
+          "description": "Skenirajte projekt na bugove, ranjivosti i code smellove, s težinom i vremenom popravka. Pošaljite nalaze agentima da ih poprave.",
+          "links": [
+            "quality"
+          ]
+        },
+        {
+          "category": "Izrada",
+          "title": "Karta arhitekture aplikacije",
+          "description": "Interaktivna karta postojeće baze koda: njezini dijelovi, komponente unutar njih i kako su povezani.",
+          "links": [
+            "bCodeViz"
+          ]
+        },
+        {
+          "category": "Dizajn",
+          "title": "Sličice, način pregleda i chat o stranici",
+          "description": "Vidite pravu sliku svakog ekrana, klikajte kroz dizajne kao posjetitelj i postavljajte pitanja o stranici bez njezine promjene.",
+          "links": [
+            "ui"
+          ]
+        }
+      ],
+      "also": [
+        {
+          "text": "Objava u Jiri",
+          "link": "jira"
+        },
+        {
+          "text": "Zadaci pojednostavljeni"
+        },
+        {
+          "text": "Pokretanje aplikacije iz načina dizajna"
+        },
+        {
+          "text": "Sigurna učitavanja"
+        },
+        {
+          "text": "Jednostavniji izbornici, brže otvaranje"
+        },
+        {
+          "text": "Upotrebljivo na telefonu"
+        },
+        {
+          "text": "Ekrani grupirani po modulima"
+        },
+        {
+          "text": "Prijava izravno na posao"
+        }
+      ]
+    },
+    {
+      "id": "july-2026",
+      "month": "Srpanj",
+      "year": 2026,
+      "count": 18,
+      "title": "173 teme i AI koji pita prije svega",
+      "summary": "Vizualna strana je odrasla, AI je postao sigurniji i stabilniji za rad, a velike ideje mogle su se graditi po fazama.",
+      "features": [
+        {
+          "category": "Dizajn",
+          "title": "173 gotove teme",
+          "description": "Odaberite izgled svojih ekrana iz kataloga potpunih tema, svaka sa snimkom zaslona i demom uživo.",
+          "links": [
+            "theme"
+          ]
+        },
+        {
+          "category": "Dizajn",
+          "title": "Vlastita tema ili stil vaše web-stranice",
+          "description": "Opišite izgled i AI izrađuje temu. Ili unesite adresu web-stranice i ponovno upotrijebite njezine boje, fontove i logotip.",
+          "links": [
+            "theme"
+          ]
+        },
+        {
+          "category": "AI",
+          "title": "AI pita prije nego što bilo što promijeni",
+          "description": "U oba chata AI pokazuje što planira promijeniti i čeka „Confirm & Apply” ili „Reject”.",
+          "links": [
+            "sidekick"
+          ]
+        },
+        {
+          "category": "Plan",
+          "title": "Faze (Roadmap)",
+          "description": "Podijelite koncept na imenovane faze, filtrirajte platno po fazi i gradite jednu po jednu fazu.",
+          "links": [
+            "concept"
+          ]
+        },
+        {
+          "category": "Izrada",
+          "title": "Gradite s nama ili vlastitim alatom",
+          "description": "Pritisnite Build i odaberite: think4ever agente ili Claude Code, Cursor, Codex i šest drugih alata koji izravno čitaju vaš dizajn.",
+          "links": [
+            "mcp",
+            "bOneSpec"
+          ]
+        },
+        {
+          "category": "AI",
+          "title": "Memorija projekta",
+          "description": "Odluke, ograničenja i preferencije pamte se po projektu i koriste u kasnijim sesijama. Možete ih pregledavati i uređivati.",
+          "links": []
+        },
+        {
+          "category": "AI",
+          "title": "Odaberite model po vrsti posla",
+          "description": "Odaberite model zasebno za koncept, UI dizajn, dijagrame, chat, izradu i dokumente. GLM-5.2 i Kimi K3 pridružili su se popisu.",
+          "links": [
+            "settings"
+          ]
+        },
+        {
+          "category": "Marketplace",
+          "title": "Marketplace za freelancere",
+          "description": "Objavljujte poslove, šaljite ponude, dogovarajte ugovore i razgovarajte uživo. Freelancer dobiva pristup dogovorenom projektu dok ugovor traje.",
+          "links": [
+            "market",
+            "bMarket"
+          ]
+        }
+      ],
+      "also": [
+        {
+          "text": "Odaberite koje stranice izgraditi"
+        },
+        {
+          "text": "Jedna promjena na svim ekranima"
+        },
+        {
+          "text": "Oporavlja se sam"
+        },
+        {
+          "text": "Stranica funkcionalne arhitekture",
+          "link": "funcArch"
+        },
+        {
+          "text": "Prozor Environment Variables"
+        },
+        {
+          "text": "Preuzimanje projekta, izvoz baze podataka"
+        },
+        {
+          "text": "Udobnost Sidekicka"
+        },
+        {
+          "text": "Potvrda onoga što je AI promijenio"
+        },
+        {
+          "text": "Jedanaest regija pri registraciji"
+        },
+        {
+          "text": "Marketplace u aplikaciji"
+        }
+      ]
+    },
+    {
+      "id": "june-2026",
+      "month": "Lipanj",
+      "year": 2026,
+      "count": 18,
+      "title": "Sidekick preuzima volan",
+      "summary": "Radni prostor je promijenio oblik, asistent je počeo obavljati posao umjesto da ga opisuje, a platforma se otvorila drugim alatima.",
+      "marker": "Last here six months ago? Everything above this line is new for you.",
+      "features": [
+        {
+          "category": "AI",
+          "title": "Sidekick sam klika",
+          "description": "Asistent odgovara uživo i djeluje: mijenja koncept, izrađuje zadatke, otvara pravu stranicu i izvršava radnje izbornika umjesto vas.",
+          "links": [
+            "sidekick"
+          ]
+        },
+        {
+          "category": "AI",
+          "title": "Izrada, pokretanje i uvoz iz chata",
+          "description": "Zatražite od Sidekicka da izradi ili promijeni UI ekrane, pokrene ili zaustavi vašu aplikaciju, prikaže njezine zapisnike ili uveze kod s GitHuba.",
+          "links": [
+            "sidekick"
+          ]
+        },
+        {
+          "category": "Povezivanje",
+          "title": "Vaš plan unutar Claude Codea, Cursora i Codexa",
+          "description": "AI alati za kodiranje povezuju se putem MCP-a i rade iz istog koncepta, dizajna i zadataka. Vodiči za postavljanje za devet alata.",
+          "links": [
+            "mcpOverview",
+            "tClaude",
+            "tCodex"
+          ]
+        },
+        {
+          "category": "Povezivanje",
+          "title": "Javni API",
+          "description": "Dokumentiran API s pristupnim tokenima koje sami izrađujete, ograničavate i opozivate te konzola za isprobavanje poziva.",
+          "links": [
+            "api"
+          ]
+        },
+        {
+          "category": "Plan",
+          "title": "Jedanaest slojeva koncepta",
+          "description": "Četiri nova sloja: API Endpoints, State & Lifecycle, Events & Jobs, Environment & Config. Plan sada pokriva cijeli proizvod.",
+          "links": [
+            "concept"
+          ]
+        },
+        {
+          "category": "Aplikacija",
+          "title": "think4ever aplikacija za Windows i Android",
+          "description": "Projekti, platno koncepta, zahtjevi, UI pregledi, Sidekick i razvojni radni prostor u izvornoj aplikaciji.",
+          "links": [
+            "apps"
+          ]
+        },
+        {
+          "category": "Radni prostor",
+          "title": "Novi raspored, tamna tema",
+          "description": "Izbornici na vrhu, Sidekick usidren slijeva na svakoj stranici i tamna tema s prekidačem svijetlo/tamno.",
+          "links": []
+        },
+        {
+          "category": "Povezivanje",
+          "title": "Deset konektora",
+          "description": "Jira, Confluence, Figma, GitHub, Slack, Notion, Linear, Sentry, Google Drive i OneDrive. Priložite stavke u chat ili neka ih AI pretražuje.",
+          "links": [
+            "eco",
+            "integrations"
+          ]
+        }
+      ],
+      "also": [
+        {
+          "text": "Novi projekti počinju kao razgovor"
+        },
+        {
+          "text": "Rasprave o svakoj stavci koncepta"
+        },
+        {
+          "text": "Povijest promjena",
+          "link": "others"
+        },
+        {
+          "text": "Cijeli projekt u jednoj datoteci"
+        },
+        {
+          "text": "Odobrite zahtjeve prije izrade"
+        },
+        {
+          "text": "Prikaz arhitekture i popis objekata"
+        },
+        {
+          "text": "Izrade preživljavaju prekide"
+        },
+        {
+          "text": "Povijest chata i skočna pitanja"
+        },
+        {
+          "text": "Alati Developer Modea",
+          "link": "dev"
+        },
+        {
+          "text": "Nastavite s Googleom"
+        }
+      ]
+    },
+    {
+      "id": "may-2026",
+      "month": "Svibanj",
+      "year": 2026,
+      "count": 17,
+      "title": "Od ideje do koda koji radi na jednom mjestu",
+      "summary": "Mjesec u kojem je proizvod postao jedan povezan alat: planirajte projekt, prijeđite na kod, pustite agente da ga grade korak po korak, pokrenite ga i podijelite javnu poveznicu.",
+      "features": [
+        {
+          "category": "Izrada",
+          "title": "Developer Mode pridružuje se radnom prostoru",
+          "description": "Jedna prijava, dva prikaza istog projekta. Prijeđite s dizajna na kod: AI chat za kodiranje, uređivač datoteka, terminal, baza podataka i preglednik za vašu aplikaciju koja radi.",
+          "links": [
+            "dev"
+          ]
+        },
+        {
+          "category": "Izrada",
+          "title": "Ciljevi s planom koji odobravate",
+          "description": "Opišite što želite. Agenti sastavljaju plan korak po korak; vi ga pregledavate, odznačavate korake i pokrećete. Preskočite, pauzirajte ili otkažite bilo kada.",
+          "links": [
+            "tasks"
+          ]
+        },
+        {
+          "category": "Izrada",
+          "title": "Izrada iz vašeg dizajna",
+          "description": "„From Design” uspoređuje kod s vašim konceptom i UI dizajnima te planira posao za zatvaranje razlike.",
+          "links": []
+        },
+        {
+          "category": "Izrada",
+          "title": "Pokrenite aplikaciju i podijelite javnu poveznicu",
+          "description": "Aplikacija radi unutar radnog prostora. Jedan prekidač daje joj javnu adresu koju svatko može otvoriti.",
+          "links": [
+            "run",
+            "publicAccess"
+          ]
+        },
+        {
+          "category": "Plan",
+          "title": "Biblioteka dizajna rješenja",
+          "description": "299 gotovih polazišta u 10 industrija. Pretražite, pregledajte i primijenite jedno klikom: ekrani, tijekovi, podaci, uloge i pravila uključeni.",
+          "links": []
+        },
+        {
+          "category": "Povezivanje",
+          "title": "VS Code ekstenzija",
+          "description": "Uređujte datoteke projekta u VS Codeu, držite lokalnu mapu u dvosmjernoj sinkronizaciji, razgovarajte s agentima i šaljite im pogreške iz terminala.",
+          "links": [
+            "vscode"
+          ]
+        },
+        {
+          "category": "Radni prostor",
+          "title": "Krenite od „Što želite izgraditi?”",
+          "description": "Opišite ideju vlastitim riječima, priložite datoteke ili uvezite postojeći kod s GitHuba, iz ZIP-a ili svog repozitorija.",
+          "links": [
+            "intent",
+            "tIntent"
+          ]
+        },
+        {
+          "category": "Tim",
+          "title": "Korisnici tvrtke s ulogama",
+          "description": "Dodajte članove tima, dodijelite im uloge i odlučite po projektu tko ima pristup. Svaki član vidi samo ono što njegova uloga dopušta.",
+          "links": [
+            "users",
+            "tTeam"
+          ]
+        }
+      ],
+      "also": [
+        {
+          "text": "Od koda do koncepta"
+        },
+        {
+          "text": "Sidekick odgovara bez ikakve promjene"
+        },
+        {
+          "text": "Promjene koncepta predlažu zadatke"
+        },
+        {
+          "text": "Izradite samo stranice koje nedostaju"
+        },
+        {
+          "text": "Dijagrami iz prompta"
+        },
+        {
+          "text": "Ograničite što agent smije mijenjati"
+        },
+        {
+          "text": "Poništavanje lozinke kodom iz e-pošte"
+        },
+        {
+          "text": "Regije Indija i Australija"
+        },
+        {
+          "text": "Dobrodošao je svaki tehnološki stack"
+        }
+      ]
+    },
+    {
+      "id": "april-2026",
+      "month": "Travanj",
+      "year": 2026,
+      "count": 11,
+      "title": "Vodite projekt tamo gdje ga planirate",
+      "summary": "Radni prostor je od „planiraj i izgradi” izrastao u mjesto gdje tim može i voditi projekt: problemi, baza znanja, obrasci povratnih informacija i veza s Jirom.",
+      "features": [
+        {
+          "category": "Tim",
+          "title": "Praćenje problema",
+          "description": "Prijavljujte i pratite bugove, značajke i zadatke unutar projekta: popis, ploča i sažeci, filtri, komentari i privici.",
+          "links": [
+            "issues"
+          ]
+        },
+        {
+          "category": "Tim",
+          "title": "Baza znanja",
+          "description": "Wiki za svaki projekt s blok uređivačem, automatskim spremanjem, poviješću verzija, predlošcima, oznakama i izvozom u Markdown.",
+          "links": [
+            "kb"
+          ]
+        },
+        {
+          "category": "Dijeljenje",
+          "title": "Obrasci povratnih informacija putem javne poveznice",
+          "description": "Izradite anketu, glasanje ili obrazac povratnih informacija i podijelite ga poveznicom. Ljudi odgovaraju bez računa; rezultati se mogu izvesti u CSV.",
+          "links": [
+            "feedback"
+          ]
+        },
+        {
+          "category": "Plan",
+          "title": "Krenite s konceptom iz svojih dokumenata",
+          "description": "Priložite zahtjeve, specifikacije ili bilješke. AI iz njih piše zahtjeve ili izgrađuje cijeli koncept.",
+          "links": [
+            "req"
+          ]
+        },
+        {
+          "category": "AI",
+          "title": "Više AI modela, plus Grok",
+          "description": "Noviji modeli Claude, GPT, Gemini i DeepSeek te Grok kao novi pružatelj. Dugi odgovori više se ne prekidaju.",
+          "links": []
+        },
+        {
+          "category": "Povezivanje",
+          "title": "Veza s Jirom",
+          "description": "Povežite Jira projekt i unesite njegove probleme u praćenje problema platforme, uz usklađene statuse i prioritete.",
+          "links": [
+            "jira"
+          ]
+        },
+        {
+          "category": "AI",
+          "title": "Vaš vlastiti ključ radi posvuda",
+          "description": "Dokumenti i prezentacije rade s ključem bilo kojeg pružatelja, a više agenata može istodobno raditi na jednom ključu.",
+          "links": [
+            "keys"
+          ]
+        },
+        {
+          "category": "Tim",
+          "title": "Komentari i spominjanja na jednom mjestu",
+          "description": "Sve niti komentara, vaša @spominjanja i svaka aktivna poveznica za dijeljenje skupljeni su na jednoj stranici.",
+          "links": [
+            "collab"
+          ]
+        }
+      ],
+      "also": [
+        {
+          "text": "Dodatne upute za izradu"
+        },
+        {
+          "text": "Testni podaci koji se sami popravljaju"
+        },
+        {
+          "text": "Bogatiji prikazi sigurnosti i testnih slučajeva"
+        }
+      ]
+    },
+    {
+      "id": "march-2026",
+      "month": "Ožujak",
+      "year": 2026,
+      "count": 15,
+      "title": "Uređujte sve, poništite sve",
+      "summary": "Zahtjevi koji drže plan usklađenim, povijest kroz koju se možete vraćati, alati za dizajn svakog elementa i prvi korisnički portal.",
+      "features": [
+        {
+          "category": "Plan",
+          "title": "Zahtjevi koji ažuriraju plan",
+          "description": "Uredite zahtjeve, a AI predlaže odgovarajuće promjene koncepta, svaku s razlogom. Označite one koje želite i primijenite.",
+          "links": [
+            "req"
+          ]
+        },
+        {
+          "category": "Plan",
+          "title": "Povijest promjena s vraćanjem jednim klikom",
+          "description": "Svaka AI promjena koncepta navedena je s vremenom i opisom. Jedan klik vraća koncept na stanje prije te promjene.",
+          "links": [
+            "others"
+          ]
+        },
+        {
+          "category": "Dizajn",
+          "title": "Uređivanje bilo kojeg elementa u pregledu dizajna",
+          "description": "Desnim klikom na element izravno mijenjajte veličinu teksta, boje i razmake ili odaberite „Ask AI to Change” samo za taj element.",
+          "links": [
+            "ui"
+          ]
+        },
+        {
+          "category": "Dizajn",
+          "title": "20 rasporeda stranica s pregledom uživo",
+          "description": "Odaberite strukturu stranice prije izrade: bočna traka, nadzorna ploča, hero, rešetka, podijeljeni zaslon i više, s pregledom na računalu, tabletu i telefonu.",
+          "links": [
+            "ui"
+          ]
+        },
+        {
+          "category": "Dizajn",
+          "title": "Vaše vlastite slike u dizajnu",
+          "description": "Učitajte logotip, slike ili medije s uputom poput „koristi ovo kao glavni logotip”, a AI ih postavlja.",
+          "links": [
+            "ui"
+          ]
+        },
+        {
+          "category": "Izrada",
+          "title": "Uređivač koda i učitavanje ZIP-a",
+          "description": "Otvorite bilo koju izvornu datoteku u ugrađenom uređivaču i unesite postojeću bazu koda kao ZIP do 500 MB.",
+          "links": [
+            "analyze"
+          ]
+        },
+        {
+          "category": "Račun",
+          "title": "Korisnički portal",
+          "description": "Registrirajte se jednom i uđite u svoj radni prostor jednim klikom, već prijavljeni. Tamo su i vaš profil, postavke i podrška.",
+          "links": [
+            "portal"
+          ]
+        },
+        {
+          "category": "Plan",
+          "title": "Pretraga cijelog koncepta",
+          "description": "Jedno polje za pretragu pronalazi ekrane, tijekove, podatkovne objekte, uloge, integracije i pravila te skače na rezultat.",
+          "links": [
+            "concept"
+          ]
+        }
+      ],
+      "also": [
+        {
+          "text": "Pisani sažetak za svaki ekran"
+        },
+        {
+          "text": "Jedna navigacija kroz sve stranice"
+        },
+        {
+          "text": "Pokazatelji „AI radi” uživo"
+        },
+        {
+          "text": "Kontejneri"
+        },
+        {
+          "text": "Povijest commitova, diff i vraćanje",
+          "link": "vc"
+        },
+        {
+          "text": "Izvoz baze podataka"
+        },
+        {
+          "text": "Korisnički vodič i Moj profil"
+        }
+      ]
+    },
+    {
+      "id": "february-2026",
+      "month": "Veljača",
+      "year": 2026,
+      "count": 11,
+      "title": "Jedan radni prostor, šest slojeva",
+      "summary": "Koncept je od samih ekrana izrastao u potpunu sliku proizvoda, a sve se preselilo u jedan projektni radni prostor.",
+      "features": [
+        {
+          "category": "Plan",
+          "title": "Koncept sa šest slojeva",
+          "description": "Uz ekrane: Business Flows, Data Objects, Roles & Permissions, Integrations i Business Rules. Sidekick gradi i uređuje svih šest.",
+          "links": [
+            "concept"
+          ]
+        },
+        {
+          "category": "Radni prostor",
+          "title": "Novi projektni radni prostor",
+          "description": "Jedan izbornik za sve u projektu: slojevi koncepta, UI dizajni, dijagrami, dokumenti, zadaci, baza podataka, izvorni kod i kontrola verzija.",
+          "links": [
+            "intro"
+          ]
+        },
+        {
+          "category": "Plan",
+          "title": "Donesite svoj postojeći kod",
+          "description": "Usmjerite platformu na bazu koda i ona piše koncept iz koda, uz prozor napretka uživo.",
+          "links": [
+            "analyze",
+            "tExisting",
+            "bCodeViz"
+          ]
+        },
+        {
+          "category": "Plan",
+          "title": "Pogledajte koncept kroz jednu ulogu",
+          "description": "Odaberite ulogu i istaknu se ekrani do kojih može doći. Svaki ekran navodi tko ima pristup.",
+          "links": [
+            "roles"
+          ]
+        },
+        {
+          "category": "Dizajn",
+          "title": "Dizajni i dijagrami grade se u pozadini",
+          "description": "UI dizajni i dijagrami arhitekture grade se dok vi nastavljate raditi, a kad su gotovi pojave se na vlastitim stranicama.",
+          "links": [
+            "diagrams"
+          ]
+        },
+        {
+          "category": "Tim",
+          "title": "Korisnici, grupe i dopuštenja",
+          "description": "Dodajte korisnike tima, stavite ih u gotove grupe i odlučite što svaka grupa smije. Sučelje skriva ono što korisnik ne smije koristiti.",
+          "links": [
+            "users"
+          ]
+        },
+        {
+          "category": "AI",
+          "title": "Koristite vlastite AI ključeve",
+          "description": "Dodajte vlastite ključeve pružatelja u My API Keys i pokrenite sav AI rad na njima.",
+          "links": [
+            "keys"
+          ]
+        },
+        {
+          "category": "Izrada",
+          "title": "Bolje planiranje izrade i kontrola zadataka",
+          "description": "Veće izrade planiraju se u fazama, Cancel zaista zaustavlja zadatak, a popis zadataka ima filtre, otkazivanje svega i status uživo.",
+          "links": [
+            "tasks"
+          ]
+        }
+      ],
+      "also": [
+        {
+          "text": "Izvoz i uvoz koncepta"
+        },
+        {
+          "text": "Brzi početak na praznom konceptu"
+        },
+        {
+          "text": "Chat projekta odgovara na pitanja"
+        }
+      ]
+    },
+    {
+      "id": "january-2026",
+      "month": "Siječanj",
+      "year": 2026,
+      "count": 6,
+      "title": "Vi birate tehnologiju i izgled",
+      "summary": "Dvije odluke koje je AI nekad donosio sam postale su vaše: čime se proizvod gradi i kako izgleda.",
+      "features": [
+        {
+          "category": "Izrada",
+          "title": "Tehnološki stack",
+          "description": "Odaberite svoj backend, bazu podataka i front end s dugih popisa. Svaki agent i svaki dokument zatim slijedi vaš izbor.",
+          "links": [
+            "settings"
+          ]
+        },
+        {
+          "category": "Dizajn",
+          "title": "Galerija tema",
+          "description": "Odaberite jednu od 34 gotove teme boja za svoj UI dizajn i prvo je pregledajte na primjernim elementima. (Danas katalog sadrži 173.)",
+          "links": [
+            "theme"
+          ]
+        },
+        {
+          "category": "AI",
+          "title": "Test Case Agent",
+          "description": "Testni slučajevi napisani iz vašeg koda: numerirani koraci, očekivani rezultat svakog koraka, prioriteti i oznake, grupirani po području.",
+          "links": [
+            "testing"
+          ]
+        },
+        {
+          "category": "Izrada",
+          "title": "Pouzdaniji Git commitovi",
+          "description": "Commit sada radi na posve novoj mapi, bira pravu granu i prvo povlači najnovije promjene.",
+          "links": [
+            "vc"
+          ]
+        }
+      ],
+      "also": [
+        {
+          "text": "Alatna traka koncepta u tri izbornika"
+        },
+        {
+          "text": "Developer Agent može krenuti ni od čega"
+        }
+      ]
+    },
+    {
+      "id": "december-2025",
+      "month": "Prosinac",
+      "year": 2025,
+      "count": 6,
+      "title": "Vaš repozitorij, vaši dokumenti",
+      "summary": "Dvije stvari koje timovi traže rano: veza s vlastitim repozitorijem koda i gotovi dokumenti napisani iz koncepta.",
+      "marker": "Last here a year ago? Everything above this line is new for you.",
+      "features": [
+        {
+          "category": "Izrada",
+          "title": "Kontrola verzija",
+          "description": "Povežite projekt s GitHubom, GitLabom, običnim Gitom ili SVN-om. Commitajte, ažurirajte i čitajte cijeli zapisnik svake operacije.",
+          "links": [
+            "vc"
+          ]
+        },
+        {
+          "category": "Izrada",
+          "title": "Developer Agent commitira vlastiti rad",
+          "description": "Nakon uspješnog zadatka kodiranja agent commitira promjene u vaš repozitorij, uz vlastito objašnjenje kao poruku.",
+          "links": [
+            "vc"
+          ]
+        },
+        {
+          "category": "Dijeljenje",
+          "title": "Dokumenti napisani iz vašeg koncepta",
+          "description": "Sažetak koncepta, funkcionalna specifikacija, tehnička specifikacija i dokument dizajna baze podataka, svaki s naslovnicom i sadržajem.",
+          "links": [
+            "reqDocs",
+            "summary"
+          ]
+        },
+        {
+          "category": "Dijeljenje",
+          "title": "Izvoz kao SVG i PNG",
+          "description": "Preuzmite koncept kao čisti vektorski crtež ili sliku, a bilo koji dijagram tijeka kao sliku.",
+          "links": []
+        }
+      ],
+      "also": [
+        {
+          "text": "Pitanja o zahtjevima prihvaćaju slobodan tekst"
+        },
+        {
+          "text": "Izravno u novi projekt"
+        }
+      ]
+    },
+    {
+      "id": "november-2025",
+      "month": "Studeni",
+      "year": 2025,
+      "count": 4,
+      "title": "AI pita prije nego što gradi",
+      "summary": "Platforma sada pomaže da shvatite što zapravo želite prije nego što se išta nacrta.",
+      "features": [
+        {
+          "category": "Plan",
+          "title": "Analiza zahtjeva",
+          "description": "Opišite grubu ideju. AI postavlja pojašnjavajuća pitanja, uz opciju „Let AI decide”, i vaše odgovore pretvara u pisane zahtjeve i koncept.",
+          "links": [
+            "intent",
+            "req"
+          ]
+        },
+        {
+          "category": "Plan",
+          "title": "Zahtjevi ostaju uz koncept",
+          "description": "Svaki koncept nosi pisani opis onoga što sustav treba raditi. Čitajte ga, uređujte i spremajte bilo kada.",
+          "links": [
+            "req"
+          ]
+        },
+        {
+          "category": "Plan",
+          "title": "Elementi kartica i grafikona",
+          "description": "Ekrani u konceptu sada mogu sadržavati kartice i grafikone, a AI ih koristi kada odgovaraju.",
+          "links": []
+        },
+        {
+          "category": "AI",
+          "title": "Glasovni asistent dopušta da završite rečenicu",
+          "description": "Kratka stanka više vas ne prekida: asistent čeka malo dulje prije nego što odgovori.",
+          "links": []
+        }
+      ],
+      "also": []
+    },
+    {
+      "id": "october-2025",
+      "month": "Listopad",
+      "year": 2025,
+      "count": 11,
+      "title": "Od koncepta do ekrana na koje se može kliknuti",
+      "summary": "Mjesec u kojem je platforma naučila dizajnirati. Jedan gumb pretvara koncept u prave stranice kroz koje možete klikati i mijenjati ih opisom onoga što želite.",
+      "features": [
+        {
+          "category": "Dizajn",
+          "title": "Izrada UI dizajna",
+          "description": "Jedan gumb pretvara vaš koncept u cijeli skup pravih stranica sa zajedničkim stilom i radnom navigacijom među njima.",
+          "links": [
+            "ui"
+          ]
+        },
+        {
+          "category": "Dizajn",
+          "title": "Klikajte kroz dizajn kao kroz aplikaciju",
+          "description": "Otvorite dizajnirane stranice u kartici preglednika, skočite na bilo koju stranicu iz izbornika Pages i slijedite poveznice među ekranima.",
+          "links": [
+            "ui"
+          ]
+        },
+        {
+          "category": "Dizajn",
+          "title": "Promijenite stranicu opisom",
+          "description": "U chatu Modify Page kažete što treba promijeniti. AI vidi stranicu kao vi i mijenja samo ono što ste tražili.",
+          "links": [
+            "ui"
+          ]
+        },
+        {
+          "category": "Dizajn",
+          "title": "Poništavanje i povijest verzija za svaku stranicu",
+          "description": "Svaka promjena stranice se čuva. Vratite se na bilo koju raniju verziju jednim klikom; ništa se ne gubi.",
+          "links": [
+            "ui"
+          ]
+        },
+        {
+          "category": "Plan",
+          "title": "Dijagrami arhitekture iz jednog koncepta",
+          "description": "Jedan gumb crta cijeli skup dijagrama iz vašeg koncepta: korisnički tok, tok podataka, shema baze podataka, sekvencijski, implementacijski, sigurnosni i više.",
+          "links": [
+            "diagrams"
+          ]
+        },
+        {
+          "category": "AI",
+          "title": "Security Agent",
+          "description": "Sigurnosni pregled vašeg koda: problemi po težini s pogođenim datotekama i referencama na CWE i OWASP. Preuzmite ga kao Word izvješće.",
+          "links": [
+            "agentDocs"
+          ]
+        }
+      ],
+      "also": [
+        {
+          "text": "Uređivač dijagrama tijeka s vlastitim Sidekickom"
+        },
+        {
+          "text": "Agenti grade iz vašeg plana"
+        },
+        {
+          "text": "Isprobajte ekran kao maketu na koju se može kliknuti"
+        },
+        {
+          "text": "Izvoz koncepta kao slike"
+        },
+        {
+          "text": "Analytical Agent obrađuje veće količine podataka"
+        }
+      ]
+    },
+    {
+      "id": "september-2025",
+      "month": "Rujan",
+      "year": 2025,
+      "count": 8,
+      "title": "Izgovorite svoju ideju u plan",
+      "summary": "Odakle ova priča počinje: radni prostor s projektima, vizualno platno koncepta, AI chat i tim AI agenata. U rujnu je platforma naučila slušati i graditi iz onoga što je čula.",
+      "features": [
+        {
+          "category": "AI",
+          "title": "Izgovorite ideju u koncept",
+          "description": "Glasovni asistent pita što želite izgraditi, pročita sažetak i nacrta koncept umjesto vas.",
+          "links": []
+        },
+        {
+          "category": "Izrada",
+          "title": "Izrada jednim klikom",
+          "description": "Gumb Build predaje vaš koncept AI agentima i vodi vas na popis zadataka kad je posao gotov.",
+          "links": [
+            "tasks"
+          ]
+        },
+        {
+          "category": "AI",
+          "title": "Analytical Agent",
+          "description": "Postavite pitanje o svojim podacima i dobijte izvješće s tablicama, grafikonima i zaključcima, izrađeno isključivo iz vaših stvarnih podataka.",
+          "links": []
+        },
+        {
+          "category": "Izrada",
+          "title": "Projekt spreman od prve minute",
+          "description": "Svaki novi projekt automatski dobiva vlastitu mapu i vlastitu bazu podataka. Ništa se ne postavlja ručno.",
+          "links": []
+        }
+      ],
+      "also": [
+        {
+          "text": "Upoznajte Sidekick",
+          "link": "sidekick"
+        },
+        {
+          "text": "Sigurnije AI izmjene koncepta"
+        },
+        {
+          "text": "Kartice projekta pamte svoje mjesto"
+        },
+        {
+          "text": "QA Agent objašnjava zašto se aplikacija nije pokrenula"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2067 @@
+{
+  "portalStart": {
+    "startHere": "ZAPOČNITE OVDJE",
+    "titleA": "Što želite",
+    "titleB": "izgraditi?",
+    "subMobile": "Opišite to. Mi to osmislimo, a zatim izgradimo.",
+    "subDesktop": "Odaberite put, recite nam nešto o sebi i registrirajte se – vaš radni prostor otvara se na tom koraku, spreman za rad.",
+    "signup": "Nastavi i registriraj se",
+    "haveAccount": "Već imam račun",
+    "haveAccountShort": "Već imate račun?",
+    "signIn": "Prijava",
+    "installApp": "Ili instalirajte aplikaciju",
+    "send": "Izradi moj nacrt",
+    "orSignUp": "ili se besplatno registrirajte putem",
+    "google": "Google",
+    "email": "E-pošta",
+    "finePre": "Nastavkom prihvaćate",
+    "terms": "Uvjete korištenja",
+    "finePost": "i",
+    "privacy": "Politiku privatnosti",
+    "perk": "Besplatan plan s 500 kredita",
+    "compactLine": "Besplatan plan s 500 kredita · Bez kreditne kartice · Koriste ga EY, YogiFi i Insignian Homes",
+    "phrases": {
+      "p1": "Osmislite svoj sustav",
+      "p2": "Generirajte svoj UX/UI",
+      "p3": "Mapirajte svoj kod",
+      "p4": "Živi nacrt",
+      "p5": "Gradite uz svoj AI",
+      "p6": "Provjerite svoj kod"
+    },
+    "modeLabel": "Način izrade",
+    "modes": {
+      "design": {
+        "eyebrow": "Namjera → Dizajn sustava",
+        "title": "Dizajn od namjere",
+        "description": "Opišite što želite izgraditi. Think4Ever to pretvara u nacrt uloga, tijekova rada, pravila i kriterija prihvaćanja koji se može pregledati – a zatim ga izgrađuje.",
+        "promptLabel": "Što želite izgraditi?",
+        "placeholder": "Aplikacija za terenski servis u kojoj tehničari primaju zadatke, bilježe dijelove i zatvaraju radne naloge",
+        "preparing": "Odlično – pripremamo vaš nacrt. Registrirajte se i izgradimo ga.",
+        "required": "Polje „Što želite izgraditi” je obavezno."
+      },
+      "analyze": {
+        "eyebrow": "Kod → Razumijevanje",
+        "title": "Analiza postojećeg koda",
+        "description": "Donesite stvarni projekt – javni GitHub URL odmah, ili ZIP / povezani repozitorij nakon prijave. Uvozimo ga i mapiramo sustav u vizualni prikaz koji se može pregledati.",
+        "promptLabel": "Opišite područja fokusa projekta ili URL repozitorija",
+        "placeholder": "npr. https://github.com/owner/repository ili opišite dijelove baze koda koje želite razumjeti i vizualizirati...",
+        "preparing": "Odlično – mapiramo vaš repozitorij. Registrirajte se i izgradimo ga.",
+        "required": "Područja fokusa projekta ili URL repozitorija su obavezni."
+      },
+      "harden": {
+        "eyebrow": "Kod → Spreman za produkciju",
+        "title": "Jačanje sigurnosti za produkciju",
+        "description": "Uvezite svoju bazu koda, mapirajte sustav, a zatim ga agenti recenzenti provjeravaju prema kontrolnom popisu spremnosti za produkciju: sigurnost, konfiguracija, pouzdanost, podaci, observabilnost, implementacija i više.",
+        "promptLabel": "Opišite konkretne sigurnosne ili arhitekturne zabrinutosti",
+        "placeholder": "npr. Kontrolni popis provjere za sigurnost, konfiguraciju, pouzdanost, podatke, observabilnost i spremnost za implementaciju...",
+        "preparing": "Odlično – pripremamo vaš pregled za produkciju. Registrirajte se i izgradimo ga.",
+        "required": "Sigurnosne ili arhitekturne zabrinutosti su obavezne."
+      },
+      "prototype": {
+        "eyebrow": "Ideja → Radni prototip",
+        "title": "Brzi prototip",
+        "description": "Opišite ideju i dobijte radni prototip izgrađen izravno sa strane razvoja. Jačanje sigurnosti za produkciju i dublji dizajn mogu uslijediti kasnije.",
+        "promptLabel": "Što prototip treba raditi?",
+        "placeholder": "Praćenje navika s dnevnim nizovima i ekranom tjednog pregleda",
+        "preparing": "Odlično – pripremamo vaš prototip. Registrirajte se i izgradimo ga.",
+        "required": "Opis onoga što prototip treba raditi je obavezan."
+      }
+    },
+    "noCard": "Bez kreditne kartice",
+    "seoH1": "Think4Ever pretvara vašu ideju ili vaš kod u živi nacrt.",
+    "seeHowItWorks": "Pogledajte kako radi",
+    "proofPre": "Timovi u tvrtkama",
+    "proofAnd": "i",
+    "proofPost": "prvo osmišljavaju, a tek onda grade uz Think4Ever.",
+    "proofLink": "Pročitajte njihove priče"
+  },
+  "nav": {
+    "language": "Jezik",
+    "product": "Proizvod",
+    "marketplace": "Marketplace",
+    "howItWorks": "Kako radi",
+    "howItWorksDesc": "Povežite, pregledajte, promijenite",
+    "codeToDesign": "Kod → Dizajn",
+    "codeToDesignDesc": "Obrnuti inženjering koda u vizuale",
+    "designToCode": "Dizajn → Kod",
+    "designToCodeDesc": "Pretvorite sustave u stvarni kod",
+    "integrations": "Integracije",
+    "resources": "Resursi",
+    "resourceLibrary": "Biblioteka resursa",
+    "library": "Biblioteka resursa",
+    "libraryDesc": "Istražite našu zbirku resursa.",
+    "resourceLibraryDesc": "Istražite našu zbirku resursa.",
+    "blog": "Blog",
+    "blogDesc": "Pročitajte najnovije vijesti i članke.",
+    "productVideos": "Videozapisi proizvoda",
+    "whitePapers": "White paperi i vodiči",
+    "docs": "Dokumentacija",
+    "faq": "Česta pitanja",
+    "faqDesc": "Često postavljana pitanja.",
+    "tutorialsBack": "Natrag na vodiče",
+    "recommendedTutorials": "Preporučeni vodiči",
+    "pricing": "Cijene",
+    "customers": "Korisnici",
+    "more": "Više",
+    "showcase": "Izlog",
+    "signIn": "Prijava",
+    "startFree": "Počnite besplatno",
+    "docsMenu": {
+      "onboardingTitle": "Uvođenje korisnika",
+      "onboardingDesc": "1 - Započnite s Think4ever.",
+      "designerTitle": "Think4ever Designer",
+      "designerDesc": "7 - Naučite mapirati sustave.",
+      "workspaceTitle": "Radni prostor korisnika",
+      "workspaceDesc": "2 - Upravljanje radnim prostorom",
+      "developerTitle": "Think4ever Developer",
+      "developerDesc": "8 - Tehnički vodič za developere.",
+      "createProjectTitle": "Izrada novog projekta",
+      "createProjectDesc": "3 - Izradite svoj novi projekt.",
+      "mcpTitle": "Think MCP",
+      "mcpDesc": "9 - Claude, Codex i Cursor.",
+      "reverseEngTitle": "Obrnuti inženjering postojećeg projekta",
+      "reverseEngDesc": "4 - Uvezite svoju postojeću bazu koda.",
+      "apiTitle": "Think API",
+      "apiDesc": "11 - Programatski upravljajte tokenima.",
+      "productionHardeningTitle": "Jačanje sigurnosti za produkciju",
+      "productionHardeningDesc": "5 - Procijenite spremnost projekta za produkciju.",
+      "portalTitle": "Think4ever Portal",
+      "portalDesc": "12 - Upravljajte nadzornom pločom tima",
+      "marketplaceTitle": "Marketplace",
+      "marketplaceDesc": "6 - Pronađite freelancere, zaposlite ili budite zaposleni.",
+      "vscodeTitle": "VS Code dodatak",
+      "vscodeDesc": "13 - Pristupite T4E-u unutar VS Codea.",
+      "gapAnalysisTitle": "Analiza praznina",
+      "gapAnalysisDesc": "10 - Pogledajte što je izgrađeno, a što nedostaje.",
+      "versionControlTitle": "Kontrola verzija",
+      "versionControlDesc": "14 - Povežite repozitorij i radite s granama."
+    },
+    "tutorialsMenu": {
+      "title": "Vodiči",
+      "designInThink": {
+        "title": "Dizajn u Thinku, kod u Claudeu",
+        "desc": "Povežite Claude Code i izgradite svoj projekt"
+      },
+      "designInThinkCodex": {
+        "title": "Dizajn u Thinku, kod u Codexu",
+        "desc": "Povežite OpenAI Codex i izgradite svoj projekt"
+      },
+      "vibeCodedProductionReady": {
+        "title": "Aplikacije izrađene vibe codingom spremne za produkciju",
+        "desc": "Ojačajte i provjerite AI-generirani kod za poduzeća"
+      },
+      "addCoDevelopers": {
+        "title": "Dodajte suradnike u razvoju i kolaboratore",
+        "desc": "Dodajte članove tima kao korisnike tvrtke"
+      },
+      "turnExistingCode": {
+        "title": "Pretvorite postojeći kod u živi nacrt",
+        "desc": "Analizirajte svoj repozitorij i izradite dizajnerske artefakte"
+      },
+      "buildFromIntent": {
+        "title": "Izgradite aplikaciju iz namjere",
+        "desc": "Krenite od poslovnog ishoda i izgradite aplikaciju"
+      },
+      "designArtifactsGuide": {
+        "title": "Stavite nacrt u pogon",
+        "desc": "Kako koristiti Think4Ever dizajnerske artefakte kroz cijeli SDLC"
+      },
+      "moveRocketApp": {
+        "title": "Prebacite svoju Rocket aplikaciju na Think4Ever",
+        "desc": "Donesite svoj Rocket kod i objavite ga prije 31. prosinca"
+      },
+      "moveAnythingApp": {
+        "title": "Prebacite svoju Anything aplikaciju na Think4Ever",
+        "desc": "Donesite svoju Anything aplikaciju i njezine Postgres zapise"
+      },
+      "postQuantumMigration": {
+        "title": "Migracija na postkvantnu sigurnost",
+        "desc": "Pronađite i zamijenite kriptografiju ranjivu na kvantna računala"
+      }
+    },
+    "apps": "Aplikacije",
+    "whatsNew": "Što je novo",
+    "whatsNewDesc": "Svaka nova značajka, mjesec po mjesec."
+  },
+  "hero": {
+    "eyebrow": "Naslijeđeni ili AI-generirani kod stvara slijepe točke koje nitko ne vidi.",
+    "titlePrefix": "Razumite sustav. ",
+    "titleHighlight": "Mijenjajte ga s povjerenjem.",
+    "subtitle": "Pretvorite bazu koda u zajedničku, pregledivu kartu sustava u nekoliko minuta – a zatim svaku promjenu držite usklađenom s poslovnom namjerom.",
+    "ctaPrimary": "Analizirajte projekt →",
+    "ctaSecondary": "Pogledajte demo ↗",
+    "micro": "Bez kreditne kartice · Zadržite svoje postojeće alate za kodiranje",
+    "cardOneBadge": "KOD → DIZAJN",
+    "cardOneTitle": "Razumite i vizualizirajte svoj sustav.",
+    "cardOneRepoTag": "POSTOJEĆI PROJEKT",
+    "cardOneRepoName": "appointment-platform",
+    "cardOneBlueprintTag": "ŽIVI NACRT",
+    "cardOneBlueprintName": "Povezani sustav",
+    "cardTwoBadge": "DIZAJN → KOD",
+    "cardTwoTitle": "Gradite sustave vjerne poslovnoj namjeri.",
+    "cardTwoIntentTag": "ODOBRENI CILJ",
+    "cardTwoIntentName": "Povrati ostaju provjerljivi i vidljivi kupcu.",
+    "cardTwoImplTag": "IMPLEMENTACIJA",
+    "cardTwoImplName": "Pravilo, tijek rada i kriteriji prihvaćanja",
+    "cardTwoStatus": "✓ cilj sačuvan",
+    "tabOne": "KOD → DIZAJN",
+    "tabTwo": "DIZAJN → KOD",
+    "cardOneFooter": "Živa karta repozitorija sinkronizirana u stvarnom vremenu",
+    "cardTwoFooter": "Odobrena namjera provodi se prije izvršenja koda",
+    "nodeBooking": "Rezervacija",
+    "nodePayments": "Plaćanja",
+    "nodeRefundRule": "Pravilo povrata",
+    "nodeUI": "UI",
+    "watchDemo": "Pogledajte demo"
+  },
+  "problem": {
+    "eyebrow": "Jaz u kontekstu",
+    "title": "AI piše kod brže nego što ga vaš tim može razumjeti. Sa svakim sprintom",
+    "card1Tag": "Resetiranje konteksta",
+    "card1Title": "Svaki zadatak počinje od fragmenata",
+    "card1Desc": "Svaka sesija agenta rekonstruira samo dio sustava.",
+    "card2Tag": "Timovi vide različite slike",
+    "card2Title": "Znanje živi na različitim mjestima",
+    "card2Desc": "Kod, tijekovi rada i poslovne odluke međusobno se udaljavaju.",
+    "card3Tag": "Utjecaj se pokaže kasno",
+    "card3Title": "Lokalna promjena postaje promjena sustava",
+    "card3Desc": "Jedna odluka može promijeniti API-je, podatke, tijekove rada, UI i testove.",
+    "titleHighlight": "jaz raste."
+  },
+  "productModel": {
+    "eyebrow": "Živi nacrt",
+    "title": "Jedan sustav.",
+    "subtitle": "Arhitektura za inženjering. Tijekovi rada za operacije. Poslovna pravila za proizvod. Jedan povezan model ispod svega.",
+    "persp1Tag": "INŽENJERING",
+    "persp1Title": "Arhitektura i ovisnosti",
+    "persp2Tag": "PROIZVOD",
+    "persp2Title": "Korisnička putovanja i poslovna pravila",
+    "persp3Tag": "OPERACIJE",
+    "persp3Title": "Tijekovi rada i iznimke",
+    "persp4Tag": "ARHITEKTURA I PODACI",
+    "persp4Title": "Servisi, API-ji i tokovi informacija",
+    "centerTag": "ŽIVI NACRT",
+    "centerTitle": "Zajednički kontekst koji ostaje uz sustav.",
+    "titleHighlight": "Svaka perspektiva."
+  },
+  "values": {
+    "card1Tag": "Jasnoća",
+    "card1Title": "Vidite kako radi cijeli sustav.",
+    "card1Desc": "Dajte svakoj ulozi prikaz koji joj treba, povezan s istim izvorom razumijevanja.",
+    "card2Tag": "Koherentnost",
+    "card2Title": "Svaku promjenu držite vjernom namjeri.",
+    "card2Desc": "Usporedite predloženu implementaciju s odobrenim poslovnim pravilima i vidite njezin utjecaj na cijeli sustav.",
+    "card3Tag": "Kontrola",
+    "card3Title": "Odaberite kako se posao obavlja.",
+    "card3Desc": "Održavajte pregledani kontekst dosljednim kroz alate za kodiranje, modele i izvršna okruženja.",
+    "compatTitle": "Zadržite svoje alate za kodiranje.",
+    "compatDesc": "Dijelite isti pregledani kontekst s Claude Codeom, Codexom, Cursorom, Windsurfom i drugim MCP klijentima."
+  },
+  "coherence": {
+    "eyebrow": "Koherentnost na djelu",
+    "titlePrefix": "Odobrite namjeru. ",
+    "titleHighlight": "Vidite utjecaj prije izvršenja.",
+    "subtitle": "Vidite kada predložena promjena proturječi odobrenom pravilu – i na što još utječe.",
+    "approvedTag": "ODOBRENA POSLOVNA NAMJERA",
+    "approvedTitle": "Otpremite narudžbe tek nakon potvrde plaćanja.",
+    "approvedDesc": "",
+    "proposedTag": "PREDLOŽENA IMPLEMENTACIJA",
+    "proposedTitle": "Pustite narudžbe na otpremu čim završi naplata.",
+    "proposedDesc": "",
+    "alertTag": "PROVJERA KOHERENTNOSTI",
+    "alertTitle": "Ova promjena proturječi odobrenoj namjeri.",
+    "alertDesc": "Riješite odluku prije izvršenja.",
+    "impactTag": "UTJECAJ PROMJENE",
+    "impactTitle": "Na što ova promjena utječe",
+    "nodes": [
+      "Politika povrata",
+      "API za plaćanja",
+      "Korisničko sučelje",
+      "Obavijesti",
+      "Testovi prihvaćanja"
+    ]
+  },
+  "persistent": {
+    "eyebrow": "Trajni kontekst za ljude i agente",
+    "title": "Razumite u Think4Everu. Kodirajte bilo gdje.",
+    "subtitle": "Dajte svakom agentu za kodiranje isti pregledani kontekst sustava."
+  },
+  "howItWorks": {
+    "eyebrow": "Kako radi",
+    "title": "Povežite. Pregledajte.",
+    "step1Num": "KORAK 1",
+    "step1Title": "Povežite",
+    "step1Desc": "Povežite repozitorij ili učitajte projekt.",
+    "step2Num": "KORAK 2",
+    "step2Title": "Pregledajte",
+    "step2Desc": "Potvrdite kartu sustava s ljudima koji ga poznaju.",
+    "step3Num": "KORAK 3",
+    "step3Title": "Promijenite",
+    "step3Desc": "Gradite u Think4Everu ili prenesite odobreni kontekst u svog agenta za kodiranje.",
+    "titleHighlight": "Promijenite."
+  },
+  "demo": {
+    "eyebrow": "Pogledajte proizvod",
+    "title": "Pogledajte kako Think4Ever radi u",
+    "subtitle": "Pogledajte kako postojeći projekt postaje model sustava koji se može istražiti, a zatim kako pregledana namjera sustava vodi implementaciju.",
+    "btnCodeToDesign": "Kod → Dizajn",
+    "btnDesignToCode": "Dizajn → Kod",
+    "titleHighlight": "oba smjera."
+  },
+  "cta": {
+    "title": "Učitajte bazu koda koje se bojite.",
+    "subtitle": "U nekoliko minuta vidjet ćete kako zapravo radi – i čega bi se svaka promjena dotakla.",
+    "btn": "Analizirajte projekt →"
+  },
+  "footer": {
+    "privacy": "Privatnost",
+    "terms": "Uvjeti",
+    "contact": "Kontakt",
+    "faq": "Česta pitanja",
+    "trust": "Povjerenje i sigurnost",
+    "copyright": "© 2026 Think4Ever™"
+  },
+  "howItWorksPage": {
+    "heroEyebrow": "Kako radi",
+    "heroTitlePrefix": "Od koda do zajedničkog razumijevanja ",
+    "heroTitleHighlight": "i koherentne promjene.",
+    "heroSubtitle": "Povežite postojeći projekt ili definirajte što treba izgraditi. Pregledajte jednu kartu sustava, a zatim je mijenjajte uz zajednički kontekst.",
+    "heroCtaPrimary": "Počnite besplatno →",
+    "heroCtaSecondary": "Istražite Kod → Dizajn",
+    "heroMicro": "Bez kreditne kartice · Zadržite svoj editor, stack i alate za kodiranje",
+    "twoWaysEyebrow": "Dva ulaza",
+    "twoWaysTitle": "Krenite od koda ili od namjere.",
+    "twoWaysSubtitle": "Oba puta vode do jednog živog nacrta: zajedničkog konteksta za ljude i agente za kodiranje.",
+    "explorePath1": "Istražite Kod → Dizajn",
+    "explorePath2": "Istražite Dizajn → Kod",
+    "path1Tag": "Kod → Dizajn",
+    "path1Title": "Analizirajte postojeći projekt",
+    "path1Desc": "Povežite repozitorij ili učitajte projekt. Think4Ever mapira strukturu, ovisnosti, tijekove rada i pravila.",
+    "path1Pills": [
+      "arhitektura",
+      "ovisnosti",
+      "poslovni tijekovi"
+    ],
+    "path1BlogLink": "Pogledajte pet prikaza koje inženjeri trebaju prije mijenjanja baze koda",
+    "path2Tag": "Dizajn → Kod",
+    "path2Title": "Definirajte novi sustav",
+    "path2Desc": "Zabilježite ciljeve, uloge, tijekove rada, pravila i kriterije prihvaćanja prije koda.",
+    "path2Pills": [
+      "poslovna namjera",
+      "odluke",
+      "kriteriji prihvaćanja"
+    ],
+    "controlEyebrow": "Kontrolna točka",
+    "controlTitle": "Odobrite namjeru. Vidite utjecaj prije izvršenja.",
+    "controlSubtitle": "Usporedite predloženu implementaciju s odobrenim pravilima i otkrijte na što još promjena utječe.",
+    "controlList": [
+      "Učinite skrivene pretpostavke vidljivima",
+      "Riješite sukobe između namjere i implementacije",
+      "Dajte agentima za kodiranje utemeljen kontekst"
+    ],
+    "approvedTag": "Odobreno poslovno pravilo",
+    "approvedRule": "Povrati zahtijevaju pregled u roku od 24 sata",
+    "divergence": "Implementacija predlaže 48 sati – potreban je pregled",
+    "proofPills": [
+      "Ljudska odluka",
+      "Ažurirani kriteriji",
+      "Kontekst za agente"
+    ],
+    "ctaTitle": "Počnite s jednim stvarnim projektom.",
+    "ctaSubtitle": "Vidite sustav iza koda prije nego što agentu date da ga mijenja.",
+    "metaTitle": "Kako radi Think4Ever – od koda ili namjere do živog nacrta",
+    "metaDesc": "Saznajte kako Think4Ever povezuje kod i dizajn: krenite od postojeće baze koda ili poslovne namjere, izradite živi nacrt i precizno vodite AI promjene."
+  },
+  "codeToDesignPage": {
+    "metaTitle": "Vizualizirajte bilo koju bazu koda: arhitektura iz koda | Think4Ever",
+    "metaDesc": "Uvezite repozitorij i dobijte uvijek aktualnu kartu arhitekture, ovisnosti, tijekova rada i poslovnih pravila. Razumite bilo koju bazu koda u nekoliko minuta.",
+    "heroEyebrow": "Kod → Dizajn",
+    "heroTitlePrefix": "Razumite i vizualizirajte bilo koju bazu koda ",
+    "heroTitleHighlight": "u nekoliko minuta.",
+    "heroSubtitle": "Pretvorite datoteke u zajedničku kartu sustava – arhitekturu, tijekove rada, ovisnosti i poslovna pravila – prije nego itko promijeni kod.",
+    "heroCtaPrimary": "Počnite besplatno →",
+    "heroCtaSecondary": "Pogledajte demo proizvoda ↗",
+    "seeSystemEyebrow": "Vidite sustav",
+    "seeSystemTitle": "Vidite sustav – a ne još jedan sažetak koda.",
+    "seeSystemSubtitle": "Think4Ever povezuje strukturu i ponašanje raspršeno po repozitoriju u jedan model koji se može pregledati.",
+    "seeSystemLinkText": "Saznajte što bi dobra vizualizacija baze koda trebala prikazati",
+    "seeSystemList": [
+      "Arhitektura i granice servisa",
+      "Ovisnosti i kretanje podataka",
+      "Poslovni tijekovi i pravila",
+      "Utjecaj promjene na cijeli sustav"
+    ],
+    "whereHelpsEyebrow": "Gdje pomaže",
+    "whereHelpsTitle": "Razumite utjecaj promjene prije nego što je napravite.",
+    "card1Tag": "Uvođenje",
+    "card1Title": "Brže se snađite",
+    "card1Desc": "Dajte inženjerima kartu sustava umjesto još jednog kruga arheologije repozitorija.",
+    "card2Tag": "Modernizacija",
+    "card2Title": "Otkrijte utjecaj na cijeli sustav",
+    "card2Desc": "Vidite ovisnosti, tijekove rada i pravila kojih bi se predložena promjena mogla dotaknuti.",
+    "card3Tag": "Spremnost za agente",
+    "card3Title": "Dajte agentima sustav",
+    "card3Desc": "Prenesite pregledani kontekst sustava u agenta za kodiranje koji vaš tim već koristi.",
+    "quote": "Generirano razumijevanje postaje korisno kada ga tim može pregledati, ispraviti i iskoristiti za vođenje sljedeće promjene.",
+    "proofPills": [
+      "Pregled pristupa repozitoriju",
+      "Ljudski pregled",
+      "Zadržite svoj editor i stack"
+    ],
+    "ctaTitle": "Prestanite nagađati kako projekt radi.",
+    "ctaSubtitle": "Povežite jedan stvarni projekt i pregledajte sustav iza koda."
+  },
+  "designToCodePage": {
+    "metaTitle": "Razvoj vođen specifikacijom za Claude Code, Codex i Cursor | Think4Ever",
+    "metaDesc": "Pretvorite odobrenu poslovnu namjeru u živu specifikaciju, a zatim gradite u Think4Everu ili sa svojim agentom za kodiranje putem Think MCP-a.",
+    "heroEyebrow": "Dizajn → Kod",
+    "heroTitlePrefix": "Pretvorite odobrenu namjeru u ",
+    "heroTitleHighlight": "koherentnu implementaciju.",
+    "heroSubtitle": "Definirajte što mora biti istina, pregledajte to s ljudima koji su za to odgovorni, a zatim gradite uz zajednički kontekst.",
+    "heroCtaPrimary": "Počnite besplatno →",
+    "heroCtaSecondary": "Pogledajte demo proizvoda ↗",
+    "coherenceEyebrow": "Koherentnost",
+    "coherenceTitle": "Agentima treba više od prompta.",
+    "coherenceSubtitle": "Dajte im odobrena pravila, veze i kriterije prihvaćanja prije početka implementacije.",
+    "coherenceList": [
+      "Pregledajte ciljeve i poslovna pravila",
+      "Učinite arhitekturne odluke eksplicitnima",
+      "Povežite kriterije prihvaćanja s implementacijom",
+      "Riješite odstupanja prije izvršenja"
+    ],
+    "handoffEyebrow": "Pregledana primopredaja",
+    "handoffTitle": "Odobrite sustav. Gradite u alatu koji odaberete.",
+    "step1Num": "01",
+    "step1Title": "Definirajte namjeru",
+    "step1Desc": "Zabilježite cilj, uloge, tijekove rada, pravila i kriterije prihvaćanja.",
+    "step2Num": "02",
+    "step2Title": "Pregledajte sustav",
+    "step2Desc": "Neka inženjerski i poslovni vlasnici odobre isti sustav prije nego što kod postane jedina istina.",
+    "step3Num": "03",
+    "step3Title": "Mijenjajte uz kontekst",
+    "step3Desc": "Gradite u Think4Everu ili prenesite odobreni kontekst u agenta za kodiranje kompatibilnog s MCP-om.",
+    "ctaTitle": "Dajte svom agentu za kodiranje cijeli sustav.",
+    "ctaSubtitle": "Počnite od cilja. Pregledajte nacrt. Zatim gradite."
+  },
+  "integrationsPage": {
+    "metaTitle": "Integracije – Think4Ever MCP, agenti za kodiranje i alati za developere",
+    "metaDesc": "Prenesite pregledani kontekst sustava iz Think4Evera u Claude Code, Codex, Cursor, Windsurf i druge alate kompatibilne s MCP-om.",
+    "heroEyebrow": "Integracije",
+    "heroTitlePrefix": "Dajte svakom agentu za kodiranje ",
+    "heroTitleHighlight": "isti kontekst sustava.",
+    "heroSubtitle": "Zadržite razumijevanje stabilnim dok se agenti, modeli i editori mijenjaju.",
+    "heroCtaPrimary": "Počnite besplatno →",
+    "heroCtaSecondary": "Pogledajte vodiče za integraciju ↗",
+    "chooseEyebrow": "Odaberite vezu",
+    "chooseTitle": "Kontekst treba nadživjeti sesiju agenta.",
+    "card1Tag": "Think MCP",
+    "card1Title": "Kontekst sustava putem MCP-a",
+    "card1Desc": "Izložite pregledani nacrt podržanim MCP klijentima prije nego što planiraju ili mijenjaju kod.",
+    "card1List": [
+      "Claude Code",
+      "Codex",
+      "Cursor i Windsurf"
+    ],
+    "card2Tag": "VS Code",
+    "card2Title": "Razumijevanje u editoru",
+    "card2Desc": "Približite kartu sustava razvojnom radu putem Think4Ever ekstenzije.",
+    "card2List": [
+      "Ostanite u postojećem editoru",
+      "Koristite pregledani kontekst",
+      "Bez zamjene radnog toka"
+    ],
+    "card3Tag": "Think API",
+    "card3Title": "Povežite svoj radni tijek",
+    "card3Desc": "Koristite Think4Ever API-je i točke integracije za povezivanje projekata, alata i poslovnih procesa poduzeća.",
+    "card3List": [
+      "Prilagođeni tijekovi rada",
+      "Projektni sustavi",
+      "Integracija u poduzeću"
+    ],
+    "modelsEyebrow": "Izbor modela",
+    "modelsTitle": "Birajte modele bez gubitka sustava.",
+    "modelsSubtitle": "Držite pregledani kontekst neovisnim o bilo kojem modelu ili harnessu; koristite frontier ili open-weight modele tamo gdje svaki odgovara.",
+    "model1Tag": "Frontier",
+    "model1Title": "Duboko zaključivanje",
+    "model1Desc": "Primijenite tamo gdje su važne nejasnoće i prosudba na razini sustava.",
+    "model2Tag": "Open weight",
+    "model2Title": "Ponovljiv rad",
+    "model2Desc": "Koristite tamo gdje zadatak i operativne kontrole to podržavaju.",
+    "ctaTitle": "Zadržite svoje alate. Poboljšajte njihov kontekst.",
+    "ctaSubtitle": "Povežite projekt, pregledajte nacrt i prenesite ga u svoj radni tijek kodiranja."
+  },
+  "discoverRole": {
+    "eyebrow": "Za koga je",
+    "title": "Otkrijte svoju",
+    "highlight": "ulogu",
+    "coverCount": "6",
+    "coverWord": "uloga",
+    "coverText": "kojima treba Think4Ever, a još to ne znaju.",
+    "coverCta": "Pronađite svoju",
+    "roleLabel": "Uloga",
+    "useLabel": "Kako koriste Think4Ever",
+    "roles": [
+      {
+        "name": "Voditelji proizvoda",
+        "who": "Vlasnici proizvoda, poslovni analitičari, voditelji isporuke",
+        "desc": "Odobrite namjeru. Znajte da je izgrađena.",
+        "question": "„Hoće li ono što se isporuči odgovarati onome što smo odobrili?”",
+        "openFirst": [
+          "Zahtjevi",
+          "Poslovni tijekovi",
+          "Poslovna pravila",
+          "UI dizajni"
+        ],
+        "routine": [
+          "Odobrite zahtjeve i odznačite ono što je izvan opsega.",
+          "Prođite glavne tijekove i s dionicima kliknite kroz pregled UI-ja.",
+          "Pregledajte težinu svakog pravila i ponašanje pri kršenju, a zatim odobrite plan izrade po fazama."
+        ],
+        "outcome": "Ono što se isporuči odgovara onome što je odobreno, uz manje kasnih iznenađenja i sljedivu liniju od pravila do koda.",
+        "caption": "Pregled zahtjeva u Think4Everu: ciljevi, korisničke uloge i epici, svaki s kvačicom."
+      },
+      {
+        "name": "Developeri",
+        "who": "Inženjeri koji rade s Claude Codeom, Cursorom, Codexom i drugim agentima",
+        "desc": "Prestanite svakom agentu iznova objašnjavati svoj proizvod.",
+        "question": "„Zašto svakom agentu iznova objašnjavam ovaj proizvod?”",
+        "openFirst": [
+          "Karta koncepta i sažeci",
+          "Podatkovni objekti",
+          "Poslovna pravila",
+          "UI dizajni"
+        ],
+        "routine": [
+          "Jednom povežite Claude Code, Cursor ili Codex s projektom putem MCP-a.",
+          "Zatražite od agenta da prije pisanja koda povuče koncept, shemu i pravila.",
+          "Kod naslijeđenog repozitorija prvo pročitajte sažetke blokova i tijekove."
+        ],
+        "outcome": "Manje ponovnog promptanja i prerade, agenti koji prestaju izmišljati sheme te uvođenje u nepoznati kod bez čitanja redak po redak, u editoru koji već koristite.",
+        "caption": "Think MCP poslužitelj isporučuje nacrt u VS Code, Cursor, Codex, Gemini CLI i Claude Code."
+      },
+      {
+        "name": "Softverski arhitekti",
+        "who": "Arhitekti i tehnički voditelji",
+        "desc": "Vaša arhitektura, provedena kroz svakog agenta.",
+        "question": "„Kako sačuvati dizajn netaknutim kad kod piše deset agenata?”",
+        "openFirst": [
+          "Tehnička arhitektura",
+          "Podatkovni objekti",
+          "Karte integracija",
+          "Karta koncepta"
+        ],
+        "routine": [
+          "Pregledajte arhitekturu po slojevima i ERD prije početka izrade.",
+          "Povežite agente tima putem MCP-a da svi čitaju iste ugovore.",
+          "Provjerite utjecaj u nacrtu prije odobravanja promjene i pokrenite jačanje sigurnosti prije svakog izdanja."
+        ],
+        "outcome": "Arhitektura koja se provodi, a ne samo dokumentira, te sigurno refaktoriranje i modernizacija naslijeđenih sustava.",
+        "caption": "Tehnička arhitektura po slojevima, svaki blok povezan sa svojim izvornim datotekama."
+      },
+      {
+        "name": "Poslovni čelnici",
+        "who": "CEO, CIO, CTO, CFO",
+        "desc": "Skalirajte razvoj uz AI bez gubitka kontrole nad onim što se gradi.",
+        "question": "„Dobivamo li kontrolu i povrat za ono što trošimo na razvoj uz AI?”",
+        "openFirst": [
+          "Izvješće o spremnosti za produkciju",
+          "Dokumenti zahtjeva",
+          "Faze plana razvoja"
+        ],
+        "routine": [
+          "Provjerite ocjenu spremnosti na svakom kandidatu za izdanje.",
+          "Pročitajte sažetak koncepta za programe koje sponzorirate.",
+          "Tražite faze plana razvoja prije proračuna, a ne nakon njega."
+        ],
+        "outcome": "Jedan uređen zapis kroz timove, dobavljače i agente, znanje koje ostaje u tvrtki i dokazi spremni kada ih zatraže revizori ili kupci.",
+        "caption": "Izvješće o spremnosti za produkciju s ocjenom spremnosti 57 te neuspjelim, upozoravajućim i prošlim provjerama."
+      },
+      {
+        "name": "Konzultantski partneri",
+        "who": "Integratori sustava i partneri za isporuku",
+        "desc": "Od početka do primopredaje, bez gubitka konteksta.",
+        "question": "„Kako isporučiti uređen rezultat i uredno ga predati?”",
+        "openFirst": [
+          "Funkcionalna arhitektura",
+          "Dokumenti zahtjeva",
+          "Plan izrade"
+        ],
+        "routine": [
+          "Mapirajte postojeći sustav klijenta u prvom tjednu.",
+          "Dogovorite opseg i faze na nacrtu, a ne na slajdovima.",
+          "Predajte nacrt i obnovljene specifikacije zajedno s kodom."
+        ],
+        "outcome": "Ponovljiva metoda isporuke koju možete prodavati kao ishod: razumjeti, zapisati, izgraditi, urediti. Znanje se prenosi klijentu umjesto da ode s timom.",
+        "caption": "Plan izrade koji se može pregledati: svaki korak navodi stranice, API-je i podatke koje gradi te agenta koji ga gradi."
+      },
+      {
+        "name": "Osiguranje kvalitete (QA)",
+        "who": "QA, sigurnost, rizik i usklađenost",
+        "desc": "Pregledajte sustav, a ne samo promjene koda.",
+        "question": "„Što je ovo trebalo raditi i mogu li dokazati da to radi?”",
+        "openFirst": [
+          "Poslovni tijekovi",
+          "Poslovna pravila",
+          "Uloge i dopuštenja",
+          "Izvješće o spremnosti"
+        ],
+        "routine": [
+          "Izvedite testne slučajeve iz putova neuspjeha tijeka i kršenja pravila.",
+          "Testirajte pristup po jednu ulogu prema matrici dopuštenja.",
+          "Koristite dijagrame tokova podataka, sigurnosne dijagrame i izvješće o jačanju sigurnosti kao dokaz pregleda."
+        ],
+        "outcome": "Dokumentacija, tokovi podataka i povezana pravila za kod koji niste napisali te nalazi rangirani po težini umjesto zakopani u zapisniku skeniranja.",
+        "caption": "Poslovna pravila običnim jezikom i kao izrazi, s težinom i onim što se događa pri kršenju."
+      }
+    ],
+    "sub": "Jedan živi nacrt, šest ulaza. Zahtjevi, tijekovi, pravila, podaci, arhitektura i ekrani ostaju povezani, a svaka uloga kreće od prikaza koji odgovara na njezino pitanje.",
+    "coverBody": "Od sponzora koji odobrava do agenta koji piše kod, svi rade iz istog pregledanog zapisa.",
+    "guideLink": "Pročitajte: Stavite nacrt u pogon",
+    "panelAlt": "Sažetak Concept Ready: 75 stavki nacrta izrađeno iz jednog odlomka namjere",
+    "moreLabel": "Pogledajte njihov prvi klik",
+    "openFirstLabel": "U živom nacrtu prvo otvorite",
+    "routineLabel": "Kratka rutina",
+    "outcomeLabel": "Što dobivaju",
+    "startFree": "Počnite besplatno",
+    "fullPlaybook": "Cijeli priručnik",
+    "close": "Zatvori"
+  },
+  "pricingPage": {
+    "metaTitle": "Cijene Think4Evera – bez pretplate, plaćate što koristite",
+    "metaDesc": "Cijene Think4Evera: počnite besplatno, bez pretplate. 90 kredita mjesečno po projektu koji zadržite, plus AI koji koristite. Think New za pojedince, Think Big za do 25 osoba.",
+    "heroEyebrow": "Cijene",
+    "heroTitlePrefix": "Počnite s projektom ",
+    "heroTitleHighlight": "koji se bojite dirati",
+    "heroSubtitle": "Analizirajte sustav, pregledajte nacrt i vidite utjecaj promjena. Počnite besplatno, a zatim kupujte kredite prema potrebi. Gradite sami s Think Newom ili uključite cijeli tim u jedan radni prostor s Think Bigom.",
+    "heroNoFee": "Bez pretplate. Plaćate projekte koje zadržite i AI koji koristite.",
+    "heroCtaPrimary": "Počnite besplatno →",
+    "heroMicro": "Za besplatni plan nije potrebna kreditna kartica",
+    "noFee": "Bez mjesečne naknade za pretplatu",
+    "plan1Tag": "THINK FREE",
+    "plan1Name": "Think Free",
+    "plan1Price": "Besplatno",
+    "plan1Desc": "Izgradite, proširite ili modernizirajte nešto stvarno prije nego što potrošite i lipu.",
+    "plan1Limits": [
+      {
+        "val": "1",
+        "label": "Korisnik"
+      },
+      {
+        "val": "1",
+        "label": "Projekt"
+      },
+      {
+        "val": "500",
+        "label": "Kredita"
+      }
+    ],
+    "plan1List": [
+      "500 kredita za orkestraciju, jednokratno",
+      "Vaš 1 projekt je besplatan",
+      "Izgradite novo, proširite postojeće, modernizirajte naslijeđeno",
+      "Povežite Claude Code, Cursor ili Codex putem MCP-a",
+      "BYOK (donesite vlastiti model)",
+      "Nadogradite kada prerastete besplatna ograničenja"
+    ],
+    "plan1Btn": "Počnite besplatno",
+    "plan2Tag": "THINK NEW",
+    "plan2Badge": "POPULARNO",
+    "plan2Name": "Think New",
+    "plan2Price": "0,05 $/kredit",
+    "plan2Desc": "Za samostalne developere, freelancere i osnivače startupa.",
+    "plan2FeeNote": "Plaćate projekte koje zadržite i AI koji koristite. Svaki projekt: 90 kredita mjesečno (4,50 $)",
+    "plan2Limits": [
+      {
+        "val": "1",
+        "label": "Korisnik"
+      },
+      {
+        "val": "10",
+        "label": "Projekata"
+      }
+    ],
+    "plan2PacksLabel": "Paketi kredita po 0,05 $ za kredit",
+    "plan2Packs": [
+      {
+        "price": "25 $",
+        "credits": "500 kredita"
+      },
+      {
+        "price": "50 $",
+        "credits": "1.000 kredita"
+      },
+      {
+        "price": "75 $",
+        "credits": "1.500 kredita"
+      },
+      {
+        "price": "100 $",
+        "credits": "2.000 kredita"
+      }
+    ],
+    "plan2List": [
+      "Vaš vlastiti radni prostor tvrtke",
+      "Izgradite novo, proširite postojeće, modernizirajte naslijeđeno",
+      "Povežite Claude Code, Cursor ili Codex putem MCP-a",
+      "BYOK (donesite vlastiti model)",
+      "Kupljeni krediti se prenose"
+    ],
+    "plan2Btn": "Nabavite Think New",
+    "plan3Tag": "THINK BIG",
+    "plan3Badge": "ZA TIMOVE",
+    "plan3Name": "Think Big",
+    "plan3Price": "0,06 $/kredit",
+    "plan3Desc": "Za timove developera koji zajedno isporučuju u jednom zajedničkom radnom prostoru.",
+    "plan3FeeNote": "Plaćate projekte koje zadržite i AI koji koristite. Svaki projekt: 90 kredita mjesečno (5,40 $)",
+    "plan3Limits": [
+      {
+        "val": "25",
+        "label": "Korisnika"
+      },
+      {
+        "val": "25",
+        "label": "Projekata"
+      }
+    ],
+    "plan3PacksLabel": "Paketi kredita po 0,06 $ za kredit",
+    "plan3Packs": [
+      {
+        "price": "180 $",
+        "credits": "3.000 kredita"
+      },
+      {
+        "price": "360 $",
+        "credits": "6.000 kredita"
+      },
+      {
+        "price": "480 $",
+        "credits": "8.000 kredita"
+      },
+      {
+        "price": "960 $",
+        "credits": "16.000 kredita"
+      }
+    ],
+    "plan3List": [
+      "Sve iz Think Newa, za cijeli tim",
+      "Jedan radni prostor tvrtke s 25 zajedničkih projekata",
+      "Paketi kredita u jednom zajedničkom fondu",
+      "Dodajte korisnike tvrtke s ulogama i pristupom po projektu",
+      "Administratorske kontrole i ograničenja potrošnje",
+      "Svaki član kodira paralelno putem MCP-a",
+      "Prioritetna orkestracija sustava",
+      "Kupljeni krediti se prenose"
+    ],
+    "plan3Btn": "Nabavite Think Big",
+    "plan4Tag": "THINK BLUE",
+    "plan4Name": "Think Blue",
+    "plan4Price": "Po dogovoru",
+    "plan4Desc": "Za organizacije sa složenim okruženjima, većim opsegom i prilagođenom implementacijom.",
+    "plan4Limits": [
+      {
+        "val": "Po dogovoru",
+        "label": "Korisnika"
+      },
+      {
+        "val": "Po dogovoru",
+        "label": "Projekata"
+      },
+      {
+        "val": "Po dogovoru",
+        "label": "Kredita"
+      }
+    ],
+    "plan4List": [
+      "Skaliranje na timove u poduzećima",
+      "Opcije privatne implementacije",
+      "Prilagođeni fondovi potrošnje i kontrola troškova",
+      "Stage gateovi i ocjenjivanje pouzdanosti",
+      "Posvećena podrška i uvođenje"
+    ],
+    "plan4Btn": "Kontaktirajte prodaju",
+    "howEyebrow": "Kako radi",
+    "howTitle": "Jedna tvrtka. Jedan radni prostor.",
+    "howHighlight": "Jedan fond kredita.",
+    "howSubtitle": "Think New i Think Big su računi tvrtke. Vaši projekti, korisnici i krediti žive zajedno u vašem radnom prostoru, pa ništa nije raspršeno po osobnim računima.",
+    "howSteps": [
+      {
+        "num": "1",
+        "title": "Registrirajte se",
+        "desc": "Osoba koja se registrira postaje administrator tvrtke."
+      },
+      {
+        "num": "2",
+        "title": "Dobijte svoj radni prostor",
+        "desc": "Vaša tvrtka dobiva vlastiti poslužitelj. Svi njezini projekti, korisnici i krediti žive tamo."
+      },
+      {
+        "num": "3",
+        "title": "Kupite paket kredita",
+        "desc": "Odaberite paket kada trebate kredite. Svaki projekt troši 90 kredita mjesečno, AI rad troši kredite prema korištenju, a krediti koje kupite se prenose."
+      },
+      {
+        "num": "4",
+        "title": "Dodajte svoj tim",
+        "desc": "Na Think Bigu administrator dodaje korisnike tvrtke, bira ulogu svake osobe i određuje koje projekte smije otvoriti. Svi crpe iz zajedničkih kredita."
+      }
+    ],
+    "teamsEyebrow": "Think Big",
+    "teamsHeadingHighlight": "Think Big:",
+    "teamsTitle": "Izgrađen za timove koji rade na istom sustavu",
+    "teamsSubtitle": "Odvojeni računi znače odvojene radne prostore, podijeljene kredite i projekte koje nitko drugi ne može otvoriti. Think Big stavlja cijeli tim na jedan živi nacrt.",
+    "teamsValues": [
+      {
+        "title": "Jedan zajednički nacrt po projektu",
+        "desc": "Svi rade iz istih koncepata, tijekova, pravila i ekrana, pa se dizajni ne razilaze."
+      },
+      {
+        "title": "Uloge i pristup po projektu",
+        "desc": "Svakoj osobi dodijelite ulogu poput Developera, Voditelja projekta ili QA inženjera i otvorite samo projekte koji su joj potrebni. Svakoga možete odmah deaktivirati."
+      },
+      {
+        "title": "Zajednički krediti s ograničenjima administratora",
+        "desc": "Zaposleniji članovi troše više, a mirniji manje, pa krediti ne stoje zaglavljeni na tuđem računu."
+      },
+      {
+        "title": "Paralelno kodiranje s vašim alatima",
+        "desc": "Svaki član povezuje vlastitu sesiju Claude Codea, Cursora ili Codexa s istim projektom putem Think MCP poslužitelja."
+      },
+      {
+        "title": "Uključite freelancere kada vam trebaju",
+        "desc": "Zaposlite putem Think4Ever Marketplacea i dajte freelancerima ograničen pristup vašim projektima koji završava s ugovorom."
+      }
+    ],
+    "teamsSideCard": {
+      "title": "Tim od 8 osoba, na dva načina",
+      "desc": "Što vaš tim dobiva s odvojenim Think New računima u usporedbi s jednim Think Big radnim prostorom.",
+      "col1": {
+        "title": "8 × Think New",
+        "workspaces": "8 odvojenih",
+        "credits": "Podijeljeni na 8 računa",
+        "projects": "Svaki zaključan za jednu osobu",
+        "admin": "Nema za cijeli tim",
+        "price": "0,05 $"
+      },
+      "col2": {
+        "title": "Think Big",
+        "workspaces": "1 zajednički",
+        "credits": "Jedan zajednički fond",
+        "projects": "25, otvoreno cijelom timu",
+        "admin": "Uloge, pristup, ograničenja",
+        "price": "0,06 $"
+      }
+    },
+    "labelWorkspaces": "Radni prostori",
+    "labelCredits": "Krediti",
+    "labelProjects": "Projekti",
+    "labelAdmin": "Administrator",
+    "labelPrice": "Cijena po kreditu",
+    "labelShared": "Zajednički",
+    "estimateEyebrow": "Procijenite svoj trošak",
+    "estimateTitle": "Pogledajte koliko biste plaćali mjesečno",
+    "estimateSubtitle": "Odaberite koliko projekata zadržavate i koliko AI rada obavljate. Potrošnja ovisi o obavljenom radu i modelima koje odaberete.",
+    "estimateProjectsLabel": "Projekti koje zadržavate",
+    "estimateProjectsOne": "{n} projekt",
+    "estimateProjectsMany": "{n} projekata",
+    "estimateProjectsHint": "Svaki projekt troši 90 kredita mjesečno. Think Free uključuje 1 projekt bez naknade.",
+    "estimateLabel": "Krediti za AI rad svaki mjesec",
+    "estimateUnit": "kredita",
+    "estimateHint": "Procjene koriste cijenu po kreditu. Kredite kupujete u paketima, a što ne potrošite, prenosi se.",
+    "estimateFree": "Think Free, 1 projekt i 500 kredita jednokratno",
+    "estimateNew": "Think New, 1 korisnik, do 10 projekata",
+    "estimateBig": "Think Big, do 25 korisnika i 25 projekata",
+    "estimateOverFree": "Iznad besplatnih ograničenja",
+    "estimateNewMax": "Do 10 projekata",
+    "estimateNote": "Uključuje {credits} kredita mjesečno za {projects} na Think Newu i Think Bigu",
+    "estimatePerMonth": "/mjesečno",
+    "estimatePresets": "Primjeri iznosa",
+    "compareEyebrow": "Usporedite planove",
+    "compareTitle": "Sve u svakom planu",
+    "compareColPlan": "Plan",
+    "compareGroupLimits": "Ograničenja plana",
+    "compareValCustom": "Po dogovoru",
+    "compareValNone": "Nema",
+    "compareRowSubscription": "Pretplata",
+    "compareRowUsers": "Korisnici",
+    "compareValNewUsers": "1 (administrator)",
+    "compareValBigUsers": "Do 25, uključujući administratora",
+    "compareRowProjects": "Projekti",
+    "compareValNewProjects": "Do 10",
+    "compareValBigProjects": "Do 25, zajednički",
+    "compareRowProjectFee": "Naknada za projekt",
+    "compareValFree": "Besplatno",
+    "compareValProjectFee": "90 kredita mjesečno po projektu",
+    "compareGroupCredits": "Krediti",
+    "compareRowIncluded": "Uključeni krediti",
+    "compareValFreeCredits": "500, jednokratno",
+    "compareRowPerCredit": "Cijena po kreditu",
+    "compareValNewRate": "0,05 $",
+    "compareValBigRate": "0,06 $",
+    "compareRowPacks": "Paketi kredita",
+    "compareValNewPacks": "25 $, 50 $, 75 $, 100 $",
+    "compareValBigPacks": "180 $, 360 $, 480 $, 960 $",
+    "compareRowPurchased": "Kupljeni krediti",
+    "compareValRollOver": "Prenose se iz mjeseca u mjesec",
+    "compareGroupDesign": "Dizajn i izrada",
+    "compareRowBuild": "Izgradite novo, proširite postojeće, modernizirajte naslijeđeno",
+    "compareRowBlueprint": "Živi nacrt: koncept, tijekovi, pravila, podaci, arhitektura",
+    "compareRowByok": "BYOK (donesite vlastiti model)",
+    "compareRowMcp": "Povežite Claude Code, Cursor ili Codex putem MCP-a",
+    "compareValForEveryMember": "✓ Za svakog člana",
+    "compareGroupTeam": "Tim i administracija",
+    "compareRowWorkspace": "Radni prostor tvrtke",
+    "compareRowUsersRoles": "Korisnici tvrtke s ulogama",
+    "compareRowProjectAccess": "Pristup po projektu",
+    "compareRowSharedPool": "Zajednički fond kredita s ograničenjima administratora",
+    "compareRowPriority": "Prioritetna orkestracija sustava",
+    "compareGroupEnterprise": "Poduzeća",
+    "compareRowPrivate": "Opcije privatne implementacije",
+    "compareRowStageGates": "Stage gateovi i ocjenjivanje pouzdanosti",
+    "compareRowSupport": "Posvećena podrška i uvođenje",
+    "limitsEyebrow": "Ograničenja projekata",
+    "limitsTitle": "Dosegnuli ste ograničenje projekata? Imate mogućnosti.",
+    "limitsSubtitle": "Svaki projekt u vašem radnom prostoru ulazi u ograničenje vašeg plana, bez obzira tko ga je izradio. Ograničenja su fiksna: 1 projekt na Think Freeu, 10 na Think Newu i 25 na Think Bigu. Kada dosegnete svoje, možete:",
+    "limitsCards": [
+      {
+        "title": "Izbrišite projekt",
+        "desc": "Oslobodite mjesto brisanjem projekta koji vam više ne treba. Izbrisani projekti arhiviraju se 6 mjeseci i više se ne naplaćuju."
+      },
+      {
+        "title": "Nadogradite svoj plan",
+        "desc": "Prijeđite s Think Newa na Think Big za do 25 projekata ili nam se obratite za Think Blue."
+      }
+    ],
+    "costEyebrow": "Kontrola troškova",
+    "costTitle": "Kontrolirajte izbor modela bez gubitka konteksta.",
+    "costSubtitle": "Držite nacrt neovisnim o jednom pružatelju. Donesite podržane ključeve i skupo zaključivanje rezervirajte za posao koji ga zahtijeva.",
+    "card1Title": "Krediti za orkestraciju",
+    "card1Desc": "Kupujte kredite u paketima kada vam trebaju. Svaki projekt troši 90 kredita mjesečno, a AI rad troši kredite ovisno o obavljenom poslu. Krediti koje kupite prenose se iz mjeseca u mjesec.",
+    "card2Title": "Donesite vlastite ključeve",
+    "card2Desc": "Koristite podržane vjerodajnice pružatelja gdje su dostupne umjesto da svu potrošnju modela prisiljavate u jedan paket.",
+    "card3Title": "Kontrole za poduzeća",
+    "card3Desc": "Razgovarajte s Think4Everom o privatnoj implementaciji, prilagođenim kontrolama potrošnje i zahtjevima za podršku.",
+    "faqEyebrow": "Česta pitanja",
+    "faqTitle": "Pitanja o planovima",
+    "faqLinkText": "Kako: dizajn u Thinku, kod u Claudeu",
+    "faqItems": [
+      {
+        "q": "Postoji li pretplata?",
+        "a": "Ne. Think Free, Think New i Think Big nemaju pretplatu. Na Think Newu i Think Bigu svaki projekt koji zadržite troši 90 kredita mjesečno, a AI rad troši kredite prema korištenju. Plaćate samo pakete kredita koje kupite. Jedan projekt na Think Freeu je besplatan, a Think Blue se cijeni za svaku organizaciju."
+      },
+      {
+        "q": "Zašto projekti troše kredite svaki mjesec?",
+        "a": "Svaki projekt radi u hostiranom radnom prostoru vaše tvrtke. Mjesečni krediti za projekt pokrivaju njegovo hostiranje, pohranu i spremnost za vaš tim."
+      },
+      {
+        "q": "Kada se naplaćuju krediti za projekt?",
+        "a": "90 kredita skida se iz vašeg fonda kredita kada izradite projekt, a zatim svaki mjesec iznova. Krediti se ne vraćaju za dio mjeseca ako izbrišete projekt."
+      },
+      {
+        "q": "Troše li arhivirani ili izbrisani projekti kredite?",
+        "a": "Ne. Arhivirani i izbrisani projekti se ne naplaćuju. Izbrisani projekti arhiviraju se 6 mjeseci."
+      },
+      {
+        "q": "Kako funkcioniraju paketi kredita?",
+        "a": "Paketi za Think New koštaju 25, 50, 75 ili 100 $, po 0,05 $ za kredit. Paketi za Think Big koštaju 180, 360, 480 ili 960 $, po 0,06 $ za kredit. Kupite paket kad god trebate više kredita. I vaši projekti i vaš AI rad crpe iz kredita koje kupite."
+      },
+      {
+        "q": "Zašto su krediti za Think Big skuplji?",
+        "a": "Krediti za Think Big uključuju ono što timovima treba za zajednički rad: zajednički radni prostor i fond kredita, do 25 korisnika, uloge i pristup po projektu te administratorske kontrole."
+      },
+      {
+        "q": "Prenose li se neiskorišteni krediti?",
+        "a": "Krediti koje kupite prenose se iz mjeseca u mjesec dok ih ne iskoristite. 500 kredita za Think Free je jednokratna dodjela i ne obnavlja se."
+      },
+      {
+        "q": "Što se događa kada nam ponestane kredita?",
+        "a": "AI rad se pauzira dok ne kupite novi paket. Ako nema dovoljno kredita za mjesečnu naplatu projekta, taj projekt je pauziran dok ne dodate kredite. Na Think Freeu prijeđite na Think New ili Think Big da biste dobili više kredita."
+      },
+      {
+        "q": "Što se događa kada dosegnemo ograničenje projekata?",
+        "a": "Ograničenja projekata su fiksna. Izbrišite projekt da biste započeli novi ili nadogradite na plan s višim ograničenjem. Izbrisani projekti arhiviraju se 6 mjeseci."
+      },
+      {
+        "q": "Tko je administrator?",
+        "a": "Osoba koja se registrira. Administrator upravlja korisnicima, ulogama, pristupom projektima i kreditima te može vidjeti svaki projekt u radnom prostoru tvrtke."
+      },
+      {
+        "q": "Trebaju li članovi mog tima vlastite Think4Ever račune?",
+        "a": "Ne. Na Think Bigu administrator izrađuje korisnike tvrtke unutar vašeg radnog prostora s korisničkim imenom i privremenom lozinkom. Svaki korisnik dobiva e-poruku i pri prvoj prijavi postavlja vlastitu lozinku. Ne registriraju se i ne plaćaju zasebno."
+      },
+      {
+        "q": "Što svaki član tima može vidjeti?",
+        "a": "Svaki korisnik vidi samo projekte koje mu je administrator dodijelio, plus sve projekte koje je sam izradio. Administrator vidi sve projekte tvrtke."
+      },
+      {
+        "q": "Tko plaća korištenje AI-ja?",
+        "a": "Sav AI rad svakog korisnika plaća se iz zajedničkog fonda kredita tvrtke. Na Think Bigu administrator može postaviti ograničenja kako nijedan korisnik ili projekt ne bi potrošio više od svog udjela."
+      },
+      {
+        "q": "Kako nekome ukloniti pristup?",
+        "a": "Administrator može deaktivirati korisnika u bilo kojem trenutku, a taj korisnik odmah gubi pristup."
+      },
+      {
+        "q": "Mogu li koristiti vlastite alate za kodiranje?",
+        "a": "Da, na svakom planu. Claude Code, Cursor, Codex i drugi alati kompatibilni s MCP-om mogu graditi prema vašem Think4Ever dizajnu putem Think MCP poslužitelja, uz vašu vlastitu pretplatu. Pogledajte {link}."
+      },
+      {
+        "q": "Mogu li donijeti vlastiti model?",
+        "a": "Da. Svaki plan podržava BYOK, pa možete koristiti podržane vjerodajnice pružatelja umjesto da svu potrošnju modela stavite u jedan paket."
+      },
+      {
+        "q": "Imam pretplatu na Think New ili Think Big. Što će biti s mojim planom?",
+        "a": "Vaš trenutni plan zasad ostaje na snazi. Javit ćemo vam se najmanje 60 dana prije bilo kakve promjene i pokazati vam što biste plaćali prema novim cijenama."
+      }
+    ],
+    "ctaEyebrow": "Počnite besplatno",
+    "ctaTitle": "Učitajte bazu koda koje se bojite.",
+    "ctaSubtitle": "U nekoliko minuta vidjet ćete kako zapravo radi i čega bi se svaka promjena dotakla.",
+    "ctaBtnPrimary": "Analizirajte projekt →",
+    "ctaBtnSecondary": "Razgovarajte s prodajom",
+    "customerQuote": {
+      "quote": "Izrada softvera postaje sve lakša. Upravljanje njime postaje sve teže. Think4Ever čini cijeli put transparentnim, sljedivim i podložnim reviziji.",
+      "author": "Vernon A. Huerta",
+      "role": "Partner, EY Caribbean Technology Consulting Lead",
+      "link": "Pročitajte kako EY brže gradi koherentne aplikacije uz Think4Ever"
+    }
+  },
+  "marketplacesPage": {
+    "metaTitle": "Think4Ever Marketplace: tržnica outsourcinga za doba AI-ja",
+    "metaDesc": "Mjesto gdje freelanceri i poduzeća potpomognuti AI-jem obavljaju posao. Povjerite zadatak ili cijeli projekt vanjskim izvođačima i dobijte AI-ocijenjene ponude."
+  },
+  "faqPage": {
+    "metaTitle": "Think4Ever FAQ – živi nacrti, razumijevanje koda i MCP",
+    "metaDesc": "Odgovori o Think4Ever živim nacrtima, Kod → Dizajn, Dizajn → Kod, analizi utjecaja promjena, agentima za kodiranje, MCP-u i početku rada.",
+    "heroEyebrow": "Često postavljana pitanja",
+    "heroTitlePrefix": "Odgovori ",
+    "heroTitleHighlight": "prije nego što povežete projekt.",
+    "heroSubtitle": "Kako Think4Ever stvara zajedničko razumijevanje sustava i prenosi ga u promjene vođene AI-jem.",
+    "heroCtaPrimary": "Počnite besplatno",
+    "heroCtaSecondary": "Pogledajte kako radi",
+    "items": [
+      {
+        "q": "Što je Think4Ever živi nacrt?",
+        "a": "Živi nacrt je trajna karta sustava koja se može pregledati. Povezuje arhitekturu, ovisnosti, tijekove rada, poslovna pravila, uloge i kriterije prihvaćanja za ljude i agente za kodiranje."
+      },
+      {
+        "q": "Što znači Kod → Dizajn?",
+        "a": "Kod → Dizajn kreće od postojećeg projekta. Think4Ever analizira njegovu strukturu i odnose te prikazuje sustav kao model koji se može istražiti, umjesto da razumijevanje ostane raspršeno po datotekama."
+      },
+      {
+        "q": "Što znači Dizajn → Kod?",
+        "a": "„Dizajn” znači dizajn sustava – ne samo dizajn sučelja. Obuhvaća arhitekturu, tijekove rada, podatke, uloge, poslovna pravila i kriterije prihvaćanja koji trebaju voditi implementaciju."
+      },
+      {
+        "q": "Zamjenjuje li Think4Ever Claude Code, Codex, Cursor ili Windsurf?",
+        "a": "Ne. Timovi mogu graditi u Think4Everu ili koristiti njegov pregledani nacrt kao kontekst za podržane vanjske alate za kodiranje."
+      },
+      {
+        "q": "Kako Think4Ever pomaže kod analize utjecaja promjena?",
+        "a": "Nacrt povezuje komponente, ovisnosti, tijekove rada i pravila kako bi timovi prije izvršenja mogli vidjeti na što bi predložena promjena mogla utjecati."
+      },
+      {
+        "q": "Kako Think4Ever čuva poslovnu namjeru?",
+        "a": "Timovi odobravaju poslovna pravila i kriterije prihvaćanja, a zatim prije izvršenja uspoređuju predloženu implementaciju s tom namjerom."
+      },
+      {
+        "q": "Što je Think MCP?",
+        "a": "Think MCP je sloj integracije koji pregledani Think4Ever kontekst čini dostupnim podržanim klijentima za kodiranje kompatibilnima s MCP-om."
+      },
+      {
+        "q": "Mogu li početi s postojećim repozitorijem?",
+        "a": "Da. Tijek rada Kod → Dizajn namijenjen je upravo razumijevanju i vizualizaciji postojećeg projekta."
+      },
+      {
+        "q": "Mogu li početi s novim poslovnim ciljem?",
+        "a": "Da. Tijek rada Dizajn → Kod počinje sustavom koji treba izgraditi i uspostavlja pregledani kontekst prije implementacije."
+      },
+      {
+        "q": "Kako procijeniti sigurnosne zahtjeve i zahtjeve za implementaciju?",
+        "a": "Pristup repozitoriju, tokovi podataka prema pružateljima modela i zahtjevi za implementaciju razlikuju se ovisno o okruženju. Za pojedinosti za poduzeća pogledajte pregled Povjerenja i sigurnosti."
+      }
+    ],
+    "ctaTitle": "Počnite s jednim stvarnim projektom.",
+    "ctaSubtitle": "Povežite postojeći repozitorij ili počnite od cilja za novi sustav."
+  },
+  "resourcesPage": {
+    "metaTitle": "Think4Ever resursi – videozapisi proizvoda, white paperi i vodiči",
+    "metaDesc": "Demonstracije proizvoda, white paperi i praktične upute za razumijevanje softvera, dizajn sustava i izradu uz zajednički kontekst.",
+    "heroEyebrow": "Resursi",
+    "heroTitlePrefix": "Razumite sustav ",
+    "heroTitleHighlight": "iza koda.",
+    "heroSubtitle": "Vidite kako kod postaje zajedničko razumijevanje sustava – i kako taj kontekst poboljšava promjene vođene AI-jem.",
+    "videosEyebrow": "Videozapisi proizvoda",
+    "videosTitle": "Pogledajte kako proizvod radi u oba smjera.",
+    "videosSubtitle": "Prave demonstracije proizvoda – a ne konceptualna obećanja o značajkama.",
+    "video1Type": "Demo proizvoda · Kod → Dizajn",
+    "video1Title": "Razumite i vizualizirajte postojeći projekt",
+    "video1Desc": "Pogledajte kako Think4Ever uzima softverski kod i otkriva strukturu sustava iza njega.",
+    "video1Link": "Pogledajte video ↗",
+    "video2Type": "Demo proizvoda · Dizajn → Kod",
+    "video2Title": "Gradite iz dizajniranog sustava",
+    "video2Desc": "Pogledajte kako se poslovna namjera i dizajn sustava kreću prema implementaciji.",
+    "video2Link": "Pogledajte video ↗",
+    "thinkingEyebrow": "Istaknute misli",
+    "thinkingTitle": "Istražite operativni model.",
+    "guide1Type": "White paper",
+    "guide1Title": "Think Design: redefiniranje AI harnessa za kodiranje u razvoju softvera za poduzeća",
+    "guide1Desc": "Okvir za pomak od prompta do koda prema strukturiranom, pregledanom kontekstu sustava.",
+    "guide1Link": "Pročitajte white paper ↗",
+    "guide2Type": "MCP i ekosustavi agenata",
+    "guide2Title": "Jedna specifikacija, svaki agent",
+    "guide2Desc": "Kako Think4Ever i MCP mogu pružiti dosljedan model sustava kroz agente za kodiranje.",
+    "guide2Link": "Pročitajte članak ↗",
+    "perspEyebrow": "Inženjerske perspektive",
+    "perspTitle": "Mijenjajte složeni softver bez gubitka konteksta.",
+    "card1Type": "Perspektiva",
+    "card1Title": "Think4Ever naspram vibe codinga",
+    "card1Desc": "Zašto su namjera sustava, pregled i koherentnost važni kada generiranje postane lako.",
+    "card1Link": "Pročitajte članak ↗",
+    "card2Type": "Arhitektura",
+    "card2Title": "Agentni razvoj s arhitekturom na prvom mjestu",
+    "card2Desc": "Koristite eksplicitnu strukturu sustava za vođenje agentne implementacije.",
+    "card2Link": "Pročitajte članak ↗",
+    "card3Type": "Početak rada",
+    "card3Title": "Kako radi Think4Ever",
+    "card3Desc": "Povežite ili opišite, pregledajte nacrt i gradite uz zajednički kontekst.",
+    "card3Link": "Istražite tijek rada →",
+    "card4Type": "Inženjering i arhitektura",
+    "card4Title": "Vizualizacija koda za stvarne baze koda",
+    "card4Desc": "Pet prikaza koje inženjerima trebaju da razumiju složeni sustav prije nego što ga promijene.",
+    "card4Link": "Pročitajte vodič ↗",
+    "ctaTitle": "Spremni ste prijeći sa čitanja na gledanje?",
+    "ctaSubtitle": "Počnite s jednim stvarnim projektom i pregledajte sustav iza koda.",
+    "cardCaseStudiesType": "Studije slučaja",
+    "cardCaseStudiesTitle": "Priče korisnika",
+    "cardCaseStudiesDesc": "Kako EY, YogiFi, Insignian Homes i sigurnosni analitičar prvo osmišljavaju, a tek onda grade uz Think4Ever.",
+    "cardCaseStudiesLink": "Pročitajte priče"
+  },
+  "securityPage": {
+    "metaTitle": "Think4Ever povjerenje i sigurnost: kontrolirani agentni kontekst",
+    "metaDesc": "Pregledajte pristup repozitoriju, zadržite ljude u petlji odlučivanja, odaberite svoje alate za kodiranje i razgovarajte o privatnoj implementaciji za okruženja poduzeća.",
+    "heroEyebrow": "Povjerenje i sigurnost",
+    "heroTitlePrefix": "Kontrolirajte što agenti znaju ",
+    "heroTitleHighlight": "prije nego što promijene kod.",
+    "heroSubtitle": "Ograničite pristup repozitoriju, pregledajte kartu sustava i sačuvajte točku ljudske odluke prije izvršenja.",
+    "heroCtaPrimary": "Razgovarajmo o potrebama poduzeća →",
+    "heroCtaSecondary": "Počnite besplatno",
+    "principlesEyebrow": "Načela rada",
+    "principlesTitle": "Upravljajte kontekstom, pristupom i izvršenjem.",
+    "card1Tag": "Pristup",
+    "card1Title": "Pregledajte pristup repozitoriju",
+    "card1Desc": "Učinite pristup projektu eksplicitnim korakom i povežite samo izvore potrebne za posao.",
+    "card2Tag": "Pregled",
+    "card2Title": "Odobrite namjeru prije izvršenja",
+    "card2Desc": "Pregledajte i ispravite nacrt prije nego što postane kontekst za agente.",
+    "card3Tag": "Izbor",
+    "card3Title": "Držite izbor alata odvojen od konteksta",
+    "card3Desc": "Koristite Think4Ever ili podijelite pregledani kontekst s podržanim alatima putem MCP-a.",
+    "card4Tag": "Implementacija",
+    "card4Title": "Razgovarajte o privatnim okruženjima",
+    "card4Desc": "Planovi za poduzeća mogu obuhvatiti privatnu implementaciju, kontrole potrošnje i zahtjeve za podršku.",
+    "evalEyebrow": "Procjena za poduzeća",
+    "evalTitle": "Procijenite okruženje oko svog koda.",
+    "evalSubtitle": "Procijenite pristup repozitoriju, pružatelje modela, okruženja implementacije i kontrole tima prema svojim operativnim zahtjevima.",
+    "evalList": [
+      "Pristup repozitoriju i projektu",
+      "Tokovi podataka prema pružateljima modela",
+      "Topologija implementacije",
+      "Kontrole potrošnje i podrška"
+    ],
+    "reviewTitle": "Iznesite svoje zahtjeve timu.",
+    "reviewDesc": "Razgovarajte o pristupu repozitoriju, pružateljima modela, obradi podataka, topologiji implementacije i očekivanjima podrške prije uvođenja.",
+    "ctaTitle": "Trebate procijeniti Think4Ever?",
+    "ctaSubtitle": "Iznesite svoje zahtjeve za implementaciju, modele i upravljanje timu."
+  },
+  "registerPage": {
+    "metaTitle": "Izradite svoj račun – Think4Ever",
+    "metaDesc": "Izradite svoj Think4Ever račun kako biste počeli analizirati softverske projekte ili dizajnirati sustave iz poslovne namjere.",
+    "title": "Vidite sustav ",
+    "titleHighlight": "prije nego što ga AI promijeni.",
+    "subtitle": "Izradite račun, a zatim analizirajte projekt ili krenite od poslovne namjere.",
+    "benefit1Title": "Analizirajte postojeći projekt",
+    "benefit1Desc": "Povežite GitHub, učitajte ZIP ili isprobajte primjer bez dijeljenja koda.",
+    "benefit2Title": "Krenite od poslovne namjere",
+    "benefit2Desc": "Definirajte što mora biti istina i pregledajte sustav prije implementacije.",
+    "benefit3Title": "Kodirajte u alatu koji odaberete",
+    "benefit3Desc": "Prenesite odobreni kontekst u Claude Code, Codex, Cursor i druge MCP klijente.",
+    "cardTitle": "Izradite svoj račun",
+    "cardSub": "Bez kreditne kartice. Do prvog prikaza sustava stižete prije odabira plana.",
+    "btnGoogle": "Nastavite s Googleom",
+    "divider": "ili koristite e-poštu",
+    "fullName": "Ime i prezime",
+    "workEmail": "Poslovna e-pošta",
+    "password": "Lozinka",
+    "passwordHint": "10+ znakova s velikim i malim slovima, brojem i simbolom.",
+    "dataRegion": "Regija podataka",
+    "termsCheck": "Slažem se s Uvjetima korištenja i Politikom privatnosti.",
+    "marketingCheck": "Šaljite mi novosti o proizvodu i praktične savjete. Neobavezno.",
+    "btnSubmit": "Izradite besplatan račun",
+    "alreadyAccount": "Već imate račun?",
+    "signIn": "Prijava"
+  },
+  "onboardingPage": {
+    "metaTitle": "Početak rada – odaberite svoj tijek rada | Think4Ever",
+    "metaDesc": "Odaberite svoj put: analizirajte postojeći projekt ili definirajte poslovnu namjeru kako biste počeli graditi svoj živi nacrt.",
+    "kicker": "Dobro došli u Think4Ever",
+    "step1Title": "Što trebate razumjeti ili promijeniti?",
+    "step1Sub": "Odaberite najbrži put do korisnog prikaza sustava. Put možete promijeniti kasnije.",
+    "path1Badge": "Preporučeno",
+    "path1Tag": "Kod → Razumijevanje",
+    "path1Title": "Analizirajte postojeći projekt",
+    "path1Desc": "Pretvorite projekt u vizualnu kartu sustava koja se može pregledati.",
+    "path1Cta": "Analizirajte projekt →",
+    "path2Tag": "Namjera → Dizajn sustava",
+    "path2Title": "Dizajn od namjere",
+    "path2Desc": "Definirajte što mora biti istina i pregledajte sustav prije implementacije.",
+    "path2Cta": "Dizajnirajte sustav →",
+    "back": "Natrag",
+    "continue": "Nastavi"
+  },
+  "contactPage": {
+    "heroEyebrow": "Kontaktirajte nas",
+    "heroTitlePrefix": "Javite se ",
+    "heroTitleHighlight": "Think4Ever timu.",
+    "heroSubtitle": "Unesite svoje podatke, a član Think4Ever tima uskoro će vam se javiti.",
+    "segment": "Vaš segment",
+    "firstName": "Ime",
+    "lastName": "Prezime",
+    "email": "Poslovna e-pošta",
+    "companyName": "Naziv tvrtke",
+    "companySize": "Veličina tvrtke",
+    "role": "Vaša uloga",
+    "primaryNeed": "Primarna potreba (poredajte do 5)",
+    "interests": "Što vas najviše zanima?",
+    "interestsPlaceholder": "Recite nam o svom konkretnom slučaju korištenja, izazovima ili značajkama koje biste željeli vidjeti...",
+    "agree": "Slažem se s Politikom privatnosti i pristajem na kontaktiranje.",
+    "btnSubmit": "Kontaktirajte nas",
+    "sending": "Slanje...",
+    "officeInfo": "Podaci o uredu",
+    "hq": "Sjedište",
+    "hqAddress": "161 Bay Street, 27th Floor\nToronto, ON M5J2S1",
+    "emailTitle": "E-pošta",
+    "emailVal": "info@think4ever.com",
+    "successTitle": "Hvala što ste nam se javili!",
+    "successMsg": "Primili smo vašu poruku i uskoro ćemo vam odgovoriti.",
+    "okay": "U redu",
+    "metaTitle": "Kontaktirajte nas - Think4Ever",
+    "metaDesc": "Kontaktirajte Think4Ever za razgovor o razumijevanju koda, živim nacrtima, analizi utjecaja promjena i zajedničkom kontekstu za ljude i agente za kodiranje."
+  },
+  "privacyPolicyPage": {
+    "metaTitle": "Politika privatnosti - Think4Ever",
+    "metaDesc": "Saznajte kako Think4Ever prikuplja, koristi, otkriva i štiti vaše osobne podatke.",
+    "heroEyebrow": "Pravne informacije i privatnost",
+    "heroTitlePrefix": "Think4Ever ",
+    "heroTitleHighlight": "Politika privatnosti",
+    "heroSubtitle": "Saznajte kako prikupljamo, koristimo i štitimo vaše podatke pri korištenju Think4Evera.",
+    "effectiveDate": "Datum stupanja na snagu: 13. travnja 2026.",
+    "lastUpdated": "Zadnje ažuriranje: 13. travnja 2026.",
+    "intro1": "Hvala što posjećujete Think4Ever („mi”, „nas” ili „naš”). Ova Politika privatnosti objašnjava kako prikupljamo, koristimo, otkrivamo i štitimo vaše osobne podatke kada posjećujete našu web-stranicu ili koristite naše usluge.",
+    "intro2": "Korištenjem naše stranice pristajete na prakse opisane u ovoj Politici privatnosti. Pažljivo pročitajte ovu politiku. Ako se ne slažete s uvjetima ove Politike privatnosti, prestanite koristiti stranicu.",
+    "sec1Title": "1. Podaci koje prikupljamo",
+    "sec1Sub1": "1.1 Podaci koje nam izravno dostavljate",
+    "sec1Text1": "Prikupljamo podatke koje dobrovoljno dostavite kada izradite račun, pošaljete obrazac za kontakt, zatražite rani pristup, pretplatite se na novosti ili komunicirate izravno s nama. To uključuje vaše ime, adresu e-pošte, podatke o tvrtki, naziv radnog mjesta i zahtjeve projekta.",
+    "sec1Sub2": "1.2 Podaci koji se prikupljaju automatski",
+    "sec1Text2": "Kada posjetite našu stranicu, automatski prikupljamo određene tehničke podatke, uključujući vašu IP adresu, vrstu preglednika, podatke o uređaju, operacijski sustav, URL-ove preusmjeravanja i obrasce interakcije putem kolačića i sličnih tehnologija.",
+    "sec2Title": "2. Kako koristimo vaše podatke",
+    "sec2Text": "Podatke koje prikupljamo koristimo za pružanje i poboljšanje naših usluga, obradu zahtjeva, personalizaciju korisničkog iskustva, priopćavanje novosti o proizvodu, osiguravanje sigurnosti i usklađenosti te analizu performansi aplikacije.",
+    "sec3Title": "3. Dijeljenje i otkrivanje podataka",
+    "sec3Text": "Ne prodajemo vaše osobne podatke. Podatke možemo dijeliti s pouzdanim vanjskim pružateljima usluga (poput partnera za hosting, analitiku i autentifikaciju) isključivo radi rada naše platforme ili kada to zahtijeva zakon.",
+    "sec4Title": "4. Sigurnost i zadržavanje podataka",
+    "sec4Text": "Primjenjujemo administrativne, tehničke i fizičke zaštitne mjere u skladu s industrijskim standardima kako bismo vaše osobne podatke zaštitili od neovlaštenog pristupa, izmjene ili uništenja.",
+    "sec5Title": "5. Kontaktirajte nas",
+    "sec5Text": "Ako imate pitanja ili nedoumica o ovoj Politici privatnosti, obratite nam se na info@think4ever.com."
+  },
+  "termsPage": {
+    "metaTitle": "Uvjeti i odredbe - Think4Ever",
+    "metaDesc": "Uvjeti i odredbe koji uređuju korištenje Think4Ever platformi i usluga.",
+    "heroEyebrow": "Pravne informacije i uvjeti",
+    "heroTitlePrefix": "Think4Ever ",
+    "heroTitleHighlight": "Uvjeti i odredbe",
+    "heroSubtitle": "Pažljivo pročitajte ove uvjete i odredbe prije korištenja Think4Evera.",
+    "effectiveDate": "Datum stupanja na snagu: 6. lipnja 2026.",
+    "lastUpdated": "Zadnje ažuriranje: 6. lipnja 2026.",
+    "sec1Title": "1. Prihvaćanje uvjeta",
+    "sec1Text": "Pristupanjem ili korištenjem paketa AI aplikacija koje pruža Think4Ever Global Inc. („Think4Ever”, „mi”, „nas” ili „naš”) pristajete biti vezani ovim Uvjetima i odredbama. Ako se ne slažete s ovim Uvjetima, ne smijete pristupati Uslugama niti ih koristiti.",
+    "sec2Title": "2. Opis usluga i opseg",
+    "sec2Text": "Think4Ever pruža napredne agentne AI platforme osmišljene za ubrzavanje životnog ciklusa razvoja softvera (SDLC) i unapređenje inženjerskih tijekova rada. Platforma je izrađena isključivo za autonomni razvoj softvera i upravljanje SDLC-om.",
+    "sec3Title": "3. Infrastruktura i kvaliteta usluge",
+    "sec3Text": "Think4Ever je predan pružanju kvalitete u našim autonomnim rezultatima. Naš operativni model oslanja se na vrhunske velike jezične modele (LLM). Ne prelazimo između različitih razina LLM-ova radi uštede operativnih troškova.",
+    "sec4Title": "4. Obveze korisnika i dopuštena upotreba",
+    "sec4Text": "Pristajete koristiti Usluge samo u zakonite svrhe. Ne smijete generirati zlonamjerni kod, pokušavati obrnutim inženjeringom otkriti agentne arhitekture niti unositi osjetljive nešifrirane osobne podatke bez odgovarajućih ugovora za poduzeća.",
+    "sec5Title": "5. Intelektualno vlasništvo i vlasništvo nad kodom",
+    "sec5Text": "Zadržavate puno vlasništvo nad kodom, specifikacijama i ulaznim podacima koje dostavite Think4Everu. Nacrti sustava i generirani kod ostaju vaše intelektualno vlasništvo.",
+    "sec6Title": "6. Kontakt podaci",
+    "sec6Text": "Za sva pitanja o ovim Uvjetima obratite nam se na info@think4ever.com."
+  },
+  "blogPage": {
+    "heroEyebrow": "Inženjering i arhitektura",
+    "heroTitlePrefix": "Uvidi, okviri i ",
+    "heroTitleHighlight": "white paperi",
+    "heroSubtitle": "Istražite detaljne tehničke članke, arhitekturne obrasce i inženjerske vodiče za izradu softvera uz AI.",
+    "searchPlaceholder": "Pretražite članke...",
+    "readMore": "Pročitajte članak →",
+    "readTutorial": "Pročitajte vodič →",
+    "backToArticles": "Natrag na članke",
+    "recommendedReading": "Preporučeno štivo",
+    "categories": {
+      "all": "Svi članci",
+      "architecture": "Arhitektura",
+      "mcp": "Think MCP",
+      "whitepaper": "White paper"
+    },
+    "metaTitle": "Think4Ever blog – uvidi u AI inženjering",
+    "metaDesc": "Čitajte white papere, arhitekturne okvire i inženjerske uvide o razvoju softvera vođenom AI-jem uz zajednički kontekst.",
+    "zoomedImage": "Pregled uvećane slike"
+  },
+  "contact": {
+    "eyebrow": "Javite nam se",
+    "titlePrefix": "Gradimo ",
+    "titleHighlight": "zajedno.",
+    "title": "Kontaktirajte nas",
+    "subtitle": "Unesite svoje podatke, a član Think4Ever tima uskoro će vam se javiti.",
+    "segmentLabel": "Vaš segment",
+    "segmentPlaceholder": "Odaberite svoj segment",
+    "firstNameLabel": "Ime",
+    "firstNamePlaceholder": "Unesite svoje ime",
+    "lastNameLabel": "Prezime",
+    "lastNamePlaceholder": "Unesite svoje prezime",
+    "emailLabel": "Poslovna e-pošta",
+    "emailPlaceholder": "vi@tvrtka.com",
+    "companyLabel": "Naziv tvrtke",
+    "companyPlaceholder": "Vaša tvrtka",
+    "sizeLabel": "Veličina tvrtke",
+    "sizePlaceholder": "Odaberite veličinu",
+    "roleLabel": "Vaša uloga",
+    "rolePlaceholder": "npr. CTO, VP inženjeringa",
+    "needsLabel": "Primarna potreba (odaberite do 5)",
+    "interestsLabel": "Što vas najviše zanima?",
+    "interestsPlaceholder": "Recite nam o svom konkretnom slučaju korištenja, izazovima ili značajkama koje biste željeli vidjeti...",
+    "thankYou": "Hvala što nam pomažete razumjeti vašu poslovnu potrebu.",
+    "agreementPrefix": "Slažem se s",
+    "privacyPolicy": "Politikom privatnosti",
+    "agreementSuffix": "i pristajem na kontaktiranje.",
+    "submitBtn": "Pošalji",
+    "submittingBtn": "Slanje...",
+    "requiredError": "Ovo polje je obavezno",
+    "requiredSuffix": "je obavezno",
+    "invalidEmail": "Unesite ispravnu adresu e-pošte",
+    "minLength": "mora imati najmanje",
+    "maxLength": "ne smije prelaziti",
+    "characters": "znakova",
+    "officeTitle": "Podaci o uredu",
+    "hqLabel": "Sjedište",
+    "hqAddress": "161 Bay Street, 27th Floor",
+    "hqCity": "Toronto, ON M5J2S1",
+    "emailHeading": "E-pošta",
+    "emailAddress": "info@think4ever.com",
+    "options": {
+      "segment": [
+        "Samostalni developeri",
+        "Startupi i novi pothvati",
+        "Softver i SaaS",
+        "Integratori sustava / konzultanti",
+        "Poduzeća i srednje velike tvrtke"
+      ],
+      "size": [
+        "1 - 10",
+        "11 - 50",
+        "51 - 200",
+        "500+"
+      ],
+      "needs": [
+        "Izmijeniti i popraviti postojeći kod",
+        "Unaprijed osmisliti pravu arhitekturu",
+        "Pojednostaviti SDLC stack s manje alata",
+        "Izgraditi AI agente ili automatizirane tijekove rada",
+        "Držati sustave usklađenima kako raste složenost",
+        "Vidjeti ovisnosti sustava i utjecaj promjena u stvarnom vremenu",
+        "Smanjiti preradu uzrokovanu fragmentiranom isporukom",
+        "Poboljšati upravljanje, odobravanja i kontrolu",
+        "Sigurno modernizirati naslijeđene sustave",
+        "Procijeniti Think4Ever za buduću upotrebu"
+      ]
+    },
+    "successTitle": "Hvala što ste nam se javili!",
+    "successMsg": "Primili smo vašu poruku i uskoro ćemo vam odgovoriti.",
+    "okay": "U redu"
+  },
+  "layout": {
+    "metaTitle": "Think4Ever: AI razvoj vođen specifikacijom i žive karte baze koda",
+    "metaDesc": "Pretvorite ideju ili postojeći kod u živi nacrt: arhitekturu, tijekove rada i pravila koje slijede vaši AI agenti za kodiranje. Radi s Claude Codeom, Codexom i Cursorom. Počnite besplatno.",
+    "breadcrumbHome": "Početna"
+  },
+  "notFoundPage": {
+    "eyebrow": "Pogreška 404",
+    "title": "Stranica nije pronađena",
+    "description": "Stranica koju tražite ne postoji ili je premještena. Vratimo vas na izradu i razumijevanje vaše baze koda.",
+    "ctaPrimary": "Analizirajte projekt",
+    "ctaSecondary": "Povratak na početnu"
+  },
+  "appsPage": {
+    "metaTitle": "Think4Ever aplikacije za Windows, Android i iOS",
+    "metaDesc": "Preuzmite Think4Ever za Windows, Android i iOS. Pokrenite Think4Ever lokalno, s istim mogućnostima kao web-platforma Think4Ever.",
+    "hero": {
+      "eyebrow": "Think4Ever aplikacije",
+      "title": "Think4Ever, instaliran na vašem uređaju",
+      "lead": "Izvorne aplikacije za Windows, Android i iOS donose cijelu Think4Ever platformu na vaš uređaj. Pokrenite Think4Ever lokalno, s istim mogućnostima kao web-platforma.",
+      "note": "Besplatno za preuzimanje. Prijavite se za početak.",
+      "getOnStore": "Preuzmite iz",
+      "getOnPlay": "Preuzmite na",
+      "microsoftStore": "Microsoft Storea",
+      "googlePlay": "Google Play",
+      "getOnAppStore": "Preuzmite iz",
+      "appStore": "App Storea",
+      "titlePrefix": "Think4Ever, ",
+      "titleHighlight": "instaliran na vašem uređaju"
+    },
+    "benefits": {
+      "eyebrow": "Zašto koristiti aplikacije",
+      "title": "Cijela platforma, gdje god radite",
+      "subtitle": "Sve što radite na think4ever.com, od mapiranja baze koda do odobravanja nacrta, sada radi u izvornoj aplikaciji.",
+      "items": [
+        {
+          "title": "Pokrenite Think4Ever lokalno",
+          "desc": "Koristite Think4Ever na vlastitom uređaju, kao izvornu aplikaciju umjesto kartice preglednika."
+        },
+        {
+          "title": "Iste mogućnosti kao na webu",
+          "desc": "Dizajnirajte iz namjere, analizirajte postojeći kod, pregledajte živi nacrt i provjeravajte promjene, baš kao na think4ever.com."
+        },
+        {
+          "title": "Vidite cijeli svoj sustav",
+          "desc": "Karte arhitekture i ovisnosti, tijekovi rada, UI ekrani, poslovna pravila, tokovi podataka i API veze u jednom prikazu."
+        },
+        {
+          "title": "Prvo provjerite promjene",
+          "desc": "Provjere koherentnosti, analiza utjecaja i otkrivanje sukoba označavaju rizične promjene prije nego što se napiše ijedan redak koda."
+        },
+        {
+          "title": "Radi s vašim agentima za kodiranje",
+          "desc": "Podijelite odobreni kontekst s Claude Codeom, Cursorom, Windsurfom, Codexom i drugim MCP klijentima."
+        },
+        {
+          "title": "Pregled u pokretu",
+          "desc": "Provjerite nacrt, pratite izradu ili odobrite promjenu sa svog Android telefona ili tableta."
+        }
+      ]
+    },
+    "platforms": {
+      "eyebrow": "Preuzimanje",
+      "title": "Odaberite svoju platformu",
+      "windows": {
+        "title": "Think4Ever za Windows",
+        "badge": "Microsoft Store · Besplatno",
+        "desc": "Cijela Think4Ever platforma za razvoj s više agenata na vašem Windows računalu. Pretvorite ideje i postojeći kod u sustave spremne za produkciju u jednom vizualnom radnom prostoru, bez prebacivanja između alata.",
+        "features": [
+          "Izvorna Windows aplikacija",
+          "Vidite kako su vaše aplikacije izgrađene, povezane i implementirane",
+          "Iste mogućnosti kao web-platforma",
+          "Instalira se i ažurira putem Microsoft Storea"
+        ]
+      },
+      "android": {
+        "title": "Think4Ever za Android",
+        "badge": "Google Play · Besplatno",
+        "desc": "Think4Ever na vašem Android telefonu ili tabletu, da možete pregledavati nacrte, pratiti izradu i odobravati promjene izvan radnog stola.",
+        "features": [
+          "Izvorna Android aplikacija za telefone i tablete",
+          "Iste mogućnosti kao web-platforma",
+          "Sigurnost podataka na Play Storeu: nikakvi se podaci ne prikupljaju niti dijele s trećim stranama"
+        ]
+      },
+      "ios": {
+        "title": "Think4Ever za iOS",
+        "badge": "App Store · Besplatno",
+        "desc": "Think4Ever na vašem iPhoneu ili iPadu, da možete pregledavati nacrte, pratiti izradu i odobravati promjene izvan radnog stola.",
+        "features": [
+          "Izvorna iOS aplikacija za iPhone i iPad",
+          "Iste mogućnosti kao web-platforma",
+          "Besplatno za preuzimanje na App Storeu"
+        ]
+      }
+    },
+    "screenshots": {
+      "eyebrow": "Snimke zaslona",
+      "title": "Pogledajte aplikacije na djelu",
+      "subtitle": "Listajte kroz svaki red da vidite više.",
+      "windowsTitle": "Windows",
+      "androidTitle": "Android",
+      "iosTitle": "iOS",
+      "windows": [
+        {
+          "src": "/images/apps/win-2.png",
+          "title": "Karta koncepta"
+        },
+        {
+          "src": "/images/apps/win-3.png",
+          "title": "Arhitektura ekrana i blokova"
+        },
+        {
+          "src": "/images/apps/win-4.png",
+          "title": "Poslovni tijekovi"
+        },
+        {
+          "src": "/images/apps/win-5.png",
+          "title": "Uloge i dopuštenja"
+        },
+        {
+          "src": "/images/apps/win-6.png",
+          "title": "UI dizajni"
+        },
+        {
+          "src": "/images/apps/win-7.png",
+          "title": "Tehnički dijagrami"
+        }
+      ],
+      "android": [
+        {
+          "src": "/images/apps/android-phone-1.png",
+          "title": "Poslovni tijekovi",
+          "type": "tall"
+        },
+        {
+          "src": "/images/apps/android-phone-2.png",
+          "title": "Funkcionalna arhitektura",
+          "type": "tall"
+        },
+        {
+          "src": "/images/apps/android-phone-3.png",
+          "title": "Podatkovni objekti",
+          "type": "tall"
+        },
+        {
+          "src": "/images/apps/android-phone-6.png",
+          "title": "Karta koncepta",
+          "type": "tall"
+        },
+        {
+          "src": "/images/apps/android-phone-7.png",
+          "title": "UI dizajni",
+          "type": "tall"
+        },
+        {
+          "src": "/images/apps/android-tablet-2.png",
+          "title": "Vaši projekti, na tabletu",
+          "type": "wide"
+        },
+        {
+          "src": "/images/apps/android-tablet-1.png",
+          "title": "Poslovni tijekovi, na tabletu",
+          "type": "wide"
+        },
+        {
+          "src": "/images/apps/android-tablet-3.png",
+          "title": "Koncept, na tabletu",
+          "type": "wide"
+        }
+      ],
+      "ios": [
+        {
+          "src": "/images/apps/ios-phone-1.jpg",
+          "title": "Prijava",
+          "type": "tall"
+        },
+        {
+          "src": "/images/apps/ios-phone-2.jpg",
+          "title": "Karta koncepta",
+          "type": "tall"
+        },
+        {
+          "src": "/images/apps/ios-phone-3.jpg",
+          "title": "Funkcionalna arhitektura",
+          "type": "tall"
+        },
+        {
+          "src": "/images/apps/ios-phone-4.jpg",
+          "title": "Poslovni tijekovi",
+          "type": "tall"
+        },
+        {
+          "src": "/images/apps/ios-phone-5.jpg",
+          "title": "UI dizajni",
+          "type": "tall"
+        },
+        {
+          "src": "/images/apps/ios-phone-6.jpg",
+          "title": "Podatkovni objekti",
+          "type": "tall"
+        },
+        {
+          "src": "/images/apps/ios-phone-7.jpg",
+          "title": "Tehnički dijagrami",
+          "type": "tall"
+        },
+        {
+          "src": "/images/apps/ios-phone-8.jpg",
+          "title": "Sigurnosna arhitektura",
+          "type": "tall"
+        },
+        {
+          "src": "/images/apps/ios-phone-9.jpg",
+          "title": "Marketplace",
+          "type": "tall"
+        }
+      ]
+    },
+    "steps": {
+      "eyebrow": "Početak rada",
+      "title": "Spremni za rad u tri koraka",
+      "items": [
+        {
+          "num": "1",
+          "title": "Preuzmite",
+          "desc": "Instalirajte Think4Ever iz Microsoft Storea, Google Playa ili App Storea."
+        },
+        {
+          "num": "2",
+          "title": "Prijavite se",
+          "desc": "Prijavite se svojim Think4Ever računom ili izradite besplatan."
+        },
+        {
+          "num": "3",
+          "title": "Pokrenite projekt",
+          "desc": "Povežite repozitorij ili opišite što želite izgraditi, a zatim pregledajte kartu sustava koju Think4Ever generira."
+        }
+      ]
+    },
+    "faq": {
+      "eyebrow": "Česta pitanja",
+      "title": "Pitanja o aplikacijama",
+      "items": [
+        {
+          "question": "Mogu li aplikacije sve što i web-platforma?",
+          "answer": "Da. Windows, Android i iOS aplikacije imaju iste mogućnosti kao Think4Ever na webu."
+        },
+        {
+          "question": "Koliko koštaju aplikacije?",
+          "answer": "Aplikacije se besplatno preuzimaju, a plaćeni planovi kupuju se unutar aplikacije. Vaš Think4Ever plan određuje vaše projekte, korisnike i kredite.",
+          "pricingLink": "Pogledajte cijene."
+        },
+        {
+          "question": "Mogu li koristiti svoj postojeći Think4Ever račun?",
+          "answer": "Da. Prijavite se istim računom koji koristite na think4ever.com."
+        },
+        {
+          "question": "Koji su sistemski zahtjevi za Windows?",
+          "type": "table",
+          "rows": [
+            {
+              "label": "Operacijski sustav",
+              "value": "Windows 10 verzija 17763.0 ili novija"
+            },
+            {
+              "label": "Memorija",
+              "value": "8 GB"
+            },
+            {
+              "label": "Video memorija",
+              "value": "1 GB"
+            },
+            {
+              "label": "DirectX",
+              "value": "Verzija 10"
+            },
+            {
+              "label": "Veličina preuzimanja",
+              "value": "Oko 41,4 MB"
+            },
+            {
+              "label": "Instalacija",
+              "value": "Instalirajte na do deset Windows uređaja uz prijavu u svoj Microsoft račun"
+            }
+          ]
+        },
+        {
+          "question": "Koji su sistemski zahtjevi za Android?",
+          "type": "table",
+          "rows": [
+            {
+              "label": "Operacijski sustav",
+              "value": "Android 11 i noviji"
+            },
+            {
+              "label": "Uređaji",
+              "value": "Telefoni i tableti"
+            }
+          ]
+        },
+        {
+          "question": "Koji su sistemski zahtjevi za iPhone i iPad?",
+          "type": "table",
+          "rows": [
+            {
+              "label": "Operacijski sustav",
+              "value": "iOS 15.0 ili noviji, iPadOS 15.0 ili noviji"
+            },
+            {
+              "label": "Uređaji",
+              "value": "iPhone i iPad"
+            },
+            {
+              "label": "Veličina preuzimanja",
+              "value": "Oko 32 MB"
+            },
+            {
+              "label": "Jezik",
+              "value": "Engleski"
+            }
+          ]
+        }
+      ]
+    },
+    "cta": {
+      "eyebrow": "Preuzmite Think4Ever",
+      "title": "Razumite sustav. Mijenjajte ga s povjerenjem.",
+      "desc": "Nabavite izvornu aplikaciju za Windows, Android ili iOS i već danas počnite mapirati svoj prvi projekt."
+    }
+  },
+  "showcasePage": {
+    "metaTitle": "Izgrađeno s Think4Everom: aplikacije naše zajednice | Think4Ever",
+    "metaDesc": "Otkrijte aplikacije koje su ljudi izgradili na Think4Everu: zdravlje, obrazovanje, poslovanje i više. Isprobajte ih uživo, saznajte kako su nastale i pošaljite svoju."
+  },
+  "customersPage": {
+    "metaTitle": "Priče korisnika | Think4Ever",
+    "metaDesc": "Kako konzultantske tvrtke, osnivači, poduzeća i sigurnosni timovi koriste Think4Ever za osmišljavanje prije izgradnje.",
+    "stories": {
+      "ey": {
+        "metaTitle": "Kako EY Caribbean brže gradi koherentne aplikacije | Priča korisnika",
+        "metaDesc": "EY Caribbean koristi Think4Ever za isporuku klijentskog softvera, prenoseći poslovnu namjeru, politike i kriterije prihvaćanja od prvog razgovora do objavljenog koda."
+      },
+      "insignianHomes": {
+        "metaTitle": "Kako Insignian Homes zamjenjuje SaaS vlastitim CRM-om | Priča korisnika",
+        "metaDesc": "Izvoznik kućnog tekstila Insignian Homes koristi Think4Ever za izradu internih verzija svojih SaaS aplikacija, počevši od CRM-a, kako bi smanjio troškove pretplata i rasap SaaS-a."
+      },
+      "securityIncidentResponse": {
+        "metaTitle": "Od nulte dokumentacije do spremnosti za incidente uz Think4Ever | Priča korisnika",
+        "metaDesc": "Developer i sigurnosni analitičar Jake Williams koristi Think4Ever za generiranje dijagrama arhitekture, korisničkih tokova i tokova podataka izravno iz baze koda."
+      },
+      "yogifi": {
+        "metaTitle": "Kako je YogiFi izgradio portal za učitelje uz Think4Ever | Priča korisnika",
+        "metaDesc": "S ograničenim resursima, osnivač YogiFija koristio je Think4Ever za dizajn portala za učitelje Smart Yoga i njegov put od zahtjeva do koda, testiranja i implementacije."
+      }
+    }
+  },
+  "contextGap": {
+    "eyebrow": "Jaz u kontekstu",
+    "titleBefore": "AI piše kod brže nego što ga vaš tim može",
+    "titleHighlight": "razumjeti",
+    "titleAfter": ".",
+    "caption": "Rad bez zajedničke karte sustava u usporedbi s radom u Think4Everu",
+    "area": "Područje",
+    "withoutTitle": "Bez zajedničke karte",
+    "withTitle": "S Think4Everom",
+    "compareShow": "Usporedite s radom bez zajedničke karte",
+    "compareHide": "Sakrij usporedbu",
+    "rows": {
+      "context": {
+        "label": "Kontekst",
+        "without": "Svaki zadatak počinje od fragmenata. Svaki agent dobiva drugačiji dio sustava.",
+        "with": "Svaki agent za kodiranje dobiva isti pregledani kontekst sustava."
+      },
+      "knowledge": {
+        "label": "Znanje",
+        "without": "Kod, tijekovi rada i poslovne odluke žive na različitim mjestima i razilaze se.",
+        "with": "Jedan povezan model zahtjeva, pravila, tijekova i arhitekture."
+      },
+      "changes": {
+        "label": "Promjene",
+        "without": "Lokalna promjena neprimjetno postaje promjena sustava.",
+        "with": "Vidite utjecaj prije nego što se išta izvrši."
+      },
+      "tools": {
+        "label": "Alati",
+        "without": "Svakom agentu i svakom novom kolegi iznova objašnjavate proizvod.",
+        "with": "Zadržite svoje alate za kodiranje. Claude Code, Cursor, Codex i drugi čitaju isti nacrt."
+      }
+    },
+    "cta": "Počnite besplatno",
+    "note": "Besplatan plan s 500 kredita. Bez kreditne kartice."
+  },
+  "whatsNewPage": {
+    "metaTitle": "Što je novo u think4ever | Think4Ever",
+    "metaDesc": "Sve što je think4ever naučio od rujna 2025., mjesec po mjesec: 202 nove značajke za planiranje, dizajn, izradu i dijeljenje softvera uz AI.",
+    "eyebrow": "Rujan 2025. – prosinac 2026.",
+    "titleLine1": "Što je novo",
+    "titleLine2Prefix": "u ",
+    "lead": "Već ste isprobali think4ever? Evo svega što je od tada naučio, mjesec po mjesec, jednostavnim riječima.",
+    "seeLatest": "Pogledajte najnovije",
+    "downloadPdf": "Preuzmite kao PDF",
+    "chartAria": "Nove značajke po mjesecu",
+    "chartHint": "Svaki stupac je jedan mjesec. Njegova visina je broj novih stvari koje možete raditi. Kliknite stupac za skok na taj mjesec.",
+    "chartTotal": "{total} novih stvari u {months} mjeseci",
+    "newLabel": "novo",
+    "searchLabel": "Pretražite značajke",
+    "searchPlaceholder": "Pretražite značajke, npr. Jira, teme, Cursor",
+    "jumpLabel": "Skoči na mjesec",
+    "filterAria": "Filtriraj po području",
+    "filterAll": "Sve",
+    "alsoNew": "Također novo",
+    "emptyText": "Ništa ne odgovara toj pretrazi. Pokušajte s drugom riječju ili",
+    "showEverything": "prikažite sve",
+    "categories": {
+      "Run": "Pokretanje",
+      "Security": "Sigurnost",
+      "Build": "Izrada",
+      "Plan": "Plan",
+      "Design": "Dizajn",
+      "AI": "AI",
+      "Connect": "Povezivanje",
+      "Share": "Dijeljenje",
+      "Team": "Tim",
+      "Workspace": "Radni prostor",
+      "Marketplace": "Marketplace",
+      "App": "Aplikacija",
+      "Account": "Račun"
+    },
+    "results": "Rezultata: {count}",
+    "clearSearch": "Očisti pretragu"
+  },
+  "newsTicker": {
+    "label": "Najnovije",
+    "dismiss": "Zatvori vijest",
+    "ariaLabel": "Najnovije od Think4Evera",
+    "items": [
+      {
+        "tag": "Migracija",
+        "text": "Think4Ever sada podržava jednostavnu migraciju **Anything** aplikacija",
+        "link": "/tutorials/move-your-anything-app-to-think4ever/"
+      },
+      {
+        "tag": "Migracija",
+        "text": "Think4Ever sada podržava jednostavnu migraciju **Rocket** aplikacija",
+        "link": "/tutorials/move-your-rocket-app-to-think4ever/"
+      },
+      {
+        "tag": "Novo",
+        "text": "Think4Ever sada podržava migraciju na postkvantnu kriptografiju",
+        "link": "/tutorials/post-quantum-security-migration/"
+      }
+    ]
+  },
+  "reviewedHandoff": {
+    "eyebrow": "Dobro došli u Think4Ever",
+    "title": "Što trebate razumjeti",
+    "titleHighlight": "ili promijeniti?",
+    "subtitle": "Odaberite najbrži put do korisnog prikaza sustava. Put možete promijeniti kasnije.",
+    "recommended": "Preporučeno",
+    "steps": [
+      {
+        "category": "KOD → RAZUMIJEVANJE",
+        "title": "Analizirajte postojeći kod",
+        "desc": "Pretvorite projekt u vizualnu kartu sustava koja se može pregledati."
+      },
+      {
+        "category": "KOD → SPREMAN ZA PRODUKCIJU",
+        "title": "Jačanje sigurnosti za produkciju",
+        "desc": "Uvezite svoju bazu koda, mapirajte sustav, a zatim agenti recenzenti provjeravaju prema kontrolnom popisu spremnosti za produkciju: sigurnost, konfiguracija, pouzdanost, podaci, observabilnost, implementacija i više."
+      },
+      {
+        "category": "NAMJERA → DIZAJN SUSTAVA",
+        "title": "Dizajn od namjere",
+        "desc": "Definirajte što mora biti istina i pregledajte sustav prije implementacije."
+      }
+    ]
+  },
+  "marketplace": {
+    "hero": {
+      "eyebrow": "Think4Ever Marketplace",
+      "titlePrefix": "Tržnica outsourcinga za ",
+      "titleHighlight": "doba AI-ja.",
+      "subtitle": "Mjesto gdje freelanceri i poduzeća potpomognuti AI-jem obavljaju posao. Povjerite jedan zadatak ili cijeli projekt izravno unutar Think4Evera: ThinkBrain piše oglas za posao i ocjenjuje ponude, a vaš suradnik počinje u vašem projektu bez dijeljenja repozitorija i postavljanja.",
+      "findTalent": "Pronađite talent",
+      "findWork": "Pronađite posao",
+      "topExpertise": "Najtraženije stručnosti",
+      "exp1": "AI razvoj",
+      "exp2": "Dizajn",
+      "exp3": "Arhitektura sustava",
+      "exp4": "Znanost o podacima",
+      "exp5": "Marketing",
+      "imgAlt": "Timska suradnja na Think4Ever Marketplaceu",
+      "feat1": "ThinkBrain piše vaš oglas za posao",
+      "feat2": "Ponude ocijenjene prema vašim zahtjevima",
+      "feat3": "Pristup koji kontrolirate, uklonjen kada ugovor završi"
+    },
+    "cta": {
+      "g1": "Besplatno pridruživanje uz plan Think Free",
+      "g2": "ThinkBrain piše vaš oglas za posao i probirna pitanja",
+      "g3": "Ponude ocijenjene prema vašim zahtjevima",
+      "g4": "Pristup koji kontrolirate, automatski uklonjen kada ugovor završi",
+      "eyebrow": "Počnite danas",
+      "titlePrefix": "Objavite svoj prvi oglas za ",
+      "titleHighlight": "nekoliko minuta.",
+      "startHiring": "Počnite zapošljavati",
+      "apply": "Prijavite se kao talent"
+    },
+    "twoWays": {
+      "title": "Dva načina",
+      "highlight": "rada",
+      "card1Title": "Freelancing po zadacima",
+      "card1Desc": "Pretvorite stavku iz backloga, refaktoriranje modula, prilagođenu aplikaciju ili bilo koji drugi zadatak u oglas za posao i zaposlite stručnjaka za to.",
+      "card2Title": "Outsourcing cijelog projekta",
+      "card2Desc": "Povjerite cijeli projekt dizajna i razvoja vanjskom timu ili agenciji. Zadržavate potpuni uvid, revizijske tragove i kontrolu nad time čemu točno mogu pristupiti."
+    },
+    "expertise": {
+      "eyebrow": "Pregledajte stručnosti",
+      "title": "Pronađite freelancere za",
+      "highlight": "svaku vrstu posla",
+      "desc": "Freelanceri i agencije potpomognuti AI-jem objavljuju ponude za svaku vrstu posla, od jednog zadatka do cijelog projekta.",
+      "modalDesc": "Odaberite specijalizaciju kako biste pronašli freelancere",
+      "cat": {
+        "1": "Razvoj i IT",
+        "2": "AI usluge",
+        "3": "Dizajn i kreativa",
+        "4": "Prodaja i marketing",
+        "5": "Pisanje i prevođenje",
+        "6": "Administracija i korisnička podrška",
+        "7": "Znanost o podacima i analitika",
+        "9": "Inženjering i arhitektura"
+      },
+      "subs": {
+        "WebDevelopment": "Web razvoj",
+        "MobileDevelopment": "Mobilni razvoj",
+        "EcommerceDevelopment": "Razvoj e-trgovine",
+        "DesktopApplicationDevelopment": "Razvoj desktop aplikacija",
+        "GameDesignDevelopment": "Dizajn i razvoj igara",
+        "ScriptsUtilities": "Skripte i alati",
+        "QATesting": "QA i testiranje",
+        "WebMobileDesign": "Web i mobilni dizajn",
+        "ProductManagementScrum": "Upravljanje proizvodom i Scrum",
+        "BlockchainCryptocurrency": "Blockchain i kriptovalute",
+        "DatabaseManagementAdministration": "Upravljanje bazama podataka i administracija",
+        "ERPCRMSoftware": "ERP/CRM softver",
+        "InformationSecurityCompliance": "Informacijska sigurnost i usklađenost",
+        "NetworkSystemAdministration": "Administracija mreža i sustava",
+        "DevOpsSolutionArchitecture": "DevOps i arhitektura rješenja",
+        "AIAgentDevelopment": "Razvoj AI agenata",
+        "AIAppsIntegration": "AI aplikacije i integracija",
+        "AIChatbotDevelopment": "Razvoj AI chatbotova",
+        "MachineLearningDeepLearning": "Strojno učenje i duboko učenje",
+        "GenerativeAIModeling": "Modeliranje generativne umjetne inteligencije",
+        "PromptEngineering": "Prompt engineering",
+        "AIDataAnnotationTraining": "Anotacija podataka i treniranje AI-ja",
+        "AIContentArt": "AI sadržaj i umjetnost",
+        "AIAutomationWorkflows": "AI automatizacija i tijekovi rada",
+        "BrandingLogoDesign": "Brendiranje i dizajn logotipa",
+        "GraphicEditorialPresentationDesign": "Grafički, urednički i prezentacijski dizajn",
+        "ArtIllustration": "Umjetnost i ilustracija",
+        "WebAppDesignUIUX": "Dizajn weba i aplikacija (UI/UX)",
+        "ProductDesign": "Dizajn proizvoda",
+        "VideoAnimation": "Video i animacija",
+        "MotionGraphics": "Motion grafika",
+        "AudioMusicProduction": "Audio i glazbena produkcija",
+        "Photography": "Fotografija",
+        "PerformingArts": "Izvedbene umjetnosti",
+        "NFTARVRGameArt": "NFT, AR/VR i umjetnost za igre",
+        "PackagingPrintDesign": "Dizajn ambalaže i tiska",
+        "FashionMerchandise": "Moda i merchandise",
+        "DigitalMarketing": "Digitalni marketing",
+        "SocialMediaMarketing": "Marketing na društvenim mrežama",
+        "SEOSearchMarketing": "SEO i marketing u tražilicama",
+        "LeadGenerationTelemarketing": "Generiranje potencijalnih klijenata i telemarketing",
+        "MarketingPRBrandStrategy": "Marketing, PR i strategija brenda",
+        "EmailMarketingAutomation": "E-mail marketing i automatizacija marketinga",
+        "EcommerceMarketing": "Marketing za e-trgovinu",
+        "MarketingAnalytics": "Marketinška analitika",
+        "ContentWriting": "Pisanje sadržaja",
+        "SalesMarketingCopywriting": "Prodajni i marketinški copywriting",
+        "EditingProofreading": "Uređivanje i lektura",
+        "ProfessionalBusinessWriting": "Stručno i poslovno pisanje",
+        "TechnicalWriting": "Tehničko pisanje",
+        "BookeBookWriting": "Pisanje knjiga i e-knjiga",
+        "ScriptwritingCreativeWriting": "Pisanje scenarija i kreativno pisanje",
+        "TranslationLocalization": "Prevođenje i lokalizacija",
+        "LanguageTutoringInterpretation": "Poduka jezika i tumačenje",
+        "VirtualAssistance": "Virtualna asistencija",
+        "DataEntryTranscription": "Unos podataka i transkripcija",
+        "ProjectManagement": "Upravljanje projektima",
+        "MarketResearchProductReviews": "Istraživanje tržišta i recenzije proizvoda",
+        "CustomerServiceTechSupport": "Korisnička služba i tehnička podrška",
+        "CommunityManagementModeration": "Upravljanje zajednicom i moderiranje",
+        "EcommerceManagement": "Upravljanje e-trgovinom",
+        "DataAnalysisBusinessIntelligence": "Analiza podataka i poslovna inteligencija",
+        "DataVisualization": "Vizualizacija podataka",
+        "DataExtractionETL": "Izdvajanje podataka / ETL",
+        "DataMiningManagement": "Rudarenje podataka i upravljanje",
+        "ExperimentationTesting": "Eksperimentiranje i testiranje",
+        "BuildingLandscapeArchitecture": "Arhitektura zgrada i krajobraza",
+        "InteriorTradeShowDesign": "Dizajn interijera i sajamskih štandova",
+        "3DModelingCAD": "3D modeliranje i CAD",
+        "CivilStructuralEngineering": "Građevinski i konstrukcijski inženjering",
+        "MechanicalEnergyEngineering": "Strojarski i energetski inženjering",
+        "ElectricalElectronicEngineering": "Elektrotehnika i elektronika",
+        "ChemicalEngineering": "Kemijsko inženjerstvo",
+        "PhysicalSciences": "Fizikalne znanosti",
+        "ContractManufacturing": "Ugovorna proizvodnja"
+      }
+    },
+    "howItWorks": {
+      "eyebrow": "Vodič kroz platformu",
+      "titlePrefix": "Kako ",
+      "titleHighlight": "radi",
+      "subtitle": "Zaposlite freelancere i agencije potpomognute AI-jem ili pronađite svoj sljedeći projekt, bez napuštanja Think4Evera.",
+      "tabHiring": "Za zapošljavanje",
+      "tabFinding": "Za traženje posla",
+      "h1Title": "Opišite što trebate",
+      "h1Desc": "Upišite kratak zahtjev, a ThinkBrain će umjesto vas sastaviti oglas za posao, proračun i probirna pitanja. Možete povezati Think4Ever projekt kako bi oglas bio precizan. Povezivanje projekta nikome ne daje pristup.",
+      "h2Title": "Dobijte ocijenjene ponude",
+      "h2Desc": "ThinkBrain ocjenjuje svaku ponudu prema vašim zahtjevima, pa možete odmah prijeći na najbolje kandidate. Pošaljite poruku, stavite na uži izbor ili odbijte jednim klikom.",
+      "h3Title": "Ponudite ugovor s pristupom koji odaberete",
+      "h3Desc": "Odaberite ulogu freelancera, projekte kojima može pristupiti i vrstu pristupa: prijavu u vaš radni prostor, MCP token ograničen na projekt za alate poput Claude Codea, Codexa ili Cursora, ili oboje. Posao koji ne treba vaš projekt može proći bez ikakvog pristupa.",
+      "h4Title": "Obavite posao u svom radnom prostoru",
+      "h4Desc": "Sve što izgrade ostaje u vašem projektu. Kada ugovor završi, pristup se uklanja, a tokeni se automatski opozivaju.",
+      "w1Title": "Registrirajte se besplatno",
+      "w1Desc": "Dovoljan je besplatan Think4Ever račun (Think Free).",
+      "w2Title": "Postavite svoj profil",
+      "w2Desc": "Dodajte naslov, vještine i iskustvo. Klijenti ga vide uz svaku ponudu koju pošaljete.",
+      "w3Title": "Pronađite posao i pošaljite ponudu",
+      "w3Desc": "Pretražujte i filtrirajte poslove prema kategoriji, proračunu i razini iskustva. Pošaljite svoj pristup, vlastitu cijenu i rok te odgovore na probirna pitanja.",
+      "w4Title": "Prihvatite ugovor i počnite",
+      "w4Desc": "Vaš pristup postavlja se automatski. Radite u klijentovu radnom prostoru ili se povežite iz Claude Codea, Codexa ili Cursora pomoću MCP podataka iz vašeg ugovora."
+    },
+    "comparison": {
+      "title": "Zašto Think4Ever Marketplace",
+      "col1": "Uobičajene tržnice za freelancere",
+      "col2": "Think4Ever Marketplace",
+      "f1": "Oglasi za posao",
+      "t1": "Pišu se ručno, često nejasno",
+      "th1": "ThinkBrain ih sastavlja iz kratkog prompta, s opsegom, isporukama i probirnim pitanjima",
+      "f2": "Odabir freelancera",
+      "t2": "Svaku ponudu čitate sami",
+      "th2": "ThinkBrain ocjenjuje svaku ponudu prema vašim zahtjevima",
+      "f3": "Uvođenje",
+      "t3": "Dani dijeljenja repozitorija i postavljanja okruženja",
+      "th3": "Trenutan pristup projektima i alatima koje odaberete",
+      "f4": "Kontrola",
+      "t4": "Vanjski repozitoriji, ograničen uvid",
+      "th4": "Pristup temeljen na ulogama, revizijski tragovi, posao ostaje u vašem radnom prostoru",
+      "f5": "Određivanje cijene posla",
+      "t5": "Generičke procjene",
+      "th5": "Freelanceri sami određuju svoju cijenu i rok"
+    },
+    "faq": {
+      "eyebrow": "Imate pitanja?",
+      "title": "Često postavljana",
+      "highlight": "pitanja",
+      "desc": "Sve što trebate znati o zapošljavanju i radu putem Think4Ever Marketplacea.",
+      "q1": "Trebaju li i klijenti i freelanceri Think4Ever račun?",
+      "a1": "Da. Objavljivanje, prijave, poruke i ugovori rade putem Think4Ever računa. Freelanceri mogu početi na besplatnom planu.",
+      "q2": "Kako objaviti oglas za posao?",
+      "a2": "Otvorite Marketplace, idite na Jobs i kliknite Post a job. Opišite ThinkBrainu što trebate, kliknite Apply to form, pregledajte detalje i objavite. Možete priložiti i PRD, opis posla ili dizajne.",
+      "q3": "Mogu li objaviti oglas bez Think4Ever projekta?",
+      "a3": "Da. Opišite posao ili priložite svoj PRD i objavite ga. Prije nego što freelanceru date pristup, izradite projekt u svom radnom prostoru kako bi se njegov rad spremao tamo i pripadao vama.",
+      "q4": "Dijeli li povezivanje projekta s oglasom projekt s kandidatima?",
+      "a4": "Ne. Povezivanje projekta samo omogućuje ThinkBrainu da ga pročita radi pisanja oglasa i ocjenjivanja ponuda. Nitko ne dobiva pristup dok ne ponudite ugovor s pristupom i freelancer ga ne prihvati.",
+      "q5": "Kako se biraju freelanceri?",
+      "a5": "ThinkBrain ocjenjuje svaku ponudu prema vašim zahtjevima i povezanom projektu te objašnjava svoju ocjenu. Konačni izbor je vaš.",
+      "q6": "Kako se određuju cijene i rokovi?",
+      "a6": "Određuje ih freelancer. Freelanceri znaju vlastitu brzinu rada s AI alatima za kodiranje, pa daju vlastitu cijenu i rok umjesto generičke procjene.",
+      "q7": "Kako funkcionira plaćanje?",
+      "a7": "Izravno između vas i freelancera. Iznos u ugovoru je zapis za vas oboje, a ne naplata.",
+      "q8": "Koji pristup freelancer dobiva i kada on završava?",
+      "a8": "Samo ulogu, projekte i vrstu pristupa koje odaberete u ugovoru: prijavu u vaš radni prostor, MCP token ograničen na projekt ili oboje. Pristup se uklanja, a tokeni opozivaju automatski kada ugovor završi ili se projekt dovrši.",
+      "q9": "Mogu li cijeli projekt povjeriti timu?",
+      "a9": "Da. Outsourcing cijelog projekta omogućuje agenciji ili timu da obavi dizajn i razvoj od početka do kraja, dok vi zadržavate uvid, revizijske tragove i kontrolu nad time čemu mogu pristupiti."
+    }
+  }
+}

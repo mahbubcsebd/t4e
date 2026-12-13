@@ -60,7 +60,7 @@ export default function ReviewedHandoff() {
                   {/* Top Visual Area */}
                   <div className="h-[180px] bg-white border-b border-border/40 flex items-center justify-center relative overflow-hidden">
                     {/* Number Badge */}
-                    <span className="absolute top-6 left-6 text-[10px] font-extrabold text-foreground bg-muted px-3 py-1.5 rounded-full uppercase tracking-wider border border-border shadow-sm">
+                    <span className="absolute top-6 start-6 text-[10px] font-extrabold text-foreground bg-muted px-3 py-1.5 rounded-full uppercase tracking-wider border border-border shadow-sm">
                       {s.num}
                     </span>
 
@@ -91,7 +91,7 @@ export default function ReviewedHandoff() {
                 className="inline-flex items-center gap-2 text-sm font-bold text-primary hover:underline group"
               >
                 <span>See how YogiFi and Insignian Homes built from an approved design</span>
-                <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
+                <ArrowRight className="w-4 h-4 group-hover:translate-x-1 rtl:rotate-180 rtl:group-hover:-translate-x-1 transition-transform" />
               </Link>
             </div>
           </div>

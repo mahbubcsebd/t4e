@@ -59,7 +59,7 @@ export default function MarketplaceCta() {
                   className="w-full sm:w-auto shadow-sm shadow-primary/20 cursor-pointer"
                 >
                   {t('marketplace.cta.startHiring', 'Start Hiring')}
-                  <ArrowRight className="w-4 h-4 ms-1.5 inline" />
+                  <ArrowRight className="w-4 h-4 ms-1.5 inline rtl:rotate-180" />
                 </Button>
                 <Button
                   variant="outline"

@@ -26,7 +26,7 @@ function Fact({ label, children }) {
 function AppSidebar({ app, ui, lang }) {
   const t = ui.detail;
   return (
-    <aside className="flex flex-col gap-3 lg:border-l lg:border-border lg:ps-6 pt-6 lg:pt-0 border-t lg:border-t-0 border-border">
+    <aside className="flex flex-col gap-3 lg:border-s lg:border-border lg:ps-6 pt-6 lg:pt-0 border-t lg:border-t-0 border-border">
       <Button asChild size="lg">
         <a href={app.url} target="_blank" rel="noopener noreferrer">
           {t.tryLive}
@@ -68,7 +68,7 @@ export default function ShowcaseAppDetail({ app, lang }) {
               href={showcasePath(lang)}
               className="inline-flex items-center gap-1.5 text-sm font-bold text-[#FF7A1A] hover:underline mb-4"
             >
-              <ArrowLeft className="w-4 h-4" aria-hidden="true" />
+              <ArrowLeft className="w-4 h-4 rtl:rotate-180" aria-hidden="true" />
               {t.back}
             </Link>
             <div className="overflow-hidden rounded-2xl border border-border">
@@ -89,7 +89,7 @@ export default function ShowcaseAppDetail({ app, lang }) {
                 <MakerLine app={app} by={ui.gallery.by} className="mt-2" />
                 <p
                   lang={app.language}
-                  className="mt-4 border-l-[3px] border-border ps-3 italic text-foreground/75"
+                  className="mt-4 border-s-[3px] border-border ps-3 italic text-foreground/75"
                 >
                   “{app.tagline}”
                 </p>

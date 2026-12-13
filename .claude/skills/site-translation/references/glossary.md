@@ -68,5 +68,90 @@ Status: es terms come from the live site. All other languages are **proposed** a
 | tutorial | チュートリアル | 튜토리얼 | دليل تعليمي | tutorial |
 | What's New | 新着情報 | 새로운 소식 | ما الجديد | Novidades |
 
+## ru (Russian, proposed)
+
+| en | ru |
+|---|---|
+| living blueprint | живой план |
+| blueprint | план |
+| coding agent | агент для написания кода |
+| production-ready | готов к продакшену |
+| co-developer | соразработчик |
+| codebase | кодовая база |
+| AI app builder | AI-конструктор приложений |
+| hardening | укрепление (hardening) |
+| AI | ИИ |
+| customer stories | истории клиентов |
+| tutorial | руководство |
+| What's New | Что нового |
+
 ## Known inconsistency to fix
 In es, "Blueprint vivo" and "plano vivo" are both used. Use "plano vivo" everywhere when you touch those keys.
+
+## hr (Croatian, proposed)
+
+| en | hr |
+|---|---|
+| living blueprint | živi nacrt |
+| blueprint | nacrt |
+| coding agent | agent za kodiranje |
+| production-ready | spreman za produkciju |
+| co-developer | suradnik u razvoju |
+| codebase | baza koda |
+| AI app builder | AI graditelj aplikacija |
+| hardening | jačanje sigurnosti (hardening) |
+| AI | AI (u tekstu: umjetna inteligencija) |
+| customer stories | priče korisnika |
+| tutorial | vodič |
+| What's New | Što je novo |
+
+## zh (Simplified Chinese, proposed)
+
+| en | zh |
+|---|---|
+| living blueprint | 活蓝图 |
+| blueprint | 蓝图 |
+| coding agent | 编码智能体 |
+| production-ready | 可投入生产 |
+| co-developer | 协同开发者 |
+| codebase | 代码库 |
+| AI app builder | AI 应用构建工具 |
+| hardening | 安全加固 |
+| AI | AI |
+| customer stories | 客户案例 |
+| tutorial | 教程 |
+| What's New | 最新动态 |
+
+## nl (Dutch, proposed)
+
+| en | nl |
+|---|---|
+| living blueprint | levende blueprint |
+| blueprint | blueprint |
+| coding agent | coding-agent |
+| production-ready | productieklaar |
+| co-developer | mede-ontwikkelaar |
+| codebase | codebase |
+| AI app builder | AI-appbouwer |
+| hardening | hardening |
+| AI | AI |
+| customer stories | klantverhalen |
+| tutorial | handleiding |
+| What's New | Nieuw |
+
+## el (Greek, proposed)
+
+| en | el |
+|---|---|
+| living blueprint | ζωντανό σχέδιο |
+| blueprint | σχέδιο |
+| coding agent | πράκτορας κώδικα |
+| production-ready | έτοιμο για παραγωγή |
+| co-developer | συνεργάτης ανάπτυξης |
+| codebase | βάση κώδικα |
+| AI app builder | εργαλείο δημιουργίας εφαρμογών με AI |
+| hardening | ενίσχυση ασφάλειας (hardening) |
+| AI | AI (στο κείμενο: τεχνητή νοημοσύνη) |
+| customer stories | ιστορίες πελατών |
+| tutorial | οδηγός |
+| What's New | Τι νέο υπάρχει |

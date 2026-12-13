@@ -113,7 +113,7 @@ export default function ContextGapSection() {
       <div className="mt-6 flex flex-wrap items-center justify-center gap-x-[18px] gap-y-2.5">
         <Button size="lg" onClick={() => openAuthModal("signup")}>
           {t("contextGap.cta")}
-          <ArrowRight className="h-4 w-4" strokeWidth={2.6} aria-hidden="true" />
+          <ArrowRight className="h-4 w-4 rtl:rotate-180" strokeWidth={2.6} aria-hidden="true" />
         </Button>
         <small className="text-[13.5px] text-slate-600">{t("contextGap.note")}</small>
       </div>

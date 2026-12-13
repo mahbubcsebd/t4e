@@ -23,8 +23,7 @@ The single source of truth is `lib/i18n/config.js` (`LOCALES`). Never hardcode a
 | bg | Bulgarian | Cyrillic | ltr | planned |
 | ja ko | Japanese, Korean | CJK | ltr | planned |
 | ar | Arabic | Arabic | **rtl** | planned (last) |
-
-nl (Dutch) is retired: /nl/ redirects to English. Do not add nl content.
+| nl | Dutch | Latin | ltr | live |
 
 ## Hard rules
 
@@ -37,7 +36,7 @@ nl (Dutch) is retired: /nl/ redirects to English. Do not add nl content.
    - URLs, emails, file paths, code, inline `code`
    - markdown structure, frontmatter keys
 3. **Write for a native B2B reader.** Translate meaning, not word by word. Natural sentences. Never leave any English except glossary keep-terms.
-4. **Use the formal register** in every language (see style.md). Be consistent inside a file.
+4. **Use the register set in style.md** for each language (es = informal tú). Be consistent inside a file.
 5. **Glossary terms are fixed.** Never invent a new translation for a glossary term. If a term is missing, add it to the glossary for ALL planned languages in the same task, then use it.
 6. **Keep UI strings short.** Buttons, menu items, badges and tabs: at most about 130% of the English length. Shorten wording, never truncate.
 7. **Never machine-dump.** Re-read every batch as a native editor would before saving: grammar, gender/agreement, consistent terms, no literal calques.

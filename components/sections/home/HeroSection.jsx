@@ -168,7 +168,7 @@ export default function HeroSection() {
                                 className="absolute left-0 right-0 top-1/2 -translate-y-1/2 hidden md:flex items-center z-0"
                               >
                                 <div className="flex-grow h-[2px] bg-border"></div>
-                                <div className="w-0 h-0 border-y-[5px] border-y-transparent border-l-[8px] border-l-border -ms-[1px]"></div>
+                                <div className="w-0 h-0 border-y-[5px] border-y-transparent border-s-[8px] border-s-border -ms-[1px]"></div>
                               </div>
 
                               <div
@@ -262,7 +262,7 @@ export default function HeroSection() {
                                 className="absolute left-0 right-0 top-1/2 -translate-y-1/2 hidden md:flex items-center z-0"
                               >
                                 <div className="flex-grow h-[2px] bg-border"></div>
-                                <div className="w-0 h-0 border-y-[5px] border-y-transparent border-l-[8px] border-l-border -ms-[1px]"></div>
+                                <div className="w-0 h-0 border-y-[5px] border-y-transparent border-s-[8px] border-s-border -ms-[1px]"></div>
                               </div>
 
                               <div

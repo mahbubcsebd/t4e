@@ -121,3 +121,8 @@ All languages:
 - Compounds follow standard Dutch spelling, hyphenated when joining English abbreviations or brand prefixes (AI-appbouwer, coding-agent, niet-beursgenoteerd).
 - Quotes: double quotation marks " ".
 - Date: 10 december 2026 (lowercase month name). Numbers: 1.000,50. readTime: "5 min leestijd".
+
+## el Greek
+- Register: **εσείς** (formal plural, lowercase). Buttons: imperative plural ("Ξεκινήστε", "Δημιουργήστε σχέδιο"). Modern standard Greek, monotonic (no polytonic accents).
+- Quotes: «…». Dash: en/em dash with spaces. Keep tonos on every stressed word (never drop accents); no accent on monosyllables except ή/πού/πώς where required.
+- Date: 10 Δεκεμβρίου 2026 (genitive month: Ιανουαρίου, Φεβρουαρίου, Μαρτίου, Απριλίου, Μαΐου, Ιουνίου, Ιουλίου, Αυγούστου, Σεπτεμβρίου, Οκτωβρίου, Νοεμβρίου, Δεκεμβρίου). Numbers: 1.000,50. readTime: "5 λεπτά ανάγνωσης".

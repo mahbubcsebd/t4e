@@ -1,0 +1,2067 @@
+{
+  "portalStart": {
+    "startHere": "BEGIN HIER",
+    "titleA": "Wat wilt u",
+    "titleB": "bouwen?",
+    "subMobile": "Beschrijf het. Wij ontwerpen en bouwen het.",
+    "subDesktop": "Kies een pad, vertel ons kort wat u zoekt en meld u aan — uw werkruimte opent direct bij die stap.",
+    "signup": "Doorgaan en aanmelden",
+    "haveAccount": "Ik heb al een account",
+    "haveAccountShort": "Heeft u al een account?",
+    "signIn": "Inloggen",
+    "installApp": "Of installeer de app",
+    "send": "Mijn blueprint maken",
+    "orSignUp": "of meld u gratis aan met",
+    "google": "Google",
+    "email": "E-mail",
+    "finePre": "Door verder te gaan accepteert u de",
+    "terms": "Voorwaarden",
+    "finePost": "en het",
+    "privacy": "Privacybeleid",
+    "perk": "Gratis abonnement met 500 credits",
+    "compactLine": "Gratis abonnement met 500 credits · Geen creditcard · Gebruikt door EY, YogiFi en Insignian Homes",
+    "phrases": {
+      "p1": "Ontwerp uw systeem",
+      "p2": "Genereer uw UX/UI",
+      "p3": "Breng uw code in kaart",
+      "p4": "Levende blueprint",
+      "p5": "Bouw met uw AI",
+      "p6": "Audit uw code"
+    },
+    "modeLabel": "Bouwmodus",
+    "modes": {
+      "design": {
+        "eyebrow": "Doel → Systeemontwerp",
+        "title": "Ontwerpen vanuit doel",
+        "description": "Beschrijf wat u wilt bouwen. Think4Ever zet het om in een beoordeelbare blueprint met rollen, workflows, regels en acceptatiecriteria — en bouwt het daarna.",
+        "promptLabel": "Wat wilt u bouwen?",
+        "placeholder": "Een buitendienst-app waarin monteurs opdrachten ontvangen, onderdelen registreren en werkbonnen afsluiten",
+        "preparing": "Mooi — we bereiden uw blueprint voor. Meld u aan en laten we bouwen.",
+        "required": "Het veld 'Wat wilt u bouwen?' is verplicht."
+      },
+      "analyze": {
+        "eyebrow": "Code → Begrip",
+        "title": "Bestaande code analyseren",
+        "description": "Breng een echt project mee — nu via een openbare GitHub-URL, of een ZIP / gekoppelde repository zodra u binnen bent. We importeren het en brengen het systeem visueel en beoordeelbaar in kaart.",
+        "promptLabel": "Beschrijf aandachtspunten van het project of een repository-URL",
+        "placeholder": "bijv. https://github.com/owner/repository of beschrijf de delen van de codebase die u wilt begrijpen en visualiseren...",
+        "preparing": "Mooi — we brengen uw repository in kaart. Meld u aan en laten we aan de slag gaan.",
+        "required": "Aandachtspunten van het project of een repository-URL zijn verplicht."
+      },
+      "harden": {
+        "eyebrow": "Code → Productieklaar",
+        "title": "Production hardening",
+        "description": "Importeer uw codebase, breng het systeem in kaart en laat review-agents het doorlichten op een checklist voor productiegereedheid: beveiliging, configuratie, betrouwbaarheid, gegevens, observeerbaarheid, uitrol en meer.",
+        "promptLabel": "Beschrijf specifieke zorgen rond beveiliging of architectuur",
+        "placeholder": "bijv. Auditchecklist voor beveiliging, configuratie, betrouwbaarheid, gegevens, observeerbaarheid en uitrolgereedheid...",
+        "preparing": "Mooi — we bereiden uw productiereview voor. Meld u aan en laten we aan de slag gaan.",
+        "required": "Zorgen rond beveiliging of architectuur zijn verplicht."
+      },
+      "prototype": {
+        "eyebrow": "Idee → Werkend prototype",
+        "title": "Snel prototype",
+        "description": "Beschrijf het idee en ontvang een werkend prototype rechtstreeks vanuit de ontwikkelkant. Production hardening en dieper ontwerp kunnen later volgen.",
+        "promptLabel": "Wat moet het prototype doen?",
+        "placeholder": "Een gewoontetracker met dagelijkse reeksen en een weekoverzicht",
+        "preparing": "Mooi — we bereiden uw prototype voor. Meld u aan en laten we bouwen.",
+        "required": "Het veld voor wat het prototype moet doen is verplicht."
+      }
+    },
+    "noCard": "Geen creditcard",
+    "seoH1": "Think4Ever zet uw idee of uw code om in een levende blueprint.",
+    "seeHowItWorks": "Bekijk hoe het werkt",
+    "proofPre": "Teams bij",
+    "proofAnd": "en",
+    "proofPost": "ontwerpen met Think4Ever voordat ze bouwen.",
+    "proofLink": "Lees hun verhalen"
+  },
+  "nav": {
+    "language": "Taal",
+    "product": "Product",
+    "marketplace": "Marketplace",
+    "howItWorks": "Hoe het werkt",
+    "howItWorksDesc": "Koppelen, beoordelen, wijzigen",
+    "codeToDesign": "Code → Design",
+    "codeToDesignDesc": "Reverse-engineeren van code naar visueel model",
+    "designToCode": "Design → Code",
+    "designToCodeDesc": "Systemen omzetten in echte code",
+    "integrations": "Integraties",
+    "resources": "Kenniscentrum",
+    "resourceLibrary": "Kennisbibliotheek",
+    "library": "Kennisbibliotheek",
+    "libraryDesc": "Ontdek onze verzameling documentatie en gidsen.",
+    "resourceLibraryDesc": "Ontdek onze verzameling documentatie en gidsen.",
+    "blog": "Blog",
+    "blogDesc": "Lees het laatste nieuws en artikelen.",
+    "productVideos": "Productvideo's",
+    "whitePapers": "Whitepapers & gidsen",
+    "docs": "Docs",
+    "faq": "Veelgestelde vragen",
+    "faqDesc": "Antwoorden op veelgestelde vragen.",
+    "tutorialsBack": "Terug naar Handleidingen",
+    "recommendedTutorials": "Aanbevolen handleidingen",
+    "pricing": "Prijzen",
+    "customers": "Klanten",
+    "more": "Meer",
+    "showcase": "Showcase",
+    "signIn": "Inloggen",
+    "startFree": "Gratis starten",
+    "docsMenu": {
+      "onboardingTitle": "Klant-onboarding",
+      "onboardingDesc": "1 - Aan de slag met Think4Ever.",
+      "designerTitle": "Think4Ever Designer",
+      "designerDesc": "7 - Leer systemen in kaart brengen.",
+      "workspaceTitle": "Klantwerkruimte",
+      "workspaceDesc": "2 - Uw werkruimte beheren",
+      "developerTitle": "Think4Ever Developer",
+      "developerDesc": "8 - Technische gids voor ontwikkelaars.",
+      "createProjectTitle": "Een nieuw project bouwen",
+      "createProjectDesc": "3 - Uw nieuwe project aanmaken.",
+      "mcpTitle": "Think MCP",
+      "mcpDesc": "9 - Claude, Codex en Cursor.",
+      "reverseEngTitle": "Een bestaand project reverse-engineeren",
+      "reverseEngDesc": "4 - Uw bestaande codebase importeren.",
+      "apiTitle": "Think API",
+      "apiDesc": "11 - Tokens programmatisch beheren.",
+      "productionHardeningTitle": "Production Hardening",
+      "productionHardeningDesc": "5 - De productiegereedheid van uw project beoordelen.",
+      "portalTitle": "Think4Ever Portaal",
+      "portalDesc": "12 - Uw teamdashboard beheren",
+      "marketplaceTitle": "Marketplace",
+      "marketplaceDesc": "6 - Freelancers vinden, inhuren of opdrachten vinden.",
+      "vscodeTitle": "VS Code-plug-in",
+      "vscodeDesc": "13 - Toegang tot T4E binnen VS Code.",
+      "gapAnalysisTitle": "Gap-analyse",
+      "gapAnalysisDesc": "10 - Zien wat is gebouwd en wat nog ontbreekt.",
+      "versionControlTitle": "Versiebeheer",
+      "versionControlDesc": "14 - Een repository koppelen en werken met branches."
+    },
+    "tutorialsMenu": {
+      "title": "Handleidingen",
+      "designInThink": {
+        "title": "Ontwerpen in Think, coderen in Claude",
+        "desc": "Koppel Claude Code en bouw uw project"
+      },
+      "designInThinkCodex": {
+        "title": "Ontwerpen in Think, coderen in Codex",
+        "desc": "Koppel OpenAI Codex en bouw uw project"
+      },
+      "vibeCodedProductionReady": {
+        "title": "Vibe-coded apps productieklaar maken",
+        "desc": "Audit en versterk AI-code voor zakelijk gebruik"
+      },
+      "addCoDevelopers": {
+        "title": "Mede-ontwikkelaars en samenwerkers toevoegen",
+        "desc": "Teamleden toevoegen als bedrijfsgebruikers"
+      },
+      "turnExistingCode": {
+        "title": "Bestaande code omzetten in een levende blueprint",
+        "desc": "Analyseer uw repository en maak ontwerpartefacten"
+      },
+      "buildFromIntent": {
+        "title": "Een applicatie bouwen vanuit doel",
+        "desc": "Begin vanuit een bedrijfsdoel om een app te bouwen"
+      },
+      "designArtifactsGuide": {
+        "title": "De blueprint aan het werk zetten",
+        "desc": "Think4Ever-ontwerpartefacten inzetten in de hele SDLC"
+      },
+      "moveRocketApp": {
+        "title": "Uw Rocket-app verhuizen naar Think4Ever",
+        "desc": "Breng uw Rocket-code over en publiceer voor 31 dec"
+      },
+      "moveAnythingApp": {
+        "title": "Uw Anything-app verhuizen naar Think4Ever",
+        "desc": "Breng uw Anything-app en Postgres-gegevens over"
+      },
+      "postQuantumMigration": {
+        "title": "Post-Quantum Security Migration",
+        "desc": "Vind en vervang quantum-kwetsbare cryptografie"
+      }
+    },
+    "apps": "Apps",
+    "whatsNew": "Nieuw",
+    "whatsNewDesc": "Elke nieuwe functie, maand voor maand."
+  },
+  "hero": {
+    "eyebrow": "Verouderde code of door AI gegenereerde code schept blinde vlekken die niemand ziet.",
+    "titlePrefix": "Begrijp het systeem. ",
+    "titleHighlight": "Wijzig met vertrouwen.",
+    "subtitle": "Zet een codebase in enkele minuten om in een gedeelde, beoordeelbare systeemkaart — en houd elke wijziging in lijn met het bedrijfsdoel.",
+    "ctaPrimary": "Project analyseren →",
+    "ctaSecondary": "Demo bekijken ↗",
+    "micro": "Geen creditcard · Behoud uw huidige codeertools",
+    "cardOneBadge": "CODE → DESIGN",
+    "cardOneTitle": "Begrijp en visualiseer uw systeem.",
+    "cardOneRepoTag": "BESTAAND PROJECT",
+    "cardOneRepoName": "appointment-platform",
+    "cardOneBlueprintTag": "LEVENDE BLUEPRINT",
+    "cardOneBlueprintName": "Het verbonden systeem",
+    "cardTwoBadge": "DESIGN → CODE",
+    "cardTwoTitle": "Bouw systemen trouw aan het bedrijfsdoel.",
+    "cardTwoIntentTag": "GOEDGEKEURD DOEL",
+    "cardTwoIntentName": "Terugbetalingen blijven controleerbaar en zichtbaar voor de klant.",
+    "cardTwoImplTag": "IMPLEMENTATIE",
+    "cardTwoImplName": "Regel, workflow en acceptatiecriteria",
+    "cardTwoStatus": "✓ doel behouden",
+    "tabOne": "CODE → DESIGN",
+    "tabTwo": "DESIGN → CODE",
+    "cardOneFooter": "Levende repositorykaart in realtime gesynchroniseerd",
+    "cardTwoFooter": "Goedgekeurd doel afgedwongen vóór code-uitvoering",
+    "nodeBooking": "Boeking",
+    "nodePayments": "Betalingen",
+    "nodeRefundRule": "Terugbetalingsregel",
+    "nodeUI": "UI",
+    "watchDemo": "Demo bekijken"
+  },
+  "problem": {
+    "eyebrow": "De contextkloof",
+    "title": "AI schrijft sneller code dan uw team kan bijbenen. Met elke sprint",
+    "card1Tag": "Context vervalt",
+    "card1Title": "Elke taak begint vanuit losse fragmenten",
+    "card1Desc": "Elke agentsessie reconstrueert slechts een deel van het systeem.",
+    "card2Tag": "Teams zien verschillende beelden",
+    "card2Title": "Kennis leeft verspreid over verschillende plekken",
+    "card2Desc": "Code, workflows en bedrijfsbesluiten groeien uit elkaar.",
+    "card3Tag": "Impact blijkt pas laat",
+    "card3Title": "Een lokale wijziging wordt een systeemwijziging",
+    "card3Desc": "Eén besluit kan API's, gegevens, workflows, UI en tests raken.",
+    "titleHighlight": "groeit de kloof."
+  },
+  "productModel": {
+    "eyebrow": "De levende blueprint",
+    "title": "Eén systeem.",
+    "subtitle": "Architectuur voor engineering. Workflows voor operatie. Bedrijfsregels voor product. Eén verbonden model eronder.",
+    "persp1Tag": "ENGINEERING",
+    "persp1Title": "Architectuur en afhankelijkheden",
+    "persp2Tag": "PRODUCT",
+    "persp2Title": "Klantreizen en bedrijfsregels",
+    "persp3Tag": "OPERATIE",
+    "persp3Title": "Workflows en uitzonderingen",
+    "persp4Tag": "ARCHITECTUUR & DATA",
+    "persp4Title": "Services, API's en informatiestromen",
+    "centerTag": "LEVENDE BLUEPRINT",
+    "centerTitle": "Gedeelde context die bij het systeem blijft.",
+    "titleHighlight": "Elk perspectief."
+  },
+  "values": {
+    "card1Tag": "Duidelijkheid",
+    "card1Title": "Zie hoe het hele systeem werkt.",
+    "card1Desc": "Geef elke rol precies het overzicht dat zij nodig heeft, verbonden met dezelfde bron van begrip.",
+    "card2Tag": "Coherentie",
+    "card2Title": "Houd elke wijziging trouw aan het doel.",
+    "card2Desc": "Vergelijk voorgestelde implementatie met goedgekeurde bedrijfsregels en bekijk de impact op het hele systeem.",
+    "card3Tag": "Controle",
+    "card3Title": "Kies hoe het werk wordt uitgevoerd.",
+    "card3Desc": "Houd beoordeelde context consistent over codeertools, modellen en uitvoeringsomgevingen heen.",
+    "compatTitle": "Behoud uw eigen codeertools.",
+    "compatDesc": "Deel dezelfde beoordeelde context met Claude Code, Codex, Cursor, Windsurf en andere MCP-clients."
+  },
+  "coherence": {
+    "eyebrow": "Coherentie in actie",
+    "titlePrefix": "Keur het doel goed. ",
+    "titleHighlight": "Zie de impact vóór uitvoering.",
+    "subtitle": "Zie wanneer een voorgestelde wijziging botst met een goedgekeurde regel — en wat het nog meer raakt.",
+    "approvedTag": "GOEDGEKEURD BEDRIJFSDOEL",
+    "approvedTitle": "Verzend bestellingen pas nadat de betaling is bevestigd.",
+    "approvedDesc": "",
+    "proposedTag": "VOORGESTELDE IMPLEMENTATIE",
+    "proposedTitle": "Geef bestellingen direct na het afrekenen vrij voor verzending.",
+    "proposedDesc": "",
+    "alertTag": "COHERENTIECONTROLE",
+    "alertTitle": "Deze wijziging botst met het goedgekeurde doel.",
+    "alertDesc": "Neem het besluit vóór uitvoering.",
+    "impactTag": "WIJZIGINGSIMPACT",
+    "impactTitle": "Geraakt door deze wijziging",
+    "nodes": [
+      "Terugbetalingsbeleid",
+      "Betalingen-API",
+      "Klant-UI",
+      "Meldingen",
+      "Acceptatietests"
+    ]
+  },
+  "persistent": {
+    "eyebrow": "Blijvende context voor mensen en agents",
+    "title": "Begrijp in Think4Ever. Codeer overal.",
+    "subtitle": "Geef elke coding-agent dezelfde beoordeelde systeemcontext."
+  },
+  "howItWorks": {
+    "eyebrow": "Hoe het werkt",
+    "title": "Koppelen. Beoordelen.",
+    "step1Num": "STAP 1",
+    "step1Title": "Koppelen",
+    "step1Desc": "Koppel een repository of upload een project.",
+    "step2Num": "STAP 2",
+    "step2Title": "Beoordelen",
+    "step2Desc": "Valideer de systeemkaart met de mensen die het systeem kennen.",
+    "step3Num": "STAP 3",
+    "step3Title": "Wijzigen",
+    "step3Desc": "Bouw in Think4Ever of neem goedgekeurde context mee naar uw coding-agent.",
+    "titleHighlight": "Wijzigen."
+  },
+  "demo": {
+    "eyebrow": "Bekijk het product",
+    "title": "Zie Think4Ever werken in",
+    "subtitle": "Zie hoe een bestaand project een controleerbaar systeemmodel wordt en hoe beoordeeld bedrijfsdoel de implementatie stuurt.",
+    "btnCodeToDesign": "Code → Design",
+    "btnDesignToCode": "Design → Code",
+    "titleHighlight": "beide richtingen."
+  },
+  "cta": {
+    "title": "Upload de codebase die u niet durft aan te raken.",
+    "subtitle": "Binnen enkele minuten ziet u hoe hij echt werkt — en wat elke wijziging zou raken.",
+    "btn": "Project analyseren →"
+  },
+  "footer": {
+    "privacy": "Privacy",
+    "terms": "Voorwaarden",
+    "contact": "Contact",
+    "faq": "FAQ",
+    "trust": "Vertrouwen & beveiliging",
+    "copyright": "© 2026 Think4Ever™"
+  },
+  "howItWorksPage": {
+    "heroEyebrow": "Hoe het werkt",
+    "heroTitlePrefix": "Van code naar gedeeld begrip ",
+    "heroTitleHighlight": "naar coherente wijziging.",
+    "heroSubtitle": "Koppel een bestaand project of beschrijf wat er gebouwd moet worden. Beoordeel één systeemkaart en wijzig vervolgens vanuit gedeelde context.",
+    "heroCtaPrimary": "Gratis starten →",
+    "heroCtaSecondary": "Verken Code → Design",
+    "heroMicro": "Geen creditcard · Behoud uw editor, stack en codeertools",
+    "twoWaysEyebrow": "Twee ingangen",
+    "twoWaysTitle": "Start vanuit code of vanuit doel.",
+    "twoWaysSubtitle": "Beide paden komen samen in één levende blueprint: gedeelde context voor mensen en coding-agents.",
+    "explorePath1": "Verken Code naar Design",
+    "explorePath2": "Verken Design naar Code",
+    "path1Tag": "Code → Design",
+    "path1Title": "Bestaand project analyseren",
+    "path1Desc": "Koppel een repository of upload een project. Think4Ever brengt structuur, afhankelijkheden, workflows en regels in kaart.",
+    "path1Pills": [
+      "architectuur",
+      "afhankelijkheden",
+      "bedrijfsstromen"
+    ],
+    "path1BlogLink": "Bekijk de vijf aanzichten die engineers nodig hebben vóór zij een codebase wijzigen",
+    "path2Tag": "Design → Code",
+    "path2Title": "Een nieuw systeem definiëren",
+    "path2Desc": "Leg doelen, rollen, workflows, regels en acceptatiecriteria vast vóórdat u codeert.",
+    "path2Pills": [
+      "bedrijfsdoel",
+      "beslissingen",
+      "acceptatiecriteria"
+    ],
+    "controlEyebrow": "Het controlepunt",
+    "controlTitle": "Keur het doel goed. Zie impact vóór uitvoering.",
+    "controlSubtitle": "Vergelijk voorgestelde implementatie met goedgekeurde regels en ontdek wat een wijziging nog meer raakt.",
+    "controlList": [
+      "Maak verborgen aannames zichtbaar",
+      "Los conflicten tussen doel en implementatie op",
+      "Geef coding-agents onderbouwde context"
+    ],
+    "approvedTag": "Goedgekeurde bedrijfsregel",
+    "approvedRule": "Terugbetalingen vereisen beoordeling binnen 24 uur",
+    "divergence": "Implementatie stelt 48 uur voor — beoordeling vereist",
+    "proofPills": [
+      "Menselijk besluit",
+      "Bijgewerkte criteria",
+      "Agentcontext"
+    ],
+    "ctaTitle": "Begin met één echt project.",
+    "ctaSubtitle": "Bekijk het systeem achter de code voordat u een agent vraagt het te wijzigen.",
+    "metaTitle": "Hoe Think4Ever werkt — Van code of doel naar blueprint",
+    "metaDesc": "Zie hoe Think4Ever code en ontwerp verbindt: start vanuit codebase of bedrijfsdoel, maak een levende blueprint en stuur AI-wijzigingen nauwkeurig aan."
+  },
+  "codeToDesignPage": {
+    "metaTitle": "Visualiseer elke codebase: architectuur | Think4Ever",
+    "metaDesc": "Importeer een repository en krijg een actuele kaart van architectuur, afhankelijkheden, workflows en bedrijfsregels. Doorgrond elke codebase in minuten.",
+    "heroEyebrow": "Code → Design",
+    "heroTitlePrefix": "Begrijp en visualiseer elke codebase ",
+    "heroTitleHighlight": "in enkele minuten.",
+    "heroSubtitle": "Zet bestanden om in een gedeelde systeemkaart — architectuur, workflows, afhankelijkheden en bedrijfsregels — voordat iemand de code wijzigt.",
+    "heroCtaPrimary": "Gratis starten →",
+    "heroCtaSecondary": "Productdemo bekijken ↗",
+    "seeSystemEyebrow": "Zie het systeem",
+    "seeSystemTitle": "Zie het systeem — niet weer een codesamenvatting.",
+    "seeSystemSubtitle": "Think4Ever verbindt de structuur en het gedrag die over de repository verspreid liggen tot één beoordeelbaar model.",
+    "seeSystemLinkText": "Ontdek wat effectieve codebase-visualisatie hoort te tonen",
+    "seeSystemList": [
+      "Architectuur en servicegrenzen",
+      "Afhankelijkheden en gegevensstromen",
+      "Bedrijfsworkflows en -regels",
+      "Wijzigingsimpact door het hele systeem"
+    ],
+    "whereHelpsEyebrow": "Waar het helpt",
+    "whereHelpsTitle": "Begrijp de impact van een wijziging vóórdat u haar doorvoert.",
+    "card1Tag": "Onboarding",
+    "card1Title": "Sneller wegwijs raken",
+    "card1Desc": "Geef engineers een systeemkaart in plaats van wéér een ronde archeologie door repositories.",
+    "card2Tag": "Modernisering",
+    "card2Title": "Maak systeembrede impact zichtbaar",
+    "card2Desc": "Zie welke afhankelijkheden, workflows en regels een voorgestelde wijziging kan raken.",
+    "card3Tag": "Agentgereedheid",
+    "card3Title": "Geef agents het volledige systeem",
+    "card3Desc": "Breng beoordeelde systeemcontext over naar de coding-agent die uw team al gebruikt.",
+    "quote": "Gegenereerd begrip wordt pas nuttig als het team het kan inspecteren, corrigeren en gebruiken om de volgende wijziging te sturen.",
+    "proofPills": [
+      "Repository-toegang beoordelen",
+      "Menselijke controle",
+      "Behoud uw editor en stack"
+    ],
+    "ctaTitle": "Stop met gissen hoe het project werkt.",
+    "ctaSubtitle": "Koppel één echt project en bekijk het systeem achter de code."
+  },
+  "designToCodePage": {
+    "metaTitle": "Spec-Driven Dev voor Claude Code & Codex | Think4Ever",
+    "metaDesc": "Zet goedgekeurd bedrijfsdoel om in een levende specificatie en bouw met Think4Ever of uw eigen coding-agent rechtstreeks via Think MCP.",
+    "heroEyebrow": "Design → Code",
+    "heroTitlePrefix": "Zet goedgekeurd doel om in ",
+    "heroTitleHighlight": "coherente implementatie.",
+    "heroSubtitle": "Leg vast wat moet kloppen, beoordeel het met de betrokken eigenaren en bouw daarna vanuit gedeelde context.",
+    "heroCtaPrimary": "Gratis starten →",
+    "heroCtaSecondary": "Productdemo bekijken ↗",
+    "coherenceEyebrow": "Coherentie",
+    "coherenceTitle": "Agents hebben meer nodig dan een prompt.",
+    "coherenceSubtitle": "Geef ze goedgekeurde regels, relaties en acceptatiecriteria voordat de implementatie start.",
+    "coherenceList": [
+      "Doelstellingen en bedrijfsregels beoordelen",
+      "Architectuurkeuzes expliciet vastleggen",
+      "Acceptatiecriteria koppelen aan implementatie",
+      "Afwijkingen oplossen vóór uitvoering"
+    ],
+    "handoffEyebrow": "Een beoordeelde overdracht",
+    "handoffTitle": "Keur het systeem goed. Bouw met de tool die u kiest.",
+    "step1Num": "01",
+    "step1Title": "Doel vastleggen",
+    "step1Desc": "Leg doelstelling, rollen, workflows, regels en acceptatiecriteria vast.",
+    "step2Num": "02",
+    "step2Title": "Systeem beoordelen",
+    "step2Desc": "Laat engineering en business hetzelfde systeem goedkeuren voordat code de enige waarheid wordt.",
+    "step3Num": "03",
+    "step3Title": "Wijzigen met context",
+    "step3Desc": "Bouw in Think4Ever of geef goedgekeurde context door aan een MCP-compatibele coding-agent.",
+    "ctaTitle": "Geef uw coding-agent het hele systeem.",
+    "ctaSubtitle": "Begin bij het doel. Beoordeel de blueprint. Ga dan pas bouwen."
+  },
+  "integrationsPage": {
+    "metaTitle": "Integraties — Think4Ever MCP, Coding Agents & Tools",
+    "metaDesc": "Neem beoordeelde systeemcontext van Think4Ever mee naar Claude Code, Codex, Cursor, Windsurf en andere MCP-compatibele ontwikkeltools.",
+    "heroEyebrow": "Integraties",
+    "heroTitlePrefix": "Geef elke coding-agent ",
+    "heroTitleHighlight": "dezelfde systeemcontext.",
+    "heroSubtitle": "Houd het begrip stabiel terwijl agents, modellen en editors veranderen.",
+    "heroCtaPrimary": "Gratis starten →",
+    "heroCtaSecondary": "Integratiehandleidingen bekijken ↗",
+    "chooseEyebrow": "Kies de koppeling",
+    "chooseTitle": "Context moet langer leven dan de agentsessie.",
+    "card1Tag": "Think MCP",
+    "card1Title": "Systeemcontext via MCP",
+    "card1Desc": "Stel de beoordeelde blueprint open voor ondersteunde MCP-clients voordat ze code plannen of wijzigen.",
+    "card1List": [
+      "Claude Code",
+      "Codex",
+      "Cursor en Windsurf"
+    ],
+    "card2Tag": "VS Code",
+    "card2Title": "Begrip in uw editor",
+    "card2Desc": "Breng de systeemkaart dichter bij het ontwikkelwerk via de Think4Ever-extensie.",
+    "card2List": [
+      "Blijf in uw vertrouwde editor",
+      "Gebruik beoordeelde context",
+      "Geen vervanging van uw workflow nodig"
+    ],
+    "card3Tag": "Think API",
+    "card3Title": "Koppel uw workflow",
+    "card3Desc": "Gebruik Think4Ever-API's en integratiepunten om projecten, tools en bedrijfsprocessen te verbinden.",
+    "card3List": [
+      "Aangepaste workflows",
+      "Projectsystemen",
+      "Enterprise-integratie"
+    ],
+    "modelsEyebrow": "Modelkeuze",
+    "modelsTitle": "Kies modellen zonder het systeem kwijt te raken.",
+    "modelsSubtitle": "Houd beoordeelde context onafhankelijk van één model of harness; zet frontier- of open-weight-modellen in waar ze het best passen.",
+    "model1Tag": "Frontier",
+    "model1Title": "Diep redeneren",
+    "model1Desc": "Inzetten waar ambiguïteit en oordeelsvermogen op systeemniveau tellen.",
+    "model2Tag": "Open weight",
+    "model2Title": "Herhaalbaar werk",
+    "model2Desc": "Gebruiken waar de taak en operationele controles dit ondersteunen.",
+    "ctaTitle": "Behoud uw tools. Verbeter hun context.",
+    "ctaSubtitle": "Koppel een project, beoordeel de blueprint en neem haar mee uw codeerworkflow in."
+  },
+  "discoverRole": {
+    "eyebrow": "Voor wie het bedoeld is",
+    "title": "Ontdek uw",
+    "highlight": "Rol",
+    "coverCount": "6",
+    "coverWord": "rollen",
+    "coverText": "die Think4Ever nodig hebben maar dat nog niet weten.",
+    "coverCta": "Vind de uwe",
+    "roleLabel": "Rol",
+    "useLabel": "Hoe zij Think4Ever gebruiken",
+    "roles": [
+      {
+        "name": "Productmanagers",
+        "who": "Product owners, businessanalisten, delivery managers",
+        "desc": "Keur het doel goed. Weet dat het gebouwd is.",
+        "question": "“Sluit wat wordt opgeleverd aan bij wat wij hebben goedgekeurd?”",
+        "openFirst": [
+          "Vereisten",
+          "Bedrijfsstromen",
+          "Bedrijfsregels",
+          "UI-ontwerpen"
+        ],
+        "routine": [
+          "Keur vereisten goed en vink uit wat buiten scope valt.",
+          "Loop de hoofdroutes door en klik samen met belanghebbenden door het UI-voorbeeld.",
+          "Controleer de ernst en foutafhandeling van elke regel en keur het bouwplan per fase goed."
+        ],
+        "outcome": "Wat wordt opgeleverd komt overeen met wat is goedgekeurd, met minder late verrassingen en een directe lijn van regel naar code.",
+        "caption": "Beoordeling van vereisten in Think4Ever: doelen, gebruikersrollen en epics, stuk voor stuk aan te vinken."
+      },
+      {
+        "name": "Ontwikkelaars",
+        "who": "Engineers die werken met Claude Code, Cursor, Codex en andere agents",
+        "desc": "Stop met het telkens opnieuw uitleggen van uw product aan elke agent.",
+        "question": "“Waarom leg ik dit product steeds opnieuw uit aan elke agent?”",
+        "openFirst": [
+          "Conceptkaart & samenvattingen",
+          "Gegevensobjecten",
+          "Bedrijfsregels",
+          "UI-ontwerpen"
+        ],
+        "routine": [
+          "Koppel Claude Code, Cursor of Codex één keer via MCP aan het project.",
+          "Vraag de agent om het concept, schema en de regels op te halen vóór het schrijven van code.",
+          "Lees bij een overgenomen repository eerst de bloksamenvattingen en stromen."
+        ],
+        "outcome": "Minder herhaalprompts en herstelwerk, agents die geen eigen schema's verzinnen en sneller inwerken in onbekende code zonder regel voor regel lezen.",
+        "caption": "Think MCP Server levert de blueprint aan VS Code, Cursor, Codex, Gemini CLI en Claude Code."
+      },
+      {
+        "name": "Softwarearchitecten",
+        "who": "Architecten en tech leads",
+        "desc": "Uw architectuur, afgedwongen bij elke agent.",
+        "question": "“Hoe houd ik het ontwerp intact als tien agents tegelijk code schrijven?”",
+        "openFirst": [
+          "Technische architectuur",
+          "Gegevensobjecten",
+          "Integratiekaarten",
+          "Conceptkaart"
+        ],
+        "routine": [
+          "Beoordeel de architectuur per laag en het ERD voordat de bouw start.",
+          "Koppel de agents van het team via MCP zodat ze allemaal dezelfde contracten lezen.",
+          "Controleer de impact in de blueprint vóór goedkeuring en draai hardening vóór elke release."
+        ],
+        "outcome": "Architectuur die wordt afgedwongen in plaats van alleen gedocumenteerd, en veilige refactoring en modernisering van legacy-systemen.",
+        "caption": "Technische architectuur per laag, waarbij elk blok gekoppeld is aan zijn bronbestanden."
+      },
+      {
+        "name": "Directie & Bedrijfsleiders",
+        "who": "CEO, CIO, CTO, CFO",
+        "desc": "Schaal AI-ontwikkeling zonder de controle over het resultaat te verliezen.",
+        "question": "“Krijgen we wel grip en rendement op onze investering in AI-ontwikkeling?”",
+        "openFirst": [
+          "Productiegereedheidsrapport",
+          "Vereistendocumenten",
+          "Roadmapfasen"
+        ],
+        "routine": [
+          "Controleer de readiness-score en het cijfer bij elke releasekandidaat.",
+          "Lees de Concept Summary voor de programma's die u sponsort.",
+          "Vraag eerst om roadmapfasen voordat u het budget vaststelt."
+        ],
+        "outcome": "Eén beheerd dossier over teams, leveranciers en agents heen, kennis die in het bedrijf blijft en aantoonbaar bewijs voor auditors of klanten.",
+        "caption": "Productiegereedheidsrapport met een score van 57 en geslaagde, waarschuwende en mislukte controles."
+      },
+      {
+        "name": "Adviespartners",
+        "who": "Systeemintegratoren en leveringspartners",
+        "desc": "Van kick-off tot overdracht zonder contextverlies.",
+        "question": "“Hoe lever ik een beheerd resultaat op en draag ik het netjes over?”",
+        "openFirst": [
+          "Functionele architectuur",
+          "Vereistendocumenten",
+          "Bouwplan"
+        ],
+        "routine": [
+          "Breng in de eerste week het bestaande systeem van de klant in kaart.",
+          "Spreek scope en fasen af op de blueprint, niet in losse slides.",
+          "Draag de blueprint en bijgewerkte specificaties samen met de code over."
+        ],
+        "outcome": "Een herhaalbare leveringsmethode die u als resultaat verkoopt: begrijpen, vastleggen, bouwen, beheren. Kennis blijft bij de klant.",
+        "caption": "Beoordeelbaar bouwplan: elke stap noemt de pagina's, API's en gegevens die het bouwt en welke agent dat uitvoert."
+      },
+      {
+        "name": "Quality Assurance (QA)",
+        "who": "QA, beveiliging, risico en compliance",
+        "desc": "Beoordeel het systeem, niet alleen de losse codewijzigingen.",
+        "question": "“Wat moest dit doen en kan ik aantonen dat het klopt?”",
+        "openFirst": [
+          "Bedrijfsstromen",
+          "Bedrijfsregels",
+          "Rollen & machtigingen",
+          "Readiness-rapport"
+        ],
+        "routine": [
+          "Leid testgevallen af uit foutpaden in stromen en regelovertredingen.",
+          "Test toegang rol voor rol tegen de machtigingenmatrix.",
+          "Gebruik gegevensstroomdiagrammen, beveiligingsdiagrammen en het hardening-rapport als bewijs."
+        ],
+        "outcome": "Documentatie, gegevensstromen en gekoppelde regels voor code die u niet zelf schreef, met bevindingen op ernst gerangschikt.",
+        "caption": "Bedrijfsregels in gewone taal en als expressie, met ernst en het gedrag bij overtreding."
+      }
+    ],
+    "sub": "Eén Levende Blueprint, zes ingangen. Vereisten, stromen, regels, data, architectuur en schermen blijven verbonden en elke rol start vanuit het aanzicht dat haar eigen vraag beantwoordt.",
+    "coverBody": "Van de opdrachtgever die goedkeurt tot de agent die de code schrijft: iedereen werkt vanuit hetzelfde beoordeelde dossier.",
+    "guideLink": "Lees: De blueprint aan het werk zetten",
+    "panelAlt": "Samenvatting Concept Ready: 75 blueprint-items aangemaakt vanuit één alinea met het doel",
+    "moreLabel": "Bekijk hun eerste klik",
+    "openFirstLabel": "Open als eerste in de Levende Blueprint",
+    "routineLabel": "Een korte routine",
+    "outcomeLabel": "Wat dit oplevert",
+    "startFree": "Gratis starten",
+    "fullPlaybook": "Volledige gids",
+    "close": "Sluiten"
+  },
+  "pricingPage": {
+    "metaTitle": "Think4Ever Prijzen — Geen abonnement, betaal voor gebruik",
+    "metaDesc": "Think4Ever-prijzen: gratis starten, geen abonnement. 90 credits per maand per project plus gebruikte AI. Think New voor solo en Think Big tot 25 gebruikers.",
+    "heroEyebrow": "Prijzen",
+    "heroTitlePrefix": "Begin met het project ",
+    "heroTitleHighlight": "dat u niet durft aan te raken",
+    "heroSubtitle": "Analyseer een systeem, beoordeel de blueprint en zie de impact van wijzigingen. Start gratis en koop credits bij wanneer nodig. Bouw zelfstandig met Think New of breng uw hele team samen in Think Big.",
+    "heroNoFee": "Geen abonnement. Betaal alleen voor projecten die u aanhoudt en de AI die u verbruikt.",
+    "heroCtaPrimary": "Gratis starten →",
+    "heroMicro": "Geen creditcard vereist voor het gratis abonnement",
+    "noFee": "Geen maandelijkse abonnementskosten",
+    "plan1Tag": "THINK FREE",
+    "plan1Name": "Think Free",
+    "plan1Price": "Gratis",
+    "plan1Desc": "Bouw, breid uit of moderniseer iets echts voordat u ook maar een cent uitgeeft.",
+    "plan1Limits": [
+      {
+        "val": "1",
+        "label": "Gebruiker"
+      },
+      {
+        "val": "1",
+        "label": "Project"
+      },
+      {
+        "val": "500",
+        "label": "Credits"
+      }
+    ],
+    "plan1List": [
+      "500 orkestratie-credits, eenmalig",
+      "Uw 1 project is gratis",
+      "Nieuw bouwen, uitbreiden of legacy moderniseren",
+      "Koppel Claude Code, Cursor of Codex via MCP",
+      "BYOK (breng uw eigen model mee)",
+      "Upgrade zodra u de gratis limieten ontgroeit"
+    ],
+    "plan1Btn": "Gratis starten",
+    "plan2Tag": "THINK NEW",
+    "plan2Badge": "POPULAIR",
+    "plan2Name": "Think New",
+    "plan2Price": "$0.05/credit",
+    "plan2Desc": "Voor solo-ontwikkelaars, freelancers en startup-oprichters.",
+    "plan2FeeNote": "Betaal voor aangehouden projecten en AI-verbruik. Elk project: 90 credits per maand ($4.50)",
+    "plan2Limits": [
+      {
+        "val": "1",
+        "label": "Gebruiker"
+      },
+      {
+        "val": "10",
+        "label": "Projecten"
+      }
+    ],
+    "plan2PacksLabel": "Creditpakketten à $0.05 per credit",
+    "plan2Packs": [
+      {
+        "price": "$25",
+        "credits": "500 credits"
+      },
+      {
+        "price": "$50",
+        "credits": "1.000 credits"
+      },
+      {
+        "price": "$75",
+        "credits": "1.500 credits"
+      },
+      {
+        "price": "$100",
+        "credits": "2.000 credits"
+      }
+    ],
+    "plan2List": [
+      "Uw eigen bedrijfswerkruimte",
+      "Nieuw bouwen, uitbreiden of legacy moderniseren",
+      "Koppel Claude Code, Cursor of Codex via MCP",
+      "BYOK (breng uw eigen model mee)",
+      "Gekochte credits blijven behouden"
+    ],
+    "plan2Btn": "Kies Think New",
+    "plan3Tag": "THINK BIG",
+    "plan3Badge": "VOOR TEAMS",
+    "plan3Name": "Think Big",
+    "plan3Price": "$0.06/credit",
+    "plan3Desc": "Voor ontwikkelteams die samen opleveren vanuit één gedeelde werkruimte.",
+    "plan3FeeNote": "Betaal voor aangehouden projecten en AI-verbruik. Elk project: 90 credits per maand ($5.40)",
+    "plan3Limits": [
+      {
+        "val": "25",
+        "label": "Gebruikers"
+      },
+      {
+        "val": "25",
+        "label": "Projecten"
+      }
+    ],
+    "plan3PacksLabel": "Creditpakketten à $0.06 per credit",
+    "plan3Packs": [
+      {
+        "price": "$180",
+        "credits": "3.000 credits"
+      },
+      {
+        "price": "$360",
+        "credits": "6.000 credits"
+      },
+      {
+        "price": "$480",
+        "credits": "8.000 credits"
+      },
+      {
+        "price": "$960",
+        "credits": "16.000 credits"
+      }
+    ],
+    "plan3List": [
+      "Alles uit Think New, voor het hele team",
+      "Eén bedrijfswerkruimte met 25 gedeelde projecten",
+      "Creditpakketten in één gedeelde pool",
+      "Bedrijfsgebruikers toevoegen met rollen en projecttoegang",
+      "Beheercontroles en verbruikslimieten",
+      "Elk teamlid codeert parallel via MCP",
+      "Systeemorkestratie met prioriteit",
+      "Gekochte credits blijven behouden"
+    ],
+    "plan3Btn": "Kies Think Big",
+    "plan4Tag": "THINK BLUE",
+    "plan4Name": "Think Blue",
+    "plan4Price": "Op maat",
+    "plan4Desc": "Voor organisaties met complexe omgevingen, grotere schaal en uitrol op maat.",
+    "plan4Limits": [
+      {
+        "val": "Op maat",
+        "label": "Gebruikers"
+      },
+      {
+        "val": "Op maat",
+        "label": "Projecten"
+      },
+      {
+        "val": "Op maat",
+        "label": "Credits"
+      }
+    ],
+    "plan4List": [
+      "Schalen naar enterprise-teams",
+      "Opties voor privé-uitrol",
+      "Aangepaste verbruikspools en kostenbeheersing",
+      "Stage gates en betrouwbaarheidsscores",
+      "Toegewijde ondersteuning en onboarding"
+    ],
+    "plan4Btn": "Neem contact op met verkoop",
+    "howEyebrow": "Hoe het werkt",
+    "howTitle": "Eén bedrijf. Eén werkruimte.",
+    "howHighlight": "Eén gedeelde creditpool.",
+    "howSubtitle": "Think New en Think Big zijn bedrijfsaccounts. Uw projecten, gebruikers en credits staan samen in uw eigen werkruimte, zodat niets verspreid raakt over persoonlijke accounts.",
+    "howSteps": [
+      {
+        "num": "1",
+        "title": "Aanmelden",
+        "desc": "De persoon die zich aanmeldt wordt de bedrijfsbeheerder."
+      },
+      {
+        "num": "2",
+        "title": "Werkruimte ontvangen",
+        "desc": "Uw bedrijf krijgt een eigen server. Alle projecten, gebruikers en credits staan daar samen."
+      },
+      {
+        "num": "3",
+        "title": "Een creditpakket kopen",
+        "desc": "Kies een pakket zodra u credits nodig hebt. Elk project verbruikt 90 credits per maand, AI-werk verbruikt naar gebruik en gekochte credits blijven staan."
+      },
+      {
+        "num": "4",
+        "title": "Uw team toevoegen",
+        "desc": "In Think Big voegt de beheerder bedrijfsgebruikers toe, kiest hun rol en bepaalt welke projecten zij mogen openen. Iedereen gebruikt dezelfde gedeelde pool."
+      }
+    ],
+    "teamsEyebrow": "Think Big",
+    "teamsHeadingHighlight": "Think Big:",
+    "teamsTitle": "Gebouwd voor teams die aan hetzelfde systeem werken",
+    "teamsSubtitle": "Losse accounts zorgen voor losse werkruimtes, verdeelde credits en projecten waar niemand anders bij kan. Think Big zet het hele team op één Levende Blueprint.",
+    "teamsValues": [
+      {
+        "title": "Eén gedeelde blueprint per project",
+        "desc": "Iedereen werkt vanuit dezelfde concepten, stromen, regels en schermen, zodat ontwerpen niet uiteenlopen."
+      },
+      {
+        "title": "Rollen en toegang per project",
+        "desc": "Geef elk lid een rol zoals Developer, Project Manager of QA Engineer en open alleen de benodigde projecten. Deactiveer toegang direct."
+      },
+      {
+        "title": "Gedeelde credits met beheerderslimieten",
+        "desc": "Drukke teamleden verbruiken meer en anderen minder, zodat credits nooit vastzitten in het account van één iemand."
+      },
+      {
+        "title": "Parallel coderen met uw eigen tools",
+        "desc": "Elk teamlid koppelt zijn eigen Claude Code-, Cursor- of Codex-sessie aan hetzelfde project via de Think MCP Server."
+      },
+      {
+        "title": "Freelancers inschakelen wanneer nodig",
+        "desc": "Huur in via Think4Ever Marketplace en geef freelancers afgebakende toegang die automatisch eindigt zodra het contract afloopt."
+      }
+    ],
+    "teamsSideCard": {
+      "title": "Een team van 8, twee manieren",
+      "desc": "Wat uw team krijgt met losse Think New-accounts tegenover één Think Big-werkruimte.",
+      "col1": {
+        "title": "8 × Think New",
+        "workspaces": "8 afzonderlijke",
+        "credits": "Verdeeld over 8 accounts",
+        "projects": "Elk gekoppeld aan één persoon",
+        "admin": "Geen overkoepelend beheer",
+        "price": "$0.05"
+      },
+      "col2": {
+        "title": "Think Big",
+        "workspaces": "1 gedeelde",
+        "credits": "Eén gedeelde pool",
+        "projects": "25, open voor het hele team",
+        "admin": "Rollen, toegang, limieten",
+        "price": "$0.06"
+      }
+    },
+    "labelWorkspaces": "Werkruimtes",
+    "labelCredits": "Credits",
+    "labelProjects": "Projecten",
+    "labelAdmin": "Beheerder",
+    "labelPrice": "Prijs per credit",
+    "labelShared": "Gedeeld",
+    "estimateEyebrow": "Schat uw kosten in",
+    "estimateTitle": "Bekijk wat u per maand zou betalen",
+    "estimateSubtitle": "Kies hoeveel projecten u aanhoudt en hoeveel AI-werk u uitvoert. Het verbruik hangt af van het uitgevoerde werk en de gekozen modellen.",
+    "estimateProjectsLabel": "Projecten die u aanhoudt",
+    "estimateProjectsOne": "{n} project",
+    "estimateProjectsMany": "{n} projecten",
+    "estimateProjectsHint": "Elk project verbruikt 90 credits per maand. Think Free bevat 1 gratis project.",
+    "estimateLabel": "Credits AI-werk per maand",
+    "estimateUnit": "credits",
+    "estimateHint": "Schattingen gebruiken de prijs per credit. U koopt credits in pakketten en ongebruikte credits worden meegenomen.",
+    "estimateFree": "Think Free, 1 project en eenmalig 500 credits",
+    "estimateNew": "Think New, 1 gebruiker, tot 10 projecten",
+    "estimateBig": "Think Big, tot 25 gebruikers en 25 projecten",
+    "estimateOverFree": "Boven de gratis limieten",
+    "estimateNewMax": "Tot 10 projecten",
+    "estimateNote": "Inclusief {credits} credits per maand voor {projects} bij Think New en Think Big",
+    "estimatePerMonth": "/maand",
+    "estimatePresets": "Voorbeeldhoeveelheden",
+    "compareEyebrow": "Vergelijk abonnementen",
+    "compareTitle": "Alles in elk abonnement",
+    "compareColPlan": "Abonnement",
+    "compareGroupLimits": "Limieten",
+    "compareValCustom": "Op maat",
+    "compareValNone": "Geen",
+    "compareRowSubscription": "Abonnement",
+    "compareRowUsers": "Gebruikers",
+    "compareValNewUsers": "1 (beheerder)",
+    "compareValBigUsers": "Tot 25, inclusief de beheerder",
+    "compareRowProjects": "Projecten",
+    "compareValNewProjects": "Tot 10",
+    "compareValBigProjects": "Tot 25, gedeeld",
+    "compareRowProjectFee": "Projectkosten",
+    "compareValFree": "Gratis",
+    "compareValProjectFee": "90 credits per maand elk",
+    "compareGroupCredits": "Credits",
+    "compareRowIncluded": "Inbegrepen credits",
+    "compareValFreeCredits": "500, eenmalig",
+    "compareRowPerCredit": "Prijs per credit",
+    "compareValNewRate": "$0.05",
+    "compareValBigRate": "$0.06",
+    "compareRowPacks": "Creditpakketten",
+    "compareValNewPacks": "$25, $50, $75, $100",
+    "compareValBigPacks": "$180, $360, $480, $960",
+    "compareRowPurchased": "Gekochte credits",
+    "compareValRollOver": "Blijven geldig van maand tot maand",
+    "compareGroupDesign": "Ontwerpen en bouwen",
+    "compareRowBuild": "Nieuw bouwen, uitbreiden of legacy moderniseren",
+    "compareRowBlueprint": "Levende Blueprint: concept, stromen, regels, data, architectuur",
+    "compareRowByok": "BYOK (eigen model meenemen)",
+    "compareRowMcp": "Koppel Claude Code, Cursor of Codex via MCP",
+    "compareValForEveryMember": "✓ Voor elk teamlid",
+    "compareGroupTeam": "Team en beheer",
+    "compareRowWorkspace": "Bedrijfswerkruimte",
+    "compareRowUsersRoles": "Bedrijfsgebruikers met rollen",
+    "compareRowProjectAccess": "Toegang per project",
+    "compareRowSharedPool": "Gedeelde creditpool met beheerderslimieten",
+    "compareRowPriority": "Systeemorkestratie met prioriteit",
+    "compareGroupEnterprise": "Enterprise",
+    "compareRowPrivate": "Opties voor privé-uitrol",
+    "compareRowStageGates": "Stage gates en betrouwbaarheidsscores",
+    "compareRowSupport": "Toegewijde ondersteuning en onboarding",
+    "limitsEyebrow": "Projectlimieten",
+    "limitsTitle": "Uw projectlimiet bereikt? U hebt keuzes.",
+    "limitsSubtitle": "Elk project in uw werkruimte telt mee voor de limiet van uw abonnement, ongeacht wie het aanmaakte. Limieten staan vast: 1 project op Think Free, 10 op Think New en 25 op Think Big. Zodra u uw limiet bereikt kunt u:",
+    "limitsCards": [
+      {
+        "title": "Een project verwijderen",
+        "desc": "Maak ruimte vrij door een project dat u niet meer nodig hebt te verwijderen. Verwijderde projecten worden 6 maanden gearchiveerd en niet meer belast."
+      },
+      {
+        "title": "Uw abonnement upgraden",
+        "desc": "Stap over van Think New naar Think Big voor maximaal 25 projecten, of praat met ons over Think Blue."
+      }
+    ],
+    "costEyebrow": "Kostenbeheersing",
+    "costTitle": "Bepaal uw modelkeuze zonder context te verliezen.",
+    "costSubtitle": "Houd de blueprint onafhankelijk van één aanbieder. Gebruik ondersteunde sleutels en bewaar duur redeneren voor het werk dat er echt om vraagt.",
+    "card1Title": "Orkestratie-credits",
+    "card1Desc": "Koop pakketten wanneer u ze nodig hebt. Elk project gebruikt 90 credits per maand en AI-werk verbruikt naar gelang de taak. Gekochte credits vervallen niet aan het eind van de maand.",
+    "card2Title": "Eigen sleutels meenemen (BYOK)",
+    "card2Desc": "Gebruik ondersteunde sleutels van aanbieders waar mogelijk, in plaats van al het modelverbruik in één bundel te stoppen.",
+    "card3Title": "Enterprise-controles",
+    "card3Desc": "Bespreek privé-uitrol, aangepaste verbruiksregels en ondersteuningseisen rechtstreeks met Think4Ever.",
+    "faqEyebrow": "FAQ",
+    "faqTitle": "Vragen over abonnementen",
+    "faqLinkText": "Handleiding: Ontwerpen in Think, coderen in Claude",
+    "faqItems": [
+      {
+        "q": "Is er een abonnement?",
+        "a": "Nee. Think Free, Think New en Think Big kennen geen vast abonnement. Bij Think New en Think Big verbruikt elk aangehouden project 90 credits per maand en betaalt u voor AI-verbruik naar gebruik. U betaalt alleen voor gekochte creditpakketten."
+      },
+      {
+        "q": "Waarom verbruiken projecten elke maand credits?",
+        "a": "Elk project draait in de gehoste werkruimte van uw bedrijf. De maandelijkse projectcredits dekken hosting, opslag en het paraat houden van de omgeving voor uw team."
+      },
+      {
+        "q": "Wanneer worden projectcredits afgeschreven?",
+        "a": "90 credits worden uit uw pool afgeschreven zodra u een project aanmaakt, en daarna elke maand opnieuw. Voor een aangebroken maand vindt geen restitutie plaats als u een project verwijdert."
+      },
+      {
+        "q": "Verbruiken gearchiveerde of verwijderde projecten credits?",
+        "a": "Nee. Gearchiveerde en verwijderde projecten kosten geen credits. Verwijderde projecten worden 6 maanden bewaard in het archief."
+      },
+      {
+        "q": "Hoe werken creditpakketten?",
+        "a": "Think New-pakketten kosten $25, $50, $75 of $100 à $0.05 per credit. Think Big-pakketten kosten $180, $360, $480 of $960 à $0.06 per credit. Koop een pakket zodra u extra credits nodig hebt."
+      },
+      {
+        "q": "Waarom kosten Think Big-credits meer?",
+        "a": "Think Big-credits omvatten alles wat teams nodig hebben om samen te werken: een gedeelde werkruimte en creditpool, tot 25 gebruikers, rollen, toegang per project en beheerderslimieten."
+      },
+      {
+        "q": "Blijven ongebruikte credits staan?",
+        "a": "Gekochte credits blijven maand na maand geldig totdat u ze gebruikt. De 500 credits van Think Free zijn een eenmalig tegoed en worden niet vernieuwd."
+      },
+      {
+        "q": "Wat gebeurt er als onze credits op zijn?",
+        "a": "AI-taken pauzeren totdat u een nieuw pakket koopt. Als er onvoldoende credits zijn voor het maandelijkse projectbedrag, wordt dat project gepauzeerd tot u bijstort."
+      },
+      {
+        "q": "Wat gebeurt er bij het bereiken van de projectlimiet?",
+        "a": "Projectlimieten staan vast. Verwijder een project om een nieuw project te starten of upgrade naar een hoger abonnement. Verwijderde projecten blijven 6 maanden gearchiveerd."
+      },
+      {
+        "q": "Wie is de beheerder?",
+        "a": "Degene die het account registreert. De beheerder beheert gebruikers, rollen, projecttoegang en credits en kan alle projecten in de werkruimte zien."
+      },
+      {
+        "q": "Hebben mijn teamleden eigen Think4Ever-accounts nodig?",
+        "a": "Nee. Bij Think Big maakt de beheerder bedrijfsgebruikers aan in de werkruimte met een inlognaam en tijdelijk wachtwoord. Zij registreren of betalen niet afzonderlijk."
+      },
+      {
+        "q": "Wat kan elk teamlid zien?",
+        "a": "Elke gebruiker ziet uitsluitend de projecten die de beheerder heeft toegewezen, plus projecten die zij zelf hebben aangemaakt. De beheerder ziet alle projecten."
+      },
+      {
+        "q": "Wie betaalt voor het AI-verbruik?",
+        "a": "Al het AI-werk van elke gebruiker wordt betaald uit de gedeelde creditpool van het bedrijf. Op Think Big kan de beheerder limieten instellen per gebruiker of project."
+      },
+      {
+        "q": "Hoe trek ik iemands toegang in?",
+        "a": "De beheerder kan een gebruiker op elk moment deactiveren, waarna die persoon direct toegang verliest."
+      },
+      {
+        "q": "Kan ik mijn eigen codeertools gebruiken?",
+        "a": "Ja, bij elk abonnement. Claude Code, Cursor, Codex en andere MCP-compatibele tools kunnen vanuit uw Think4Ever-ontwerp bouwen via de Think MCP Server, op uw eigen abonnement. Zie {link}."
+      },
+      {
+        "q": "Kan ik mijn eigen AI-model meenemen?",
+        "a": "Ja. Elk abonnement ondersteunt BYOK, zodat u ondersteunde sleutels van aanbieders kunt gebruiken in plaats van alles uit één bundel te halen."
+      },
+      {
+        "q": "Ik zit op een bestaand Think New- of Think Big-abonnement. Wat verandert er?",
+        "a": "Uw huidige plan blijft voorlopig ongewijzigd. We nemen ten minste 60 dagen voor eventuele wijzigingen contact met u op met een helder kostenoverzicht."
+      }
+    ],
+    "ctaEyebrow": "Gratis starten",
+    "ctaTitle": "Upload de codebase die u niet durft aan te raken.",
+    "ctaSubtitle": "Binnen enkele minuten ziet u hoe hij echt werkt en wat elke wijziging zou raken.",
+    "ctaBtnPrimary": "Project analyseren →",
+    "ctaBtnSecondary": "Praat met verkoop",
+    "customerQuote": {
+      "quote": "Software maken wordt eenvoudiger. Het beheren ervan wordt steeds moeilijker. Think4Ever maakt het hele traject transparant, traceerbaar en controleerbaar.",
+      "author": "Vernon A. Huerta",
+      "role": "Partner, EY Caribbean Technology Consulting Lead",
+      "link": "Lees hoe EY sneller coherente applicaties bouwt met Think4Ever"
+    }
+  },
+  "marketplacesPage": {
+    "metaTitle": "Think4Ever Marketplace: uitbesteden voor het AI-tijdperk",
+    "metaDesc": "Waar AI-vaardige freelancers en bedrijven werk gedaan krijgen. Besteed één taak of een heel project uit en ontvang door AI beoordeelde voorstellen."
+  },
+  "faqPage": {
+    "metaTitle": "Think4Ever FAQ — Levende Blueprints, Codebegrip en MCP",
+    "metaDesc": "Antwoorden over Think4Ever levende blueprints, Code naar Design, Design naar Code, impactanalyse, coding-agents, MCP en snel aan de slag gaan.",
+    "heroEyebrow": "Veelgestelde vragen",
+    "heroTitlePrefix": "Antwoorden ",
+    "heroTitleHighlight": "voordat u een project koppelt.",
+    "heroSubtitle": "Hoe Think4Ever gedeeld systeembegrip opbouwt en meeneemt in AI-gestuurde wijzigingen.",
+    "heroCtaPrimary": "Gratis starten",
+    "heroCtaSecondary": "Bekijk hoe het werkt",
+    "items": [
+      {
+        "q": "Wat is een Think4Ever levende blueprint?",
+        "a": "Een levende blueprint is een blijvende, beoordeelbare systeemkaart. Ze verbindt architectuur, afhankelijkheden, workflows, bedrijfsregels, rollen en acceptatiecriteria voor mensen en coding-agents."
+      },
+      {
+        "q": "Wat betekent Code → Design?",
+        "a": "Code → Design start bij een bestaand project. Think4Ever analyseert structuur en relaties en presenteert het systeem als één controleerbaar model in plaats van versnipperde kennis over bestanden."
+      },
+      {
+        "q": "Wat betekent Design → Code?",
+        "a": "“Design” betekent systeemontwerp — niet alleen interface-ontwerp. Het omvat architectuur, workflows, data, rollen, bedrijfsregels en acceptatiecriteria die de implementatie aansturen."
+      },
+      {
+        "q": "Vervangt Think4Ever Claude Code, Codex, Cursor of Windsurf?",
+        "a": "Nee. Teams kunnen bouwen binnen Think4Ever of de beoordeelde blueprint gebruiken als context voor ondersteunde externe codeertools."
+      },
+      {
+        "q": "Hoe helpt Think4Ever bij wijzigingsimpactanalyse?",
+        "a": "De blueprint verbindt componenten, afhankelijkheden, workflows en regels zodat teams vóór uitvoering zien wat een voorgestelde wijziging kan raken."
+      },
+      {
+        "q": "Hoe bewaakt Think4Ever het bedrijfsdoel?",
+        "a": "Teams keuren bedrijfsregels en acceptatiecriteria goed en vergelijken voorgestelde codewijzigingen met dat doel voordat er wordt uitgevoerd."
+      },
+      {
+        "q": "Wat is Think MCP?",
+        "a": "Think MCP is de integratielaag die beoordeelde Think4Ever-context beschikbaar maakt voor ondersteunde MCP-compatibele codeerclients."
+      },
+      {
+        "q": "Kan ik starten vanuit een bestaande repository?",
+        "a": "Ja. De workflow Code → Design is speciaal ontwikkeld om een bestaand project te doorgronden en inzichtelijk te maken."
+      },
+      {
+        "q": "Kan ik beginnen vanuit een nieuw bedrijfsdoel?",
+        "a": "Ja. De workflow Design → Code start bij het systeem dat gebouwd moet worden en legt eerst beoordeelde context vast."
+      },
+      {
+        "q": "Hoe beoordeel ik beveiligings- en uitrolvereisten?",
+        "a": "Toegang tot repositories, gegevensstromen van modelaanbieders en uitroleisen verschillen per omgeving. Bekijk het overzicht Vertrouwen & beveiliging voor enterprise-details."
+      }
+    ],
+    "ctaTitle": "Begin met één echt project.",
+    "ctaSubtitle": "Koppel een bestaande repository of start vanuit het doel voor een nieuw systeem."
+  },
+  "resourcesPage": {
+    "metaTitle": "Think4Ever Kenniscentrum — Video's, Whitepapers & Gidsen",
+    "metaDesc": "Productdemo's, whitepapers en praktische gidsen om software te begrijpen, systemen te ontwerpen en te bouwen met gedeelde context tussen team en AI.",
+    "heroEyebrow": "Kenniscentrum",
+    "heroTitlePrefix": "Begrijp het systeem ",
+    "heroTitleHighlight": "achter de code.",
+    "heroSubtitle": "Zie hoe code gedeeld systeembegrip wordt — en hoe die context AI-gestuurde wijzigingen verbetert.",
+    "videosEyebrow": "Productvideo's",
+    "videosTitle": "Bekijk het product werkend in beide richtingen.",
+    "videosSubtitle": "Echte productdemonstraties — geen conceptuele toekomstbeloften.",
+    "video1Type": "Productdemo · Code → Design",
+    "video1Title": "Een bestaand project begrijpen en visualiseren",
+    "video1Desc": "Zie hoe Think4Ever programmacode uitleest en de systeemstructuur erachter blootlegt.",
+    "video1Link": "Video bekijken ↗",
+    "video2Type": "Productdemo · Design → Code",
+    "video2Title": "Bouwen vanuit een ontworpen systeem",
+    "video2Desc": "Zie hoe bedrijfsdoel en systeemontwerp rechtstreeks naar implementatie leiden.",
+    "video2Link": "Video bekijken ↗",
+    "thinkingEyebrow": "Uitgelichte inzichten",
+    "thinkingTitle": "Verken het werkmodel.",
+    "guide1Type": "Whitepaper",
+    "guide1Title": "Think Design: De AI-coding harness voor enterprise-software opnieuw gedefinieerd",
+    "guide1Desc": "Een raamwerk om voorbij prompt-to-code te gaan naar gestructureerde, beoordeelde systeemcontext.",
+    "guide1Link": "Lees het whitepaper ↗",
+    "guide2Type": "MCP & agent-ecosystemen",
+    "guide2Title": "Eén specificatie, elke agent",
+    "guide2Desc": "Hoe Think4Ever en MCP een consistent systeemmodel bieden over alle coding-agents heen.",
+    "guide2Link": "Lees het artikel ↗",
+    "perspEyebrow": "Engineering-perspectieven",
+    "perspTitle": "Complexe software wijzigen zonder context te verliezen.",
+    "card1Type": "Perspectief",
+    "card1Title": "Think4Ever vs. vibe coding",
+    "card1Desc": "Waarom systeemdoel, review en coherentie essentieel zijn zodra code genereren moeiteloos wordt.",
+    "card1Link": "Lees artikel ↗",
+    "card2Type": "Architectuur",
+    "card2Title": "Architecture-first agentic ontwikkeling",
+    "card2Desc": "Gebruik expliciete systeemstructuur om agentgestuurde implementatie aan te sturen.",
+    "card2Link": "Lees artikel ↗",
+    "card3Type": "Aan de slag",
+    "card3Title": "Hoe Think4Ever werkt",
+    "card3Desc": "Koppelen of beschrijven, de blueprint beoordelen en bouwen met gedeelde context.",
+    "card3Link": "Verken de workflow →",
+    "card4Type": "Engineering & Architectuur",
+    "card4Title": "Codevisualisatie voor echte codebases",
+    "card4Desc": "Vijf aanzichten die engineers nodig hebben om een complex systeem te begrijpen vóór zij het wijzigen.",
+    "card4Link": "Lees gids ↗",
+    "ctaTitle": "Klaar om van lezen naar zien te gaan?",
+    "ctaSubtitle": "Begin met één echt project en bekijk het systeem achter de code.",
+    "cardCaseStudiesType": "Klantverhalen",
+    "cardCaseStudiesTitle": "Klantverhalen",
+    "cardCaseStudiesDesc": "Hoe EY, YogiFi, Insignian Homes en een beveiligingsanalist met Think4Ever ontwerpen voordat ze bouwen.",
+    "cardCaseStudiesLink": "Lees verhalen"
+  },
+  "securityPage": {
+    "metaTitle": "Think4Ever Vertrouwen & Beveiliging: Beheerste Context",
+    "metaDesc": "Beoordeel repository-toegang, houd mensen in de besluitvorming, kies uw codeertools en bespreek privé-uitrol voor strenge enterprise-omgevingen.",
+    "heroEyebrow": "Vertrouwen & beveiliging",
+    "heroTitlePrefix": "Bepaal wat agents weten ",
+    "heroTitleHighlight": "voordat ze code wijzigen.",
+    "heroSubtitle": "Beperk toegang tot repositories, beoordeel de systeemkaart en bewaar een menselijk beslismoment vóór uitvoering.",
+    "heroCtaPrimary": "Enterprise-eisen bespreken →",
+    "heroCtaSecondary": "Gratis starten",
+    "principlesEyebrow": "Werkingsprincipes",
+    "principlesTitle": "Beheer context, toegang en uitvoering.",
+    "card1Tag": "Toegang",
+    "card1Title": "Repository-toegang beoordelen",
+    "card1Desc": "Maak projecttoegang een expliciete stap en koppel alleen de bronnen die nodig zijn.",
+    "card2Tag": "Beoordeling",
+    "card2Title": "Doel goedkeuren vóór uitvoering",
+    "card2Desc": "Beoordeel en corrigeer de blueprint voordat deze agentcontext wordt.",
+    "card3Tag": "Keuzevrijheid",
+    "card3Title": "Houd toolkeuze los van context",
+    "card3Desc": "Gebruik Think4Ever of deel beoordeelde context met ondersteunde tools via MCP.",
+    "card4Tag": "Uitrol",
+    "card4Title": "Privé-omgevingen bespreken",
+    "card4Desc": "Enterprise-plannen bieden oplossingen voor privé-uitrol, verbruikscontroles en ondersteuning.",
+    "evalEyebrow": "Enterprise-evaluatie",
+    "evalTitle": "Evalueer de omgeving rond uw code.",
+    "evalSubtitle": "Toets repository-toegang, modelaanbieders, uitrolomgevingen en teamcontroles aan uw operationele vereisten.",
+    "evalList": [
+      "Repository- en projecttoegang",
+      "Gegevensstromen van modelaanbieders",
+      "Uitroltopologie",
+      "Verbruikscontroles en ondersteuning"
+    ],
+    "reviewTitle": "Bespreek uw eisen met ons team.",
+    "reviewDesc": "Bespreek toegang, modelaanbieders, gegevensverwerking, uitroltopologie en ondersteuning vóór invoering.",
+    "ctaTitle": "Wilt u Think4Ever evalueren?",
+    "ctaSubtitle": "Leg uw eisen rond uitrol, modellen en governance voor aan ons team."
+  },
+  "registerPage": {
+    "metaTitle": "Account aanmaken — Think4Ever",
+    "metaDesc": "Maak uw Think4Ever-account aan om softwareprojecten te analyseren of systemen te ontwerpen vanuit bedrijfsdoel en direct aan de slag te gaan.",
+    "title": "Zie het systeem ",
+    "titleHighlight": "voordat AI het wijzigt.",
+    "subtitle": "Maak een account aan en analyseer een project of start vanuit bedrijfsdoel.",
+    "benefit1Title": "Bestaand project analyseren",
+    "benefit1Desc": "Koppel GitHub, upload een ZIP of probeer een voorbeeld zonder code te delen.",
+    "benefit2Title": "Starten vanuit bedrijfsdoel",
+    "benefit2Desc": "Leg vast wat moet kloppen en beoordeel het systeem vóór implementatie.",
+    "benefit3Title": "Coderen in uw favoriete tool",
+    "benefit3Desc": "Neem goedgekeurde context mee naar Claude Code, Codex, Cursor en andere MCP-clients.",
+    "cardTitle": "Maak uw account aan",
+    "cardSub": "Geen creditcard. Bekijk uw eerste systeemoverzicht voordat u een plan kiest.",
+    "btnGoogle": "Doorgaan met Google",
+    "divider": "of gebruik uw e-mailadres",
+    "fullName": "Volledige naam",
+    "workEmail": "Zakelijk e-mailadres",
+    "password": "Wachtwoord",
+    "passwordHint": "10+ tekens met hoofd- en kleine letters, cijfer en symbool.",
+    "dataRegion": "Dataregio",
+    "termsCheck": "Ik ga akkoord met de Voorwaarden en het Privacybeleid.",
+    "marketingCheck": "Stuur productupdates en praktische tips. Optioneel.",
+    "btnSubmit": "Gratis account aanmaken",
+    "alreadyAccount": "Hebt u al een account?",
+    "signIn": "Inloggen"
+  },
+  "onboardingPage": {
+    "metaTitle": "Aan de slag — Kies uw workflow | Think4Ever",
+    "metaDesc": "Kies uw route: analyseer een bestaand softwareproject of leg het bedrijfsdoel vast om direct te starten met het bouwen van uw levende blueprint.",
+    "kicker": "Welkom bij Think4Ever",
+    "step1Title": "Wat moet u begrijpen of wijzigen?",
+    "step1Sub": "Kies het snelste pad naar een bruikbaar systeemoverzicht. U kunt later wisselen.",
+    "path1Badge": "Aanbevolen",
+    "path1Tag": "Code → Begrip",
+    "path1Title": "Bestaand project analyseren",
+    "path1Desc": "Zet een project om in een visuele, beoordeelbare kaart van het systeem.",
+    "path1Cta": "Project analyseren →",
+    "path2Tag": "Doel → Systeemontwerp",
+    "path2Title": "Ontwerpen vanuit doel",
+    "path2Desc": "Leg vast wat moet kloppen en beoordeel het systeem vóór implementatie.",
+    "path2Cta": "Systeem ontwerpen →",
+    "back": "Terug",
+    "continue": "Doorgaan"
+  },
+  "contactPage": {
+    "heroEyebrow": "Contact",
+    "heroTitlePrefix": "Neem contact op met het ",
+    "heroTitleHighlight": "Think4Ever-team.",
+    "heroSubtitle": "Vul uw gegevens in en een medewerker van Think4Ever neemt spoedig contact met u op.",
+    "segment": "Uw segment",
+    "firstName": "Voornaam",
+    "lastName": "Achternaam",
+    "email": "Zakelijk e-mailadres",
+    "companyName": "Bedrijfsnaam",
+    "companySize": "Bedrijfsgrootte",
+    "role": "Uw rol",
+    "primaryNeed": "Belangrijkste behoefte (kies er maximaal 5)",
+    "interests": "Waar bent u het meest in geïnteresseerd?",
+    "interestsPlaceholder": "Vertel ons over uw specifieke toepassing, uitdagingen of welke functies u graag wilt zien...",
+    "agree": "Ik ga akkoord met het Privacybeleid en geef toestemming om contact met mij op te nemen.",
+    "btnSubmit": "Contact opnemen",
+    "sending": "Verzenden...",
+    "officeInfo": "Kantoorinformatie",
+    "hq": "Hoofdkantoor",
+    "hqAddress": "161 Bay Street, 27th Floor\nToronto, ON M5J2S1",
+    "emailTitle": "E-mail",
+    "emailVal": "info@think4ever.com",
+    "successTitle": "Bedankt voor uw bericht!",
+    "successMsg": "We hebben uw bericht ontvangen en nemen zo snel mogelijk contact met u op.",
+    "okay": "Oké",
+    "metaTitle": "Contact opnemen — Think4Ever",
+    "metaDesc": "Neem contact op met Think4Ever voor codebegrip, levende blueprints, wijzigingsimpactanalyse en gedeelde context voor uw team en coding-agents."
+  },
+  "privacyPolicyPage": {
+    "metaTitle": "Privacybeleid — Think4Ever",
+    "metaDesc": "Lees hoe Think4Ever uw persoonsgegevens zorgvuldig verzamelt, gebruikt, openbaar maakt en beveiligt wanneer u onze website of diensten gebruikt.",
+    "heroEyebrow": "Juridisch & privacy",
+    "heroTitlePrefix": "Think4Ever ",
+    "heroTitleHighlight": "Privacybeleid",
+    "heroSubtitle": "Lees hoe wij uw gegevens verzamelen, gebruiken en beschermen wanneer u Think4Ever gebruikt.",
+    "effectiveDate": "Ingangsdatum: 13 april 2026",
+    "lastUpdated": "Laatst bijgewerkt: 13 april 2026",
+    "intro1": "Hartelijk dank voor uw bezoek aan Think4Ever (\"wij\", \"ons\" of \"onze\"). In dit Privacybeleid leggen wij uit hoe wij uw persoonsgegevens verzamelen, gebruiken, verstrekken en beschermen wanneer u onze website bezoekt of onze diensten gebruikt.",
+    "intro2": "Door onze website te gebruiken stemt u in met de praktijken die in dit Privacybeleid worden beschreven. Lees dit beleid zorgvuldig door. Als u niet akkoord gaat met deze voorwaarden, verzoeken wij u de site niet langer te gebruiken.",
+    "sec1Title": "1. Gegevens die wij verzamelen",
+    "sec1Sub1": "1.1 Gegevens die u rechtstreeks verstrekt",
+    "sec1Text1": "Wij verzamelen gegevens die u vrijwillig verstrekt wanneer u een account aanmaakt, een contactformulier verzendt, vroege toegang aanvraagt, u abonneert op updates of rechtstreeks met ons communiceert, waaronder uw naam, e-mailadres, bedrijfsgegevens, functie en projectvereisten.",
+    "sec1Sub2": "1.2 Automatisch verzamelde gegevens",
+    "sec1Text2": "Wanneer u onze website bezoekt, verzamelen wij automatisch bepaalde technische gegevens, waaronder uw IP-adres, browsertype, apparaatgegevens, besturingssysteem, verwijzende URL's en interactiepatronen via cookies en vergelijkbare technologieën.",
+    "sec2Title": "2. Hoe wij uw gegevens gebruiken",
+    "sec2Text": "Wij gebruiken de verzamelde gegevens om onze diensten te leveren en te verbeteren, verzoeken te verwerken, de gebruikerservaring te personaliseren, productupdates te communiceren, beveiliging en naleving te waarborgen en prestaties te analyseren.",
+    "sec3Title": "3. Delen en verstrekken van gegevens",
+    "sec3Text": "Wij verkopen uw persoonsgegevens niet. Wij kunnen gegevens uitsluitend delen met vertrouwde externe dienstverleners (zoals hosting-, analyse- en authenticatiepartners) om ons platform te laten functioneren, of wanneer dit wettelijk vereist is.",
+    "sec4Title": "4. Gegevensbeveiliging en bewaartermijnen",
+    "sec4Text": "Wij passen toonaangevende administratieve, technische en fysieke beveiligingsmaatregelen toe om uw persoonsgegevens te beschermen tegen ongeoorloofde toegang, wijziging of vernietiging.",
+    "sec5Title": "5. Contact",
+    "sec5Text": "Heeft u vragen of opmerkingen over dit Privacybeleid, neem dan contact met ons op via info@think4ever.com."
+  },
+  "termsPage": {
+    "metaTitle": "Algemene voorwaarden — Think4Ever",
+    "metaDesc": "De algemene voorwaarden die van toepassing zijn op het gebruik van de Think4Ever-platformen, applicaties en gerelateerde diensten voor teams.",
+    "heroEyebrow": "Juridisch & voorwaarden",
+    "heroTitlePrefix": "Think4Ever ",
+    "heroTitleHighlight": "Algemene voorwaarden",
+    "heroSubtitle": "Lees deze algemene voorwaarden zorgvuldig door voordat u Think4Ever gebruikt.",
+    "effectiveDate": "Ingangsdatum: 6 juni 2026",
+    "lastUpdated": "Laatst bijgewerkt: 6 juni 2026",
+    "sec1Title": "1. Aanvaarding van de voorwaarden",
+    "sec1Text": "Door toegang te nemen tot of gebruik te maken van de reeks AI-applicaties van Think4Ever Global Inc. (\"Think4Ever\", \"wij\", \"ons\" of \"onze\"), gaat u akkoord met deze Algemene voorwaarden. Indien u niet akkoord gaat, mag u geen toegang nemen tot de Diensten.",
+    "sec2Title": "2. Beschrijving van de diensten en reikwijdte",
+    "sec2Text": "Think4Ever biedt geavanceerde agentische AI-platformen die zijn ontworpen om de Software Development Life Cycle (SDLC) te versnellen en engineeringworkflows te verbeteren. Het platform is uitsluitend ontwikkeld voor autonome softwareontwikkeling en SDLC-beheer.",
+    "sec3Title": "3. Infrastructuur en kwaliteit van de dienstverlening",
+    "sec3Text": "Think4Ever streeft naar constante kwaliteit in onze autonome uitkomsten. Ons operationele model steunt op toonaangevende Large Language Models (LLM's). Wij schakelen niet terug tussen verschillende LLM-niveaus om kosten te besparen.",
+    "sec4Title": "4. Verplichtingen en toegestaan gebruik",
+    "sec4Text": "U stemt ermee in de Diensten uitsluitend voor rechtmatige doeleinden te gebruiken. U mag geen kwaadaardige code genereren, proberen agentische architecturen te reverse-engineeren of onversleutelde gevoelige persoonsgegevens invoeren zonder passende enterprise-overeenkomsten.",
+    "sec5Title": "5. Intellectueel eigendom en eigenaarschap van code",
+    "sec5Text": "U behoudt het volledige eigendom van de code, specificaties en gegevensinvoer die u aan Think4Ever aanlevert. Systeemblueprints en gegenereerde code-uitkomsten blijven uw intellectueel eigendom.",
+    "sec6Title": "6. Contactinformatie",
+    "sec6Text": "Voor vragen over deze Voorwaarden kunt u contact met ons opnemen via info@think4ever.com."
+  },
+  "blogPage": {
+    "heroEyebrow": "Engineering & Architectuur",
+    "heroTitlePrefix": "Inzichten, raamwerken & ",
+    "heroTitleHighlight": "Whitepapers",
+    "heroSubtitle": "Ontdek diepgaande technische artikelen, architectuurpatronen en engineeringgidsen voor het bouwen van software met AI.",
+    "searchPlaceholder": "Artikelen zoeken...",
+    "readMore": "Lees artikel →",
+    "readTutorial": "Lees handleiding →",
+    "backToArticles": "Terug naar artikelen",
+    "recommendedReading": "Aanbevolen artikelen",
+    "categories": {
+      "all": "Alle artikelen",
+      "architecture": "Architectuur",
+      "mcp": "Think MCP",
+      "whitepaper": "Whitepaper"
+    },
+    "metaTitle": "Think4Ever Blog — Inzichten in AI-engineering",
+    "metaDesc": "Lees whitepapers, architectuurraamwerken en praktijkartikelen over AI-gestuurde softwareontwikkeling met gedeelde systeemcontext en blueprints.",
+    "zoomedImage": "Ingestelde afbeeldingsweergave"
+  },
+  "contact": {
+    "eyebrow": "Neem contact op",
+    "titlePrefix": "Laten we samen ",
+    "titleHighlight": "bouwen.",
+    "title": "Contact",
+    "subtitle": "Vul uw gegevens in en een medewerker van Think4Ever neemt spoedig contact met u op.",
+    "segmentLabel": "Uw segment",
+    "segmentPlaceholder": "Selecteer uw segment",
+    "firstNameLabel": "Voornaam",
+    "firstNamePlaceholder": "Voer uw voornaam in",
+    "lastNameLabel": "Achternaam",
+    "lastNamePlaceholder": "Voer uw achternaam in",
+    "emailLabel": "Zakelijk e-mailadres",
+    "emailPlaceholder": "u@bedrijf.com",
+    "companyLabel": "Bedrijfsnaam",
+    "companyPlaceholder": "Uw bedrijf",
+    "sizeLabel": "Bedrijfsgrootte",
+    "sizePlaceholder": "Kies grootte",
+    "roleLabel": "Uw rol",
+    "rolePlaceholder": "bijv. CTO, VP Engineering",
+    "needsLabel": "Belangrijkste behoefte (kies er maximaal 5)",
+    "interestsLabel": "Waar bent u het meest in geïnteresseerd?",
+    "interestsPlaceholder": "Vertel ons over uw specifieke toepassing, uitdagingen of welke functies u graag wilt zien...",
+    "thankYou": "Bedankt dat u ons helpt uw zakelijke behoefte te begrijpen.",
+    "agreementPrefix": "Ik ga akkoord met het",
+    "privacyPolicy": "Privacybeleid",
+    "agreementSuffix": "en geef toestemming om contact met mij op te nemen.",
+    "submitBtn": "Verzenden",
+    "submittingBtn": "Verzenden...",
+    "requiredError": "Dit veld is verplicht",
+    "requiredSuffix": "is verplicht",
+    "invalidEmail": "Voer een geldig e-mailadres in",
+    "minLength": "moet minimaal bevatten",
+    "maxLength": "mag maximaal bevatten",
+    "characters": "tekens",
+    "officeTitle": "Kantoorinformatie",
+    "hqLabel": "Hoofdkantoor",
+    "hqAddress": "161 Bay Street, 27th Floor",
+    "hqCity": "Toronto, ON M5J2S1",
+    "emailHeading": "E-mail",
+    "emailAddress": "info@think4ever.com",
+    "options": {
+      "segment": [
+        "Zelfstandige ontwikkelaars",
+        "Startups & nieuwe initiatieven",
+        "Software & SaaS",
+        "Systeemintegratoren / Consultants",
+        "Enterprise & middelgrote bedrijven"
+      ],
+      "size": [
+        "1 - 10",
+        "11 - 50",
+        "51 - 200",
+        "500+"
+      ],
+      "needs": [
+        "Bestaande code aanpassen en herstellen",
+        "Vooraf de juiste architectuur ontwerpen",
+        "SDLC-stack vereenvoudigen met minder tools",
+        "AI-agents of automatiseringsworkflows bouwen",
+        "Systemen op één lijn houden bij groeiende complexiteit",
+        "Systeemafhankelijkheden en wijzigingsimpact realtime zien",
+        "Herstelwerk door gefragmenteerde oplevering verminderen",
+        "Governance, goedkeuringen en controle verbeteren",
+        "Legacy-systemen veilig moderniseren",
+        "Think4Ever evalueren voor toekomstig gebruik"
+      ]
+    },
+    "successTitle": "Bedankt voor uw bericht!",
+    "successMsg": "We hebben uw bericht ontvangen en nemen zo snel mogelijk contact met u op.",
+    "okay": "Oké"
+  },
+  "layout": {
+    "metaTitle": "Think4Ever: Spec-Driven AI Development en Blueprints",
+    "metaDesc": "Zet uw idee of code om in een levende blueprint: architectuur, workflows en regels die AI coding-agents volgen. Werkt met Claude Code, Codex en Cursor.",
+    "breadcrumbHome": "Start"
+  },
+  "notFoundPage": {
+    "eyebrow": "Fout 404",
+    "title": "Pagina niet gevonden",
+    "description": "De pagina die u zoekt bestaat niet of is verplaatst. Laten we u weer op weg helpen met het bouwen en begrijpen van uw codebase.",
+    "ctaPrimary": "Project analyseren",
+    "ctaSecondary": "Terug naar start"
+  },
+  "appsPage": {
+    "metaTitle": "Think4Ever-apps voor Windows, Android en iOS",
+    "metaDesc": "Download Think4Ever voor Windows, Android en iOS. Draai Think4Ever lokaal met precies dezelfde mogelijkheden als het webplatform van Think4Ever.",
+    "hero": {
+      "eyebrow": "Think4Ever-apps",
+      "title": "Think4Ever, geïnstalleerd op uw apparaat",
+      "lead": "Native apps voor Windows, Android en iOS brengen het volledige Think4Ever-platform naar uw eigen apparaat. Gebruik Think4Ever lokaal met dezelfde mogelijkheden als op het web.",
+      "note": "Gratis te downloaden. Log in om te beginnen.",
+      "getOnStore": "Verkrijgbaar in de",
+      "getOnPlay": "Ontdek het op",
+      "microsoftStore": "Microsoft Store",
+      "googlePlay": "Google Play",
+      "getOnAppStore": "Download in de",
+      "appStore": "App Store",
+      "titlePrefix": "Think4Ever, ",
+      "titleHighlight": "geïnstalleerd op uw apparaat"
+    },
+    "benefits": {
+      "eyebrow": "Waarom de apps gebruiken",
+      "title": "Het hele platform, waar u ook werkt",
+      "subtitle": "Alles wat u op think4ever.com doet — van een codebase in kaart brengen tot een blueprint goedkeuren — draait nu in een native app.",
+      "items": [
+        {
+          "title": "Draai Think4Ever lokaal",
+          "desc": "Gebruik Think4Ever op uw eigen apparaat als native app in plaats van als browsertabblad."
+        },
+        {
+          "title": "Dezelfde mogelijkheden als het web",
+          "desc": "Ontwerp vanuit doel, analyseer bestaande code, beoordeel de Levende Blueprint en valideer wijzigingen, net zoals op think4ever.com."
+        },
+        {
+          "title": "Bekijk uw hele systeem",
+          "desc": "Architectuur- en afhankelijkheidskaarten, workflows, UI-schermen, bedrijfsregels, gegevensstromen en API-koppelingen in één overzicht."
+        },
+        {
+          "title": "Valideer wijzigingen eerst",
+          "desc": "Coherentiecontroles, impactanalyse en conflictdetectie signaleren risicovolle wijzigingen voordat er code wordt geschreven."
+        },
+        {
+          "title": "Werkt met uw coding-agents",
+          "desc": "Deel goedgekeurde context met Claude Code, Cursor, Windsurf, Codex en andere MCP-clients."
+        },
+        {
+          "title": "Beoordeel ook onderweg",
+          "desc": "Bekijk een blueprint, volg een build of keur een wijziging goed vanaf uw Android-telefoon of tablet."
+        }
+      ]
+    },
+    "platforms": {
+      "eyebrow": "Downloaden",
+      "title": "Kies uw platform",
+      "windows": {
+        "title": "Think4Ever voor Windows",
+        "badge": "Microsoft Store · Gratis",
+        "desc": "Het volledige multi-agent ontwikkelplatform van Think4Ever op uw Windows-pc. Zet ideeën en bestaande code om in productieklare systemen in één visuele werkruimte.",
+        "features": [
+          "Native Windows-app",
+          "Zie hoe uw applicaties worden gebouwd, gekoppeld en uitgerold",
+          "Dezelfde mogelijkheden als het webplatform",
+          "Installeert en werkt bij via de Microsoft Store"
+        ]
+      },
+      "android": {
+        "title": "Think4Ever voor Android",
+        "badge": "Google Play · Gratis",
+        "desc": "Think4Ever op uw Android-telefoon of -tablet, zodat u onderweg blueprints kunt beoordelen, builds kunt volgen en wijzigingen kunt goedkeuren.",
+        "features": [
+          "Native Android-app voor telefoons en tablets",
+          "Dezelfde mogelijkheden als het webplatform",
+          "Play Store-gegevensveiligheid: geen gegevens verzameld of gedeeld met derden"
+        ]
+      },
+      "ios": {
+        "title": "Think4Ever voor iOS",
+        "badge": "App Store · Gratis",
+        "desc": "Think4Ever op uw iPhone of iPad, zodat u ook onderweg blueprints kunt beoordelen, builds kunt volgen en wijzigingen kunt goedkeuren.",
+        "features": [
+          "Native iOS-app voor iPhone en iPad",
+          "Dezelfde mogelijkheden als het webplatform",
+          "Gratis te downloaden in de App Store"
+        ]
+      }
+    },
+    "screenshots": {
+      "eyebrow": "Schermafbeeldingen",
+      "title": "Bekijk de apps in actie",
+      "subtitle": "Blader door elke rij om meer te zien.",
+      "windowsTitle": "Windows",
+      "androidTitle": "Android",
+      "iosTitle": "iOS",
+      "windows": [
+        {
+          "src": "/images/apps/win-2.png",
+          "title": "Conceptkaart"
+        },
+        {
+          "src": "/images/apps/win-3.png",
+          "title": "Scherm- en blokarchitectuur"
+        },
+        {
+          "src": "/images/apps/win-4.png",
+          "title": "Bedrijfsstromen"
+        },
+        {
+          "src": "/images/apps/win-5.png",
+          "title": "Rollen en machtigingen"
+        },
+        {
+          "src": "/images/apps/win-6.png",
+          "title": "UI-ontwerpen"
+        },
+        {
+          "src": "/images/apps/win-7.png",
+          "title": "Technische diagrammen"
+        }
+      ],
+      "android": [
+        {
+          "src": "/images/apps/android-phone-1.png",
+          "title": "Bedrijfsstromen",
+          "type": "tall"
+        },
+        {
+          "src": "/images/apps/android-phone-2.png",
+          "title": "Functionele architectuur",
+          "type": "tall"
+        },
+        {
+          "src": "/images/apps/android-phone-3.png",
+          "title": "Gegevensobjecten",
+          "type": "tall"
+        },
+        {
+          "src": "/images/apps/android-phone-6.png",
+          "title": "Conceptkaart",
+          "type": "tall"
+        },
+        {
+          "src": "/images/apps/android-phone-7.png",
+          "title": "UI-ontwerpen",
+          "type": "tall"
+        },
+        {
+          "src": "/images/apps/android-tablet-2.png",
+          "title": "Uw projecten, op een tablet",
+          "type": "wide"
+        },
+        {
+          "src": "/images/apps/android-tablet-1.png",
+          "title": "Bedrijfsstromen, op een tablet",
+          "type": "wide"
+        },
+        {
+          "src": "/images/apps/android-tablet-3.png",
+          "title": "Concept, op een tablet",
+          "type": "wide"
+        }
+      ],
+      "ios": [
+        {
+          "src": "/images/apps/ios-phone-1.jpg",
+          "title": "Inloggen",
+          "type": "tall"
+        },
+        {
+          "src": "/images/apps/ios-phone-2.jpg",
+          "title": "Conceptkaart",
+          "type": "tall"
+        },
+        {
+          "src": "/images/apps/ios-phone-3.jpg",
+          "title": "Functionele architectuur",
+          "type": "tall"
+        },
+        {
+          "src": "/images/apps/ios-phone-4.jpg",
+          "title": "Bedrijfsstromen",
+          "type": "tall"
+        },
+        {
+          "src": "/images/apps/ios-phone-5.jpg",
+          "title": "UI-ontwerpen",
+          "type": "tall"
+        },
+        {
+          "src": "/images/apps/ios-phone-6.jpg",
+          "title": "Gegevensobjecten",
+          "type": "tall"
+        },
+        {
+          "src": "/images/apps/ios-phone-7.jpg",
+          "title": "Technische diagrammen",
+          "type": "tall"
+        },
+        {
+          "src": "/images/apps/ios-phone-8.jpg",
+          "title": "Beveiligingsarchitectuur",
+          "type": "tall"
+        },
+        {
+          "src": "/images/apps/ios-phone-9.jpg",
+          "title": "Marketplace",
+          "type": "tall"
+        }
+      ]
+    },
+    "steps": {
+      "eyebrow": "Aan de slag",
+      "title": "In drie stappen aan de slag",
+      "items": [
+        {
+          "num": "1",
+          "title": "Downloaden",
+          "desc": "Installeer Think4Ever vanuit de Microsoft Store, Google Play of de App Store."
+        },
+        {
+          "num": "2",
+          "title": "Inloggen",
+          "desc": "Log in met uw Think4Ever-account of maak gratis een nieuw account aan."
+        },
+        {
+          "num": "3",
+          "title": "Project starten",
+          "desc": "Koppel een repository of beschrijf wat u wilt bouwen en bekijk de systeemkaart die Think4Ever genereert."
+        }
+      ]
+    },
+    "faq": {
+      "eyebrow": "FAQ",
+      "title": "Vragen over de apps",
+      "items": [
+        {
+          "question": "Kunnen de apps alles wat het webplatform ook kan?",
+          "answer": "Ja. De apps voor Windows, Android en iOS bieden dezelfde mogelijkheden als Think4Ever op het web."
+        },
+        {
+          "question": "Wat kosten de apps?",
+          "answer": "De apps zijn gratis te downloaden, met in-app aankopen voor betaalde pakketten. Uw Think4Ever-abonnement bepaalt uw projecten, gebruikers en credits.",
+          "pricingLink": "Bekijk prijzen."
+        },
+        {
+          "question": "Kan ik mijn bestaande Think4Ever-account gebruiken?",
+          "answer": "Ja. Log in met hetzelfde account dat u gebruikt op think4ever.com."
+        },
+        {
+          "question": "Wat zijn de systeemvereisten voor Windows?",
+          "type": "table",
+          "rows": [
+            {
+              "label": "Besturingssysteem",
+              "value": "Windows 10 versie 17763.0 of hoger"
+            },
+            {
+              "label": "Geheugen",
+              "value": "8 GB"
+            },
+            {
+              "label": "Videogeheugen",
+              "value": "1 GB"
+            },
+            {
+              "label": "DirectX",
+              "value": "Versie 10"
+            },
+            {
+              "label": "Downloadgrootte",
+              "value": "Ongeveer 41,4 MB"
+            },
+            {
+              "label": "Installatie",
+              "value": "Installeer op maximaal tien Windows-apparaten wanneer u bent ingelogd met uw Microsoft-account"
+            }
+          ]
+        },
+        {
+          "question": "Wat zijn de systeemvereisten voor Android?",
+          "type": "table",
+          "rows": [
+            {
+              "label": "Besturingssysteem",
+              "value": "Android 11 en hoger"
+            },
+            {
+              "label": "Apparaten",
+              "value": "Telefoons en tablets"
+            }
+          ]
+        },
+        {
+          "question": "Wat zijn de systeemvereisten voor iPhone en iPad?",
+          "type": "table",
+          "rows": [
+            {
+              "label": "Besturingssysteem",
+              "value": "iOS 15.0 of hoger, iPadOS 15.0 of hoger"
+            },
+            {
+              "label": "Apparaten",
+              "value": "iPhone en iPad"
+            },
+            {
+              "label": "Downloadgrootte",
+              "value": "Ongeveer 32 MB"
+            },
+            {
+              "label": "Taal",
+              "value": "Engels"
+            }
+          ]
+        }
+      ]
+    },
+    "cta": {
+      "eyebrow": "Think4Ever downloaden",
+      "title": "Begrijp het systeem. Wijzig met vertrouwen.",
+      "desc": "Download de native app voor Windows, Android of iOS en breng vandaag uw eerste project in kaart."
+    }
+  },
+  "showcasePage": {
+    "metaTitle": "Gebouwd met Think4Ever: Apps uit de community | Think4Ever",
+    "metaDesc": "Ontdek apps die mensen op Think4Ever bouwden voor zorg, onderwijs, bedrijven en meer. Probeer ze live uit, zie hoe ze gemaakt zijn en dien uw eigen app in."
+  },
+  "customersPage": {
+    "metaTitle": "Klantverhalen | Think4Ever",
+    "metaDesc": "Hoe adviesbureaus, oprichters, ondernemingen en beveiligingsteams Think4Ever gebruiken om eerst te ontwerpen voordat ze bouwen.",
+    "stories": {
+      "ey": {
+        "metaTitle": "Hoe EY Caribbean sneller coherente apps bouwt | Klantverhaal",
+        "metaDesc": "EY Caribbean gebruikt Think4Ever om klantsoftware te leveren en bedrijfsdoel, beleid en acceptatiecriteria van eerste gesprek tot code vast te houden."
+      },
+      "insignianHomes": {
+        "metaTitle": "Hoe Insignian Homes SaaS vervangt door eigen CRM",
+        "metaDesc": "Textielexporteur Insignian Homes gebruikt Think4Ever om eigen versies van SaaS-apps te bouwen, te beginnen met CRM, en zo kosten en wildgroei te verlagen."
+      },
+      "securityIncidentResponse": {
+        "metaTitle": "Van nul documentatie naar incidentgereed | Klantverhaal",
+        "metaDesc": "Ontwikkelaar en beveiligingsanalist Jake Williams gebruikt Think4Ever om architectuur, gebruikersstromen en DFD's rechtstreeks uit de codebase te genereren."
+      },
+      "yogifi": {
+        "metaTitle": "Hoe YogiFi zijn docentenportaal bouwde met Think4Ever",
+        "metaDesc": "Met beperkte middelen gebruikte de oprichter van YogiFi Think4Ever om het Smart Yoga-docentenportaal te ontwerpen van vereisten tot code, tests en uitrol."
+      }
+    }
+  },
+  "contextGap": {
+    "eyebrow": "De contextkloof",
+    "titleBefore": "AI schrijft sneller code dan uw team kan",
+    "titleHighlight": "begrijpen",
+    "titleAfter": ".",
+    "caption": "Werken zonder gedeelde systeemkaart vergeleken met werken in Think4Ever",
+    "area": "Gebied",
+    "withoutTitle": "Zonder gedeelde kaart",
+    "withTitle": "Met Think4Ever",
+    "compareShow": "Vergelijk met werken zonder gedeelde kaart",
+    "compareHide": "Vergelijking verbergen",
+    "rows": {
+      "context": {
+        "label": "Context",
+        "without": "Elke taak begint vanuit fragmenten. Elke agent krijgt slechts een ander stukje van het systeem.",
+        "with": "Elke coding-agent krijgt dezelfde beoordeelde systeemcontext."
+      },
+      "knowledge": {
+        "label": "Kennis",
+        "without": "Code, workflows en bedrijfsbesluiten staan op verschillende plekken en groeien uit elkaar.",
+        "with": "Eén samenhangend model van vereisten, regels, stromen en architectuur."
+      },
+      "changes": {
+        "label": "Wijzigingen",
+        "without": "Een lokale aanpassing wordt ongemerkt een systeemwijziging.",
+        "with": "Zie de impact voordat er ook maar iets wordt uitgevoerd."
+      },
+      "tools": {
+        "label": "Tools",
+        "without": "U legt het product telkens opnieuw uit aan elke agent en elke nieuwe collega.",
+        "with": "Behoud uw codeertools. Claude Code, Cursor, Codex en anderen lezen dezelfde blueprint."
+      }
+    },
+    "cta": "Gratis starten",
+    "note": "Gratis abonnement met 500 credits. Geen creditcard."
+  },
+  "whatsNewPage": {
+    "metaTitle": "Nieuw in Think4Ever | Overzicht van functies | Think4Ever",
+    "metaDesc": "Alles wat Think4Ever sinds september 2025 heeft geleerd, maand voor maand: 202 nieuwe functies voor het plannen, ontwerpen, bouwen en delen van AI-software.",
+    "eyebrow": "September 2025 – december 2026",
+    "titleLine1": "Wat is er nieuw",
+    "titleLine2Prefix": "in ",
+    "lead": "Hebt u Think4Ever eerder geprobeerd? Hier leest u maand voor maand wat het sindsdien heeft geleerd, in gewone taal.",
+    "seeLatest": "Bekijk het nieuwste",
+    "downloadPdf": "Downloaden als PDF",
+    "chartAria": "Nieuwe functies per maand",
+    "chartHint": "Elke balk staat voor één maand. De hoogte geeft het aantal nieuwe mogelijkheden aan. Klik op een balk om naar die maand te springen.",
+    "chartTotal": "{total} nieuwe functies in {months} maanden",
+    "newLabel": "nieuw",
+    "searchLabel": "Functies zoeken",
+    "searchPlaceholder": "Zoek functies, bijv. Jira, thema's, Cursor",
+    "jumpLabel": "Spring naar maand",
+    "filterAria": "Filteren op domein",
+    "filterAll": "Alle",
+    "alsoNew": "Ook nieuw",
+    "emptyText": "Niets komt overeen met deze zoekopdracht. Probeer een ander woord, of",
+    "showEverything": "toon alles",
+    "categories": {
+      "Run": "Uitvoeren",
+      "Security": "Beveiliging",
+      "Build": "Bouwen",
+      "Plan": "Plannen",
+      "Design": "Ontwerp",
+      "AI": "AI",
+      "Connect": "Koppelen",
+      "Share": "Delen",
+      "Team": "Team",
+      "Workspace": "Werkruimte",
+      "Marketplace": "Marketplace",
+      "App": "App",
+      "Account": "Account"
+    },
+    "results": "{count} resultaten",
+    "clearSearch": "Zoekopdracht wissen"
+  },
+  "newsTicker": {
+    "label": "Nieuwste",
+    "dismiss": "Nieuws sluiten",
+    "ariaLabel": "Laatste nieuws van Think4Ever",
+    "items": [
+      {
+        "tag": "Migreren",
+        "text": "Think4Ever ondersteunt nu eenvoudige migratie van **Anything**-apps",
+        "link": "/tutorials/move-your-anything-app-to-think4ever/"
+      },
+      {
+        "tag": "Migreren",
+        "text": "Think4Ever ondersteunt nu eenvoudige migratie van **Rocket**-apps",
+        "link": "/tutorials/move-your-rocket-app-to-think4ever/"
+      },
+      {
+        "tag": "Nieuw",
+        "text": "Think4Ever ondersteunt nu Post-Quantum Cryptography-beveiligingsmigratie",
+        "link": "/tutorials/post-quantum-security-migration/"
+      }
+    ]
+  },
+  "reviewedHandoff": {
+    "eyebrow": "Welkom bij Think4Ever",
+    "title": "Wat moet u begrijpen",
+    "titleHighlight": "of wijzigen?",
+    "subtitle": "Kies het snelste pad naar een bruikbaar systeemoverzicht. U kunt later van pad wisselen.",
+    "recommended": "Aanbevolen",
+    "steps": [
+      {
+        "category": "CODE → BEGRIP",
+        "title": "Bestaande code analyseren",
+        "desc": "Zet een project om in een visuele, beoordeelbare kaart van het systeem."
+      },
+      {
+        "category": "CODE → PRODUCTIEKLAAR",
+        "title": "Production hardening",
+        "desc": "Importeer uw codebase, breng het systeem in kaart en laat review-agents het doorlichten op een checklist voor productiegereedheid: beveiliging, configuratie, betrouwbaarheid, gegevens, observeerbaarheid, uitrol en meer."
+      },
+      {
+        "category": "DOEL → SYSTEEMONTWERP",
+        "title": "Ontwerpen vanuit doel",
+        "desc": "Leg vast wat moet kloppen en beoordeel het systeem vóór implementatie."
+      }
+    ]
+  },
+  "marketplace": {
+    "hero": {
+      "eyebrow": "Think4Ever Marketplace",
+      "titlePrefix": "De marktplaats voor uitbesteding in het ",
+      "titleHighlight": "AI-tijdperk.",
+      "subtitle": "Waar AI-vaardige freelancers en bedrijven werk gedaan krijgen. Besteed één taak of een heel project uit binnen Think4Ever: ThinkBrain schrijft de opdracht en beoordeelt voorstellen, en uw specialist start direct zonder repository's te delen.",
+      "findTalent": "Talent vinden",
+      "findWork": "Werk vinden",
+      "topExpertise": "Topexpertise",
+      "exp1": "AI-ontwikkeling",
+      "exp2": "Ontwerp",
+      "exp3": "Systeemarchitectuur",
+      "exp4": "Data Science",
+      "exp5": "Marketing",
+      "imgAlt": "Teamsamenwerking op Think4Ever Marketplace",
+      "feat1": "ThinkBrain schrijft uw opdrachtomschrijving",
+      "feat2": "Voorstellen beoordeeld tegen uw vereisten",
+      "feat3": "Toegang onder uw controle, ingetrokken bij contracteinde"
+    },
+    "cta": {
+      "g1": "Gratis lid worden met het Think Free-plan",
+      "g2": "ThinkBrain schrijft uw opdrachtomschrijving en selectievragen",
+      "g3": "Voorstellen beoordeeld op basis van uw vereisten",
+      "g4": "Toegang onder uw regie, automatisch ingetrokken zodra het contract eindigt",
+      "eyebrow": "Begin vandaag nog",
+      "titlePrefix": "Plaats uw eerste opdracht binnen ",
+      "titleHighlight": "enkele minuten.",
+      "startHiring": "Start met inhuren",
+      "apply": "Aanmelden als specialist"
+    },
+    "twoWays": {
+      "title": "Twee manieren",
+      "highlight": "om te werken",
+      "card1Title": "Losse opdrachten",
+      "card1Desc": "Zet een backlog-item, een module-refactoring, een maatwerkapplicatie of een andere taak om in een opdracht en huur hiervoor een specialist in.",
+      "card2Title": "Uitbesteding van hele projecten",
+      "card2Desc": "Geef een compleet ontwerp- en ontwikkelproject uit handen aan een extern team of bureau. U behoudt volledig overzicht, auditsporen en controle over toegang."
+    },
+    "expertise": {
+      "eyebrow": "Expertise verkennen",
+      "title": "Vind freelancers voor",
+      "highlight": "elk type werk",
+      "desc": "AI-vaardige freelancers en bureaus dienen voorstellen in voor elk soort werk, van één taak tot een volledig project.",
+      "modalDesc": "Selecteer een specialisatie om freelancers te vinden",
+      "cat": {
+        "1": "Ontwikkeling & IT",
+        "2": "AI-diensten",
+        "3": "Ontwerp & Creatief",
+        "4": "Verkoop & Marketing",
+        "5": "Schrijven & Vertalen",
+        "6": "Administratie & Klantenservice",
+        "7": "Data Science & Analytics",
+        "9": "Engineering & Architectuur"
+      },
+      "subs": {
+        "WebDevelopment": "Webontwikkeling",
+        "MobileDevelopment": "Mobiele ontwikkeling",
+        "EcommerceDevelopment": "E-commerce-ontwikkeling",
+        "DesktopApplicationDevelopment": "Desktopapplicatie-ontwikkeling",
+        "GameDesignDevelopment": "Gameontwerp & -ontwikkeling",
+        "ScriptsUtilities": "Scripts & hulpprogramma's",
+        "QATesting": "QA & testen",
+        "WebMobileDesign": "Web- & mobiel ontwerp",
+        "ProductManagementScrum": "Productmanagement & Scrum",
+        "BlockchainCryptocurrency": "Blockchain & cryptovaluta",
+        "DatabaseManagementAdministration": "Databasebeheer & -administratie",
+        "ERPCRMSoftware": "ERP/CRM-software",
+        "InformationSecurityCompliance": "Informatiebeveiliging & compliance",
+        "NetworkSystemAdministration": "Netwerk- & systeembeheer",
+        "DevOpsSolutionArchitecture": "DevOps & oplossingsarchitectuur",
+        "AIAgentDevelopment": "AI-agentontwikkeling",
+        "AIAppsIntegration": "AI-apps & integratie",
+        "AIChatbotDevelopment": "AI-chatbotontwikkeling",
+        "MachineLearningDeepLearning": "Machine Learning & Deep Learning",
+        "GenerativeAIModeling": "Generatieve AI-modellering",
+        "PromptEngineering": "Prompt engineering",
+        "AIDataAnnotationTraining": "AI-data-annotatie & -training",
+        "AIContentArt": "AI-content & -vormgeving",
+        "AIAutomationWorkflows": "AI-automatisering & workflows",
+        "BrandingLogoDesign": "Branding & logo-ontwerp",
+        "GraphicEditorialPresentationDesign": "Grafisch, redactioneel & presentatieontwerp",
+        "ArtIllustration": "Kunst & illustratie",
+        "WebAppDesignUIUX": "Web- & app-ontwerp (UI/UX)",
+        "ProductDesign": "Productontwerp",
+        "VideoAnimation": "Video & animatie",
+        "MotionGraphics": "Motion graphics",
+        "AudioMusicProduction": "Audio- & muziekproductie",
+        "Photography": "Fotografie",
+        "PerformingArts": "Podiumkunsten",
+        "NFTARVRGameArt": "NFT, AR/VR & game-art",
+        "PackagingPrintDesign": "Verpakkings- & printontwerp",
+        "FashionMerchandise": "Mode & merchandise",
+        "DigitalMarketing": "Digitale marketing",
+        "SocialMediaMarketing": "Socialmediamarketing",
+        "SEOSearchMarketing": "SEO & zoekmachinemarketing",
+        "LeadGenerationTelemarketing": "Leadgeneratie & telemarketing",
+        "MarketingPRBrandStrategy": "Marketing, PR & merkstrategie",
+        "EmailMarketingAutomation": "E-mail- & marketingautomatisering",
+        "EcommerceMarketing": "E-commercemarketing",
+        "MarketingAnalytics": "Marketinganalytics",
+        "ContentWriting": "Tekstschrijven",
+        "SalesMarketingCopywriting": "Commerciële & marketingcopywriting",
+        "EditingProofreading": "Redigeren & proeflezen",
+        "ProfessionalBusinessWriting": "Zakelijk schrijven",
+        "TechnicalWriting": "Technisch schrijven",
+        "BookeBookWriting": "Boeken & e-books schrijven",
+        "ScriptwritingCreativeWriting": "Scenario's & creatief schrijven",
+        "TranslationLocalization": "Vertaling & lokalisatie",
+        "LanguageTutoringInterpretation": "Taalles & tolken",
+        "VirtualAssistance": "Virtuele assistentie",
+        "DataEntryTranscription": "Gegevensinvoer & transcriptie",
+        "ProjectManagement": "Projectmanagement",
+        "MarketResearchProductReviews": "Marktonderzoek & productbeoordelingen",
+        "CustomerServiceTechSupport": "Klantenservice & technische ondersteuning",
+        "CommunityManagementModeration": "Communitymanagement & moderatie",
+        "EcommerceManagement": "E-commercebeheer",
+        "DataAnalysisBusinessIntelligence": "Data-analyse & Business Intelligence",
+        "DataVisualization": "Datavisualisatie",
+        "DataExtractionETL": "Data-extractie / ETL",
+        "DataMiningManagement": "Datamining & -beheer",
+        "ExperimentationTesting": "Experimenteren & testen",
+        "BuildingLandscapeArchitecture": "Bouw- & landschapsarchitectuur",
+        "InteriorTradeShowDesign": "Interieur- & beursontwerp",
+        "3DModelingCAD": "3D-modellering & CAD",
+        "CivilStructuralEngineering": "Civiele techniek & constructieleer",
+        "MechanicalEnergyEngineering": "Werktuigbouwkunde & energietechniek",
+        "ElectricalElectronicEngineering": "Elektrotechniek & elektronica",
+        "ChemicalEngineering": "Chemische technologie",
+        "PhysicalSciences": "Natuurwetenschappen",
+        "ContractManufacturing": "Loonproductie"
+      }
+    },
+    "howItWorks": {
+      "eyebrow": "Platformgids",
+      "titlePrefix": "Hoe het ",
+      "titleHighlight": "werkt",
+      "subtitle": "Huur AI-vaardige freelancers en bureaus in, of vind uw volgende opdracht, zonder Think4Ever te verlaten.",
+      "tabHiring": "Voor opdrachtgevers",
+      "tabFinding": "Werk vinden",
+      "h1Title": "Beschrijf wat u nodig hebt",
+      "h1Desc": "Typ een kort verzoek en ThinkBrain stelt de opdrachttekst, het budget en de selectievragen voor u op. Koppel optioneel een Think4Ever-project voor extra precisie; dit geeft nog niemand toegang.",
+      "h2Title": "Ontvang beoordeelde voorstellen",
+      "h2Desc": "ThinkBrain beoordeelt elk voorstel tegen uw vereisten, zodat u direct de beste matches ziet. Verstuur berichten, plaats op een shortlist of wijs af met één klik.",
+      "h3Title": "Bied een contract aan met uw gekozen toegang",
+      "h3Desc": "Kies de rol van de freelancer, de toegankelijke projecten en het toegangstype: een login voor uw werkruimte, een projectgebonden MCP-token voor tools zoals Claude Code, Codex of Cursor, of beide.",
+      "h4Title": "Laat het werk uitvoeren in uw werkruimte",
+      "h4Desc": "Alles wat zij bouwen blijft in uw project. Zodra het contract eindigt wordt de toegang automatisch ingetrokken en vervallen tokens direct.",
+      "w1Title": "Gratis aanmelden",
+      "w1Desc": "Een gratis Think4Ever-account (Think Free) is alles wat u nodig hebt.",
+      "w2Title": "Stel uw profiel in",
+      "w2Desc": "Voeg uw kopregel, vaardigheden en ervaring toe. Opdrachtgevers zien dit naast elk voorstel dat u verstuurt.",
+      "w3Title": "Vind een opdracht en stuur een voorstel",
+      "w3Desc": "Zoek en filter opdrachten op categorie, budget en ervaringsniveau. Deel uw aanpak, uw eigen tarief en planning en beantwoord de selectievragen.",
+      "w4Title": "Accepteer het contract en start",
+      "w4Desc": "Uw toegang wordt automatisch ingericht. Werk in de werkruimte van de opdrachtgever of maak verbinding vanuit Claude Code, Codex of Cursor met de MCP-gegevens op uw contract."
+    },
+    "comparison": {
+      "title": "Waarom Think4Ever Marketplace",
+      "col1": "Standaard freelanceplatforms",
+      "col2": "Think4Ever Marketplace",
+      "f1": "Opdrachtteksten",
+      "t1": "Handmatig geschreven, vaak vaag",
+      "th1": "Opgesteld door ThinkBrain vanuit een korte prompt, met scope, deliverables en selectievragen",
+      "f2": "Een freelancer kiezen",
+      "t2": "Elk voorstel zelf volledig doorlezen",
+      "th2": "ThinkBrain scoort elk voorstel op uw vereisten",
+      "f3": "Onboarding",
+      "t3": "Dagen bezig met repo's delen en omgevingen inrichten",
+      "th3": "Direct toegang tot precies de projecten en tools die u kiest",
+      "f4": "Controle",
+      "t4": "Externe repositories, beperkt zicht",
+      "th4": "Rolgebaseerde toegang, auditsporen, al het werk blijft in uw werkruimte",
+      "f5": "Prijsbepaling",
+      "t5": "Algemene schattingen",
+      "th5": "Freelancers bepalen zelf hun tarief en doorlooptijd"
+    },
+    "faq": {
+      "eyebrow": "Vragen?",
+      "title": "Veelgestelde",
+      "highlight": "vragen",
+      "desc": "Alles wat u moet weten over inhuren en werken via Think4Ever Marketplace.",
+      "q1": "Hebben zowel opdrachtgevers als freelancers een Think4Ever-account nodig?",
+      "a1": "Ja. Opdrachten plaatsen, solliciteren, berichten sturen en contracten verlopen via Think4Ever-accounts. Freelancers kunnen starten op het gratis plan.",
+      "q2": "Hoe plaats ik een opdracht?",
+      "a2": "Open Marketplace, ga naar Jobs en klik op Post a job. Beschrijf aan ThinkBrain wat u zoekt, klik op Apply to form, controleer de gegevens en publiceer. U kunt ook een PRD of ontwerpen bijvoegen.",
+      "q3": "Kan ik een opdracht plaatsen zonder een Think4Ever-project?",
+      "a3": "Ja. Beschrijf het werk of voeg uw PRD toe en plaats de opdracht. Maak eerst een project aan in uw werkruimte voordat u de freelancer toegang verleent.",
+      "q4": "Wordt een project gedeeld met kandidaten zodra ik het koppel aan een opdracht?",
+      "a4": "Nee. Koppelen laat alleen ThinkBrain het project lezen om de opdracht op te stellen en voorstellen te scoren. Niemand krijgt toegang totdat u een contract aanbiedt en de freelancer dat accepteert.",
+      "q5": "Hoe worden freelancers gekozen?",
+      "a5": "ThinkBrain beoordeelt elk voorstel tegen uw vereisten en gekoppeld project en licht de score toe. U maakt zelf de uiteindelijke keuze.",
+      "q6": "Hoe worden tarieven en planningen bepaald?",
+      "a6": "Door de freelancer. Freelancers kennen hun eigen snelheid met AI-codeertools en geven daarom hun eigen tarief en doorlooptijd op.",
+      "q7": "Hoe werkt de betaling?",
+      "a7": "Rechtstreeks tussen u en de freelancer. Het bedrag op het contract dient ter administratie voor beiden, niet als automatische afschrijving.",
+      "q8": "Welke toegang krijgt een freelancer en wanneer eindigt die?",
+      "a8": "Alleen de rol, projecten en het toegangstype die u in het contract kiest: werkruimte-login, een projectgebonden MCP-token of beide. Zodra het contract eindigt vervalt toegang automatisch.",
+      "q9": "Kan ik een volledig project uitbesteden aan een team?",
+      "a9": "Ja. Met volledige projectuitbesteding verzorgt een bureau of team het hele traject van ontwerp tot bouw, terwijl u zicht en controle behoudt."
+    }
+  }
+}

@@ -64,7 +64,7 @@ export default function CoherenceSection() {
               <div className="flex flex-col lg:flex-row relative items-stretch">
 
                 {/* Left: Approved Intent - Brand Blue */}
-                <div className="flex-grow flex-1 p-2 sm:p-8 lg:p-12 border-b lg:border-b-0 lg:border-r border-border bg-blue-50/30 flex flex-col">
+                <div className="flex-grow flex-1 p-2 sm:p-8 lg:p-12 border-b lg:border-b-0 lg:border-e border-border bg-blue-50/30 flex flex-col">
                   <div className="flex items-center gap-3 mb-4 sm:mb-6">
                     <div className="p-2 rounded-lg shrink-0" style={{background: '#1D63E010', color: '#1D63E0'}}>
                       <FileText className="w-4 h-4" />
@@ -75,7 +75,7 @@ export default function CoherenceSection() {
                   </div>
 
                   <div className="rounded-xl p-3 sm:p-6 relative group-hover:-translate-y-1 transition-transform duration-500 flex-1 border bg-white shadow-sm" style={{borderColor: '#1D63E0'}}>
-                    <div className="absolute -top-2.5 -right-1 sm:-top-3 sm:-right-3 bg-white rounded-full p-0.5 shadow-md z-20">
+                    <div className="absolute -top-2.5 -end-1 sm:-top-3 sm:-end-3 bg-white rounded-full p-0.5 shadow-md z-20">
                       <CheckCircle2 className="w-5 h-5" style={{fill: '#1D63E0', color: 'white'}} />
                     </div>
                     <strong className="text-base sm:text-lg lg:text-xl font-semibold text-foreground block leading-snug">
@@ -96,7 +96,7 @@ export default function CoherenceSection() {
                   </div>
 
                   <div className="rounded-xl p-3 sm:p-6 relative group-hover:-translate-y-1 transition-transform duration-500 delay-75 flex-1 border bg-white shadow-sm" style={{borderColor: '#FF7A1A'}}>
-                    <div className="absolute -top-2.5 -right-1 sm:-top-3 sm:-right-3 bg-white border-2 rounded-full p-0.5 shadow-md z-20" style={{borderColor: '#FF7A1A'}}>
+                    <div className="absolute -top-2.5 -end-1 sm:-top-3 sm:-end-3 bg-white border-2 rounded-full p-0.5 shadow-md z-20" style={{borderColor: '#FF7A1A'}}>
                       <X className="w-3.5 h-3.5" strokeWidth={3} style={{color: '#FF7A1A'}} />
                     </div>
                     <strong className="text-base sm:text-lg lg:text-xl font-semibold text-foreground block leading-snug">

@@ -14,7 +14,7 @@ export const BlogDetailNav = () => {
       >
         <ArrowLeft
           size={18}
-          className="transition-transform group-hover:-translate-x-1"
+          className="transition-transform group-hover:-translate-x-1 rtl:rotate-180 rtl:group-hover:translate-x-1"
         />
         <span>{t("blogPage.backToArticles")}</span>
       </a>

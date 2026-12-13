@@ -73,7 +73,7 @@ export default function CoherencePrompt() {
 
                 {/* Arrow Divider */}
                 <div className="col-span-1 flex justify-center text-primary/50 group-hover:text-primary transition-colors duration-300 md:rotate-0 rotate-90">
-                  <ArrowRight className="w-6 h-6" />
+                  <ArrowRight className="w-6 h-6 rtl:rotate-180" />
                 </div>
 
                 {/* Context Block */}

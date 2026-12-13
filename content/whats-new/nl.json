@@ -1,0 +1,1453 @@
+{
+  "links": {
+    "tasks": "Docs: Taken",
+    "share": "Docs: Bekijken & delen",
+    "skills": "Docs: Agent-vaardigheden",
+    "mcp": "Docs: Think MCP",
+    "mcpOverview": "Docs: MCP-installatiehandleidingen",
+    "mcpCursor": "Docs: Cursor",
+    "thinkp": "Docs: .thinkp importeren",
+    "api": "Docs: Think API",
+    "agentDocs": "Docs: Agentdocumenten",
+    "apps": "De apps downloaden",
+    "users": "Docs: Gebruikers",
+    "onboarding": "Docs: Aan de slag",
+    "market": "Docs: Marketplace",
+    "lang": "Docs: Talen",
+    "hard": "Docs: Production Hardening",
+    "analyze": "Docs: Reverse engineering",
+    "create": "Docs: Een nieuw project bouwen",
+    "reqDocs": "Docs: Vereistendocumenten",
+    "quality": "Docs: Codekwaliteit",
+    "ui": "Docs: UI-ontwerp",
+    "jira": "Docs: Jira",
+    "theme": "Docs: Thema's",
+    "sidekick": "Docs: Sidekick",
+    "settings": "Docs: Projectinstellingen",
+    "concept": "Docs: Concept",
+    "eco": "Docs: Integraties",
+    "integrations": "Alle integraties",
+    "dev": "Docs: Ontwikkelaarsmodus",
+    "run": "Docs: De app uitvoeren",
+    "publicAccess": "Docs: Openbare toegang",
+    "vscode": "Docs: VS Code",
+    "intent": "Docs: Ontwerpen vanuit doel",
+    "issues": "Docs: Issues",
+    "kb": "Docs: Kennisbank",
+    "feedback": "Docs: Feedback",
+    "req": "Docs: Vereisten",
+    "keys": "Docs: API-sleutels",
+    "collab": "Docs: Samenwerking",
+    "others": "Docs: Wijzigingsgeschiedenis",
+    "portal": "Docs: Portaal",
+    "intro": "Docs: Designer",
+    "roles": "Docs: Rollen & machtigingen",
+    "diagrams": "Docs: Technische diagrammen",
+    "testing": "Docs: Testen",
+    "vc": "Docs: Versiebeheer",
+    "summary": "Docs: Conceptsamenvatting",
+    "funcArch": "Docs: Functionele architectuur",
+    "tClaude": "Handleiding: Ontwerpen in Think, coderen in Claude",
+    "tCodex": "Handleiding: Ontwerpen in Think, coderen in Codex",
+    "tHarden": "Handleiding: Vibe-coded apps productieklaar maken",
+    "tTeam": "Handleiding: Mede-ontwikkelaars toevoegen",
+    "tExisting": "Handleiding: Bestaande code omzetten in een blueprint",
+    "tIntent": "Handleiding: Een app bouwen vanuit doel",
+    "bCursor": "Blog: Ons dashboard, gebouwd met Cursor",
+    "bMarket": "Blog: Introductie van de Marketplace",
+    "bHarden": "Blog: Van prototype naar productie",
+    "bCodeViz": "Blog: Codevisualisatie voor echte codebases",
+    "bOneSpec": "Blog: Eén specificatie, elke agent",
+    "tRocket": "Handleiding: Uw Rocket-app verhuizen",
+    "tQuantum": "Handleiding: Post-Quantum Security Migration"
+  },
+  "months": [
+    {
+      "id": "december-2026",
+      "month": "December",
+      "year": 2026,
+      "count": 17,
+      "title": "Zet hem online. Bewaar elke versie.",
+      "summary": "Apps gaan live op hun eigen adres — ook apps die in andere AI-appbouwers zijn gemaakt. Elke versie van uw bestanden blijft bewaard, de blueprint wordt live voor uw ogen geschreven en uw code kan worden voorbereid op post-quantumstandaarden.",
+      "features": [
+        {
+          "category": "Run",
+          "title": "App publiceren (Publish App)",
+          "description": "Zet een webapp live op zijn eigen adres, uwnaam.thinkapp.ai, rechtstreeks vanuit de werkruimte. Haal hem offline of publiceer opnieuw met één klik, of koppel uw eigen domein.",
+          "links": [
+            "publicAccess"
+          ]
+        },
+        {
+          "category": "Run",
+          "title": "Breng uw app over vanuit Lovable, Rocket of Emergent",
+          "description": "Importeer een app uit een andere AI-appbouwer. Het platform herkent de structuur, koppelt uw eigen Supabase of MongoDB en zet de volledige app live, inclusief serverdeel.",
+          "links": [
+            "tRocket"
+          ]
+        },
+        {
+          "category": "Build",
+          "title": "Elke versie van uw bestanden wordt bewaard",
+          "description": "Na het werk van de agents en na elke publicatie wordt automatisch een versie opgeslagen. Open Versions en keer terug naar elk gewenst punt; uw huidige stand blijft behouden.",
+          "links": [
+            "vc"
+          ]
+        },
+        {
+          "category": "Security",
+          "title": "Post-Quantum Security Migration",
+          "description": "Vind elke cryptografische toepassing in uw code die door een quantumcomputer kan worden gebroken, bekijk de vervanging onder NIST of CNSA 2.0 en laat de agents de code aanpassen met onderbouwing per wijziging.",
+          "links": [
+            "tQuantum"
+          ]
+        },
+        {
+          "category": "Plan",
+          "title": "Blueprint uit code op drie niveaus",
+          "description": "Kies Quick, Detailed of Deep voordat bestaande code wordt omgezet in een blueprint. Bij Deep wordt elk item tegen de code gecontroleerd en gecorrigeerd.",
+          "links": [
+            "analyze",
+            "tExisting"
+          ]
+        },
+        {
+          "category": "Plan",
+          "title": "Kijk mee terwijl de blueprint wordt geschreven",
+          "description": "Een liveweergave toont elk scherm, elke stroom en elke regel bij naam tijdens het opstellen. Bij wijzigingen via de chat ziet u direct wat wordt toegevoegd, aangepast of verwijderd.",
+          "links": [
+            "concept"
+          ]
+        },
+        {
+          "category": "Plan",
+          "title": "Menu's in de blueprint",
+          "description": "De menu's van uw applicatie verschijnen op het canvas samen met de schermen die ze openen. Geïmporteerde code neemt zijn echte menu's mee en het UI-ontwerp volgt die exact.",
+          "links": [
+            "concept"
+          ]
+        },
+        {
+          "category": "Build",
+          "title": "Branchtools: van DEV naar UAT naar PROD",
+          "description": "Wissel in één actie van projectbranch en verplaats wijzigingen tussen branches met een voorbeeld vooraf. Beschermde branches vragen eerst om bevestiging.",
+          "links": [
+            "vc"
+          ]
+        },
+        {
+          "category": "Plan",
+          "title": "Projectplan",
+          "description": "De blueprint wordt een plan op het takenbord: een taak per fase, een taak per item en gedetailleerde subtaken voor de eerste fase. Er staat direct een afdrukbaar plandocument klaar.",
+          "links": [
+            "tasks"
+          ]
+        },
+        {
+          "category": "Plan",
+          "title": "Vereisten gecontroleerd tegen de code",
+          "description": "Requirements Gap Analysis zoekt nu elke vereiste ook op in de code, met bestanden en regelnummers als bewijs. Zo ziet u wat is gevraagd, wat is gepland en wat er echt is gebouwd.",
+          "links": [
+            "req"
+          ]
+        }
+      ],
+      "also": [
+        {
+          "text": "Serverfuncties en hun sleutels"
+        },
+        {
+          "text": "Een test-agent voor gepubliceerde apps"
+        },
+        {
+          "text": "Zien waar elk blueprint-onderdeel vandaan komt"
+        },
+        {
+          "text": "Menu's en publiceren vanuit uw codeertool",
+          "link": "mcp"
+        },
+        {
+          "text": "Hardening-review vermeldt zijn branch",
+          "link": "hard"
+        },
+        {
+          "text": "Claude Fable 5.2"
+        },
+        {
+          "text": "Een projectbestand importeren vanuit de projectlijst",
+          "link": "thinkp"
+        }
+      ]
+    },
+    {
+      "id": "november-2026",
+      "month": "November",
+      "year": 2026,
+      "count": 20,
+      "title": "Controleer het. Vergrendel het. Deel het.",
+      "summary": "Hulpmiddelen om uw werk te controleren en te beschermen: zie hoeveel van het plan echt in de code zit, vergelijk het plan met wat is gevraagd, bevries een goedgekeurd ontwerp en deel een klikbaar voorbeeld.",
+      "features": [
+        {
+          "category": "Build",
+          "title": "Gap Analysis",
+          "description": "Hoeveel van het plan zit er daadwerkelijk in de code? Elk conceptonderdeel krijgt een percentage, met wat al gebouwd is, wat nog ontbreekt en de code als bewijs.",
+          "links": [
+            "tasks"
+          ]
+        },
+        {
+          "category": "Build",
+          "title": "Van bevindingen naar taken",
+          "description": "Voer de analyse uit voor één fase of één taak, zet wat ontbreekt om in taken en vergelijk de situatie voor en na een aanpassing.",
+          "links": [
+            "tasks"
+          ]
+        },
+        {
+          "category": "Plan",
+          "title": "Requirements Gap Analysis",
+          "description": "Voeg uw vereistendocumenten toe en vergelijk ze met de blueprint. U krijgt twee lijsten terug: wat is gevraagd en nog ontbreekt, en wat er ongevraagd is toegevoegd.",
+          "links": [
+            "req"
+          ]
+        },
+        {
+          "category": "Design",
+          "title": "Visuele schermcontrole (Screen Look Check)",
+          "description": "Elk ontworpen scherm wordt vergeleken met hetzelfde scherm van de draaiende applicatie. Vink aan welke verschillen u opgelost wilt zien en stuur ze door naar de Developer Agent.",
+          "links": [
+            "ui"
+          ]
+        },
+        {
+          "category": "Plan",
+          "title": "Ontwerp vergrendelen (Lock Design)",
+          "description": "Bevries het concept, de UI-schermen en de vereisten. Niemand en niets kan ze wijzigen totdat u ze ontgrendelt: geen collega en geen AI.",
+          "links": []
+        },
+        {
+          "category": "Design",
+          "title": "Geïmporteerde projecten krijgen hun echte schermen terug",
+          "description": "Breng bestaande code binnen en het platform reconstrueert de eigen schermen van de app in hun oorspronkelijke uitstraling, gekoppeld aan het concept.",
+          "links": [
+            "analyze",
+            "tExisting"
+          ]
+        },
+        {
+          "category": "Share",
+          "title": "Interactieve voorbeeldlink",
+          "description": "Deel een schermvullend, aanklikbaar voorbeeld van uitsluitend de schermen. Knoppen en navigatie werken; verder wordt niets getoond.",
+          "links": [
+            "share"
+          ]
+        },
+        {
+          "category": "Team",
+          "title": "Company Agent Skills",
+          "description": "Leg de vaste instructies van uw bedrijf één keer vast. Elke agent volgt ze in elk project.",
+          "links": [
+            "skills"
+          ]
+        },
+        {
+          "category": "Connect",
+          "title": "Meer vanuit uw codeertool",
+          "description": "Bewerk het concept item voor item, stuur het volledige takenbord aan en start een Gap Analysis vanuit Claude Code, Cursor of Codex.",
+          "links": [
+            "mcp"
+          ]
+        },
+        {
+          "category": "Share",
+          "title": "Export bevat het volledige ontwerp",
+          "description": "Een .thinkp-bestand bevat voortaan ook stijlen, menu's, afbeeldingen en documenten en kan als een nieuw project worden geïmporteerd.",
+          "links": [
+            "thinkp"
+          ]
+        },
+        {
+          "category": "Team",
+          "title": "Negen teamrollen die overal gelden",
+          "description": "Van Administrator tot Viewer: een rol bepaalt nu wat iemand echt kan doen — in de werkruimte, Developer Mode, via Sidekick en vanuit een codeertool.",
+          "links": [
+            "roles"
+          ]
+        },
+        {
+          "category": "Build",
+          "title": "Kies uw branch; Commit verliest nooit werk",
+          "description": "Kies op welke branch een project werkt of maak een nieuwe aan. Update en Commit houden niet-vastgelegde wijzigingen veilig, ook als de repository inmiddels verder is.",
+          "links": [
+            "vc"
+          ]
+        }
+      ],
+      "also": [
+        {
+          "text": "Hardening-bevindingen worden taken",
+          "link": "hard"
+        },
+        {
+          "text": "Een percentage voor elke hardening-controle",
+          "link": "hard"
+        },
+        {
+          "text": "Een nieuw idee krijgt eerst een volledige analyse",
+          "link": "intent"
+        },
+        {
+          "text": "De Developer Agent kent de werkruimte",
+          "link": "dev"
+        },
+        {
+          "text": "Tokens beheren en toevoegen aan Cursor",
+          "link": "mcpCursor"
+        },
+        {
+          "text": "Duidelijkere fasen"
+        },
+        {
+          "text": "Documenten dragen de naam van uw project"
+        },
+        {
+          "text": "Explorer: alles inklappen, alles uitklappen"
+        }
+      ]
+    },
+    {
+      "id": "october-2026",
+      "month": "Oktober",
+      "year": 2026,
+      "count": 13,
+      "title": "Open voor uw tools",
+      "summary": "Uw AI-codeertool kan een app bouwen en draaien in de Think4Ever-cloud, de desktopapp biedt bijna alles wat het web kan en rapporten lezen als uitgewerkte zakelijke documenten.",
+      "features": [
+        {
+          "category": "Connect",
+          "title": "Bouwen en draaien vanuit uw codeertool",
+          "description": "Claude Code, Cursor of Codex kunnen bestanden schrijven, pakketten installeren, de app starten, logboeken lezen en haar publiceren in de Think4Ever-cloud.",
+          "links": [
+            "mcp",
+            "tClaude",
+            "tCodex",
+            "bCursor"
+          ]
+        },
+        {
+          "category": "Connect",
+          "title": "Publieke API 1.0",
+          "description": "De API dekt nu vrijwel de hele werkruimte: code-import, versiebeheer, documenten, discussies, deellinks en meer.",
+          "links": [
+            "api"
+          ]
+        },
+        {
+          "category": "AI",
+          "title": "Analytische bedrijfsrapporten",
+          "description": "Elf rapporttypen met grafieken, tabellen en conclusies in begrijpelijke taal. Deel per link of download als PDF.",
+          "links": [
+            "agentDocs"
+          ]
+        },
+        {
+          "category": "App",
+          "title": "De app wordt een volwaardige client",
+          "description": "Versie 1.0.1 ondersteunt bijna alles wat de webwerkruimte doet, in acht talen, inclusief een Windows-installatieprogramma.",
+          "links": [
+            "apps"
+          ]
+        },
+        {
+          "category": "Team",
+          "title": "Een warm welkom voor nieuwe teamleden",
+          "description": "Een nieuw lid ontvangt een welkomstmail en kiest bij het eerste inloggen zijn eigen wachtwoord. Gegevens, rollen en projecttoegang worden in één stap ingesteld.",
+          "links": [
+            "users",
+            "tTeam"
+          ]
+        },
+        {
+          "category": "Account",
+          "title": "Begin vanuit “Wat wilt u bouwen?”",
+          "description": "Kies uw pad op de eerste pagina. Uw antwoord gaat mee tijdens de registratie en de werkruimte opent direct op die stap.",
+          "links": [
+            "onboarding"
+          ]
+        },
+        {
+          "category": "Account",
+          "title": "Inloggen met een e-mailcode",
+          "description": "Geen wachtwoord nodig: met een zescijferige code logt u direct in. Ook de wachtwoordregels zijn vereenvoudigd.",
+          "links": []
+        },
+        {
+          "category": "Marketplace",
+          "title": "Een complete workflow voor inhuren",
+          "description": "Huur meerdere freelancers in voor één opdracht, herzie voorstellen in genummerde versies en volg een gezamenlijke tijdlijn in de chat.",
+          "links": [
+            "market",
+            "bMarket"
+          ]
+        }
+      ],
+      "also": [
+        {
+          "text": "Geïmporteerde code wordt volledig gelezen"
+        },
+        {
+          "text": "Stapsgewijze handleidingen"
+        },
+        {
+          "text": "Agenttaken gebruiken uw model"
+        },
+        {
+          "text": "Extra Sidekick-mogelijkheden in de app"
+        },
+        {
+          "text": "Nieuw logo; afbeeldingen blijven op hun plek"
+        }
+      ]
+    },
+    {
+      "id": "september-2026",
+      "month": "September",
+      "year": 2026,
+      "count": 11,
+      "title": "Uw taal. Klaar voor productie.",
+      "summary": "Het volledige product in acht talen, een go-live-audit voor bestaande code en een marketplace die uw project kent.",
+      "marker": "Hier drie maanden geleden voor het laatst? Alles boven deze lijn is nieuw voor u.",
+      "features": [
+        {
+          "category": "Workspace",
+          "title": "Acht talen",
+          "description": "Engels, Spaans, Portugees, Frans, Duits, Hindi, Nederlands en Arabisch met een weergave van rechts naar links. Eén keuze reist overal met u mee.",
+          "links": [
+            "lang"
+          ]
+        },
+        {
+          "category": "AI",
+          "title": "De AI antwoordt in uw taal",
+          "description": "Sidekick, de bouwchat en de ontwerpchat antwoorden in de gekozen taal. Ook e-mails en meldingen volgen die keuze.",
+          "links": [
+            "lang"
+          ]
+        },
+        {
+          "category": "Build",
+          "title": "Production Hardening",
+          "description": "Een go-live-beoordeling van uw code: 39 controles over 9 gebieden, een score en een cijfer A–E, met bewijs en een aanbevolen oplossing per controle.",
+          "links": [
+            "hard",
+            "tHarden",
+            "bHarden"
+          ]
+        },
+        {
+          "category": "Build",
+          "title": "Los bevindingen met één klik op",
+          "description": "Draag de bevindingen over aan Think4Ever-agents of kopieer een kant-en-klaar herstelverzoek voor Claude Code, Cursor of Codex. Download het rapport als PDF.",
+          "links": [
+            "hard"
+          ]
+        },
+        {
+          "category": "Build",
+          "title": "Geïmporteerde code wordt beter begrepen",
+          "description": "De technologie wordt uit uw code herkend. Projecten met React, Next.js, Remix, Supabase en Firebase worden nauwkeurig beschreven.",
+          "links": [
+            "analyze"
+          ]
+        },
+        {
+          "category": "Marketplace",
+          "title": "Inhuren met kennis van uw project",
+          "description": "“Ask Think” stelt de opdrachtomschrijving op basis van uw project op, en elk voorstel krijgt een AI-matchscore met sterke punten en aandachtspunten.",
+          "links": [
+            "market"
+          ]
+        },
+        {
+          "category": "Marketplace",
+          "title": "Precies de toegang die een freelancer nodig heeft",
+          "description": "Een contract geeft toegang tot de werkruimte of een token voor de eigen codeertool van de freelancer, voor gekozen projecten. De toegang vervalt vanzelf.",
+          "links": [
+            "market"
+          ]
+        },
+        {
+          "category": "AI",
+          "title": "Claude Opus 5.5 en snel van model wisselen",
+          "description": "Een nieuw topmodel. Als een model blijft falen, zet een pop-up precies dat type werk met twee klikken over naar een ander model.",
+          "links": [
+            "settings"
+          ]
+        }
+      ],
+      "also": [
+        {
+          "text": "Tekst bewerken in de ontwerpvoorvertoning"
+        },
+        {
+          "text": "Profielen, beoordelingen en opgeslagen zoekopdrachten"
+        },
+        {
+          "text": "Marketplace vanuit de werkruimte"
+        }
+      ]
+    },
+    {
+      "id": "august-2026",
+      "month": "Augustus",
+      "year": 2026,
+      "count": 16,
+      "title": "Een helder pad van idee naar werkende app",
+      "summary": "Een startwizard, een bord voor “What's next?”, deellinks voor uw eigen klanten, echte PDF- en Word-bestanden en builds die pauzeren in plaats van af te breken.",
+      "features": [
+        {
+          "category": "Workspace",
+          "title": "Startwizard",
+          "description": "Een nieuw project stelt één vraag: bestaande code analyseren of ontwerpen vanuit een idee. Daarna brengt het u direct op de juiste plek.",
+          "links": [
+            "create"
+          ]
+        },
+        {
+          "category": "Workspace",
+          "title": "Bord “What's next?”",
+          "description": "Vijf stappen van concept naar een draaiende app, elk gemarkeerd als afgerond, bezig of gereed. Klik op een stap om te beginnen.",
+          "links": []
+        },
+        {
+          "category": "Share",
+          "title": "View & Share",
+          "description": "Deel via een link een overzichtelijke alleen-lezenweergave van het project voor mensen zonder account. U kiest de secties en vervaldatum.",
+          "links": [
+            "share"
+          ]
+        },
+        {
+          "category": "Share",
+          "title": "Echte PDF- en Word-bestanden",
+          "description": "Exporteer vereistendocumenten en de Functionele Architectuur als .pdf en .docx, en de vereistentekst in vijf bestandsindelingen.",
+          "links": [
+            "reqDocs"
+          ]
+        },
+        {
+          "category": "Build",
+          "title": "Builds die pauzeren in plaats van falen",
+          "description": "Een app bouwen vanuit een ontwerp gaat veel sneller, en bij een mislukte stap pauzeert het plan zodat u het kunt hervatten.",
+          "links": [
+            "tasks"
+          ]
+        },
+        {
+          "category": "Build",
+          "title": "Code Quality-scan",
+          "description": "Scan het project op bugs, kwetsbaarheden en code smells, met ernst en geschatte hersteltijd. Stuur bevindingen naar de agents om ze op te lossen.",
+          "links": [
+            "quality"
+          ]
+        },
+        {
+          "category": "Build",
+          "title": "Applicatie-architectuurkaart",
+          "description": "Een interactieve kaart van een bestaande codebase: de onderdelen, de componenten daarbinnen en hoe ze samenhangen.",
+          "links": [
+            "bCodeViz"
+          ]
+        },
+        {
+          "category": "Design",
+          "title": "Miniaturen, View Mode en paginachat",
+          "description": "Bekijk een echt beeld van elk scherm, klik door ontwerpen als een bezoeker en stel vragen over een pagina zonder iets te wijzigen.",
+          "links": [
+            "ui"
+          ]
+        }
+      ],
+      "also": [
+        {
+          "text": "Publiceren naar Jira",
+          "link": "jira"
+        },
+        {
+          "text": "Taken vereenvoudigd"
+        },
+        {
+          "text": "App starten vanuit ontwerpmodus"
+        },
+        {
+          "text": "Veilige uploads"
+        },
+        {
+          "text": "Eenvoudigere menu's, sneller openen"
+        },
+        {
+          "text": "Bruikbaar op een telefoon"
+        },
+        {
+          "text": "Schermen gegroepeerd per module"
+        },
+        {
+          "text": "Direct aan de slag na inloggen"
+        }
+      ]
+    },
+    {
+      "id": "july-2026",
+      "month": "Juli",
+      "year": 2026,
+      "count": 18,
+      "title": "173 thema's en een AI die eerst vraagt",
+      "summary": "De visuele kant werd volwassen, de AI werd veiliger en voorspelbaarder en grote ideeën konden voortaan in fasen worden gebouwd.",
+      "features": [
+        {
+          "category": "Design",
+          "title": "173 kant-en-klare thema's",
+          "description": "Kies de uitstraling van uw schermen uit een catalogus met complete thema's, elk voorzien van een schermafbeelding en live demo.",
+          "links": [
+            "theme"
+          ]
+        },
+        {
+          "category": "Design",
+          "title": "Uw eigen thema of de stijl van uw website",
+          "description": "Beschrijf een look en de AI bouwt het thema. Of voer een websiteadres in om de kleuren, lettertypen en het logo over te nemen.",
+          "links": [
+            "theme"
+          ]
+        },
+        {
+          "category": "AI",
+          "title": "De AI vraagt voordat hij iets wijzigt",
+          "description": "In beide chats toont de AI eerst wat hij wil aanpassen en wacht op “Confirm & Apply” of “Reject”.",
+          "links": [
+            "sidekick"
+          ]
+        },
+        {
+          "category": "Plan",
+          "title": "Fasen (Roadmap)",
+          "description": "Splits een concept op in benoemde fasen, filter het canvas per fase en bouw één fase tegelijk.",
+          "links": [
+            "concept"
+          ]
+        },
+        {
+          "category": "Build",
+          "title": "Bouw met ons of met uw eigen tool",
+          "description": "Klik op Build en kies: Think4Ever-agents, of Claude Code, Cursor, Codex en zes andere tools die uw ontwerp direct lezen.",
+          "links": [
+            "mcp",
+            "bOneSpec"
+          ]
+        },
+        {
+          "category": "AI",
+          "title": "Projectgeheugen (Project Memory)",
+          "description": "Beslissingen, randvoorwaarden en voorkeuren worden per project onthouden en in latere sessies gebruikt. U kunt ze bekijken en bewerken.",
+          "links": []
+        },
+        {
+          "category": "AI",
+          "title": "Kies het model per type werk",
+          "description": "Selecteer afzonderlijk een model voor concept, UI-ontwerp, diagrammen, chat, bouwen en documenten. GLM-5.2 en Kimi K3 zijn toegevoegd.",
+          "links": [
+            "settings"
+          ]
+        },
+        {
+          "category": "Marketplace",
+          "title": "Freelance-marketplace",
+          "description": "Plaats opdrachten, stuur voorstellen, sluit contracten en chat live. De freelancer krijgt toegang tot het afgesproken project zolang het contract loopt.",
+          "links": [
+            "market",
+            "bMarket"
+          ]
+        }
+      ],
+      "also": [
+        {
+          "text": "Kiezen welke pagina's u wilt bouwen"
+        },
+        {
+          "text": "Eén wijziging doorvoeren over alle schermen"
+        },
+        {
+          "text": "Herstelt automatisch"
+        },
+        {
+          "text": "Pagina Functionele Architectuur",
+          "link": "funcArch"
+        },
+        {
+          "text": "Venster Omgevingsvariabelen"
+        },
+        {
+          "text": "Het project downloaden en database exporteren"
+        },
+        {
+          "text": "Gebruiksgemak van Sidekick"
+        },
+        {
+          "text": "Een overzicht van wat de AI heeft gewijzigd"
+        },
+        {
+          "text": "Elf regio's beschikbaar bij registratie"
+        },
+        {
+          "text": "Marketplace in de app"
+        }
+      ]
+    },
+    {
+      "id": "june-2026",
+      "month": "Juni",
+      "year": 2026,
+      "count": 18,
+      "title": "Sidekick neemt het stuur over",
+      "summary": "De werkruimte kreeg een nieuwe vorm, de assistent voerde het werk uit in plaats van het alleen te beschrijven en het platform ging open voor andere tools.",
+      "marker": "Hier zes maanden geleden voor het laatst? Alles boven deze lijn is nieuw voor u.",
+      "features": [
+        {
+          "category": "AI",
+          "title": "Sidekick voert de handelingen uit",
+          "description": "De assistent antwoordt live en handelt direct: hij past het concept aan, maakt taken aan, opent de juiste pagina en voert menuacties voor u uit.",
+          "links": [
+            "sidekick"
+          ]
+        },
+        {
+          "category": "AI",
+          "title": "Bouwen, starten en importeren vanuit de chat",
+          "description": "Vraag Sidekick om UI-schermen te maken of aan te passen, uw app te starten of te stoppen, logboeken te tonen of code vanuit GitHub te importeren.",
+          "links": [
+            "sidekick"
+          ]
+        },
+        {
+          "category": "Connect",
+          "title": "Uw plan in Claude Code, Cursor en Codex",
+          "description": "AI-codeertools maken verbinding via MCP en werken vanuit hetzelfde concept, dezelfde ontwerpen en dezelfde taken. Installatiehandleidingen voor negen tools.",
+          "links": [
+            "mcpOverview",
+            "tClaude",
+            "tCodex"
+          ]
+        },
+        {
+          "category": "Connect",
+          "title": "Publieke API",
+          "description": "Een gedocumenteerde API met toegangstokens die u zelf aanmaakt, begrenst en intrekt, plus een console om verzoeken te testen.",
+          "links": [
+            "api"
+          ]
+        },
+        {
+          "category": "Plan",
+          "title": "Elf conceptlagen",
+          "description": "Vier nieuwe lagen: API Endpoints, State & Lifecycle, Events & Jobs, Environment & Config. Het plan dekt nu het hele product.",
+          "links": [
+            "concept"
+          ]
+        },
+        {
+          "category": "App",
+          "title": "Think4Ever-app voor Windows en Android",
+          "description": "Projecten, het conceptcanvas, vereisten, UI-voorbeelden, Sidekick en een ontwikkelomgeving in een native app.",
+          "links": [
+            "apps"
+          ]
+        },
+        {
+          "category": "Workspace",
+          "title": "Nieuwe indeling, donker thema",
+          "description": "Menu's bovenaan, Sidekick links vastgezet op elke pagina en een donker thema met wisselknop tussen licht en donker.",
+          "links": []
+        },
+        {
+          "category": "Connect",
+          "title": "Tien koppelingen",
+          "description": "Jira, Confluence, Figma, GitHub, Slack, Notion, Linear, Sentry, Google Drive en OneDrive. Voeg items toe aan de chat of laat de AI erin zoeken.",
+          "links": [
+            "eco",
+            "integrations"
+          ]
+        }
+      ],
+      "also": [
+        {
+          "text": "Nieuwe projecten beginnen als een gesprek"
+        },
+        {
+          "text": "Discussies op elk conceptonderdeel"
+        },
+        {
+          "text": "Wijzigingsgeschiedenis",
+          "link": "others"
+        },
+        {
+          "text": "Het volledige project in één bestand"
+        },
+        {
+          "text": "Vereisten goedkeuren vóór de bouw"
+        },
+        {
+          "text": "Architectuurweergave en objectenlijst"
+        },
+        {
+          "text": "Builds doorstaan onderbrekingen"
+        },
+        {
+          "text": "Chatgeschiedenis en vraagpop-ups"
+        },
+        {
+          "text": "Hulpmiddelen in Developer Mode",
+          "link": "dev"
+        },
+        {
+          "text": "Doorgaan met Google"
+        }
+      ]
+    },
+    {
+      "id": "may-2026",
+      "month": "Mei",
+      "year": 2026,
+      "count": 17,
+      "title": "Van idee naar werkende code op één plek",
+      "summary": "De maand waarin het product één verbonden geheel werd: plan het project, schakel naar code, laat agents het stap voor stap bouwen, voer het uit en deel een openbare link.",
+      "features": [
+        {
+          "category": "Build",
+          "title": "Developer Mode toegevoegd aan de werkruimte",
+          "description": "Eén login, twee aanzichten van hetzelfde project. Schakel van ontwerp naar code: AI-codeerchat, bestandseditor, terminal, database en een browser voor uw app.",
+          "links": [
+            "dev"
+          ]
+        },
+        {
+          "category": "Build",
+          "title": "Doelen met een plan dat u goedkeurt",
+          "description": "Beschrijf wat u wilt. De agents stellen een stapsgewijs plan op; u beoordeelt het, vinkt stappen uit en start. U kunt op elk moment overslaan, pauzeren of annuleren.",
+          "links": [
+            "tasks"
+          ]
+        },
+        {
+          "category": "Build",
+          "title": "Bouwen vanuit uw ontwerp",
+          "description": "“From Design” vergelijkt de code met uw concept en UI-ontwerpen en plant het werk om het verschil te dichten.",
+          "links": []
+        },
+        {
+          "category": "Build",
+          "title": "Uw app starten en een openbare link delen",
+          "description": "De app draait binnen de werkruimte. Eén schakelaar geeft haar een openbaar adres dat iedereen kan bezoeken.",
+          "links": [
+            "run",
+            "publicAccess"
+          ]
+        },
+        {
+          "category": "Plan",
+          "title": "Bibliotheek met oplossingsontwerpen",
+          "description": "299 kant-en-klare startpunten in 10 sectoren. Zoek, bekijk een voorbeeld en pas er met één klik een toe inclusief schermen, stromen, gegevens, rollen en regels.",
+          "links": []
+        },
+        {
+          "category": "Connect",
+          "title": "VS Code-extensie",
+          "description": "Bewerk projectbestanden in VS Code, houd een lokale map synchroon in twee richtingen, praat met de agents en stuur terminalfouten naar hen terug.",
+          "links": [
+            "vscode"
+          ]
+        },
+        {
+          "category": "Workspace",
+          "title": "Start met “Wat wilt u bouwen?”",
+          "description": "Beschrijf het idee in uw eigen woorden, voeg bestanden bij of importeer bestaande code via GitHub, een ZIP-bestand of uw repository.",
+          "links": [
+            "intent",
+            "tIntent"
+          ]
+        },
+        {
+          "category": "Team",
+          "title": "Company Users met rollen",
+          "description": "Voeg teamleden toe, wijs rollen toe en bepaal per project wie toegang heeft. Elk lid ziet alleen wat zijn rol toestaat.",
+          "links": [
+            "users",
+            "tTeam"
+          ]
+        }
+      ],
+      "also": [
+        {
+          "text": "Code naar concept"
+        },
+        {
+          "text": "Sidekick antwoordt zonder iets te wijzigen"
+        },
+        {
+          "text": "Conceptwijzigingen stellen taken voor"
+        },
+        {
+          "text": "Alleen ontbrekende pagina's aanmaken"
+        },
+        {
+          "text": "Diagrammen vanuit een prompt"
+        },
+        {
+          "text": "Beperk wat een agent mag wijzigen"
+        },
+        {
+          "text": "Wachtwoord resetten via e-mailcode"
+        },
+        {
+          "text": "Regio's India en Australië"
+        },
+        {
+          "text": "Elke technologiestack is welkom"
+        }
+      ]
+    },
+    {
+      "id": "april-2026",
+      "month": "April",
+      "year": 2026,
+      "count": 11,
+      "title": "Stuur het project aan waar u het plant",
+      "summary": "De werkruimte groeide uit van “plannen en bouwen” naar een plek waar teams het project ook beheren: issues, een kennisbank, feedbackformulieren en een koppeling met Jira.",
+      "features": [
+        {
+          "category": "Team",
+          "title": "Issue-tracker",
+          "description": "Meld en volg bugs, functies en taken binnen het project met lijst-, bord- en overzichtsweergaven, filters, reacties en bestandsbijlagen.",
+          "links": [
+            "issues"
+          ]
+        },
+        {
+          "category": "Team",
+          "title": "Kennisbank",
+          "description": "Een wiki per project met blokeditor, automatisch opslaan, versiegeschiedenis, sjablonen, tags en Markdown-export.",
+          "links": [
+            "kb"
+          ]
+        },
+        {
+          "category": "Share",
+          "title": "Feedbackformulieren via openbare link",
+          "description": "Maak een enquête, peiling of feedbackformulier en deel via een link. Mensen antwoorden zonder account en resultaten zijn exporteerbaar naar CSV.",
+          "links": [
+            "feedback"
+          ]
+        },
+        {
+          "category": "Plan",
+          "title": "Start een concept vanuit uw documenten",
+          "description": "Voeg vereisten, specificaties of notities toe. De AI stelt daaruit de vereisten op of bouwt direct het hele concept.",
+          "links": [
+            "req"
+          ]
+        },
+        {
+          "category": "AI",
+          "title": "Meer AI-modellen, plus Grok",
+          "description": "Nieuwere Claude-, GPT-, Gemini- en DeepSeek-modellen en Grok als nieuwe aanbieder. Lange antwoorden worden niet meer afgebroken.",
+          "links": []
+        },
+        {
+          "category": "Connect",
+          "title": "Koppeling met Jira",
+          "description": "Koppel een Jira-project en haal de issues binnen in de tracker van het platform, met behoud van status en prioriteit.",
+          "links": [
+            "jira"
+          ]
+        },
+        {
+          "category": "AI",
+          "title": "Uw eigen sleutel werkt overal",
+          "description": "Documenten en presentaties werken met de sleutel van elke aanbieder, en meerdere agents kunnen gelijktijdig één sleutel gebruiken.",
+          "links": [
+            "keys"
+          ]
+        },
+        {
+          "category": "Team",
+          "title": "Reacties en vermeldingen op één plek",
+          "description": "Alle reactiedraden, uw @vermeldingen en elke actieve deellink zijn gebundeld op één overzichtspagina.",
+          "links": [
+            "collab"
+          ]
+        }
+      ],
+      "also": [
+        {
+          "text": "Extra instructies voor een build"
+        },
+        {
+          "text": "Testgegevens die zichzelf herstellen"
+        },
+        {
+          "text": "Rijkere weergaven voor beveiliging en testgevallen"
+        }
+      ]
+    },
+    {
+      "id": "march-2026",
+      "month": "Maart",
+      "year": 2026,
+      "count": 15,
+      "title": "Alles bewerken, alles ongedaan maken",
+      "summary": "Vereisten die het plan synchroon houden, een geschiedenis om stappen terug te zetten, ontwerptools voor elk element en het eerste accountportaal.",
+      "features": [
+        {
+          "category": "Plan",
+          "title": "Vereisten die het plan bijwerken",
+          "description": "Bewerk de vereisten en de AI stelt bijbehorende conceptwijzigingen voor, elk met een onderbouwing. Vink aan wat u wilt en pas toe.",
+          "links": [
+            "req"
+          ]
+        },
+        {
+          "category": "Plan",
+          "title": "Wijzigingsgeschiedenis met terugzetten in één klik",
+          "description": "Elke AI-wijziging aan het concept staat vermeld met tijdstip en toelichting. Eén klik zet het concept terug naar het punt vóór die wijziging.",
+          "links": [
+            "others"
+          ]
+        },
+        {
+          "category": "Design",
+          "title": "Elk element bewerken in het ontwerpvoorbeeld",
+          "description": "Klik met de rechtermuisknop op een element om tekstgrootte, kleuren en tussenruimte aan te passen, of kies “Ask AI to Change” voor dat element.",
+          "links": [
+            "ui"
+          ]
+        },
+        {
+          "category": "Design",
+          "title": "20 paginalay-outs met livevoorbeeld",
+          "description": "Kies vóór de bouw de paginastructuur — zijbalk, dashboard, hero, raster, splitscreen en meer — met voorbeeld voor desktop, tablet en telefoon.",
+          "links": [
+            "ui"
+          ]
+        },
+        {
+          "category": "Design",
+          "title": "Uw eigen afbeeldingen in het ontwerp",
+          "description": "Upload een logo, foto's of media met een instructie zoals “gebruik dit als hoofdlogo” en de AI plaatst ze direct.",
+          "links": [
+            "ui"
+          ]
+        },
+        {
+          "category": "Build",
+          "title": "Code-editor en ZIP-upload",
+          "description": "Open elk bronbestand in de ingebouwde editor en breng een bestaande codebase binnen als ZIP-bestand tot 500 MB.",
+          "links": [
+            "analyze"
+          ]
+        },
+        {
+          "category": "Account",
+          "title": "Het accountportaal",
+          "description": "Registreer u één keer en betreed uw werkruimte direct met één klik. Ook uw profiel, instellingen en ondersteuning vindt u daar.",
+          "links": [
+            "portal"
+          ]
+        },
+        {
+          "category": "Plan",
+          "title": "Zoeken door het hele concept",
+          "description": "Eén zoekvak vindt schermen, stromen, gegevensobjecten, rollen, integraties en regels en springt direct naar het resultaat.",
+          "links": [
+            "concept"
+          ]
+        }
+      ],
+      "also": [
+        {
+          "text": "Een geschreven samenvatting voor elk scherm"
+        },
+        {
+          "text": "Eén navigatie voor alle pagina's"
+        },
+        {
+          "text": "Live-indicatoren “AI is aan het werk”"
+        },
+        {
+          "text": "Containers"
+        },
+        {
+          "text": "Commitgeschiedenis, diff en terugzetten",
+          "link": "vc"
+        },
+        {
+          "text": "Database-export"
+        },
+        {
+          "text": "Gebruikershandleiding en Mijn profiel"
+        }
+      ]
+    },
+    {
+      "id": "february-2026",
+      "month": "Februari",
+      "year": 2026,
+      "count": 11,
+      "title": "Eén werkruimte, zes lagen",
+      "summary": "Het concept groeide van alleen schermen naar een compleet beeld van het product, en alles verhuisde naar één projectwerkruimte.",
+      "features": [
+        {
+          "category": "Plan",
+          "title": "Een concept met zes lagen",
+          "description": "Naast schermen: Business Flows, Data Objects, Roles & Permissions, Integrations en Business Rules. Sidekick bouwt en bewerkt alle zes.",
+          "links": [
+            "concept"
+          ]
+        },
+        {
+          "category": "Workspace",
+          "title": "De nieuwe Projectwerkruimte",
+          "description": "Eén menu voor alles in een project: conceptlagen, UI-ontwerpen, diagrammen, documenten, taken, database, broncode en versiebeheer.",
+          "links": [
+            "intro"
+          ]
+        },
+        {
+          "category": "Plan",
+          "title": "Breng uw bestaande code mee",
+          "description": "Wijs het platform naar een codebase en het stelt het concept samen vanuit de code, compleet met een live voortgangsvenster.",
+          "links": [
+            "analyze",
+            "tExisting",
+            "bCodeViz"
+          ]
+        },
+        {
+          "category": "Plan",
+          "title": "Bekijk het concept door de bril van één rol",
+          "description": "Kies een rol en alle schermen waartoe die rol toegang heeft lichten op. Elk scherm vermeldt wie toegang heeft.",
+          "links": [
+            "roles"
+          ]
+        },
+        {
+          "category": "Design",
+          "title": "Ontwerpen en diagrammen draaien op de achtergrond",
+          "description": "UI-ontwerpen en architectuurdiagrammen worden gebouwd terwijl u doorwerkt en verschijnen op hun eigen pagina zodra ze klaar zijn.",
+          "links": [
+            "diagrams"
+          ]
+        },
+        {
+          "category": "Team",
+          "title": "Gebruikers, groepen en machtigingen",
+          "description": "Voeg teamgebruikers toe, deel ze in vooraf gedefinieerde groepen in en bepaal per groep wat is toegestaan.",
+          "links": [
+            "users"
+          ]
+        },
+        {
+          "category": "AI",
+          "title": "Gebruik uw eigen AI-sleutels",
+          "description": "Voeg onder My API Keys uw eigen aanbiedersleutels toe en draai al het AI-werk daarop.",
+          "links": [
+            "keys"
+          ]
+        },
+        {
+          "category": "Build",
+          "title": "Betere bouwplanning en taakbeheer",
+          "description": "Grotere builds worden in fasen gepland, Annuleren stopt een taak echt en de takenlijst biedt filters, alles annuleren en livestatus.",
+          "links": [
+            "tasks"
+          ]
+        }
+      ],
+      "also": [
+        {
+          "text": "Een concept exporteren en importeren"
+        },
+        {
+          "text": "Snelstart op een leeg concept"
+        },
+        {
+          "text": "Projectchat beantwoordt vragen"
+        }
+      ]
+    },
+    {
+      "id": "january-2026",
+      "month": "Januari",
+      "year": 2026,
+      "count": 6,
+      "title": "U kiest de technologie en de uitstraling",
+      "summary": "Twee keuzes die voorheen alleen door de AI werden gemaakt, werden nu van u: waarmee het product wordt gebouwd en hoe het eruitziet.",
+      "features": [
+        {
+          "category": "Build",
+          "title": "Technologiestack",
+          "description": "Kies uw backend, database en frontend uit uitgebreide lijsten. Elke agent en elk document volgt voortaan uw keuze.",
+          "links": [
+            "settings"
+          ]
+        },
+        {
+          "category": "Design",
+          "title": "Themagalerij",
+          "description": "Kies een van 34 kant-en-klare kleurthema's voor uw UI-ontwerp en bekijk eerst een voorbeeld op voorbeeldelementen. (Vandaag telt de catalogus er 173.)",
+          "links": [
+            "theme"
+          ]
+        },
+        {
+          "category": "AI",
+          "title": "Test Case Agent",
+          "description": "Testgevallen gegenereerd vanuit uw code: genummerde stappen, het verwachte resultaat per stap, prioriteiten en tags, gegroepeerd per onderdeel.",
+          "links": [
+            "testing"
+          ]
+        },
+        {
+          "category": "Build",
+          "title": "Betrouwbaardere Git-commits",
+          "description": "Committen werkt voortaan ook op een gloednieuwe map, kiest de juiste branch en haalt eerst de laatste wijzigingen op.",
+          "links": [
+            "vc"
+          ]
+        }
+      ],
+      "also": [
+        {
+          "text": "Conceptwerkbalk in drie menu's"
+        },
+        {
+          "text": "Developer Agent kan vanaf nul beginnen"
+        }
+      ]
+    },
+    {
+      "id": "december-2025",
+      "month": "December",
+      "year": 2025,
+      "count": 6,
+      "title": "Uw repository, uw documenten",
+      "summary": "Twee zaken waar teams al vroeg om vragen: een koppeling met hun eigen coderepository en kant-en-klare documenten geschreven vanuit het concept.",
+      "marker": "Hier een jaar geleden voor het laatst? Alles boven deze lijn is nieuw voor u.",
+      "features": [
+        {
+          "category": "Build",
+          "title": "Versiebeheer",
+          "description": "Koppel een project aan GitHub, GitLab, reguliere Git of SVN. Commit, werk bij en bekijk het volledige logboek van elke actie.",
+          "links": [
+            "vc"
+          ]
+        },
+        {
+          "category": "Build",
+          "title": "De Developer Agent commit zijn eigen werk",
+          "description": "Na een geslaagde programmeertaak commit de agent de wijzigingen naar uw repository met zijn eigen toelichting als commitbericht.",
+          "links": [
+            "vc"
+          ]
+        },
+        {
+          "category": "Share",
+          "title": "Documenten gegenereerd vanuit uw concept",
+          "description": "Conceptsamenvatting, Functionele Specificatie, Technische Specificatie en Databaseontwerpdocument, elk met voorblad en inhoudsopgave.",
+          "links": [
+            "reqDocs",
+            "summary"
+          ]
+        },
+        {
+          "category": "Share",
+          "title": "Exporteren als SVG en PNG",
+          "description": "Download het concept als strakke vectortekening of afbeelding, en elk stroomdiagram als afbeelding.",
+          "links": []
+        }
+      ],
+      "also": [
+        {
+          "text": "Vereistenvragen accepteren vrije tekst"
+        },
+        {
+          "text": "Direct door naar het nieuwe project"
+        }
+      ]
+    },
+    {
+      "id": "november-2025",
+      "month": "November",
+      "year": 2025,
+      "count": 4,
+      "title": "De AI vraagt voordat hij bouwt",
+      "summary": "Het platform helpt u nu eerst scherp te krijgen wat u precies wilt voordat er iets wordt getekend.",
+      "features": [
+        {
+          "category": "Plan",
+          "title": "Vereisten analyseren (Analyze Requirements)",
+          "description": "Beschrijf een ruw idee. De AI stelt verhelderende vragen met een optie “Let AI decide” en zet uw antwoorden om in vereisten en een concept.",
+          "links": [
+            "intent",
+            "req"
+          ]
+        },
+        {
+          "category": "Plan",
+          "title": "Vereisten blijven bij het concept",
+          "description": "Elk concept bevat een geschreven beschrijving van wat het systeem moet doen. Lees, bewerk en sla deze op elk moment op.",
+          "links": [
+            "req"
+          ]
+        },
+        {
+          "category": "Plan",
+          "title": "Kaart- en grafiekelementen",
+          "description": "Schermen in een concept kunnen voortaan kaarten en grafieken bevatten, en de AI gebruikt ze waar ze passen.",
+          "links": []
+        },
+        {
+          "category": "AI",
+          "title": "Spraakassistent laat u uw zin afmaken",
+          "description": "Een korte pauze breekt uw zin niet langer af: de assistent wacht een moment langer voordat hij antwoordt.",
+          "links": []
+        }
+      ],
+      "also": []
+    },
+    {
+      "id": "october-2025",
+      "month": "Oktober",
+      "year": 2025,
+      "count": 11,
+      "title": "Van concept naar aanklikbare schermen",
+      "summary": "De maand waarin het platform leerde ontwerpen. Eén knop zet een concept om in echte pagina's waar u doorheen kunt klikken en die u kunt aanpassen door te beschrijven wat u wilt.",
+      "features": [
+        {
+          "category": "Design",
+          "title": "UI-ontwerp genereren (Build UI Design)",
+          "description": "Eén knop zet uw concept om in een volledige reeks echte pagina's met een gedeelde stijl en werkende navigatie ertussen.",
+          "links": [
+            "ui"
+          ]
+        },
+        {
+          "category": "Design",
+          "title": "Klik door uw ontwerp als een echte app",
+          "description": "Open de ontworpen pagina's in een browsertabblad, spring naar elke pagina via een paginamenu en volg links tussen schermen.",
+          "links": [
+            "ui"
+          ]
+        },
+        {
+          "category": "Design",
+          "title": "Pas een pagina aan door het te beschrijven",
+          "description": "In de Modify Page-chat zegt u wat er moet veranderen. De AI ziet de pagina zoals u die ziet en past alleen aan wat u vroeg.",
+          "links": [
+            "ui"
+          ]
+        },
+        {
+          "category": "Design",
+          "title": "Ongedaan maken en versiegeschiedenis per pagina",
+          "description": "Elke wijziging aan een pagina blijft bewaard. Keer met één klik terug naar een eerdere versie; niets gaat verloren.",
+          "links": [
+            "ui"
+          ]
+        },
+        {
+          "category": "Plan",
+          "title": "Architectuurdiagrammen uit één concept",
+          "description": "Eén knop tekent een volledige reeks diagrammen vanuit uw concept: gebruikersstroom, gegevensstroom, databaseschema, sequentie, uitrol, beveiliging en meer.",
+          "links": [
+            "diagrams"
+          ]
+        },
+        {
+          "category": "AI",
+          "title": "Security Agent",
+          "description": "Een beveiligingsreview van uw code: problemen op basis van ernst met getroffen bestanden en verwijzingen naar CWE en OWASP. Downloadbaar als Word-rapport.",
+          "links": [
+            "agentDocs"
+          ]
+        }
+      ],
+      "also": [
+        {
+          "text": "Stroomdiagrameditor met eigen Sidekick"
+        },
+        {
+          "text": "Agents bouwen vanuit uw plan"
+        },
+        {
+          "text": "Test een scherm als aanklikbare mock-up"
+        },
+        {
+          "text": "Exporteer het concept als afbeelding"
+        },
+        {
+          "text": "Analytical Agent verwerkt grotere datasets"
+        }
+      ]
+    },
+    {
+      "id": "september-2025",
+      "month": "September",
+      "year": 2025,
+      "count": 8,
+      "title": "Spreek uw idee in als een plan",
+      "summary": "Waar dit verhaal begint: een werkruimte met projecten, een visueel conceptcanvas, een AI-chat en een team van AI-agents. In september leerde het platform luisteren en bouwen vanuit wat het hoorde.",
+      "features": [
+        {
+          "category": "AI",
+          "title": "Spreek uw idee in naar een concept",
+          "description": "De Voice Assistant vraagt wat u wilt bouwen, leest een samenvatting voor en tekent het concept voor u uit.",
+          "links": []
+        },
+        {
+          "category": "Build",
+          "title": "Bouwen met één klik",
+          "description": "Een Build-knop draagt uw concept over aan de AI-agents en brengt u na afloop naar de takenlijst.",
+          "links": [
+            "tasks"
+          ]
+        },
+        {
+          "category": "AI",
+          "title": "Analytical Agent",
+          "description": "Stel een vraag over uw gegevens en ontvang een rapport met tabellen, grafieken en conclusies op basis van uw echte gegevens.",
+          "links": []
+        },
+        {
+          "category": "Build",
+          "title": "Een project dat vanaf minuut één klaarstaat",
+          "description": "Elk nieuw project krijgt automatisch een eigen map en een eigen database. Niets meer handmatig instellen.",
+          "links": []
+        }
+      ],
+      "also": [
+        {
+          "text": "Maak kennis met Sidekick",
+          "link": "sidekick"
+        },
+        {
+          "text": "Veiligere AI-bewerkingen aan een concept"
+        },
+        {
+          "text": "Projecttabbladen behouden hun positie"
+        },
+        {
+          "text": "QA Agent legt uit waarom een app niet start"
+        }
+      ]
+    }
+  ]
+}

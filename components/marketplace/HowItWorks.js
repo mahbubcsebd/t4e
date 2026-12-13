@@ -137,7 +137,7 @@ export default function MarketplaceHowItWorks() {
                     className="group relative flex flex-col p-8 rounded-2xl bg-background border border-border/60 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-500"
                   >
                     {/* Step Number Background */}
-                    <div className="absolute top-4 right-6 text-8xl font-black text-foreground/5 select-none pointer-events-none transition-transform duration-500 group-hover:scale-105">
+                    <div className="absolute top-4 end-6 text-8xl font-black text-foreground/5 select-none pointer-events-none transition-transform duration-500 group-hover:scale-105">
                       {index + 1}
                     </div>
 
