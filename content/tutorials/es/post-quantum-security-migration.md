@@ -2,7 +2,7 @@
 title: 'La NSA aconseja la transición inmediata a la criptografía poscuántica para proteger los sistemas de seguridad nacional'
 seoTitle: 'Migración de seguridad poscuántica: responda al aviso de la NSA'
 date: '2026-12-07'
-description: 'Encuentre en su código la criptografía que un ordenador cuántico rompe, vea qué debe cambiar y para cuándo, y obtenga el código cambiado junto al original.'
+description: 'Encuentra en tu código la criptografía que un ordenador cuántico rompe, mira qué debe cambiar y para cuándo, y obtén el código cambiado junto al original.'
 author: 'Sunil'
 category: 'Seguridad'
 readTime: '8 min de lectura'
@@ -23,7 +23,7 @@ hideThumbnail: true
 <section>
 <h2 class="text-2xl font-bold text-gray-900 mb-4 mt-10">Migración de seguridad poscuántica en Think4Ever</h2>
 
-<p class="mt-4">Encuentre en su código la criptografía que un ordenador cuántico rompe, vea qué debe cambiar y para cuándo, y obtenga el código cambiado junto al original, con el motivo de cada cambio.</p>
+<p class="mt-4">Encuentra en tu código la criptografía que un ordenador cuántico rompe, mira qué debe cambiar y para cuándo, y obtén el código cambiado junto al original, con el motivo de cada cambio.</p>
 
 <p class="mt-4">RSA, Diffie-Hellman y todos los algoritmos de curva elíptica pueden romperse con un ordenador cuántico grande, con cualquier tamaño de clave. El tráfico y los archivos que se graban hoy pueden descifrarse más adelante, y las firmas pueden falsificarse más adelante. Los estándares que los sustituyen ya están publicados (ML-KEM para el intercambio de claves, ML-DSA y SLH-DSA para las firmas), y el NIST ha fijado las fechas: los algoritmos clásicos quedan obsoletos después de 2030 y prohibidos después de 2035.</p>
 
@@ -32,17 +32,17 @@ hideThumbnail: true
 <ul class="list-disc pl-6 mt-4 space-y-2">
 <li>¿Dónde se usa criptografía, con archivo y línea?</li>
 <li>¿Qué parte rompe un ordenador cuántico y qué parte ya es débil hoy?</li>
-<li>¿Qué sustituye cada uso en el lenguaje y la biblioteca que tiene?</li>
+<li>¿Qué sustituye cada uso en el lenguaje y la biblioteca que tienes?</li>
 <li>¿Cómo queda el código después del cambio?</li>
 </ul>
 
-<p class="mt-4">Funciona en tres pasos. Un escaneo enumera cada referencia; el mismo código da siempre la misma lista. Después, agentes revisores leen el código alrededor de los hallazgos y anotan lo que una lista no puede mostrar: qué protege cada clave, quién está al otro lado, qué dejará de caber. Por último, cuando usted lo pide, agentes de conversión cambian el código. <strong>Su espacio de trabajo no se toca hasta que usted lo diga.</strong></p>
+<p class="mt-4">Funciona en tres pasos. Un escaneo enumera cada referencia; el mismo código da siempre la misma lista. Después, agentes revisores leen el código alrededor de los hallazgos y anotan lo que una lista no puede mostrar: qué protege cada clave, quién está al otro lado, qué dejará de caber. Por último, cuando lo pides, agentes de conversión cambian el código. <strong>Su espacio de trabajo no se toca hasta que tú lo digas.</strong></p>
 </section>
 
 <section>
 <h2 class="text-2xl font-bold text-gray-900 mb-4 mt-10">Paso 1: Actívela</h2>
 
-<p class="mt-4">La migración es una capacidad opcional y está desactivada hasta que usted la activa. Abra la lista de proyectos, vaya a <strong>API Keys &amp; Usage</strong> y busque la tarjeta <strong>Additional capabilities</strong>. Active <strong>Post-Quantum Security Migration</strong>. El ajuste se guarda al momento y pertenece a su cuenta.</p>
+<p class="mt-4">La migración es una capacidad opcional y está desactivada hasta que la activas. Abre la lista de proyectos, ve a <strong>API Keys &amp; Usage</strong> y busca la tarjeta <strong>Additional capabilities</strong>. Activa <strong>Post-Quantum Security Migration</strong>. El ajuste se guarda al momento y pertenece a tu cuenta.</p>
 
 <p class="mt-4">Desde ese momento la migración aparece en dos lugares: como un camino al crear un proyecto, y dentro de cada proyecto en <strong>MCP &amp; Tools → Quality → Migration Assessment</strong>.</p>
 
@@ -54,9 +54,9 @@ hideThumbnail: true
 </section>
 
 <section>
-<h2 class="text-2xl font-bold text-gray-900 mb-4 mt-10">Paso 2: Empiece con un proyecto nuevo</h2>
+<h2 class="text-2xl font-bold text-gray-900 mb-4 mt-10">Paso 2: Empieza con un proyecto nuevo</h2>
 
-<p class="mt-4">Cree un proyecto. La pantalla de inicio pregunta qué quiere hacer; elija <strong>Migration assessment</strong>. La tarjeta nombra las migraciones que ha activado.</p>
+<p class="mt-4">Crea un proyecto. La pantalla de inicio pregunta qué quieres hacer; elige <strong>Migration assessment</strong>. La tarjeta nombra las migraciones que has activado.</p>
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
@@ -64,7 +64,7 @@ hideThumbnail: true
 </div>
 </figure>
 
-<p class="mt-4">A continuación, indique de dónde viene el código: un repositorio de GitHub, un archivo ZIP o su propio control de versiones. Para GitHub, pegue la dirección y la rama y pulse el botón.</p>
+<p class="mt-4">A continuación, indique de dónde viene el código: un repositorio de GitHub, un archivo ZIP o tu propio control de versiones. Para GitHub, pegue la dirección y la rama y pulse el botón.</p>
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
@@ -72,7 +72,7 @@ hideThumbnail: true
 </div>
 </figure>
 
-<p class="mt-4">No necesita hacer nada más. El código se importa, el proyecto lo lee y construye su blueprint, y entonces la evaluación de la migración arranca sola con las opciones por defecto. La ventana se abre cuando termina el escaneo y se va completando mientras trabajan los revisores.</p>
+<p class="mt-4">No necesitas hacer nada más. El código se importa, el proyecto lo lee y construye su blueprint, y entonces la evaluación de la migración arranca sola con las opciones por defecto. La ventana se abre cuando termina el escaneo y se va completando mientras trabajan los revisores.</p>
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
@@ -82,9 +82,9 @@ hideThumbnail: true
 </section>
 
 <section>
-<h2 class="text-2xl font-bold text-gray-900 mb-4 mt-10">Paso 3: O empiece en un proyecto que ya tiene</h2>
+<h2 class="text-2xl font-bold text-gray-900 mb-4 mt-10">Paso 3: O empieza en un proyecto que ya tienes</h2>
 
-<p class="mt-4">En un proyecto que ya tiene código, abra <strong>MCP &amp; Tools</strong> y elija <strong>Migration Assessment</strong> en el grupo <strong>Quality</strong>.</p>
+<p class="mt-4">En un proyecto que ya tiene código, abre <strong>MCP &amp; Tools</strong> y elige <strong>Migration Assessment</strong> en el grupo <strong>Quality</strong>.</p>
 
 <figure class="my-10">
 <div class="w-full md:max-w-[360px] mx-auto overflow-hidden rounded-xl border border-gray-100 shadow-sm">
@@ -92,7 +92,7 @@ hideThumbnail: true
 </div>
 </figure>
 
-<p class="mt-4">Antes de la primera ejecución la ventana pregunta dos cosas. <strong>Policy</strong> es el conjunto de reglas contra el que se comprueba el código. Las autoridades no coinciden entre sí, así que usted elige una:</p>
+<p class="mt-4">Antes de la primera ejecución la ventana pregunta dos cosas. <strong>Policy</strong> es el conjunto de reglas contra el que se comprueba el código. Las autoridades no coinciden entre sí, así que tú eliges una:</p>
 
 <ul class="list-disc pl-6 mt-4 space-y-2">
 <li><strong>NIST</strong> (por defecto): ML-KEM-768 y ML-DSA-65, intercambio de claves híbrido; AES-128 y SHA-256 siguen siendo aceptables.</li>
@@ -102,7 +102,7 @@ hideThumbnail: true
 
 <p class="mt-4">La segunda es <strong>cuánto tiempo deben permanecer secretos los datos</strong>, algo que no se puede leer en el código. Si los datos seguirán siendo sensibles dentro de diez años, el tráfico grabado hoy es el riesgo principal y el intercambio de claves va primero. Si no lo sabe, deje el valor por defecto.</p>
 
-<p class="mt-4">Pulse <strong>Start the assessment</strong>. Tarda unos minutos y no cambia nada en su código.</p>
+<p class="mt-4">Pulsa <strong>Start the assessment</strong>. Tarda unos minutos y no cambia nada en tu código.</p>
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
@@ -112,7 +112,7 @@ hideThumbnail: true
 </section>
 
 <section>
-<h2 class="text-2xl font-bold text-gray-900 mb-4 mt-10">Paso 4: Lea el resultado</h2>
+<h2 class="text-2xl font-bold text-gray-900 mb-4 mt-10">Paso 4: Lee el resultado</h2>
 
 <p class="mt-4">El lado izquierdo es el veredicto. El número es la preparación de 0 a 100 y la letra es la calificación; junto a ellos están el esfuerzo estimado y las opciones con las que se hizo la ejecución. Las fichas de colores ordenan todo lo encontrado según cómo se migra, de lo ligero a lo pesado:</p>
 
@@ -154,7 +154,7 @@ hideThumbnail: true
 </div>
 </figure>
 
-<p class="mt-4"><strong>What comes when</strong> los coloca en el calendario de la política elegida. El intercambio de claves y el cifrado van primero, porque lo que se graba hoy puede descifrarse más adelante; siguen las firmas; lo que aún no tiene estándar queda al final. Haga clic en cualquier línea de estas tarjetas y la lista de la derecha mostrará solo los hallazgos correspondientes.</p>
+<p class="mt-4"><strong>What comes when</strong> los coloca en el calendario de la política elegida. El intercambio de claves y el cifrado van primero, porque lo que se graba hoy puede descifrarse más adelante; siguen las firmas; lo que aún no tiene estándar queda al final. Haz clic en cualquier línea de estas tarjetas y la lista de la derecha mostrará solo los hallazgos correspondientes.</p>
 
 <figure class="my-10">
 <div class="w-full md:max-w-[760px] mx-auto overflow-hidden rounded-xl border border-gray-100 shadow-sm">
@@ -194,7 +194,7 @@ hideThumbnail: true
 <section>
 <h2 class="text-2xl font-bold text-gray-900 mb-4 mt-10">Paso 7: Módulos y hallazgos</h2>
 
-<p class="mt-4">El lado derecho enumera los módulos de la base de código, primero los más difíciles. Abra uno para leer las notas del revisor: qué hace el módulo con la criptografía, los riesgos encontrados en el código con archivo y línea, y el orden del trabajo.</p>
+<p class="mt-4">El lado derecho enumera los módulos de la base de código, primero los más difíciles. Abre uno para leer las notas del revisor: qué hace el módulo con la criptografía, los riesgos encontrados en el código con archivo y línea, y el orden del trabajo.</p>
 
 <figure class="my-10">
 <div class="w-full md:max-w-[700px] mx-auto overflow-hidden rounded-xl border border-gray-100 shadow-sm">
@@ -202,7 +202,7 @@ hideThumbnail: true
 </div>
 </figure>
 
-<p class="mt-4">La pestaña <strong>What was found</strong> es el inventario completo. Cada entrada muestra qué es, en qué se convierte, cuántas veces aparece y dónde. Busque por nombre, filtre por grupo o módulo, o llegue aquí desde una de las tres vistas.</p>
+<p class="mt-4">La pestaña <strong>What was found</strong> es el inventario completo. Cada entrada muestra qué es, en qué se convierte, cuántas veces aparece y dónde. Busca por nombre, filtra por grupo o módulo, o llega aquí desde una de las tres vistas.</p>
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
@@ -212,7 +212,7 @@ hideThumbnail: true
 </section>
 
 <section>
-<h2 class="text-2xl font-bold text-gray-900 mb-4 mt-10">Paso 8: Cambie el código</h2>
+<h2 class="text-2xl font-bold text-gray-900 mb-4 mt-10">Paso 8: Cambia el código</h2>
 
 <p class="mt-4">Debajo del veredicto está el botón <strong>Convert the code</strong>. La conversión resuelve primero aquello de lo que depende más de un archivo, por ejemplo el nuevo formato de clave y qué archivo lo define. Después, un agente por archivo hace los cambios, y una última pasada comprueba que los archivos cambiados sigan encajando entre sí.</p>
 
@@ -238,7 +238,7 @@ hideThumbnail: true
 </div>
 </figure>
 
-<p class="mt-4">Hasta aquí su espacio de trabajo no ha cambiado. Descargue cualquiera de las dos versiones como ZIP, o pulse <strong>Use the converted code</strong> para poner los archivos cambiados en el espacio de trabajo. <strong>Put the original back</strong> lo deshace.</p>
+<p class="mt-4">Hasta aquí tu espacio de trabajo no ha cambiado. Descarga cualquiera de las dos versiones como ZIP, o pulsa <strong>Use the converted code</strong> para poner los archivos cambiados en el espacio de trabajo. <strong>Put the original back</strong> lo deshace.</p>
 </section>
 
 <section>
@@ -262,15 +262,15 @@ hideThumbnail: true
 </section>
 
 <section>
-<h2 class="text-2xl font-bold text-gray-900 mb-4 mt-10">Qué cubre y qué le deja a usted</h2>
+<h2 class="text-2xl font-bold text-gray-900 mb-4 mt-10">Qué cubre y qué te deja a ti</h2>
 
 <ul class="list-disc pl-6 mt-4 space-y-2">
 <li>Lee el código fuente y los ajustes del proyecto. No ve dentro de productos cerrados de terceros, módulos de hardware ni tráfico de red en vivo.</li>
-<li>Los certificados web públicos siguen siendo clásicos por ahora: ninguna autoridad de certificación pública emite certificados poscuánticos para servidores web. Los certificados de su propia autoridad sí pueden migrar.</li>
+<li>Los certificados web públicos siguen siendo clásicos por ahora: ninguna autoridad de certificación pública emite certificados poscuánticos para servidores web. Los certificados de tu propia autoridad sí pueden migrar.</li>
 <li>SAML, WebAuthn, DNSSEC y Kerberos no tienen un estándar poscuántico terminado. Se encuentran y enumeran, no se cambian.</li>
 <li>Cuando un lenguaje o biblioteca no tiene soporte poscuántico publicado, el resultado es una nota, no un cambio.</li>
 <li>Cuando el otro lado de un intercambio no está en el proyecto (un socio, otro equipo, un dispositivo), el código se queda y una nota dice quién tiene que migrar primero.</li>
-<li>Revise el código cambiado como revisaría cualquier cambio antes de publicarlo, empezando por las notas de revisión.</li>
+<li>Revisa el código cambiado como revisarías cualquier cambio antes de publicarlo, empezando por las notas de revisión.</li>
 </ul>
 </section>
 
@@ -292,5 +292,5 @@ hideThumbnail: true
 <li><strong>Debilidades antiguas encontradas por el camino:</strong> claves cortas, TLS antiguo, SHA-1, tokens sin firma.</li>
 </ul>
 
-<p class="mt-8 text-gray-600"><strong>¿Listo para revisar su código?</strong> Empiece gratis en <a href="/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">think4ever.com</a>, active <strong>Post-Quantum Security Migration</strong> y ejecute su primera evaluación.</p>
+<p class="mt-8 text-gray-600"><strong>¿Listo para revisar tu código?</strong> Empieza gratis en <a href="/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">think4ever.com</a>, activa <strong>Post-Quantum Security Migration</strong> y ejecuta tu primera evaluación.</p>
 </section>

@@ -1,6 +1,6 @@
 ---
 title: "Deriva de especificación: el fallo silencioso del código agéntico"
-description: "El contexto no es cumplimiento: por qué los agentes de programación necesitan el diseño como su arnés, y cómo Gap Analysis devuelve el código a lo que usted pretendía."
+description: "El contexto no es cumplimiento: por qué los agentes de programación necesitan el diseño como su arnés, y cómo Gap Analysis devuelve el código a lo que pretendías."
 date: "23 de noviembre de 2026"
 readTime: "6 min de lectura"
 category: "Producto"
@@ -11,7 +11,7 @@ hideThumbnail: true
 
 <div class="space-y-8 text-gray-600">
 <section>
-<p>Dar a un agente de programación un contexto detallado, incluso un diseño completo, no significa que vaya a construir la aplicación que usted pretendía. Construirá algo que funciona, pero que se aparta en silencio de la especificación. Lo llamamos deriva de especificación (spec drift), y el agente no será quien se lo diga.</p>
+<p>Dar a un agente de programación un contexto detallado, incluso un diseño completo, no significa que vaya a construir la aplicación que pretendías. Construirá algo que funciona, pero que se aparta en silencio de la especificación. Lo llamamos deriva de especificación (spec drift), y el agente no será quien te lo diga.</p>
 <p class="mt-4">Creamos think4ever Gap Analysis, nuestra función más reciente, para detectarla. Esto es lo que encontró en un proyecto real.</p>
 </section>
 
@@ -47,12 +47,12 @@ hideThumbnail: true
 
 <section>
 <h2 class="text-2xl font-bold text-gray-900 mb-4">Presentamos think4ever Gap Analysis</h2>
-<p>Gap Analysis es nuestra función más reciente de think4ever. Muestra lo que está construido y lo que aún falta: compara su diseño de think4ever con el código de su proyecto y asigna un porcentaje a cada parte.</p>
+<p>Gap Analysis es nuestra función más reciente de think4ever. Muestra lo que está construido y lo que aún falta: compara tu diseño de think4ever con el código de tu proyecto y asigna un porcentaje a cada parte.</p>
 <ul class="list-disc pl-6 mt-4 space-y-2">
 <li><strong>Cada parte del diseño recibe una puntuación:</strong> pantallas hasta cada campo y botón, flujos de negocio paso a paso, objetos de datos, reglas de negocio, endpoints de API, roles y más. Rojo es casi ausente, naranja es parcialmente construido, verde es construido.</li>
 <li><strong>Cada puntuación tiene una razón:</strong> lo que se encontró, lo que falta y el propio código, con la brecha marcada.</li>
 <li><strong>Los hallazgos se convierten en tareas:</strong> "Create tasks from the findings" (Crear tareas a partir de los hallazgos) pone cada brecha en el tablero de tareas, con una subtarea por cada punto que falta.</li>
-<li><strong>Funciona desde su agente de programación:</strong> Claude Code, Cursor o Codex pueden iniciar un análisis, leer las brechas y corregirlas por MCP, por ejemplo "Cierra las brechas de esta tarea y vuelve a comprobarlo."</li>
+<li><strong>Funciona desde tu agente de programación:</strong> Claude Code, Cursor o Codex pueden iniciar un análisis, leer las brechas y corregirlas por MCP, por ejemplo "Cierra las brechas de esta tarea y vuelve a comprobarlo."</li>
 </ul>
 </section>
 
@@ -60,12 +60,12 @@ hideThumbnail: true
 <h2 class="text-2xl font-bold text-gray-900 mb-4">El bucle cerrado</h2>
 <p class="rounded-xl bg-[#eaf1ff] px-5 py-4 text-center text-sm font-bold text-[#1b30a7] md:text-base">Diseñar &rarr; Construir &rarr; Traer el código de vuelta &rarr; Gap Analysis &rarr; Tareas &rarr; Corregir &rarr; Comprobar de nuevo</p>
 <ol class="list-decimal pl-6 mt-6 space-y-3">
-<li><strong>Diseñe en think4ever:</strong> concepto, flujos, datos, reglas y pantallas de interfaz.</li>
-<li><strong>Construya</strong> con Claude Code por MCP, o con Cursor, Codex o los agentes de think4ever.</li>
-<li><strong>Traiga el código de vuelta</strong> a think4ever y ejecute Gap Analysis frente al diseño.</li>
-<li><strong>Cree la lista de tareas</strong> a partir de los hallazgos.</li>
-<li><strong>Entregue las tareas a Claude Code</strong> para que las corrija, y traiga de vuelta el código corregido.</li>
-<li><strong>Compruebe de nuevo</strong> y repita hasta que las partes importantes estén en verde.</li>
+<li><strong>Diseña en think4ever:</strong> concepto, flujos, datos, reglas y pantallas de interfaz.</li>
+<li><strong>Construye</strong> con Claude Code por MCP, o con Cursor, Codex o los agentes de think4ever.</li>
+<li><strong>Trae el código de vuelta</strong> a think4ever y ejecuta Gap Analysis frente al diseño.</li>
+<li><strong>Crea la lista de tareas</strong> a partir de los hallazgos.</li>
+<li><strong>Entrega las tareas a Claude Code</strong> para que las corrija, y trae de vuelta el código corregido.</li>
+<li><strong>Comprueba de nuevo</strong> y repite hasta que las partes importantes estén en verde.</li>
 </ol>
 <p class="mt-4">El agente de programación hace el trabajo. El diseño decide cuándo está terminado.</p>
 </section>
@@ -106,20 +106,20 @@ hideThumbnail: true
 
 <section>
 <h2 class="text-2xl font-bold text-gray-900 mb-4">La conclusión</h2>
-<p>No le pida a un agente de programación que juzgue si construyó lo que usted pretendía. Dele un diseño y mida después el código frente a ese diseño, siempre.</p>
+<p>No le pidas a un agente de programación que juzgue si construyó lo que pretendías. Dale un diseño y mida después el código frente a ese diseño, siempre.</p>
 <p class="mt-4">Los agentes de programación son rápidos y capaces, y un diseño por MCP los mejora mucho. Pero incluso con todo el contexto, no producen de forma fiable la aplicación pretendida. El diseño define qué significa "terminado". Gap Analysis lo mide, convierte las brechas en tareas y cierra el bucle hasta que el código se ajusta al diseño.</p>
-<p class="mt-4">Pruebe think4ever Gap Analysis en su propio proyecto: <a href="https://think4ever.com/docs/gap_analysis/" target="_blank" rel="noopener noreferrer" class="text-[#1b30a7] hover:underline font-medium">think4ever.com/docs/gap_analysis/</a></p>
+<p class="mt-4">Prueba think4ever Gap Analysis en tu propio proyecto: <a href="https://think4ever.com/docs/gap_analysis/" target="_blank" rel="noopener noreferrer" class="text-[#1b30a7] hover:underline font-medium">think4ever.com/docs/gap_analysis/</a></p>
 </section>
 
 <section>
 <h2 class="text-2xl font-bold text-gray-900 mb-4">Más información</h2>
 <ul class="list-disc pl-6 space-y-2">
 <li><a href="https://think4ever.com/docs/gap_analysis/" target="_blank" rel="noopener noreferrer" class="text-[#1b30a7] hover:underline font-medium">Documentación de Gap Analysis</a>: cómo ejecutar un análisis, leer los resultados y cerrar las brechas</li>
-<li><a href="/tutorials/how-to-design-in-think/" class="text-[#1b30a7] hover:underline font-medium">Tutorial: Design in Think, Code in Claude</a>: conecte Claude Code a su diseño de think4ever por MCP</li>
+<li><a href="/tutorials/how-to-design-in-think/" class="text-[#1b30a7] hover:underline font-medium">Tutorial: Design in Think, Code in Claude</a>: conecta Claude Code a tu diseño de think4ever por MCP</li>
 <li><a href="https://think4ever.com/docs/mcp_claude_code/" target="_blank" rel="noopener noreferrer" class="text-[#1b30a7] hover:underline font-medium">Think MCP con Claude Code</a>: configuración y herramientas</li>
 <li><a href="/blog/white-paper-think-design-redefining-the-ai-coding-harness-for-enterprise-software-development/" class="text-[#1b30a7] hover:underline font-medium">White paper: Think Design, Redefining the AI Coding Harness</a>: por qué el diseño es el arnés</li>
 <li><a href="/blog/architecture-first-agentic-development-with-think4ever/" class="text-[#1b30a7] hover:underline font-medium">Desarrollo agéntico con la arquitectura primero con think4ever</a></li>
-<li><a href="/tutorials/design-artifacts-guide/" class="text-[#1b30a7] hover:underline font-medium">Ponga el Blueprint a trabajar</a>: uso de los artefactos de diseño de think4ever a lo largo del SDLC</li>
+<li><a href="/tutorials/design-artifacts-guide/" class="text-[#1b30a7] hover:underline font-medium">Pon el Blueprint a trabajar</a>: uso de los artefactos de diseño de think4ever a lo largo del SDLC</li>
 </ul>
 </section>
 </div>

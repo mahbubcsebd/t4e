@@ -27,7 +27,7 @@ hideThumbnail: true
 
 <section>
 <h2 class="text-2xl font-bold text-gray-900 mb-4">Qué es el Living Blueprint</h2>
-<p>Cada proyecto de Think4Ever produce el mismo conjunto de artefactos conectados y revisables, ya sea que comience a partir de una frase de intención de negocio (<strong>Diseño desde la intención</strong>) o desde un repositorio existente (<strong>Analizar código existente</strong>). Hay trece artefactos agrupados en cinco familias:</p>
+<p>Cada proyecto de Think4Ever produce el mismo conjunto de artefactos conectados y revisables, ya sea que comiences a partir de una frase de intención de negocio (<strong>Diseño desde la intención</strong>) o desde un repositorio existente (<strong>Analizar código existente</strong>). Hay trece artefactos agrupados en cinco familias:</p>
 
 <div class="overflow-x-auto mt-6 mb-6">
 <table class="w-full text-sm text-left text-gray-600 border-collapse border border-gray-200">
@@ -71,8 +71,8 @@ hideThumbnail: true
 <p class="font-medium text-gray-800 mb-4">Tres propiedades lo convierten en algo más que documentación:</p>
 
 <ul class="list-disc pl-5 space-y-3">
-<li><strong>Está aprobado, no solo generado.</strong> Los requisitos son generados por ThinkBrain a partir de su objetivo y sus respuestas, y luego son revisados, ajustados y aprobados por personas. Las reglas de negocio se declaran en lenguaje natural y como una expresión corta, con un tipo, una severidad y el comportamiento ante violaciones. Una regla como &ldquo;El nombre de usuario es la clave de negocio única&rdquo; contiene la expresión <code>!exists(user, user.username)</code>, se vincula con los flujos de registro y perfil, y especifica un rechazo 400 cuando se infringe. Eso es algo que un líder de negocio puede firmar y un evaluador puede ejecutar.</li>
-<li><strong>Está conectado.</strong> Los bloques conceptuales se conectan con pantallas, flujos, objetos de datos y reglas. Si modifica un bloque, puede ver qué flujos, reglas y objetos afecta antes de escribir una sola línea de código.</li>
+<li><strong>Está aprobado, no solo generado.</strong> Los requisitos son generados por ThinkBrain a partir de tu objetivo y tus respuestas, y luego son revisados, ajustados y aprobados por personas. Las reglas de negocio se declaran en lenguaje natural y como una expresión corta, con un tipo, una severidad y el comportamiento ante violaciones. Una regla como &ldquo;El nombre de usuario es la clave de negocio única&rdquo; contiene la expresión <code>!exists(user, user.username)</code>, se vincula con los flujos de registro y perfil, y especifica un rechazo 400 cuando se infringe. Eso es algo que un líder de negocio puede firmar y un evaluador puede ejecutar.</li>
+<li><strong>Está conectado.</strong> Los bloques conceptuales se conectan con pantallas, flujos, objetos de datos y reglas. Si modificas un bloque, puedes ver qué flujos, reglas y objetos afecta antes de escribir una sola línea de código.</li>
 <li><strong>Es bidireccionalmente activo.</strong> Partir del código recupera el blueprint para sistemas que nunca lo tuvieron. Comenzar desde la intención genera el blueprint antes del código. En cualquier caso, un nuevo escaneo tras cambios externos de código vuelve a sincronizar el blueprint, y la documentación de requisitos se regenera a partir del estado actual con una sola Reconstrucción (Rebuild).</li>
 </ul>
 
@@ -92,31 +92,31 @@ hideThumbnail: true
 
 <div class="space-y-6 mt-6">
 <div>
-<h3 class="text-xl font-bold text-gray-900 mb-2">Desarrolladores: &ldquo;Deje de reexplicar su producto a cada agente.&rdquo;</h3>
+<h3 class="text-xl font-bold text-gray-900 mb-2">Desarrolladores: &ldquo;Deja de reexplicar tu producto a cada agente.&rdquo;</h3>
 <p>El dolor del desarrollador son los primeros veinte minutos de cada sesión con el agente: volver a describir el modelo de datos, las reglas y las pantallas, y luego vigilar al agente cuando inventa un esquema o rompe una llamada existente. Con el blueprint conectado a través de MCP, el agente extrae el concepto, los objetos de datos, las reglas y la UI planificada en lugar de adivinarlos. En un repositorio heredado, el desarrollador lee resúmenes de bloques y flujos de negocio antes de leer el código.</p>
 <p class="mt-2 text-sm text-gray-500"><strong>Abre primero:</strong> Mapa conceptual y resúmenes, Objetos de datos, Reglas de negocio, Diseños de UI. <strong>Resultado:</strong> menos repetición de prompts y reprocesos, agentes que dejan de inventar esquemas e incorporación más rápida en el editor que ya utilizan.</p>
 </div>
 
 <div>
-<h3 class="text-xl font-bold text-gray-900 mb-2">Arquitectos y líderes técnicos: &ldquo;Su arquitectura, aplicada en cada agente.&rdquo;</h3>
+<h3 class="text-xl font-bold text-gray-900 mb-2">Arquitectos y líderes técnicos: &ldquo;Tu arquitectura, aplicada en cada agente.&rdquo;</h3>
 <p>Cuando diez agentes escriben código en paralelo, la arquitectura se desvía sesión tras sesión, y los diagramas dibujados una vez quedan obsoletos para el siguiente sprint. El blueprint convierte el ERD, los contratos de API, el mapa de integración y las reglas nombradas en la fuente de verdad que lee cada agente. El impacto se verifica en el blueprint antes de aprobar un cambio, y el endurecimiento de producción (production hardening) se ejecuta antes de cada lanzamiento.</p>
 <p class="mt-2 text-sm text-gray-500"><strong>Abre primero:</strong> Arquitectura técnica, Objetos de datos, Mapas de integración, Mapa conceptual. <strong>Resultado:</strong> arquitectura que se aplica activamente en lugar de solo documentarse, y refactorizaciones y modernizaciones más seguras de sistemas legados.</p>
 </div>
 
 <div>
-<h3 class="text-xl font-bold text-gray-900 mb-2">Gerentes de producto y de negocio: &ldquo;Apruebe la intención. Sepa que fue construido.&rdquo;</h3>
+<h3 class="text-xl font-bold text-gray-900 mb-2">Gerentes de producto y de negocio: &ldquo;Aprueba la intención. Ten la certeza de que fue construido.&rdquo;</h3>
 <p>Los requisitos se desvían entre diapositivas, tickets y código, y rara vez existe una forma de comprobar si lo que se envió coincide con lo aprobado. Los gerentes trabajan en lenguaje claro: objetivos, flujos con rutas de éxito y error, reglas con niveles de severidad y una vista previa interactiva de la interfaz de usuario. Aprueban el plan de construcción fase por fase, y cada regla se rastrea hasta el código que gobierna.</p>
 <p class="mt-2 text-sm text-gray-500"><strong>Abre primero:</strong> Requisitos, Flujos de negocio, Reglas de negocio, Diseños de UI. <strong>Resultado:</strong> lo que se entrega coincide con lo aprobado, con menos sorpresas tardías.</p>
 </div>
 
 <div>
-<h3 class="text-xl font-bold text-gray-900 mb-2">Control de calidad (QA), seguridad, riesgo y cumplimiento: &ldquo;Revise el sistema, no solo el diff.&rdquo;</h3>
+<h3 class="text-xl font-bold text-gray-900 mb-2">Control de calidad (QA), seguridad, riesgo y cumplimiento: &ldquo;Revisa el sistema, no solo el diff.&rdquo;</h3>
 <p>A los revisores se les pide cada vez más que aprueben código generado por IA que nadie documentó. El blueprint les proporciona flujos de negocio cuyas rutas de fallo son esquemas de prueba listos para usar, reglas cuyo comportamiento ante violaciones es el resultado esperado, una matriz de roles y permisos para probar un rol a la vez, diagramas de flujo de datos y seguridad, y un informe de preparación con hallazgos clasificados por severidad.</p>
 <p class="mt-2 text-sm text-gray-500"><strong>Abre primero:</strong> Flujos de negocio, Reglas de negocio, Roles y permisos, Informe de preparación. <strong>Resultado:</strong> evidencia clara para revisión y auditoría, y visibilidad completa sobre código que ellos no escribieron.</p>
 </div>
 
 <div>
-<h3 class="text-xl font-bold text-gray-900 mb-2">Líderes empresariales: &ldquo;Escale el desarrollo con IA sin perder el control.&rdquo;</h3>
+<h3 class="text-xl font-bold text-gray-900 mb-2">Líderes empresariales: &ldquo;Escala el desarrollo con IA sin perder el control.&rdquo;</h3>
 <p>Los CIO, CTO y CFO financian herramientas de IA y entregas externalizadas sin una visión clara de si el resultado es coherente o seguro, y con el conocimiento del sistema atrapado en personas, proveedores e historiales de chat. El blueprint es un registro gobernado único entre equipos, proveedores y agentes. Los líderes verifican la puntuación y calificación de preparación en cada versión candidata, leen el Resumen Conceptual y solicitan fases de la hoja de ruta antes de comprometer presupuesto.</p>
 <p class="mt-2 text-sm text-gray-500"><strong>Abre primero:</strong> Informe de preparación para producción, Documentos de requisitos, Fases de la hoja de ruta. <strong>Resultado:</strong> retorno de la inversión en IA con control y retención del conocimiento dentro de la empresa.</p>
 </div>
@@ -140,7 +140,7 @@ hideThumbnail: true
 <h2 class="text-2xl font-bold text-gray-900 mb-4">Cómo el blueprint complementa a Claude Code y Cursor</h2>
 <p>Think4Ever no intenta reemplazar al agente de código. Claude Code responde &ldquo;¿cómo escribo este código?&rdquo; Think4Ever responde &ldquo;¿qué debería ser este sistema?&rdquo; Los dos se conectan a través de Model Context Protocol (MCP), el estándar abierto que tanto <a href="https://code.claude.com/docs/en/mcp" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">Claude Code</a> como <a href="https://cursor.com/docs/context/mcp" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">Cursor</a> utilizan para conectarse a herramientas y fuentes de datos externas [<a href="#source-1" class="text-blue-600 hover:underline">1</a>, <a href="#source-2" class="text-blue-600 hover:underline">2</a>].</p>
 
-<p class="mt-4"><strong>La mecánica.</strong> Conecta su agente a un proyecto una sola vez a través de <em>MCP &amp; Tools</em>. Think MCP luego entrega el blueprint a cualquier cliente MCP: Claude Code, Cursor, Codex, Windsurf y otros. El agente lee conceptos, flujos, reglas, objetos de datos y pantallas como datos estructurados. Los agentes externos funcionan con su propia suscripción y no consumen créditos de Think4Ever.</p>
+<p class="mt-4"><strong>La mecánica.</strong> Conecta tu agente a un proyecto una sola vez a través de <em>MCP &amp; Tools</em>. Think MCP luego entrega el blueprint a cualquier cliente MCP: Claude Code, Cursor, Codex, Windsurf y otros. El agente lee conceptos, flujos, reglas, objetos de datos y pantallas como datos estructurados. Los agentes externos funcionan con su propia suscripción y no consumen créditos de Think4Ever.</p>
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm bg-white p-4">
@@ -191,15 +191,15 @@ hideThumbnail: true
 <tr class="bg-gray-50 hover:bg-white">
 <td class="px-6 py-4 border border-gray-200 font-semibold text-gray-900">Preparación para el lanzamiento</td>
 <td class="px-6 py-4 border border-gray-200">Pruebas que escribe el agente</td>
-<td class="px-6 py-4 border border-gray-200">39 comprobaciones en 9 pilares, calificadas de la A a la E, con hallazgos para corregir (Fix findings) enviados a su agente vía MCP</td>
+<td class="px-6 py-4 border border-gray-200">39 comprobaciones en 9 pilares, calificadas de la A a la E, con hallazgos para corregir (Fix findings) enviados a tu agente vía MCP</td>
 </tr>
 </tbody>
 </table>
 </div>
 
-<p>El ciclo fluye en ambas direcciones. Los hallazgos del endurecimiento se trasladan a Claude Code o Cursor a través de <em>Fix findings</em>. El código modificado fuera de Think4Ever se reescanea para mantener el blueprint actualizado. Los equipos conservan el editor, el agente y el modelo de su preferencia; el blueprint es lo que permanece constante cuando estos cambian.</p>
+<p>El ciclo fluye en ambas direcciones. Los hallazgos del endurecimiento se trasladan a Claude Code o Cursor a través de <em>Fix findings</em>. El código modificado fuera de Think4Ever se reescanea para mantener el blueprint actualizado. Los equipos conservan el editor, el agente y el modelo de tu preferencia; el blueprint es lo que permanece constante cuando estos cambian.</p>
 
-<p class="mt-4"><strong>Un consejo práctico de la guía:</strong> construya pantalla por pantalla sobre la UI planificada. Los equipos que omiten el diseño de UI dejan que la herramienta de código invente las pantallas, y el resultado es evidente.</p>
+<p class="mt-4"><strong>Un consejo práctico de la guía:</strong> construye pantalla por pantalla sobre la UI planificada. Los equipos que omiten el diseño de UI dejan que la herramienta de código invente las pantallas, y el resultado es evidente.</p>
 </section>
 
 <div class="h-px bg-gray-100 my-8"></div>
@@ -215,11 +215,11 @@ hideThumbnail: true
 <p class="mt-6">Ambos son <strong>motores de contexto</strong>. Leen el código existente y lo recuperan o resumen. El Living Blueprint es un <strong>sistema de registro para la intención</strong>. La diferencia se manifiesta en cinco aspectos.</p>
 
 <ol class="list-decimal pl-5 space-y-4 mt-6">
-<li><strong>Descriptivo versus normativo.</strong> Un motor de contexto le dice lo que hace el código. El blueprint también establece lo que el sistema debe hacer, según lo aprobado por los responsables del mismo. Cuando el código autoaprueba descuentos para socios de hasta el 25% y la regla aprobada los limita al 15% sin la firma de un gerente, el motor de contexto informa fielmente el 25%. El blueprint señala el conflicto.</li>
+<li><strong>Descriptivo versus normativo.</strong> Un motor de contexto te dice lo que hace el código. El blueprint también establece lo que el sistema debe hacer, según lo aprobado por los responsables del mismo. Cuando el código autoaprueba descuentos para socios de hasta el 25% y la regla aprobada los limita al 15% sin la firma de un gerente, el motor de contexto informa fielmente el 25%. El blueprint señala el conflicto.</li>
 <li><strong>Derivado versus propio.</strong> Una wiki generada a partir de código se regenera desde el código; no puede albergar una decisión que el código aún no refleje. Los artefactos del blueprint son revisados, editados y aprobados por propietarios de negocio, arquitectos y seguridad, y persisten cuando el código cambia.</li>
 <li><strong>Solo brownfield versus ambas direcciones.</strong> La inteligencia de código necesita código. El blueprint puede comenzar a partir de un párrafo de intención, antes de que exista una sola línea (en el ejemplo del planificador de jubilación: 23 bloques de concepto, 20 objetos de datos, 11 flujos de negocio, 9 reglas de negocio, 8 integraciones y 4 roles), o desde un repositorio existente. Ambos convergen en el mismo modelo.</li>
 <li><strong>Audiencia de desarrolladores versus todos los perfiles.</strong> Los resultados de búsqueda y las wikis vinculadas al código están escritos para ingenieros. El blueprint presenta el mismo sistema como un flujo para el analista, reglas para el propietario de negocio, una matriz de permisos para seguridad, un ERD para el ingeniero y una calificación de preparación para el líder.</li>
-<li><strong>Respuestas versus gobernanza.</strong> Los motores de contexto le ayudan a responder una pregunta o realizar un cambio. El blueprint agrega los pasos alrededor del cambio: impacto mostrado antes de la ejecución, un plan de construcción aprobado antes de que actúen los agentes y una puerta de preparación para producción con evidencia exportable antes del lanzamiento.</li>
+<li><strong>Respuestas versus gobernanza.</strong> Los motores de contexto te ayudan a responder una pregunta o realizar un cambio. El blueprint agrega los pasos alrededor del cambio: impacto mostrado antes de la ejecución, un plan de construcción aprobado antes de que actúen los agentes y una puerta de preparación para producción con evidencia exportable antes del lanzamiento.</li>
 </ol>
 
 <p class="text-xs italic text-gray-500 mt-6">Las columnas de Sourcegraph y DeepWiki resumen las páginas de los proveedores citadas abajo [<a href="#sources" class="text-blue-600 hover:underline">5&ndash;11</a>], verificadas el 19 de octubre de 2026. &ldquo;No&rdquo; significa que dichas páginas no describen esa capacidad.</p>
@@ -289,7 +289,7 @@ hideThumbnail: true
 
 <p>Servir contexto a agentes a través de MCP es hoy habitual, y el blueprint no reclama esto como exclusivo. Lo que aporta es que el contexto que recibe el agente es el contexto que la empresa aprobó.</p>
 
-<p class="mt-4">Estas herramientas también se complementan. Una empresa puede usar Sourcegraph para buscar en un gran patrimonio de código, DeepWiki para orientarse en una dependencia de código abierto, y el Living Blueprint como la especificación gobernada para los productos que construye y transforma. La búsqueda le dice qué hay allí. El blueprint le dice qué debería haber allí, y verifica la diferencia antes de su despliegue.</p>
+<p class="mt-4">Estas herramientas también se complementan. Una empresa puede usar Sourcegraph para buscar en un gran patrimonio de código, DeepWiki para orientarse en una dependencia de código abierto, y el Living Blueprint como la especificación gobernada para los productos que construye y transforma. La búsqueda te dice qué hay allí. El blueprint te dice qué debería haber allí, y verifica la diferencia antes de tu despliegue.</p>
 </section>
 
 <div class="h-px bg-gray-100 my-8"></div>
@@ -363,10 +363,10 @@ hideThumbnail: true
 <section>
 <h2 class="text-2xl font-bold text-gray-900 mb-4">Primeros pasos</h2>
 <ol class="list-decimal pl-5 space-y-3 mt-4">
-<li><strong>Elija su punto de entrada.</strong> Comience desde la intención para un nuevo producto, o apunte <em>Analizar código existente</em> hacia un repositorio y rama determinados.</li>
-<li><strong>Revise y apruebe.</strong> Recorra los requisitos, flujos y reglas con los responsables de los mismos. Lea las reglas en voz alta con el propietario del negocio; son las decisiones que más a menudo se dejan implícitas.</li>
-<li><strong>Conecte su agente.</strong> Añada Think MCP a Claude Code, Cursor o Codex una sola vez, y pida al agente que extraiga el concepto, esquema y reglas antes de escribir código.</li>
-<li><strong>Establezca la puerta de lanzamiento.</strong> Ejecute Production Hardening, reenvíe las comprobaciones fallidas a su agente y reconstruya la documentación de requisitos para que las especificaciones coincidan exactamente con lo que se entrega.</li>
+<li><strong>Elige tu punto de entrada.</strong> Comienza desde la intención para un nuevo producto, o apunta <em>Analizar código existente</em> hacia un repositorio y rama determinados.</li>
+<li><strong>Revisa y aprueba.</strong> Recorre los requisitos, flujos y reglas con los responsables de los mismos. Lee las reglas en voz alta con el propietario del negocio; son las decisiones que más a menudo se dejan implícitas.</li>
+<li><strong>Conecta tu agente.</strong> Añade Think MCP a Claude Code, Cursor o Codex una sola vez, y pide al agente que extraiga el concepto, esquema y reglas antes de escribir código.</li>
+<li><strong>Establece la puerta de lanzamiento.</strong> Ejecuta Production Hardening, reenvía las comprobaciones fallidas a tu agente y reconstruye la documentación de requisitos para que las especificaciones coincidan exactamente con lo que se entrega.</li>
 </ol>
 
 <p class="mt-6">El recorrido completo, con capturas de pantalla para cada fase y perfil, se encuentra en la <a href="/tutorials/design-artifacts-guide/" class="text-blue-600 hover:underline">guía de artefactos de diseño</a>.</p>

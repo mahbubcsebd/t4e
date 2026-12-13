@@ -1,13 +1,13 @@
 ---
 title: "Cómo: Convertir el código existente en un Blueprint vivo"
-description: "Aprenda cómo Think4Ever analiza su repositorio existente y crea un conjunto completo de artefactos de diseño que se mantienen actualizados con el código."
+description: "Aprende cómo Think4Ever analiza tu repositorio existente y crea un conjunto completo de artefactos de diseño que se mantienen actualizados con el código."
 ---
 
 <section>
 <h2 class="text-2xl font-bold text-gray-900 mb-4">Visión general</h2>
-<p>Los desarrolladores escriben código más rápido que nunca con asistentes de inteligencia artificial, a menudo a expensas del contexto arquitectónico y las reglas comerciales. Las revisiones manuales de código y las pruebas detectan algunos problemas, pero dependen de documentos de diseño que alguien mantiene actualizados a mano. Think4Ever analiza su repositorio existente y crea un <strong>Blueprint vivo</strong>: un conjunto completo de artefactos de diseño que se mantiene al día con el código.</p>
+<p>Los desarrolladores escriben código más rápido que nunca con asistentes de inteligencia artificial, a menudo a expensas del contexto arquitectónico y las reglas comerciales. Las revisiones manuales de código y las pruebas detectan algunos problemas, pero dependen de documentos de diseño que alguien mantiene actualizados a mano. Think4Ever analiza tu repositorio existente y crea un <strong>Blueprint vivo</strong>: un conjunto completo de artefactos de diseño que se mantiene al día con el código.</p>
 
-<p class="mt-4">Desde su código, Think4Ever construye:</p>
+<p class="mt-4">Desde tu código, Think4Ever construye:</p>
 <ul class="list-disc pl-6 mt-4 space-y-2">
 <li><strong>Especificaciones de requisitos</strong></li>
 <li><strong>Arquitectura funcional:</strong> cada pantalla y flujo, de extremo a extremo</li>
@@ -26,9 +26,9 @@ description: "Aprenda cómo Think4Ever analiza su repositorio existente y crea u
 </section>
 
 <section>
-<h2 class="text-2xl font-bold text-gray-900 mb-4 mt-10">Paso 1: Traiga su código</h2>
+<h2 class="text-2xl font-bold text-gray-900 mb-4 mt-10">Paso 1: Trae tu código</h2>
 <ol class="list-decimal pl-6 space-y-4">
-<li><strong>Elija Analyze existing code (Analizar código existente).</strong> Cuando inicia un proyecto, Think4Ever pregunta <em>"¿Qué necesita entender o cambiar?"</em> Elija <strong>Analyze existing code &rarr; Analyze a project</strong>.</li>
+<li><strong>Elige Analyze existing code (Analizar código existente).</strong> Cuando inicias un proyecto, Think4Ever pregunta <em>"¿Qué necesitas entender o cambiar?"</em> Elige <strong>Analyze existing code &rarr; Analyze a project</strong>.</li>
 </ol>
 
 <figure class="my-10">
@@ -38,8 +38,8 @@ description: "Aprenda cómo Think4Ever analiza su repositorio existente y crea u
 </figure>
 
 <ol class="list-decimal pl-6 space-y-4 mt-4" start="2">
-<li><strong>Apunte Think4Ever al repositorio.</strong> Esta guía importa desde una URL pública de GitHub. Ingrese la <strong>URL del repositorio</strong>, por ejemplo <code>https://github.com/OpenAPITools/openapi-petstore.git</code>, y la <strong>Rama (Branch)</strong>, por ejemplo <code>main</code>.</li>
-<li><strong>Haga clic en Import (Importar).</strong> Think4Ever descarga una instantánea del repositorio en la carpeta de su proyecto y comienza a mapear el sistema.</li>
+<li><strong>Apunte Think4Ever al repositorio.</strong> Esta guía importa desde una URL pública de GitHub. Ingresa la <strong>URL del repositorio</strong>, por ejemplo <code>https://github.com/OpenAPITools/openapi-petstore.git</code>, y la <strong>Rama (Branch)</strong>, por ejemplo <code>main</code>.</li>
+<li><strong>Haz clic en Import (Importar).</strong> Think4Ever descarga una instantánea del repositorio en la carpeta de tu proyecto y comienza a mapear el sistema.</li>
 </ol>
 
 <figure class="my-10">
@@ -50,8 +50,8 @@ description: "Aprenda cómo Think4Ever analiza su repositorio existente y crea u
 </section>
 
 <section>
-<h2 class="text-2xl font-bold text-gray-900 mb-4 mt-10">Paso 2: Deje que Think4Ever analice el código</h2>
-<p>Think4Ever lee el código base archivo por archivo y construye el concepto, los flujos de negocio, los objetos de datos y los permisos a medida que avanza. Una barra en la parte superior muestra el progreso, por ejemplo <strong>0/26 files</strong> (archivos). Mantenga la página abierta: el concepto se sincroniza automáticamente cuando finaliza el análisis.</p>
+<h2 class="text-2xl font-bold text-gray-900 mb-4 mt-10">Paso 2: Deja que Think4Ever analice el código</h2>
+<p>Think4Ever lee el código base archivo por archivo y construye el concepto, los flujos de negocio, los objetos de datos y los permisos a medida que avanza. Una barra en la parte superior muestra el progreso, por ejemplo <strong>0/26 files</strong> (archivos). Mantén la página abierta: el concepto se sincroniza automáticamente cuando finaliza el análisis.</p>
 
 <p class="mt-4">Mientras funciona, el <strong>Project Structure Map (Mapa de estructura del proyecto)</strong> se llena. El código relacionado se agrupa en dominios, como Pet Inventory Management, Order Management y User Account Management. Cada hallazgo está escrito en lenguaje sencillo, etiquetado por dominio, rol y tecnología, y enlazado a los archivos fuente de los que provino.</p>
 
@@ -65,11 +65,11 @@ description: "Aprenda cómo Think4Ever analiza su repositorio existente y crea u
 </section>
 
 <section>
-<h2 class="text-2xl font-bold text-gray-900 mb-4 mt-10">Paso 3: Explore el blueprint</h2>
+<h2 class="text-2xl font-bold text-gray-900 mb-4 mt-10">Paso 3: Explora el blueprint</h2>
 <p>El blueprint está organizado en pestañas en la parte superior del proyecto: <strong>Requirements (Requisitos)</strong>, <strong>Functional Architecture (Arquitectura funcional)</strong>, <strong>Concept (Concepto)</strong>, <strong>Business Flows (Flujos de negocio)</strong>, <strong>Roles &amp; Permissions (Roles y permisos)</strong>, <strong>Business Rules (Reglas de negocio)</strong>, <strong>UI Designs (Diseños de UI)</strong> y más. Para Petstore, Think4Ever encontró 10 pantallas, 10 flujos de negocio, 11 reglas de negocio, 6 objetos de datos y 4 roles.</p>
 
 <h3 class="text-xl font-bold text-gray-900 mb-3 mt-8">Pantallas y bloques de construcción</h3>
-<p>La pestaña <strong>Concept (Concepto)</strong> es un mapa del sistema de cada módulo de código y cómo se relacionan los bloques. Comience con la vista completa para obtener una descripción general rápida, luego haga zoom en cualquier nodo para profundizar. Úselo para entender el diseño en su conjunto, verificar que esté funcionalmente completo y mapear dependencias.</p>
+<p>La pestaña <strong>Concept (Concepto)</strong> es un mapa del sistema de cada módulo de código y cómo se relacionan los bloques. Comienza con la vista completa para obtener una descripción general rápida, luego haz zoom en cualquier nodo para profundizar. Úsalo para entender el diseño en su conjunto, verificar que esté funcionalmente completo y mapear dependencias.</p>
 
 <p class="mt-4">Cada pantalla y bloque muestra los campos, botones y enlaces que contiene. Petstore resultó ser de cuatro módulos: API Portal &amp; Auth, Pet Management, Store &amp; Orders y User Management. El recorrido del cliente también se muestra: autorizar, navegar, ver una mascota, hacer un pedido y administrarlo.</p>
 
@@ -79,7 +79,7 @@ description: "Aprenda cómo Think4Ever analiza su repositorio existente y crea u
 </div>
 </figure>
 
-<p class="mt-4">Abra cualquier bloque para leer su <strong>Summary (Resumen)</strong>: lo que puede hacer en la pantalla, dónde encaja en la aplicación, quién lo usa y cosas que debe saber. Puede copiar el resumen o reconstruirlo.</p>
+<p class="mt-4">Abre cualquier bloque para leer su <strong>Summary (Resumen)</strong>: lo que puedes hacer en la pantalla, dónde encaja en la aplicación, quién lo usa y cosas que debes saber. Puede copiar el resumen o reconstruirlo.</p>
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
@@ -88,9 +88,9 @@ description: "Aprenda cómo Think4Ever analiza su repositorio existente y crea u
 </figure>
 
 <h3 class="text-xl font-bold text-gray-900 mb-3 mt-8">Arquitectura técnica y funcional</h3>
-<p>La pestaña <strong>Functional Architecture (Arquitectura funcional)</strong> mapea el concepto completo de la aplicación: todas las pantallas y flujos, de extremo a extremo. Ya no necesita leer el código para entender qué hace la aplicación.</p>
+<p>La pestaña <strong>Functional Architecture (Arquitectura funcional)</strong> mapea el concepto completo de la aplicación: todas las pantallas y flujos, de extremo a extremo. Ya no necesitas leer el código para entender qué hace la aplicación.</p>
 
-<p class="mt-4">La <strong>arquitectura técnica de la aplicación</strong> cubre el stack completo: interfaz de usuario frontend, API backend y modelo de datos. Los componentes se agrupan por capa, por ejemplo, cliente, servidor web/API, servicios de aplicación, almacén de datos, seguridad y autorización, e integración/despliegue continuo (CI/CD). Cada bloque enumera sus tecnologías y enlaza a los archivos específicos, scripts y módulos de configuración que lo respaldan. Haga clic en un grupo para ver su tiempo de ejecución, componentes, archivos fuente y relaciones.</p>
+<p class="mt-4">La <strong>arquitectura técnica de la aplicación</strong> cubre el stack completo: interfaz de usuario frontend, API backend y modelo de datos. Los componentes se agrupan por capa, por ejemplo, cliente, servidor web/API, servicios de aplicación, almacén de datos, seguridad y autorización, e integración/despliegue continuo (CI/CD). Cada bloque enumera sus tecnologías y enlaza a los archivos específicos, scripts y módulos de configuración que lo respaldan. Haz clic en un grupo para ver su tiempo de ejecución, componentes, archivos fuente y relaciones.</p>
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
@@ -99,7 +99,7 @@ description: "Aprenda cómo Think4Ever analiza su repositorio existente y crea u
 </figure>
 
 <h3 class="text-xl font-bold text-gray-900 mb-3 mt-8">Flujos de negocio</h3>
-<p>La pestaña <strong>Business Flows (Flujos de negocio)</strong> mapea cada proceso desde el activador hasta el resultado, incluidas las rutas de éxito y error y los datos que toca cada paso. Haga clic en un flujo para ver su descripción, activador, actores y pasos numerados. Por ejemplo, Pet Search &amp; Discovery: valida los valores de estado, consulta el repositorio y luego devuelve la lista de mascotas o un error 400.</p>
+<p>La pestaña <strong>Business Flows (Flujos de negocio)</strong> mapea cada proceso desde el activador hasta el resultado, incluidas las rutas de éxito y error y los datos que toca cada paso. Haz clic en un flujo para ver su descripción, activador, actores y pasos numerados. Por ejemplo, Pet Search &amp; Discovery: valida los valores de estado, consulta el repositorio y luego devuelve la lista de mascotas o un error 400.</p>
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
@@ -107,7 +107,7 @@ description: "Aprenda cómo Think4Ever analiza su repositorio existente y crea u
 </div>
 </figure>
 
-<p class="mt-4">Utilice los flujos para verificar y completar las interacciones de UX, los cambios de estado y la lógica comercial, de modo que el diseño esté completo.</p>
+<p class="mt-4">Utiliza los flujos para verificar y completar las interacciones de UX, los cambios de estado y la lógica comercial, de modo que el diseño esté completo.</p>
 
 <h3 class="text-xl font-bold text-gray-900 mb-3 mt-8">Reglas de negocio</h3>
 <p>La pestaña <strong>Business Rules (Reglas de negocio)</strong> enumera las reglas ocultas en el código, en lenguaje sencillo y como una expresión corta. Cada regla muestra su tipo (restricción, validación o automatización), su gravedad, la fase de la hoja de ruta a la que pertenece, los objetos y flujos que toca, y qué sucede <strong>en caso de violación (on violation)</strong>. Por ejemplo: "El nombre de usuario es la clave comercial única", que se rechaza con un error 400 si el nombre de usuario ya existe.</p>
@@ -131,18 +131,18 @@ description: "Aprenda cómo Think4Ever analiza su repositorio existente y crea u
 </section>
 
 <section>
-<h2 class="text-2xl font-bold text-gray-900 mb-4 mt-10">Paso 4: Cambie el sistema con confianza</h2>
+<h2 class="text-2xl font-bold text-gray-900 mb-4 mt-10">Paso 4: Cambia el sistema con confianza</h2>
 
 <h3 class="text-xl font-bold text-gray-900 mb-3 mt-8">Perfeccione el diseño</h3>
 <p>El blueprint es editable. En la pestaña <strong>Concept (Concepto)</strong>, abra un bloque y haga clic en editar para cambiar:</p>
 <ul class="list-disc pl-6 mt-4 space-y-2">
 <li>su nombre y descripción</li>
 <li>la <strong>fase de la hoja de ruta (roadmap phase)</strong> a la que pertenece, por ejemplo Phase 2: Security &amp; Authorization</li>
-<li>sus <strong>elementos (items)</strong>: los campos, botones y casillas de verificación en la pantalla. Use <strong>Add New Item</strong> o <strong>Remove</strong>.</li>
-<li>sus <strong>conexiones (connections)</strong> a otras pantallas, con la acción que las vincula. Use <strong>Add New Connection</strong> o <strong>Remove</strong>.</li>
+<li>sus <strong>elementos (items)</strong>: los campos, botones y casillas de verificación en la pantalla. Usa <strong>Add New Item</strong> o <strong>Remove</strong>.</li>
+<li>sus <strong>conexiones (connections)</strong> a otras pantallas, con la acción que las vincula. Usa <strong>Add New Connection</strong> o <strong>Remove</strong>.</li>
 </ul>
 
-<p class="mt-4">Luego haga clic en <strong>Save (Guardar)</strong>. También puede pedirle a ThinkBrain en el chat que haga cambios por usted.</p>
+<p class="mt-4">Luego haga clic en <strong>Save (Guardar)</strong>. También puedes pedirle a ThinkBrain en el chat que haga cambios por ti.</p>
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
@@ -150,11 +150,11 @@ description: "Aprenda cómo Think4Ever analiza su repositorio existente y crea u
 </div>
 </figure>
 
-<h3 class="text-xl font-bold text-gray-900 mb-3 mt-8">Mantenga cada cambio fiel a la intención</h3>
-<p>Planifique los cambios en función del blueprint antes de tocar el código. Compare una implementación propuesta con las reglas comerciales aprobadas y use los flujos, objetos de datos y arquitectura para ver qué más afecta un cambio.</p>
+<h3 class="text-xl font-bold text-gray-900 mb-3 mt-8">Mantén cada cambio fiel a la intención</h3>
+<p>Planifique los cambios en función del blueprint antes de tocar el código. Compara una implementación propuesta con las reglas comerciales aprobadas y usa los flujos, objetos de datos y arquitectura para ver qué más afecta un cambio.</p>
 
-<h3 class="text-xl font-bold text-gray-900 mb-3 mt-8">Construya con las herramientas que ya usa</h3>
-<p>El <strong>Think MCP Server</strong> hace que el blueprint revisado esté disponible para sus herramientas de codificación a través de Model Context Protocol, incluyendo Claude Code, Codex, Cursor, VS Code, Gemini CLI, Devin y Windsurf. Cualquiera que sea la herramienta o modelo que escriba el código, funciona desde el mismo diseño. Para la configuración completa con Claude Code, consulte <a href="/tutorials/how-to-design-in-think/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">How to: Design in Think, Code in Claude</a>. Para que los agentes de Think4Ever construyan o extiendan la aplicación en su lugar, siga el Paso 4 de <a href="/es/tutorials/build-an-application-from-intent-in-think4ever/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">How to: Build an Application from Intent</a>.</p>
+<h3 class="text-xl font-bold text-gray-900 mb-3 mt-8">Construye con las herramientas que ya usas</h3>
+<p>El <strong>Think MCP Server</strong> hace que el blueprint revisado esté disponible para tus herramientas de codificación a través de Model Context Protocol, incluyendo Claude Code, Codex, Cursor, VS Code, Gemini CLI, Devin y Windsurf. Cualquiera que sea la herramienta o modelo que escriba el código, funciona desde el mismo diseño. Para la configuración completa con Claude Code, consulte <a href="/tutorials/how-to-design-in-think/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">How to: Design in Think, Code in Claude</a>. Para que los agentes de Think4Ever construyan o extiendan la aplicación en su lugar, sigue el Paso 4 de <a href="/es/tutorials/build-an-application-from-intent-in-think4ever/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">How to: Build an Application from Intent</a>.</p>
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
@@ -166,7 +166,7 @@ description: "Aprenda cómo Think4Ever analiza su repositorio existente y crea u
 <ul class="list-disc pl-6 mt-4 space-y-2">
 <li><strong>Claridad</strong> sobre cómo funciona todo el sistema, para cada rol</li>
 <li><strong>Coherencia</strong> sobre los efectos de cada cambio, comprobada frente a reglas comerciales aprobadas</li>
-<li><strong>Control</strong> del trabajo a través de sus herramientas de codificación, modelos y entornos</li>
+<li><strong>Control</strong> del trabajo a través de tus herramientas de codificación, modelos y entornos</li>
 </ul>
 </section>
 
@@ -175,7 +175,7 @@ description: "Aprenda cómo Think4Ever analiza su repositorio existente y crea u
 <div class="space-y-4 mt-6">
 <details class="group border border-gray-200 rounded-lg bg-white overflow-hidden">
 <summary class="flex justify-between items-center font-medium cursor-pointer list-none p-4 text-gray-900 hover:bg-gray-50 transition-colors">
-<span>Mantenga la página abierta durante el análisis.</span>
+<span>Mantén la página abierta durante el análisis.</span>
 <span class="transition group-open:rotate-180">
 <svg fill="none" height="24" shape-rendering="geometricPrecision" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24" width="24"><path d="M6 9l6 6 6-6"></path></svg>
 </span>
@@ -187,7 +187,7 @@ description: "Aprenda cómo Think4Ever analiza su repositorio existente y crea u
 
 <details class="group border border-gray-200 rounded-lg bg-white overflow-hidden">
 <summary class="flex justify-between items-center font-medium cursor-pointer list-none p-4 text-gray-900 hover:bg-gray-50 transition-colors">
-<span>Comience con los resúmenes.</span>
+<span>Comienza con los resúmenes.</span>
 <span class="transition group-open:rotate-180">
 <svg fill="none" height="24" shape-rendering="geometricPrecision" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24" width="24"><path d="M6 9l6 6 6-6"></path></svg>
 </span>
@@ -199,7 +199,7 @@ description: "Aprenda cómo Think4Ever analiza su repositorio existente y crea u
 
 <details class="group border border-gray-200 rounded-lg bg-white overflow-hidden">
 <summary class="flex justify-between items-center font-medium cursor-pointer list-none p-4 text-gray-900 hover:bg-gray-50 transition-colors">
-<span>Compruebe las reglas de negocio.</span>
+<span>Comprueba las reglas de negocio.</span>
 <span class="transition group-open:rotate-180">
 <svg fill="none" height="24" shape-rendering="geometricPrecision" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24" width="24"><path d="M6 9l6 6 6-6"></path></svg>
 </span>
@@ -217,7 +217,7 @@ description: "Aprenda cómo Think4Ever analiza su repositorio existente y crea u
 </span>
 </summary>
 <div class="p-4 text-gray-600 border-t border-gray-100">
-<p>La importación toma una instantánea del repositorio en la carpeta de su proyecto de Think4Ever. El repositorio de origen en sí no cambia.</p>
+<p>La importación toma una instantánea del repositorio en la carpeta de tu proyecto de Think4Ever. El repositorio de origen en sí no cambia.</p>
 </div>
 </details>
 
@@ -229,7 +229,7 @@ description: "Aprenda cómo Think4Ever analiza su repositorio existente y crea u
 </span>
 </summary>
 <div class="p-4 text-gray-600 border-t border-gray-100">
-<p>Pídale a Think4Ever un nuevo escaneo del código. Actualiza la estructura y los conceptos para que el blueprint vuelva a coincidir con el código.</p>
+<p>Pídele a Think4Ever un nuevo escaneo del código. Actualiza la estructura y los conceptos para que el blueprint vuelva a coincidir con el código.</p>
 </div>
 </details>
 
@@ -241,10 +241,10 @@ description: "Aprenda cómo Think4Ever analiza su repositorio existente y crea u
 </span>
 </summary>
 <div class="p-4 text-gray-600 border-t border-gray-100">
-<p>Sí. Elija <strong>Design from intent (Diseñar a partir de la intención)</strong>. Consulte <a href="/es/tutorials/build-an-application-from-intent-in-think4ever/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">How to: Build an Application from Intent</a>.</p>
+<p>Sí. Elige <strong>Design from intent (Diseñar a partir de la intención)</strong>. Consulte <a href="/es/tutorials/build-an-application-from-intent-in-think4ever/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">How to: Build an Application from Intent</a>.</p>
 </div>
 </details>
 </div>
 
-<p class="mt-8 text-gray-600">¿Listo para probarlo? Cree su primer Blueprint Vivo gratis en <a href="/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline font-medium">think4ever.com</a> y elija <strong>Analyze existing code (Analizar código existente)</strong>.</p>
+<p class="mt-8 text-gray-600">¿Listo para probarlo? Crea tu primer Blueprint Vivo gratis en <a href="/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline font-medium">think4ever.com</a> y elija <strong>Analyze existing code (Analizar código existente)</strong>.</p>
 </section>

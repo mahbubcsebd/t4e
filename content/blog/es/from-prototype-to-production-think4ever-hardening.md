@@ -48,7 +48,7 @@ hideThumbnail: true
 <section>
 <h2 class="text-2xl font-bold text-gray-900 mb-4">Cómo Funciona</h2>
 <ol class="list-decimal pl-6 mt-4 space-y-4">
-<li><strong>Importar y comprender.</strong> Importe desde GitHub, GitLab, Bitbucket, Git, SVN o un archivo Zip de cualquier fuente. Think4Ever detecta la pila y construye una estructura conceptual de los flujos de negocio, roles y datos del sistema, contra la cual se califica cada verificación.</li>
+<li><strong>Importar y comprender.</strong> Importa desde GitHub, GitLab, Bitbucket, Git, SVN o un archivo Zip de cualquier fuente. Think4Ever detecta la pila y construye una estructura conceptual de los flujos de negocio, roles y datos del sistema, contra la cual se califica cada verificación.</li>
 </ol>
 
 <figure class="my-8">
@@ -109,7 +109,7 @@ hideThumbnail: true
 </table>
 </div>
 
-<p class="mt-4">Una secuencia práctica: ejecute el propio escáner de seguridad del creador, endurezca con Think4Ever, vuelva a ejecutar la revisión antes de cada lanzamiento y valide con una prueba de penetración antes de un lanzamiento importante.</p>
+<p class="mt-4">Una secuencia práctica: ejecuta el propio escáner de seguridad del creador, endurece con Think4Ever, vuelve a ejecutar la revisión antes de cada lanzamiento y valida con una prueba de penetración antes de un lanzamiento importante.</p>
 </section>
 
 <section>

@@ -1,7 +1,7 @@
 ---
 title: "Libro Blanco: Think Design - Redefiniendo el arnés de código IA para el desarrollo de software empresarial"
-seoTitle: "Lo que falta a su arnés de código con IA: contexto de diseño"
-description: "El desarrollo con IA desplazó el cuello de botella de escribir sintaxis a gestionar y verificar el contexto. Vea cómo Think Design ancla la ejecución en contratos de diseño."
+seoTitle: "Lo que falta a tu arnés de código con IA: contexto de diseño"
+description: "El desarrollo con IA desplazó el cuello de botella de escribir sintaxis a gestionar y verificar el contexto. Mira cómo Think Design ancla la ejecución en contratos de diseño."
 date: "18 de abril de 2026"
 readTime: "8 min de lectura"
 category: "Libro blanco"
@@ -396,7 +396,7 @@ Prompt &mdash;&gt; [ Design Specification & System Contracts ] &mdash;&gt; [ Arc
 <h3 class="text-lg font-bold text-gray-900 mb-2">Documentation</h3>
 <ul class="list-disc pl-5 space-y-2">
 <li>
-<strong>Think Designer:</strong> el modo Think Design se centra en la planificación previa y el mapeo del plano. Aquí usted interactúa con la IA para refinar requisitos, mapear objetos de datos relacionales, construir flujos de negocio, definir roles de usuario y establecer mapas de integración. Actúa como el cerebro estructural de su sistema y garantiza que el diseño sea sólido antes de generar ningún archivo de la base de código.
+<strong>Think Designer:</strong> el modo Think Design se centra en la planificación previa y el mapeo del plano. Aquí interactúas con la IA para refinar requisitos, mapear objetos de datos relacionales, construir flujos de negocio, definir roles de usuario y establecer mapas de integración. Actúa como el cerebro estructural de su sistema y garantiza que el diseño sea sólido antes de generar ningún archivo de la base de código.
 </li>
 </ul>
 </div>

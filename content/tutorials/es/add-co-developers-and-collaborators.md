@@ -1,7 +1,7 @@
 ---
-title: 'Cómo: Agregar Co-desarrolladores y Colaboradores a su Proyecto'
+title: 'Cómo: Agregar Co-desarrolladores y Colaboradores a tu Proyecto'
 date: '2026-10-08'
-description: 'Aprenda cómo agregar miembros del equipo a su cuenta Think4Ever como usuarios de la empresa con roles específicos y acceso a proyectos.'
+description: 'Aprende cómo agregar miembros del equipo a tu cuenta Think4Ever como usuarios de la empresa con roles específicos y acceso a proyectos.'
 author: 'Sunil'
 category: 'Administración'
 readTime: '6 min read'
@@ -12,16 +12,16 @@ hideThumbnail: true
 
 <section>
 <h2 class="text-2xl font-bold text-gray-900 mb-4">Visión general</h2>
-<p>Puede agregar co-desarrolladores y colaboradores a su cuenta de Think4Ever como <strong>usuarios de la empresa (company users)</strong>. Cada persona obtiene su propio inicio de sesión, uno o más roles que establecen lo que pueden hacer, y acceso solo a los proyectos que elija.</p>
+<p>Puedes agregar co-desarrolladores y colaboradores a tu cuenta de Think4Ever como <strong>usuarios de la empresa (company users)</strong>. Cada persona obtiene su propio inicio de sesión, uno o más roles que establecen lo que pueden hacer, y acceso solo a los proyectos que elijas.</p>
 
-<p class="mt-4">Los usuarios de la empresa son subcuentas dentro de su cuenta principal de Think4Ever:</p>
+<p class="mt-4">Los usuarios de la empresa son subcuentas dentro de tu cuenta principal de Think4Ever:</p>
 <ul class="list-disc pl-6 mt-4 space-y-2">
 <li>No necesitan su propia suscripción o registro en Think4Ever.</li>
-<li>Trabajan en su espacio de trabajo y utilizan los créditos de su cuenta.</li>
+<li>Trabajan en tu espacio de trabajo y utilizan los créditos de tu cuenta.</li>
 <li>Solo ven los proyectos que poseen o a los que se les otorga acceso.</li>
 </ul>
 
-<p class="mt-4">Utilice los usuarios de la empresa para su propio equipo: desarrolladores, diseñadores, probadores y analistas de negocios. Para contratar talento externo, utilice el <a href="/es/marketplace/" class="text-blue-600 hover:underline">Mercado de Think4Ever</a>. Un freelancer que acepta un contrato en el Mercado se agrega automáticamente a esta misma lista de usuarios, con el rol y los proyectos establecidos en el contrato.</p>
+<p class="mt-4">Utiliza los usuarios de la empresa para tu propio equipo: desarrolladores, diseñadores, probadores y analistas de negocios. Para contratar talento externo, utiliza el <a href="/es/marketplace/" class="text-blue-600 hover:underline">Mercado de Think4Ever</a>. Un freelancer que acepta un contrato en el Mercado se agrega automáticamente a esta misma lista de usuarios, con el rol y los proyectos establecidos en el contrato.</p>
 </section>
 
 <section>
@@ -32,7 +32,7 @@ hideThumbnail: true
 <li><strong>Acceso al proyecto (Project access):</strong> establece <em>dónde</em> pueden hacerlo. Las personas solo ven los proyectos que marca para ellos.</li>
 </ul>
 
-<h3 class="text-xl font-semibold text-gray-900 mt-6 mb-3">Haga coincidir el rol con el trabajo:</h3>
+<h3 class="text-xl font-semibold text-gray-900 mt-6 mb-3">Haz coincidir el rol con el trabajo:</h3>
 <p>Think4Ever tiene nueve roles integrados:</p>
 
 <div class="overflow-x-auto my-6">
@@ -94,7 +94,7 @@ hideThumbnail: true
 </table>
 </div>
 
-<p>Cada rol enumera sus permisos exactos en el cuadro de diálogo, por lo que puede verificarlos antes de asignarlos.</p>
+<p>Cada rol enumera sus permisos exactos en el cuadro de diálogo, por lo que puedes verificarlos antes de asignarlos.</p>
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
@@ -117,14 +117,14 @@ hideThumbnail: true
 <li><strong>Diseño (Design)</strong> y más grupos listados en el diálogo Agregar Usuario</li>
 </ul>
 
-<p class="mt-4 font-semibold">Dele a cada persona el rol más pequeño que cubra su trabajo, y solo los proyectos que necesitan.</p>
+<p class="mt-4 font-semibold">Dale a cada persona el rol más pequeño que cubra su trabajo, y solo los proyectos que necesitan.</p>
 </section>
 
 <section>
 <h2 class="text-2xl font-bold text-gray-900 mb-4">Paso a paso: agregar un usuario</h2>
 <ol class="list-decimal pl-6 space-y-4">
-<li><strong>Abra su lista de proyectos.</strong> Inicie sesión en Think4Ever y vaya a <strong>Your Projects</strong> (Sus Proyectos).</li>
-<li><strong>Abra la pestaña de Usuarios.</strong> Haga clic en <strong>Users</strong> junto a Proyectos, Claves API &amp; Uso y Mercado.</li>
+<li><strong>Abre tu lista de proyectos.</strong> Inicia sesión en Think4Ever y ve a <strong>Your Projects</strong> (Tus Proyectos).</li>
+<li><strong>Abre la pestaña de Usuarios.</strong> Haz clic en <strong>Users</strong> junto a Proyectos, Claves API &amp; Uso y Mercado.</li>
 </ol>
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
@@ -133,7 +133,7 @@ hideThumbnail: true
 </figure>
 
 <ol class="list-decimal pl-6 space-y-4 mt-4" start="3">
-<li><strong>Revise los usuarios de su empresa.</strong> La página <strong>Company Users</strong> lista a todos en su cuenta, con su nombre de usuario, correo, nombre, roles, estado y último inicio de sesión. Usted está marcado como <strong>ADMIN</strong>.</li>
+<li><strong>Revisa los usuarios de tu empresa.</strong> La página <strong>Company Users</strong> lista a todos en tu cuenta, con su nombre de usuario, correo, nombre, roles, estado y último inicio de sesión. Tú estás marcado como <strong>ADMIN</strong>.</li>
 </ol>
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
@@ -142,18 +142,18 @@ hideThumbnail: true
 </figure>
 
 <ol class="list-decimal pl-6 space-y-4 mt-4" start="4">
-<li><strong>Haga clic en Add User (Agregar Usuario).</strong></li>
+<li><strong>Haz clic en Add User (Agregar Usuario).</strong></li>
 <li><strong>Complete los detalles del usuario:</strong>
   <ul class="list-disc pl-6 mt-2 space-y-1">
   <li><strong>Username (Nombre de usuario)</strong> (requerido)</li>
   <li><strong>Email (Correo electrónico)</strong> (requerido)</li>
   <li><strong>First Name (Nombre)</strong> y <strong>Last Name (Apellido)</strong></li>
   <li><strong>Password (Contraseña)</strong> (requerido para nuevos usuarios). Compártala con la persona de forma segura. No pueden cambiarla ellos mismos.</li>
-  <li><strong>Active (Activo)</strong>: déjelo marcado para que puedan iniciar sesión</li>
+  <li><strong>Active (Activo)</strong>: déjalo marcado para que puedan iniciar sesión</li>
   </ul>
 </li>
-<li><strong>Elija sus roles.</strong> En <strong>Roles &amp; Permissions</strong> (Roles y Permisos), marque uno o más roles. Cada rol lista sus permisos para que vea exactamente qué permite. Hasta que elija uno, el diálogo muestra <strong>No roles selected</strong> (No hay roles seleccionados).</li>
-<li><strong>Haga clic en Save (Guardar).</strong> El usuario ahora aparece en la lista de Company Users.</li>
+<li><strong>Elige sus roles.</strong> En <strong>Roles &amp; Permissions</strong> (Roles y Permisos), marca uno o más roles. Cada rol lista sus permisos para que veas exactamente qué permite. Hasta que elijas uno, el diálogo muestra <strong>No roles selected</strong> (No hay roles seleccionados).</li>
+<li><strong>Haz clic en Save (Guardar).</strong> El usuario ahora aparece en la lista de Company Users.</li>
 </ol>
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
@@ -181,9 +181,9 @@ hideThumbnail: true
 
 <ol class="list-decimal pl-6 space-y-4">
 <li>En <strong>Company Users</strong> (Usuarios de la empresa), haga clic en el icono de edición junto al usuario. Se abre el diálogo <strong>Edit User</strong> (Editar Usuario).</li>
-<li>Desplácese hacia abajo hasta <strong>Project Access</strong> (Acceso a Proyectos). Enumera cada proyecto en su cuenta, con un recuento de los proyectos a los que este usuario puede acceder (por ejemplo, <strong>3 PROJECTS</strong>).</li>
-<li>Marque cada proyecto en el que deba trabajar el usuario. Su insignia cambia de <strong>NO ACCESS</strong> (Sin Acceso) a <strong>GRANTED</strong> (Otorgado). Desmarque un proyecto para revocar el acceso.</li>
-<li>Haga clic en <strong>Save</strong> (Guardar).</li>
+<li>Desplázate hacia abajo hasta <strong>Project Access</strong> (Acceso a Proyectos). Enumera cada proyecto en tu cuenta, con un recuento de los proyectos a los que este usuario puede acceder (por ejemplo, <strong>3 PROJECTS</strong>).</li>
+<li>Marca cada proyecto en el que deba trabajar el usuario. Su insignia cambia de <strong>NO ACCESS</strong> (Sin Acceso) a <strong>GRANTED</strong> (Otorgado). Desmarca un proyecto para revocar el acceso.</li>
+<li>Haz clic en <strong>Save</strong> (Guardar).</li>
 </ol>
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
@@ -191,13 +191,13 @@ hideThumbnail: true
 </div>
 </figure>
 
-<p class="mt-4">En el mismo cuadro de diálogo también puede cambiar sus roles o establecer una nueva contraseña. Deje la contraseña en blanco para mantener la actual.</p>
+<p class="mt-4">En el mismo cuadro de diálogo también puedes cambiar sus roles o establecer una nueva contraseña. Deja la contraseña en blanco para mantener la actual.</p>
 
 <p class="mt-4">El usuario ahora ve esos proyectos, más cualquiera que cree por sí mismo, y puede trabajar en ellos con los permisos de sus roles.</p>
 
-<p class="mt-4"><strong>Ejemplo:</strong> para incorporar a un probador para su Sistema de Operaciones Aeroportuarias, agréguelo con el rol de Ingeniero de QA y marque solo el Sistema de Operaciones Aeroportuarias. Pueden probar ese proyecto y no ver ninguno de los otros.</p>
+<p class="mt-4"><strong>Ejemplo:</strong> para incorporar a un probador para tu Sistema de Operaciones Aeroportuarias, agrégalo con el rol de Ingeniero de QA y marca solo el Sistema de Operaciones Aeroportuarias. Pueden probar ese proyecto y no ver ninguno de los otros.</p>
 
-<p class="mt-6"><strong>¿Contratación a través del Mercado?</strong> Usted elige los proyectos de la misma manera cuando ofrece un contrato. En <strong>Projects the freelancer needs</strong> (Proyectos que el freelancer necesita), marque los proyectos en los que deben trabajar, luego elija su rol y tipo de acceso. El freelancer se agrega a los Usuarios de la Empresa exactamente con ese acceso cuando aceptan.</p>
+<p class="mt-6"><strong>¿Contratación a través del Mercado?</strong> Tú eliges los proyectos de la misma manera cuando ofreces un contrato. En <strong>Projects the freelancer needs</strong> (Proyectos que el freelancer necesita), marca los proyectos en los que deben trabajar, luego elige su rol y tipo de acceso. El freelancer se agrega a los Usuarios de la Empresa exactamente con ese acceso cuando aceptan.</p>
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
 <img src="/images/tutorials/add-co-developers-and-collaborators/add-co-developers-9.jpg" alt="Diálogo de contrato del Mercado" class="w-full h-auto" />
@@ -208,10 +208,10 @@ hideThumbnail: true
 <section>
 <h2 class="text-2xl font-bold text-gray-900 mb-4">Lo que ve el nuevo usuario</h2>
 <ul class="list-disc pl-6 mt-4 space-y-2">
-<li><strong>Su propio inicio de sesión.</strong> Inician sesión en <a href="https://portal.think4ever.com" class="text-blue-600 hover:underline">portal.think4ever.com</a>, el mismo lugar que todos los usuarios de Think4Ever, con el nombre de usuario y contraseña que usted estableció. No pueden cambiar su contraseña por sí mismos. Para darles una nueva, edite el usuario y escriba una nueva contraseña. Su cuenta está separada de la suya, pero se encuentra bajo la cuenta de su empresa.</li>
-<li><strong>Solo sus proyectos.</strong> Su lista de proyectos muestra solo los proyectos que les otorgó y los que crean por sí mismos.</li>
+<li><strong>Su propio inicio de sesión.</strong> Inician sesión en <a href="https://portal.think4ever.com" class="text-blue-600 hover:underline">portal.think4ever.com</a>, el mismo lugar que todos los usuarios de Think4Ever, con el nombre de usuario y contraseña que estableciste. No pueden cambiar su contraseña por sí mismos. Para darles una nueva, edita el usuario y escribe una nueva contraseña. Su cuenta está separada de la tuya, pero se encuentra bajo la cuenta de tu empresa.</li>
+<li><strong>Solo sus proyectos.</strong> Su lista de proyectos muestra solo los proyectos que les otorgaste y los que crean por sí mismos.</li>
 <li><strong>Solo sus permisos.</strong> Las características fuera de sus roles no están disponibles para ellos.</li>
-<li><strong>Sus créditos.</strong> El trabajo que hacen con Think4Ever AI utiliza los créditos de su cuenta.</li>
+<li><strong>Sus créditos.</strong> El trabajo que hacen con Think4Ever AI utiliza los créditos de tu cuenta.</li>
 </ul>
 </section>
 
@@ -223,7 +223,7 @@ hideThumbnail: true
 <li><strong>Delete</strong> (icono de papelera): eliminar al usuario. Think4Ever confirma con <strong>User deleted successfully</strong> (Usuario eliminado con éxito).</li>
 </ul>
 
-<p class="mt-4">Para pausar el acceso de alguien sin eliminarlo, edite el usuario y desmarque <strong>Active</strong> (Activo).</p>
+<p class="mt-4">Para pausar el acceso de alguien sin eliminarlo, edita el usuario y desmarca <strong>Active</strong> (Activo).</p>
 </section>
 
 <section>
@@ -238,7 +238,7 @@ hideThumbnail: true
 </span>
 </summary>
 <div class="p-4 text-gray-600 border-t border-gray-100">
-<p>No. Los usuarios de la empresa son subcuentas bajo su cuenta y utilizan sus créditos.</p>
+<p>No. Los usuarios de la empresa son subcuentas bajo tu cuenta y utilizan tus créditos.</p>
 </div>
 </details>
 
@@ -262,7 +262,7 @@ hideThumbnail: true
 </span>
 </summary>
 <div class="p-4 text-gray-600 border-t border-gray-100">
-<p>Usted agrega usuarios de la empresa por sí mismo, para su propio equipo. Un freelancer se agrega cuando acepta un contrato del Mercado, con el rol y los proyectos establecidos en ese contrato, y su acceso finaliza con el contrato.</p>
+<p>Tú agregas usuarios de la empresa por ti mismo, para tu propio equipo. Un freelancer se agrega cuando acepta un contrato del Mercado, con el rol y los proyectos establecidos en ese contrato, y su acceso finaliza con el contrato.</p>
 </div>
 </details>
 
@@ -286,7 +286,7 @@ hideThumbnail: true
 </span>
 </summary>
 <div class="p-4 text-gray-600 border-t border-gray-100">
-<p>No. Solo el propietario de la cuenta puede establecerla. Para cambiarla, edite el usuario en <strong>Company Users</strong> e introduzca una nueva contraseña.</p>
+<p>No. Solo el propietario de la cuenta puede establecerla. Para cambiarla, edita el usuario en <strong>Company Users</strong> e introduce una nueva contraseña.</p>
 </div>
 </details>
 </div>

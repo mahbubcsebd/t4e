@@ -1,7 +1,7 @@
 ---
 title: 'Cómo hacerlo: Hacer que las aplicaciones de Vibe-Coding estén listas para producción'
 seoTitle: "Cómo preparar una app vibe-coded para producción (lista)"
-description: 'Audite una app creada con IA en seguridad, configuración, fiabilidad, datos y despliegue, y corrija lo que falte antes del lanzamiento.'
+description: 'Audita una app creada con IA en seguridad, configuración, fiabilidad, datos y despliegue, y corrige lo que falte antes del lanzamiento.'
 category: 'Development'
 readTime: '6 min de lectura'
 hideThumbnail: true
@@ -117,7 +117,7 @@ hideThumbnail: true
 <li><strong>Passed:</strong> se cumple la comprobación.</li>
 <li><strong>Warning:</strong> una brecha parcial, con un nivel de gravedad.</li>
 <li><strong>Failed:</strong> una brecha evidente, con un nivel de gravedad.</li>
-<li><strong>Not applicable:</strong> la comprobación no aplica a su stack tecnológico, por ejemplo, seguridad a nivel de fila cuando no hay una base de datos expuesta al cliente.</li>
+<li><strong>Not applicable:</strong> la comprobación no aplica a tu stack tecnológico, por ejemplo, seguridad a nivel de fila cuando no hay una base de datos expuesta al cliente.</li>
 </ul>
 
 <p class="mt-6">La <strong>Puntuación de Preparación para Producción (Production Readiness Score)</strong> es la proporción de comprobaciones aplicables que se superan, donde las advertencias cuentan como la mitad, calificada de la A a la E:</p>
@@ -163,13 +163,13 @@ hideThumbnail: true
 
 <ol class="list-decimal pl-6 mt-4 space-y-4" start="2">
 <li>
-<strong>Importe la base de código de una de tres maneras:</strong>
+<strong>Importa la base de código de una de tres maneras:</strong>
 <ul class="list-disc pl-5 space-y-2 mt-2">
-<li><strong>Upload a ZIP:</strong> use un proyecto local sin conectar una cuenta de control de versiones</li>
-<li><strong>Public GitHub URL:</strong> pegue el enlace de un repositorio público y seleccione la rama</li>
-<li><strong>Connect a repository:</strong> autorice un repositorio de GitHub, GitLab, Bitbucket, Git o SVN con credenciales</li>
+<li><strong>Upload a ZIP:</strong> usa un proyecto local sin conectar una cuenta de control de versiones</li>
+<li><strong>Public GitHub URL:</strong> pega el enlace de un repositorio público y selecciona la rama</li>
+<li><strong>Connect a repository:</strong> autoriza un repositorio de GitHub, GitLab, Bitbucket, Git o SVN con credenciales</li>
 </ul>
-<p class="mt-2">Para una aplicación de Lovable o Emergent, conecte el repositorio de GitHub con el que se sincroniza o exporte el código en un archivo ZIP.</p>
+<p class="mt-2">Para una aplicación de Lovable o Emergent, conecta el repositorio de GitHub con el que se sincroniza o exporta el código en un archivo ZIP.</p>
 </li>
 </ol>
 
@@ -189,7 +189,7 @@ hideThumbnail: true
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/make-vibe-coded-applications-production-ready/make-vibe-coded-applications-production-ready-6.jpg" alt="Construyendo su concepto a partir de su base de código" class="w-full h-auto" />
+<img src="/images/tutorials/make-vibe-coded-applications-production-ready/make-vibe-coded-applications-production-ready-6.jpg" alt="Construyendo tu concepto a partir de tu base de código" class="w-full h-auto" />
 </div>
 </figure>
 </section>
@@ -201,11 +201,11 @@ hideThumbnail: true
 
 <p>Un agente revisor por pilar trabaja en sus comprobaciones. Cada agente lee el resumen del concepto, el árbol de archivos y archivos clave como los manifiestos de dependencias, el Dockerfile, la configuración de CI, el README y los puntos de entrada, y puede solicitar más archivos fuente. El progreso se actualiza en vivo y puede cerrar la ventana mientras se ejecuta.</p>
 
-<p class="mt-4">La revisión es una <strong>lectura estática del código fuente</strong>. No compila, ejecuta ni prueba su aplicación. Los valores en los archivos <code>.env</code> están ocultos para los revisores, quienes solo ven los nombres de las variables.</p>
+<p class="mt-4">La revisión es una <strong>lectura estática del código fuente</strong>. No compila, ejecuta ni prueba tu aplicación. Los valores en los archivos <code>.env</code> están ocultos para los revisores, quienes solo ven los nombres de las variables.</p>
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/make-vibe-coded-applications-production-ready/make-vibe-coded-applications-production-ready-7.jpg" alt="Revisando su base de código para producción" class="w-full h-auto" />
+<img src="/images/tutorials/make-vibe-coded-applications-production-ready/make-vibe-coded-applications-production-ready-7.jpg" alt="Revisando tu base de código para producción" class="w-full h-auto" />
 </div>
 </figure>
 </section>
@@ -215,7 +215,7 @@ hideThumbnail: true
 <section>
 <h3 class="text-xl font-bold text-gray-900 mb-4">Paso 4: Leer el informe</h3>
 
-<p>El encabezado del informe muestra la puntuación y la calificación, la cantidad de comprobaciones en cada estado, un resumen en lenguaje sencillo de los problemas más urgentes, el stack detectado, la cantidad de archivos analizados y el modelo utilizado. Utilice <strong>Report Filters</strong> para mostrar las comprobaciones fallidas, de advertencia, aprobadas o no aplicables. Cada resultado cita los archivos y líneas en los que se fundamenta.</p>
+<p>El encabezado del informe muestra la puntuación y la calificación, la cantidad de comprobaciones en cada estado, un resumen en lenguaje sencillo de los problemas más urgentes, el stack detectado, la cantidad de archivos analizados y el modelo utilizado. Utiliza <strong>Report Filters</strong> para mostrar las comprobaciones fallidas, de advertencia, aprobadas o no aplicables. Cada resultado cita los archivos y líneas en los que se fundamenta.</p>
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
@@ -223,7 +223,7 @@ hideThumbnail: true
 </div>
 </figure>
 
-<p class="mt-4">Utilice <strong>PDF</strong> para exportar el informe para su equipo o auditores. Las ejecuciones anteriores permanecen en el historial de revisiones.</p>
+<p class="mt-4">Utiliza <strong>PDF</strong> para exportar el informe para tu equipo o auditores. Las ejecuciones anteriores permanecen en el historial de revisiones.</p>
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
@@ -237,7 +237,7 @@ hideThumbnail: true
 <section>
 <h3 class="text-xl font-bold text-gray-900 mb-4">Paso 5: Corregir los hallazgos</h3>
 
-<p>Haga clic en <strong>Fix findings</strong> para solucionar todas las comprobaciones fallidas además de las advertencias críticas y de alta gravedad, hasta 12 a la vez, o en <strong>Fix this check</strong> para un solo hallazgo. Luego elija quién realiza el trabajo:</p>
+<p>Haz clic en <strong>Fix findings</strong> para solucionar todas las comprobaciones fallidas además de las advertencias críticas y de alta gravedad, hasta 12 a la vez, o en <strong>Fix this check</strong> para un solo hallazgo. Luego elige quién realiza el trabajo:</p>
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
@@ -257,29 +257,29 @@ hideThumbnail: true
 <tr class="bg-gray-50 border-b border-gray-200">
 <th class="p-3 font-semibold text-gray-900 border border-gray-200"></th>
 <th class="p-3 font-semibold text-gray-900 border border-gray-200">Agente desarrollador de Think4Ever</th>
-<th class="p-3 font-semibold text-gray-900 border border-gray-200">Su propio agente de codificación</th>
+<th class="p-3 font-semibold text-gray-900 border border-gray-200">Tu propio agente de codificación</th>
 </tr>
 </thead>
 <tbody class="divide-y divide-gray-200">
 <tr>
 <td class="p-3 font-medium text-gray-900 border border-gray-200">Cómo</td>
 <td class="p-3 border border-gray-200">Se ejecuta en modo DEV dentro de Think4Ever</td>
-<td class="p-3 border border-gray-200">Copie la solicitud de corrección en Claude Code, Cursor o Codex</td>
+<td class="p-3 border border-gray-200">Copia la solicitud de corrección en Claude Code, Cursor o Codex</td>
 </tr>
 <tr>
 <td class="p-3 font-medium text-gray-900 border border-gray-200">Control</td>
-<td class="p-3 border border-gray-200">Muestra un plan que enumera cada archivo que creará, cambiará o eliminará y qué comprobaciones corrige cada cambio. Nada cambia hasta que haga clic en <strong>Confirm &amp; Apply</strong></td>
-<td class="p-3 border border-gray-200">Su herramienta edita su copia local bajo sus propias reglas de aprobación</td>
+<td class="p-3 border border-gray-200">Muestra un plan que enumera cada archivo que creará, cambiará o eliminará y qué comprobaciones corrige cada cambio. Nada cambia hasta que hagas clic en <strong>Confirm &amp; Apply</strong></td>
+<td class="p-3 border border-gray-200">Tu herramienta edita tu copia local bajo tus propias reglas de aprobación</td>
 </tr>
 <tr>
 <td class="p-3 font-medium text-gray-900 border border-gray-200">Costo</td>
 <td class="p-3 border border-gray-200">Utiliza créditos de Think4Ever</td>
-<td class="p-3 border border-gray-200">Utiliza su propia suscripción, sin créditos de Think4Ever</td>
+<td class="p-3 border border-gray-200">Utiliza tu propia suscripción, sin créditos de Think4Ever</td>
 </tr>
 <tr>
 <td class="p-3 font-medium text-gray-900 border border-gray-200">Guardar el resultado</td>
-<td class="p-3 border border-gray-200">Escribe en los archivos del espacio de trabajo. Confirme y envíe (commit and push) desde <strong>Version Control</strong></td>
-<td class="p-3 border border-gray-200">Vuelva a importar el código corregido en Think4Ever antes de volver a ejecutar la revisión</td>
+<td class="p-3 border border-gray-200">Escribe en los archivos del espacio de trabajo. Confirma y envía (commit and push) desde <strong>Version Control</strong></td>
+<td class="p-3 border border-gray-200">Vuelve a importar el código corregido en Think4Ever antes de volver a ejecutar la revisión</td>
 </tr>
 </tbody>
 </table>
@@ -299,7 +299,7 @@ hideThumbnail: true
 <section>
 <h3 class="text-xl font-bold text-gray-900 mb-4">Paso 6: Volver a ejecutar antes de cada lanzamiento</h3>
 
-<p>Haga clic en <strong>Run again</strong> después de cada ronda de correcciones y antes de cada lanzamiento. La nueva ejecución comprueba sus correcciones y detecta regresiones, como un secreto que volvió a introducirse o una verificación de autorización que se eliminó. También puede iniciar ejecuciones desde la API REST (<code>POST /v1/projects/{id}/hardening/run</code>) o mediante MCP, por ejemplo, desde una canalización de CI.</p>
+<p>Haz clic en <strong>Run again</strong> después de cada ronda de correcciones y antes de cada lanzamiento. La nueva ejecución comprueba tus correcciones y detecta regresiones, como un secreto que volvió a introducirse o una verificación de autorización que se eliminó. También puede iniciar ejecuciones desde la API REST (<code>POST /v1/projects/{id}/hardening/run</code>) o mediante MCP, por ejemplo, desde una canalización de CI.</p>
 </section>
 
 <div class="h-px bg-gray-100 my-8"></div>
@@ -308,10 +308,10 @@ hideThumbnail: true
 <h2 class="text-2xl font-bold text-gray-900 mb-4">Ruta recomendada hacia la producción</h2>
 
 <ol class="list-decimal pl-6 space-y-2 mt-4">
-<li>Ejecute el análisis de seguridad propio de su generador, por ejemplo, las comprobaciones previas a la publicación de Lovable.</li>
-<li>Fortalezca la aplicación con Think4Ever en los nueve pilares.</li>
-<li>Vuelva a ejecutar la revisión de Think4Ever antes de cada lanzamiento.</li>
-<li>Realice una prueba de penetración antes de los lanzamientos importantes.</li>
+<li>Ejecuta el análisis de seguridad propio de tu generador, por ejemplo, las comprobaciones previas a la publicación de Lovable.</li>
+<li>Fortalece la aplicación con Think4Ever en los nueve pilares.</li>
+<li>Vuelve a ejecutar la revisión de Think4Ever antes de cada lanzamiento.</li>
+<li>Realiza una prueba de penetración antes de los lanzamientos importantes.</li>
 </ol>
 </section>
 
@@ -329,7 +329,7 @@ hideThumbnail: true
 </span>
 </summary>
 <div class="p-4 text-gray-600 border-t border-gray-100">
-<p>No. Continúe utilizándolo. Production Hardening cubre los nueve pilares, no solo la seguridad, y funciona con código proveniente de cualquier fuente.</p>
+<p>No. Continúa utilizándolo. Production Hardening cubre los nueve pilares, no solo la seguridad, y funciona con código proveniente de cualquier fuente.</p>
 </div>
 </details>
 
@@ -353,7 +353,7 @@ hideThumbnail: true
 </span>
 </summary>
 <div class="p-4 text-gray-600 border-t border-gray-100">
-<p>No. Realiza una lectura del código fuente sin ejecutar la aplicación. Realice una prueba de penetración antes de los lanzamientos principales.</p>
+<p>No. Realiza una lectura del código fuente sin ejecutar la aplicación. Realiza una prueba de penetración antes de los lanzamientos principales.</p>
 </div>
 </details>
 
@@ -365,7 +365,7 @@ hideThumbnail: true
 </span>
 </summary>
 <div class="p-4 text-gray-600 border-t border-gray-100">
-<p>La revisión lee únicamente la copia importada en su espacio de trabajo de Think4Ever. Nunca se conecta a su computadora ni a su repositorio original. Los revisores ven un resumen, el árbol de archivos y un conjunto limitado de archivos, con los valores de <code>.env</code> ocultos. Los archivos de más de 400 KB nunca se leen.</p>
+<p>La revisión lee únicamente la copia importada en tu espacio de trabajo de Think4Ever. Nunca se conecta a tu computadora ni a tu repositorio original. Los revisores ven un resumen, el árbol de archivos y un conjunto limitado de archivos, con los valores de <code>.env</code> ocultos. Los archivos de más de 400 KB nunca se leen.</p>
 </div>
 </details>
 
@@ -377,19 +377,19 @@ hideThumbnail: true
 </span>
 </summary>
 <div class="p-4 text-gray-600 border-t border-gray-100">
-<p>No. Puede enviar los hallazgos a Claude Code, Cursor o Codex y solucionarlos en su propio entorno sin consumir créditos de Think4Ever. Consulte <a href="/tutorials/how-to-design-in-think/" class="text-blue-600 hover:underline">Cómo hacerlo: Diseñar en Think, Codificar en Claude</a> para conectar su herramienta.</p>
+<p>No. Puedes enviar los hallazgos a Claude Code, Cursor o Codex y solucionarlos en tu propio entorno sin consumir créditos de Think4Ever. Consulta <a href="/tutorials/how-to-design-in-think/" class="text-blue-600 hover:underline">Cómo hacerlo: Diseñar en Think, Codificar en Claude</a> para conectar tu herramienta.</p>
 </div>
 </details>
 
 <details class="group border border-gray-200 rounded-lg bg-white overflow-hidden">
 <summary class="flex justify-between items-center font-medium cursor-pointer list-none p-4 text-gray-900 hover:bg-gray-50 transition-colors">
-<span>¿Aumentará la puntuación después de que solucione las cosas?</span>
+<span>¿Aumentará la puntuación después de que soluciones las cosas?</span>
 <span class="transition group-open:rotate-180">
 <svg fill="none" height="24" shape-rendering="geometricPrecision" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24" width="24"><path d="M6 9l6 6 6-6"></path></svg>
 </span>
 </summary>
 <div class="p-4 text-gray-600 border-t border-gray-100">
-<p>Ejecute la revisión de nuevo. Cada ejecución se almacena con su propia puntuación y veredictos, lo que le permite monitorear el progreso y detectar regresiones.</p>
+<p>Ejecuta la revisión de nuevo. Cada ejecución se almacena con su propia puntuación y veredictos, lo que te permite monitorear el progreso y detectar regresiones.</p>
 </div>
 </details>
 </div>

@@ -8,8 +8,8 @@ All languages:
 - Buttons and calls to action: use the form given per language. Keep it the same across the site.
 
 ## es Spanish
-- Register: **usted** ("Regístrese", "su proyecto").
-- Buttons: infinitive or usted imperative, matching existing es.json.
+- Register: **tú** (informal, per client decision): "Regístrate", "tu proyecto". Keep "su/sus" only for third parties (customers, roles, products). "Vea" → "Mira".
+- Buttons: infinitive or tú imperative ("Empieza", "Crea tu plan"), matching existing es.json.
 - Punctuation: opening ¿ and ¡. Quotes « » or " " as in existing text.
 - Date: 10 de diciembre de 2026.
 
@@ -98,3 +98,26 @@ All languages:
 - Buttons: infinitive or polite imperative ("Começar", "Criar blueprint").
 - Quotes: double quotation marks " ".
 - Date: 10 de dezembro de 2026. Numbers: 1.000,50.
+
+## ru Russian
+- Register: **вы** (lowercase, formal). Buttons: imperative plural ("Начните", "Создайте план").
+- Quotes: «…». Dash: em dash with spaces. Cyrillic only; never mix Latin look-alike letters. Keep "ё" optional (use "е").
+- Date: 10 декабря 2026 г. Numbers: 1 000,50.
+
+## hr Croatian
+- Register: **vi** (lowercase, formal plural). Buttons: imperative plural ("Započnite", "Izradite plan"). Standard Croatian, ijekavian; avoid Serbianisms ("tisuća" not "hiljada", "tjedan" not "nedelja", "zrak"/"sustav" not "vazduh"/"sistem").
+- Quotes: „…“. Dash: en/em dash with spaces. Latin script with č ć đ š ž (never c/d/s/z substitutes).
+- Date: 10. prosinca 2026. (genitive month: siječnja, veljače, ožujka, travnja, svibnja, lipnja, srpnja, kolovoza, rujna, listopada, studenoga, prosinca). Numbers: 1.000,50. readTime: "5 min čitanja".
+
+## zh Simplified Chinese
+- Register: formal B2B, address the reader as 您 in prose and headings; UI buttons use short verb phrases ("开始使用", "创建蓝图").
+- Simplified characters only (zh-CN). No spaces between Chinese words; one half-width space between Chinese and Latin words or numbers ("使用 Think4Ever 构建").
+- Punctuation: full-width ，。：；！？、 and 「」 is NOT used; use “…” for quotes. Keep ASCII punctuation inside code and URLs.
+- Date: 2026年12月10日. Numbers: 1,000.50. readTime: "5 分钟阅读".
+
+## nl Dutch
+- Register: **u** / **uw** ("Registreer u", "uw project"), formal and confident B2B tone.
+- Buttons: infinitive or short noun phrase ("Aan de slag", "Blueprint maken").
+- Compounds follow standard Dutch spelling, hyphenated when joining English abbreviations or brand prefixes (AI-appbouwer, coding-agent, niet-beursgenoteerd).
+- Quotes: double quotation marks " ".
+- Date: 10 december 2026 (lowercase month name). Numbers: 1.000,50. readTime: "5 min leestijd".

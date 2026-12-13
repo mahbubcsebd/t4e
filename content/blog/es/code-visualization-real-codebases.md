@@ -81,7 +81,7 @@ hideThumbnail: true
 <section>
 <h3 class="text-xl font-bold text-[#1b30a7] mb-4">1. Mapas de estructura: la capa de orientación más rápida</h3>
 <p class="mb-4">Un mapa de estructura responde a las primeras preguntas que la mayoría de las personas hacen en un proyecto desconocido: ¿Dónde está el punto de entrada? ¿Qué carpetas representan aplicaciones, servicios o bibliotecas? ¿Dónde viven las pruebas? ¿Qué módulos parecen centrales?</p>
-<p>Esta vista es útil para la incorporación y la navegación del repositorio porque comprime el árbol de archivos en grupos significativos. Pero la estructura de directorios no es la arquitectura. Un diseño de carpetas limpio puede ocultar dependencias circulares, acceso a bases de datos compartidas o un flujo de trabajo que cruza varios servicios. Trate el mapa de estructura como un índice, no como la explicación final.</p>
+<p>Esta vista es útil para la incorporación y la navegación del repositorio porque comprime el árbol de archivos en grupos significativos. Pero la estructura de directorios no es la arquitectura. Un diseño de carpetas limpio puede ocultar dependencias circulares, acceso a bases de datos compartidas o un flujo de trabajo que cruza varios servicios. Trata el mapa de estructura como un índice, no como la explicación final.</p>
 </section>
 
 <section class="mt-8">
@@ -103,7 +103,7 @@ hideThumbnail: true
 </section>
 
 <section class="mt-8">
-<h3 class="text-xl font-bold text-[#1b30a7] mb-4">5. Un Plano Vivo: conecte el código con las decisiones que lo rodean</h3>
+<h3 class="text-xl font-bold text-[#1b30a7] mb-4">5. Un Plano Vivo: conecta el código con las decisiones que lo rodean</h3>
 <p class="mb-4">El software real es más que la estructura del código. También contiene flujos de trabajo, roles, reglas de negocio, criterios de aceptación, relaciones de datos y decisiones que pueden vivir en tickets, documentos o la memoria de las personas. Esos elementos determinan si un cambio técnicamente válido es realmente correcto.</p>
 <p>Think4Ever utiliza el término "Plano Vivo" para un modelo de sistema compartido y revisable que conecta esas perspectivas. El objetivo no es reemplazar cada gráfico de bajo nivel o seguimiento en tiempo de ejecución. Es conectar las vistas que las personas necesitan, preservar la intención del sistema revisado y hacer visible el impacto esperado de un cambio antes de la ejecución.</p>
 </section>
@@ -125,12 +125,12 @@ hideThumbnail: true
 
 <section>
 <h2 class="text-2xl font-bold text-[#1b30a7] mb-4">Cómo evaluar una herramienta de visualización de bases de código</h2>
-<p class="mb-4">La mejor herramienta depende del trabajo. Use estas pruebas en lugar de elegir solo a partir de una lista de características:</p>
+<p class="mb-4">La mejor herramienta depende del trabajo. Usa estas pruebas en lugar de elegir solo a partir de una lista de características:</p>
 <ul class="list-disc marker:text-[#1b30a7] pl-5 space-y-3 mt-4 text-gray-900">
 <li><strong>Trazabilidad.</strong> ¿Puede pasar de un elemento del diagrama al código fuente, la configuración o la evidencia detrás de él?</li>
 <li><strong>Capas.</strong> ¿Puede comenzar con una vista a nivel de sistema y profundizar progresivamente sin cargar todo el gráfico a la vez?</li>
 <li><strong>Frescura.</strong> ¿Qué hace que la visualización se actualice, y el equipo puede ver cuándo se generó o revisó por última vez?</li>
-<li><strong>Cobertura.</strong> ¿Es compatible con los idiomas, marcos, repositorios y límites de implementación que importan para su sistema?</li>
+<li><strong>Cobertura.</strong> ¿Es compatible con los idiomas, marcos, repositorios y límites de implementación que importan para tu sistema?</li>
 <li><strong>Comportamiento.</strong> ¿Puede explicar flujos de trabajo o rutas ejecutadas, o solo relaciones estáticas?</li>
 <li><strong>Impacto del cambio.</strong> ¿Puede mostrar lo que un cambio propuesto podría afectar en APIs, datos, flujos de trabajo, interfaces de usuario y pruebas?</li>
 <li><strong>Revisión humana.</strong> ¿Pueden las personas corregir la comprensión generada y aprobar las reglas que deben seguir siendo ciertas?</li>
@@ -143,13 +143,13 @@ hideThumbnail: true
 <section>
 <h2 class="text-2xl font-bold text-[#1b30a7] mb-4">Un flujo de trabajo práctico para visualizar una base de código real</h2>
 <ol class="list-decimal marker:text-[#1b30a7] pl-5 space-y-3 mt-4 text-gray-900 font-bold">
-<li><span class="text-[#1b30a7]">Comience con una pregunta.</span> <span class="font-normal text-gray-600">Elija una tarea concreta: incorpórese al área de pagos, explique un flujo de pago o evalúe un cambio en la política de reembolsos.</span></li>
-<li><span class="text-[#1b30a7]">Establezca un límite.</span> <span class="font-normal text-gray-600">Comience con un servicio, dominio o flujo de trabajo. Un mapa delimitado es más útil que una maraña completa.</span></li>
-<li><span class="text-[#1b30a7]">Genere la primera vista.</span> <span class="font-normal text-gray-600">Utilice la evidencia adecuada para la pregunta: estructura, dependencias, comportamiento en tiempo de ejecución o arquitectura.</span></li>
-<li><span class="text-[#1b30a7]">Verifique los nodos importantes.</span> <span class="font-normal text-gray-600">Abra el código fuente detrás de las relaciones centrales y confirme que las etiquetas y límites generados sean precisos.</span></li>
-<li><span class="text-[#1b30a7]">Rastree un flujo de trabajo de extremo a extremo.</span> <span class="font-normal text-gray-600">Siga la acción del usuario a través de API, datos, reglas y resultados visibles.</span></li>
-<li><span class="text-[#1b30a7]">Pruebe un cambio propuesto.</span> <span class="font-normal text-gray-600">Pregunte qué más se vería afectado y qué regla aprobada o criterio de aceptación podría violarse.</span></li>
-<li><span class="text-[#1b30a7]">Comparta el contexto revisado.</span> <span class="font-normal text-gray-600">Ponga a disposición de las personas y de las herramientas de inteligencia artificial respaldadas que realizan el trabajo la comprensión corregida.</span></li>
+<li><span class="text-[#1b30a7]">Comienza con una pregunta.</span> <span class="font-normal text-gray-600">Elige una tarea concreta: incorpórate al área de pagos, explica un flujo de pago o evalúa un cambio en la política de reembolsos.</span></li>
+<li><span class="text-[#1b30a7]">Establece un límite.</span> <span class="font-normal text-gray-600">Comienza con un servicio, dominio o flujo de trabajo. Un mapa delimitado es más útil que una maraña completa.</span></li>
+<li><span class="text-[#1b30a7]">Genera la primera vista.</span> <span class="font-normal text-gray-600">Utiliza la evidencia adecuada para la pregunta: estructura, dependencias, comportamiento en tiempo de ejecución o arquitectura.</span></li>
+<li><span class="text-[#1b30a7]">Verifica los nodos importantes.</span> <span class="font-normal text-gray-600">Abre el código fuente detrás de las relaciones centrales y confirma que las etiquetas y límites generados sean precisos.</span></li>
+<li><span class="text-[#1b30a7]">Rastrea un flujo de trabajo de extremo a extremo.</span> <span class="font-normal text-gray-600">Sigue la acción del usuario a través de API, datos, reglas y resultados visibles.</span></li>
+<li><span class="text-[#1b30a7]">Prueba un cambio propuesto.</span> <span class="font-normal text-gray-600">Pregunta qué más se vería afectado y qué regla aprobada o criterio de aceptación podría violarse.</span></li>
+<li><span class="text-[#1b30a7]">Comparte el contexto revisado.</span> <span class="font-normal text-gray-600">Pon a disposición de las personas y de las herramientas de inteligencia artificial respaldadas que realizan el trabajo la comprensión corregida.</span></li>
 </ol>
 
 <h3 class="text-xl font-bold text-[#1b30a7] mt-8 mb-4">Ejemplo: un pequeño cambio de política con un amplio radio de impacto</h3>
@@ -183,7 +183,7 @@ hideThumbnail: true
   </div>
   <div>
     <h4 class="font-bold text-gray-900 mb-2">¿Cuál es la mejor manera de visualizar una base de código grande?</h4>
-    <p>Comience con una pregunta específica y un área delimitada del sistema. Use vistas en capas con búsqueda, filtrado y desglose. Evite cargar cada archivo y borde en un solo gráfico; la integridad sin jerarquía generalmente crea ruido.</p>
+    <p>Comienza con una pregunta específica y un área delimitada del sistema. Usa vistas en capas con búsqueda, filtrado y desglose. Evita cargar cada archivo y borde en un solo gráfico; la integridad sin jerarquía generalmente crea ruido.</p>
   </div>
   <div>
     <h4 class="font-bold text-gray-900 mb-2">¿Cuál es la diferencia entre un gráfico de código y un diagrama de arquitectura?</h4>
@@ -207,9 +207,9 @@ hideThumbnail: true
 <div class="h-px bg-gray-100 my-8"></div>
 
 <section>
-<h2 class="text-2xl font-bold text-[#1b30a7] mb-4">Comience con el sistema, no con el diagrama</h2>
+<h2 class="text-2xl font-bold text-[#1b30a7] mb-4">Comienza con el sistema, no con el diagrama</h2>
 <p class="mb-4">Un mapa de estructura, gráfico de dependencias, seguimiento en tiempo de ejecución y vista de arquitectura revelan una parte diferente de una base de código. El enfoque más sólido los combina en torno a la decisión que el equipo debe tomar, y conecta la evidencia de implementación con la intención que se espera que el sistema preserve.</p>
-<p>Vea cómo Think4Ever puede <a href="/code-to-design/" class="text-[#1b30a7] hover:underline font-medium">convertir un proyecto existente en un mapa de sistema compartido y revisable</a> antes de que comience el próximo cambio.</p>
+<p>Mira cómo Think4Ever puede <a href="/code-to-design/" class="text-[#1b30a7] hover:underline font-medium">convertir un proyecto existente en un mapa de sistema compartido y revisable</a> antes de que comience el próximo cambio.</p>
 </section>
 
 </div>

@@ -1,6 +1,6 @@
 ---
 title: "Se más productivo integrando tus IA´s."
-description: "Nos vendieron que el desarrollador más productivo genera más código. Descubra por qué la productividad real exige contexto arquitectónico y cómo Think4Ever lo lleva a LATAM."
+description: "Nos vendieron que el desarrollador más productivo genera más código. Descubre por qué la productividad real exige contexto arquitectónico y cómo Think4Ever lo lleva a LATAM."
 date: "21 de octubre de 2026"
 readTime: "4 min de lectura"
 category: "Productividad"
