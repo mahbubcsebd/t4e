@@ -126,3 +126,11 @@ All languages:
 - Register: **εσείς** (formal plural, lowercase). Buttons: imperative plural ("Ξεκινήστε", "Δημιουργήστε σχέδιο"). Modern standard Greek, monotonic (no polytonic accents).
 - Quotes: «…». Dash: en/em dash with spaces. Keep tonos on every stressed word (never drop accents); no accent on monosyllables except ή/πού/πώς where required.
 - Date: 10 Δεκεμβρίου 2026 (genitive month: Ιανουαρίου, Φεβρουαρίου, Μαρτίου, Απριλίου, Μαΐου, Ιουνίου, Ιουλίου, Αυγούστου, Σεπτεμβρίου, Οκτωβρίου, Νοεμβρίου, Δεκεμβρίου). Numbers: 1.000,50. readTime: "5 λεπτά ανάγνωσης".
+
+## bn Bangla (Bengali, Bangladesh standard)
+- Register: **আপনি** (formal, B2B). Standard Bangla (শুদ্ধ চলিত ভাষা), not Kolkata dialect words: write "সফটওয়্যার", "ডেভেলপার", not sadhu bhasha. Verbs in the আপনি form ("করুন", "শুরু করুন", "তৈরি করুন").
+- Buttons: polite imperative ("শুরু করুন", "ব্লুপ্রিন্ট তৈরি করুন"). Keep them short.
+- Digits: **Western digits 0-9** everywhere (numbers, prices, versions, dates), identical to English. Dates: "10 ডিসেম্বর, 2026" (comma after the month, as Intl bn-BD formats it; months: জানুয়ারি, ফেব্রুয়ারি, মার্চ, এপ্রিল, মে, জুন, জুলাই, আগস্ট, সেপ্টেম্বর, অক্টোবর, নভেম্বর, ডিসেম্বর). Number grouping: 1,000.50 (international, same as English). readTime: "5 মিনিটের পড়া".
+- Quotes: double quotation marks " ". Sentence end: "।" (danda), not ".". Keep "?" and "!". Comma ",". Never end a Bangla sentence with ".".
+- Technical terms that Bangladeshi developers say in English stay in English script (API, SDK, deploy, commit, repository, branch, prompt, token) unless the glossary gives a Bangla term. Do not coin literal Bangla words for them.
+- Fonts: Noto Sans Bengali. No spaces inside compounds that should be joined; keep Bangla grammar (SOV).

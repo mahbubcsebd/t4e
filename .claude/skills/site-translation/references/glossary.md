@@ -155,3 +155,20 @@ In es, "Blueprint vivo" and "plano vivo" are both used. Use "plano vivo" everywh
 | customer stories | ιστορίες πελατών |
 | tutorial | οδηγός |
 | What's New | Τι νέο υπάρχει |
+
+## bn (Bangla, proposed)
+
+| en | bn |
+|---|---|
+| living blueprint | জীবন্ত ব্লুপ্রিন্ট |
+| blueprint | ব্লুপ্রিন্ট |
+| coding agent | কোডিং এজেন্ট |
+| production-ready | প্রোডাকশন-রেডি |
+| co-developer | সহ-ডেভেলপার |
+| codebase | কোডবেস |
+| AI app builder | AI অ্যাপ বিল্ডার |
+| hardening | হার্ডেনিং (নিরাপত্তা শক্তিশালীকরণ) |
+| AI | AI |
+| customer stories | গ্রাহকদের গল্প |
+| tutorial | টিউটোরিয়াল |
+| What's New | নতুন কী |
