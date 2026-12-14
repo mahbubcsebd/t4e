@@ -1,0 +1,2237 @@
+{
+  "portalStart": {
+    "startHere": "ÎNCEPEȚI AICI",
+    "titleA": "Ce doriți să",
+    "titleB": "construiți?",
+    "subMobile": "Descrieți ideea. Noi o proiectăm, apoi o construim.",
+    "subDesktop": "Alegeți un traseu, spuneți-ne câteva lucruri și creați un cont — spațiul de lucru se deschide direct la acel pas, gata de lucru.",
+    "signup": "Continuați și creați cont",
+    "haveAccount": "Am deja un cont",
+    "haveAccountShort": "Aveți deja un cont?",
+    "signIn": "Autentificare",
+    "installApp": "Sau instalați aplicația",
+    "send": "Creați-mi blueprintul",
+    "orSignUp": "sau creați cont gratuit cu",
+    "google": "Google",
+    "email": "E-mail",
+    "finePre": "Continuând, acceptați",
+    "terms": "Termenii",
+    "finePost": "și",
+    "privacy": "Politica de confidențialitate",
+    "perk": "Plan gratuit cu 500 de credite",
+    "compactLine": "Plan gratuit cu 500 de credite · Fără card bancar · Folosit de EY, YogiFi și Insignian Homes",
+    "phrases": {
+      "p1": "Proiectați-vă sistemul",
+      "p2": "Generați-vă UX/UI-ul",
+      "p3": "Cartografiați-vă codul",
+      "p4": "Blueprint viu",
+      "p5": "Construiți cu AI-ul dumneavoastră",
+      "p6": "Auditați-vă codul"
+    },
+    "modeLabel": "Mod de construire",
+    "modes": {
+      "design": {
+        "eyebrow": "Intenție → Proiectarea sistemului",
+        "title": "Proiectați pornind de la intenție",
+        "description": "Descrieți ce doriți să construiți. Think4Ever îl transformă într-un blueprint ușor de revizuit, cu roluri, fluxuri de lucru, reguli și criterii de acceptare — apoi îl construiește.",
+        "promptLabel": "Ce doriți să construiți?",
+        "placeholder": "O aplicație de service în teren în care tehnicienii primesc lucrări, înregistrează piesele și închid comenzile de lucru",
+        "preparing": "Excelent — vă pregătim blueprintul. Creați un cont și hai să-l construim.",
+        "required": "Câmpul „Ce doriți să construiți” este obligatoriu."
+      },
+      "analyze": {
+        "eyebrow": "Cod → Înțelegere",
+        "title": "Analizați codul existent",
+        "description": "Aduceți un proiect real — acum, un URL public de GitHub; după autentificare, un ZIP sau un repository conectat. Îl importăm și cartografiem sistemul într-o vizualizare clară, ușor de revizuit.",
+        "promptLabel": "Descrieți zonele de interes ale proiectului sau URL-ul repository-ului",
+        "placeholder": "ex. https://github.com/owner/repository sau descrieți părțile din codebase pe care doriți să le înțelegeți și să le vizualizați...",
+        "preparing": "Excelent — vă cartografiem repository-ul. Creați un cont și hai să construim.",
+        "required": "Zonele de interes ale proiectului sau URL-ul repository-ului sunt obligatorii."
+      },
+      "harden": {
+        "eyebrow": "Cod → Gata de producție",
+        "title": "Securizarea pentru producție",
+        "description": "Importați codebase-ul, cartografiați sistemul, apoi agenți de revizuire îl auditează pe baza unei liste de verificare pentru producție: securitate, configurare, fiabilitate, date, observabilitate, deploy și altele.",
+        "promptLabel": "Descrieți preocupările specifice de securitate sau de arhitectură",
+        "placeholder": "ex. Listă de audit pentru securitate, configurare, fiabilitate, date, observabilitate și pregătirea pentru deploy...",
+        "preparing": "Excelent — vă pregătim revizuirea pentru producție. Creați un cont și hai să construim.",
+        "required": "Preocupările de securitate sau de arhitectură sunt obligatorii."
+      },
+      "prototype": {
+        "eyebrow": "Idee → Prototip funcțional",
+        "title": "Prototip rapid",
+        "description": "Descrieți ideea și primiți un prototip funcțional construit direct din partea de dezvoltare. Securizarea pentru producție și un design mai amplu pot veni ulterior.",
+        "promptLabel": "Ce ar trebui să facă prototipul?",
+        "placeholder": "Un tracker de obiceiuri cu serii zilnice și un ecran de recapitulare săptămânală",
+        "preparing": "Excelent — vă pregătim prototipul. Creați un cont și hai să construim.",
+        "required": "Descrierea a ceea ce ar trebui să facă prototipul este obligatorie."
+      }
+    },
+    "noCard": "Fără card bancar",
+    "seoH1": "Think4Ever transformă ideea sau codul dumneavoastră într-un blueprint viu.",
+    "seeHowItWorks": "Vedeți cum funcționează",
+    "proofPre": "Echipele de la",
+    "proofAnd": "și",
+    "proofPost": "proiectează înainte de a construi cu Think4Ever.",
+    "proofLink": "Citiți poveștile lor"
+  },
+  "nav": {
+    "productionHardeningShort": "Auditați și corectați codul generat de AI",
+    "language": "Limbă",
+    "product": "Produs",
+    "marketplace": "Marketplace",
+    "howItWorks": "Cum funcționează",
+    "howItWorksDesc": "Conectați, revizuiți, modificați",
+    "codeToDesign": "Cod → Design",
+    "codeToDesignDesc": "Din cod în reprezentări vizuale",
+    "designToCode": "Design → Cod",
+    "designToCodeDesc": "Transformați sistemele în cod real",
+    "integrations": "Integrări",
+    "resources": "Resurse",
+    "resourceLibrary": "Biblioteca de resurse",
+    "library": "Biblioteca de resurse",
+    "libraryDesc": "Explorați colecția noastră de resurse.",
+    "resourceLibraryDesc": "Explorați colecția noastră de resurse.",
+    "blog": "Blog",
+    "blogDesc": "Citiți cele mai noi știri și articole.",
+    "productVideos": "Videoclipuri despre produs",
+    "whitePapers": "Cărți albe și ghiduri",
+    "docs": "Documentație",
+    "faq": "Întrebări frecvente",
+    "faqDesc": "Întrebări frecvente.",
+    "tutorialsBack": "Înapoi la tutoriale",
+    "recommendedTutorials": "Tutoriale recomandate",
+    "pricing": "Prețuri",
+    "customers": "Clienți",
+    "more": "Mai mult",
+    "showcase": "Galerie",
+    "signIn": "Autentificare",
+    "startFree": "Începeți gratuit",
+    "docsMenu": {
+      "onboardingTitle": "Integrarea clienților",
+      "onboardingDesc": "1 - Primii pași cu Think4ever.",
+      "designerTitle": "Think4ever Designer",
+      "designerDesc": "7 - Învățați să cartografiați sisteme.",
+      "workspaceTitle": "Spațiul de lucru al clientului",
+      "workspaceDesc": "2 - Gestionarea spațiului de lucru",
+      "developerTitle": "Think4ever Developer",
+      "developerDesc": "8 - Ghid tehnic pentru dezvoltatori.",
+      "createProjectTitle": "Construiți un proiect nou",
+      "createProjectDesc": "3 - Creați-vă noul proiect.",
+      "mcpTitle": "Think MCP",
+      "mcpDesc": "9 - Claude, Codex și Cursor.",
+      "reverseEngTitle": "Inginerie inversă pentru un proiect existent",
+      "reverseEngDesc": "4 - Importați codebase-ul existent.",
+      "apiTitle": "Think API",
+      "apiDesc": "11 - Gestionați token-urile prin program.",
+      "productionHardeningTitle": "Securizare pentru producție",
+      "productionHardeningDesc": "5 - Evaluați cât de pregătit pentru producție este proiectul.",
+      "portalTitle": "Portalul Think4ever",
+      "portalDesc": "12 - Gestionați panoul echipei",
+      "marketplaceTitle": "Marketplace",
+      "marketplaceDesc": "6 - Găsiți freelanceri, angajați sau fiți angajat.",
+      "vscodeTitle": "Plugin pentru VS Code",
+      "vscodeDesc": "13 - Accesați T4E direct în VS Code.",
+      "gapAnalysisTitle": "Analiza lacunelor",
+      "gapAnalysisDesc": "10 - Vedeți ce este construit și ce lipsește.",
+      "versionControlTitle": "Controlul versiunilor",
+      "versionControlDesc": "14 - Conectați un repository și lucrați cu branch-uri."
+    },
+    "tutorialsMenu": {
+      "title": "Tutoriale",
+      "designInThink": {
+        "title": "Proiectați în Think, programați în Claude",
+        "desc": "Conectați Claude Code și construiți-vă proiectul"
+      },
+      "designInThinkCodex": {
+        "title": "Proiectați în Think, programați în Codex",
+        "desc": "Conectați OpenAI Codex și construiți-vă proiectul"
+      },
+      "vibeCodedProductionReady": {
+        "title": "Aduceți aplicațiile „vibe-coded” la nivel de producție",
+        "desc": "Securizați și auditați codul generat de AI pentru mediul enterprise"
+      },
+      "addCoDevelopers": {
+        "title": "Adăugați codezvoltatori și colaboratori",
+        "desc": "Adăugați membri ai echipei ca utilizatori ai companiei"
+      },
+      "turnExistingCode": {
+        "title": "Transformați codul existent într-un blueprint viu",
+        "desc": "Analizați repository-ul și creați artefacte de design"
+      },
+      "buildFromIntent": {
+        "title": "Construiți o aplicație pornind de la intenție",
+        "desc": "Porniți de la un rezultat de business pentru a construi o aplicație"
+      },
+      "designArtifactsGuide": {
+        "title": "Puneți blueprintul la treabă",
+        "desc": "Cum folosiți artefactele de design Think4Ever pe tot ciclul SDLC"
+      },
+      "moveRocketApp": {
+        "title": "Mutați aplicația Rocket în Think4Ever",
+        "desc": "Aduceți codul din Rocket și publicați-l înainte de 31 dec."
+      },
+      "moveAnythingApp": {
+        "title": "Mutați aplicația Anything în Think4Ever",
+        "desc": "Aduceți aplicația Anything și înregistrările ei Postgres"
+      },
+      "postQuantumMigration": {
+        "title": "Migrarea securității post-cuantice",
+        "desc": "Găsiți și înlocuiți criptografia vulnerabilă la atacuri cuantice"
+      }
+    },
+    "apps": "Aplicații",
+    "whatsNew": "Noutăți",
+    "whatsNewDesc": "Fiecare funcție nouă, lună de lună."
+  },
+  "hero": {
+    "eyebrow": "Codul vechi sau codul generat de AI creează puncte oarbe pe care nimeni nu le vede.",
+    "titlePrefix": "Înțelegeți sistemul. ",
+    "titleHighlight": "Modificați-l cu încredere.",
+    "subtitle": "Transformați un codebase într-o hartă a sistemului, comună și ușor de revizuit, în câteva minute — apoi păstrați fiecare modificare aliniată cu intenția business.",
+    "ctaPrimary": "Analizați un proiect →",
+    "ctaSecondary": "Vedeți demonstrația ↗",
+    "micro": "Fără card bancar · Păstrați instrumentele de programare existente",
+    "cardOneBadge": "COD → DESIGN",
+    "cardOneTitle": "Înțelegeți și vizualizați-vă sistemul.",
+    "cardOneRepoTag": "PROIECT EXISTENT",
+    "cardOneRepoName": "appointment-platform",
+    "cardOneBlueprintTag": "BLUEPRINT VIU",
+    "cardOneBlueprintName": "Sistemul conectat",
+    "cardTwoBadge": "DESIGN → COD",
+    "cardTwoTitle": "Construiți sisteme fidele intenției business.",
+    "cardTwoIntentTag": "OBIECTIV APROBAT",
+    "cardTwoIntentName": "Rambursările rămân ușor de revizuit și vizibile pentru client.",
+    "cardTwoImplTag": "IMPLEMENTARE",
+    "cardTwoImplName": "Regulă, flux de lucru și criterii de acceptare",
+    "cardTwoStatus": "✓ obiectiv respectat",
+    "tabOne": "COD → DESIGN",
+    "tabTwo": "DESIGN → COD",
+    "cardOneFooter": "Harta vie a repository-ului, sincronizată în timp real",
+    "cardTwoFooter": "Intenția aprobată este impusă înainte de execuția codului",
+    "nodeBooking": "Rezervări",
+    "nodePayments": "Plăți",
+    "nodeRefundRule": "Regula de rambursare",
+    "nodeUI": "UI",
+    "watchDemo": "Vedeți demonstrația"
+  },
+  "problem": {
+    "layerCode": "Cod",
+    "layerWorkflows": "Fluxuri de lucru",
+    "layerDecisions": "Decizii",
+    "eyebrow": "Decalajul de context",
+    "title": "AI-ul scrie cod mai repede decât îl poate înțelege echipa dumneavoastră. La fiecare sprint,",
+    "card1Tag": "Contextul se resetează",
+    "card1Title": "Fiecare sarcină pornește din fragmente",
+    "card1Desc": "Fiecare sesiune a unui agent reconstruiește doar o parte din sistem.",
+    "card2Tag": "Echipele văd imagini diferite",
+    "card2Title": "Cunoștințele sunt răspândite în locuri diferite",
+    "card2Desc": "Codul, fluxurile de lucru și deciziile de business se îndepărtează unele de altele.",
+    "card3Tag": "Impactul apare târziu",
+    "card3Title": "O modificare locală devine o modificare de sistem",
+    "card3Desc": "O singură decizie poate schimba API-uri, date, fluxuri de lucru, UI și teste.",
+    "titleHighlight": "decalajul crește."
+  },
+  "productModel": {
+    "eyebrow": "Blueprintul viu",
+    "title": "Un singur sistem.",
+    "subtitle": "Arhitectură pentru inginerie. Fluxuri de lucru pentru operațiuni. Reguli de business pentru produs. Un singur model conectat dedesubt.",
+    "persp1Tag": "INGINERIE",
+    "persp1Title": "Arhitectură și dependențe",
+    "persp2Tag": "PRODUS",
+    "persp2Title": "Trasee ale utilizatorilor și reguli de business",
+    "persp3Tag": "OPERAȚIUNI",
+    "persp3Title": "Fluxuri de lucru și excepții",
+    "persp4Tag": "ARHITECTURĂ ȘI DATE",
+    "persp4Title": "Servicii, API-uri și fluxuri de informații",
+    "centerTag": "BLUEPRINT VIU",
+    "centerTitle": "Context comun care rămâne alături de sistem.",
+    "titleHighlight": "Fiecare perspectivă.",
+    "carousel": [
+      {
+        "title": "Ecrane și navigare",
+        "description": "Fiecare ecran al aplicației pe o singură hartă vizuală, cu traseele de navigare dintre ele. Faceți clic ulterior pe orice ecran pentru a-l rafina sau pentru a-i proiecta interfața."
+      },
+      {
+        "title": "Fluxuri de business",
+        "description": "Fluxuri pas cu pas care arată cum circulă munca prin aplicație — rezervări, aprobări, escaladări — pentru ca toți să fie de acord cu procesul înainte ca acesta să fie construit."
+      },
+      {
+        "title": "Obiecte de date",
+        "description": "Modelul complet de date: fiecare entitate cu câmpurile ei și relațiile dintre obiecte. Mai târziu, acesta devine baza de date reală."
+      },
+      {
+        "title": "Roluri și permisiuni",
+        "description": "Cine poate vedea și face ce — fiecare rol de utilizator cu drepturile lui de acces, asociat ecranelor și acțiunilor."
+      },
+      {
+        "title": "Reguli de business",
+        "description": "Politicile și constrângerile pe care aplicația le impune automat — validări, limite, calcule și condiții."
+      },
+      {
+        "title": "Integrări",
+        "description": "Sistemele externe cu care comunică aplicația — plăți, e-mail, mesagerie, API-uri terțe — și locul în care se conectează fiecare."
+      },
+      {
+        "title": "Arhitectură funcțională",
+        "description": "Un document-afiș cu privire de ansamblu asupra întregii soluții, generat automat imediat după concept — gata de partajat cu echipa."
+      },
+      {
+        "title": "Endpoint-uri API",
+        "description": "Contractul serviciilor: fiecare endpoint API cu metoda, calea, cererea și răspunsul — puntea dintre ecrane și date."
+      },
+      {
+        "title": "Stări și ciclu de viață",
+        "description": "Cum trec obiectele-cheie de la o stare la alta — o rezervare de la solicitată la confirmată și apoi finalizată — cu tranzițiile și persoanele care le pot declanșa."
+      },
+      {
+        "title": "Evenimente și joburi",
+        "description": "Mecanismele din fundal: joburi programate, notificări și reacții declanșate de evenimente, care mențin aplicația în funcțiune fără ca cineva să facă clic."
+      },
+      {
+        "title": "Cerințe",
+        "description": "Definiți funcțiile MVP (Minimum Viable Product) și rolurile utilizatorilor."
+      },
+      {
+        "title": "Concept",
+        "description": "Împarte cerințele în Blocuri de concept individuale."
+      },
+      {
+        "title": "Designuri UI",
+        "description": "Vizualizați și explorați designurile UI generate pentru conceptele dumneavoastră."
+      },
+      {
+        "title": "Rezumatul conceptului",
+        "description": "Vedere de ansamblu asupra sistemului"
+      },
+      {
+        "title": "Mediu și configurare",
+        "description": "Parametrii de mediu și de configurare ai sistemului"
+      },
+      {
+        "title": "Documentația software",
+        "description": "Gestionați documentația cerințelor pentru proiectul dumneavoastră."
+      },
+      {
+        "title": "Conectare MCP și instrumente",
+        "description": "Conectați clienți AI la această platformă prin Model Context Protocol"
+      },
+      {
+        "title": "MCP — instrumente și testare",
+        "description": "Conectați clienți AI la această platformă prin Model Context Protocol"
+      },
+      {
+        "title": "Harta structurii proiectului",
+        "description": "Vedere de ansamblu asupra întregului proiect"
+      }
+    ]
+  },
+  "values": {
+    "card1Tag": "Claritate",
+    "card1Title": "Vedeți cum funcționează întregul sistem.",
+    "card1Desc": "Oferiți fiecărui rol vizualizarea de care are nevoie, legată de aceeași sursă de înțelegere.",
+    "card2Tag": "Coerență",
+    "card2Title": "Păstrați fiecare modificare fidelă intenției.",
+    "card2Desc": "Comparați implementarea propusă cu regulile de business aprobate și vedeți impactul ei asupra întregului sistem.",
+    "card3Tag": "Control",
+    "card3Title": "Alegeți cum se face munca.",
+    "card3Desc": "Păstrați contextul revizuit consecvent între instrumentele de programare, modele și mediile de execuție.",
+    "compatTitle": "Păstrați-vă instrumentele de programare.",
+    "compatDesc": "Partajați același context revizuit cu Claude Code, Codex, Cursor, Windsurf și alți clienți MCP."
+  },
+  "coherence": {
+    "eyebrow": "Coerența în acțiune",
+    "titlePrefix": "Aprobați intenția. ",
+    "titleHighlight": "Vedeți impactul înainte de execuție.",
+    "subtitle": "Vedeți când o modificare propusă intră în conflict cu o regulă aprobată — și ce altceva afectează.",
+    "approvedTag": "INTENȚIE DE BUSINESS APROBATĂ",
+    "approvedTitle": "Expediați comenzile numai după confirmarea plății.",
+    "approvedDesc": "",
+    "proposedTag": "IMPLEMENTARE PROPUSĂ",
+    "proposedTitle": "Trimiteți comenzile spre expediere imediat ce se finalizează plata.",
+    "proposedDesc": "",
+    "alertTag": "VERIFICARE DE COERENȚĂ",
+    "alertTitle": "Această modificare intră în conflict cu intenția aprobată.",
+    "alertDesc": "Rezolvați decizia înainte de execuție.",
+    "impactTag": "IMPACTUL MODIFICĂRII",
+    "impactTitle": "Afectat de această modificare",
+    "nodes": [
+      "Politica de rambursare",
+      "API-ul de plăți",
+      "UI pentru client",
+      "Notificări",
+      "Teste de acceptare"
+    ]
+  },
+  "persistent": {
+    "eyebrow": "Context persistent pentru oameni și agenți",
+    "title": "Înțelegeți în Think4Ever. Programați oriunde.",
+    "subtitle": "Oferiți fiecărui agent de programare același context de sistem revizuit."
+  },
+  "howItWorks": {
+    "eyebrow": "Cum funcționează",
+    "title": "Conectați. Revizuiți.",
+    "step1Num": "PASUL 1",
+    "step1Title": "Conectați",
+    "step1Desc": "Legați un repository sau încărcați un proiect.",
+    "step2Num": "PASUL 2",
+    "step2Title": "Revizuiți",
+    "step2Desc": "Validați harta sistemului împreună cu oamenii care îl cunosc.",
+    "step3Num": "PASUL 3",
+    "step3Title": "Modificați",
+    "step3Desc": "Construiți în Think4Ever sau duceți contextul aprobat în agentul dumneavoastră de programare.",
+    "titleHighlight": "Modificați."
+  },
+  "demo": {
+    "eyebrow": "Vedeți produsul",
+    "title": "Vedeți Think4Ever la lucru în",
+    "subtitle": "Vedeți cum un proiect existent devine un model de sistem ce poate fi inspectat, apoi cum intenția revizuită a sistemului ghidează implementarea.",
+    "btnCodeToDesign": "Cod → Design",
+    "btnDesignToCode": "Design → Cod",
+    "titleHighlight": "ambele direcții."
+  },
+  "cta": {
+    "title": "Încărcați codebase-ul de care vă este teamă.",
+    "subtitle": "În câteva minute veți vedea cum funcționează de fapt — și ce ar atinge fiecare modificare.",
+    "btn": "Analizați un proiect →"
+  },
+  "footer": {
+    "legal": "Aspecte juridice și confidențialitate",
+    "privacy": "Confidențialitate",
+    "terms": "Termeni",
+    "contact": "Contact",
+    "faq": "Întrebări frecvente",
+    "trust": "Încredere și securitate",
+    "copyright": "© 2026 Think4Ever™"
+  },
+  "howItWorksPage": {
+    "heroEyebrow": "Cum funcționează",
+    "heroTitlePrefix": "De la cod la înțelegere comună ",
+    "heroTitleHighlight": "și la modificări coerente.",
+    "heroSubtitle": "Conectați un proiect existent sau definiți ce trebuie construit. Revizuiți o singură hartă a sistemului, apoi modificați-l cu un context comun.",
+    "heroCtaPrimary": "Începeți gratuit →",
+    "heroCtaSecondary": "Explorați Cod → Design",
+    "heroMicro": "Fără card bancar · Păstrați editorul, stack-ul și instrumentele de programare",
+    "twoWaysEyebrow": "Două moduri de a începe",
+    "twoWaysTitle": "Porniți de la cod sau de la intenție.",
+    "twoWaysSubtitle": "Ambele trasee duc la un singur blueprint viu: context comun pentru oameni și agenți de programare.",
+    "explorePath1": "Explorați Cod → Design",
+    "explorePath2": "Explorați Design → Cod",
+    "path1Tag": "Cod → Design",
+    "path1Title": "Analizați un proiect existent",
+    "path1Desc": "Conectați un repository sau încărcați un proiect. Think4Ever cartografiază structura, dependențele, fluxurile de lucru și regulile.",
+    "path1Pills": [
+      "arhitectură",
+      "dependențe",
+      "fluxuri de business"
+    ],
+    "path1BlogLink": "Vedeți cele cinci vizualizări de care au nevoie inginerii înainte de a modifica un codebase",
+    "path2Tag": "Design → Cod",
+    "path2Title": "Definiți un sistem nou",
+    "path2Desc": "Stabiliți obiectivele, rolurile, fluxurile de lucru, regulile și criteriile de acceptare înainte de cod.",
+    "path2Pills": [
+      "intenție de business",
+      "decizii",
+      "criterii de acceptare"
+    ],
+    "controlEyebrow": "Punctul de control",
+    "controlTitle": "Aprobați intenția. Vedeți impactul înainte de execuție.",
+    "controlSubtitle": "Comparați implementarea propusă cu regulile aprobate și aflați ce altceva afectează modificarea.",
+    "controlList": [
+      "Faceți vizibile ipotezele ascunse",
+      "Rezolvați conflictele dintre intenție și implementare",
+      "Oferiți agenților de programare un context solid"
+    ],
+    "approvedTag": "Regulă de business aprobată",
+    "approvedRule": "Rambursările necesită revizuire în 24 de ore",
+    "divergence": "Implementarea propune 48 de ore — este necesară revizuirea",
+    "proofPills": [
+      "Decizie umană",
+      "Criterii actualizate",
+      "Context pentru agent"
+    ],
+    "ctaTitle": "Începeți cu un singur proiect real.",
+    "ctaSubtitle": "Vedeți sistemul din spatele codului înainte de a cere unui agent să-l modifice.",
+    "metaTitle": "Cum funcționează Think4Ever — de la cod sau intenție la blueprint viu",
+    "metaDesc": "Vedeți cum Think4Ever leagă codul de design: porniți de la un codebase existent sau de la intenția de business, creați un blueprint viu și ghidați cu precizie modificările făcute de AI."
+  },
+  "codeToDesignPage": {
+    "metaTitle": "Vizualizați orice codebase: diagrame de arhitectură din cod | Think4Ever",
+    "metaDesc": "Importați un repository și primiți o hartă mereu actualizată a arhitecturii, dependențelor, fluxurilor de lucru și regulilor de business. Înțelegeți orice codebase în câteva minute.",
+    "heroEyebrow": "Cod → Design",
+    "heroTitlePrefix": "Înțelegeți și vizualizați orice codebase ",
+    "heroTitleHighlight": "în câteva minute.",
+    "heroSubtitle": "Transformați fișierele într-o hartă comună a sistemului — arhitectură, fluxuri de lucru, dependențe și reguli de business — înainte ca cineva să modifice codul.",
+    "heroCtaPrimary": "Începeți gratuit →",
+    "heroCtaSecondary": "Vedeți demonstrația produsului ↗",
+    "seeSystemEyebrow": "Vedeți sistemul",
+    "seeSystemTitle": "Vedeți sistemul — nu încă un rezumat al codului.",
+    "seeSystemSubtitle": "Think4Ever leagă structura și comportamentul răspândite în repository într-un singur model ușor de revizuit.",
+    "seeSystemLinkText": "Aflați ce ar trebui să arate o vizualizare eficientă a unui codebase",
+    "seeSystemList": [
+      "Arhitectură și granițele serviciilor",
+      "Dependențe și circulația datelor",
+      "Fluxuri și reguli de business",
+      "Impactul modificărilor asupra întregului sistem"
+    ],
+    "whereHelpsEyebrow": "Unde ajută",
+    "whereHelpsTitle": "Înțelegeți impactul unei modificări înainte de a o face.",
+    "card1Tag": "Integrare în echipă",
+    "card1Title": "Vă orientați mai repede",
+    "card1Desc": "Oferiți inginerilor o hartă a sistemului în locul unei noi runde de arheologie prin repository.",
+    "card2Tag": "Modernizare",
+    "card2Title": "Dezvăluiți impactul asupra întregului sistem",
+    "card2Desc": "Vedeți dependențele, fluxurile de lucru și regulile pe care le poate atinge o modificare propusă.",
+    "card3Tag": "Pregătire pentru agenți",
+    "card3Title": "Dați agenților sistemul",
+    "card3Desc": "Duceți contextul de sistem revizuit în agentul de programare pe care echipa dumneavoastră îl folosește deja.",
+    "quote": "Înțelegerea generată devine utilă atunci când echipa o poate inspecta, corecta și folosi pentru a ghida următoarea modificare.",
+    "proofPills": [
+      "Accesul la repository este verificat",
+      "Revizuire umană",
+      "Păstrați editorul și stack-ul"
+    ],
+    "ctaTitle": "Nu mai ghiciți cum funcționează proiectul.",
+    "ctaSubtitle": "Conectați un proiect real și revizuiți sistemul din spatele codului."
+  },
+  "designToCodePage": {
+    "coherenceObjectiveTag": "Obiectiv aprobat",
+    "coherenceObjective": "Rambursările rămân ușor de revizuit și vizibile pentru client.",
+    "coherenceBadge": "Blueprint aprobat",
+    "metaTitle": "Dezvoltare bazată pe specificații pentru Claude Code, Codex și Cursor | Think4Ever",
+    "metaDesc": "Transformați intenția de business aprobată într-o specificație vie, apoi construiți cu Think4Ever sau cu propriul agent de programare prin Think MCP.",
+    "heroEyebrow": "Design → Cod",
+    "heroTitlePrefix": "Transformați intenția aprobată în ",
+    "heroTitleHighlight": "implementare coerentă.",
+    "heroSubtitle": "Definiți ce trebuie să fie adevărat, revizuiți împreună cu cei care răspund de aceasta, apoi construiți cu un context comun.",
+    "heroCtaPrimary": "Începeți gratuit →",
+    "heroCtaSecondary": "Vedeți demonstrația produsului ↗",
+    "coherenceEyebrow": "Coerență",
+    "coherenceTitle": "Agenții au nevoie de mai mult decât un prompt.",
+    "coherenceSubtitle": "Oferiți-le reguli aprobate, relații și criterii de acceptare înainte de începerea implementării.",
+    "coherenceList": [
+      "Revizuiți obiectivele și regulile de business",
+      "Explicitați deciziile de arhitectură",
+      "Legați criteriile de acceptare de implementare",
+      "Rezolvați divergențele înainte de execuție"
+    ],
+    "handoffEyebrow": "Un transfer revizuit",
+    "handoffTitle": "Aprobați sistemul. Construiți în instrumentul ales.",
+    "step1Num": "01",
+    "step1Title": "Definiți intenția",
+    "step1Desc": "Stabiliți obiectivul, rolurile, fluxurile de lucru, regulile și criteriile de acceptare.",
+    "step2Num": "02",
+    "step2Title": "Revizuiți sistemul",
+    "step2Desc": "Lăsați echipa de inginerie și responsabilii de business să aprobe același sistem înainte ca vreun cod să devină singurul adevăr.",
+    "step3Num": "03",
+    "step3Title": "Modificați cu context",
+    "step3Desc": "Construiți în Think4Ever sau duceți contextul aprobat într-un agent de programare compatibil MCP.",
+    "ctaTitle": "Oferiți agentului de programare întregul sistem.",
+    "ctaSubtitle": "Începeți cu obiectivul. Revizuiți blueprintul. Apoi construiți."
+  },
+  "integrationsPage": {
+    "metaTitle": "Integrări — Think4Ever MCP, agenți de programare și instrumente pentru dezvoltatori",
+    "metaDesc": "Duceți contextul de sistem revizuit din Think4Ever în Claude Code, Codex, Cursor, Windsurf și alte instrumente compatibile MCP.",
+    "heroEyebrow": "Integrări",
+    "heroTitlePrefix": "Oferiți fiecărui agent de programare ",
+    "heroTitleHighlight": "același context de sistem.",
+    "heroSubtitle": "Păstrați înțelegerea stabilă chiar dacă agenții, modelele și editoarele se schimbă.",
+    "heroCtaPrimary": "Începeți gratuit →",
+    "heroCtaSecondary": "Vedeți ghidurile de integrare ↗",
+    "chooseEyebrow": "Alegeți conexiunea",
+    "chooseTitle": "Contextul ar trebui să dureze mai mult decât sesiunea agentului.",
+    "card1Tag": "Think MCP",
+    "card1Title": "Context de sistem prin MCP",
+    "card1Desc": "Expuneți blueprintul revizuit clienților MCP compatibili înainte ca aceștia să planifice sau să modifice cod.",
+    "card1List": [
+      "Claude Code",
+      "Codex",
+      "Cursor și Windsurf"
+    ],
+    "card2Tag": "VS Code",
+    "card2Title": "Înțelegere direct în editor",
+    "card2Desc": "Aduceți harta sistemului mai aproape de munca de dezvoltare prin extensia Think4Ever.",
+    "card2List": [
+      "Rămâneți în editorul actual",
+      "Folosiți contextul revizuit",
+      "Fără a înlocui fluxul de lucru"
+    ],
+    "card3Tag": "Think API",
+    "card3Title": "Conectați-vă fluxul de lucru",
+    "card3Desc": "Folosiți API-urile și punctele de integrare Think4Ever pentru a conecta proiecte, instrumente și procese enterprise.",
+    "card3List": [
+      "Fluxuri de lucru personalizate",
+      "Sisteme de proiect",
+      "Integrare enterprise"
+    ],
+    "modelsEyebrow": "Alegerea modelului",
+    "modelsTitle": "Alegeți modelele fără a pierde sistemul.",
+    "modelsSubtitle": "Păstrați contextul revizuit independent de orice model sau harness; folosiți modele de frontieră sau cu ponderi deschise acolo unde se potrivesc.",
+    "model1Tag": "De frontieră",
+    "model1Title": "Raționament profund",
+    "model1Desc": "Folosiți-le acolo unde contează ambiguitatea și judecata la nivel de sistem.",
+    "model2Tag": "Ponderi deschise",
+    "model2Title": "Muncă repetabilă",
+    "model2Desc": "Folosiți-le acolo unde sarcina și controalele operaționale permit acest lucru.",
+    "ctaTitle": "Păstrați-vă instrumentele. Îmbunătățiți-le contextul.",
+    "ctaSubtitle": "Conectați un proiect, revizuiți blueprintul și duceți-l în fluxul dumneavoastră de programare."
+  },
+  "discoverRole": {
+    "eyebrow": "Pentru cine este",
+    "title": "Descoperiți-vă",
+    "highlight": "rolul",
+    "coverCount": "6",
+    "coverWord": "roluri",
+    "coverText": "care au nevoie de Think4Ever, dar încă nu știu acest lucru.",
+    "coverCta": "Găsiți-l pe al dumneavoastră",
+    "roleLabel": "Rol",
+    "useLabel": "Cum folosesc Think4Ever",
+    "roles": [
+      {
+        "name": "Manageri de produs",
+        "who": "Product owneri, analiști de business, manageri de livrare",
+        "desc": "Aprobați intenția. Aflați că a fost construită.",
+        "question": "„Va corespunde ce se livrează cu ce am aprobat?”",
+        "openFirst": [
+          "Cerințe",
+          "Fluxuri de business",
+          "Reguli de business",
+          "Designuri UI"
+        ],
+        "routine": [
+          "Aprobați cerințele și debifați ce nu intră în domeniul de aplicare.",
+          "Parcurgeți fluxurile principale și navigați prin previzualizarea UI împreună cu părțile interesate.",
+          "Revizuiți severitatea fiecărei reguli și comportamentul la încălcare, apoi aprobați planul de construire pe faze."
+        ],
+        "outcome": "Ce se livrează corespunde cu ce a fost aprobat, cu mai puține surprize târzii și o legătură trasabilă de la regulă la cod.",
+        "caption": "Revizuirea cerințelor în Think4Ever: obiective, roluri de utilizatori și epice, fiecare bifabilă."
+      },
+      {
+        "name": "Dezvoltatori",
+        "who": "Ingineri care lucrează cu Claude Code, Cursor, Codex și alți agenți",
+        "desc": "Nu mai explicați produsul de la zero fiecărui agent.",
+        "question": "„De ce explic din nou acest produs fiecărui agent?”",
+        "openFirst": [
+          "Harta conceptului și rezumate",
+          "Obiecte de date",
+          "Reguli de business",
+          "Designuri UI"
+        ],
+        "routine": [
+          "Conectați o singură dată Claude Code, Cursor sau Codex la proiect, prin MCP.",
+          "Cereți agentului să preia conceptul, schema și regulile înainte de a scrie cod.",
+          "Într-un repository moștenit, citiți mai întâi rezumatele blocurilor și fluxurile."
+        ],
+        "outcome": "Mai puține prompturi repetate și refaceri, agenți care nu mai inventează scheme și integrare în cod necunoscut fără a-l citi linie cu linie, în editorul pe care îl folosiți deja.",
+        "caption": "Think MCP Server care oferă blueprintul către VS Code, Cursor, Codex, Gemini CLI și Claude Code."
+      },
+      {
+        "name": "Arhitecți software",
+        "who": "Arhitecți și tech leads",
+        "desc": "Arhitectura dumneavoastră, impusă tuturor agenților.",
+        "question": "„Cum păstrez designul intact când zece agenți scriu cod?”",
+        "openFirst": [
+          "Arhitectură tehnică",
+          "Obiecte de date",
+          "Hărți de integrare",
+          "Harta conceptului"
+        ],
+        "routine": [
+          "Revizuiți arhitectura pe straturi și ERD-ul înainte de începerea construirii.",
+          "Conectați agenții echipei prin MCP, astfel încât toți să citească aceleași contracte.",
+          "Verificați impactul în blueprint înainte de a aproba o modificare și rulați securizarea înainte de fiecare lansare."
+        ],
+        "outcome": "O arhitectură impusă, nu doar documentată, și refactorizare și modernizare sigură a sistemelor vechi.",
+        "caption": "Arhitectură tehnică pe straturi, fiecare bloc legat de fișierele sale sursă."
+      },
+      {
+        "name": "Lideri de business",
+        "who": "CEO, CIO, CTO, CFO",
+        "desc": "Scalați dezvoltarea cu AI fără a pierde controlul asupra a ceea ce se construiește.",
+        "question": "„Obținem control și randament din ceea ce cheltuim pe dezvoltarea cu AI?”",
+        "openFirst": [
+          "Raport de pregătire pentru producție",
+          "Documente de cerințe",
+          "Fazele roadmap-ului"
+        ],
+        "routine": [
+          "Verificați scorul și nota de pregătire pentru fiecare versiune candidată.",
+          "Citiți Rezumatul conceptului pentru programele pe care le sponsorizați.",
+          "Cereți fazele roadmap-ului înainte de buget, nu după."
+        ],
+        "outcome": "O evidență unică și guvernată, comună echipelor, furnizorilor și agenților, cunoștințe care rămân în companie și dovezi gata atunci când le cer auditorii sau clienții.",
+        "caption": "Raport de pregătire pentru producție cu scor de pregătire 57 și verificări eșuate, cu avertismente și reușite."
+      },
+      {
+        "name": "Parteneri de consultanță",
+        "who": "Integratori de sisteme și parteneri de livrare",
+        "desc": "De la kickoff la predare, fără a pierde contextul.",
+        "question": "„Cum livrez un rezultat guvernat și îl predau curat?”",
+        "openFirst": [
+          "Arhitectură funcțională",
+          "Documente de cerințe",
+          "Plan de construire"
+        ],
+        "routine": [
+          "Cartografiați sistemul existent al clientului în prima săptămână.",
+          "Stabiliți domeniul și fazele în blueprint, nu în prezentări.",
+          "Predați blueprintul și specificațiile reconstruite împreună cu codul."
+        ],
+        "outcome": "O metodă de livrare repetabilă, pe care o puteți vinde ca rezultat: înțelegeți, codificați, construiți, guvernați. Cunoștințele trec la client, în loc să plece odată cu echipa.",
+        "caption": "Plan de construire ușor de revizuit: fiecare pas numește paginile, API-urile și datele pe care le construiește și agentul care le construiește."
+      },
+      {
+        "name": "Asigurarea calității (QA)",
+        "who": "QA, securitate, riscuri și conformitate",
+        "desc": "Revizuiți sistemul, nu doar modificările de cod.",
+        "question": "„Ce trebuia să facă acest lucru și pot dovedi că o face?”",
+        "openFirst": [
+          "Fluxuri de business",
+          "Reguli de business",
+          "Roluri și permisiuni",
+          "Raport de pregătire"
+        ],
+        "routine": [
+          "Deduceți cazuri de test din căile de eșec ale fluxurilor și din încălcările regulilor.",
+          "Testați accesul pe rând, pentru fiecare rol, față de matricea de permisiuni.",
+          "Folosiți diagramele fluxurilor de date, diagramele de securitate și raportul de securizare ca dovezi de revizuire."
+        ],
+        "outcome": "Documentație, fluxuri de date și reguli legate pentru cod pe care nu l-ați scris dumneavoastră, iar constatările sunt ordonate după severitate, nu îngropate într-un jurnal de scanare.",
+        "caption": "Reguli de business în limbaj simplu și ca expresii, cu severitate și ce se întâmplă la încălcare."
+      }
+    ],
+    "sub": "Un singur blueprint viu, șase moduri de a intra. Cerințele, fluxurile, regulile, datele, arhitectura și ecranele rămân conectate, iar fiecare rol pornește de la vizualizarea care răspunde propriei întrebări.",
+    "coverBody": "De la sponsorul care dă aprobarea până la agentul care scrie codul, toți lucrează din aceeași evidență revizuită.",
+    "guideLink": "Citiți: Puneți blueprintul la treabă",
+    "panelAlt": "Rezumat Concept Ready: 75 de elemente de blueprint create dintr-un singur paragraf de intenție",
+    "moreLabel": "Vedeți primul lor clic",
+    "openFirstLabel": "În blueprintul viu, deschideți mai întâi",
+    "routineLabel": "O rutină scurtă",
+    "outcomeLabel": "Ce obțin",
+    "startFree": "Începeți gratuit",
+    "fullPlaybook": "Ghid complet",
+    "close": "Închideți"
+  },
+  "pricingPage": {
+    "metaTitle": "Prețuri Think4Ever — fără abonament, plătiți pentru ce folosiți",
+    "metaDesc": "Prețuri Think4Ever: începeți gratuit, fără abonament. 90 de credite pe lună pentru fiecare proiect păstrat, plus AI-ul pe care îl folosiți. Think New pentru utilizatori singuri, Think Big pentru până la 25 de persoane.",
+    "heroEyebrow": "Prețuri",
+    "heroTitlePrefix": "Începeți cu proiectul de care ",
+    "heroTitleHighlight": "vă este teamă să vă atingeți",
+    "heroSubtitle": "Analizați un sistem, revizuiți blueprintul și vedeți impactul modificărilor. Începeți gratuit, apoi cumpărați credite pe măsură ce aveți nevoie. Construiți singur cu Think New sau aduceți întreaga echipă într-un singur spațiu de lucru cu Think Big.",
+    "heroNoFee": "Fără abonament. Plătiți pentru proiectele pe care le păstrați și pentru AI-ul pe care îl folosiți.",
+    "heroCtaPrimary": "Începeți gratuit →",
+    "heroMicro": "Nu este nevoie de card bancar pentru planul gratuit",
+    "noFee": "Fără taxe lunare de abonament",
+    "plan1Tag": "THINK FREE",
+    "plan1Name": "Think Free",
+    "plan1Price": "Gratuit",
+    "plan1Desc": "Construiți, extindeți sau modernizați ceva real înainte de a cheltui un ban.",
+    "plan1Limits": [
+      {
+        "val": "1",
+        "label": "Utilizator"
+      },
+      {
+        "val": "1",
+        "label": "Proiect"
+      },
+      {
+        "val": "500",
+        "label": "Credite"
+      }
+    ],
+    "plan1List": [
+      "500 de credite de orchestrare, o singură dată",
+      "Primul dumneavoastră proiect este gratuit",
+      "Construiți de la zero, extindeți ce aveți, modernizați sisteme vechi",
+      "Conectați Claude Code, Cursor sau Codex prin MCP",
+      "BYOK (aduceți-vă propriul model)",
+      "Treceți la un plan superior când depășiți limitele gratuite"
+    ],
+    "plan1Btn": "Începeți gratuit",
+    "plan2Tag": "THINK NEW",
+    "plan2Badge": "POPULAR",
+    "plan2Name": "Think New",
+    "plan2Price": "$0.05/credit",
+    "plan2Desc": "Pentru dezvoltatori individuali, freelanceri și fondatori de startup-uri.",
+    "plan2FeeNote": "Plătiți pentru proiectele pe care le păstrați și pentru AI-ul pe care îl folosiți. Fiecare proiect: 90 de credite pe lună ($4.50)",
+    "plan2Limits": [
+      {
+        "val": "1",
+        "label": "Utilizator"
+      },
+      {
+        "val": "10",
+        "label": "Proiecte"
+      }
+    ],
+    "plan2PacksLabel": "Pachete de credite la $0.05 per credit",
+    "plan2Packs": [
+      {
+        "price": "$25",
+        "credits": "500 de credite"
+      },
+      {
+        "price": "$50",
+        "credits": "1.000 de credite"
+      },
+      {
+        "price": "$75",
+        "credits": "1.500 de credite"
+      },
+      {
+        "price": "$100",
+        "credits": "2.000 de credite"
+      }
+    ],
+    "plan2List": [
+      "Propriul spațiu de lucru al companiei",
+      "Construiți de la zero, extindeți ce aveți, modernizați sisteme vechi",
+      "Conectați Claude Code, Cursor sau Codex prin MCP",
+      "BYOK (aduceți-vă propriul model)",
+      "Creditele cumpărate se reportează"
+    ],
+    "plan2Btn": "Alegeți Think New",
+    "plan3Tag": "THINK BIG",
+    "plan3Badge": "PENTRU ECHIPE",
+    "plan3Name": "Think Big",
+    "plan3Price": "$0.06/credit",
+    "plan3Desc": "Pentru echipe de dezvoltatori care livrează împreună într-un spațiu de lucru comun.",
+    "plan3FeeNote": "Plătiți pentru proiectele pe care le păstrați și pentru AI-ul pe care îl folosiți. Fiecare proiect: 90 de credite pe lună ($5.40)",
+    "plan3Limits": [
+      {
+        "val": "25",
+        "label": "Utilizatori"
+      },
+      {
+        "val": "25",
+        "label": "Proiecte"
+      }
+    ],
+    "plan3PacksLabel": "Pachete de credite la $0.06 per credit",
+    "plan3Packs": [
+      {
+        "price": "$180",
+        "credits": "3.000 de credite"
+      },
+      {
+        "price": "$360",
+        "credits": "6.000 de credite"
+      },
+      {
+        "price": "$480",
+        "credits": "8.000 de credite"
+      },
+      {
+        "price": "$960",
+        "credits": "16.000 de credite"
+      }
+    ],
+    "plan3List": [
+      "Tot ce include Think New, pentru întreaga echipă",
+      "Un spațiu de lucru al companiei cu 25 de proiecte comune",
+      "Pachete de credite într-un fond comun",
+      "Adăugați utilizatori ai companiei cu roluri și acces pe proiect",
+      "Controale de administrare și plafoane de utilizare",
+      "Fiecare membru programează în paralel prin MCP",
+      "Orchestrare prioritară a sistemului",
+      "Creditele cumpărate se reportează"
+    ],
+    "plan3Btn": "Alegeți Think Big",
+    "plan4Tag": "THINK BLUE",
+    "plan4Name": "Think Blue",
+    "plan4Price": "La cerere",
+    "plan4Desc": "Pentru organizații cu medii complexe, scară mai mare și implementare personalizată.",
+    "plan4Limits": [
+      {
+        "val": "La cerere",
+        "label": "Utilizatori"
+      },
+      {
+        "val": "La cerere",
+        "label": "Proiecte"
+      },
+      {
+        "val": "La cerere",
+        "label": "Credite"
+      }
+    ],
+    "plan4List": [
+      "Scalare pentru echipe enterprise",
+      "Opțiuni de implementare privată",
+      "Fonduri de utilizare și controale de cost personalizate",
+      "Praguri de etapă și scor de încredere",
+      "Suport dedicat și asistență la integrare"
+    ],
+    "plan4Btn": "Contactați echipa de vânzări",
+    "howEyebrow": "Cum funcționează",
+    "howTitle": "O companie. Un spațiu de lucru.",
+    "howHighlight": "Un singur fond de credite.",
+    "howSubtitle": "Think New și Think Big sunt conturi de companie. Proiectele, utilizatorii și creditele dumneavoastră stau împreună în propriul spațiu de lucru, așa că nimic nu este răspândit prin conturi personale.",
+    "howSteps": [
+      {
+        "num": "1",
+        "title": "Creați un cont",
+        "desc": "Persoana care creează contul devine administratorul companiei."
+      },
+      {
+        "num": "2",
+        "title": "Primiți spațiul de lucru",
+        "desc": "Compania dumneavoastră primește propriul server. Toate proiectele, utilizatorii și creditele ei se află acolo."
+      },
+      {
+        "num": "3",
+        "title": "Cumpărați un pachet de credite",
+        "desc": "Alegeți un pachet când aveți nevoie de credite. Fiecare proiect consumă 90 de credite pe lună, munca AI consumă credite pe măsură ce se desfășoară, iar creditele cumpărate se reportează."
+      },
+      {
+        "num": "4",
+        "title": "Adăugați echipa",
+        "desc": "Cu Think Big, administratorul adaugă utilizatori ai companiei, alege rolul fiecăruia și stabilește ce proiecte pot deschide. Toți folosesc același fond de credite."
+      }
+    ],
+    "teamsEyebrow": "Think Big",
+    "teamsHeadingHighlight": "Think Big:",
+    "teamsTitle": "Creat pentru echipele care lucrează la același sistem",
+    "teamsSubtitle": "Conturi separate înseamnă spații de lucru separate, credite împărțite și proiecte pe care nimeni altcineva nu le poate deschide. Think Big aduce întreaga echipă pe un singur blueprint viu.",
+    "teamsValues": [
+      {
+        "title": "Un singur blueprint comun pentru fiecare proiect",
+        "desc": "Toți lucrează pornind de la aceleași concepte, fluxuri, reguli și ecrane, așa că designurile nu se îndepărtează unele de altele."
+      },
+      {
+        "title": "Roluri și acces pe proiect",
+        "desc": "Dați fiecărei persoane un rol, de exemplu Developer, Project Manager sau QA Engineer, și deschideți doar proiectele de care are nevoie. Dezactivați pe oricine instantaneu."
+      },
+      {
+        "title": "Credite comune cu plafoane stabilite de administrator",
+        "desc": "Colegii ocupați consumă mai mult, cei mai puțin activi consumă mai puțin, așa că nu rămân credite blocate în contul altcuiva."
+      },
+      {
+        "title": "Programare în paralel cu instrumentele dumneavoastră",
+        "desc": "Fiecare membru își conectează propria sesiune Claude Code, Cursor sau Codex la același proiect prin serverul Think MCP."
+      },
+      {
+        "title": "Aduceți freelanceri când aveți nevoie",
+        "desc": "Angajați prin Think4Ever Marketplace și oferiți freelancerilor acces limitat la proiectele dumneavoastră, care se încheie odată cu contractul."
+      }
+    ],
+    "teamsSideCard": {
+      "title": "O echipă de 8 persoane, în două variante",
+      "desc": "Ce primește echipa cu conturi Think New separate, față de un singur spațiu de lucru Think Big.",
+      "col1": {
+        "title": "8 × Think New",
+        "workspaces": "8 separate",
+        "credits": "Împărțite pe 8 conturi",
+        "projects": "Fiecare blocat la o singură persoană",
+        "admin": "Niciunul la nivel de echipă",
+        "price": "$0.05"
+      },
+      "col2": {
+        "title": "Think Big",
+        "workspaces": "1 comun",
+        "credits": "Un singur fond comun",
+        "projects": "25, deschise întregii echipe",
+        "admin": "Roluri, acces, plafoane",
+        "price": "$0.06"
+      }
+    },
+    "labelWorkspaces": "Spații de lucru",
+    "labelCredits": "Credite",
+    "labelProjects": "Proiecte",
+    "labelAdmin": "Administrator",
+    "labelPrice": "Preț per credit",
+    "labelShared": "Comun",
+    "estimateEyebrow": "Estimați costul",
+    "estimateTitle": "Vedeți cât ați plăti în fiecare lună",
+    "estimateSubtitle": "Alegeți câte proiecte păstrați și cât de multă muncă AI faceți. Consumul depinde de munca efectuată și de modelele alese.",
+    "estimateProjectsLabel": "Proiecte pe care le păstrați",
+    "estimateProjectsOne": "{n} proiect",
+    "estimateProjectsMany": "{n} proiecte",
+    "estimateProjectsHint": "Fiecare proiect consumă 90 de credite pe lună. Think Free include 1 proiect fără costuri.",
+    "estimateLabel": "Credite de muncă AI pe lună",
+    "estimateUnit": "credite",
+    "estimateHint": "Estimările folosesc prețul per credit. Creditele se cumpără în pachete, iar ce nu folosiți se reportează.",
+    "estimateFree": "Think Free, 1 proiect și 500 de credite, o singură dată",
+    "estimateNew": "Think New, 1 utilizator, până la 10 proiecte",
+    "estimateBig": "Think Big, până la 25 de utilizatori și 25 de proiecte",
+    "estimateOverFree": "Peste limitele gratuite",
+    "estimateNewMax": "Până la 10 proiecte",
+    "estimateNote": "Include {credits} de credite pe lună pentru {projects} în Think New și Think Big",
+    "estimatePerMonth": "/lună",
+    "estimatePresets": "Exemple de sume",
+    "compareEyebrow": "Comparați planurile",
+    "compareTitle": "Tot ce include fiecare plan",
+    "compareColPlan": "Plan",
+    "compareGroupLimits": "Limitele planului",
+    "compareValCustom": "La cerere",
+    "compareValNone": "Niciunul",
+    "compareRowSubscription": "Abonament",
+    "compareRowUsers": "Utilizatori",
+    "compareValNewUsers": "1 (administratorul)",
+    "compareValBigUsers": "Până la 25, inclusiv administratorul",
+    "compareRowProjects": "Proiecte",
+    "compareValNewProjects": "Până la 10",
+    "compareValBigProjects": "Până la 25, comune",
+    "compareRowProjectFee": "Taxa pe proiect",
+    "compareValFree": "Gratuit",
+    "compareValProjectFee": "90 de credite pe lună pentru fiecare",
+    "compareGroupCredits": "Credite",
+    "compareRowIncluded": "Credite incluse",
+    "compareValFreeCredits": "500, o singură dată",
+    "compareRowPerCredit": "Preț per credit",
+    "compareValNewRate": "$0.05",
+    "compareValBigRate": "$0.06",
+    "compareRowPacks": "Pachete de credite",
+    "compareValNewPacks": "$25, $50, $75, $100",
+    "compareValBigPacks": "$180, $360, $480, $960",
+    "compareRowPurchased": "Credite cumpărate",
+    "compareValRollOver": "Se reportează de la o lună la alta",
+    "compareGroupDesign": "Design și construire",
+    "compareRowBuild": "Construiți de la zero, extindeți ce aveți, modernizați sisteme vechi",
+    "compareRowBlueprint": "Blueprint viu: concept, fluxuri, reguli, date, arhitectură",
+    "compareRowByok": "BYOK (aduceți-vă propriul model)",
+    "compareRowMcp": "Conectați Claude Code, Cursor sau Codex prin MCP",
+    "compareValForEveryMember": "✓ Pentru fiecare membru",
+    "compareGroupTeam": "Echipă și administrare",
+    "compareRowWorkspace": "Spațiu de lucru al companiei",
+    "compareRowUsersRoles": "Utilizatori ai companiei cu roluri",
+    "compareRowProjectAccess": "Acces pe proiect",
+    "compareRowSharedPool": "Fond comun de credite cu plafoane stabilite de administrator",
+    "compareRowPriority": "Orchestrare prioritară a sistemului",
+    "compareGroupEnterprise": "Enterprise",
+    "compareRowPrivate": "Opțiuni de implementare privată",
+    "compareRowStageGates": "Praguri de etapă și scor de încredere",
+    "compareRowSupport": "Suport dedicat și asistență la integrare",
+    "limitsEyebrow": "Limite de proiecte",
+    "limitsTitle": "Ați atins limita de proiecte? Aveți variante.",
+    "limitsSubtitle": "Fiecare proiect din spațiul dumneavoastră de lucru se numără în limita planului, indiferent cine l-a creat. Limitele sunt fixe: 1 proiect în Think Free, 10 în Think New și 25 în Think Big. Când o atingeți, puteți:",
+    "limitsCards": [
+      {
+        "title": "Ștergeți un proiect",
+        "desc": "Eliberați un loc ștergând un proiect de care nu mai aveți nevoie. Proiectele șterse sunt arhivate timp de 6 luni și nu mai sunt taxate."
+      },
+      {
+        "title": "Treceți la un plan superior",
+        "desc": "Treceți de la Think New la Think Big pentru până la 25 de proiecte sau discutați cu noi despre Think Blue."
+      }
+    ],
+    "costEyebrow": "Controlul costurilor",
+    "costTitle": "Controlați alegerea modelului fără a pierde contextul.",
+    "costSubtitle": "Păstrați blueprintul independent de un singur furnizor. Folosiți chei proprii compatibile și rezervați raționamentul costisitor pentru munca ce îl necesită.",
+    "card1Title": "Credite de orchestrare",
+    "card1Desc": "Cumpărați credite în pachete când aveți nevoie. Fiecare proiect consumă 90 de credite pe lună, iar munca AI consumă credite în funcție de munca efectuată. Creditele cumpărate se reportează de la o lună la alta.",
+    "card2Title": "Aduceți-vă propriile chei",
+    "card2Desc": "Folosiți credențialele furnizorilor compatibili, acolo unde sunt disponibile, în loc să forțați tot consumul de modele într-un singur pachet.",
+    "card3Title": "Controale enterprise",
+    "card3Desc": "Discutați cu Think4Ever despre implementarea privată, controalele personalizate de utilizare și cerințele de suport.",
+    "faqEyebrow": "Întrebări frecvente",
+    "faqTitle": "Întrebări despre planuri",
+    "faqLinkText": "Ghid: Proiectați în Think, programați în Claude",
+    "faqItems": [
+      {
+        "q": "Există abonament?",
+        "a": "Nu. Think Free, Think New și Think Big nu au abonament. În Think New și Think Big, fiecare proiect pe care îl păstrați consumă 90 de credite pe lună, iar munca AI consumă credite pe măsură ce se desfășoară. Plătiți doar pachetele de credite pe care le cumpărați. Primul proiect din Think Free este gratuit, iar Think Blue este stabilit pentru fiecare organizație în parte."
+      },
+      {
+        "q": "De ce consumă proiectele credite în fiecare lună?",
+        "a": "Fiecare proiect rulează în spațiul de lucru găzduit al companiei dumneavoastră. Creditele lunare de proiect acoperă găzduirea, stocarea și menținerea lui gata de lucru pentru echipă."
+      },
+      {
+        "q": "Când se taxează creditele de proiect?",
+        "a": "90 de credite sunt scăzute din fondul dumneavoastră de credite când creați un proiect și, la fel, în fiecare lună de după. Creditele nu se rambursează pentru o parte dintr-o lună dacă ștergeți un proiect."
+      },
+      {
+        "q": "Proiectele arhivate sau șterse consumă credite?",
+        "a": "Nu. Proiectele arhivate și cele șterse nu sunt taxate. Proiectele șterse sunt arhivate timp de 6 luni."
+      },
+      {
+        "q": "Cum funcționează pachetele de credite?",
+        "a": "Pachetele Think New costă $25, $50, $75 sau $100, la $0.05 per credit. Pachetele Think Big costă $180, $360, $480 sau $960, la $0.06 per credit. Cumpărați un pachet oricând aveți nevoie de mai multe credite. Atât proiectele, cât și munca AI consumă din creditele cumpărate."
+      },
+      {
+        "q": "De ce costă mai mult creditele Think Big?",
+        "a": "Creditele Think Big includ ce au nevoie echipele pentru a lucra împreună: un spațiu de lucru și un fond de credite comune, până la 25 de utilizatori, roluri și acces pe proiect, plus controale de administrare."
+      },
+      {
+        "q": "Se reportează creditele nefolosite?",
+        "a": "Creditele cumpărate se reportează de la o lună la alta până când le folosiți. Cele 500 de credite din Think Free sunt o alocare unică și nu se reînnoiesc."
+      },
+      {
+        "q": "Ce se întâmplă când ne epuizăm creditele?",
+        "a": "Munca AI se oprește până când cumpărați un alt pachet. Dacă nu sunt suficiente credite pentru taxa lunară a unui proiect, proiectul respectiv este suspendat până adăugați credite. În Think Free, treceți la Think New sau Think Big pentru a primi mai multe credite."
+      },
+      {
+        "q": "Ce se întâmplă când atingem limita de proiecte?",
+        "a": "Limitele de proiecte sunt fixe. Ștergeți un proiect pentru a începe unul nou sau treceți la un plan cu limită mai mare. Proiectele șterse sunt arhivate timp de 6 luni."
+      },
+      {
+        "q": "Cine este administratorul?",
+        "a": "Persoana care creează contul. Administratorul gestionează utilizatorii, rolurile, accesul la proiecte și creditele și poate vedea toate proiectele din spațiul de lucru al companiei."
+      },
+      {
+        "q": "Au nevoie membrii echipei de conturi Think4Ever proprii?",
+        "a": "Nu. În Think Big, administratorul creează utilizatori ai companiei în spațiul dumneavoastră de lucru, cu un nume de utilizator și o parolă temporară. Fiecare utilizator primește un e-mail și își setează propria parolă la prima autentificare. Nu își creează cont și nu plătesc separat."
+      },
+      {
+        "q": "Ce poate vedea fiecare membru al echipei?",
+        "a": "Fiecare utilizator vede doar proiectele pe care i le-a atribuit administratorul, plus proiectele create chiar de el. Administratorul vede toate proiectele companiei."
+      },
+      {
+        "q": "Cine plătește consumul de AI?",
+        "a": "Toată munca AI a tuturor utilizatorilor este plătită din fondul comun de credite al companiei. În Think Big, administratorul poate stabili plafoane, astfel încât niciun utilizator sau proiect să nu depășească partea care îi revine."
+      },
+      {
+        "q": "Cum elimin accesul unei persoane?",
+        "a": "Administratorul poate dezactiva un utilizator oricând, iar acesta pierde accesul imediat."
+      },
+      {
+        "q": "Pot folosi propriile instrumente de programare?",
+        "a": "Da, în toate planurile. Claude Code, Cursor, Codex și alte instrumente compatibile MCP pot construi pornind de la designul dumneavoastră Think4Ever prin serverul Think MCP, cu propriul abonament. Consultați {link}."
+      },
+      {
+        "q": "Pot folosi propriul model?",
+        "a": "Da. Toate planurile acceptă BYOK, așa că puteți folosi credențialele unor furnizori compatibili în loc să puneți tot consumul de modele într-un singur pachet."
+      },
+      {
+        "q": "Am un abonament Think New sau Think Big. Ce se întâmplă cu planul meu?",
+        "a": "Planul actual rămâne deocamdată în vigoare. Vă vom contacta cu cel puțin 60 de zile înainte de orice schimbare și vă vom arăta cât ați plăti conform noilor prețuri."
+      }
+    ],
+    "ctaEyebrow": "Începeți gratuit",
+    "ctaTitle": "Încărcați codebase-ul de care vă este teamă.",
+    "ctaSubtitle": "În câteva minute veți vedea cum funcționează de fapt și ce ar atinge fiecare modificare.",
+    "ctaBtnPrimary": "Analizați un proiect →",
+    "ctaBtnSecondary": "Vorbiți cu echipa de vânzări",
+    "customerQuote": {
+      "quote": "Crearea de software devine tot mai ușoară. Guvernarea lui devine tot mai grea. Think4Ever face întregul parcurs transparent, trasabil și auditabil.",
+      "author": "Vernon A. Huerta",
+      "role": "Partner, EY Caribbean Technology Consulting Lead",
+      "link": "Citiți cum construiește EY aplicații coerente mai repede cu Think4Ever"
+    }
+  },
+  "marketplacesPage": {
+    "metaTitle": "Think4Ever Marketplace: piața de externalizare pentru era AI",
+    "metaDesc": "Locul în care freelancerii și companiile care folosesc AI își duc munca la capăt. Externalizați o sarcină sau un proiect întreg și primiți propuneri evaluate de AI."
+  },
+  "faqPage": {
+    "metaTitle": "FAQ Think4Ever — blueprinturi vii, înțelegerea codului și MCP",
+    "metaDesc": "Răspunsuri despre blueprinturile vii Think4Ever, Cod → Design, Design → Cod, analiza impactului modificărilor, agenții de programare, MCP și primii pași.",
+    "heroEyebrow": "Întrebări frecvente",
+    "heroTitlePrefix": "Răspunsuri ",
+    "heroTitleHighlight": "înainte să conectați un proiect.",
+    "heroSubtitle": "Cum creează Think4Ever o înțelegere comună a sistemului și o duce în modificările conduse de AI.",
+    "heroCtaPrimary": "Începeți gratuit",
+    "heroCtaSecondary": "Vedeți cum funcționează",
+    "items": [
+      {
+        "q": "Ce este un blueprint viu Think4Ever?",
+        "a": "Un blueprint viu este o hartă persistentă a sistemului, ușor de revizuit. Leagă arhitectura, dependențele, fluxurile de lucru, regulile de business, rolurile și criteriile de acceptare pentru oameni și agenți de programare."
+      },
+      {
+        "q": "Ce înseamnă Cod → Design?",
+        "a": "Cod → Design pornește de la un proiect existent. Think4Ever îi analizează structura și relațiile și prezintă sistemul ca pe un model care poate fi inspectat, în loc să lase înțelegerea răspândită prin fișiere."
+      },
+      {
+        "q": "Ce înseamnă Design → Cod?",
+        "a": "„Design” înseamnă proiectarea sistemului — nu doar designul interfeței. Include arhitectura, fluxurile de lucru, datele, rolurile, regulile de business și criteriile de acceptare care ar trebui să ghideze implementarea."
+      },
+      {
+        "q": "Înlocuiește Think4Ever Claude Code, Codex, Cursor sau Windsurf?",
+        "a": "Nu. Echipele pot construi în Think4Ever sau pot folosi blueprintul revizuit drept context pentru instrumente externe de programare compatibile."
+      },
+      {
+        "q": "Cum ajută Think4Ever la analiza impactului modificărilor?",
+        "a": "Blueprintul leagă componentele, dependențele, fluxurile de lucru și regulile, astfel încât echipele să vadă ce poate afecta o modificare propusă înainte de execuție."
+      },
+      {
+        "q": "Cum păstrează Think4Ever intenția de business?",
+        "a": "Echipele aprobă regulile de business și criteriile de acceptare, apoi compară implementarea propusă cu această intenție înainte de execuție."
+      },
+      {
+        "q": "Ce este Think MCP?",
+        "a": "Think MCP este stratul de integrare prin care contextul revizuit din Think4Ever devine disponibil clienților de programare compatibili MCP."
+      },
+      {
+        "q": "Pot începe cu un repository existent?",
+        "a": "Da. Fluxul Cod → Design este conceput special pentru a înțelege și a vizualiza un proiect existent."
+      },
+      {
+        "q": "Pot începe de la un obiectiv de business nou?",
+        "a": "Da. Fluxul Design → Cod pornește de la sistemul care trebuie construit și stabilește contextul revizuit înainte de implementare."
+      },
+      {
+        "q": "Cum evaluez cerințele de securitate și de implementare?",
+        "a": "Accesul la repository, fluxurile de date către furnizorii de modele și cerințele de implementare diferă în funcție de mediu. Consultați prezentarea Încredere și securitate pentru detalii enterprise."
+      }
+    ],
+    "ctaTitle": "Începeți cu un singur proiect real.",
+    "ctaSubtitle": "Conectați un repository existent sau porniți de la obiectivul unui sistem nou."
+  },
+  "resourcesPage": {
+    "blueprintType": "Ghid tutorial",
+    "blueprintDesc": "Ce artefacte de design contează în fiecare fază a livrării, cine ar trebui să deschidă fiecare artefact și ce economisește echipa.",
+    "blueprintLink": "Citiți ghidul",
+    "metaTitle": "Resurse Think4Ever — videoclipuri, cărți albe și ghiduri",
+    "metaDesc": "Demonstrații de produs, cărți albe și îndrumări practice pentru a înțelege software-ul, a proiecta sisteme și a construi cu un context comun.",
+    "heroEyebrow": "Resurse",
+    "heroTitlePrefix": "Înțelegeți sistemul ",
+    "heroTitleHighlight": "din spatele codului.",
+    "heroSubtitle": "Vedeți cum devine codul o înțelegere comună a sistemului — și cum îmbunătățește acest context modificările conduse de AI.",
+    "videosEyebrow": "Videoclipuri despre produs",
+    "videosTitle": "Vedeți produsul funcționând în ambele direcții.",
+    "videosSubtitle": "Demonstrații reale ale produsului — nu promisiuni conceptuale.",
+    "video1Type": "Demonstrație de produs · Cod → Design",
+    "video1Title": "Înțelegeți și vizualizați un proiect existent",
+    "video1Desc": "Vedeți cum Think4Ever preia codul software și scoate la iveală structura sistemului din spatele lui.",
+    "video1Link": "Urmăriți videoclipul ↗",
+    "video2Type": "Demonstrație de produs · Design → Cod",
+    "video2Title": "Construiți pornind de la un sistem proiectat",
+    "video2Desc": "Vedeți cum intenția de business și designul sistemului ajung la implementare.",
+    "video2Link": "Urmăriți videoclipul ↗",
+    "thinkingEyebrow": "Idei în prim-plan",
+    "thinkingTitle": "Explorați modelul de lucru.",
+    "guide1Type": "Carte albă",
+    "guide1Title": "Think Design: redefinirea harness-ului de programare AI pentru dezvoltarea de software enterprise",
+    "guide1Desc": "Un cadru pentru a trece dincolo de „prompt la cod” către un context de sistem structurat și revizuit.",
+    "guide1Link": "Citiți cartea albă ↗",
+    "guide2Type": "MCP și ecosisteme de agenți",
+    "guide2Title": "O singură specificație, toți agenții",
+    "guide2Desc": "Cum pot oferi Think4Ever și MCP un model de sistem consecvent pentru toți agenții de programare.",
+    "guide2Link": "Citiți articolul ↗",
+    "perspEyebrow": "Perspective de inginerie",
+    "perspTitle": "Modificați software complex fără a pierde contextul.",
+    "card1Type": "Perspectivă",
+    "card1Title": "Think4Ever vs. „vibe coding”",
+    "card1Desc": "De ce contează intenția sistemului, revizuirea și coerența când generarea devine ușoară.",
+    "card1Link": "Citiți articolul ↗",
+    "card2Type": "Arhitectură",
+    "card2Title": "Dezvoltare agentică bazată pe arhitectură",
+    "card2Desc": "Folosiți o structură explicită a sistemului pentru a ghida implementarea agentică.",
+    "card2Link": "Citiți articolul ↗",
+    "card3Type": "Primii pași",
+    "card3Title": "Cum funcționează Think4Ever",
+    "card3Desc": "Conectați sau descrieți, revizuiți blueprintul și construiți cu un context comun.",
+    "card3Link": "Explorați fluxul de lucru →",
+    "card4Type": "Inginerie și arhitectură",
+    "card4Title": "Vizualizarea codului pentru codebase-uri reale",
+    "card4Desc": "Cinci vizualizări de care au nevoie inginerii pentru a înțelege un sistem complex înainte de a-l modifica.",
+    "card4Link": "Citiți ghidul ↗",
+    "ctaTitle": "Sunteți gata să treceți de la citit la văzut?",
+    "ctaSubtitle": "Începeți cu un singur proiect real și inspectați sistemul din spatele codului.",
+    "cardCaseStudiesType": "Studii de caz",
+    "cardCaseStudiesTitle": "Povești ale clienților",
+    "cardCaseStudiesDesc": "Cum proiectează EY, YogiFi, Insignian Homes și un analist de securitate înainte de a construi cu Think4Ever.",
+    "cardCaseStudiesLink": "Citiți poveștile"
+  },
+  "securityPage": {
+    "evalContactBtn": "Contactați Think4Ever",
+    "metaTitle": "Încredere și securitate Think4Ever: context agentic controlat",
+    "metaDesc": "Verificați accesul la repository, păstrați oamenii în bucla deciziilor, alegeți-vă instrumentele de programare și discutați despre implementarea privată pentru medii enterprise.",
+    "heroEyebrow": "Încredere și securitate",
+    "heroTitlePrefix": "Controlați ce știu agenții ",
+    "heroTitleHighlight": "înainte să modifice codul.",
+    "heroSubtitle": "Limitați accesul la repository, revizuiți harta sistemului și păstrați un punct de decizie umană înainte de execuție.",
+    "heroCtaPrimary": "Discutați nevoile enterprise →",
+    "heroCtaSecondary": "Începeți gratuit",
+    "principlesEyebrow": "Principii de funcționare",
+    "principlesTitle": "Guvernați contextul, accesul și execuția.",
+    "card1Tag": "Acces",
+    "card1Title": "Verificați accesul la repository",
+    "card1Desc": "Faceți din accesul la proiect un pas explicit și conectați doar sursele necesare pentru lucrare.",
+    "card2Tag": "Revizuire",
+    "card2Title": "Aprobați intenția înainte de execuție",
+    "card2Desc": "Revizuiți și corectați blueprintul înainte ca acesta să devină context pentru agent.",
+    "card3Tag": "Alegere",
+    "card3Title": "Separați alegerea instrumentului de context",
+    "card3Desc": "Folosiți Think4Ever sau partajați contextul revizuit cu instrumente compatibile prin MCP.",
+    "card4Tag": "Implementare",
+    "card4Title": "Discutați despre medii private",
+    "card4Desc": "Planurile enterprise pot acoperi implementarea privată, controalele de utilizare și cerințele de suport.",
+    "evalEyebrow": "Evaluare enterprise",
+    "evalTitle": "Evaluați mediul din jurul codului dumneavoastră.",
+    "evalSubtitle": "Evaluați accesul la repository, furnizorii de modele, mediile de implementare și controalele echipei în funcție de cerințele dumneavoastră operaționale.",
+    "evalList": [
+      "Acces la repository și la proiecte",
+      "Fluxuri de date către furnizorii de modele",
+      "Topologia implementării",
+      "Controale de utilizare și suport"
+    ],
+    "reviewTitle": "Aduceți-vă cerințele în fața echipei.",
+    "reviewDesc": "Discutați accesul la repository, furnizorii de modele, tratarea datelor, topologia implementării și așteptările de suport înainte de lansare.",
+    "ctaTitle": "Trebuie să evaluați Think4Ever?",
+    "ctaSubtitle": "Aduceți cerințele de implementare, de modele și de guvernanță în fața echipei."
+  },
+  "registerPage": {
+    "metaTitle": "Creați-vă contul — Think4Ever",
+    "metaDesc": "Creați-vă contul Think4Ever pentru a începe să analizați proiecte software sau să proiectați sisteme pornind de la intenția de business.",
+    "title": "Vedeți sistemul ",
+    "titleHighlight": "înainte ca AI-ul să-l modifice.",
+    "subtitle": "Creați un cont, apoi analizați un proiect sau porniți de la intenția de business.",
+    "benefit1Title": "Analizați un proiect existent",
+    "benefit1Desc": "Conectați GitHub, încărcați un ZIP sau încercați un exemplu fără a partaja cod.",
+    "benefit2Title": "Porniți de la intenția de business",
+    "benefit2Desc": "Definiți ce trebuie să fie adevărat și revizuiți sistemul înainte de implementare.",
+    "benefit3Title": "Programați în instrumentul ales",
+    "benefit3Desc": "Duceți contextul aprobat în Claude Code, Codex, Cursor și alți clienți MCP.",
+    "cardTitle": "Creați-vă contul",
+    "cardSub": "Fără card bancar. Ajungeți la prima vizualizare a sistemului înainte de a alege un plan.",
+    "btnGoogle": "Continuați cu Google",
+    "divider": "sau folosiți e-mailul",
+    "fullName": "Nume complet",
+    "workEmail": "E-mail de serviciu",
+    "password": "Parolă",
+    "passwordHint": "Cel puțin 10 caractere, cu litere mari și mici, o cifră și un simbol.",
+    "dataRegion": "Regiunea datelor",
+    "termsCheck": "Sunt de acord cu Termenii și Politica de confidențialitate.",
+    "marketingCheck": "Trimiteți-mi noutăți despre produs și îndrumări practice. Opțional.",
+    "btnSubmit": "Creați un cont gratuit",
+    "alreadyAccount": "Aveți deja un cont?",
+    "signIn": "Autentificați-vă"
+  },
+  "onboardingPage": {
+    "intentPlaceholder": "Exemplu: Clienții pot cere rambursări, managerii pot revizui excepțiile...",
+    "successTitle": "Prima vizualizare a sistemului este gata!",
+    "successDesc": "Think4Ever a găsit 4 servicii, 6 fluxuri de lucru, 12 dependențe și 8 reguli de business.",
+    "openMap": "Deschideți harta sistemului →",
+    "metaTitle": "Primii pași — alegeți fluxul de lucru | Think4Ever",
+    "metaDesc": "Alegeți traseul: analizați un proiect existent sau definiți intenția de business pentru a începe să vă construiți blueprintul viu.",
+    "kicker": "Bun venit la Think4Ever",
+    "step1Title": "Ce trebuie să înțelegeți sau să modificați?",
+    "step1Sub": "Alegeți cea mai rapidă cale către o vizualizare utilă a sistemului. Puteți schimba traseul mai târziu.",
+    "path1Badge": "Recomandat",
+    "path1Tag": "Cod → Înțelegere",
+    "path1Title": "Analizați un proiect existent",
+    "path1Desc": "Transformați un proiect într-o hartă vizuală a sistemului, ușor de revizuit.",
+    "path1Cta": "Analizați un proiect →",
+    "path2Tag": "Intenție → Proiectarea sistemului",
+    "path2Title": "Proiectați pornind de la intenție",
+    "path2Desc": "Definiți ce trebuie să fie adevărat și revizuiți sistemul înainte de implementare.",
+    "path2Cta": "Proiectați un sistem →",
+    "back": "Înapoi",
+    "continue": "Continuați"
+  },
+  "contactPage": {
+    "heroEyebrow": "Contactați-ne",
+    "heroTitlePrefix": "Luați legătura cu ",
+    "heroTitleHighlight": "echipa Think4Ever.",
+    "heroSubtitle": "Introduceți datele dumneavoastră, iar un membru al echipei Think4Ever vă va contacta în curând.",
+    "segment": "Segmentul dumneavoastră",
+    "firstName": "Prenume",
+    "lastName": "Nume",
+    "email": "E-mail de serviciu",
+    "companyName": "Numele companiei",
+    "companySize": "Dimensiunea companiei",
+    "role": "Rolul dumneavoastră",
+    "primaryNeed": "Nevoia principală (ordonată, până la 5)",
+    "interests": "Ce vă interesează cel mai mult?",
+    "interestsPlaceholder": "Spuneți-ne despre cazul dumneavoastră de utilizare, provocări sau funcțiile pe care v-ar plăcea să le vedeți...",
+    "agree": "Sunt de acord cu Politica de confidențialitate și îmi dau consimțământul să fiu contactat.",
+    "btnSubmit": "Contactați-ne",
+    "sending": "Se trimite...",
+    "officeInfo": "Informații despre sediu",
+    "hq": "Sediul central",
+    "hqAddress": "161 Bay Street, etajul 27\nToronto, ON M5J2S1",
+    "emailTitle": "E-mail",
+    "emailVal": "info@think4ever.com",
+    "successTitle": "Vă mulțumim că ne-ați scris!",
+    "successMsg": "Am primit mesajul dumneavoastră și vă vom răspunde în curând.",
+    "okay": "OK",
+    "metaTitle": "Contact - Think4Ever",
+    "metaDesc": "Contactați Think4Ever pentru a discuta despre înțelegerea codului, blueprinturi vii, analiza impactului modificărilor și contextul comun pentru oameni și agenți de programare."
+  },
+  "privacyPolicyPage": {
+    "metaTitle": "Politica de confidențialitate - Think4Ever",
+    "metaDesc": "Aflați cum colectează, folosește, dezvăluie și protejează Think4Ever datele dumneavoastră personale.",
+    "heroEyebrow": "Aspecte juridice și confidențialitate",
+    "heroTitlePrefix": "Politica de ",
+    "heroTitleHighlight": "confidențialitate Think4Ever",
+    "heroSubtitle": "Aflați cum colectăm, folosim și protejăm datele dumneavoastră atunci când folosiți Think4Ever.",
+    "effectiveDate": "Data intrării în vigoare: 13 aprilie 2026",
+    "lastUpdated": "Ultima actualizare: 13 aprilie 2026",
+    "intro1": "Vă mulțumim că ați vizitat Think4Ever („noi”, „nouă” sau „al nostru”). Această Politică de confidențialitate explică modul în care colectăm, folosim, dezvăluim și protejăm datele dumneavoastră personale atunci când vizitați site-ul nostru sau folosiți serviciile noastre.",
+    "intro2": "Prin utilizarea Site-ului nostru, acceptați practicile descrise în această Politică de confidențialitate. Vă rugăm să citiți cu atenție această politică. Dacă nu sunteți de acord cu termenii acestei Politici de confidențialitate, vă rugăm să încetați utilizarea Site-ului.",
+    "sec1Title": "1. Informațiile pe care le colectăm",
+    "sec1Sub1": "1.1 Informațiile pe care ni le furnizați direct",
+    "sec1Text1": "Colectăm informațiile pe care ni le furnizați de bunăvoie atunci când creați un cont, trimiteți un formular de contact, solicitați acces anticipat, vă abonați la noutăți sau comunicați direct cu noi. Acestea includ numele, adresa de e-mail, datele companiei, funcția și cerințele proiectului dumneavoastră.",
+    "sec1Sub2": "1.2 Informațiile colectate automat",
+    "sec1Text2": "Când vizitați Site-ul nostru, colectăm automat anumite informații tehnice, inclusiv adresa IP, tipul de browser, informații despre dispozitiv, sistemul de operare, URL-urile de proveniență și modelele de interacțiune, prin cookie-uri și tehnologii similare.",
+    "sec2Title": "2. Cum folosim informațiile dumneavoastră",
+    "sec2Text": "Folosim informațiile colectate pentru a furniza și a îmbunătăți serviciile noastre, a procesa solicitări, a personaliza experiența utilizatorului, a comunica noutăți despre produs, a asigura securitatea și conformitatea și a analiza performanța aplicației.",
+    "sec3Title": "3. Partajarea și dezvăluirea datelor",
+    "sec3Text": "Nu vindem datele dumneavoastră personale. Putem partaja informații cu furnizori terți de încredere (de exemplu parteneri de găzduire, analiză și autentificare) exclusiv pentru a opera platforma noastră sau atunci când legea o impune.",
+    "sec4Title": "4. Securitatea și păstrarea datelor",
+    "sec4Text": "Aplicăm măsuri de protecție administrative, tehnice și fizice conforme cu standardele industriei pentru a vă proteja datele personale împotriva accesului neautorizat, a modificării sau a distrugerii.",
+    "sec5Title": "5. Contactați-ne",
+    "sec5Text": "Dacă aveți întrebări sau nelămuriri cu privire la această Politică de confidențialitate, vă rugăm să ne contactați la info@think4ever.com."
+  },
+  "termsPage": {
+    "metaTitle": "Termeni și condiții - Think4Ever",
+    "metaDesc": "Termenii și condițiile care reglementează utilizarea platformelor și serviciilor Think4Ever.",
+    "heroEyebrow": "Aspecte juridice și termeni",
+    "heroTitlePrefix": "Termeni și condiții ",
+    "heroTitleHighlight": "Think4Ever",
+    "heroSubtitle": "Vă rugăm să citiți cu atenție acești termeni și condiții înainte de a folosi Think4Ever.",
+    "effectiveDate": "Data intrării în vigoare: 6 iunie 2026",
+    "lastUpdated": "Ultima actualizare: 6 iunie 2026",
+    "sec1Title": "1. Acceptarea termenilor",
+    "sec1Text": "Accesând sau folosind suita de aplicații AI oferite de Think4Ever Global Inc. („Think4Ever”, „noi”, „nouă” sau „al nostru”), sunteți de acord să respectați acești Termeni și condiții. Dacă nu sunteți de acord cu acești Termeni, nu puteți accesa sau folosi Serviciile.",
+    "sec2Title": "2. Descrierea și domeniul serviciilor",
+    "sec2Text": "Think4Ever oferă platforme AI agentice avansate, concepute să accelereze Ciclul de viață al dezvoltării software (SDLC) și să îmbunătățească fluxurile de lucru de inginerie. Platforma este concepută exclusiv pentru dezvoltarea autonomă de software și gestionarea SDLC.",
+    "sec3Title": "3. Infrastructura și calitatea serviciului",
+    "sec3Text": "Think4Ever se angajează să ofere calitate în rezultatele sale autonome. Modelul nostru operațional se bazează pe modele lingvistice de mari dimensiuni (LLM) de cel mai înalt nivel. Nu trecem de la un nivel de LLM la altul pentru a reduce costurile operaționale.",
+    "sec4Title": "4. Obligațiile utilizatorului și utilizarea permisă",
+    "sec4Text": "Sunteți de acord să folosiți Serviciile numai în scopuri legale. Nu aveți voie să generați cod malițios, să încercați să faceți inginerie inversă arhitecturilor agentice sau să introduceți date personale sensibile necriptate fără acorduri enterprise adecvate.",
+    "sec5Title": "5. Proprietate intelectuală și proprietatea asupra codului",
+    "sec5Text": "Păstrați proprietatea deplină asupra codului, specificațiilor și datelor de intrare pe care le furnizați către Think4Ever. Blueprinturile de sistem și codul generat rămân proprietatea dumneavoastră intelectuală.",
+    "sec6Title": "6. Informații de contact",
+    "sec6Text": "Pentru orice întrebări privind acești Termeni, vă rugăm să ne contactați la info@think4ever.com."
+  },
+  "blogPage": {
+    "heroEyebrow": "Inginerie și arhitectură",
+    "heroTitlePrefix": "Idei, cadre de lucru și ",
+    "heroTitleHighlight": "cărți albe",
+    "heroSubtitle": "Explorați articole tehnice aprofundate, tipare de arhitectură și ghiduri de inginerie pentru construirea de software cu AI.",
+    "searchPlaceholder": "Căutați articole...",
+    "readMore": "Citiți articolul →",
+    "readTutorial": "Citiți tutorialul →",
+    "backToArticles": "Înapoi la articole",
+    "recommendedReading": "Lecturi recomandate",
+    "categories": {
+      "all": "Toate articolele",
+      "architecture": "Arhitectură",
+      "mcp": "Think MCP",
+      "whitepaper": "Carte albă"
+    },
+    "metaTitle": "Blogul Think4Ever — idei despre ingineria cu AI",
+    "metaDesc": "Citiți cărți albe, cadre de arhitectură și idei de inginerie despre dezvoltarea de software cu AI, pe baza unui context comun.",
+    "zoomedImage": "Previzualizare mărită a imaginii"
+  },
+  "contact": {
+    "errorsTitle": "Vă rugăm să corectați erorile de mai jos.",
+    "errorsDesc": "Unele câmpuri obligatorii lipsesc sau sunt invalide.",
+    "eyebrow": "Contactați-ne",
+    "titlePrefix": "Să construim ",
+    "titleHighlight": "împreună.",
+    "title": "Contactați-ne",
+    "subtitle": "Introduceți datele dumneavoastră, iar un membru al echipei Think4Ever vă va contacta în curând.",
+    "segmentLabel": "Segmentul dumneavoastră",
+    "segmentPlaceholder": "Alegeți segmentul",
+    "firstNameLabel": "Prenume",
+    "firstNamePlaceholder": "Introduceți prenumele",
+    "lastNameLabel": "Nume",
+    "lastNamePlaceholder": "Introduceți numele",
+    "emailLabel": "E-mail de serviciu",
+    "emailPlaceholder": "dumneavoastra@companie.com",
+    "companyLabel": "Numele companiei",
+    "companyPlaceholder": "Compania dumneavoastră",
+    "sizeLabel": "Dimensiunea companiei",
+    "sizePlaceholder": "Alegeți dimensiunea",
+    "roleLabel": "Rolul dumneavoastră",
+    "rolePlaceholder": "ex. CTO, VP Engineering",
+    "needsLabel": "Nevoia principală (alegeți până la 5)",
+    "interestsLabel": "Ce vă interesează cel mai mult?",
+    "interestsPlaceholder": "Spuneți-ne despre cazul dumneavoastră de utilizare, provocări sau funcțiile pe care v-ar plăcea să le vedeți...",
+    "thankYou": "Vă mulțumim că ne ajutați să înțelegem nevoia dumneavoastră de business.",
+    "agreementPrefix": "Sunt de acord cu",
+    "privacyPolicy": "Politica de confidențialitate",
+    "agreementSuffix": "și îmi dau consimțământul să fiu contactat.",
+    "submitBtn": "Trimiteți",
+    "submittingBtn": "Se trimite...",
+    "requiredError": "Acest câmp este obligatoriu",
+    "requiredSuffix": "este obligatoriu",
+    "invalidEmail": "Introduceți o adresă de e-mail validă",
+    "minLength": "trebuie să aibă cel puțin",
+    "maxLength": "nu poate depăși",
+    "characters": "caractere",
+    "officeTitle": "Informații despre sediu",
+    "hqLabel": "Sediul central",
+    "hqAddress": "161 Bay Street, etajul 27",
+    "hqCity": "Toronto, ON M5J2S1",
+    "emailHeading": "E-mail",
+    "emailAddress": "info@think4ever.com",
+    "options": {
+      "segment": [
+        "Dezvoltatori independenți",
+        "Startup-uri și afaceri noi",
+        "Software și SaaS",
+        "Integratori de sisteme / consultanți",
+        "Enterprise și companii de dimensiuni medii"
+      ],
+      "size": [
+        "1 - 10",
+        "11 - 50",
+        "51 - 200",
+        "500+"
+      ],
+      "needs": [
+        "Modificarea și repararea codului existent",
+        "Proiectarea arhitecturii potrivite de la început",
+        "Simplificarea stack-ului SDLC cu mai puține instrumente",
+        "Construirea de agenți AI sau fluxuri de automatizare",
+        "Menținerea sistemelor aliniate pe măsură ce crește complexitatea",
+        "Vizualizarea în timp real a dependențelor sistemului și a impactului modificărilor",
+        "Reducerea refacerilor cauzate de o livrare fragmentată",
+        "Îmbunătățirea guvernanței, a aprobărilor și a controlului",
+        "Modernizarea în siguranță a sistemelor vechi",
+        "Evaluarea Think4Ever pentru utilizare viitoare"
+      ]
+    },
+    "successTitle": "Vă mulțumim că ne-ați scris!",
+    "successMsg": "Am primit mesajul dumneavoastră și vă vom răspunde în curând.",
+    "okay": "OK"
+  },
+  "layout": {
+    "metaTitle": "Think4Ever: dezvoltare AI bazată pe specificații și hărți vii ale codebase-ului",
+    "metaDesc": "Transformați ideea sau codul existent într-un blueprint viu: arhitectură, fluxuri de lucru și reguli pe care le urmează agenții dumneavoastră de programare AI. Funcționează cu Claude Code, Codex și Cursor. Începeți gratuit.",
+    "breadcrumbHome": "Acasă"
+  },
+  "notFoundPage": {
+    "eyebrow": "Eroare 404",
+    "title": "Pagina nu a fost găsită",
+    "description": "Pagina pe care o căutați nu există sau a fost mutată. Să vă readucem la construirea și înțelegerea codebase-ului dumneavoastră.",
+    "ctaPrimary": "Analizați un proiect",
+    "ctaSecondary": "Înapoi acasă"
+  },
+  "appsPage": {
+    "metaTitle": "Aplicații Think4Ever pentru Windows, Android și iOS",
+    "metaDesc": "Descărcați Think4Ever pentru Windows, Android și iOS. Rulați Think4Ever local, cu aceleași capabilități ca platforma web Think4Ever.",
+    "hero": {
+      "altWindows": "Harta conceptului Think4Ever pentru Windows",
+      "altAndroid": "Fluxurile de business Think4Ever pentru Android",
+      "eyebrow": "Aplicațiile Think4Ever",
+      "title": "Think4Ever, instalat pe dispozitivul dumneavoastră",
+      "lead": "Aplicațiile native pentru Windows, Android și iOS aduc întreaga platformă Think4Ever pe propriul dispozitiv. Rulați Think4Ever local, cu aceleași capabilități ca platforma web.",
+      "note": "Descărcare gratuită. Autentificați-vă pentru a începe.",
+      "getOnStore": "Descărcați din",
+      "getOnPlay": "Disponibil pe",
+      "microsoftStore": "Microsoft Store",
+      "googlePlay": "Google Play",
+      "getOnAppStore": "Descărcați din",
+      "appStore": "App Store",
+      "titlePrefix": "Think4Ever, ",
+      "titleHighlight": "instalat pe dispozitivul dumneavoastră"
+    },
+    "benefits": {
+      "eyebrow": "De ce să folosiți aplicațiile",
+      "title": "Întreaga platformă, oriunde lucrați",
+      "subtitle": "Tot ce faceți pe think4ever.com, de la cartografierea unui codebase până la aprobarea unui blueprint, rulează acum într-o aplicație nativă.",
+      "items": [
+        {
+          "title": "Rulați Think4Ever local",
+          "desc": "Folosiți Think4Ever pe propriul dispozitiv, ca aplicație nativă, nu ca filă de browser."
+        },
+        {
+          "title": "Aceleași capabilități ca pe web",
+          "desc": "Proiectați pornind de la intenție, analizați cod existent, revizuiți blueprintul viu și validați modificările, exact ca pe think4ever.com."
+        },
+        {
+          "title": "Vedeți întregul sistem",
+          "desc": "Hărți de arhitectură și dependențe, fluxuri de lucru, ecrane UI, reguli de business, fluxuri de date și conexiuni API, într-o singură vizualizare."
+        },
+        {
+          "title": "Validați modificările mai întâi",
+          "desc": "Verificările de coerență, analiza impactului și detectarea conflictelor semnalează modificările riscante înainte de a se scrie vreo linie de cod."
+        },
+        {
+          "title": "Funcționează cu agenții dumneavoastră de programare",
+          "desc": "Partajați contextul aprobat cu Claude Code, Cursor, Windsurf, Codex și alți clienți MCP."
+        },
+        {
+          "title": "Revizuiți din mers",
+          "desc": "Verificați un blueprint, urmăriți o construire sau aprobați o modificare de pe telefonul sau tableta Android."
+        }
+      ]
+    },
+    "platforms": {
+      "eyebrow": "Descărcare",
+      "title": "Alegeți platforma",
+      "windows": {
+        "title": "Think4Ever pentru Windows",
+        "badge": "Microsoft Store · Gratuit",
+        "desc": "Întreaga platformă multi-agent de dezvoltare Think4Ever pe PC-ul dumneavoastră cu Windows. Transformați ideile și codul existent în sisteme gata de producție într-un singur spațiu de lucru vizual, fără a trece de la un instrument la altul.",
+        "features": [
+          "Aplicație nativă pentru Windows",
+          "Vedeți cum sunt construite, conectate și implementate aplicațiile dumneavoastră",
+          "Aceleași capabilități ca platforma web",
+          "Se instalează și se actualizează prin Microsoft Store"
+        ]
+      },
+      "android": {
+        "title": "Think4Ever pentru Android",
+        "badge": "Google Play · Gratuit",
+        "desc": "Think4Ever pe telefonul sau tableta Android, ca să puteți revizui blueprinturi, urmări construiri și aproba modificări departe de birou.",
+        "features": [
+          "Aplicație nativă Android pentru telefoane și tablete",
+          "Aceleași capabilități ca platforma web",
+          "Siguranța datelor în Play Store: nu se colectează date și nu se partajează cu terți"
+        ]
+      },
+      "ios": {
+        "title": "Think4Ever pentru iOS",
+        "badge": "App Store · Gratuit",
+        "desc": "Think4Ever pe iPhone sau iPad, ca să puteți revizui blueprinturi, urmări construiri și aproba modificări departe de birou.",
+        "features": [
+          "Aplicație nativă iOS pentru iPhone și iPad",
+          "Aceleași capabilități ca platforma web",
+          "Descărcare gratuită din App Store"
+        ]
+      }
+    },
+    "screenshots": {
+      "eyebrow": "Capturi de ecran",
+      "title": "Vedeți aplicațiile în acțiune",
+      "subtitle": "Derulați fiecare rând pentru a vedea mai multe.",
+      "windowsTitle": "Windows",
+      "androidTitle": "Android",
+      "iosTitle": "iOS",
+      "windows": [
+        {
+          "src": "/images/apps/win-2.png",
+          "title": "Harta conceptului"
+        },
+        {
+          "src": "/images/apps/win-3.png",
+          "title": "Arhitectura ecranelor și a blocurilor"
+        },
+        {
+          "src": "/images/apps/win-4.png",
+          "title": "Fluxuri de business"
+        },
+        {
+          "src": "/images/apps/win-5.png",
+          "title": "Roluri și permisiuni"
+        },
+        {
+          "src": "/images/apps/win-6.png",
+          "title": "Designuri UI"
+        },
+        {
+          "src": "/images/apps/win-7.png",
+          "title": "Diagrame tehnice"
+        }
+      ],
+      "android": [
+        {
+          "src": "/images/apps/android-phone-1.png",
+          "title": "Fluxuri de business",
+          "type": "tall"
+        },
+        {
+          "src": "/images/apps/android-phone-2.png",
+          "title": "Arhitectură funcțională",
+          "type": "tall"
+        },
+        {
+          "src": "/images/apps/android-phone-3.png",
+          "title": "Obiecte de date",
+          "type": "tall"
+        },
+        {
+          "src": "/images/apps/android-phone-6.png",
+          "title": "Harta conceptului",
+          "type": "tall"
+        },
+        {
+          "src": "/images/apps/android-phone-7.png",
+          "title": "Designuri UI",
+          "type": "tall"
+        },
+        {
+          "src": "/images/apps/android-tablet-2.png",
+          "title": "Proiectele dumneavoastră, pe tabletă",
+          "type": "wide"
+        },
+        {
+          "src": "/images/apps/android-tablet-1.png",
+          "title": "Fluxuri de business, pe tabletă",
+          "type": "wide"
+        },
+        {
+          "src": "/images/apps/android-tablet-3.png",
+          "title": "Concept, pe tabletă",
+          "type": "wide"
+        }
+      ],
+      "ios": [
+        {
+          "src": "/images/apps/ios-phone-1.jpg",
+          "title": "Autentificare",
+          "type": "tall"
+        },
+        {
+          "src": "/images/apps/ios-phone-2.jpg",
+          "title": "Harta conceptului",
+          "type": "tall"
+        },
+        {
+          "src": "/images/apps/ios-phone-3.jpg",
+          "title": "Arhitectură funcțională",
+          "type": "tall"
+        },
+        {
+          "src": "/images/apps/ios-phone-4.jpg",
+          "title": "Fluxuri de business",
+          "type": "tall"
+        },
+        {
+          "src": "/images/apps/ios-phone-5.jpg",
+          "title": "Designuri UI",
+          "type": "tall"
+        },
+        {
+          "src": "/images/apps/ios-phone-6.jpg",
+          "title": "Obiecte de date",
+          "type": "tall"
+        },
+        {
+          "src": "/images/apps/ios-phone-7.jpg",
+          "title": "Diagrame tehnice",
+          "type": "tall"
+        },
+        {
+          "src": "/images/apps/ios-phone-8.jpg",
+          "title": "Arhitectura de securitate",
+          "type": "tall"
+        },
+        {
+          "src": "/images/apps/ios-phone-9.jpg",
+          "title": "Marketplace",
+          "type": "tall"
+        }
+      ]
+    },
+    "steps": {
+      "eyebrow": "Primii pași",
+      "title": "Gata de lucru în trei pași",
+      "items": [
+        {
+          "num": "1",
+          "title": "Descărcați",
+          "desc": "Instalați Think4Ever din Microsoft Store, Google Play sau App Store."
+        },
+        {
+          "num": "2",
+          "title": "Autentificați-vă",
+          "desc": "Autentificați-vă cu contul Think4Ever sau creați unul gratuit."
+        },
+        {
+          "num": "3",
+          "title": "Începeți un proiect",
+          "desc": "Conectați un repository sau descrieți ce doriți să construiți, apoi revizuiți harta sistemului generată de Think4Ever."
+        }
+      ]
+    },
+    "faq": {
+      "eyebrow": "Întrebări frecvente",
+      "title": "Întrebări despre aplicații",
+      "items": [
+        {
+          "question": "Pot aplicațiile să facă tot ce face platforma web?",
+          "answer": "Da. Aplicațiile pentru Windows, Android și iOS au aceleași capabilități ca Think4Ever pe web."
+        },
+        {
+          "question": "Cât costă aplicațiile?",
+          "answer": "Aplicațiile se descarcă gratuit, cu achiziții în aplicație pentru planurile plătite. Planul dumneavoastră Think4Ever stabilește proiectele, utilizatorii și creditele.",
+          "pricingLink": "Vedeți prețurile."
+        },
+        {
+          "question": "Pot folosi contul meu Think4Ever existent?",
+          "answer": "Da. Autentificați-vă cu același cont pe care îl folosiți pe think4ever.com."
+        },
+        {
+          "question": "Care sunt cerințele de sistem pentru Windows?",
+          "type": "table",
+          "rows": [
+            {
+              "label": "Sistem de operare",
+              "value": "Windows 10 versiunea 17763.0 sau mai nouă"
+            },
+            {
+              "label": "Memorie",
+              "value": "8 GB"
+            },
+            {
+              "label": "Memorie video",
+              "value": "1 GB"
+            },
+            {
+              "label": "DirectX",
+              "value": "Versiunea 10"
+            },
+            {
+              "label": "Dimensiunea descărcării",
+              "value": "Aproximativ 41,4 MB"
+            },
+            {
+              "label": "Instalare",
+              "value": "Instalați pe până la zece dispozitive Windows, cu autentificare în contul Microsoft"
+            }
+          ]
+        },
+        {
+          "question": "Care sunt cerințele de sistem pentru Android?",
+          "type": "table",
+          "rows": [
+            {
+              "label": "Sistem de operare",
+              "value": "Android 11 sau mai nou"
+            },
+            {
+              "label": "Dispozitive",
+              "value": "Telefoane și tablete"
+            }
+          ]
+        },
+        {
+          "question": "Care sunt cerințele de sistem pentru iPhone și iPad?",
+          "type": "table",
+          "rows": [
+            {
+              "label": "Sistem de operare",
+              "value": "iOS 15.0 sau mai nou, iPadOS 15.0 sau mai nou"
+            },
+            {
+              "label": "Dispozitive",
+              "value": "iPhone și iPad"
+            },
+            {
+              "label": "Dimensiunea descărcării",
+              "value": "Aproximativ 32 MB"
+            },
+            {
+              "label": "Limbă",
+              "value": "Engleză"
+            }
+          ]
+        }
+      ]
+    },
+    "cta": {
+      "eyebrow": "Descărcați Think4Ever",
+      "title": "Înțelegeți sistemul. Modificați-l cu încredere.",
+      "desc": "Descărcați aplicația nativă pentru Windows, Android sau iOS și începeți astăzi să vă cartografiați primul proiect."
+    }
+  },
+  "showcasePage": {
+    "metaTitle": "Construit cu Think4Ever: aplicații create de comunitatea noastră | Think4Ever",
+    "metaDesc": "Descoperiți aplicațiile construite de oameni pe Think4Ever: sănătate, educație, business și altele. Încercați-le live, vedeți cum au fost create și trimiteți-o pe a dumneavoastră."
+  },
+  "customersPage": {
+    "metaTitle": "Povești ale clienților | Think4Ever",
+    "metaDesc": "Cum folosesc firmele de consultanță, fondatorii, companiile mari și echipele de securitate Think4Ever pentru a proiecta înainte de a construi.",
+    "stories": {
+      "ey": {
+        "metaTitle": "Cum construiește EY Caribbean aplicații coerente mai repede | Poveste de client",
+        "metaDesc": "EY Caribbean folosește Think4Ever pentru a livra software clienților, ducând intenția de business, politicile și criteriile de acceptare de la prima discuție până la codul lansat."
+      },
+      "insignianHomes": {
+        "metaTitle": "Cum își înlocuiește Insignian Homes aplicațiile SaaS cu un CRM propriu | Poveste de client",
+        "metaDesc": "Exportatorul de textile pentru casă Insignian Homes folosește Think4Ever pentru a construi intern versiuni ale aplicațiilor SaaS, începând cu CRM-ul, pentru a reduce costurile de abonament și dispersia SaaS."
+      },
+      "securityIncidentResponse": {
+        "metaTitle": "De la zero documentație la pregătire pentru incidente cu Think4Ever | Poveste de client",
+        "metaDesc": "Dezvoltatorul și analistul de securitate Jake Williams folosește Think4Ever pentru a genera diagrame de arhitectură, de flux al utilizatorilor și de flux al datelor direct din codebase."
+      },
+      "yogifi": {
+        "metaTitle": "Cum și-a construit YogiFi portalul pentru instructori cu Think4Ever | Poveste de client",
+        "metaDesc": "Cu resurse limitate, fondatorul YogiFi a folosit Think4Ever pentru a proiecta portalul Smart Yoga pentru instructori și a-l duce de la cerințe la cod, testare și implementare."
+      }
+    }
+  },
+  "contextGap": {
+    "eyebrow": "Decalajul de context",
+    "titleBefore": "AI-ul scrie cod mai repede decât îl poate",
+    "titleHighlight": "înțelege echipa dumneavoastră",
+    "titleAfter": ".",
+    "caption": "Munca fără o hartă comună a sistemului, comparată cu munca în Think4Ever",
+    "area": "Domeniu",
+    "withoutTitle": "Fără o hartă comună",
+    "withTitle": "Cu Think4Ever",
+    "compareShow": "Comparați cu munca fără o hartă comună",
+    "compareHide": "Ascundeți comparația",
+    "rows": {
+      "context": {
+        "label": "Context",
+        "without": "Fiecare sarcină pornește din fragmente. Fiecare agent primește o altă parte din sistem.",
+        "with": "Fiecare agent de programare primește același context de sistem revizuit."
+      },
+      "knowledge": {
+        "label": "Cunoștințe",
+        "without": "Codul, fluxurile de lucru și deciziile de business stau în locuri diferite și se îndepărtează unele de altele.",
+        "with": "Un singur model conectat al cerințelor, regulilor, fluxurilor și arhitecturii."
+      },
+      "changes": {
+        "label": "Modificări",
+        "without": "O modificare locală devine pe nesimțite o modificare de sistem.",
+        "with": "Vedeți impactul înainte de a se executa ceva."
+      },
+      "tools": {
+        "label": "Instrumente",
+        "without": "Explicați din nou produsul fiecărui agent și fiecărui coleg nou.",
+        "with": "Păstrați-vă instrumentele de programare. Claude Code, Cursor, Codex și alții citesc același blueprint."
+      }
+    },
+    "cta": "Începeți gratuit",
+    "note": "Plan gratuit cu 500 de credite. Fără card bancar."
+  },
+  "whatsNewPage": {
+    "metaTitle": "Noutăți în think4ever | Think4Ever",
+    "metaDesc": "Tot ce a învățat think4ever din septembrie 2025, lună de lună: 202 funcții noi pentru planificarea, proiectarea, construirea și partajarea software-ului cu AI.",
+    "eyebrow": "Septembrie 2025 – decembrie 2026",
+    "titleLine1": "Noutăți",
+    "titleLine2Prefix": "în ",
+    "lead": "Ați mai încercat think4ever? Iată tot ce a învățat de atunci, lună de lună, în cuvinte simple.",
+    "seeLatest": "Vedeți ultimele noutăți",
+    "downloadPdf": "Descărcați ca PDF",
+    "chartAria": "Funcții noi pe lună",
+    "chartHint": "Fiecare bară reprezintă o lună. Înălțimea ei este numărul de lucruri noi pe care le puteți face. Faceți clic pe o bară pentru a ajunge la luna respectivă.",
+    "chartTotal": "{total} de noutăți în {months} luni",
+    "newLabel": "nou",
+    "searchLabel": "Căutați funcții",
+    "searchPlaceholder": "Căutați funcții, ex. Jira, teme, Cursor",
+    "jumpLabel": "Mergeți la luna",
+    "filterAria": "Filtrați după domeniu",
+    "filterAll": "Toate",
+    "alsoNew": "Tot nou",
+    "emptyText": "Nimic nu se potrivește cu această căutare. Încercați alt cuvânt sau",
+    "showEverything": "afișați tot",
+    "categories": {
+      "Run": "Rulare",
+      "Security": "Securitate",
+      "Build": "Construire",
+      "Plan": "Planificare",
+      "Design": "Design",
+      "AI": "AI",
+      "Connect": "Conectare",
+      "Share": "Partajare",
+      "Team": "Echipă",
+      "Workspace": "Spațiu de lucru",
+      "Marketplace": "Marketplace",
+      "App": "Aplicație",
+      "Account": "Cont"
+    },
+    "results": "{count} rezultate",
+    "clearSearch": "Ștergeți căutarea"
+  },
+  "newsTicker": {
+    "label": "Recent",
+    "dismiss": "Închideți noutatea",
+    "ariaLabel": "Cele mai recente de la Think4Ever",
+    "items": [
+      {
+        "tag": "Migrare",
+        "text": "Think4Ever acceptă acum migrarea ușoară a aplicațiilor **Anything**",
+        "link": "/tutorials/move-your-anything-app-to-think4ever/"
+      },
+      {
+        "tag": "Migrare",
+        "text": "Think4Ever acceptă acum migrarea ușoară a aplicațiilor **Rocket**",
+        "link": "/tutorials/move-your-rocket-app-to-think4ever/"
+      },
+      {
+        "tag": "Nou",
+        "text": "Think4Ever acceptă acum migrarea securității către criptografia post-cuantică",
+        "link": "/tutorials/post-quantum-security-migration/"
+      }
+    ]
+  },
+  "reviewedHandoff": {
+    "customersLink": "Vedeți cum au construit YogiFi și Insignian Homes pornind de la un design aprobat",
+    "eyebrow": "Bun venit la Think4Ever",
+    "title": "Ce trebuie să înțelegeți",
+    "titleHighlight": "sau să modificați?",
+    "subtitle": "Alegeți cea mai rapidă cale către o vizualizare utilă a sistemului. Puteți schimba traseul mai târziu.",
+    "recommended": "Recomandat",
+    "steps": [
+      {
+        "category": "COD → ÎNȚELEGERE",
+        "title": "Analizați codul existent",
+        "desc": "Transformați un proiect într-o hartă vizuală a sistemului, ușor de revizuit."
+      },
+      {
+        "category": "COD → GATA DE PRODUCȚIE",
+        "title": "Securizarea pentru producție",
+        "desc": "Importați codebase-ul, cartografiați sistemul, apoi lăsați agenți de revizuire să-l auditeze pe baza unei liste de verificare pentru producție: securitate, configurare, fiabilitate, date, observabilitate, deploy și altele."
+      },
+      {
+        "category": "INTENȚIE → PROIECTAREA SISTEMULUI",
+        "title": "Proiectați pornind de la intenție",
+        "desc": "Definiți ce trebuie să fie adevărat și revizuiți sistemul înainte de implementare."
+      }
+    ]
+  },
+  "marketplace": {
+    "hero": {
+      "eyebrow": "Think4Ever Marketplace",
+      "titlePrefix": "Piața de externalizare pentru ",
+      "titleHighlight": "era AI.",
+      "subtitle": "Locul în care freelancerii și companiile care folosesc AI își duc munca la capăt. Externalizați o singură sarcină sau un proiect întreg, chiar în Think4Ever: ThinkBrain scrie anunțul de angajare și evaluează propunerile, iar persoana angajată începe direct în proiectul dumneavoastră, fără partajare de repository și fără configurare.",
+      "findTalent": "Găsiți talente",
+      "findWork": "Găsiți de lucru",
+      "topExpertise": "Domenii de expertiză de top",
+      "exp1": "Dezvoltare AI",
+      "exp2": "Design",
+      "exp3": "Arhitectura sistemelor",
+      "exp4": "Data science",
+      "exp5": "Marketing",
+      "imgAlt": "Colaborare în echipă pe Think4Ever Marketplace",
+      "feat1": "ThinkBrain vă scrie anunțul de angajare",
+      "feat2": "Propuneri evaluate în funcție de cerințele dumneavoastră",
+      "feat3": "Acces controlat de dumneavoastră, eliminat la încheierea contractului"
+    },
+    "cta": {
+      "g1": "Înscriere gratuită cu planul Think Free",
+      "g2": "ThinkBrain scrie anunțul de angajare și întrebările de selecție",
+      "g3": "Propuneri evaluate în funcție de cerințele dumneavoastră",
+      "g4": "Acces controlat de dumneavoastră, eliminat automat la încheierea contractului",
+      "eyebrow": "Începeți astăzi",
+      "titlePrefix": "Publicați primul anunț în ",
+      "titleHighlight": "câteva minute.",
+      "startHiring": "Începeți să angajați",
+      "apply": "Aplicați ca talent"
+    },
+    "twoWays": {
+      "title": "Două moduri",
+      "highlight": "de a lucra",
+      "card1Title": "Freelancing pe sarcini",
+      "card1Desc": "Transformați un element din backlog, refactorizarea unui modul, o aplicație personalizată sau orice altă sarcină într-un anunț și angajați un specialist pentru ea.",
+      "card2Title": "Externalizarea unui proiect întreg",
+      "card2Desc": "Încredințați unui partener extern sau unei agenții un proiect întreg de design și dezvoltare. Păstrați vizibilitatea deplină, jurnalele de audit și controlul exact asupra a ceea ce pot accesa."
+    },
+    "expertise": {
+      "eyebrow": "Explorați domeniile de expertiză",
+      "title": "Găsiți freelanceri pentru",
+      "highlight": "orice tip de muncă",
+      "desc": "Freelanceri și agenții care folosesc AI trimit propuneri pentru orice fel de muncă, de la o singură sarcină până la un proiect complet.",
+      "modalDesc": "Alegeți o specializare pentru a găsi freelanceri",
+      "cat": {
+        "1": "Dezvoltare și IT",
+        "2": "Servicii AI",
+        "3": "Design și creație",
+        "4": "Vânzări și marketing",
+        "5": "Redactare și traduceri",
+        "6": "Administrativ și suport clienți",
+        "7": "Data science și analiză",
+        "9": "Inginerie și arhitectură"
+      },
+      "subs": {
+        "WebDevelopment": "Dezvoltare web",
+        "MobileDevelopment": "Dezvoltare mobilă",
+        "EcommerceDevelopment": "Dezvoltare e-commerce",
+        "DesktopApplicationDevelopment": "Dezvoltare de aplicații desktop",
+        "GameDesignDevelopment": "Design și dezvoltare de jocuri",
+        "ScriptsUtilities": "Scripturi și utilitare",
+        "QATesting": "QA și testare",
+        "WebMobileDesign": "Design web și mobil",
+        "ProductManagementScrum": "Managementul produsului și Scrum",
+        "BlockchainCryptocurrency": "Blockchain și criptomonede",
+        "DatabaseManagementAdministration": "Gestionarea și administrarea bazelor de date",
+        "ERPCRMSoftware": "Software ERP/CRM",
+        "InformationSecurityCompliance": "Securitatea informațiilor și conformitate",
+        "NetworkSystemAdministration": "Administrarea rețelelor și a sistemelor",
+        "DevOpsSolutionArchitecture": "DevOps și arhitectura soluțiilor",
+        "AIAgentDevelopment": "Dezvoltarea agenților AI",
+        "AIAppsIntegration": "Aplicații AI și integrare",
+        "AIChatbotDevelopment": "Dezvoltarea chatboturilor AI",
+        "MachineLearningDeepLearning": "Machine learning și deep learning",
+        "GenerativeAIModeling": "Modelare AI generativă",
+        "PromptEngineering": "Prompt engineering",
+        "AIDataAnnotationTraining": "Adnotarea datelor și antrenarea AI",
+        "AIContentArt": "Conținut și artă AI",
+        "AIAutomationWorkflows": "Automatizare și fluxuri de lucru AI",
+        "BrandingLogoDesign": "Branding și design de logo",
+        "GraphicEditorialPresentationDesign": "Design grafic, editorial și de prezentări",
+        "ArtIllustration": "Artă și ilustrație",
+        "WebAppDesignUIUX": "Design web și de aplicații (UI/UX)",
+        "ProductDesign": "Design de produs",
+        "VideoAnimation": "Video și animație",
+        "MotionGraphics": "Motion graphics",
+        "AudioMusicProduction": "Producție audio și muzicală",
+        "Photography": "Fotografie",
+        "PerformingArts": "Arte spectacolului",
+        "NFTARVRGameArt": "NFT, AR/VR și artă pentru jocuri",
+        "PackagingPrintDesign": "Design de ambalaje și materiale tipărite",
+        "FashionMerchandise": "Modă și merchandising",
+        "DigitalMarketing": "Marketing digital",
+        "SocialMediaMarketing": "Marketing pe rețelele sociale",
+        "SEOSearchMarketing": "SEO și marketing în motoarele de căutare",
+        "LeadGenerationTelemarketing": "Generare de lead-uri și telemarketing",
+        "MarketingPRBrandStrategy": "Marketing, PR și strategie de brand",
+        "EmailMarketingAutomation": "Automatizare de e-mail și marketing",
+        "EcommerceMarketing": "Marketing e-commerce",
+        "MarketingAnalytics": "Analiză de marketing",
+        "ContentWriting": "Redactare de conținut",
+        "SalesMarketingCopywriting": "Copywriting de vânzări și marketing",
+        "EditingProofreading": "Editare și corectură",
+        "ProfessionalBusinessWriting": "Redactare profesională și de business",
+        "TechnicalWriting": "Redactare tehnică",
+        "BookeBookWriting": "Scrierea de cărți și e-book-uri",
+        "ScriptwritingCreativeWriting": "Scenaristică și scriere creativă",
+        "TranslationLocalization": "Traducere și localizare",
+        "LanguageTutoringInterpretation": "Meditații de limbi străine și interpretariat",
+        "VirtualAssistance": "Asistență virtuală",
+        "DataEntryTranscription": "Introducere de date și transcriere",
+        "ProjectManagement": "Managementul proiectelor",
+        "MarketResearchProductReviews": "Studii de piață și recenzii de produse",
+        "CustomerServiceTechSupport": "Servicii pentru clienți și suport tehnic",
+        "CommunityManagementModeration": "Managementul și moderarea comunităților",
+        "EcommerceManagement": "Administrare e-commerce",
+        "DataAnalysisBusinessIntelligence": "Analiza datelor și business intelligence",
+        "DataVisualization": "Vizualizarea datelor",
+        "DataExtractionETL": "Extragerea datelor / ETL",
+        "DataMiningManagement": "Data mining și gestionarea datelor",
+        "ExperimentationTesting": "Experimentare și testare",
+        "BuildingLandscapeArchitecture": "Arhitectură de clădiri și peisagistică",
+        "InteriorTradeShowDesign": "Design interior și de standuri pentru târguri",
+        "3DModelingCAD": "Modelare 3D și CAD",
+        "CivilStructuralEngineering": "Inginerie civilă și structurală",
+        "MechanicalEnergyEngineering": "Inginerie mecanică și energetică",
+        "ElectricalElectronicEngineering": "Inginerie electrică și electronică",
+        "ChemicalEngineering": "Inginerie chimică",
+        "PhysicalSciences": "Științe fizice",
+        "ContractManufacturing": "Producție prin contract"
+      }
+    },
+    "howItWorks": {
+      "eyebrow": "Ghidul platformei",
+      "titlePrefix": "Cum ",
+      "titleHighlight": "funcționează",
+      "subtitle": "Angajați freelanceri și agenții care folosesc AI sau găsiți-vă următorul proiect, fără a părăsi Think4Ever.",
+      "tabHiring": "Pentru angajare",
+      "tabFinding": "Pentru a găsi de lucru",
+      "h1Title": "Descrieți ce aveți nevoie",
+      "h1Desc": "Scrieți o cerere scurtă, iar ThinkBrain redactează pentru dumneavoastră anunțul, bugetul și întrebările de selecție. Puteți conecta un proiect Think4Ever pentru ca anunțul să fie precis. Conectarea unui proiect nu oferă acces nimănui.",
+      "h2Title": "Primiți propuneri evaluate",
+      "h2Desc": "ThinkBrain evaluează fiecare propunere în funcție de cerințele dumneavoastră, astfel încât să treceți direct la cele mai potrivite. Trimiteți un mesaj, adăugați în lista scurtă sau refuzați cu un singur clic.",
+      "h3Title": "Oferiți un contract cu accesul pe care îl alegeți",
+      "h3Desc": "Alegeți rolul freelancerului, proiectele la care are acces și tipul de acces: un cont de autentificare în spațiul dumneavoastră de lucru, un token MCP limitat la proiect pentru instrumente precum Claude Code, Codex sau Cursor, sau ambele. Munca ce nu are nevoie de proiectul dumneavoastră poate să nu aibă niciun acces.",
+      "h4Title": "Realizați munca în spațiul dumneavoastră de lucru",
+      "h4Desc": "Tot ce construiesc rămâne în proiectul dumneavoastră. Când contractul se încheie, accesul este eliminat, iar token-urile sunt revocate automat.",
+      "w1Title": "Înscrieți-vă gratuit",
+      "w1Desc": "Un cont Think4Ever gratuit (Think Free) este tot ce vă trebuie.",
+      "w2Title": "Configurați-vă profilul",
+      "w2Desc": "Adăugați titlul profesional, competențele și experiența. Clienții le văd lângă fiecare propunere pe care o trimiteți.",
+      "w3Title": "Găsiți un job și trimiteți o propunere",
+      "w3Desc": "Căutați și filtrați joburile după categorie, buget și nivel de experiență. Trimiteți abordarea dumneavoastră, tariful și termenul propriu, precum și răspunsurile la întrebările de selecție.",
+      "w4Title": "Acceptați contractul și începeți",
+      "w4Desc": "Accesul dumneavoastră se configurează automat. Lucrați în spațiul de lucru al clientului sau conectați-vă din Claude Code, Codex ori Cursor cu detaliile MCP din contract."
+    },
+    "comparison": {
+      "title": "De ce Think4Ever Marketplace",
+      "col1": "Piețele obișnuite de freelanceri",
+      "col2": "Think4Ever Marketplace",
+      "f1": "Anunțuri de angajare",
+      "t1": "Scrise de mână, adesea vagi",
+      "th1": "Redactate de ThinkBrain pornind de la o cerere scurtă, cu domeniu, livrabile și întrebări de selecție",
+      "f2": "Alegerea unui freelancer",
+      "t2": "Citiți singur fiecare propunere",
+      "th2": "ThinkBrain evaluează fiecare propunere în funcție de cerințele dumneavoastră",
+      "f3": "Integrare",
+      "t3": "Zile de partajare a repository-ului și configurare a mediului",
+      "th3": "Acces instant la proiectele și instrumentele pe care le alegeți",
+      "f4": "Control",
+      "t4": "Repository-uri externe, vizibilitate limitată",
+      "th4": "Acces bazat pe roluri, jurnale de audit, munca rămâne în spațiul dumneavoastră de lucru",
+      "f5": "Stabilirea prețului muncii",
+      "t5": "Estimări generice",
+      "th5": "Freelancerii își stabilesc singuri tariful și termenul"
+    },
+    "faq": {
+      "eyebrow": "Aveți întrebări?",
+      "title": "Întrebări",
+      "highlight": "frecvente",
+      "desc": "Tot ce trebuie să știți despre angajarea și munca prin Think4Ever Marketplace.",
+      "q1": "Au nevoie atât clienții, cât și freelancerii de un cont Think4Ever?",
+      "a1": "Da. Publicarea, aplicarea, mesajele și contractele se desfășoară toate prin conturi Think4Ever. Freelancerii pot începe cu planul gratuit.",
+      "q2": "Cum public un anunț?",
+      "a2": "Deschideți Marketplace, mergeți la Jobs și faceți clic pe Post a job. Descrieți-i lui ThinkBrain ce aveți nevoie, faceți clic pe Apply to form, verificați detaliile și publicați. Puteți atașa și un PRD, o declarație de lucru sau designuri.",
+      "q3": "Pot publica un anunț fără un proiect Think4Ever?",
+      "a3": "Da. Descrieți munca sau atașați PRD-ul și publicați. Înainte de a oferi unui freelancer acces, creați un proiect în spațiul dumneavoastră de lucru, astfel încât munca lui să fie salvată acolo și să vă aparțină.",
+      "q4": "Conectarea unui proiect la un anunț îl partajează cu candidații?",
+      "a4": "Nu. Conectarea unui proiect permite doar lui ThinkBrain să-l citească pentru a scrie anunțul și a evalua propunerile. Nimeni nu primește acces până când nu oferiți un contract cu acces, iar freelancerul nu îl acceptă.",
+      "q5": "Cum sunt aleși freelancerii?",
+      "a5": "ThinkBrain evaluează fiecare propunere în funcție de cerințele dumneavoastră și de proiectul conectat și își explică scorul. Alegerea finală vă aparține.",
+      "q6": "Cum se stabilesc prețurile și termenele?",
+      "a6": "De către freelancer. Freelancerii își cunosc propriul ritm cu instrumentele de programare AI, așa că oferă propriul tarif și termen, nu o estimare generică.",
+      "q7": "Cum funcționează plata?",
+      "a7": "Direct între dumneavoastră și freelancer. Suma din contract este o evidență pentru amândoi, nu o taxare.",
+      "q8": "Ce acces primește un freelancer și când se încheie?",
+      "a8": "Doar rolul, proiectele și tipul de acces pe care le alegeți în contract: un cont de autentificare în spațiul dumneavoastră de lucru, un token MCP limitat la proiect sau ambele. Accesul este eliminat, iar token-urile sunt revocate automat când contractul se încheie sau proiectul este finalizat.",
+      "q9": "Pot externaliza un proiect întreg către o echipă?",
+      "a9": "Da. Externalizarea unui proiect întreg permite unei agenții sau unei echipe să se ocupe de design și dezvoltare de la un capăt la altul, în timp ce dumneavoastră păstrați vizibilitatea, jurnalele de audit și controlul asupra a ceea ce pot accesa."
+    }
+  },
+  "authModal": {
+    "signupTitle": "Creați-vă contul",
+    "signinTitle": "Bine ați revenit",
+    "signupDesc": "Creați un cont pentru a vă deschide spațiul de lucru și a începe să construiți.",
+    "signinDesc": "Autentificați-vă pentru a accesa proiectele și a continua.",
+    "tabSignup": "Creare cont",
+    "tabSignin": "Autentificare",
+    "firstName": "Prenume",
+    "optional": "(opțional)",
+    "email": "Adresă de e-mail",
+    "password": "Parolă",
+    "accept": "Accept",
+    "legal": "EULA, Politica de confidențialitate și Politica de utilizare acceptabilă",
+    "marketing": "Trimiteți-mi noutăți și actualizări despre produs",
+    "setPassword": "Setați o parolă (opțional)",
+    "passwordPlaceholder": "10–200 de caractere sau lăsați gol",
+    "passwordHint": "Fără parolă, vă autentificați cu un cod trimis pe e-mail.",
+    "createAccount": "Creați contul",
+    "google": "Continuați cu Google",
+    "codeInstead": "Trimiteți-mi pe e-mail un cod de autentificare",
+    "back": "Înapoi",
+    "codeTitle": "Introduceți codul din 6 cifre",
+    "codeSent": "Am trimis un cod la {email}. Verificați și dosarul de spam.",
+    "continue": "Continuați",
+    "resendIn": "Retrimiteți codul peste {seconds} s",
+    "newCode": "Trimiteți un cod nou",
+    "doneTitle": "Ați intrat!",
+    "doneOpen": "Se deschide portalul Think4Ever…",
+    "doneWorkspace": "Spațiul dumneavoastră de lucru este creat pentru „{mode}”. Se deschide portalul Think4Ever…",
+    "doneButton": "Mergeți la portal",
+    "errEmailRequired": "Adresa de e-mail este obligatorie.",
+    "errEmailInvalid": "Introduceți o adresă de e-mail validă.",
+    "errEula": "Trebuie să acceptați termenii și politicile pentru a continua.",
+    "errPassword": "Parola este obligatorie.",
+    "errOtp": "Introduceți codul numeric din 6 cifre trimis pe e-mail.",
+    "errExists": "Există deja un cont cu acest e-mail. Autentificați-vă.",
+    "errRegister": "Înregistrarea a eșuat. Verificați datele introduse.",
+    "errSendCode": "Codul de autentificare nu a putut fi trimis. Încercați din nou.",
+    "errLogin": "E-mail sau parolă invalide. Încercați din nou.",
+    "errAccountExists": "Contul există deja. Autentificați-vă.",
+    "errCode": "Cod invalid sau expirat. Verificați și încercați din nou.",
+    "errResend": "Codul nu a putut fi retrimis. Încercați din nou peste câteva momente."
+  },
+  "languagesSection": {
+    "title": "Proiectați și construiți în **orice limbă**, pentru echipe din întreaga lume."
+  },
+  "uiLabels": {
+    "visitYoutube": "Vizitați canalul nostru YouTube",
+    "visitLinkedin": "Vizitați pagina noastră LinkedIn",
+    "enlarge": "Măriți",
+    "errorTitle": "Pagina nu a putut fi încărcată",
+    "errorDesc": "Am întâmpinat o problemă temporară la încărcarea acestui conținut. Reîncărcați pagina sau reveniți acasă.",
+    "errorReload": "Reîncărcați pagina",
+    "errorHome": "Înapoi acasă",
+    "close": "Închideți",
+    "videoPlayer": "Player video",
+    "closeVideo": "Închideți videoclipul",
+    "youtubePlayer": "Player video YouTube",
+    "zoomedImage": "Imagine mărită",
+    "closeDialog": "Închideți fereastra",
+    "scrollLeft": "Derulați la stânga",
+    "scrollRight": "Derulați la dreapta",
+    "closePreview": "Închideți previzualizarea",
+    "home": "Pagina principală Think4Ever",
+    "toggleMenu": "Comutați meniul {menu}",
+    "toggleMobileMenu": "Comutați meniul mobil {menu}",
+    "selectLanguage": "Alegeți limba",
+    "changeLanguage": "Schimbați limba în {language}",
+    "closeMenu": "Închideți meniul",
+    "openMenu": "Deschideți meniul"
+  }
+}

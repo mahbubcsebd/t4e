@@ -134,3 +134,35 @@ All languages:
 - Quotes: double quotation marks " ". Sentence end: "।" (danda), not ".". Keep "?" and "!". Comma ",". Never end a Bangla sentence with ".".
 - Technical terms that Bangladeshi developers say in English stay in English script (API, SDK, deploy, commit, repository, branch, prompt, token) unless the glossary gives a Bangla term. Do not coin literal Bangla words for them.
 - Fonts: Noto Sans Bengali. No spaces inside compounds that should be joined; keep Bangla grammar (SOV).
+
+## uk Ukrainian
+- Register: **ви** (lowercase, formal). Buttons: imperative plural ("Почніть", "Створіть план").
+- Quotes: «…». Dash: em dash with spaces. Cyrillic only; never mix Latin look-alike letters. Use the Ukrainian letters і ї є ґ (never Russian ы э ъ ё). Apostrophe: ' (e.g. Ім'я, застосунок).
+- Date: 10 грудня 2026 р. (genitive month: січня, лютого, березня, квітня, травня, червня, липня, серпня, вересня, жовтня, листопада, грудня). Numbers: 1 000,50. readTime: "5 хв читання".
+
+## ro Romanian
+- Register: **dumneavoastră** form, but avoid the pronoun: use imperative plural ("Începeți", "Creați un blueprint") and "vă/vi". Never mix tu and dvs.
+- Diacritics: always ă â î ș ț (comma-below, never cedilla ş ţ). Never drop them.
+- Quotes: „…” (low-high). Dash: em dash with spaces. Decimal comma, thousands with a space or dot: 1.000,50.
+- Date: 10 decembrie 2026 (no "r."). Months: ianuarie, februarie, martie, aprilie, mai, iunie, iulie, august, septembrie, octombrie, noiembrie, decembrie. readTime: "5 min de citit".
+- "blueprint" is neuter: un blueprint, blueprintul, blueprinturi. Keep English tech words Romanian devs use (deploy, commit, repository, branch, prompt, token) but inflect: "repository-ul".
+- Plural "de" rule: 20 de aplicații, 5 aplicații.
+
+## hi Hindi
+- Register: **आप** (formal, confident B2B tone). Modern standard Hindi (खड़ी बोली), polite आप-form verbs ("करें", "शुरू करें", "बनाएँ"). Avoid heavy Sanskritized calques where Indian developers naturally use transliterated tech words.
+- Buttons: polite imperative or concise action phrase ("शुरू करें", "ब्लूप्रिंट बनाएँ"). Keep them short.
+- Digits: **Western digits 0-9** everywhere (numbers, prices, versions, dates), identical to English.
+- Dates: "10 दिसंबर 2026" (months: जनवरी, फरवरी, मार्च, अप्रैल, मई, जून, जुलाई, अगस्त, सितंबर, अक्टूबर, नवंबर, दिसंबर). Number grouping: 1,000.50. readTime: "5 मिनट का पठन".
+- Quotes: double quotation marks " ". Sentence end in Hindi prose: poorna viram "।" (keep "?" and "!", comma ","). Never end a Hindi sentence with ".".
+- Tech terms Indian developers say in English keep English script for acronyms and UI click labels (`API`, `SDK`, `CLI`, `MCP`, `AI`, `Upload a ZIP`) and Devanagari (`ब्लूप्रिंट`, `कोडिंग एजेंट`, `कोडबेस`, `रिपॉजिटरी`, `ब्रांच`, `डिप्लॉय`, `प्रॉम्प्ट`, `टोकन`) cleanly integrated in Hindi grammar (SOV).
+- Fonts: Noto Sans Devanagari.
+
+## hu Hungarian
+- Register: **önözés** (formal, B2B): "Ön" pronoun avoided where possible; use 3rd-person polite or imperative plural-free forms ("Kezdje el", "Hozzon létre tervet"). Never mix tegezés and önözés.
+- Letters: always á é í ó ö ő ú ü ű (ő and ű are double-acute, never õ or û). Never drop accents.
+- Quotes: „…” (low-high). Dash: en dash with spaces (–). Decimal comma, thousands with a space: 1 000,50.
+- Date: 2026. december 10. (year first, lowercase month, trailing dot). Months: január, február, március, április, május, június, július, augusztus, szeptember, október, november, december. readTime: "5 perc olvasás".
+- Agglutinative: add suffixes to English keep-terms with a hyphen ("a blueprint-et", "az API-t", "a repository-ban").
+- Buttons: imperative, short ("Kezdés", "Létrehozás").
+- What's New `month` labels are capitalised ("Október 2026") even though months are lowercase in running text.
+- UI labels the reader clicks (Publish, Import, Fix findings) stay in English in tutorials; role/tab names too.

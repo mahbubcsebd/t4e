@@ -1,0 +1,1453 @@
+{
+  "links": {
+    "tasks": "Documentație: Sarcini",
+    "share": "Documentație: Vizualizare și partajare",
+    "skills": "Documentație: Abilitățile agenților",
+    "mcp": "Documentație: Think MCP",
+    "mcpOverview": "Documentație: Ghiduri de configurare MCP",
+    "mcpCursor": "Documentație: Cursor",
+    "thinkp": "Documentație: Importul .thinkp",
+    "api": "Documentație: Think API",
+    "agentDocs": "Documentație: Documentele agenților",
+    "apps": "Descărcați aplicațiile",
+    "users": "Documentație: Utilizatori",
+    "onboarding": "Documentație: Primii pași",
+    "market": "Documentație: Marketplace",
+    "lang": "Documentație: Limbi",
+    "hard": "Documentație: Securizare pentru producție",
+    "analyze": "Documentație: Inginerie inversă",
+    "create": "Documentație: Construiți un proiect nou",
+    "reqDocs": "Documentație: Documente de cerințe",
+    "quality": "Documentație: Calitatea codului",
+    "ui": "Documentație: Design UI",
+    "jira": "Documentație: Jira",
+    "theme": "Documentație: Teme",
+    "sidekick": "Documentație: Sidekick",
+    "settings": "Documentație: Setările proiectului",
+    "concept": "Documentație: Concept",
+    "eco": "Documentație: Integrări",
+    "integrations": "Toate integrările",
+    "dev": "Documentație: Developer Mode",
+    "run": "Documentație: Rularea aplicației",
+    "publicAccess": "Documentație: Acces public",
+    "vscode": "Documentație: VS Code",
+    "intent": "Documentație: Design pornind de la intenție",
+    "issues": "Documentație: Probleme",
+    "kb": "Documentație: Baza de cunoștințe",
+    "feedback": "Documentație: Feedback",
+    "req": "Documentație: Cerințe",
+    "keys": "Documentație: Chei API",
+    "collab": "Documentație: Colaborare",
+    "others": "Documentație: Istoricul modificărilor",
+    "portal": "Documentație: Portal",
+    "intro": "Documentație: Designer",
+    "roles": "Documentație: Roluri și permisiuni",
+    "diagrams": "Documentație: Diagrame tehnice",
+    "testing": "Documentație: Testare",
+    "vc": "Documentație: Controlul versiunilor",
+    "summary": "Documentație: Rezumatul conceptului",
+    "funcArch": "Documentație: Arhitectură funcțională",
+    "tClaude": "Tutorial: Proiectați în Think, programați în Claude",
+    "tCodex": "Tutorial: Proiectați în Think, programați în Codex",
+    "tHarden": "Tutorial: Aduceți aplicațiile „vibe-coded” la nivel de producție",
+    "tTeam": "Tutorial: Adăugați codezvoltatori",
+    "tExisting": "Tutorial: Transformați codul existent într-un blueprint",
+    "tIntent": "Tutorial: Construiți o aplicație pornind de la intenție",
+    "bCursor": "Blog: Panoul nostru, construit cu Cursor",
+    "bMarket": "Blog: Vă prezentăm Marketplace",
+    "bHarden": "Blog: De la prototip la producție",
+    "bCodeViz": "Blog: Vizualizarea codului pentru codebase-uri reale",
+    "bOneSpec": "Blog: O singură specificație, toți agenții",
+    "tRocket": "Tutorial: Mutați aplicația Rocket",
+    "tQuantum": "Tutorial: Migrarea securității post-cuantice"
+  },
+  "months": [
+    {
+      "id": "december-2026",
+      "month": "Decembrie",
+      "year": 2026,
+      "count": 17,
+      "title": "Puneți-o online. Păstrați fiecare versiune.",
+      "summary": "Aplicațiile ajung online la propria adresă, inclusiv cele create în alte constructoare AI. Fiecare versiune a fișierelor este păstrată, blueprintul este scris sub ochii dumneavoastră, iar codul poate fi pregătit pentru standardele post-cuantice.",
+      "features": [
+        {
+          "category": "Rulare",
+          "title": "Publish App",
+          "description": "Puneți o aplicație web online la propria adresă, yourname.thinkapp.ai, direct din spațiul de lucru. O scoateți offline sau o publicați din nou cu o singură apăsare ori folosiți propriul domeniu.",
+          "links": [
+            "publicAccess"
+          ]
+        },
+        {
+          "category": "Rulare",
+          "title": "Aduceți-vă aplicația din Lovable, Rocket sau Emergent",
+          "description": "Importați o aplicație creată într-un alt constructor AI. Platforma o recunoaște, conectează propriul dumneavoastră Supabase sau MongoDB și o pune online întreagă, inclusiv partea de server.",
+          "links": [
+            "tRocket"
+          ]
+        },
+        {
+          "category": "Construire",
+          "title": "Fiecare versiune a fișierelor este păstrată",
+          "description": "O versiune se salvează automat după munca agenților și după fiecare publicare. Deschideți Versions și reveniți la oricare dintre ele; ce aveți acum este păstrat mai întâi.",
+          "links": [
+            "vc"
+          ]
+        },
+        {
+          "category": "Securitate",
+          "title": "Migrarea securității post-cuantice",
+          "description": "Găsiți fiecare utilizare a criptării din cod pe care o sparge un computer cuantic, vedeți ce o înlocuiește conform NIST sau CNSA 2.0 și lăsați agenții să modifice codul, cu motivul fiecărei modificări.",
+          "links": [
+            "tQuantum"
+          ]
+        },
+        {
+          "category": "Planificare",
+          "title": "Blueprint din cod, pe trei niveluri",
+          "description": "Alegeți Quick, Detailed sau Deep înainte ca un cod existent să fie transformat în blueprint. În Deep, fiecare element este verificat față de cod și corectat.",
+          "links": [
+            "analyze",
+            "tExisting"
+          ]
+        },
+        {
+          "category": "Planificare",
+          "title": "Urmăriți cum se scrie blueprintul",
+          "description": "O vizualizare live arată pe nume fiecare ecran, flux și regulă pe măsură ce sunt scrise. Pentru o modificare prin chat, arată ce se adaugă, ce se schimbă și ce se elimină.",
+          "links": [
+            "concept"
+          ]
+        },
+        {
+          "category": "Planificare",
+          "title": "Meniurile din blueprint",
+          "description": "Meniurile aplicației dumneavoastră apar pe canvas, împreună cu ecranele pe care le deschid. Codul importat își aduce meniurile reale, iar construirea UI le urmează întocmai.",
+          "links": [
+            "concept"
+          ]
+        },
+        {
+          "category": "Construire",
+          "title": "Instrumente pentru branch-uri: DEV, UAT, PROD",
+          "description": "Schimbați branch-ul unui proiect dintr-o singură acțiune și mutați modificările dintr-un branch în altul, cu previzualizare mai întâi. Branch-urile protejate cer confirmare înainte de orice.",
+          "links": [
+            "vc"
+          ]
+        },
+        {
+          "category": "Planificare",
+          "title": "Planul proiectului",
+          "description": "Blueprintul devine un plan pe tabloul de sarcini: o sarcină pentru fiecare fază, o sarcină pentru fiecare element și subsarcini detaliate pentru prima fază. Un document de plan este gata de tipărit.",
+          "links": [
+            "tasks"
+          ]
+        },
+        {
+          "category": "Planificare",
+          "title": "Cerințe verificate față de cod",
+          "description": "Requirements Gap Analysis caută acum fiecare cerință și în cod, cu fișiere și linii drept dovadă. Vedeți ce s-a cerut, ce este planificat și ce este construit cu adevărat.",
+          "links": [
+            "req"
+          ]
+        }
+      ],
+      "also": [
+        {
+          "text": "Funcții de server și cheile lor"
+        },
+        {
+          "text": "Un agent tester pentru aplicațiile publicate"
+        },
+        {
+          "text": "De unde provine fiecare element din blueprint"
+        },
+        {
+          "text": "Meniuri și publicare direct din instrumentul de programare",
+          "link": "mcp"
+        },
+        {
+          "text": "Revizuirea de securizare își indică branch-ul",
+          "link": "hard"
+        },
+        {
+          "text": "Claude Fable 5.2"
+        },
+        {
+          "text": "Importați un fișier de proiect din lista de proiecte",
+          "link": "thinkp"
+        }
+      ]
+    },
+    {
+      "id": "november-2026",
+      "month": "Noiembrie",
+      "year": 2026,
+      "count": 20,
+      "title": "Verificați. Blocați. Partajați.",
+      "summary": "Instrumente pentru verificarea și protejarea muncii: vedeți cât din plan se află cu adevărat în cod, comparați planul cu ce s-a cerut, înghețați un design agreat și partajați o previzualizare pe care se poate face clic.",
+      "features": [
+        {
+          "category": "Construire",
+          "title": "Gap Analysis",
+          "description": "Cât din plan se află cu adevărat în cod? Fiecare element de concept primește un procent, ce este construit, ce lipsește și codul drept dovadă.",
+          "links": [
+            "tasks"
+          ]
+        },
+        {
+          "category": "Construire",
+          "title": "De la constatări la sarcini",
+          "description": "Rulați analiza pentru o fază sau o sarcină, transformați ce lipsește în sarcini și comparați înainte și acum după o corecție.",
+          "links": [
+            "tasks"
+          ]
+        },
+        {
+          "category": "Planificare",
+          "title": "Requirements Gap Analysis",
+          "description": "Adăugați documentele de cerințe și comparați-le cu blueprintul. Primiți două liste: ce s-a cerut și lipsește, și ce s-a adăugat fără să fi cerut cineva.",
+          "links": [
+            "req"
+          ]
+        },
+        {
+          "category": "Design",
+          "title": "Screen Look Check",
+          "description": "Fiecare ecran proiectat este comparat cu același ecran din aplicația care rulează. Bifați diferențele pe care vreți să le corectați și predați-le Agentului Developer.",
+          "links": [
+            "ui"
+          ]
+        },
+        {
+          "category": "Planificare",
+          "title": "Lock Design",
+          "description": "Înghețați conceptul, ecranele UI și cerințele. Nimeni și nimic nu le schimbă până nu deblocați: nici un coleg, nici un AI.",
+          "links": []
+        },
+        {
+          "category": "Design",
+          "title": "Proiectele importate își primesc ecranele reale",
+          "description": "Aduceți cod existent, iar platforma reconstruiește ecranele proprii ale aplicației în aspectul lor original, legate de concept.",
+          "links": [
+            "analyze",
+            "tExisting"
+          ]
+        },
+        {
+          "category": "Partajare",
+          "title": "Link de previzualizare interactivă",
+          "description": "Partajați o previzualizare pe tot ecranul, cu clic, doar a ecranelor. Butoanele și navigarea funcționează; nu se afișează nimic altceva.",
+          "links": [
+            "share"
+          ]
+        },
+        {
+          "category": "Echipă",
+          "title": "Company Agent Skills",
+          "description": "Scrieți o singură dată instrucțiunile permanente ale companiei. Fiecare agent le urmează în fiecare proiect.",
+          "links": [
+            "skills"
+          ]
+        },
+        {
+          "category": "Conectare",
+          "title": "Mai mult din instrumentul de programare",
+          "description": "Editați conceptul element cu element, rulați întregul tablou de sarcini și porniți un Gap Analysis din Claude Code, Cursor sau Codex.",
+          "links": [
+            "mcp"
+          ]
+        },
+        {
+          "category": "Partajare",
+          "title": "Exportul păstrează întregul design",
+          "description": "Un fișier .thinkp include acum stiluri, meniuri, imagini și documente și poate fi importat ca proiect nou.",
+          "links": [
+            "thinkp"
+          ]
+        },
+        {
+          "category": "Echipă",
+          "title": "Nouă roluri de echipă valabile peste tot",
+          "description": "De la Administrator la Viewer: un rol decide acum ce poate face cu adevărat o persoană, în spațiul de lucru, în Developer Mode, prin Sidekick și dintr-un instrument de programare. Fiecare echipă vede doar proiectele proprii.",
+          "links": [
+            "roles"
+          ]
+        },
+        {
+          "category": "Construire",
+          "title": "Alegeți branch-ul; Commit nu pierde niciodată munca",
+          "description": "Alegeți branch-ul pe care lucrează un proiect sau creați unul nou. Update și Commit păstrează în siguranță munca necomisă, chiar și când repository-ul a avansat între timp.",
+          "links": [
+            "vc"
+          ]
+        }
+      ],
+      "also": [
+        {
+          "text": "Constatările de securizare devin sarcini",
+          "link": "hard"
+        },
+        {
+          "text": "Un procent pentru fiecare verificare de securizare",
+          "link": "hard"
+        },
+        {
+          "text": "O idee nouă primește mai întâi o analiză completă",
+          "link": "intent"
+        },
+        {
+          "text": "Agentul Developer cunoaște spațiul de lucru",
+          "link": "dev"
+        },
+        {
+          "text": "Gestionați token-uri, adăugați în Cursor",
+          "link": "mcpCursor"
+        },
+        {
+          "text": "Faze mai clare"
+        },
+        {
+          "text": "Documentele poartă numele proiectului dumneavoastră"
+        },
+        {
+          "text": "Explorer: restrângere totală, extindere totală"
+        }
+      ]
+    },
+    {
+      "id": "october-2026",
+      "month": "Octombrie",
+      "year": 2026,
+      "count": 13,
+      "title": "Deschis către instrumentele dumneavoastră",
+      "summary": "Instrumentul de programare AI poate construi și rula o aplicație în cloudul think4ever, aplicația acoperă aproape tot ce face web-ul, iar rapoartele arată ca documente de business pregătite.",
+      "features": [
+        {
+          "category": "Conectare",
+          "title": "Construiți și rulați din instrumentul de programare",
+          "description": "Claude Code, Cursor sau Codex pot scrie fișiere, instala pachete, porni aplicația, citi jurnalele ei și o pot publica în cloudul think4ever.",
+          "links": [
+            "mcp",
+            "tClaude",
+            "tCodex",
+            "bCursor"
+          ]
+        },
+        {
+          "category": "Conectare",
+          "title": "Public API 1.0",
+          "description": "API-ul acoperă acum aproape întregul spațiu de lucru: import de cod, controlul versiunilor, documente, discuții, linkuri de partajare și altele.",
+          "links": [
+            "api"
+          ]
+        },
+        {
+          "category": "AI",
+          "title": "Rapoarte analitice de business",
+          "description": "Unsprezece tipuri de rapoarte cu grafice, tabele și concluzii în limbaj de business simplu. Partajați prin link sau descărcați ca PDF.",
+          "links": [
+            "agentDocs"
+          ]
+        },
+        {
+          "category": "Aplicație",
+          "title": "Aplicația devine un client complet",
+          "description": "Versiunea 1.0.1 acoperă aproape tot ce face spațiul de lucru web, în opt limbi, cu un program de instalare pentru Windows.",
+          "links": [
+            "apps"
+          ]
+        },
+        {
+          "category": "Echipă",
+          "title": "O primire potrivită pentru membrii noi ai echipei",
+          "description": "Un membru nou primește un e-mail de bun venit și își alege singur parola la prima autentificare. Datele, rolurile și accesul la proiecte se stabilesc într-un singur pas.",
+          "links": [
+            "users",
+            "tTeam"
+          ]
+        },
+        {
+          "category": "Cont",
+          "title": "Începeți de la „Ce doriți să construiți?”",
+          "description": "Alegeți-vă traseul pe prima pagină. Răspunsul dumneavoastră merge mai departe prin înscriere, iar spațiul de lucru se deschide la acel pas.",
+          "links": [
+            "onboarding"
+          ]
+        },
+        {
+          "category": "Cont",
+          "title": "Autentificare cu un cod primit pe e-mail",
+          "description": "Nu este nevoie de parolă: un cod din șase cifre vă autentifică. Regulile pentru parole sunt și ele mai simple.",
+          "links": []
+        },
+        {
+          "category": "Marketplace",
+          "title": "Un flux complet de angajare",
+          "description": "Angajați mai mulți freelanceri pentru același job, revizuiți ofertele ca versiuni numerotate și urmăriți o cronologie comună a activității în chat.",
+          "links": [
+            "market",
+            "bMarket"
+          ]
+        }
+      ],
+      "also": [
+        {
+          "text": "Codul importat este citit în întregime"
+        },
+        {
+          "text": "Ghiduri pas cu pas"
+        },
+        {
+          "text": "Sarcinile agenților folosesc modelul dumneavoastră"
+        },
+        {
+          "text": "Funcții Sidekick suplimentare în aplicație"
+        },
+        {
+          "text": "Logo nou; imaginile rămân la locul lor"
+        }
+      ]
+    },
+    {
+      "id": "september-2026",
+      "month": "Septembrie",
+      "year": 2026,
+      "count": 11,
+      "title": "Limba dumneavoastră. Gata de producție.",
+      "summary": "Întregul produs în opt limbi, o revizuire de lansare pentru codul existent și un marketplace care vă cunoaște proiectul.",
+      "marker": "Ați fost ultima dată aici acum trei luni? Tot ce este deasupra acestei linii este nou pentru dumneavoastră.",
+      "features": [
+        {
+          "category": "Spațiu de lucru",
+          "title": "Opt limbi",
+          "description": "Engleză, spaniolă, portugheză, franceză, germană, hindi, olandeză și arabă, cu aspect de la dreapta la stânga. O singură alegere vă urmărește peste tot.",
+          "links": [
+            "lang"
+          ]
+        },
+        {
+          "category": "AI",
+          "title": "AI-ul răspunde în limba dumneavoastră",
+          "description": "Sidekick, chatul de construire și chatul de design răspund în limba aleasă. E-mailurile și notificările o urmează și ele.",
+          "links": [
+            "lang"
+          ]
+        },
+        {
+          "category": "Construire",
+          "title": "Securizare pentru producție",
+          "description": "O revizuire de lansare a codului dumneavoastră: 39 de verificări în 9 domenii, un scor și o notă de la A la E, cu dovezi și o corecție recomandată pentru fiecare verificare.",
+          "links": [
+            "hard",
+            "tHarden",
+            "bHarden"
+          ]
+        },
+        {
+          "category": "Construire",
+          "title": "Corectați constatările dintr-un singur clic",
+          "description": "Predați constatările agenților think4ever sau copiați o cerere de corecție gata făcută pentru Claude Code, Cursor sau Codex. Descărcați revizuirea ca PDF.",
+          "links": [
+            "hard"
+          ]
+        },
+        {
+          "category": "Construire",
+          "title": "Codul importat este înțeles mai bine",
+          "description": "Tehnologia este detectată din codul dumneavoastră. Proiectele React, Next.js, Remix, Supabase și Firebase sunt descrise corect.",
+          "links": [
+            "analyze"
+          ]
+        },
+        {
+          "category": "Marketplace",
+          "title": "Angajare care vă cunoaște proiectul",
+          "description": "„Ask Think” redactează anunțul de angajare pornind de la proiectul dumneavoastră, iar fiecare propunere primește un scor AI de potrivire, cu puncte forte și rezerve.",
+          "links": [
+            "market"
+          ]
+        },
+        {
+          "category": "Marketplace",
+          "title": "Exact accesul de care are nevoie un freelancer",
+          "description": "Un contract acordă un cont de autentificare în spațiul de lucru sau un token pentru propriul instrument de programare al freelancerului, pentru proiectele alese. Se încheie de la sine.",
+          "links": [
+            "market"
+          ]
+        },
+        {
+          "category": "AI",
+          "title": "Claude Opus 5.5 și o schimbare rapidă de model",
+          "description": "Un nou model de top. Dacă un model eșuează în continuu, o fereastră mută doar acel tip de muncă pe altul, în două clicuri.",
+          "links": [
+            "settings"
+          ]
+        }
+      ],
+      "also": [
+        {
+          "text": "Editați textul în previzualizarea designului"
+        },
+        {
+          "text": "Profiluri, recenzii și căutări salvate"
+        },
+        {
+          "text": "Marketplace din spațiul de lucru"
+        }
+      ]
+    },
+    {
+      "id": "august-2026",
+      "month": "August",
+      "year": 2026,
+      "count": 16,
+      "title": "Un drum clar de la idee la aplicație funcțională",
+      "summary": "Un asistent de pornire, un tablou „Ce urmează?”, linkuri de partajare pentru propriii clienți, fișiere PDF și Word reale și construiri care se opresc în loc să eșueze.",
+      "features": [
+        {
+          "category": "Spațiu de lucru",
+          "title": "Asistent de pornire",
+          "description": "Un proiect nou pune o singură întrebare: analizați cod existent sau proiectați pornind de la o idee. Apoi vă duce acolo.",
+          "links": [
+            "create"
+          ]
+        },
+        {
+          "category": "Spațiu de lucru",
+          "title": "Tabloul „Ce urmează?”",
+          "description": "Cinci pași de la concept la o aplicație funcțională, fiecare marcat ca finalizat, în curs sau gata. Faceți clic pe un pas pentru a-l începe.",
+          "links": []
+        },
+        {
+          "category": "Partajare",
+          "title": "View & Share",
+          "description": "Partajați prin link o vizualizare curată, doar pentru citire, a proiectului, pentru persoane fără cont. Alegeți secțiunile și data de expirare.",
+          "links": [
+            "share"
+          ]
+        },
+        {
+          "category": "Partajare",
+          "title": "Fișiere PDF și Word reale",
+          "description": "Exportați documentele de cerințe și Arhitectura funcțională ca .pdf și .docx, iar textul cerințelor în cinci formate.",
+          "links": [
+            "reqDocs"
+          ]
+        },
+        {
+          "category": "Construire",
+          "title": "Construiri care se opresc în loc să eșueze",
+          "description": "Construirea unei aplicații dintr-un design este mult mai rapidă, iar un pas care eșuează oprește planul, ca să îl puteți relua.",
+          "links": [
+            "tasks"
+          ]
+        },
+        {
+          "category": "Construire",
+          "title": "Scanarea calității codului",
+          "description": "Scanați proiectul pentru bug-uri, vulnerabilități și code smells, cu severitate și timp de remediere. Trimiteți constatările agenților pentru corectare.",
+          "links": [
+            "quality"
+          ]
+        },
+        {
+          "category": "Construire",
+          "title": "Harta arhitecturii aplicației",
+          "description": "O hartă interactivă a unui codebase existent: părțile lui, componentele din interior și relațiile dintre ele.",
+          "links": [
+            "bCodeViz"
+          ]
+        },
+        {
+          "category": "Design",
+          "title": "Miniaturi, View Mode și chat pe pagină",
+          "description": "Vedeți o imagine reală a fiecărui ecran, navigați prin designuri ca un vizitator și puneți întrebări despre o pagină fără a o modifica.",
+          "links": [
+            "ui"
+          ]
+        }
+      ],
+      "also": [
+        {
+          "text": "Publicare în Jira",
+          "link": "jira"
+        },
+        {
+          "text": "Sarcini simplificate"
+        },
+        {
+          "text": "Run App din modul Design"
+        },
+        {
+          "text": "Încărcări sigure"
+        },
+        {
+          "text": "Meniuri mai simple, deschidere mai rapidă"
+        },
+        {
+          "text": "Utilizabil pe telefon"
+        },
+        {
+          "text": "Ecrane grupate pe module"
+        },
+        {
+          "text": "Autentificare direct în lucru"
+        }
+      ]
+    },
+    {
+      "id": "july-2026",
+      "month": "Iulie",
+      "year": 2026,
+      "count": 18,
+      "title": "173 de teme și un AI care întreabă mai întâi",
+      "summary": "Partea vizuală a crescut, AI-ul a devenit mai sigur și mai stabil în lucru, iar ideile mari au putut fi construite pe faze.",
+      "features": [
+        {
+          "category": "Design",
+          "title": "173 de teme gata făcute",
+          "description": "Alegeți aspectul ecranelor dintr-un catalog de teme complete, fiecare cu o captură de ecran și o demonstrație live.",
+          "links": [
+            "theme"
+          ]
+        },
+        {
+          "category": "Design",
+          "title": "Tema dumneavoastră sau stilul site-ului dumneavoastră",
+          "description": "Descrieți un aspect, iar AI-ul construiește tema. Sau introduceți adresa unui site și refolosiți culorile, fonturile și logoul lui.",
+          "links": [
+            "theme"
+          ]
+        },
+        {
+          "category": "AI",
+          "title": "AI-ul întreabă înainte de a schimba ceva",
+          "description": "În ambele chaturi, AI-ul arată ce intenționează să schimbe și așteaptă „Confirm & Apply” sau „Reject”.",
+          "links": [
+            "sidekick"
+          ]
+        },
+        {
+          "category": "Planificare",
+          "title": "Faze (Roadmap)",
+          "description": "Împărțiți un concept în faze denumite, filtrați canvasul după fază și construiți câte o fază pe rând.",
+          "links": [
+            "concept"
+          ]
+        },
+        {
+          "category": "Construire",
+          "title": "Construiți cu noi sau cu propriul instrument",
+          "description": "Apăsați Build și alegeți: agenții think4ever sau Claude Code, Cursor, Codex și alte șase instrumente care citesc direct designul dumneavoastră.",
+          "links": [
+            "mcp",
+            "bOneSpec"
+          ]
+        },
+        {
+          "category": "AI",
+          "title": "Project Memory",
+          "description": "Deciziile, constrângerile și preferințele sunt reținute pentru fiecare proiect și folosite în sesiunile următoare. Le puteți vedea și edita.",
+          "links": []
+        },
+        {
+          "category": "AI",
+          "title": "Alegeți modelul pentru fiecare tip de muncă",
+          "description": "Alegeți separat un model pentru concept, design UI, diagrame, chat, construire și documente. GLM-5.2 și Kimi K3 au intrat în listă.",
+          "links": [
+            "settings"
+          ]
+        },
+        {
+          "category": "Marketplace",
+          "title": "Marketplace pentru freelanceri",
+          "description": "Publicați joburi, trimiteți propuneri, încheiați contracte și discutați live. Freelancerul primește acces la proiectul agreat cât timp rulează contractul.",
+          "links": [
+            "market",
+            "bMarket"
+          ]
+        }
+      ],
+      "also": [
+        {
+          "text": "Alegeți ce pagini se construiesc"
+        },
+        {
+          "text": "O singură modificare în toate ecranele"
+        },
+        {
+          "text": "Își revine singur"
+        },
+        {
+          "text": "Pagina Arhitectură funcțională",
+          "link": "funcArch"
+        },
+        {
+          "text": "Fereastra Environment Variables"
+        },
+        {
+          "text": "Descărcați proiectul, exportați baza de date"
+        },
+        {
+          "text": "Confort în Sidekick"
+        },
+        {
+          "text": "O chitanță a ce a schimbat AI-ul"
+        },
+        {
+          "text": "Unsprezece regiuni la înscriere"
+        },
+        {
+          "text": "Marketplace în aplicație"
+        }
+      ]
+    },
+    {
+      "id": "june-2026",
+      "month": "Iunie",
+      "year": 2026,
+      "count": 18,
+      "title": "Sidekick preia volanul",
+      "summary": "Spațiul de lucru și-a schimbat forma, asistentul a început să facă munca în loc să o descrie, iar platforma s-a deschis către alte instrumente.",
+      "marker": "Ați fost ultima dată aici acum șase luni? Tot ce este deasupra acestei linii este nou pentru dumneavoastră.",
+      "features": [
+        {
+          "category": "AI",
+          "title": "Sidekick face clicurile în locul dumneavoastră",
+          "description": "Asistentul răspunde live și acționează: schimbă conceptul, creează sarcini, deschide pagina potrivită și rulează acțiuni de meniu pentru dumneavoastră.",
+          "links": [
+            "sidekick"
+          ]
+        },
+        {
+          "category": "AI",
+          "title": "Construiți, rulați și importați din chat",
+          "description": "Cereți-i lui Sidekick să creeze sau să modifice ecrane UI, să pornească sau să oprească aplicația, să arate jurnalele ei sau să importe cod din GitHub.",
+          "links": [
+            "sidekick"
+          ]
+        },
+        {
+          "category": "Conectare",
+          "title": "Planul dumneavoastră în Claude Code, Cursor și Codex",
+          "description": "Instrumentele de programare AI se conectează prin MCP și lucrează pornind de la același concept, aceleași designuri și aceleași sarcini. Ghiduri de configurare pentru nouă instrumente.",
+          "links": [
+            "mcpOverview",
+            "tClaude",
+            "tCodex"
+          ]
+        },
+        {
+          "category": "Conectare",
+          "title": "Public API",
+          "description": "Un API documentat, cu token-uri de acces pe care le creați, le limitați și le revocați singur, și o consolă pentru a încerca apeluri.",
+          "links": [
+            "api"
+          ]
+        },
+        {
+          "category": "Planificare",
+          "title": "Unsprezece straturi de concept",
+          "description": "Patru straturi noi: API Endpoints, State & Lifecycle, Events & Jobs, Environment & Config. Planul acoperă acum întregul produs.",
+          "links": [
+            "concept"
+          ]
+        },
+        {
+          "category": "Aplicație",
+          "title": "Aplicația think4ever pentru Windows și Android",
+          "description": "Proiecte, canvasul conceptului, cerințe, previzualizări UI, Sidekick și un spațiu de lucru pentru dezvoltatori, într-o aplicație nativă.",
+          "links": [
+            "apps"
+          ]
+        },
+        {
+          "category": "Spațiu de lucru",
+          "title": "Aspect nou, temă întunecată",
+          "description": "Meniuri sus, Sidekick fixat în stânga pe fiecare pagină și o temă întunecată cu comutator luminos/întunecat.",
+          "links": []
+        },
+        {
+          "category": "Conectare",
+          "title": "Zece conectori",
+          "description": "Jira, Confluence, Figma, GitHub, Slack, Notion, Linear, Sentry, Google Drive și OneDrive. Atașați elemente la chat sau lăsați AI-ul să le caute.",
+          "links": [
+            "eco",
+            "integrations"
+          ]
+        }
+      ],
+      "also": [
+        {
+          "text": "Proiectele noi încep ca o conversație"
+        },
+        {
+          "text": "Discuții pe orice element al conceptului"
+        },
+        {
+          "text": "Istoricul modificărilor",
+          "link": "others"
+        },
+        {
+          "text": "Întregul proiect într-un singur fișier"
+        },
+        {
+          "text": "Aprobați cerințele înainte de construire"
+        },
+        {
+          "text": "Vizualizare de arhitectură și listă de obiecte"
+        },
+        {
+          "text": "Construirile supraviețuiesc întreruperilor"
+        },
+        {
+          "text": "Istoricul chatului și ferestre cu întrebări"
+        },
+        {
+          "text": "Instrumentele Developer Mode",
+          "link": "dev"
+        },
+        {
+          "text": "Continuați cu Google"
+        }
+      ]
+    },
+    {
+      "id": "may-2026",
+      "month": "Mai",
+      "year": 2026,
+      "count": 17,
+      "title": "De la idee la cod funcțional, într-un singur loc",
+      "summary": "Luna în care produsul a devenit un singur instrument conectat: planificați proiectul, treceți la cod, lăsați agenții să-l construiască pas cu pas, rulați-l și partajați un link public.",
+      "features": [
+        {
+          "category": "Construire",
+          "title": "Developer Mode intră în spațiul de lucru",
+          "description": "O singură autentificare, două vizualizări ale aceluiași proiect. Treceți de la design la cod: chat de programare AI, editor de fișiere, terminal, bază de date și un browser pentru aplicația care rulează.",
+          "links": [
+            "dev"
+          ]
+        },
+        {
+          "category": "Construire",
+          "title": "Obiective cu un plan pe care îl aprobați",
+          "description": "Descrieți ce doriți. Agenții redactează un plan pas cu pas; îl revizuiți, debifați pașii și porniți. Puteți sări peste, pune pe pauză sau anula oricând.",
+          "links": [
+            "tasks"
+          ]
+        },
+        {
+          "category": "Construire",
+          "title": "Construiți din designul dumneavoastră",
+          "description": "„From Design” compară codul cu conceptul și designurile UI și planifică munca necesară pentru a închide decalajul.",
+          "links": []
+        },
+        {
+          "category": "Construire",
+          "title": "Rulați aplicația și partajați un link public",
+          "description": "Aplicația rulează în spațiul de lucru. Un singur comutator îi dă o adresă publică pe care o poate deschide oricine.",
+          "links": [
+            "run",
+            "publicAccess"
+          ]
+        },
+        {
+          "category": "Planificare",
+          "title": "Biblioteca Solution Designs",
+          "description": "299 de puncte de plecare gata făcute în 10 industrii. Căutați, previzualizați și aplicați unul dintr-un clic: ecrane, fluxuri, date, roluri și reguli incluse.",
+          "links": []
+        },
+        {
+          "category": "Conectare",
+          "title": "Extensia VS Code",
+          "description": "Editați fișierele proiectului în VS Code, păstrați un folder local sincronizat în ambele sensuri, discutați cu agenții și trimiteți-le înapoi erorile din terminal.",
+          "links": [
+            "vscode"
+          ]
+        },
+        {
+          "category": "Spațiu de lucru",
+          "title": "Începeți cu „Ce doriți să construiți?”",
+          "description": "Descrieți ideea cu cuvintele dumneavoastră, atașați fișiere sau importați cod existent din GitHub, dintr-un ZIP sau din repository-ul dumneavoastră.",
+          "links": [
+            "intent",
+            "tIntent"
+          ]
+        },
+        {
+          "category": "Echipă",
+          "title": "Utilizatori ai companiei, cu roluri",
+          "description": "Adăugați membri ai echipei, dați-le roluri și decideți pentru fiecare proiect cine are acces. Fiecare membru vede doar ce permite rolul lui.",
+          "links": [
+            "users",
+            "tTeam"
+          ]
+        }
+      ],
+      "also": [
+        {
+          "text": "De la cod la concept"
+        },
+        {
+          "text": "Sidekick răspunde fără a schimba nimic"
+        },
+        {
+          "text": "Modificările conceptului propun sarcini"
+        },
+        {
+          "text": "Creați doar paginile lipsă"
+        },
+        {
+          "text": "Diagrame dintr-un prompt"
+        },
+        {
+          "text": "Limitați ce poate modifica un agent"
+        },
+        {
+          "text": "Resetarea parolei prin cod trimis pe e-mail"
+        },
+        {
+          "text": "Regiunile India și Australia"
+        },
+        {
+          "text": "Orice stack tehnologic este binevenit"
+        }
+      ]
+    },
+    {
+      "id": "april-2026",
+      "month": "Aprilie",
+      "year": 2026,
+      "count": 11,
+      "title": "Conduceți proiectul acolo unde îl planificați",
+      "summary": "Spațiul de lucru a crescut de la „planificați și construiți” într-un loc în care o echipă poate și conduce proiectul: probleme, bază de cunoștințe, formulare de feedback și o conexiune Jira.",
+      "features": [
+        {
+          "category": "Echipă",
+          "title": "Issue tracker",
+          "description": "Raportați și urmăriți bug-uri, funcții și sarcini în proiect: vizualizări de listă, tablou și rezumat, filtre, comentarii și atașamente.",
+          "links": [
+            "issues"
+          ]
+        },
+        {
+          "category": "Echipă",
+          "title": "Baza de cunoștințe",
+          "description": "Un wiki pentru fiecare proiect, cu editor pe blocuri, salvare automată, istoric de versiuni, șabloane, etichete și export Markdown.",
+          "links": [
+            "kb"
+          ]
+        },
+        {
+          "category": "Partajare",
+          "title": "Formulare de feedback prin link public",
+          "description": "Creați un sondaj, un chestionar sau un formular de feedback și partajați-l prin link. Oamenii răspund fără cont; rezultatele pot fi exportate în CSV.",
+          "links": [
+            "feedback"
+          ]
+        },
+        {
+          "category": "Planificare",
+          "title": "Începeți un concept din documentele dumneavoastră",
+          "description": "Atașați cerințe, specificații sau notițe. AI-ul scrie cerințele pe baza lor sau construiește întregul concept.",
+          "links": [
+            "req"
+          ]
+        },
+        {
+          "category": "AI",
+          "title": "Mai multe modele AI, plus Grok",
+          "description": "Modele Claude, GPT, Gemini și DeepSeek mai noi, plus Grok ca furnizor nou. Răspunsurile lungi nu mai sunt tăiate.",
+          "links": []
+        },
+        {
+          "category": "Conectare",
+          "title": "Conexiune Jira",
+          "description": "Conectați un proiect Jira și aduceți problemele lui în issue tracker-ul platformei, cu starea și prioritatea corelate.",
+          "links": [
+            "jira"
+          ]
+        },
+        {
+          "category": "AI",
+          "title": "Cheia dumneavoastră funcționează peste tot",
+          "description": "Documentele și prezentările funcționează cu cheia oricărui furnizor, iar mai mulți agenți pot lucra simultan cu aceeași cheie.",
+          "links": [
+            "keys"
+          ]
+        },
+        {
+          "category": "Echipă",
+          "title": "Comentarii și mențiuni într-un singur loc",
+          "description": "Toate firele de comentarii, mențiunile @ și fiecare link de partajare activ sunt adunate pe o singură pagină.",
+          "links": [
+            "collab"
+          ]
+        }
+      ],
+      "also": [
+        {
+          "text": "Instrucțiuni suplimentare pentru o construire"
+        },
+        {
+          "text": "Date de test care se corectează singure"
+        },
+        {
+          "text": "Vizualizări mai bogate pentru securitate și cazuri de test"
+        }
+      ]
+    },
+    {
+      "id": "march-2026",
+      "month": "Martie",
+      "year": 2026,
+      "count": 15,
+      "title": "Editați orice, anulați orice",
+      "summary": "Cerințe care țin planul la zi, un istoric prin care puteți reveni pas cu pas, instrumente de design pentru fiecare element și primul portal de cont.",
+      "features": [
+        {
+          "category": "Planificare",
+          "title": "Cerințe care actualizează planul",
+          "description": "Editați cerințele, iar AI-ul propune modificările corespunzătoare ale conceptului, fiecare cu un motiv. Bifați-le pe cele dorite și aplicați.",
+          "links": [
+            "req"
+          ]
+        },
+        {
+          "category": "Planificare",
+          "title": "Istoricul modificărilor cu revenire dintr-un clic",
+          "description": "Fiecare modificare a conceptului făcută de AI este listată cu ora și descrierea. Un clic readuce conceptul la starea de dinaintea acelei modificări.",
+          "links": [
+            "others"
+          ]
+        },
+        {
+          "category": "Design",
+          "title": "Editați orice element în previzualizarea designului",
+          "description": "Faceți clic dreapta pe un element pentru a-i schimba direct dimensiunea textului, culorile și spațierea sau alegeți „Ask AI to Change” doar pentru acel element.",
+          "links": [
+            "ui"
+          ]
+        },
+        {
+          "category": "Design",
+          "title": "20 de machete de pagină cu previzualizare live",
+          "description": "Alegeți structura paginii înainte de construire: bară laterală, panou de control, hero, grilă, ecran divizat și altele, previzualizate pe desktop, tabletă și telefon.",
+          "links": [
+            "ui"
+          ]
+        },
+        {
+          "category": "Design",
+          "title": "Propriile imagini în design",
+          "description": "Încărcați un logo, imagini sau media împreună cu o instrucțiune precum „folosește asta ca logo principal”, iar AI-ul le plasează.",
+          "links": [
+            "ui"
+          ]
+        },
+        {
+          "category": "Construire",
+          "title": "Editor de cod și încărcare ZIP",
+          "description": "Deschideți orice fișier sursă într-un editor integrat și aduceți un codebase existent ca ZIP de până la 500 MB.",
+          "links": [
+            "analyze"
+          ]
+        },
+        {
+          "category": "Cont",
+          "title": "Portalul contului",
+          "description": "Vă înscrieți o singură dată și intrați în spațiul de lucru dintr-un clic, deja autentificat. Profilul, setările și suportul se găsesc tot acolo.",
+          "links": [
+            "portal"
+          ]
+        },
+        {
+          "category": "Planificare",
+          "title": "Căutare în tot conceptul",
+          "description": "O singură casetă de căutare găsește ecrane, fluxuri, obiecte de date, roluri, integrări și reguli și sare la rezultat.",
+          "links": [
+            "concept"
+          ]
+        }
+      ],
+      "also": [
+        {
+          "text": "Un rezumat scris pentru fiecare ecran"
+        },
+        {
+          "text": "O singură navigare pentru toate paginile"
+        },
+        {
+          "text": "Indicatori live „AI-ul lucrează”"
+        },
+        {
+          "text": "Containere"
+        },
+        {
+          "text": "Istoric de commit-uri, diff și revert",
+          "link": "vc"
+        },
+        {
+          "text": "Export de bază de date"
+        },
+        {
+          "text": "Ghidul utilizatorului și Profilul meu"
+        }
+      ]
+    },
+    {
+      "id": "february-2026",
+      "month": "Februarie",
+      "year": 2026,
+      "count": 11,
+      "title": "Un singur spațiu de lucru, șase straturi",
+      "summary": "Conceptul a crescut de la simple ecrane la o imagine completă a produsului, iar totul s-a mutat într-un singur spațiu de lucru al proiectului.",
+      "features": [
+        {
+          "category": "Planificare",
+          "title": "Un concept cu șase straturi",
+          "description": "Pe lângă ecrane: Business Flows, Data Objects, Roles & Permissions, Integrations și Business Rules. Sidekick construiește și editează toate cele șase.",
+          "links": [
+            "concept"
+          ]
+        },
+        {
+          "category": "Spațiu de lucru",
+          "title": "Noul Project Workspace",
+          "description": "Un singur meniu pentru tot ce ține de un proiect: straturile conceptului, designuri UI, diagrame, documente, sarcini, baza de date, codul sursă și controlul versiunilor.",
+          "links": [
+            "intro"
+          ]
+        },
+        {
+          "category": "Planificare",
+          "title": "Aduceți-vă codul existent",
+          "description": "Indicați platformei un codebase, iar ea scrie conceptul pornind de la cod, cu o fereastră de progres live.",
+          "links": [
+            "analyze",
+            "tExisting",
+            "bCodeViz"
+          ]
+        },
+        {
+          "category": "Planificare",
+          "title": "Vedeți conceptul prin ochii unui singur rol",
+          "description": "Alegeți un rol, iar ecranele la care are acces sunt evidențiate. Fiecare ecran listează cine are acces.",
+          "links": [
+            "roles"
+          ]
+        },
+        {
+          "category": "Design",
+          "title": "Designurile și diagramele se construiesc în fundal",
+          "description": "Designurile UI și diagramele de arhitectură se construiesc în timp ce lucrați în continuare și apar în paginile lor când sunt gata.",
+          "links": [
+            "diagrams"
+          ]
+        },
+        {
+          "category": "Echipă",
+          "title": "Utilizatori, grupuri și permisiuni",
+          "description": "Adăugați utilizatori în echipă, puneți-i în grupuri gata făcute și decideți ce poate face fiecare grup. Interfața ascunde ce nu poate folosi un utilizator.",
+          "links": [
+            "users"
+          ]
+        },
+        {
+          "category": "AI",
+          "title": "Folosiți-vă propriile chei AI",
+          "description": "Adăugați propriile chei de furnizor în My API Keys și rulați toată munca AI cu ele.",
+          "links": [
+            "keys"
+          ]
+        },
+        {
+          "category": "Construire",
+          "title": "Planificare mai bună a construirii și control al sarcinilor",
+          "description": "Construirile mai mari sunt planificate pe etape, Cancel oprește cu adevărat o sarcină, iar lista de sarcini are filtre, anulare în masă și stare live.",
+          "links": [
+            "tasks"
+          ]
+        }
+      ],
+      "also": [
+        {
+          "text": "Exportați și importați un concept"
+        },
+        {
+          "text": "Pornire rapidă pe un concept gol"
+        },
+        {
+          "text": "Chatul proiectului răspunde la întrebări"
+        }
+      ]
+    },
+    {
+      "id": "january-2026",
+      "month": "Ianuarie",
+      "year": 2026,
+      "count": 6,
+      "title": "Dumneavoastră alegeți tehnologia și aspectul",
+      "summary": "Două decizii pe care AI-ul le lua singur au devenit ale dumneavoastră: cu ce este construit produsul și cum arată.",
+      "features": [
+        {
+          "category": "Construire",
+          "title": "Technology Stack",
+          "description": "Alegeți backendul, baza de date și front-endul din liste lungi. Fiecare agent și fiecare document urmează apoi alegerea dumneavoastră.",
+          "links": [
+            "settings"
+          ]
+        },
+        {
+          "category": "Design",
+          "title": "Galerie de teme",
+          "description": "Alegeți una dintre cele 34 de teme de culoare gata făcute pentru designul UI și previzualizați-o mai întâi pe elemente de probă. (Astăzi catalogul are 173.)",
+          "links": [
+            "theme"
+          ]
+        },
+        {
+          "category": "AI",
+          "title": "Test Case Agent",
+          "description": "Cazuri de test scrise pe baza codului dumneavoastră: pași numerotați, rezultatul așteptat al fiecărui pas, priorități și etichete, grupate pe domenii.",
+          "links": [
+            "testing"
+          ]
+        },
+        {
+          "category": "Construire",
+          "title": "Commit-uri Git mai fiabile",
+          "description": "Commit-ul funcționează acum pe un folder nou, alege branch-ul potrivit și preia mai întâi ultimele modificări.",
+          "links": [
+            "vc"
+          ]
+        }
+      ],
+      "also": [
+        {
+          "text": "Bara de instrumente a conceptului, în trei meniuri"
+        },
+        {
+          "text": "Developer Agent poate porni de la zero"
+        }
+      ]
+    },
+    {
+      "id": "december-2025",
+      "month": "Decembrie",
+      "year": 2025,
+      "count": 6,
+      "title": "Repository-ul dumneavoastră, documentele dumneavoastră",
+      "summary": "Două lucruri pe care echipele le cer devreme: o conexiune la propriul repository de cod și documente finalizate, scrise pornind de la concept.",
+      "marker": "Ați fost ultima dată aici acum un an? Tot ce este deasupra acestei linii este nou pentru dumneavoastră.",
+      "features": [
+        {
+          "category": "Construire",
+          "title": "Version Control",
+          "description": "Conectați un proiect la GitHub, GitLab, Git simplu sau SVN. Faceți commit, update și citiți jurnalul complet al fiecărei operații.",
+          "links": [
+            "vc"
+          ]
+        },
+        {
+          "category": "Construire",
+          "title": "Developer Agent își face singur commit-urile",
+          "description": "După o sarcină de programare reușită, agentul face commit modificărilor în repository-ul dumneavoastră, cu propria explicație drept mesaj.",
+          "links": [
+            "vc"
+          ]
+        },
+        {
+          "category": "Partajare",
+          "title": "Documente scrise pornind de la concept",
+          "description": "Concept Summary, Functional Specification, Technical Specification și Database Design Document, fiecare cu pagină de gardă și cuprins.",
+          "links": [
+            "reqDocs",
+            "summary"
+          ]
+        },
+        {
+          "category": "Partajare",
+          "title": "Export ca SVG și PNG",
+          "description": "Descărcați conceptul ca desen vectorial curat sau ca imagine și orice diagramă de flux ca imagine.",
+          "links": []
+        }
+      ],
+      "also": [
+        {
+          "text": "Întrebările despre cerințe acceptă text liber"
+        },
+        {
+          "text": "Direct în proiectul nou"
+        }
+      ]
+    },
+    {
+      "id": "november-2025",
+      "month": "Noiembrie",
+      "year": 2025,
+      "count": 4,
+      "title": "AI-ul întreabă înainte de a construi",
+      "summary": "Platforma vă ajută acum să aflați ce vă doriți de fapt înainte de a se desena ceva.",
+      "features": [
+        {
+          "category": "Planificare",
+          "title": "Analyze Requirements",
+          "description": "Descrieți o idee aproximativă. AI-ul pune întrebări de clarificare, cu opțiunea „Let AI decide”, și transformă răspunsurile dumneavoastră în cerințe scrise și într-un concept.",
+          "links": [
+            "intent",
+            "req"
+          ]
+        },
+        {
+          "category": "Planificare",
+          "title": "Cerințele rămân alături de concept",
+          "description": "Fiecare concept poartă o descriere scrisă a ceea ce ar trebui să facă sistemul. O puteți citi, edita și salva oricând.",
+          "links": [
+            "req"
+          ]
+        },
+        {
+          "category": "Planificare",
+          "title": "Elementele Card și Chart",
+          "description": "Ecranele dintr-un concept pot conține acum carduri și grafice, iar AI-ul le folosește când se potrivesc.",
+          "links": []
+        },
+        {
+          "category": "AI",
+          "title": "Voice Assistant vă lasă să vă terminați propoziția",
+          "description": "O mică pauză nu vă mai întrerupe: asistentul așteaptă puțin mai mult înainte de a răspunde.",
+          "links": []
+        }
+      ],
+      "also": []
+    },
+    {
+      "id": "october-2025",
+      "month": "Octombrie",
+      "year": 2025,
+      "count": 11,
+      "title": "De la concept la ecrane pe care se poate face clic",
+      "summary": "Luna în care platforma a învățat să proiecteze. Un singur buton transformă un concept în pagini reale prin care puteți naviga și pe care le puteți modifica descriind ce doriți.",
+      "features": [
+        {
+          "category": "Design",
+          "title": "Build UI Design",
+          "description": "Un singur buton transformă conceptul într-un set complet de pagini reale, cu stil comun și navigare funcțională între ele.",
+          "links": [
+            "ui"
+          ]
+        },
+        {
+          "category": "Design",
+          "title": "Navigați prin design ca printr-o aplicație",
+          "description": "Deschideți paginile proiectate într-o filă de browser, treceți la orice pagină din meniul Pages și urmați linkurile dintre ecrane.",
+          "links": [
+            "ui"
+          ]
+        },
+        {
+          "category": "Design",
+          "title": "Modificați o pagină descriind-o",
+          "description": "În chatul Modify Page spuneți ce trebuie să se schimbe. AI-ul vede pagina așa cum o vedeți dumneavoastră și schimbă doar ce ați cerut.",
+          "links": [
+            "ui"
+          ]
+        },
+        {
+          "category": "Design",
+          "title": "Anulare și istoric de versiuni pentru fiecare pagină",
+          "description": "Fiecare modificare a unei pagini este păstrată. Reveniți la orice versiune anterioară dintr-un clic; nu se pierde nimic.",
+          "links": [
+            "ui"
+          ]
+        },
+        {
+          "category": "Planificare",
+          "title": "Diagrame de arhitectură dintr-un singur concept",
+          "description": "Un singur buton desenează un set complet de diagrame din concept: fluxul utilizatorului, fluxul datelor, schema bazei de date, secvență, implementare, securitate și altele.",
+          "links": [
+            "diagrams"
+          ]
+        },
+        {
+          "category": "AI",
+          "title": "Security Agent",
+          "description": "O revizuire de securitate a codului dumneavoastră: probleme după severitate, cu fișierele afectate și trimiteri la CWE și OWASP. Descărcați-o ca raport Word.",
+          "links": [
+            "agentDocs"
+          ]
+        }
+      ],
+      "also": [
+        {
+          "text": "Editor de diagrame de flux cu propriul Sidekick"
+        },
+        {
+          "text": "Agenții construiesc pornind de la planul dumneavoastră"
+        },
+        {
+          "text": "Încercați un ecran ca machetă pe care se poate face clic"
+        },
+        {
+          "text": "Exportați conceptul ca imagine"
+        },
+        {
+          "text": "Analytical Agent gestionează date mai mari"
+        }
+      ]
+    },
+    {
+      "id": "september-2025",
+      "month": "Septembrie",
+      "year": 2025,
+      "count": 8,
+      "title": "Transformați ideea în plan vorbind",
+      "summary": "De aici începe povestea: un spațiu de lucru cu proiecte, un canvas vizual al conceptului, un chat AI și o echipă de agenți AI. În septembrie, platforma a învățat să asculte și să construiască pornind de la ce a auzit.",
+      "features": [
+        {
+          "category": "AI",
+          "title": "Transformați ideea în concept vorbind",
+          "description": "Voice Assistant vă întreabă ce doriți să construiți, vă citește un rezumat și desenează conceptul în locul dumneavoastră.",
+          "links": []
+        },
+        {
+          "category": "Construire",
+          "title": "One-click Build",
+          "description": "Un buton Build predă conceptul agenților AI și vă duce la lista de sarcini când munca este terminată.",
+          "links": [
+            "tasks"
+          ]
+        },
+        {
+          "category": "AI",
+          "title": "Analytical Agent",
+          "description": "Puneți o întrebare despre datele dumneavoastră și primiți un raport cu tabele, grafice și concluzii, construit exclusiv din datele dumneavoastră reale.",
+          "links": []
+        },
+        {
+          "category": "Construire",
+          "title": "Un proiect gata din primul minut",
+          "description": "Fiecare proiect nou primește automat propriul folder și propria bază de date. Nimic de configurat manual.",
+          "links": []
+        }
+      ],
+      "also": [
+        {
+          "text": "Faceți cunoștință cu Sidekick",
+          "link": "sidekick"
+        },
+        {
+          "text": "Editări AI mai sigure ale unui concept"
+        },
+        {
+          "text": "Filele proiectului își păstrează locul"
+        },
+        {
+          "text": "QA Agent explică de ce nu pornește o aplicație"
+        }
+      ]
+    }
+  ]
+}

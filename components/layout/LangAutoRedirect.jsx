@@ -16,6 +16,9 @@ const GEO_TIMEOUT_MS = 1500;
 
 // IANA time zone -> site language. Used only when the country lookup fails.
 const TIMEZONE_LANGS = {
+  "Asia/Kolkata": "hi",
+  "Asia/Calcutta": "hi",
+  "Europe/Budapest": "hu",
   "Asia/Dhaka": "bn",
   "Asia/Riyadh": "ar",
   "Asia/Dubai": "ar",

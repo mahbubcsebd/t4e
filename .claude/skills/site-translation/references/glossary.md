@@ -172,3 +172,78 @@ In es, "Blueprint vivo" and "plano vivo" are both used. Use "plano vivo" everywh
 | customer stories | গ্রাহকদের গল্প |
 | tutorial | টিউটোরিয়াল |
 | What's New | নতুন কী |
+
+## uk (Ukrainian, proposed)
+
+| en | uk |
+|---|---|
+| living blueprint | живий план |
+| blueprint | план |
+| coding agent | агент програмування |
+| production-ready | готовий до продакшену |
+| co-developer | співрозробник |
+| codebase | кодова база |
+| AI app builder | AI-конструктор застосунків |
+| hardening | зміцнення (hardening) |
+| AI | ШІ |
+| customer stories | історії клієнтів |
+| tutorial | посібник |
+| What's New | Що нового |
+| app | застосунок |
+
+## ro (Romanian, proposed)
+
+| en | ro |
+|---|---|
+| living blueprint | blueprint viu |
+| blueprint | blueprint |
+| coding agent | agent de programare |
+| production-ready | gata de producție |
+| co-developer | codezvoltator |
+| codebase | bază de cod |
+| AI app builder | constructor de aplicații AI |
+| hardening | securizare (hardening) |
+| AI | AI |
+| customer stories | povești ale clienților |
+| tutorial | tutorial |
+| What's New | Noutăți |
+| app | aplicație |
+
+## hi (Hindi, proposed)
+
+| en | hi |
+|---|---|
+| living blueprint | जीवंत ब्लूप्रिंट |
+| blueprint | ब्लूप्रिंट |
+| coding agent | कोडिंग एजेंट |
+| production-ready | प्रोडक्शन-रेडी |
+| co-developer | सह-डेवलपर |
+| codebase | कोडबेस |
+| AI app builder | AI ऐप बिल्डर |
+| hardening | हार्डनिंग (सुरक्षा सुदृढ़ीकरण) |
+| AI | AI |
+| customer stories | ग्राहक कहानियाँ |
+| tutorial | ट्यूटोरियल |
+| What's New | नया क्या है |
+| app | ऐप |
+
+## hu (Hungarian)
+
+| en | hu |
+|---|---|
+| living blueprint / Living Blueprint | Élő Terv (blog prose); "Living Blueprint" kept in tutorials/UI |
+| blueprint | terv |
+| coding agent | kódolóügynök |
+| production-ready | éles üzemre kész |
+| co-developer | társfejlesztő |
+| codebase | kódbázis |
+| AI app builder | MI-alkalmazásépítő |
+| hardening | megerősítés (Production Hardening kept in English) |
+| AI | MI (AI in product names) |
+| customer stories | ügyfélsztorik |
+| tutorial | útmutató |
+| What's New | Újdonságok |
+| app | alkalmazás |
+| business rules | üzleti szabályok |
+| business flows | üzleti folyamatok |
+| readiness report | készenléti jelentés |

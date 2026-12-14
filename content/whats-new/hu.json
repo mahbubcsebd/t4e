@@ -1,0 +1,1453 @@
+{
+  "links": {
+    "tasks": "Dokumentáció: Feladatok",
+    "share": "Dokumentáció: Megtekintés és megosztás",
+    "skills": "Dokumentáció: Ügynökkészségek",
+    "mcp": "Dokumentáció: Think MCP",
+    "mcpOverview": "Dokumentáció: MCP-beállítási útmutatók",
+    "mcpCursor": "Dokumentáció: Cursor",
+    "thinkp": "Dokumentáció: .thinkp importálása",
+    "api": "Dokumentáció: Think API",
+    "agentDocs": "Dokumentáció: Ügynökdokumentumok",
+    "apps": "Az alkalmazások letöltése",
+    "users": "Dokumentáció: Felhasználók",
+    "onboarding": "Dokumentáció: Első lépések",
+    "market": "Dokumentáció: Marketplace",
+    "lang": "Dokumentáció: Nyelvek",
+    "hard": "Dokumentáció: Production hardening",
+    "analyze": "Dokumentáció: Visszafejtés",
+    "create": "Dokumentáció: Új projekt építése",
+    "reqDocs": "Dokumentáció: Követelménydokumentumok",
+    "quality": "Dokumentáció: Kódminőség",
+    "ui": "Dokumentáció: UI-tervezés",
+    "jira": "Dokumentáció: Jira",
+    "theme": "Dokumentáció: Témák",
+    "sidekick": "Dokumentáció: Sidekick",
+    "settings": "Dokumentáció: Projektbeállítások",
+    "concept": "Dokumentáció: Koncepció",
+    "eco": "Dokumentáció: Integrációk",
+    "integrations": "Minden integráció",
+    "dev": "Dokumentáció: Developer mód",
+    "run": "Dokumentáció: Az alkalmazás futtatása",
+    "publicAccess": "Dokumentáció: Nyilvános hozzáférés",
+    "vscode": "Dokumentáció: VS Code",
+    "intent": "Dokumentáció: Tervezés szándékból",
+    "issues": "Dokumentáció: Hibák",
+    "kb": "Dokumentáció: Tudásbázis",
+    "feedback": "Dokumentáció: Visszajelzés",
+    "req": "Dokumentáció: Követelmények",
+    "keys": "Dokumentáció: API-kulcsok",
+    "collab": "Dokumentáció: Együttműködés",
+    "others": "Dokumentáció: Változásnapló",
+    "portal": "Dokumentáció: Portál",
+    "intro": "Dokumentáció: Designer",
+    "roles": "Dokumentáció: Szerepek és jogosultságok",
+    "diagrams": "Dokumentáció: Műszaki diagramok",
+    "testing": "Dokumentáció: Tesztelés",
+    "vc": "Dokumentáció: Verziókezelés",
+    "summary": "Dokumentáció: Koncepció-összefoglaló",
+    "funcArch": "Dokumentáció: Funkcionális architektúra",
+    "tClaude": "Oktatóanyag: Tervezés a Thinkben, kódolás a Claude-ban",
+    "tCodex": "Oktatóanyag: Tervezés a Thinkben, kódolás a Codexben",
+    "tHarden": "Oktatóanyag: Vibe-kódolt alkalmazások éles üzemre készítése",
+    "tTeam": "Oktatóanyag: Társfejlesztők hozzáadása",
+    "tExisting": "Oktatóanyag: Meglévő kód átalakítása blueprintté",
+    "tIntent": "Oktatóanyag: Alkalmazás építése szándékból",
+    "bCursor": "Blog: Az irányítópultunk, Cursorral építve",
+    "bMarket": "Blog: Bemutatjuk a Marketplace-t",
+    "bHarden": "Blog: A prototípustól az éles üzemig",
+    "bCodeViz": "Blog: Kódvizualizáció valódi kódbázisokhoz",
+    "bOneSpec": "Blog: Egy specifikáció, minden ügynök",
+    "tRocket": "Oktatóanyag: Rocket-alkalmazás áthelyezése",
+    "tQuantum": "Oktatóanyag: Posztkvantum biztonsági migráció"
+  },
+  "months": [
+    {
+      "id": "december-2026",
+      "month": "December",
+      "year": 2026,
+      "count": 17,
+      "title": "Tegye közzé. Őrizzen meg minden verziót.",
+      "summary": "Az alkalmazások saját címen kerülnek online, a más AI-építőkben készültek is. A fájlok minden verziója megmarad, a blueprint az Ön szeme előtt készül, és a kódja felkészíthető a posztkvantum szabványokra.",
+      "features": [
+        {
+          "category": "Run",
+          "title": "Alkalmazás közzététele",
+          "description": "Tegyen online egy webalkalmazást saját címen (nevem.thinkapp.ai) közvetlenül a munkaterületről. Egyetlen kattintással offline állapotba helyezheti vagy újra közzéteheti, vagy használhatja a saját domainjét.",
+          "links": [
+            "publicAccess"
+          ]
+        },
+        {
+          "category": "Run",
+          "title": "Hozza át az alkalmazását a Lovable-ből, a Rocketből vagy az Emergentből",
+          "description": "Importáljon egy másik AI-építőben készült alkalmazást. A platform felismeri, összekapcsolja a saját Supabase- vagy MongoDB-jével, és egészében online teszi, a szerveroldali résszel együtt.",
+          "links": [
+            "tRocket"
+          ]
+        },
+        {
+          "category": "Build",
+          "title": "A fájlok minden verziója megmarad",
+          "description": "A verzió automatikusan mentésre kerül az ügynökök munkája után és minden közzététel után. Nyissa meg a Verziókat, és térjen vissza bármelyikhez; az aktuális állapota előbb megmarad.",
+          "links": [
+            "vc"
+          ]
+        },
+        {
+          "category": "Security",
+          "title": "Posztkvantum biztonsági migráció",
+          "description": "Találja meg a kódjában a titkosítás minden olyan használatát, amelyet egy kvantumszámítógép feltör, nézze meg, mi váltja fel a NIST vagy a CNSA 2.0 szerint, és hagyja, hogy az ügynökök módosítsák a kódot, minden változtatás indoklásával.",
+          "links": [
+            "tQuantum"
+          ]
+        },
+        {
+          "category": "Plan",
+          "title": "Blueprint kódból három szinten",
+          "description": "Válasszon Gyors, Részletes vagy Mély szintet, mielőtt a meglévő kódból blueprint készül. A Mély szinten minden tételt ellenőriz és javít a kód alapján.",
+          "links": [
+            "analyze",
+            "tExisting"
+          ]
+        },
+        {
+          "category": "Plan",
+          "title": "Nézze, ahogy a blueprint készül",
+          "description": "Az élő nézet név szerint mutatja az összes képernyőt, folyamatot és szabályt, miközben készülnek. Csevegéssel kért változtatásnál megmutatja, mi kerül hozzáadásra, módosításra és eltávolításra.",
+          "links": [
+            "concept"
+          ]
+        },
+        {
+          "category": "Plan",
+          "title": "Menük a blueprintben",
+          "description": "Az alkalmazás menüi a vásznon jelennek meg a megnyitott képernyőkkel együtt. Az importált kód a valódi menüit hozza, a UI-építés pedig pontosan követi azokat.",
+          "links": [
+            "concept"
+          ]
+        },
+        {
+          "category": "Build",
+          "title": "Ágkezelő eszközök: DEV → UAT → PROD",
+          "description": "Váltsa át a projekt ágát egyetlen művelettel, és vigye át a változtatásokat egyik ágból a másikba, előzetes megtekintéssel. A védett ágak megkérdezik, mielőtt bármit tennének.",
+          "links": [
+            "vc"
+          ]
+        },
+        {
+          "category": "Plan",
+          "title": "Projektterv",
+          "description": "A blueprintből terv lesz a feladattáblán: fázisonként egy feladat, tételenként egy feladat, az első fázishoz részletes részfeladatokkal. A tervdokumentum nyomtatásra kész.",
+          "links": [
+            "tasks"
+          ]
+        },
+        {
+          "category": "Plan",
+          "title": "A követelmények ellenőrzése a kóddal szemben",
+          "description": "A követelmények hiányelemzése mostantól minden követelményt a kódban is megkeres, fájlokkal és sorokkal bizonyítva. Látja, mit kértek, mit terveztek és mi épült meg valójában.",
+          "links": [
+            "req"
+          ]
+        }
+      ],
+      "also": [
+        {
+          "text": "Szerverfüggvények és kulcsaik"
+        },
+        {
+          "text": "Tesztelő ügynök a közzétett alkalmazásokhoz"
+        },
+        {
+          "text": "Honnan származik az egyes blueprint-elemek"
+        },
+        {
+          "text": "Menük és közzététel a kódolóeszközből",
+          "link": "mcp"
+        },
+        {
+          "text": "A hardening-felülvizsgálat megnevezi az ágát",
+          "link": "hard"
+        },
+        {
+          "text": "Claude Fable 5.2"
+        },
+        {
+          "text": "Projektfájl importálása a projektlistából",
+          "link": "thinkp"
+        }
+      ]
+    },
+    {
+      "id": "november-2026",
+      "month": "November",
+      "year": 2026,
+      "count": 20,
+      "title": "Ellenőrizze. Zárolja. Ossza meg.",
+      "summary": "Eszközök a munka ellenőrzéséhez és védelméhez: nézze meg, a terv mekkora része van valóban a kódban, vesse össze a tervet a kért követelményekkel, fagyassza be a jóváhagyott tervet, és ossza meg a kattintható előnézetet.",
+      "features": [
+        {
+          "category": "Build",
+          "title": "Hiányelemzés",
+          "description": "A terv mekkora része van valóban a kódban? Minden koncepcióelem kap egy százalékot, megmutatja, mi épült meg, mi hiányzik, és bizonyítékként a kódot.",
+          "links": [
+            "tasks"
+          ]
+        },
+        {
+          "category": "Build",
+          "title": "A megállapításoktól a feladatokig",
+          "description": "Futtassa az elemzést egy fázisra vagy egy feladatra, alakítsa feladatokká, ami hiányzik, és hasonlítsa össze az előtte és a mostani állapotot egy javítás után.",
+          "links": [
+            "tasks"
+          ]
+        },
+        {
+          "category": "Plan",
+          "title": "Követelmények hiányelemzése",
+          "description": "Adja hozzá a követelménydokumentumait, és vesse össze a blueprinttel. Két lista érkezik vissza: ami kért volt, de hiányzik, és ami olyan került be, amit senki sem kért.",
+          "links": [
+            "req"
+          ]
+        },
+        {
+          "category": "Design",
+          "title": "Képernyőmegjelenés-ellenőrzés",
+          "description": "Minden megtervezett képernyőt összevet a futó alkalmazás ugyanazon képernyőjével. Pipálja be a javítandó eltéréseket, és adja át a Developer Agentnek.",
+          "links": [
+            "ui"
+          ]
+        },
+        {
+          "category": "Plan",
+          "title": "Terv zárolása",
+          "description": "Fagyassza be a koncepciót, a UI-képernyőket és a követelményeket. Senki és semmi sem módosíthatja őket a feloldásig: sem csapattárs, sem AI.",
+          "links": []
+        },
+        {
+          "category": "Design",
+          "title": "Az importált projektek megkapják a valódi képernyőiket",
+          "description": "Importáljon meglévő kódot, és a platform az alkalmazás saját képernyőit az eredeti megjelenésükben építi újra, a koncepcióhoz kötve.",
+          "links": [
+            "analyze",
+            "tExisting"
+          ]
+        },
+        {
+          "category": "Share",
+          "title": "Interaktív előnézeti hivatkozás",
+          "description": "Ossza meg a képernyők teljes képernyős, kattintható előnézetét. A gombok és a navigáció működnek; semmi más nem látható.",
+          "links": [
+            "share"
+          ]
+        },
+        {
+          "category": "Team",
+          "title": "Céges ügynökkészségek",
+          "description": "Írja meg a cége állandó utasításait egyszer. Minden ügynök követi azokat minden projektben.",
+          "links": [
+            "skills"
+          ]
+        },
+        {
+          "category": "Connect",
+          "title": "Több a kódolóeszközből",
+          "description": "Szerkessze a koncepciót elemenként, futtassa az egész feladattáblát, és indítson hiányelemzést a Claude Code-ból, a Cursorból vagy a Codexből.",
+          "links": [
+            "mcp"
+          ]
+        },
+        {
+          "category": "Share",
+          "title": "Az exportálás az egész tervet viszi",
+          "description": "A .thinkp fájl mostantól tartalmazza a stílusokat, menüket, képeket és dokumentumokat, és új projektként importálható.",
+          "links": [
+            "thinkp"
+          ]
+        },
+        {
+          "category": "Team",
+          "title": "Kilenc csapatszerep, amely mindenhol érvényes",
+          "description": "Az adminisztrátortól a megtekintőig: a szerep mostantól valóban meghatározza, mit tehet valaki a munkaterületen, a Developer módban, a Sidekicken keresztül és a kódolóeszközből. Minden csapat csak a saját projektjeit látja.",
+          "links": [
+            "roles"
+          ]
+        },
+        {
+          "category": "Build",
+          "title": "Válassza ki az ágát; a Commit sosem veszít munkát",
+          "description": "Válassza ki azt az ágat, amelyen a projekt dolgozik, vagy hozzon létre újat. Az Update és a Commit biztonságban tartja a nem véglegesített munkáját akkor is, ha a tároló közben továbblépett.",
+          "links": [
+            "vc"
+          ]
+        }
+      ],
+      "also": [
+        {
+          "text": "A hardening-megállapításokból feladatok lesznek",
+          "link": "hard"
+        },
+        {
+          "text": "Százalék minden hardening-ellenőrzéshez",
+          "link": "hard"
+        },
+        {
+          "text": "Az új ötlet először teljes elemzést kap",
+          "link": "intent"
+        },
+        {
+          "text": "A Developer Agent ismeri a munkaterületet",
+          "link": "dev"
+        },
+        {
+          "text": "Tokenek kezelése, hozzáadás a Cursorhoz",
+          "link": "mcpCursor"
+        },
+        {
+          "text": "Áttekinthetőbb fázisok"
+        },
+        {
+          "text": "A dokumentumok a projekt nevét viselik"
+        },
+        {
+          "text": "Explorer: összes összecsukása, összes kibontása"
+        }
+      ]
+    },
+    {
+      "id": "october-2026",
+      "month": "Október",
+      "year": 2026,
+      "count": 13,
+      "title": "Nyitva az eszközei felé",
+      "summary": "Az AI-kódolóeszköze képes alkalmazást építeni és futtatni a think4ever felhőben, az alkalmazás szinte mindent tud, amit a web, a jelentések pedig elkészített üzleti dokumentumként olvashatók.",
+      "features": [
+        {
+          "category": "Connect",
+          "title": "Építés és futtatás a kódolóeszközből",
+          "description": "A Claude Code, a Cursor vagy a Codex fájlokat írhat, csomagokat telepíthet, elindíthatja az alkalmazást, olvashatja a naplóit és közzéteheti a think4ever felhőben.",
+          "links": [
+            "mcp",
+            "tClaude",
+            "tCodex",
+            "bCursor"
+          ]
+        },
+        {
+          "category": "Connect",
+          "title": "Public API 1.0",
+          "description": "Az API mostantól szinte az egész munkaterületet lefedi: kódimport, verziókezelés, dokumentumok, viták, megosztási hivatkozások és más.",
+          "links": [
+            "api"
+          ]
+        },
+        {
+          "category": "AI",
+          "title": "Elemző üzleti jelentések",
+          "description": "Tizenegy jelentéstípus diagramokkal, táblázatokkal és következtetésekkel, közérthető üzleti nyelven. Megosztható hivatkozással vagy letölthető PDF-ként.",
+          "links": [
+            "agentDocs"
+          ]
+        },
+        {
+          "category": "App",
+          "title": "Az alkalmazás teljes értékű klienssé válik",
+          "description": "Az 1.0.1-es verzió szinte mindent lefed, amit a webes munkaterület tud, nyolc nyelven, Windows-telepítővel.",
+          "links": [
+            "apps"
+          ]
+        },
+        {
+          "category": "Team",
+          "title": "Méltó fogadtatás az új csapattagoknak",
+          "description": "Az új tag üdvözlő e-mailt kap, és az első bejelentkezéskor maga választ jelszót. A részletek, szerepek és projekthozzáférés egyetlen lépésben állíthatók be.",
+          "links": [
+            "users",
+            "tTeam"
+          ]
+        },
+        {
+          "category": "Account",
+          "title": "Indulás a „Mit szeretne építeni?” kérdéssel",
+          "description": "Válassza ki az útját az első oldalon. A válasza végigkíséri a regisztrációt, és a munkaterület az adott lépésnél nyílik meg.",
+          "links": [
+            "onboarding"
+          ]
+        },
+        {
+          "category": "Account",
+          "title": "Bejelentkezés e-mailben kapott kóddal",
+          "description": "Jelszó nem szükséges: egy hatjegyű kód bejelentkezteti. A jelszószabályok is egyszerűbbek.",
+          "links": []
+        },
+        {
+          "category": "Marketplace",
+          "title": "Teljes körű felvételi munkafolyamat",
+          "description": "Vegyen fel több szabadúszót egy munkára, módosítsa az ajánlatokat számozott verziókként, és kövesse a csevegésben a közös tevékenységi idővonalat.",
+          "links": [
+            "market",
+            "bMarket"
+          ]
+        }
+      ],
+      "also": [
+        {
+          "text": "Az importált kódot teljes egészében beolvassa"
+        },
+        {
+          "text": "Lépésről lépésre útmutatók"
+        },
+        {
+          "text": "Az ügynökfeladatok az Ön modelljét használják"
+        },
+        {
+          "text": "Sidekick-extrák az alkalmazásban"
+        },
+        {
+          "text": "Új logó; a képek a helyükön maradnak"
+        }
+      ]
+    },
+    {
+      "id": "september-2026",
+      "month": "Szeptember",
+      "year": 2026,
+      "count": 11,
+      "title": "Az Ön nyelve. Készen az éles üzemre.",
+      "summary": "A teljes termék nyolc nyelven, éles indulás előtti felülvizsgálat meglévő kódhoz, és egy marketplace, amely ismeri a projektjét.",
+      "marker": "Három hónapja járt itt utoljára? Minden, ami e vonal felett van, új az Ön számára.",
+      "features": [
+        {
+          "category": "Workspace",
+          "title": "Nyolc nyelv",
+          "description": "Angol, spanyol, portugál, francia, német, hindi, holland és jobbról balra író elrendezésű arab. Egyetlen választás mindenhová elkíséri.",
+          "links": [
+            "lang"
+          ]
+        },
+        {
+          "category": "AI",
+          "title": "Az AI az Ön nyelvén válaszol",
+          "description": "A Sidekick, az építési csevegés és a tervezési csevegés a választott nyelven válaszol. Az e-mailek és értesítések is ezt követik.",
+          "links": [
+            "lang"
+          ]
+        },
+        {
+          "category": "Build",
+          "title": "Production hardening",
+          "description": "Éles indulás előtti felülvizsgálat a kódjáról: 39 ellenőrzés 9 területen, pontszám és A–E osztályzat, ellenőrzésenként bizonyítékkal és javasolt javítással.",
+          "links": [
+            "hard",
+            "tHarden",
+            "bHarden"
+          ]
+        },
+        {
+          "category": "Build",
+          "title": "A megállapítások javítása egy kattintással",
+          "description": "Adja át a megállapításokat a think4ever ügynököknek, vagy másoljon ki egy kész javítási kérést a Claude Code-hoz, a Cursorhoz vagy a Codexhez. Töltse le a felülvizsgálatot PDF-ként.",
+          "links": [
+            "hard"
+          ]
+        },
+        {
+          "category": "Build",
+          "title": "Az importált kódot jobban megérti",
+          "description": "A technológia felismerésre kerül a kódjából. A React-, Next.js-, Remix-, Supabase- és Firebase-projektek leírása helyes.",
+          "links": [
+            "analyze"
+          ]
+        },
+        {
+          "category": "Marketplace",
+          "title": "Felvétel, amely ismeri a projektjét",
+          "description": "Az „Ask Think” megfogalmazza a hirdetést a projektjéből, és minden ajánlat AI-illeszkedési pontszámot kap erősségekkel és aggályokkal.",
+          "links": [
+            "market"
+          ]
+        },
+        {
+          "category": "Marketplace",
+          "title": "Pontosan annyi hozzáférés, amennyi a szabadúszónak kell",
+          "description": "A szerződés munkaterület-bejelentkezést vagy tokent ad a szabadúszó saját kódolóeszközéhez, a kiválasztott projektekhez. Magától megszűnik.",
+          "links": [
+            "market"
+          ]
+        },
+        {
+          "category": "AI",
+          "title": "Claude Opus 5.5 és gyors modellváltás",
+          "description": "Új csúcsmodell. Ha egy modell folyamatosan hibázik, egy felugró ablak két kattintással másik modellre helyezi át pontosan az ilyen típusú munkát.",
+          "links": [
+            "settings"
+          ]
+        }
+      ],
+      "also": [
+        {
+          "text": "Szöveg szerkesztése a tervelőnézetben"
+        },
+        {
+          "text": "Profilok, értékelések és mentett keresések"
+        },
+        {
+          "text": "Marketplace a munkaterületről"
+        }
+      ]
+    },
+    {
+      "id": "august-2026",
+      "month": "Augusztus",
+      "year": 2026,
+      "count": 16,
+      "title": "Világos út az ötlettől a futó alkalmazásig",
+      "summary": "Indítóvarázsló, „Mi a következő?” tábla, megosztási hivatkozások a saját ügyfeleinek, valódi PDF- és Word-fájlok, valamint buildek, amelyek megállnak ahelyett, hogy hibáznának.",
+      "features": [
+        {
+          "category": "Workspace",
+          "title": "Indítóvarázsló",
+          "description": "Az új projekt egyetlen kérdést tesz fel: meglévő kódot elemez, vagy ötletből tervez. Aztán odavezeti.",
+          "links": [
+            "create"
+          ]
+        },
+        {
+          "category": "Workspace",
+          "title": "„Mi a következő?” tábla",
+          "description": "Öt lépés a koncepciótól a futó alkalmazásig, mindegyik késznek, folyamatban lévőnek vagy indulásra késznek jelölve. Kattintson egy lépésre az indításához.",
+          "links": []
+        },
+        {
+          "category": "Share",
+          "title": "Megtekintés és megosztás",
+          "description": "Ossza meg a projekt tiszta, csak olvasható nézetét hivatkozással, fiók nélküli embereknek. Ön választja ki a szakaszokat és a lejáratot.",
+          "links": [
+            "share"
+          ]
+        },
+        {
+          "category": "Share",
+          "title": "Valódi PDF- és Word-fájlok",
+          "description": "Exportálja a követelménydokumentumokat és a funkcionális architektúrát .pdf és .docx formátumban, a követelményszöveget pedig öt formátumban.",
+          "links": [
+            "reqDocs"
+          ]
+        },
+        {
+          "category": "Build",
+          "title": "Buildek, amelyek megállnak ahelyett, hogy hibáznának",
+          "description": "A tervből történő alkalmazásépítés sokkal gyorsabb, és az a lépés, amely meghibásodik, szünetelteti a tervet, hogy folytathassa.",
+          "links": [
+            "tasks"
+          ]
+        },
+        {
+          "category": "Build",
+          "title": "Kódminőség-vizsgálat",
+          "description": "Vizsgálja át a projektet hibák, sebezhetőségek és kódszagok után, súlyossággal és javítási idővel. Küldje el a megállapításokat az ügynököknek javításra.",
+          "links": [
+            "quality"
+          ]
+        },
+        {
+          "category": "Build",
+          "title": "Alkalmazásarchitektúra-térkép",
+          "description": "Egy meglévő kódbázis interaktív térképe: a részei, a bennük lévő komponensek és azok kapcsolatai.",
+          "links": [
+            "bCodeViz"
+          ]
+        },
+        {
+          "category": "Design",
+          "title": "Miniatűrök, Nézet mód és oldalcsevegés",
+          "description": "Lásson valódi képet minden képernyőről, kattintson végig a terveken látogatóként, és tegyen fel kérdéseket egy oldalról annak módosítása nélkül.",
+          "links": [
+            "ui"
+          ]
+        }
+      ],
+      "also": [
+        {
+          "text": "Közzététel a Jirában",
+          "link": "jira"
+        },
+        {
+          "text": "Egyszerűen kezelhető feladatok"
+        },
+        {
+          "text": "Az alkalmazás futtatása Tervezés módból"
+        },
+        {
+          "text": "Biztonságos feltöltések"
+        },
+        {
+          "text": "Egyszerűbb menük, gyorsabb megnyitás"
+        },
+        {
+          "text": "Telefonon is használható"
+        },
+        {
+          "text": "Képernyők modulok szerint csoportosítva"
+        },
+        {
+          "text": "Bejelentkezés egyenesen a munkához"
+        }
+      ]
+    },
+    {
+      "id": "july-2026",
+      "month": "Július",
+      "year": 2026,
+      "count": 18,
+      "title": "173 téma, és egy AI, amely előbb megkérdez",
+      "summary": "A vizuális oldal megérett, az AI biztonságosabb és kiegyensúlyozottabb partner lett, a nagy ötletek pedig fázisokban építhetők.",
+      "features": [
+        {
+          "category": "Design",
+          "title": "173 kész téma",
+          "description": "Válassza ki a képernyői megjelenését a teljes témák katalógusából, mindegyikhez képernyőkép és élő demó tartozik.",
+          "links": [
+            "theme"
+          ]
+        },
+        {
+          "category": "Design",
+          "title": "Saját téma vagy a weboldala stílusa",
+          "description": "Írjon le egy megjelenést, és az AI megépíti a témát. Vagy adjon meg egy weboldal-címet, és használja újra annak színeit, betűtípusait és logóját.",
+          "links": [
+            "theme"
+          ]
+        },
+        {
+          "category": "AI",
+          "title": "Az AI megkérdezi, mielőtt bármit módosít",
+          "description": "Mindkét csevegésben az AI megmutatja, mit tervez módosítani, és a „Megerősítés és alkalmazás” vagy az „Elutasítás” gombra vár.",
+          "links": [
+            "sidekick"
+          ]
+        },
+        {
+          "category": "Plan",
+          "title": "Fázisok (ütemterv)",
+          "description": "Bontsa a koncepciót elnevezett fázisokra, szűrje a vásznat fázis szerint, és építsen egyszerre egy fázist.",
+          "links": [
+            "concept"
+          ]
+        },
+        {
+          "category": "Build",
+          "title": "Építsen velünk vagy a saját eszközével",
+          "description": "Nyomja meg az Építés gombot, és válasszon: think4ever ügynökök, vagy a Claude Code, a Cursor, a Codex és hat másik eszköz, amelyek közvetlenül olvassák a tervét.",
+          "links": [
+            "mcp",
+            "bOneSpec"
+          ]
+        },
+        {
+          "category": "AI",
+          "title": "Projektmemória",
+          "description": "A döntések, korlátok és preferenciák projektenként megmaradnak, és a későbbi munkamenetekben felhasználásra kerülnek. Megtekintheti és szerkesztheti őket.",
+          "links": []
+        },
+        {
+          "category": "AI",
+          "title": "Modellválasztás munkatípusonként",
+          "description": "Külön válasszon modellt a koncepcióhoz, a UI-tervezéshez, a diagramokhoz, a csevegéshez, az építéshez és a dokumentumokhoz. A GLM-5.2 és a Kimi K3 is felkerült a listára.",
+          "links": [
+            "settings"
+          ]
+        },
+        {
+          "category": "Marketplace",
+          "title": "Szabadúszó-piactér",
+          "description": "Adjon fel munkákat, küldjön ajánlatokat, kössön szerződéseket és csevegjen élőben. A szabadúszó hozzáférést kap a megállapodott projekthez a szerződés ideje alatt.",
+          "links": [
+            "market",
+            "bMarket"
+          ]
+        }
+      ],
+      "also": [
+        {
+          "text": "Válassza ki, mely oldalakat építse"
+        },
+        {
+          "text": "Egy módosítás az összes képernyőn"
+        },
+        {
+          "text": "Magától helyreáll"
+        },
+        {
+          "text": "Funkcionális architektúra oldal",
+          "link": "funcArch"
+        },
+        {
+          "text": "Környezeti változók ablak"
+        },
+        {
+          "text": "A projekt letöltése, az adatbázis exportálása"
+        },
+        {
+          "text": "A Sidekick kényelmi funkciói"
+        },
+        {
+          "text": "Nyugta arról, mit módosított az AI"
+        },
+        {
+          "text": "Tizenegy régió regisztrációkor"
+        },
+        {
+          "text": "Marketplace az alkalmazásban"
+        }
+      ]
+    },
+    {
+      "id": "june-2026",
+      "month": "Június",
+      "year": 2026,
+      "count": 18,
+      "title": "A Sidekick átveszi a kormányt",
+      "summary": "A munkaterület átalakult, az asszisztens a munka leírása helyett elkezdte elvégezni azt, a platform pedig megnyílt más eszközök előtt.",
+      "marker": "Hat hónapja járt itt utoljára? Minden, ami e vonal felett van, új az Ön számára.",
+      "features": [
+        {
+          "category": "AI",
+          "title": "A Sidekick kattintgat helyette",
+          "description": "Az asszisztens élőben válaszol és cselekszik: módosítja a koncepciót, feladatokat hoz létre, megnyitja a megfelelő oldalt, és lefuttatja a menüműveleteket Ön helyett.",
+          "links": [
+            "sidekick"
+          ]
+        },
+        {
+          "category": "AI",
+          "title": "Építés, futtatás és importálás a csevegésből",
+          "description": "Kérje meg a Sidekicket, hogy hozzon létre vagy módosítson UI-képernyőket, indítsa el vagy állítsa le az alkalmazását, mutassa a naplóit, vagy importáljon kódot a GitHubról.",
+          "links": [
+            "sidekick"
+          ]
+        },
+        {
+          "category": "Connect",
+          "title": "A terve a Claude Code-ban, a Cursorban és a Codexben",
+          "description": "Az AI-kódolóeszközök MCP-n keresztül csatlakoznak, és ugyanabból a koncepcióból, tervekből és feladatokból dolgoznak. Beállítási útmutatók kilenc eszközhöz.",
+          "links": [
+            "mcpOverview",
+            "tClaude",
+            "tCodex"
+          ]
+        },
+        {
+          "category": "Connect",
+          "title": "Public API",
+          "description": "Dokumentált API, amelyhez Ön maga hozhat létre, korlátozhat és vonhat vissza hozzáférési tokeneket, valamint konzol a hívások kipróbálásához.",
+          "links": [
+            "api"
+          ]
+        },
+        {
+          "category": "Plan",
+          "title": "Tizenegy koncepciós réteg",
+          "description": "Négy új réteg: API-végpontok, Állapotok és életciklus, Események és feladatok, Környezet és konfiguráció. A terv mostantól az egész terméket lefedi.",
+          "links": [
+            "concept"
+          ]
+        },
+        {
+          "category": "App",
+          "title": "think4ever alkalmazás Windowsra és Androidra",
+          "description": "Projektek, koncepcióvászon, követelmények, UI-előnézetek, Sidekick és fejlesztői munkaterület natív alkalmazásban.",
+          "links": [
+            "apps"
+          ]
+        },
+        {
+          "category": "Workspace",
+          "title": "Új elrendezés, sötét téma",
+          "description": "Menük felül, a Sidekick minden oldalon balra dokkolva, és sötét téma világos/sötét kapcsolóval.",
+          "links": []
+        },
+        {
+          "category": "Connect",
+          "title": "Tíz csatlakozó",
+          "description": "Jira, Confluence, Figma, GitHub, Slack, Notion, Linear, Sentry, Google Drive és OneDrive. Csatoljon elemeket a csevegéshez, vagy hagyja, hogy az AI keressen bennük.",
+          "links": [
+            "eco",
+            "integrations"
+          ]
+        }
+      ],
+      "also": [
+        {
+          "text": "Az új projektek beszélgetésként indulnak"
+        },
+        {
+          "text": "Viták bármely koncepcióelemhez"
+        },
+        {
+          "text": "Változásnapló",
+          "link": "others"
+        },
+        {
+          "text": "Az egész projekt egyetlen fájlban"
+        },
+        {
+          "text": "A követelmények jóváhagyása az építés előtt"
+        },
+        {
+          "text": "Architektúranézet és objektumlista"
+        },
+        {
+          "text": "A buildek túlélik a megszakításokat"
+        },
+        {
+          "text": "Csevegési előzmények és kérdések felugró ablakai"
+        },
+        {
+          "text": "Developer mód eszközei",
+          "link": "dev"
+        },
+        {
+          "text": "Folytatás Google-fiókkal"
+        }
+      ]
+    },
+    {
+      "id": "may-2026",
+      "month": "Május",
+      "year": 2026,
+      "count": 17,
+      "title": "Az ötlettől a futó kódig egy helyen",
+      "summary": "A hónap, amikor a termék egyetlen összekapcsolt eszközzé vált: tervezze meg a projektet, váltson kódra, hagyja, hogy az ügynökök lépésről lépésre megépítsék, futtassa, és ossza meg egy nyilvános hivatkozást.",
+      "features": [
+        {
+          "category": "Build",
+          "title": "A Developer mód csatlakozik a munkaterülethez",
+          "description": "Egyetlen bejelentkezés, ugyanannak a projektnek két nézete. Váltson a tervezésről a kódra: AI-kódolási csevegés, fájlszerkesztő, terminál, adatbázis és böngésző a futó alkalmazásához.",
+          "links": [
+            "dev"
+          ]
+        },
+        {
+          "category": "Build",
+          "title": "Célok az Ön által jóváhagyott tervvel",
+          "description": "Írja le, mit szeretne. Az ügynökök lépésről lépésre vázolnak egy tervet; Ön átnézi, kipipálja a lépéseket, és futtatja. Bármikor kihagyhat, szüneteltethet vagy megszakíthat.",
+          "links": [
+            "tasks"
+          ]
+        },
+        {
+          "category": "Build",
+          "title": "Építés a tervéből",
+          "description": "A „Tervből” összeveti a kódot a koncepciójával és a UI-terveivel, és megtervezi a hiány pótlásához szükséges munkát.",
+          "links": []
+        },
+        {
+          "category": "Build",
+          "title": "Futtassa az alkalmazását, és ossza meg egy nyilvános hivatkozást",
+          "description": "Az alkalmazás a munkaterületen belül fut. Egyetlen kapcsolóval nyilvános címet kap, amelyet bárki megnyithat.",
+          "links": [
+            "run",
+            "publicAccess"
+          ]
+        },
+        {
+          "category": "Plan",
+          "title": "Megoldásterv-könyvtár",
+          "description": "299 kész kiindulópont 10 iparágban. Keressen, tekintse meg és alkalmazzon egyet egy kattintással: képernyőkkel, folyamatokkal, adatokkal, szerepekkel és szabályokkal együtt.",
+          "links": []
+        },
+        {
+          "category": "Connect",
+          "title": "VS Code bővítmény",
+          "description": "Szerkessze a projektfájlokat a VS Code-ban, tartson kétirányú szinkronban egy helyi mappát, beszéljen az ügynökökkel, és küldje vissza nekik a terminálhibákat.",
+          "links": [
+            "vscode"
+          ]
+        },
+        {
+          "category": "Workspace",
+          "title": "Indulás a „Mit szeretne építeni?” kérdéssel",
+          "description": "Írja le az ötletet a saját szavaival, csatoljon fájlokat, vagy importáljon meglévő kódot a GitHubról, ZIP-ből vagy a tárolójából.",
+          "links": [
+            "intent",
+            "tIntent"
+          ]
+        },
+        {
+          "category": "Team",
+          "title": "Céges felhasználók szerepekkel",
+          "description": "Vegyen fel csapattagokat, adjon nekik szerepeket, és projektenként döntse el, kinek van hozzáférése. Minden tag csak azt látja, amit a szerepe megenged.",
+          "links": [
+            "users",
+            "tTeam"
+          ]
+        }
+      ],
+      "also": [
+        {
+          "text": "Kódból koncepció"
+        },
+        {
+          "text": "A Sidekick módosítás nélkül válaszol"
+        },
+        {
+          "text": "A koncepcióváltozások feladatokat javasolnak"
+        },
+        {
+          "text": "Csak a hiányzó oldalak létrehozása"
+        },
+        {
+          "text": "Diagramok promptból"
+        },
+        {
+          "text": "Korlátozza, mit módosíthat egy ügynök"
+        },
+        {
+          "text": "Jelszó-visszaállítás e-mailben kapott kóddal"
+        },
+        {
+          "text": "India és Ausztrália régió"
+        },
+        {
+          "text": "Bármely technológiai stack szóba jöhet"
+        }
+      ]
+    },
+    {
+      "id": "april-2026",
+      "month": "Április",
+      "year": 2026,
+      "count": 11,
+      "title": "Futtassa a projektet ott, ahol tervezi",
+      "summary": "A munkaterület a „tervezés és építés” helyéből olyan hellyé nőtt, ahol egy csapat a projektet is vezetheti: hibajegyek, tudásbázis, visszajelzési űrlapok és Jira-kapcsolat.",
+      "features": [
+        {
+          "category": "Team",
+          "title": "Hibakövető",
+          "description": "Jelentsen és kövessen hibákat, funkciókat és feladatokat a projekten belül: lista-, tábla- és összegző nézetek, szűrők, megjegyzések és fájlmellékletek.",
+          "links": [
+            "issues"
+          ]
+        },
+        {
+          "category": "Team",
+          "title": "Tudásbázis",
+          "description": "Projektenkénti wiki blokkszerkesztővel, automatikus mentéssel, verzióelőzményekkel, sablonokkal, címkékkel és Markdown-exporttal.",
+          "links": [
+            "kb"
+          ]
+        },
+        {
+          "category": "Share",
+          "title": "Visszajelzési űrlapok nyilvános hivatkozással",
+          "description": "Készítsen felmérést, szavazást vagy visszajelzési űrlapot, és ossza meg hivatkozással. Az emberek fiók nélkül válaszolnak; az eredmények CSV-be exportálhatók.",
+          "links": [
+            "feedback"
+          ]
+        },
+        {
+          "category": "Plan",
+          "title": "Koncepció indítása a dokumentumaiból",
+          "description": "Csatoljon követelményeket, specifikációkat vagy jegyzeteket. Az AI ezekből megírja a követelményeket, vagy felépíti az egész koncepciót.",
+          "links": [
+            "req"
+          ]
+        },
+        {
+          "category": "AI",
+          "title": "Több AI-modell, plusz a Grok",
+          "description": "Újabb Claude-, GPT-, Gemini- és DeepSeek-modellek, valamint a Grok mint új szolgáltató. A hosszú válaszok többé nem csonkulnak.",
+          "links": []
+        },
+        {
+          "category": "Connect",
+          "title": "Jira-kapcsolat",
+          "description": "Csatlakoztasson egy Jira-projektet, és hozza át a hibajegyeit a platform hibakövetőjébe, az állapotot és a prioritást megfeleltetve.",
+          "links": [
+            "jira"
+          ]
+        },
+        {
+          "category": "AI",
+          "title": "A saját kulcsa mindenhol működik",
+          "description": "A dokumentumok és prezentációk bármely szolgáltató kulcsával működnek, és több ügynök dolgozhat egyszerre egyetlen kulccsal.",
+          "links": [
+            "keys"
+          ]
+        },
+        {
+          "category": "Team",
+          "title": "Megjegyzések és említések egy helyen",
+          "description": "Az összes megjegyzésszál, az Ön @-említései és minden aktív megosztási hivatkozás egyetlen oldalon gyűlik össze.",
+          "links": [
+            "collab"
+          ]
+        }
+      ],
+      "also": [
+        {
+          "text": "Extra utasítások a buildhez"
+        },
+        {
+          "text": "Önjavító tesztadatok"
+        },
+        {
+          "text": "Gazdagabb biztonsági és tesztesetnézetek"
+        }
+      ]
+    },
+    {
+      "id": "march-2026",
+      "month": "Március",
+      "year": 2026,
+      "count": 15,
+      "title": "Bármit szerkeszthet, bármit visszavonhat",
+      "summary": "Követelmények, amelyek lépést tartanak a tervvel, előzmények, amelyekben visszalépkedhet, tervezőeszközök minden elemhez, és az első fiókportál.",
+      "features": [
+        {
+          "category": "Plan",
+          "title": "Követelmények, amelyek frissítik a tervet",
+          "description": "Szerkessze a követelményeket, és az AI indoklással ellátott, megfelelő koncepcióváltoztatásokat javasol. Pipálja be a kívántakat, és alkalmazza őket.",
+          "links": [
+            "req"
+          ]
+        },
+        {
+          "category": "Plan",
+          "title": "Változásnapló egykattintásos visszaállítással",
+          "description": "A koncepció minden AI-változtatása időponttal és leírással szerepel a listán. Egyetlen kattintással visszaállítja a koncepciót a változtatás előtti állapotba.",
+          "links": [
+            "others"
+          ]
+        },
+        {
+          "category": "Design",
+          "title": "Bármely elem szerkesztése a tervelőnézetben",
+          "description": "Kattintson jobb gombbal egy elemre, hogy közvetlenül módosítsa a szövegméretét, színeit és térközeit, vagy válassza az „AI-t kérek a módosításra” lehetőséget csak az adott elemhez.",
+          "links": [
+            "ui"
+          ]
+        },
+        {
+          "category": "Design",
+          "title": "20 oldalelrendezés élő előnézettel",
+          "description": "Az építés előtt válassza ki az oldal szerkezetét: oldalsáv, irányítópult, hero, rács, osztott képernyő és más, asztali gépen, táblagépen és telefonon előnézettel.",
+          "links": [
+            "ui"
+          ]
+        },
+        {
+          "category": "Design",
+          "title": "Saját képek a tervben",
+          "description": "Töltsön fel logót, képeket vagy médiát egy utasítással, például „használd ezt főlogóként”, és az AI elhelyezi őket.",
+          "links": [
+            "ui"
+          ]
+        },
+        {
+          "category": "Build",
+          "title": "Kódszerkesztő és ZIP-feltöltés",
+          "description": "Nyisson meg bármely forrásfájlt a beépített szerkesztőben, és hozzon be egy meglévő kódbázist legfeljebb 500 MB-os ZIP-ként.",
+          "links": [
+            "analyze"
+          ]
+        },
+        {
+          "category": "Account",
+          "title": "A fiókportál",
+          "description": "Regisztráljon egyszer, és egyetlen kattintással, már bejelentkezve lépjen be a munkaterületére. A profilja, a beállításai és a támogatás is itt található.",
+          "links": [
+            "portal"
+          ]
+        },
+        {
+          "category": "Plan",
+          "title": "Keresés a teljes koncepcióban",
+          "description": "Egyetlen keresőmező megtalálja a képernyőket, folyamatokat, adatobjektumokat, szerepeket, integrációkat és szabályokat, és az eredményhez ugrik.",
+          "links": [
+            "concept"
+          ]
+        }
+      ],
+      "also": [
+        {
+          "text": "Írásos összefoglaló minden képernyőhöz"
+        },
+        {
+          "text": "Egyetlen navigáció az összes oldalon"
+        },
+        {
+          "text": "Élő „Az AI dolgozik” jelzők"
+        },
+        {
+          "text": "Konténerek"
+        },
+        {
+          "text": "Commit-előzmények, diff és visszaállítás",
+          "link": "vc"
+        },
+        {
+          "text": "Adatbázis-exportálás"
+        },
+        {
+          "text": "Felhasználói útmutató és Saját profil"
+        }
+      ]
+    },
+    {
+      "id": "february-2026",
+      "month": "Február",
+      "year": 2026,
+      "count": 11,
+      "title": "Egy munkaterület, hat réteg",
+      "summary": "A koncepció a puszta képernyőkből a termék teljes képévé nőtt, és minden egyetlen projektmunkaterületre költözött.",
+      "features": [
+        {
+          "category": "Plan",
+          "title": "Hat rétegű koncepció",
+          "description": "A képernyők mellett: üzleti folyamatok, adatobjektumok, szerepek és jogosultságok, integrációk és üzleti szabályok. A Sidekick mind a hatot építi és szerkeszti.",
+          "links": [
+            "concept"
+          ]
+        },
+        {
+          "category": "Workspace",
+          "title": "Az új projektmunkaterület",
+          "description": "Egyetlen menü a projekt mindenéhez: koncepciórétegek, UI-tervek, diagramok, dokumentumok, feladatok, adatbázis, forráskód és verziókezelés.",
+          "links": [
+            "intro"
+          ]
+        },
+        {
+          "category": "Plan",
+          "title": "Hozza át a meglévő kódját",
+          "description": "Irányítsa a platformot egy kódbázisra, és az megírja a koncepciót a kódból, élő előrehaladási ablakkal.",
+          "links": [
+            "analyze",
+            "tExisting",
+            "bCodeViz"
+          ]
+        },
+        {
+          "category": "Plan",
+          "title": "A koncepció egyetlen szerepen keresztül",
+          "description": "Válasszon egy szerepet, és a számára elérhető képernyők kiemelésre kerülnek. Minden képernyő felsorolja, kinek van hozzáférése.",
+          "links": [
+            "roles"
+          ]
+        },
+        {
+          "category": "Design",
+          "title": "A tervek és diagramok a háttérben épülnek",
+          "description": "A UI-tervek és az architektúradiagramok akkor épülnek, amikor Ön tovább dolgozik, és elkészültükkor a saját oldalukon jelennek meg.",
+          "links": [
+            "diagrams"
+          ]
+        },
+        {
+          "category": "Team",
+          "title": "Felhasználók, csoportok és jogosultságok",
+          "description": "Vegyen fel csapatfelhasználókat, tegye őket kész csoportokba, és döntse el, mit tehet az egyes csoport. A felület elrejti, amit a felhasználó nem használhat.",
+          "links": [
+            "users"
+          ]
+        },
+        {
+          "category": "AI",
+          "title": "Saját AI-kulcsok használata",
+          "description": "Adja hozzá a saját szolgáltatói kulcsait a Saját API-kulcsok alatt, és futtassa rajtuk az összes AI-munkát.",
+          "links": [
+            "keys"
+          ]
+        },
+        {
+          "category": "Build",
+          "title": "Jobb építéstervezés és feladatkezelés",
+          "description": "A nagyobb buildek szakaszokban kerülnek megtervezésre, a Mégse valóban leállít egy feladatot, a feladatlistán pedig szűrők, az összes megszakítása és élő állapot található.",
+          "links": [
+            "tasks"
+          ]
+        }
+      ],
+      "also": [
+        {
+          "text": "Koncepció exportálása és importálása"
+        },
+        {
+          "text": "Gyors indulás üres koncepción"
+        },
+        {
+          "text": "A projektcsevegés válaszol a kérdésekre"
+        }
+      ]
+    },
+    {
+      "id": "january-2026",
+      "month": "Január",
+      "year": 2026,
+      "count": 6,
+      "title": "Ön választja a technológiát és a megjelenést",
+      "summary": "Két döntés, amelyet az AI korábban egyedül hozott meg, az Öné lett: mivel készül a termék, és hogyan néz ki.",
+      "features": [
+        {
+          "category": "Build",
+          "title": "Technológiai stack",
+          "description": "Válassza ki a backendet, az adatbázist és a frontendet hosszú listákból. Minden ügynök és minden dokumentum ezután az Ön választását követi.",
+          "links": [
+            "settings"
+          ]
+        },
+        {
+          "category": "Design",
+          "title": "Témagaléria",
+          "description": "Válassza ki a UI-tervéhez a 34 kész színtéma egyikét, és előbb nézze meg mintaelemeken. (Ma a katalógus 173 témát tartalmaz.)",
+          "links": [
+            "theme"
+          ]
+        },
+        {
+          "category": "AI",
+          "title": "Tesztesetek ügynöke",
+          "description": "A kódjából írt tesztesetek: számozott lépések, az egyes lépések várt eredménye, prioritások és címkék, területek szerint csoportosítva.",
+          "links": [
+            "testing"
+          ]
+        },
+        {
+          "category": "Build",
+          "title": "Megbízhatóbb Git-commitok",
+          "description": "A commit mostantól működik egy vadonatúj mappán, kiválasztja a megfelelő ágat, és előbb lehúzza a legfrissebb változtatásokat.",
+          "links": [
+            "vc"
+          ]
+        }
+      ],
+      "also": [
+        {
+          "text": "A koncepció eszköztára három menüben"
+        },
+        {
+          "text": "A Developer Agent a semmiből is indulhat"
+        }
+      ]
+    },
+    {
+      "id": "december-2025",
+      "month": "December",
+      "year": 2025,
+      "count": 6,
+      "title": "Az Ön tárolója, az Ön dokumentumai",
+      "summary": "Két dolog, amit a csapatok korán kérnek: kapcsolat a saját kódtárolójukhoz, és a koncepcióból írt kész dokumentumok.",
+      "marker": "Egy éve járt itt utoljára? Minden, ami e vonal felett van, új az Ön számára.",
+      "features": [
+        {
+          "category": "Build",
+          "title": "Verziókezelés",
+          "description": "Kapcsoljon egy projektet a GitHubhoz, a GitLabhoz, sima Githez vagy SVN-hez. Commitoljon, frissítsen, és olvassa el minden művelet teljes naplóját.",
+          "links": [
+            "vc"
+          ]
+        },
+        {
+          "category": "Build",
+          "title": "A Developer Agent maga commitolja a munkáját",
+          "description": "Egy sikeres kódolási feladat után az ügynök a tárolójába commitolja a változtatásokat, a saját magyarázatával mint üzenettel.",
+          "links": [
+            "vc"
+          ]
+        },
+        {
+          "category": "Share",
+          "title": "A koncepcióból írt dokumentumok",
+          "description": "Koncepció-összefoglaló, funkcionális specifikáció, műszaki specifikáció és adatbázis-tervdokumentum, mindegyik címoldallal és tartalomjegyzékkel.",
+          "links": [
+            "reqDocs",
+            "summary"
+          ]
+        },
+        {
+          "category": "Share",
+          "title": "Exportálás SVG- és PNG-ként",
+          "description": "Töltse le a koncepciót tiszta vektorrajzként vagy képként, és bármely folyamatdiagramot képként.",
+          "links": []
+        }
+      ],
+      "also": [
+        {
+          "text": "A követelménykérdések szabad szöveget is elfogadnak"
+        },
+        {
+          "text": "Egyenesen az új projektbe"
+        }
+      ]
+    },
+    {
+      "id": "november-2025",
+      "month": "November",
+      "year": 2025,
+      "count": 4,
+      "title": "Az AI megkérdezi, mielőtt épít",
+      "summary": "A platform mostantól segít kideríteni, mit szeretne valójában, mielőtt bármit megrajzolna.",
+      "features": [
+        {
+          "category": "Plan",
+          "title": "Követelmények elemzése",
+          "description": "Írjon le egy nyers ötletet. Az AI tisztázó kérdéseket tesz fel, „Döntsön az AI” lehetőséggel, és a válaszaiból írásos követelményeket és koncepciót készít.",
+          "links": [
+            "intent",
+            "req"
+          ]
+        },
+        {
+          "category": "Plan",
+          "title": "A követelmények a koncepcióval maradnak",
+          "description": "Minden koncepció tartalmaz egy írásos leírást arról, mit kell tennie a rendszernek. Bármikor elolvashatja, szerkesztheti és mentheti.",
+          "links": [
+            "req"
+          ]
+        },
+        {
+          "category": "Plan",
+          "title": "Kártya- és diagramelemek",
+          "description": "A koncepció képernyői mostantól tartalmazhatnak kártyákat és diagramokat, és az AI használja őket, ha illenek.",
+          "links": []
+        },
+        {
+          "category": "AI",
+          "title": "A hangasszisztens hagyja befejezni a mondatot",
+          "description": "Egy rövid szünet már nem vág közbe: az asszisztens egy kicsit tovább vár, mielőtt válaszolna.",
+          "links": []
+        }
+      ],
+      "also": []
+    },
+    {
+      "id": "october-2025",
+      "month": "Október",
+      "year": 2025,
+      "count": 11,
+      "title": "A koncepciótól a kattintható képernyőkig",
+      "summary": "A hónap, amikor a platform megtanult tervezni. Egyetlen gomb a koncepcióból valódi, átkattintható oldalakat készít, amelyeket a kívánt változás leírásával módosíthat.",
+      "features": [
+        {
+          "category": "Design",
+          "title": "UI-terv építése",
+          "description": "Egyetlen gomb a koncepcióból valódi oldalak teljes készletét készíti közös stílussal és működő navigációval közöttük.",
+          "links": [
+            "ui"
+          ]
+        },
+        {
+          "category": "Design",
+          "title": "Kattintson végig a terven, mint egy alkalmazáson",
+          "description": "Nyissa meg a megtervezett oldalakat egy böngészőlapon, ugorjon bármely oldalra az Oldalak menüből, és kövesse a képernyők közötti hivatkozásokat.",
+          "links": [
+            "ui"
+          ]
+        },
+        {
+          "category": "Design",
+          "title": "Oldal módosítása leírással",
+          "description": "Az Oldal módosítása csevegésben elmondja, mit szeretne megváltoztatni. Az AI úgy látja az oldalt, ahogy Ön, és csak azt módosítja, amit kért.",
+          "links": [
+            "ui"
+          ]
+        },
+        {
+          "category": "Design",
+          "title": "Visszavonás és verzióelőzmények minden oldalhoz",
+          "description": "Az oldal minden módosítása megmarad. Egyetlen kattintással visszatérhet bármely korábbi verzióhoz; semmi sem vész el.",
+          "links": [
+            "ui"
+          ]
+        },
+        {
+          "category": "Plan",
+          "title": "Architektúradiagramok egyetlen koncepcióból",
+          "description": "Egyetlen gomb a koncepcióból diagramok teljes készletét rajzolja meg: felhasználói folyamat, adatfolyam, adatbázissémá, szekvencia, telepítés, biztonság és más.",
+          "links": [
+            "diagrams"
+          ]
+        },
+        {
+          "category": "AI",
+          "title": "Biztonsági ügynök",
+          "description": "A kódjának biztonsági felülvizsgálata: súlyosság szerinti problémák az érintett fájlokkal, valamint CWE- és OWASP-hivatkozásokkal. Letölthető Word-jelentésként.",
+          "links": [
+            "agentDocs"
+          ]
+        }
+      ],
+      "also": [
+        {
+          "text": "Folyamatdiagram-szerkesztő saját Sidekickkel"
+        },
+        {
+          "text": "Az ügynökök a tervéből építenek"
+        },
+        {
+          "text": "Képernyő kipróbálása kattintható makettként"
+        },
+        {
+          "text": "A koncepció exportálása képként"
+        },
+        {
+          "text": "Az elemző ügynök nagyobb adatmennyiséget is kezel"
+        }
+      ]
+    },
+    {
+      "id": "september-2025",
+      "month": "Szeptember",
+      "year": 2025,
+      "count": 8,
+      "title": "Beszélje bele az ötletét egy tervbe",
+      "summary": "Itt kezdődik a történet: munkaterület projektekkel, vizuális koncepcióvászon, AI-csevegés és AI-ügynökök csapata. Szeptemberben a platform megtanult hallgatni, és abból építeni, amit hallott.",
+      "features": [
+        {
+          "category": "AI",
+          "title": "Beszélje bele az ötletét egy koncepcióba",
+          "description": "A hangasszisztens megkérdezi, mit szeretne építeni, felolvassa az összefoglalót, és megrajzolja Önnek a koncepciót.",
+          "links": []
+        },
+        {
+          "category": "Build",
+          "title": "Egykattintásos építés",
+          "description": "Az Építés gomb átadja a koncepcióját az AI-ügynököknek, és a munka végeztével a feladatlistára viszi.",
+          "links": [
+            "tasks"
+          ]
+        },
+        {
+          "category": "AI",
+          "title": "Elemző ügynök",
+          "description": "Tegyen fel egy kérdést az adatairól, és kapjon jelentést táblázatokkal, diagramokkal és következtetésekkel, kizárólag a valódi adataiból építve.",
+          "links": []
+        },
+        {
+          "category": "Build",
+          "title": "Az első perctől kész projekt",
+          "description": "Minden új projekt automatikusan saját mappát és saját adatbázist kap. Semmit sem kell kézzel beállítani.",
+          "links": []
+        }
+      ],
+      "also": [
+        {
+          "text": "Ismerje meg a Sidekicket",
+          "link": "sidekick"
+        },
+        {
+          "text": "Biztonságosabb AI-szerkesztések a koncepcióban"
+        },
+        {
+          "text": "A projektlapok megtartják a helyüket"
+        },
+        {
+          "text": "A QA-ügynök elmagyarázza, miért nem indult el egy alkalmazás"
+        }
+      ]
+    }
+  ]
+}

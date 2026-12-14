@@ -76,6 +76,7 @@
     "proofLink": "Lees hun verhalen"
   },
   "nav": {
+    "productionHardeningShort": "AI-gegenereerde code auditen en herstellen",
     "language": "Taal",
     "product": "Product",
     "marketplace": "Marketplace",
@@ -215,6 +216,9 @@
     "watchDemo": "Demo bekijken"
   },
   "problem": {
+    "layerCode": "Code",
+    "layerWorkflows": "Workflows",
+    "layerDecisions": "Beslissingen",
     "eyebrow": "De contextkloof",
     "title": "AI schrijft sneller code dan uw team kan bijbenen. Met elke sprint",
     "card1Tag": "Context vervalt",
@@ -242,7 +246,85 @@
     "persp4Title": "Services, API's en informatiestromen",
     "centerTag": "LEVENDE BLUEPRINT",
     "centerTitle": "Gedeelde context die bij het systeem blijft.",
-    "titleHighlight": "Elk perspectief."
+    "titleHighlight": "Elk perspectief.",
+    "carousel": [
+      {
+        "title": "Schermen en navigatie",
+        "description": "Alle schermen van uw applicatie op één visuele kaart, met de navigatiepaden ertussen. Klik later op een scherm om het te verfijnen of de interface te ontwerpen."
+      },
+      {
+        "title": "Bedrijfsprocessen",
+        "description": "Stapsgewijze processen die laten zien hoe werk door uw app stroomt — boekingen, goedkeuringen, escalaties — zodat iedereen het eens is over het proces voordat het wordt gebouwd."
+      },
+      {
+        "title": "Gegevensobjecten",
+        "description": "Uw complete datamodel: elke entiteit met zijn velden en de relaties tussen objecten. Dit wordt later de echte database."
+      },
+      {
+        "title": "Rollen en rechten",
+        "description": "Wie wat mag zien en doen — elke gebruikersrol met toegangsrechten, gekoppeld aan schermen en acties."
+      },
+      {
+        "title": "Bedrijfsregels",
+        "description": "Het beleid en de beperkingen die uw applicatie automatisch afdwingt — validaties, limieten, berekeningen en voorwaarden."
+      },
+      {
+        "title": "Integraties",
+        "description": "De externe systemen waarmee uw app communiceert — betalingen, e-mail, berichten, API's van derden — en waar ze aansluiten."
+      },
+      {
+        "title": "Functionele architectuur",
+        "description": "Een overzichtsdocument op één poster van de hele oplossing, automatisch opgebouwd direct na uw concept — klaar om met uw team te delen."
+      },
+      {
+        "title": "API-endpoints",
+        "description": "Het servicecontract: elk API-endpoint met methode, pad, request en response — de brug tussen uw schermen en uw gegevens."
+      },
+      {
+        "title": "Status en levenscyclus",
+        "description": "Hoe belangrijke objecten van status wisselen — een boeking van aangevraagd naar bevestigd naar afgerond — met de overgangen en wie ze kan activeren."
+      },
+      {
+        "title": "Events en taken",
+        "description": "De machinerie op de achtergrond: geplande taken, meldingen en gebeurtenisgestuurde reacties die de app draaiende houden zonder dat iemand hoeft te klikken."
+      },
+      {
+        "title": "Requirements",
+        "description": "Definieer de functies van uw MVP (Minimum Viable Product) en gebruikersrollen."
+      },
+      {
+        "title": "Concept",
+        "description": "Splitst uw requirements op in afzonderlijke conceptblokken."
+      },
+      {
+        "title": "UI-ontwerpen",
+        "description": "Bekijk gegenereerde UI-ontwerpen voor uw concepten en werk er interactief mee."
+      },
+      {
+        "title": "Conceptoverzicht",
+        "description": "Overzicht op hoog niveau van het systeem"
+      },
+      {
+        "title": "Omgeving en configuratie",
+        "description": "Omgevings- en configuratieparameters van het systeem"
+      },
+      {
+        "title": "Softwaredocumentatie",
+        "description": "Beheer de requirementsdocumentatie van uw project."
+      },
+      {
+        "title": "MCP Connect en tools",
+        "description": "Verbind AI-clients met dit platform via het Model Context Protocol"
+      },
+      {
+        "title": "MCP — Tools en test",
+        "description": "Verbind AI-clients met dit platform via het Model Context Protocol"
+      },
+      {
+        "title": "Projectstructuurkaart",
+        "description": "Totaalbeeld van het hele project"
+      }
+    ]
   },
   "values": {
     "card1Tag": "Duidelijkheid",
@@ -314,6 +396,7 @@
     "btn": "Project analyseren →"
   },
   "footer": {
+    "legal": "Juridisch en privacy",
     "privacy": "Privacy",
     "terms": "Voorwaarden",
     "contact": "Contact",
@@ -412,6 +495,9 @@
     "ctaSubtitle": "Koppel één echt project en bekijk het systeem achter de code."
   },
   "designToCodePage": {
+    "coherenceObjectiveTag": "Goedgekeurd doel",
+    "coherenceObjective": "Terugbetalingen blijven controleerbaar en zichtbaar voor de klant.",
+    "coherenceBadge": "Goedgekeurde blueprint",
     "metaTitle": "Spec-Driven Dev voor Claude Code & Codex | Think4Ever",
     "metaDesc": "Zet goedgekeurd bedrijfsdoel om in een levende specificatie en bouw met Think4Ever of uw eigen coding-agent rechtstreeks via Think MCP.",
     "heroEyebrow": "Design → Code",
@@ -1084,6 +1170,9 @@
     "ctaSubtitle": "Koppel een bestaande repository of start vanuit het doel voor een nieuw systeem."
   },
   "resourcesPage": {
+    "blueprintType": "Tutorialgids",
+    "blueprintDesc": "Welke ontwerpartefacten in elke fase van de oplevering van belang zijn, wie welk artefact moet openen en wat het het team bespaart.",
+    "blueprintLink": "Gids lezen",
     "metaTitle": "Think4Ever Kenniscentrum — Video's, Whitepapers & Gidsen",
     "metaDesc": "Productdemo's, whitepapers en praktische gidsen om software te begrijpen, systemen te ontwerpen en te bouwen met gedeelde context tussen team en AI.",
     "heroEyebrow": "Kenniscentrum",
@@ -1137,6 +1226,7 @@
     "cardCaseStudiesLink": "Lees verhalen"
   },
   "securityPage": {
+    "evalContactBtn": "Neem contact op met Think4Ever",
     "metaTitle": "Think4Ever Vertrouwen & Beveiliging: Beheerste Context",
     "metaDesc": "Beoordeel repository-toegang, houd mensen in de besluitvorming, kies uw codeertools en bespreek privé-uitrol voor strenge enterprise-omgevingen.",
     "heroEyebrow": "Vertrouwen & beveiliging",
@@ -1201,6 +1291,10 @@
     "signIn": "Inloggen"
   },
   "onboardingPage": {
+    "intentPlaceholder": "Voorbeeld: klanten kunnen een terugbetaling aanvragen, managers kunnen uitzonderingen beoordelen...",
+    "successTitle": "Uw eerste systeemoverzicht is klaar!",
+    "successDesc": "Think4Ever vond 4 services, 6 workflows, 12 afhankelijkheden en 8 bedrijfsregels.",
+    "openMap": "Systeemkaart openen →",
     "metaTitle": "Aan de slag — Kies uw workflow | Think4Ever",
     "metaDesc": "Kies uw route: analyseer een bestaand softwareproject of leg het bedrijfsdoel vast om direct te starten met het bouwen van uw levende blueprint.",
     "kicker": "Welkom bij Think4Ever",
@@ -1315,6 +1409,8 @@
     "zoomedImage": "Ingestelde afbeeldingsweergave"
   },
   "contact": {
+    "errorsTitle": "Corrigeer de onderstaande fouten.",
+    "errorsDesc": "Sommige verplichte velden ontbreken of zijn ongeldig.",
     "eyebrow": "Neem contact op",
     "titlePrefix": "Laten we samen ",
     "titleHighlight": "bouwen.",
@@ -1402,6 +1498,8 @@
     "metaTitle": "Think4Ever-apps voor Windows, Android en iOS",
     "metaDesc": "Download Think4Ever voor Windows, Android en iOS. Draai Think4Ever lokaal met precies dezelfde mogelijkheden als het webplatform van Think4Ever.",
     "hero": {
+      "altWindows": "Conceptkaart van Think4Ever voor Windows",
+      "altAndroid": "Bedrijfsprocessen in Think4Ever voor Android",
       "eyebrow": "Think4Ever-apps",
       "title": "Think4Ever, geïnstalleerd op uw apparaat",
       "lead": "Native apps voor Windows, Android en iOS brengen het volledige Think4Ever-platform naar uw eigen apparaat. Gebruik Think4Ever lokaal met dezelfde mogelijkheden als op het web.",
@@ -1840,6 +1938,7 @@
     ]
   },
   "reviewedHandoff": {
+    "customersLink": "Zie hoe YogiFi en Insignian Homes bouwden vanuit een goedgekeurd ontwerp",
     "eyebrow": "Welkom bij Think4Ever",
     "title": "Wat moet u begrijpen",
     "titleHighlight": "of wijzigen?",
@@ -2063,5 +2162,76 @@
       "q9": "Kan ik een volledig project uitbesteden aan een team?",
       "a9": "Ja. Met volledige projectuitbesteding verzorgt een bureau of team het hele traject van ontwerp tot bouw, terwijl u zicht en controle behoudt."
     }
+  },
+  "authModal": {
+    "signupTitle": "Maak uw account aan",
+    "signinTitle": "Welkom terug",
+    "signupDesc": "Meld u aan om uw werkruimte te openen en te beginnen met bouwen.",
+    "signinDesc": "Log in voor toegang tot uw projecten en ga verder.",
+    "tabSignup": "Aanmelden",
+    "tabSignin": "Inloggen",
+    "firstName": "Voornaam",
+    "optional": "(optioneel)",
+    "email": "E-mailadres",
+    "password": "Wachtwoord",
+    "accept": "Ik ga akkoord met de",
+    "legal": "EULA, het privacybeleid en het beleid voor aanvaardbaar gebruik",
+    "marketing": "Stuur mij productnieuws en updates",
+    "setPassword": "Stel een wachtwoord in (optioneel)",
+    "passwordPlaceholder": "10–200 tekens, of laat leeg",
+    "passwordHint": "Zonder wachtwoord logt u in met een code die naar uw e-mail wordt gestuurd.",
+    "createAccount": "Account aanmaken",
+    "google": "Doorgaan met Google",
+    "codeInstead": "Stuur mij liever een inlogcode per e-mail",
+    "back": "Terug",
+    "codeTitle": "Voer de 6-cijferige code in",
+    "codeSent": "We hebben een code gestuurd naar {email}. Controleer ook uw spammap.",
+    "continue": "Doorgaan",
+    "resendIn": "Code opnieuw verzenden over {seconds}s",
+    "newCode": "Nieuwe code verzenden",
+    "doneTitle": "U bent binnen!",
+    "doneOpen": "Think4Ever-portaal wordt geopend…",
+    "doneWorkspace": "Uw werkruimte wordt aangemaakt voor “{mode}”. Think4Ever-portaal wordt geopend…",
+    "doneButton": "Naar het portaal",
+    "errEmailRequired": "E-mailadres is verplicht.",
+    "errEmailInvalid": "Voer een geldig e-mailadres in.",
+    "errEula": "U moet de voorwaarden en het beleid accepteren om door te gaan.",
+    "errPassword": "Wachtwoord is verplicht.",
+    "errOtp": "Voer de 6-cijferige numerieke code in die naar uw e-mail is gestuurd.",
+    "errExists": "Er bestaat al een account met dit e-mailadres. Log in.",
+    "errRegister": "Registratie mislukt. Controleer uw gegevens.",
+    "errSendCode": "Inlogcode kon niet worden verzonden. Probeer het opnieuw.",
+    "errLogin": "Ongeldig e-mailadres of wachtwoord. Probeer het opnieuw.",
+    "errAccountExists": "Account bestaat al. Log in.",
+    "errCode": "Ongeldige of verlopen code. Controleer de code en probeer het opnieuw.",
+    "errResend": "Code kon niet opnieuw worden verzonden. Probeer het over enkele ogenblikken opnieuw."
+  },
+  "languagesSection": {
+    "title": "Ontwerp en bouw in **elke taal**, voor teams wereldwijd."
+  },
+  "uiLabels": {
+    "visitYoutube": "Bezoek ons YouTube-kanaal",
+    "visitLinkedin": "Bezoek onze LinkedIn-pagina",
+    "enlarge": "Vergroten",
+    "errorTitle": "Pagina kan niet worden geladen",
+    "errorDesc": "Er is een tijdelijk probleem opgetreden bij het laden van deze inhoud. Laad de pagina opnieuw of ga terug naar de homepage.",
+    "errorReload": "Pagina opnieuw laden",
+    "errorHome": "Terug naar home",
+    "close": "Sluiten",
+    "videoPlayer": "Videospeler",
+    "closeVideo": "Video sluiten",
+    "youtubePlayer": "YouTube-videospeler",
+    "zoomedImage": "Vergrote afbeelding",
+    "closeDialog": "Dialoogvenster sluiten",
+    "scrollLeft": "Naar links scrollen",
+    "scrollRight": "Naar rechts scrollen",
+    "closePreview": "Voorbeeld sluiten",
+    "home": "Think4Ever-homepage",
+    "toggleMenu": "Menu {menu} in-/uitschakelen",
+    "toggleMobileMenu": "Mobiel menu {menu} in-/uitschakelen",
+    "selectLanguage": "Taal kiezen",
+    "changeLanguage": "Taal wijzigen naar {language}",
+    "closeMenu": "Menu sluiten",
+    "openMenu": "Menu openen"
   }
 }
