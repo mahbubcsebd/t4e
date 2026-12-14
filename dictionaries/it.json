@@ -1877,6 +1877,10 @@
         "tag": "Novità",
         "text": "Think4Ever ora supporta la migrazione della sicurezza alla crittografia post-quantistica",
         "link": "/tutorials/post-quantum-security-migration/"
+      },
+      {
+        "tag": "Novità",
+        "text": "I clienti ora possono scrivere prompt, progettare e creare artefatti in 25 lingue"
       }
     ]
   },

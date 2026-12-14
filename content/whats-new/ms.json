@@ -1,0 +1,1453 @@
+{
+  "links": {
+    "tasks": "Dokumen: Tugas",
+    "share": "Dokumen: Lihat & Kongsi",
+    "skills": "Dokumen: Agent Skills",
+    "mcp": "Dokumen: Think MCP",
+    "mcpOverview": "Dokumen: Panduan persediaan MCP",
+    "mcpCursor": "Dokumen: Cursor",
+    "thinkp": "Dokumen: Import .thinkp",
+    "api": "Dokumen: Think API",
+    "agentDocs": "Dokumen: Dokumen Ejen",
+    "apps": "Dapatkan aplikasi",
+    "users": "Dokumen: Pengguna",
+    "onboarding": "Dokumen: Bermula",
+    "market": "Dokumen: Marketplace",
+    "lang": "Dokumen: Bahasa",
+    "hard": "Dokumen: Production Hardening",
+    "analyze": "Dokumen: Kejuruteraan Songsang",
+    "create": "Dokumen: Bina projek baharu",
+    "reqDocs": "Dokumen: Dokumen Keperluan",
+    "quality": "Dokumen: Kualiti Kod",
+    "ui": "Dokumen: Reka Bentuk UI",
+    "jira": "Dokumen: Jira",
+    "theme": "Dokumen: Tema",
+    "sidekick": "Dokumen: Sidekick",
+    "settings": "Dokumen: Tetapan Projek",
+    "concept": "Dokumen: Konsep",
+    "eco": "Dokumen: Integrasi",
+    "integrations": "Semua integrasi",
+    "dev": "Dokumen: Developer Mode",
+    "run": "Dokumen: Jalankan aplikasi",
+    "publicAccess": "Dokumen: Akses awam",
+    "vscode": "Dokumen: VS Code",
+    "intent": "Dokumen: Reka Bentuk daripada Hasrat",
+    "issues": "Dokumen: Isu",
+    "kb": "Dokumen: Pangkalan pengetahuan",
+    "feedback": "Dokumen: Maklum balas",
+    "req": "Dokumen: Keperluan",
+    "keys": "Dokumen: Kunci API",
+    "collab": "Dokumen: Kolaborasi",
+    "others": "Dokumen: Sejarah Perubahan",
+    "portal": "Dokumen: Portal",
+    "intro": "Dokumen: Designer",
+    "roles": "Dokumen: Peranan & Kebenaran",
+    "diagrams": "Dokumen: Gambar Rajah Teknikal",
+    "testing": "Dokumen: Pengujian",
+    "vc": "Dokumen: Kawalan Versi",
+    "summary": "Dokumen: Ringkasan Konsep",
+    "funcArch": "Dokumen: Seni Bina Fungsian",
+    "tClaude": "Tutorial: Reka bentuk dalam Think, Kod dalam Claude",
+    "tCodex": "Tutorial: Reka bentuk dalam Think, Kod dalam Codex",
+    "tHarden": "Tutorial: Jadikan aplikasi vibe-coded sedia untuk pengeluaran",
+    "tTeam": "Tutorial: Tambah pembangun bersama",
+    "tExisting": "Tutorial: Tukar kod sedia ada menjadi blueprint",
+    "tIntent": "Tutorial: Bina aplikasi daripada hasrat",
+    "bCursor": "Blog: Papan pemuka kami, dibina dengan Cursor",
+    "bMarket": "Blog: Memperkenalkan Marketplace",
+    "bHarden": "Blog: Daripada prototaip kepada pengeluaran",
+    "bCodeViz": "Blog: Visualisasi kod untuk pangkalan kod sebenar",
+    "bOneSpec": "Blog: Satu spesifikasi, setiap ejen",
+    "tRocket": "Tutorial: Pindahkan aplikasi Rocket Anda",
+    "tQuantum": "Tutorial: Migrasi Keselamatan Pasca-Kuantum"
+  },
+  "months": [
+    {
+      "id": "december-2026",
+      "month": "Disember",
+      "year": 2026,
+      "count": 17,
+      "title": "Terbitkan. Simpan setiap versi.",
+      "summary": "Aplikasi dalam talian pada alamatnya sendiri, termasuk yang dibuat dalam pembina AI lain. Setiap versi fail Anda disimpan, blueprint ditulis di hadapan Anda, dan kod Anda boleh disediakan untuk piawaian pasca-kuantum.",
+      "features": [
+        {
+          "category": "Run",
+          "title": "Terbitkan Aplikasi",
+          "description": "Letakkan aplikasi web dalam talian pada alamatnya sendiri, namaanda.thinkapp.ai, terus dari ruang kerja. Luar talinkan atau terbitkan semula dengan satu tekan, atau gunakan domain Anda sendiri.",
+          "links": [
+            "publicAccess"
+          ]
+        },
+        {
+          "category": "Run",
+          "title": "Bawa aplikasi Anda daripada Lovable, Rocket atau Emergent",
+          "description": "Import aplikasi yang dibuat dalam pembina AI lain. Platform mengecamnya, menyambung Supabase atau MongoDB Anda sendiri, dan meletakkannya dalam talian secara lengkap, termasuk bahagian pelayan.",
+          "links": [
+            "tRocket"
+          ]
+        },
+        {
+          "category": "Build",
+          "title": "Setiap versi fail Anda disimpan",
+          "description": "Satu versi disimpan secara automatik selepas ejen bekerja dan selepas setiap penerbitan. Buka Versions dan kembali ke mana-mana versi; apa yang ada sekarang disimpan dahulu.",
+          "links": [
+            "vc"
+          ]
+        },
+        {
+          "category": "Security",
+          "title": "Migrasi Keselamatan Pasca-Kuantum",
+          "description": "Cari setiap penggunaan penyulitan dalam kod Anda yang dipecahkan oleh komputer kuantum, lihat gantinya di bawah NIST atau CNSA 2.0, dan biarkan ejen mengubah kod, dengan sebab bagi setiap perubahan.",
+          "links": [
+            "tQuantum"
+          ]
+        },
+        {
+          "category": "Plan",
+          "title": "Blueprint daripada kod dalam tiga peringkat",
+          "description": "Pilih Quick, Detailed atau Deep sebelum kod sedia ada ditukar menjadi blueprint. Dalam Deep, setiap entri disemak terhadap kod dan dibetulkan.",
+          "links": [
+            "analyze",
+            "tExisting"
+          ]
+        },
+        {
+          "category": "Plan",
+          "title": "Saksikan blueprint ditulis",
+          "description": "Paparan langsung menunjukkan setiap skrin, aliran dan peraturan mengikut nama semasa ia ditulis. Untuk perubahan melalui sembang, ia menunjukkan apa yang ditambah, diubah dan dibuang.",
+          "links": [
+            "concept"
+          ]
+        },
+        {
+          "category": "Plan",
+          "title": "Menu dalam blueprint",
+          "description": "Menu aplikasi Anda dipaparkan pada kanvas bersama skrin yang dibukanya. Kod yang diimport membawa menu sebenarnya, dan pembinaan UI mengikutinya dengan tepat.",
+          "links": [
+            "concept"
+          ]
+        },
+        {
+          "category": "Build",
+          "title": "Alat cabang: DEV ke UAT ke PROD",
+          "description": "Tukar cabang projek dalam satu tindakan dan pindahkan perubahan dari satu cabang ke cabang lain dengan pratonton dahulu. Cabang yang dilindungi meminta kebenaran sebelum apa-apa dilakukan.",
+          "links": [
+            "vc"
+          ]
+        },
+        {
+          "category": "Plan",
+          "title": "Pelan Projek",
+          "description": "Blueprint menjadi pelan pada papan tugas: satu tugas bagi setiap fasa, satu tugas bagi setiap item, dan sub-tugas terperinci untuk fasa pertama. Dokumen pelan sedia untuk dicetak.",
+          "links": [
+            "tasks"
+          ]
+        },
+        {
+          "category": "Plan",
+          "title": "Keperluan disemak terhadap kod",
+          "description": "Requirements Gap Analysis kini turut mencari setiap keperluan dalam kod, dengan fail dan baris sebagai bukti. Anda melihat apa yang diminta, apa yang dirancang dan apa yang sebenarnya dibina.",
+          "links": [
+            "req"
+          ]
+        }
+      ],
+      "also": [
+        {
+          "text": "Fungsi pelayan dan kuncinya"
+        },
+        {
+          "text": "Ejen penguji untuk aplikasi yang diterbitkan"
+        },
+        {
+          "text": "Dari mana setiap item blueprint datang"
+        },
+        {
+          "text": "Menu dan penerbitan daripada alat pengekodan Anda",
+          "link": "mcp"
+        },
+        {
+          "text": "Semakan hardening menamakan cabangnya",
+          "link": "hard"
+        },
+        {
+          "text": "Claude Fable 5.2"
+        },
+        {
+          "text": "Import fail projek daripada senarai projek",
+          "link": "thinkp"
+        }
+      ]
+    },
+    {
+      "id": "november-2026",
+      "month": "November",
+      "year": 2026,
+      "count": 20,
+      "title": "Semak. Kunci. Kongsi.",
+      "summary": "Alat untuk menyemak dan melindungi kerja: lihat berapa banyak pelan yang sebenarnya ada dalam kod, bandingkan pelan dengan apa yang diminta, bekukan reka bentuk yang dipersetujui, dan kongsi pratonton yang boleh diklik.",
+      "features": [
+        {
+          "category": "Build",
+          "title": "Gap Analysis",
+          "description": "Berapa banyak pelan yang sebenarnya ada dalam kod? Setiap item konsep mendapat peratusan, apa yang telah dibina, apa yang tiada, dan kod sebagai bukti.",
+          "links": [
+            "tasks"
+          ]
+        },
+        {
+          "category": "Build",
+          "title": "Daripada dapatan kepada tugas",
+          "description": "Jalankan analisis untuk satu fasa atau satu tugas, tukar apa yang tiada menjadi tugas, dan bandingkan sebelum dan sekarang selepas pembetulan.",
+          "links": [
+            "tasks"
+          ]
+        },
+        {
+          "category": "Plan",
+          "title": "Requirements Gap Analysis",
+          "description": "Tambah dokumen keperluan Anda dan bandingkan dengan blueprint. Dua senarai dikembalikan: apa yang diminta tetapi tiada, dan apa yang ditambah tanpa diminta sesiapa.",
+          "links": [
+            "req"
+          ]
+        },
+        {
+          "category": "Design",
+          "title": "Semakan Rupa Skrin",
+          "description": "Setiap skrin yang direka dibandingkan dengan skrin yang sama pada aplikasi yang sedang berjalan. Tandakan perbezaan yang ingin dibetulkan dan serahkan kepada Developer Agent.",
+          "links": [
+            "ui"
+          ]
+        },
+        {
+          "category": "Plan",
+          "title": "Lock Design",
+          "description": "Bekukan konsep, skrin UI dan keperluan. Tiada sesiapa dan tiada apa pun boleh mengubahnya sehingga Anda membuka kunci: bukan rakan sepasukan, bukan AI.",
+          "links": []
+        },
+        {
+          "category": "Design",
+          "title": "Projek yang diimport mendapat skrin sebenarnya",
+          "description": "Bawa masuk kod sedia ada dan platform membina semula skrin aplikasi itu sendiri dalam rupa asalnya, dikaitkan dengan konsep.",
+          "links": [
+            "analyze",
+            "tExisting"
+          ]
+        },
+        {
+          "category": "Share",
+          "title": "Pautan pratonton interaktif",
+          "description": "Kongsi pratonton skrin sahaja yang boleh diklik dan memenuhi skrin. Butang dan navigasi berfungsi; tiada yang lain dipaparkan.",
+          "links": [
+            "share"
+          ]
+        },
+        {
+          "category": "Team",
+          "title": "Company Agent Skills",
+          "description": "Tulis arahan tetap syarikat Anda sekali sahaja. Setiap ejen mengikutinya dalam setiap projek.",
+          "links": [
+            "skills"
+          ]
+        },
+        {
+          "category": "Connect",
+          "title": "Lebih banyak daripada alat pengekodan Anda",
+          "description": "Edit konsep item demi item, jalankan seluruh papan tugas dan mulakan Gap Analysis daripada Claude Code, Cursor atau Codex.",
+          "links": [
+            "mcp"
+          ]
+        },
+        {
+          "category": "Share",
+          "title": "Eksport membawa seluruh reka bentuk",
+          "description": "Fail .thinkp kini termasuk gaya, menu, imej dan dokumen, dan boleh diimport sebagai projek baharu.",
+          "links": [
+            "thinkp"
+          ]
+        },
+        {
+          "category": "Team",
+          "title": "Sembilan peranan pasukan yang terpakai di mana-mana",
+          "description": "Daripada Administrator hingga Viewer: peranan kini menentukan apa yang sebenarnya boleh dilakukan seseorang, dalam ruang kerja, dalam Developer Mode, melalui Sidekick dan daripada alat pengekodan. Setiap pasukan hanya melihat projeknya sendiri.",
+          "links": [
+            "roles"
+          ]
+        },
+        {
+          "category": "Build",
+          "title": "Pilih cabang Anda; Commit tidak pernah kehilangan kerja",
+          "description": "Pilih cabang tempat projek bekerja, atau cipta yang baharu. Update dan Commit memastikan kerja Anda yang belum di-commit selamat, walaupun repositori telah bergerak ke hadapan.",
+          "links": [
+            "vc"
+          ]
+        }
+      ],
+      "also": [
+        {
+          "text": "Dapatan hardening menjadi tugas",
+          "link": "hard"
+        },
+        {
+          "text": "Peratusan untuk setiap semakan hardening",
+          "link": "hard"
+        },
+        {
+          "text": "Idea baharu mendapat analisis penuh dahulu",
+          "link": "intent"
+        },
+        {
+          "text": "Developer Agent mengetahui ruang kerja",
+          "link": "dev"
+        },
+        {
+          "text": "Urus token, tambah ke Cursor",
+          "link": "mcpCursor"
+        },
+        {
+          "text": "Fasa yang lebih jelas"
+        },
+        {
+          "text": "Dokumen membawa nama projek Anda"
+        },
+        {
+          "text": "Explorer: runtuhkan semua, kembangkan semua"
+        }
+      ]
+    },
+    {
+      "id": "october-2026",
+      "month": "Oktober",
+      "year": 2026,
+      "count": 13,
+      "title": "Terbuka kepada alat Anda",
+      "summary": "Alat pengekodan AI Anda boleh membina dan menjalankan aplikasi dalam awan think4ever, aplikasi merangkumi hampir semua yang dilakukan web, dan laporan dibaca seperti dokumen perniagaan yang disediakan.",
+      "features": [
+        {
+          "category": "Connect",
+          "title": "Bina dan jalankan daripada alat pengekodan Anda",
+          "description": "Claude Code, Cursor atau Codex boleh menulis fail, memasang pakej, memulakan aplikasi, membaca lognya dan menerbitkannya dalam awan think4ever.",
+          "links": [
+            "mcp",
+            "tClaude",
+            "tCodex",
+            "bCursor"
+          ]
+        },
+        {
+          "category": "Connect",
+          "title": "Public API 1.0",
+          "description": "API kini merangkumi hampir keseluruhan ruang kerja: import kod, kawalan versi, dokumen, perbincangan, pautan kongsi dan banyak lagi.",
+          "links": [
+            "api"
+          ]
+        },
+        {
+          "category": "AI",
+          "title": "Laporan perniagaan analitik",
+          "description": "Sebelas jenis laporan dengan carta, jadual dan kesimpulan dalam bahasa perniagaan yang mudah. Kongsi melalui pautan atau muat turun sebagai PDF.",
+          "links": [
+            "agentDocs"
+          ]
+        },
+        {
+          "category": "App",
+          "title": "Aplikasi menjadi klien penuh",
+          "description": "Versi 1.0.1 merangkumi hampir semua yang dilakukan ruang kerja web, dalam lapan bahasa, dengan pemasang Windows.",
+          "links": [
+            "apps"
+          ]
+        },
+        {
+          "category": "Team",
+          "title": "Sambutan yang sewajarnya untuk ahli pasukan baharu",
+          "description": "Ahli baharu menerima e-mel alu-aluan dan memilih kata laluan sendiri pada log masuk pertama. Butiran, peranan dan akses projek ditetapkan dalam satu langkah.",
+          "links": [
+            "users",
+            "tTeam"
+          ]
+        },
+        {
+          "category": "Account",
+          "title": "Mulakan daripada “Apakah yang ingin Anda bina?”",
+          "description": "Pilih laluan Anda pada halaman pertama. Jawapan Anda dibawa melalui pendaftaran, dan ruang kerja dibuka pada langkah itu.",
+          "links": [
+            "onboarding"
+          ]
+        },
+        {
+          "category": "Account",
+          "title": "Log masuk dengan kod melalui e-mel",
+          "description": "Tiada kata laluan diperlukan: kod enam digit melog masuk Anda. Peraturan kata laluan juga lebih mudah.",
+          "links": []
+        },
+        {
+          "category": "Marketplace",
+          "title": "Aliran kerja pengambilan pekerja yang lengkap",
+          "description": "Ambil beberapa pekerja bebas dalam satu kerja, semak tawaran sebagai versi bernombor, dan ikuti garis masa aktiviti kongsi dalam sembang.",
+          "links": [
+            "market",
+            "bMarket"
+          ]
+        }
+      ],
+      "also": [
+        {
+          "text": "Kod yang diimport dibaca sepenuhnya"
+        },
+        {
+          "text": "Panduan langkah demi langkah"
+        },
+        {
+          "text": "Tugas ejen menggunakan model Anda"
+        },
+        {
+          "text": "Tambahan Sidekick dalam aplikasi"
+        },
+        {
+          "text": "Logo baharu; imej kekal di tempatnya"
+        }
+      ]
+    },
+    {
+      "id": "september-2026",
+      "month": "September",
+      "year": 2026,
+      "count": 11,
+      "title": "Bahasa Anda. Sedia untuk pengeluaran.",
+      "summary": "Seluruh produk dalam lapan bahasa, semakan sebelum pelancaran untuk kod sedia ada, dan marketplace yang mengenali projek Anda.",
+      "marker": "Kali terakhir di sini tiga bulan lalu? Semua yang di atas garis ini adalah baharu untuk Anda.",
+      "features": [
+        {
+          "category": "Workspace",
+          "title": "Lapan bahasa",
+          "description": "Inggeris, Sepanyol, Portugis, Perancis, Jerman, Hindi, Belanda dan Arab dengan susun atur kanan-ke-kiri. Satu pilihan mengikut Anda ke mana-mana.",
+          "links": [
+            "lang"
+          ]
+        },
+        {
+          "category": "AI",
+          "title": "AI menjawab dalam bahasa Anda",
+          "description": "Sidekick, sembang pembinaan dan sembang reka bentuk membalas dalam bahasa yang Anda pilih. E-mel dan pemberitahuan juga mengikutinya.",
+          "links": [
+            "lang"
+          ]
+        },
+        {
+          "category": "Build",
+          "title": "Production Hardening",
+          "description": "Semakan sebelum pelancaran untuk kod Anda: 39 semakan dalam 9 bidang, skor dan gred A–E, dengan bukti dan pembetulan yang disyorkan bagi setiap semakan.",
+          "links": [
+            "hard",
+            "tHarden",
+            "bHarden"
+          ]
+        },
+        {
+          "category": "Build",
+          "title": "Baiki dapatan dengan satu klik",
+          "description": "Serahkan dapatan kepada ejen think4ever, atau salin permintaan pembetulan siap pakai untuk Claude Code, Cursor atau Codex. Muat turun semakan sebagai PDF.",
+          "links": [
+            "hard"
+          ]
+        },
+        {
+          "category": "Build",
+          "title": "Kod yang diimport difahami dengan lebih baik",
+          "description": "Teknologi dikesan daripada kod Anda. Projek React, Next.js, Remix, Supabase dan Firebase diterangkan dengan betul.",
+          "links": [
+            "analyze"
+          ]
+        },
+        {
+          "category": "Marketplace",
+          "title": "Pengambilan pekerja yang mengenali projek Anda",
+          "description": "“Ask Think” menyediakan draf iklan kerja daripada projek Anda, dan setiap cadangan mendapat skor kesesuaian AI dengan kekuatan dan kebimbangan.",
+          "links": [
+            "market"
+          ]
+        },
+        {
+          "category": "Marketplace",
+          "title": "Tepat akses yang diperlukan pekerja bebas",
+          "description": "Kontrak memberi log masuk ruang kerja atau token untuk alat pengekodan pekerja bebas itu sendiri, bagi projek yang dipilih. Ia tamat dengan sendirinya.",
+          "links": [
+            "market"
+          ]
+        },
+        {
+          "category": "AI",
+          "title": "Claude Opus 5.5, dan pertukaran model pantas",
+          "description": "Model teratas baharu. Jika sesuatu model terus gagal, tetingkap timbul memindahkan jenis kerja itu sahaja ke model lain dalam dua klik.",
+          "links": [
+            "settings"
+          ]
+        }
+      ],
+      "also": [
+        {
+          "text": "Edit teks dalam pratonton reka bentuk"
+        },
+        {
+          "text": "Profil, ulasan dan carian tersimpan"
+        },
+        {
+          "text": "Marketplace daripada ruang kerja"
+        }
+      ]
+    },
+    {
+      "id": "august-2026",
+      "month": "Ogos",
+      "year": 2026,
+      "count": 16,
+      "title": "Laluan jelas daripada idea kepada aplikasi yang berjalan",
+      "summary": "Wizard permulaan, papan “Apa seterusnya?”, pautan kongsi untuk pelanggan Anda sendiri, fail PDF dan Word sebenar, dan pembinaan yang dijeda dan bukannya gagal.",
+      "features": [
+        {
+          "category": "Workspace",
+          "title": "Wizard permulaan",
+          "description": "Projek baharu bertanya satu soalan: analisis kod sedia ada, atau reka bentuk daripada idea. Kemudian ia membawa Anda ke sana.",
+          "links": [
+            "create"
+          ]
+        },
+        {
+          "category": "Workspace",
+          "title": "Papan “Apa seterusnya?”",
+          "description": "Lima langkah daripada konsep kepada aplikasi yang berjalan, masing-masing ditandakan selesai, sedang berjalan atau sedia. Klik langkah untuk memulakannya.",
+          "links": []
+        },
+        {
+          "category": "Share",
+          "title": "View & Share",
+          "description": "Kongsi paparan baca sahaja projek yang kemas melalui pautan, untuk orang tanpa akaun. Anda memilih bahagian dan tarikh luput.",
+          "links": [
+            "share"
+          ]
+        },
+        {
+          "category": "Share",
+          "title": "Fail PDF dan Word sebenar",
+          "description": "Eksport dokumen keperluan dan Functional Architecture sebagai .pdf dan .docx, serta teks keperluan dalam lima format.",
+          "links": [
+            "reqDocs"
+          ]
+        },
+        {
+          "category": "Build",
+          "title": "Pembinaan yang dijeda dan bukannya gagal",
+          "description": "Membina aplikasi daripada reka bentuk jauh lebih pantas, dan langkah yang gagal menjeda pelan supaya Anda boleh menyambungnya semula.",
+          "links": [
+            "tasks"
+          ]
+        },
+        {
+          "category": "Build",
+          "title": "Imbasan Code Quality",
+          "description": "Imbas projek untuk pepijat, kerentanan dan bau kod, dengan keterukan dan masa pembetulan. Hantar dapatan kepada ejen untuk dibaiki.",
+          "links": [
+            "quality"
+          ]
+        },
+        {
+          "category": "Build",
+          "title": "Peta Application Architecture",
+          "description": "Peta interaktif pangkalan kod sedia ada: bahagiannya, komponen di dalamnya dan hubungannya.",
+          "links": [
+            "bCodeViz"
+          ]
+        },
+        {
+          "category": "Design",
+          "title": "Lakaran kecil, View Mode dan sembang halaman",
+          "description": "Lihat gambar sebenar setiap skrin, klik melalui reka bentuk seperti pelawat, dan tanya soalan tentang halaman tanpa mengubahnya.",
+          "links": [
+            "ui"
+          ]
+        }
+      ],
+      "also": [
+        {
+          "text": "Terbitkan ke Jira",
+          "link": "jira"
+        },
+        {
+          "text": "Tugas dipermudah"
+        },
+        {
+          "text": "Run App daripada mod Design"
+        },
+        {
+          "text": "Muat naik yang selamat"
+        },
+        {
+          "text": "Menu lebih ringkas, pembukaan lebih pantas"
+        },
+        {
+          "text": "Boleh digunakan pada telefon"
+        },
+        {
+          "text": "Skrin dikumpulkan mengikut modul"
+        },
+        {
+          "text": "Log masuk terus ke kerja"
+        }
+      ]
+    },
+    {
+      "id": "july-2026",
+      "month": "Julai",
+      "year": 2026,
+      "count": 18,
+      "title": "173 tema, dan AI yang bertanya dahulu",
+      "summary": "Sisi visual semakin matang, AI menjadi lebih selamat dan lebih stabil untuk dikerjakan, dan idea besar boleh dibina secara berfasa.",
+      "features": [
+        {
+          "category": "Design",
+          "title": "173 tema siap pakai",
+          "description": "Pilih rupa skrin Anda daripada katalog tema lengkap, masing-masing dengan tangkapan skrin dan demo langsung.",
+          "links": [
+            "theme"
+          ]
+        },
+        {
+          "category": "Design",
+          "title": "Tema anda sendiri, atau gaya laman web Anda",
+          "description": "Huraikan rupa dan AI membina tema. Atau masukkan alamat laman web dan gunakan semula warna, fon dan logonya.",
+          "links": [
+            "theme"
+          ]
+        },
+        {
+          "category": "AI",
+          "title": "AI bertanya sebelum mengubah apa-apa",
+          "description": "Dalam kedua-dua sembang, AI menunjukkan apa yang dirancang untuk diubah dan menunggu “Confirm & Apply” atau “Reject”.",
+          "links": [
+            "sidekick"
+          ]
+        },
+        {
+          "category": "Plan",
+          "title": "Fasa (Roadmap)",
+          "description": "Pecahkan konsep kepada fasa bernama, tapis kanvas mengikut fasa dan bina satu fasa pada satu masa.",
+          "links": [
+            "concept"
+          ]
+        },
+        {
+          "category": "Build",
+          "title": "Bina dengan kami atau dengan alat Anda sendiri",
+          "description": "Tekan Build dan pilih: ejen think4ever, atau Claude Code, Cursor, Codex dan enam alat lain yang membaca reka bentuk Anda secara langsung.",
+          "links": [
+            "mcp",
+            "bOneSpec"
+          ]
+        },
+        {
+          "category": "AI",
+          "title": "Project Memory",
+          "description": "Keputusan, kekangan dan keutamaan diingati bagi setiap projek dan digunakan dalam sesi kemudian. Anda boleh melihat dan mengeditnya.",
+          "links": []
+        },
+        {
+          "category": "AI",
+          "title": "Pilih model bagi setiap jenis kerja",
+          "description": "Pilih model secara berasingan untuk konsep, reka bentuk UI, gambar rajah, sembang, pembinaan dan dokumen. GLM-5.2 dan Kimi K3 menyertai senarai.",
+          "links": [
+            "settings"
+          ]
+        },
+        {
+          "category": "Marketplace",
+          "title": "Marketplace pekerja bebas",
+          "description": "Siarkan kerja, hantar cadangan, persetujui kontrak dan bersembang secara langsung. Pekerja bebas mendapat akses ke projek yang dipersetujui semasa kontrak berjalan.",
+          "links": [
+            "market",
+            "bMarket"
+          ]
+        }
+      ],
+      "also": [
+        {
+          "text": "Pilih halaman yang hendak dibina"
+        },
+        {
+          "text": "Satu perubahan merentas semua skrin"
+        },
+        {
+          "text": "Pulih dengan sendirinya"
+        },
+        {
+          "text": "Halaman Functional Architecture",
+          "link": "funcArch"
+        },
+        {
+          "text": "Tetingkap Environment Variables"
+        },
+        {
+          "text": "Muat turun projek, eksport pangkalan data"
+        },
+        {
+          "text": "Keselesaan Sidekick"
+        },
+        {
+          "text": "Resit apa yang diubah AI"
+        },
+        {
+          "text": "Sebelas wilayah semasa pendaftaran"
+        },
+        {
+          "text": "Marketplace dalam aplikasi"
+        }
+      ]
+    },
+    {
+      "id": "june-2026",
+      "month": "Jun",
+      "year": 2026,
+      "count": 18,
+      "title": "Sidekick mengambil alih",
+      "summary": "Ruang kerja berubah bentuk, pembantu mula melakukan kerja dan bukannya sekadar menerangkannya, dan platform dibuka kepada alat lain.",
+      "marker": "Kali terakhir di sini enam bulan lalu? Semua yang di atas garis ini adalah baharu untuk Anda.",
+      "features": [
+        {
+          "category": "AI",
+          "title": "Sidekick melakukan pengklikan",
+          "description": "Pembantu menjawab secara langsung dan bertindak: ia mengubah konsep, mencipta tugas, membuka halaman yang betul dan menjalankan tindakan menu untuk Anda.",
+          "links": [
+            "sidekick"
+          ]
+        },
+        {
+          "category": "AI",
+          "title": "Bina, jalankan dan import daripada sembang",
+          "description": "Minta Sidekick mencipta atau mengubah skrin UI, memulakan atau menghentikan aplikasi Anda, menunjukkan lognya, atau mengimport kod daripada GitHub.",
+          "links": [
+            "sidekick"
+          ]
+        },
+        {
+          "category": "Connect",
+          "title": "Pelan Anda dalam Claude Code, Cursor dan Codex",
+          "description": "Alat pengekodan AI menyambung melalui MCP dan bekerja daripada konsep, reka bentuk dan tugas yang sama. Panduan persediaan untuk sembilan alat.",
+          "links": [
+            "mcpOverview",
+            "tClaude",
+            "tCodex"
+          ]
+        },
+        {
+          "category": "Connect",
+          "title": "Public API",
+          "description": "API berdokumen dengan token akses yang Anda cipta, hadkan dan batalkan sendiri, dan konsol untuk mencuba panggilan.",
+          "links": [
+            "api"
+          ]
+        },
+        {
+          "category": "Plan",
+          "title": "Sebelas lapisan konsep",
+          "description": "Empat lapisan baharu: API Endpoints, State & Lifecycle, Events & Jobs, Environment & Config. Pelan kini merangkumi keseluruhan produk.",
+          "links": [
+            "concept"
+          ]
+        },
+        {
+          "category": "App",
+          "title": "Aplikasi think4ever untuk Windows dan Android",
+          "description": "Projek, kanvas konsep, keperluan, pratonton UI, Sidekick dan ruang kerja pembangun dalam aplikasi natif.",
+          "links": [
+            "apps"
+          ]
+        },
+        {
+          "category": "Workspace",
+          "title": "Susun atur baharu, tema gelap",
+          "description": "Menu di atas, Sidekick dilabuhkan di sebelah kiri pada setiap halaman, dan tema gelap dengan suis cerah/gelap.",
+          "links": []
+        },
+        {
+          "category": "Connect",
+          "title": "Sepuluh penyambung",
+          "description": "Jira, Confluence, Figma, GitHub, Slack, Notion, Linear, Sentry, Google Drive dan OneDrive. Lampirkan item pada sembang atau biarkan AI mencarinya.",
+          "links": [
+            "eco",
+            "integrations"
+          ]
+        }
+      ],
+      "also": [
+        {
+          "text": "Projek baharu bermula sebagai perbualan"
+        },
+        {
+          "text": "Perbincangan pada mana-mana item konsep"
+        },
+        {
+          "text": "Changes History",
+          "link": "others"
+        },
+        {
+          "text": "Seluruh projek dalam satu fail"
+        },
+        {
+          "text": "Luluskan keperluan sebelum pembinaan"
+        },
+        {
+          "text": "Paparan seni bina dan senarai objek"
+        },
+        {
+          "text": "Pembinaan tahan gangguan"
+        },
+        {
+          "text": "Sejarah sembang dan tetingkap soalan"
+        },
+        {
+          "text": "Alat Developer Mode",
+          "link": "dev"
+        },
+        {
+          "text": "Teruskan dengan Google"
+        }
+      ]
+    },
+    {
+      "id": "may-2026",
+      "month": "Mei",
+      "year": 2026,
+      "count": 17,
+      "title": "Daripada idea kepada kod yang berjalan di satu tempat",
+      "summary": "Bulan produk ini menjadi satu alat yang bersambung: rancang projek, beralih ke kod, biarkan ejen membinanya langkah demi langkah, jalankannya dan kongsi pautan awam.",
+      "features": [
+        {
+          "category": "Build",
+          "title": "Developer Mode menyertai ruang kerja",
+          "description": "Satu log masuk, dua paparan projek yang sama. Beralih daripada reka bentuk kepada kod: sembang pengekodan AI, editor fail, terminal, pangkalan data dan pelayar untuk aplikasi Anda yang berjalan.",
+          "links": [
+            "dev"
+          ]
+        },
+        {
+          "category": "Build",
+          "title": "Matlamat dengan pelan yang Anda luluskan",
+          "description": "Huraikan apa yang Anda mahu. Ejen menyediakan draf pelan langkah demi langkah; Anda menyemaknya, menyahtanda langkah dan menjalankan. Langkau, jeda atau batalkan pada bila-bila masa.",
+          "links": [
+            "tasks"
+          ]
+        },
+        {
+          "category": "Build",
+          "title": "Bina daripada reka bentuk Anda",
+          "description": "“From Design” membandingkan kod dengan konsep dan reka bentuk UI Anda dan merancang kerja untuk menutup jurang.",
+          "links": []
+        },
+        {
+          "category": "Build",
+          "title": "Jalankan aplikasi Anda dan kongsi pautan awam",
+          "description": "Aplikasi berjalan dalam ruang kerja. Satu suis memberinya alamat awam yang boleh dibuka sesiapa sahaja.",
+          "links": [
+            "run",
+            "publicAccess"
+          ]
+        },
+        {
+          "category": "Plan",
+          "title": "Solution Designs Library",
+          "description": "299 titik permulaan siap pakai dalam 10 industri. Cari, pratonton dan gunakan satu dengan satu klik: termasuk skrin, aliran, data, peranan dan peraturan.",
+          "links": []
+        },
+        {
+          "category": "Connect",
+          "title": "Sambungan VS Code",
+          "description": "Edit fail projek dalam VS Code, kekalkan folder tempatan dalam penyegerakan dua hala, bercakap dengan ejen dan hantar ralat terminal kembali kepada mereka.",
+          "links": [
+            "vscode"
+          ]
+        },
+        {
+          "category": "Workspace",
+          "title": "Mulakan dengan “Apakah yang ingin Anda bina?”",
+          "description": "Huraikan idea dengan kata-kata anda sendiri, lampirkan fail, atau import kod sedia ada daripada GitHub, ZIP atau repositori Anda.",
+          "links": [
+            "intent",
+            "tIntent"
+          ]
+        },
+        {
+          "category": "Team",
+          "title": "Company Users dengan peranan",
+          "description": "Tambah ahli pasukan, berikan peranan dan tentukan akses bagi setiap projek. Setiap ahli hanya melihat apa yang dibenarkan oleh peranannya.",
+          "links": [
+            "users",
+            "tTeam"
+          ]
+        }
+      ],
+      "also": [
+        {
+          "text": "Kod kepada konsep"
+        },
+        {
+          "text": "Sidekick menjawab tanpa mengubah apa-apa"
+        },
+        {
+          "text": "Perubahan konsep mencadangkan tugas"
+        },
+        {
+          "text": "Cipta hanya halaman yang tiada"
+        },
+        {
+          "text": "Gambar rajah daripada prompt"
+        },
+        {
+          "text": "Hadkan apa yang boleh diubah ejen"
+        },
+        {
+          "text": "Tetapan semula kata laluan melalui kod e-mel"
+        },
+        {
+          "text": "Wilayah India dan Australia"
+        },
+        {
+          "text": "Sebarang stack teknologi dialu-alukan"
+        }
+      ]
+    },
+    {
+      "id": "april-2026",
+      "month": "April",
+      "year": 2026,
+      "count": 11,
+      "title": "Jalankan projek di tempat Anda merancangnya",
+      "summary": "Ruang kerja berkembang daripada “rancang dan bina” kepada tempat pasukan juga boleh menjalankan projek: isu, pangkalan pengetahuan, borang maklum balas dan sambungan Jira.",
+      "features": [
+        {
+          "category": "Team",
+          "title": "Penjejak isu",
+          "description": "Laporkan dan ikuti pepijat, ciri dan tugas dalam projek: paparan senarai, papan dan ringkasan, penapis, komen dan lampiran fail.",
+          "links": [
+            "issues"
+          ]
+        },
+        {
+          "category": "Team",
+          "title": "Pangkalan pengetahuan",
+          "description": "Wiki bagi setiap projek dengan editor blok, simpan automatik, sejarah versi, templat, teg dan eksport Markdown.",
+          "links": [
+            "kb"
+          ]
+        },
+        {
+          "category": "Share",
+          "title": "Borang maklum balas melalui pautan awam",
+          "description": "Bina tinjauan, undian atau borang maklum balas dan kongsi melalui pautan. Orang menjawab tanpa akaun; hasil boleh dieksport ke CSV.",
+          "links": [
+            "feedback"
+          ]
+        },
+        {
+          "category": "Plan",
+          "title": "Mulakan konsep daripada dokumen Anda",
+          "description": "Lampirkan keperluan, spesifikasi atau nota. AI menulis keperluan daripadanya atau membina keseluruhan konsep.",
+          "links": [
+            "req"
+          ]
+        },
+        {
+          "category": "AI",
+          "title": "Lebih banyak model AI, termasuk Grok",
+          "description": "Model Claude, GPT, Gemini dan DeepSeek yang lebih baharu, dan Grok sebagai pembekal baharu. Jawapan panjang tidak lagi terpotong.",
+          "links": []
+        },
+        {
+          "category": "Connect",
+          "title": "Sambungan Jira",
+          "description": "Sambung projek Jira dan bawa isunya ke dalam penjejak isu platform, dengan status dan keutamaan dipadankan.",
+          "links": [
+            "jira"
+          ]
+        },
+        {
+          "category": "AI",
+          "title": "Kunci anda sendiri berfungsi di mana-mana",
+          "description": "Dokumen dan pembentangan berfungsi dengan kunci mana-mana pembekal, dan beberapa ejen boleh bekerja pada satu kunci serentak.",
+          "links": [
+            "keys"
+          ]
+        },
+        {
+          "category": "Team",
+          "title": "Komen dan sebutan di satu tempat",
+          "description": "Semua utas komen, @sebutan Anda dan setiap pautan kongsi yang aktif dikumpulkan pada satu halaman.",
+          "links": [
+            "collab"
+          ]
+        }
+      ],
+      "also": [
+        {
+          "text": "Arahan tambahan untuk pembinaan"
+        },
+        {
+          "text": "Data ujian yang membetulkan dirinya"
+        },
+        {
+          "text": "Paparan keselamatan dan kes ujian yang lebih kaya"
+        }
+      ]
+    },
+    {
+      "id": "march-2026",
+      "month": "Mac",
+      "year": 2026,
+      "count": 15,
+      "title": "Edit apa sahaja, buat asal apa sahaja",
+      "summary": "Keperluan yang memastikan pelan seiring, sejarah yang boleh diundur, alat reka bentuk untuk setiap elemen, dan portal akaun pertama.",
+      "features": [
+        {
+          "category": "Plan",
+          "title": "Keperluan yang mengemas kini pelan",
+          "description": "Edit keperluan dan AI mencadangkan perubahan konsep yang sepadan, masing-masing dengan sebab. Tandakan yang Anda mahu dan gunakan.",
+          "links": [
+            "req"
+          ]
+        },
+        {
+          "category": "Plan",
+          "title": "Change History dengan pengembalian satu klik",
+          "description": "Setiap perubahan AI pada konsep disenaraikan dengan masa dan penerangan. Satu klik mengembalikan konsep kepada keadaan sebelum perubahan itu.",
+          "links": [
+            "others"
+          ]
+        },
+        {
+          "category": "Design",
+          "title": "Edit mana-mana elemen dalam pratonton reka bentuk",
+          "description": "Klik kanan elemen untuk mengubah saiz teks, warna dan jarak secara langsung, atau pilih “Ask AI to Change” untuk elemen itu sahaja.",
+          "links": [
+            "ui"
+          ]
+        },
+        {
+          "category": "Design",
+          "title": "20 susun atur halaman dengan pratonton langsung",
+          "description": "Pilih struktur halaman sebelum membina: bar sisi, papan pemuka, hero, grid, skrin terbahagi dan banyak lagi, dipratonton pada desktop, tablet dan telefon.",
+          "links": [
+            "ui"
+          ]
+        },
+        {
+          "category": "Design",
+          "title": "Imej anda sendiri dalam reka bentuk",
+          "description": "Muat naik logo, gambar atau media dengan arahan seperti “gunakan ini sebagai logo utama” dan AI meletakkannya.",
+          "links": [
+            "ui"
+          ]
+        },
+        {
+          "category": "Build",
+          "title": "Editor kod dan muat naik ZIP",
+          "description": "Buka mana-mana fail sumber dalam editor terbina dalam, dan bawa masuk pangkalan kod sedia ada sebagai ZIP sehingga 500 MB.",
+          "links": [
+            "analyze"
+          ]
+        },
+        {
+          "category": "Account",
+          "title": "Portal akaun",
+          "description": "Daftar sekali dan masuk ke ruang kerja anda dengan satu klik, sudah log masuk. Profil, tetapan dan sokongan anda juga ada di situ.",
+          "links": [
+            "portal"
+          ]
+        },
+        {
+          "category": "Plan",
+          "title": "Carian merentas seluruh konsep",
+          "description": "Satu kotak carian menemui skrin, aliran, objek data, peranan, integrasi dan peraturan, dan melompat ke hasilnya.",
+          "links": [
+            "concept"
+          ]
+        }
+      ],
+      "also": [
+        {
+          "text": "Ringkasan bertulis untuk setiap skrin"
+        },
+        {
+          "text": "Satu navigasi merentas semua halaman"
+        },
+        {
+          "text": "Penunjuk langsung “AI sedang bekerja”"
+        },
+        {
+          "text": "Kontena"
+        },
+        {
+          "text": "Sejarah commit, diff dan pengembalian",
+          "link": "vc"
+        },
+        {
+          "text": "Eksport pangkalan data"
+        },
+        {
+          "text": "User Guide dan My Profile"
+        }
+      ]
+    },
+    {
+      "id": "february-2026",
+      "month": "Februari",
+      "year": 2026,
+      "count": 11,
+      "title": "Satu ruang kerja, enam lapisan",
+      "summary": "Konsep berkembang daripada skrin sahaja kepada gambaran penuh produk, dan segalanya berpindah ke dalam satu ruang kerja projek.",
+      "features": [
+        {
+          "category": "Plan",
+          "title": "Konsep dengan enam lapisan",
+          "description": "Di samping skrin: Business Flows, Data Objects, Roles & Permissions, Integrations dan Business Rules. Sidekick membina dan mengedit keenam-enamnya.",
+          "links": [
+            "concept"
+          ]
+        },
+        {
+          "category": "Workspace",
+          "title": "Project Workspace yang baharu",
+          "description": "Satu menu untuk segala-galanya dalam projek: lapisan konsep, reka bentuk UI, gambar rajah, dokumen, tugas, pangkalan data, kod sumber dan kawalan versi.",
+          "links": [
+            "intro"
+          ]
+        },
+        {
+          "category": "Plan",
+          "title": "Bawa kod sedia ada Anda",
+          "description": "Halakan platform ke pangkalan kod dan ia menulis konsep daripada kod, dengan tetingkap kemajuan langsung.",
+          "links": [
+            "analyze",
+            "tExisting",
+            "bCodeViz"
+          ]
+        },
+        {
+          "category": "Plan",
+          "title": "Lihat konsep melalui satu peranan",
+          "description": "Pilih peranan dan skrin yang boleh dicapainya diserlahkan. Setiap skrin menyenaraikan siapa yang mempunyai akses.",
+          "links": [
+            "roles"
+          ]
+        },
+        {
+          "category": "Design",
+          "title": "Reka bentuk dan gambar rajah dibina di latar belakang",
+          "description": "Reka bentuk UI dan gambar rajah seni bina dibina semasa Anda terus bekerja, dan muncul dalam halaman tersendiri apabila siap.",
+          "links": [
+            "diagrams"
+          ]
+        },
+        {
+          "category": "Team",
+          "title": "Pengguna, kumpulan dan kebenaran",
+          "description": "Tambah pengguna pasukan, letakkan dalam kumpulan siap pakai dan tentukan apa yang boleh dilakukan setiap kumpulan. Antara muka menyembunyikan apa yang tidak boleh digunakan pengguna.",
+          "links": [
+            "users"
+          ]
+        },
+        {
+          "category": "AI",
+          "title": "Gunakan kunci AI anda sendiri",
+          "description": "Tambah kunci pembekal anda sendiri di bawah My API Keys dan jalankan semua kerja AI menggunakannya.",
+          "links": [
+            "keys"
+          ]
+        },
+        {
+          "category": "Build",
+          "title": "Perancangan pembinaan dan kawalan tugas yang lebih baik",
+          "description": "Pembinaan yang lebih besar dirancang secara berperingkat, Cancel benar-benar menghentikan tugas, dan senarai tugas mempunyai penapis, batalkan semua dan status langsung.",
+          "links": [
+            "tasks"
+          ]
+        }
+      ],
+      "also": [
+        {
+          "text": "Eksport dan import konsep"
+        },
+        {
+          "text": "Permulaan pantas pada konsep kosong"
+        },
+        {
+          "text": "Sembang projek menjawab soalan"
+        }
+      ]
+    },
+    {
+      "id": "january-2026",
+      "month": "Januari",
+      "year": 2026,
+      "count": 6,
+      "title": "Anda memilih teknologi dan rupa",
+      "summary": "Dua keputusan yang dahulu dibuat AI sendirian kini menjadi milik Anda: dengan apa produk dibina, dan bagaimana rupanya.",
+      "features": [
+        {
+          "category": "Build",
+          "title": "Technology Stack",
+          "description": "Pilih backend, pangkalan data dan front end daripada senarai panjang. Setiap ejen dan setiap dokumen kemudian mengikut pilihan Anda.",
+          "links": [
+            "settings"
+          ]
+        },
+        {
+          "category": "Design",
+          "title": "Galeri tema",
+          "description": "Pilih satu daripada 34 tema warna siap pakai untuk reka bentuk UI Anda dan pratonton pada elemen sampel dahulu. (Hari ini katalog mengandungi 173.)",
+          "links": [
+            "theme"
+          ]
+        },
+        {
+          "category": "AI",
+          "title": "Test Case Agent",
+          "description": "Kes ujian ditulis daripada kod Anda: langkah bernombor, hasil jangkaan bagi setiap langkah, keutamaan dan teg, dikumpulkan mengikut bidang.",
+          "links": [
+            "testing"
+          ]
+        },
+        {
+          "category": "Build",
+          "title": "Commit Git yang lebih boleh dipercayai",
+          "description": "Commit kini berfungsi pada folder baharu, memilih cabang yang betul dan menarik perubahan terkini dahulu.",
+          "links": [
+            "vc"
+          ]
+        }
+      ],
+      "also": [
+        {
+          "text": "Bar alat konsep dalam tiga menu"
+        },
+        {
+          "text": "Developer Agent boleh bermula daripada kosong"
+        }
+      ]
+    },
+    {
+      "id": "december-2025",
+      "month": "Disember",
+      "year": 2025,
+      "count": 6,
+      "title": "Repositori anda, dokumen anda",
+      "summary": "Dua perkara yang diminta pasukan lebih awal: sambungan ke repositori kod mereka sendiri, dan dokumen siap yang ditulis daripada konsep.",
+      "marker": "Kali terakhir di sini setahun lalu? Semua yang di atas garis ini adalah baharu untuk Anda.",
+      "features": [
+        {
+          "category": "Build",
+          "title": "Version Control",
+          "description": "Sambung projek ke GitHub, GitLab, Git biasa atau SVN. Commit, kemas kini dan baca log penuh setiap operasi.",
+          "links": [
+            "vc"
+          ]
+        },
+        {
+          "category": "Build",
+          "title": "Developer Agent meng-commit kerjanya sendiri",
+          "description": "Selepas tugas pengekodan yang berjaya, ejen meng-commit perubahan ke repositori Anda, dengan penjelasannya sendiri sebagai mesej.",
+          "links": [
+            "vc"
+          ]
+        },
+        {
+          "category": "Share",
+          "title": "Dokumen ditulis daripada konsep Anda",
+          "description": "Concept Summary, Functional Specification, Technical Specification dan Database Design Document, masing-masing dengan muka depan dan jadual kandungan.",
+          "links": [
+            "reqDocs",
+            "summary"
+          ]
+        },
+        {
+          "category": "Share",
+          "title": "Eksport sebagai SVG dan PNG",
+          "description": "Muat turun konsep sebagai lukisan vektor yang kemas atau gambar, dan mana-mana gambar rajah aliran sebagai imej.",
+          "links": []
+        }
+      ],
+      "also": [
+        {
+          "text": "Soalan keperluan menerima teks bebas"
+        },
+        {
+          "text": "Terus ke dalam projek baharu"
+        }
+      ]
+    },
+    {
+      "id": "november-2025",
+      "month": "November",
+      "year": 2025,
+      "count": 4,
+      "title": "AI bertanya sebelum membina",
+      "summary": "Platform kini membantu Anda memikirkan apa yang sebenarnya Anda mahu sebelum apa-apa dilukis.",
+      "features": [
+        {
+          "category": "Plan",
+          "title": "Analyze Requirements",
+          "description": "Huraikan idea kasar. AI bertanya soalan penjelasan, dengan pilihan “Let AI decide”, dan menukar jawapan Anda menjadi keperluan bertulis dan konsep.",
+          "links": [
+            "intent",
+            "req"
+          ]
+        },
+        {
+          "category": "Plan",
+          "title": "Keperluan kekal bersama konsep",
+          "description": "Setiap konsep membawa huraian bertulis tentang apa yang sepatutnya dilakukan sistem. Baca, edit dan simpan pada bila-bila masa.",
+          "links": [
+            "req"
+          ]
+        },
+        {
+          "category": "Plan",
+          "title": "Elemen Card dan Chart",
+          "description": "Skrin dalam konsep kini boleh mengandungi kad dan carta, dan AI menggunakannya apabila sesuai.",
+          "links": []
+        },
+        {
+          "category": "AI",
+          "title": "Voice Assistant membenarkan Anda menghabiskan ayat",
+          "description": "Jeda pendek tidak lagi memotong percakapan Anda: pembantu menunggu sebentar lagi sebelum menjawab.",
+          "links": []
+        }
+      ],
+      "also": []
+    },
+    {
+      "id": "october-2025",
+      "month": "Oktober",
+      "year": 2025,
+      "count": 11,
+      "title": "Daripada konsep kepada skrin yang boleh diklik",
+      "summary": "Bulan platform belajar mereka bentuk. Satu butang menukar konsep menjadi halaman sebenar yang boleh diklik dan diubah dengan menghuraikan apa yang Anda mahu.",
+      "features": [
+        {
+          "category": "Design",
+          "title": "Build UI Design",
+          "description": "Satu butang menukar konsep Anda menjadi set penuh halaman sebenar dengan gaya kongsi dan navigasi berfungsi di antaranya.",
+          "links": [
+            "ui"
+          ]
+        },
+        {
+          "category": "Design",
+          "title": "Klik reka bentuk Anda seperti aplikasi",
+          "description": "Buka halaman yang direka dalam tab pelayar, lompat ke mana-mana halaman daripada menu Pages, dan ikuti pautan antara skrin.",
+          "links": [
+            "ui"
+          ]
+        },
+        {
+          "category": "Design",
+          "title": "Ubah halaman dengan menghuraikannya",
+          "description": "Dalam sembang Modify Page, Anda menyatakan apa yang perlu berubah. AI melihat halaman seperti yang Anda lihat dan hanya mengubah apa yang Anda minta.",
+          "links": [
+            "ui"
+          ]
+        },
+        {
+          "category": "Design",
+          "title": "Buat asal dan sejarah versi untuk setiap halaman",
+          "description": "Setiap perubahan pada halaman disimpan. Kembali ke mana-mana versi terdahulu dengan satu klik; tiada apa yang hilang.",
+          "links": [
+            "ui"
+          ]
+        },
+        {
+          "category": "Plan",
+          "title": "Gambar rajah seni bina daripada satu konsep",
+          "description": "Satu butang melukis set penuh gambar rajah daripada konsep Anda: aliran pengguna, aliran data, skema pangkalan data, jujukan, penempatan, keselamatan dan banyak lagi.",
+          "links": [
+            "diagrams"
+          ]
+        },
+        {
+          "category": "AI",
+          "title": "Security Agent",
+          "description": "Semakan keselamatan kod Anda: isu mengikut keterukan dengan fail yang terjejas dan rujukan kepada CWE dan OWASP. Muat turun sebagai laporan Word.",
+          "links": [
+            "agentDocs"
+          ]
+        }
+      ],
+      "also": [
+        {
+          "text": "Editor gambar rajah aliran dengan Sidekick sendiri"
+        },
+        {
+          "text": "Ejen membina daripada pelan Anda"
+        },
+        {
+          "text": "Cuba skrin sebagai mock-up yang boleh diklik"
+        },
+        {
+          "text": "Eksport konsep sebagai gambar"
+        },
+        {
+          "text": "Analytical Agent mengendalikan data yang lebih besar"
+        }
+      ]
+    },
+    {
+      "id": "september-2025",
+      "month": "September",
+      "year": 2025,
+      "count": 8,
+      "title": "Ceritakan idea Anda menjadi pelan",
+      "summary": "Di mana kisah ini bermula: ruang kerja dengan projek, kanvas konsep visual, sembang AI dan pasukan ejen AI. Pada bulan September, platform belajar mendengar, dan membina daripada apa yang didengarnya.",
+      "features": [
+        {
+          "category": "AI",
+          "title": "Ceritakan idea Anda menjadi konsep",
+          "description": "Voice Assistant bertanya apa yang ingin Anda bina, membacakan semula ringkasan dan melukis konsep untuk Anda.",
+          "links": []
+        },
+        {
+          "category": "Build",
+          "title": "One-click Build",
+          "description": "Butang Build menyerahkan konsep Anda kepada ejen AI dan membawa Anda ke senarai tugas apabila kerja selesai.",
+          "links": [
+            "tasks"
+          ]
+        },
+        {
+          "category": "AI",
+          "title": "Analytical Agent",
+          "description": "Tanya soalan tentang data Anda dan dapatkan laporan dengan jadual, carta dan kesimpulan, dibina hanya daripada data sebenar Anda.",
+          "links": []
+        },
+        {
+          "category": "Build",
+          "title": "Projek yang sedia sejak minit pertama",
+          "description": "Setiap projek baharu mendapat folder dan pangkalan datanya sendiri secara automatik. Tiada apa yang perlu disediakan secara manual.",
+          "links": []
+        }
+      ],
+      "also": [
+        {
+          "text": "Kenali Sidekick",
+          "link": "sidekick"
+        },
+        {
+          "text": "Suntingan AI yang lebih selamat pada konsep"
+        },
+        {
+          "text": "Tab projek kekal di tempatnya"
+        },
+        {
+          "text": "QA Agent menjelaskan mengapa aplikasi tidak bermula"
+        }
+      ]
+    }
+  ]
+}

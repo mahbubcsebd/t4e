@@ -1877,6 +1877,10 @@
         "tag": "新機能",
         "text": "Think4Everは耐量子暗号（PQC）セキュリティ移行に対応しました",
         "link": "/tutorials/post-quantum-security-migration/"
+      },
+      {
+        "tag": "新機能",
+        "text": "お客様は25言語でプロンプトの入力、アーティファクトの設計・構築ができるようになりました"
       }
     ]
   },

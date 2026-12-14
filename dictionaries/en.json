@@ -1877,6 +1877,10 @@
         "tag": "New",
         "text": "Think4Ever now supports Post-Quantum Cryptography security migration",
         "link": "/tutorials/post-quantum-security-migration/"
+      },
+      {
+        "tag": "New",
+        "text": "Customers can now prompt, design and build artifacts in 25 languages"
       }
     ]
   },

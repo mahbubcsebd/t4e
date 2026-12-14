@@ -1877,6 +1877,10 @@
         "tag": "Baru",
         "text": "Think4Ever kini mendukung migrasi keamanan Post-Quantum Cryptography",
         "link": "/tutorials/post-quantum-security-migration/"
+      },
+      {
+        "tag": "Baru",
+        "text": "Pelanggan kini dapat membuat prompt, mendesain, dan membangun artefak dalam 25 bahasa"
       }
     ]
   },

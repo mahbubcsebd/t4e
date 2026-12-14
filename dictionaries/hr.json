@@ -1877,6 +1877,10 @@
         "tag": "Novo",
         "text": "Think4Ever sada podržava migraciju na postkvantnu kriptografiju",
         "link": "/tutorials/post-quantum-security-migration/"
+      },
+      {
+        "tag": "Novo",
+        "text": "Korisnici sada mogu zadavati promptove, dizajnirati i izrađivati artefakte na 25 jezika"
       }
     ]
   },

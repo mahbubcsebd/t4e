@@ -1877,6 +1877,10 @@
         "tag": "Nouveau",
         "text": "Think4Ever prend désormais en charge la migration de sécurité post-quantique",
         "link": "/tutorials/post-quantum-security-migration/"
+      },
+      {
+        "tag": "Nouveau",
+        "text": "Les clients peuvent désormais formuler leurs prompts, concevoir et créer des artefacts en 25 langues"
       }
     ]
   },

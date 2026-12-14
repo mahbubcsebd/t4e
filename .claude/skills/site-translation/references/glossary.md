@@ -247,3 +247,24 @@ In es, "Blueprint vivo" and "plano vivo" are both used. Use "plano vivo" everywh
 | business rules | üzleti szabályok |
 | business flows | üzleti folyamatok |
 | readiness report | készenléti jelentés |
+
+## ms (Malay, Malaysian standard)
+
+| en | ms |
+|---|---|
+| living blueprint / Living Blueprint | blueprint hidup (blog prose); "Living Blueprint" kept in tutorials/UI |
+| blueprint | blueprint |
+| coding agent | ejen pengekodan |
+| production-ready | sedia untuk pengeluaran |
+| co-developer | pembangun bersama |
+| codebase | pangkalan kod |
+| AI app builder | pembina aplikasi AI |
+| hardening | pengukuhan (Production Hardening kept in English) |
+| AI | AI |
+| customer stories | kisah pelanggan |
+| tutorial | tutorial |
+| What's New | Terbaharu |
+| app | aplikasi |
+| business rules | peraturan perniagaan |
+| business flows | aliran perniagaan |
+| readiness report | laporan kesediaan |

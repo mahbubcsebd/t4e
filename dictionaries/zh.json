@@ -1877,6 +1877,10 @@
         "tag": "新增",
         "text": "Think4Ever 现已支持后量子密码学安全迁移",
         "link": "/tutorials/post-quantum-security-migration/"
+      },
+      {
+        "tag": "新增",
+        "text": "客户现在可以使用 25 种语言提示、设计和构建工件"
       }
     ]
   },

@@ -1934,6 +1934,10 @@
         "tag": "Új",
         "text": "A Think4Ever mostantól támogatja a posztkvantum-kriptográfiai biztonsági migrációt",
         "link": "/tutorials/post-quantum-security-migration/"
+      },
+      {
+        "tag": "Új",
+        "text": "Az ügyfelek mostantól 25 nyelven adhatnak promptot, tervezhetnek és építhetnek műtermékeket"
       }
     ]
   },

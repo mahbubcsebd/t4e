@@ -166,3 +166,12 @@ All languages:
 - Buttons: imperative, short ("Kezdés", "Létrehozás").
 - What's New `month` labels are capitalised ("Október 2026") even though months are lowercase in running text.
 - UI labels the reader clicks (Publish, Import, Fix findings) stay in English in tutorials; role/tab names too.
+
+## ms Malay (Bahasa Melayu, Malaysia)
+- Register: **Anda** (capital A), standard formal-neutral B2B. No Indonesian forms (use "pangkalan", "perisian", "pengguna", not "basis", "peranti lunak"-id variants); no slang or "kau/awak".
+- Buttons: short imperative ("Mulakan", "Cipta blueprint"). Prefix forms: me-/ber-/pe-…-an used normally.
+- Plural: no reduplication unless needed (Malay nouns are not pluralised by default).
+- Quotes: "…". Dash: en dash with spaces. Numbers: 1,000.50 (comma thousands, point decimal). Currency "RM".
+- Date: 10 Disember 2026. Months: Januari, Februari, Mac, April, Mei, Jun, Julai, Ogos, September, Oktober, November, Disember. readTime: "5 min bacaan".
+- English keep-terms take no suffixes; use "untuk", "bagi", "dengan" around them.
+- UI labels the reader clicks stay in English in tutorials.

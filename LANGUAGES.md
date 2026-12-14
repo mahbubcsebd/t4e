@@ -25,7 +25,7 @@ Checked: 2026-12-14.
 | 15 | [x] | it | it | Italiano | Italian |
 | 16 | [x] | ja | ja | 日本語 | Japanese |
 | 17 | [x] | ko | ko | 한국어 | Korean |
-| 18 | [ ] | ms | - | Bahasa Melayu | Malay |
+| 18 | [x] | ms | ms | Bahasa Melayu | Malay |
 | 19 | [x] | pt-BR | pt | Português | Portuguese |
 | 20 | [x] | ro | ro | Română | Romanian |
 | 21 | [x] | ru | ru | Русский | Russian |
@@ -37,15 +37,15 @@ Checked: 2026-12-14.
 
 ## Summary
 - Client total: **26**
-- Done: **23**
-- Todo (3): Armenian (hy), Filipino (fil), Malay (ms)
+- Done: **24**
+- Todo (2): Armenian (hy), Filipino (fil)
 
 ## Site-only (not in client list)
-- [x] el Greek
-- [x] hr Croatian
-- [x] bn Bangla
+- [ ] el Greek (disabled)
+- [ ] hr Croatian (disabled)
+- [ ] bn Bangla (disabled)
 
-Site total enabled: 26 (23 matching + 3 extras).
+Site total enabled: 24 (extras el, hr, bn are disabled for now; files kept).
 
 ## Notes
 - Client code `zh-CN` = site `zh`; client `pt-BR` = site `pt` (htmlLang pt-BR).

@@ -2078,6 +2078,10 @@
         "tag": "Nuevo",
         "text": "Think4Ever ahora admite la migración de seguridad a criptografía poscuántica",
         "link": "/tutorials/post-quantum-security-migration/"
+      },
+      {
+        "tag": "Nuevo",
+        "text": "Los clientes ya pueden pedir, diseñar y crear artefactos en 25 idiomas"
       }
     ]
   },
