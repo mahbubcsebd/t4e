@@ -2,6 +2,7 @@
 
 import React, { createContext, useContext, useState, useCallback } from "react";
 import AuthModal from "@/components/auth/AuthModal";
+import { LanguageContext, LanguageRegistryContext } from "@/context/LanguageContext";
 
 const AuthModalContext = createContext({
   isOpen: false,
@@ -14,6 +15,8 @@ export function AuthModalProvider({ children }) {
   const [initialTab, setInitialTab] = useState("signup");
   const [modalData, setModalData] = useState({});
   const [modalKey, setModalKey] = useState(0);
+  const [langValue, setLangValue] = useState(null);
+  const outerLang = useContext(LanguageContext);
 
   const openAuthModal = useCallback((options = {}) => {
     if (typeof options === "string") {
@@ -41,14 +44,18 @@ export function AuthModalProvider({ children }) {
 
   return (
     <AuthModalContext.Provider value={{ isOpen, openAuthModal, closeAuthModal }}>
-      {children}
-      <AuthModal
-        key={modalKey}
-        isOpen={isOpen}
-        onClose={closeAuthModal}
-        initialTab={initialTab}
-        modalData={modalData}
-      />
+      <LanguageRegistryContext.Provider value={setLangValue}>
+        {children}
+      </LanguageRegistryContext.Provider>
+      <LanguageContext.Provider value={langValue ?? outerLang}>
+        <AuthModal
+          key={modalKey}
+          isOpen={isOpen}
+          onClose={closeAuthModal}
+          initialTab={initialTab}
+          modalData={modalData}
+        />
+      </LanguageContext.Provider>
     </AuthModalContext.Provider>
   );
 }

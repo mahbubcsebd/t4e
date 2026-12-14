@@ -4,7 +4,11 @@ import React, { createContext, useContext, useEffect, useMemo } from "react";
 import en from "@/dictionaries/en.json";
 import { DEFAULT_LANG, ENABLED_LOCALES, getLocale, langPrefix } from "@/lib/i18n/config";
 
-const LanguageContext = createContext();
+export const LanguageContext = createContext();
+
+// Lets a nested language provider hand its value to the auth modal, which is
+// mounted once in the root layout (under the English provider).
+export const LanguageRegistryContext = createContext(null);
 const LANG_STORAGE_KEY = "think4ever_lang";
 const IS_DEV = process.env.NODE_ENV === "development";
 
@@ -102,6 +106,13 @@ export function LanguageProvider({ children, lang = DEFAULT_LANG, dictionary = e
 
     return { language, setLanguage, t, availableLanguages, getLocalizedPathname };
   }, [language, dictionary]);
+
+  const registerLanguage = useContext(LanguageRegistryContext);
+  useEffect(() => {
+    if (!registerLanguage) return undefined;
+    registerLanguage(value);
+    return () => registerLanguage(null);
+  }, [registerLanguage, value]);
 
   return <LanguageContext.Provider value={value}>{children}</LanguageContext.Provider>;
 }
