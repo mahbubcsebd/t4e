@@ -35,7 +35,7 @@ export default function Footer() {
             <Link
               href={localizeHref('/')}
               className="mb-1"
-              aria-label="Think4Ever Home"
+              aria-label={t('uiLabels.home')}
             >
               <Image
                 src="/images/t4e-dark-logo.png"
@@ -55,7 +55,7 @@ export default function Footer() {
                 target="_blank"
                 rel="noopener noreferrer"
                 className="w-10 h-10 rounded-full bg-muted border border-border flex items-center justify-center text-foreground/70 dark:text-foreground/80 hover:text-foreground hover:bg-muted hover:border-primary transition-all duration-300"
-                aria-label="Visit our YouTube channel"
+                aria-label={t('uiLabels.visitYoutube')}
               >
                 <FaYoutube className="w-5 h-5" />
               </Link>
@@ -64,7 +64,7 @@ export default function Footer() {
                 target="_blank"
                 rel="noopener noreferrer"
                 className="w-10 h-10 rounded-full bg-muted border border-border flex items-center justify-center text-foreground/70 dark:text-foreground/80 hover:text-foreground hover:bg-muted hover:border-primary transition-all duration-300"
-                aria-label="Visit our LinkedIn page"
+                aria-label={t('uiLabels.visitLinkedin')}
               >
                 <FaLinkedinIn className="w-5 h-5" />
               </Link>
@@ -171,7 +171,7 @@ export default function Footer() {
                 href={localizeHref('/tutorials/design-artifacts-guide/')}
                 className="text-foreground/70 dark:text-foreground/80 hover:text-primary transition-colors duration-200"
               >
-                Put the Blueprint to Work
+                {t('nav.tutorialsMenu.designArtifactsGuide.title')}
               </a>
               {/* <a
                 href="https://think4ever.com/docs/onboarding/"
@@ -192,7 +192,7 @@ export default function Footer() {
             {/* Legal Column */}
             <div className="flex flex-col gap-3 text-sm">
               <h3 className="text-foreground font-bold uppercase tracking-wider text-xs mb-2">
-                Legal & Privacy
+                {t('footer.legal')}
               </h3>
               <Link
                 href={localizeHref('/contact-us')}

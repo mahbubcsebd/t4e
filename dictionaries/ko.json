@@ -76,6 +76,7 @@
     "proofLink": "고객 사례 읽기"
   },
   "nav": {
+    "productionHardeningShort": "AI가 생성한 코드를 점검하고 수정",
     "language": "언어",
     "product": "제품",
     "marketplace": "Marketplace",
@@ -215,6 +216,9 @@
     "watchDemo": "데모 보기"
   },
   "problem": {
+    "layerCode": "코드",
+    "layerWorkflows": "워크플로",
+    "layerDecisions": "의사결정",
     "eyebrow": "컨텍스트 격차",
     "title": "AI는 팀이 이해할 수 있는 속도보다 빠르게 코드를 작성합니다. 스프린트가 거듭될수록",
     "card1Tag": "컨텍스트 초기화",
@@ -335,6 +339,7 @@
     "btn": "프로젝트 분석하기 →"
   },
   "footer": {
+    "legal": "법적 고지 및 개인정보",
     "privacy": "개인정보 처리방침",
     "terms": "이용약관",
     "contact": "문의하기",
@@ -433,6 +438,9 @@
     "ctaSubtitle": "실제 프로젝트 하나를 연결하고 코드 뒤에 숨겨진 전체 시스템을 직접 검토해 보세요."
   },
   "designToCodePage": {
+    "coherenceObjectiveTag": "승인된 목표",
+    "coherenceObjective": "환불은 계속 검토할 수 있고 고객에게 표시됩니다.",
+    "coherenceBadge": "승인된 블루프린트",
     "metaTitle": "Claude Code, Codex, Cursor용 명세 기반 개발 | Think4Ever",
     "metaDesc": "승인된 비즈니스 의도를 살아 있는 명세로 전환한 뒤, Think4Ever 내부 에이전트나 Think MCP를 통해 연결된 사용자 본인의 코딩 에이전트를 사용하여 전체 시스템 컨텍스트와 일관성을 유지하며 안전하게 구축하세요.",
     "heroEyebrow": "Design → Code",
@@ -1105,6 +1113,9 @@
     "ctaSubtitle": "기존 리포지토리를 연결하거나 새로운 시스템의 비즈니스 목표에서 출발해 보세요."
   },
   "resourcesPage": {
+    "blueprintType": "튜토리얼 가이드",
+    "blueprintDesc": "전달의 각 단계에서 어떤 설계 산출물이 중요한지, 누가 어떤 것을 열어야 하는지, 그리고 팀의 수고를 얼마나 줄여 주는지 알아보세요.",
+    "blueprintLink": "가이드 읽기",
     "metaTitle": "Think4Ever 리소스 — 제품 데모 동영상, 백서 및 실전 가이드",
     "metaDesc": "소프트웨어 내부 구조를 명확히 이해하고 비즈니스 의도에 맞게 시스템을 설계하며, 팀과 AI가 검토된 공유 컨텍스트를 바탕으로 일관되게 구축하는 방법을 담은 제품 데모 동영상, 기술 백서 및 실전 가이드를 확인하세요.",
     "heroEyebrow": "리소스",
@@ -1158,6 +1169,7 @@
     "cardCaseStudiesLink": "사례 읽기"
   },
   "securityPage": {
+    "evalContactBtn": "Think4Ever에 문의하기",
     "metaTitle": "Think4Ever 신뢰 및 보안: 통제된 에이전트 컨텍스트",
     "metaDesc": "리포지토리 접근 권한을 사전에 검토하고 모든 의사결정 루프에 사람의 승인을 유지하며, 원하는 코딩 도구를 자유롭게 선택하면서 엔터프라이즈 환경에 적합한 프라이빗 배포 및 팀 거버넌스 통제 방안을 Think4Ever 팀과 함께 논의하세요.",
     "heroEyebrow": "신뢰 및 보안",
@@ -1222,6 +1234,10 @@
     "signIn": "로그인"
   },
   "onboardingPage": {
+    "intentPlaceholder": "예: 고객은 환불을 요청할 수 있고, 매니저는 예외 사항을 검토할 수 있습니다...",
+    "successTitle": "첫 시스템 보기가 준비되었습니다!",
+    "successDesc": "Think4Ever가 서비스 4개, 워크플로 6개, 종속성 12개, 비즈니스 규칙 8개를 찾았습니다.",
+    "openMap": "시스템 맵 열기 →",
     "metaTitle": "시작하기 — 워크플로우 선택 | Think4Ever",
     "metaDesc": "팀에 맞는 원하는 시작 경로를 선택하세요. 기존 코드베이스를 가져와 분석하거나 새로운 비즈니스 의도를 정의하여 개발 팀과 코딩 에이전트가 함께 공유할 살아 있는 블루프린트 구축을 단 몇 분 만에 즉시 시작할 수 있습니다.",
     "kicker": "Think4Ever에 오신 것을 환영합니다",
@@ -1336,6 +1352,8 @@
     "zoomedImage": "확대된 이미지 미리보기"
   },
   "contact": {
+    "errorsTitle": "아래 오류를 수정해 주세요.",
+    "errorsDesc": "일부 필수 항목이 비어 있거나 올바르지 않습니다.",
     "eyebrow": "문의하기",
     "titlePrefix": "함께 ",
     "titleHighlight": "구축해 봅시다.",
@@ -1423,6 +1441,8 @@
     "metaTitle": "Windows, Android 및 iOS용 Think4Ever 앱",
     "metaDesc": "Windows, Android 및 iOS용 Think4Ever 네이티브 앱을 무료로 다운로드하세요. Think4Ever 웹 플랫폼과 동일한 전체 설계·분석·검증 기능을 내 기기에서 로컬 앱으로 편리하게 실행할 수 있습니다.",
     "hero": {
+      "altWindows": "Windows용 Think4Ever: 개념 맵",
+      "altAndroid": "Android용 Think4Ever: 비즈니스 플로",
       "eyebrow": "Think4Ever 앱",
       "title": "내 기기에 설치해 사용하는 Think4Ever",
       "lead": "Windows, Android 및 iOS용 네이티브 앱으로 Think4Ever 플랫폼 전체를 내 기기에서 바로 이용해 보세요. 웹 플랫폼과 동일한 모든 기능을 로컬 환경에서 실행할 수 있습니다.",
@@ -1861,6 +1881,7 @@
     ]
   },
   "reviewedHandoff": {
+    "customersLink": "YogiFi와 Insignian Homes가 승인된 설계로 구축한 방법 보기",
     "eyebrow": "Think4Ever에 오신 것을 환영합니다",
     "title": "무엇을 이해하거나",
     "titleHighlight": "변경해야 하나요?",
@@ -2132,6 +2153,13 @@
     "title": "**어떤 언어로든** 설계하고 구축하세요. 전 세계 팀을 위해."
   },
   "uiLabels": {
+    "visitYoutube": "YouTube 채널 방문하기",
+    "visitLinkedin": "LinkedIn 페이지 방문하기",
+    "enlarge": "확대",
+    "errorTitle": "페이지를 불러오지 못했습니다",
+    "errorDesc": "이 콘텐츠를 불러오는 중 일시적인 문제가 발생했습니다. 새로고침하거나 홈으로 돌아가 주세요.",
+    "errorReload": "페이지 새로고침",
+    "errorHome": "홈으로 돌아가기",
     "close": "닫기",
     "videoPlayer": "동영상 플레이어",
     "closeVideo": "동영상 닫기",

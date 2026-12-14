@@ -76,6 +76,7 @@
     "proofLink": "Read their stories"
   },
   "nav": {
+    "productionHardeningShort": "Audit & fix AI-generated code",
     "language": "Language",
     "product": "Product",
     "marketplace": "Marketplace",
@@ -215,6 +216,9 @@
     "watchDemo": "Watch Demo"
   },
   "problem": {
+    "layerCode": "Code",
+    "layerWorkflows": "Workflows",
+    "layerDecisions": "Decisions",
     "eyebrow": "The context gap",
     "title": "AI writes code faster than your team can understand it. With every sprint,",
     "card1Tag": "Context resets",
@@ -335,6 +339,7 @@
     "btn": "Analyze a project →"
   },
   "footer": {
+    "legal": "Legal & Privacy",
     "privacy": "Privacy",
     "terms": "Terms",
     "contact": "Contact",
@@ -433,6 +438,9 @@
     "ctaSubtitle": "Connect one real project and review the system behind the code."
   },
   "designToCodePage": {
+    "coherenceObjectiveTag": "Approved Objective",
+    "coherenceObjective": "Refunds remain reviewable and customer-visible.",
+    "coherenceBadge": "Approved blueprint",
     "metaTitle": "Spec-Driven Development for Claude Code, Codex and Cursor | Think4Ever",
     "metaDesc": "Turn approved business intent into a living spec, then build with Think4Ever or your own coding agent through Think MCP.",
     "heroEyebrow": "Design → Code",
@@ -1105,6 +1113,9 @@
     "ctaSubtitle": "Connect an existing repository or begin with the objective for a new system."
   },
   "resourcesPage": {
+    "blueprintType": "Tutorial Guide",
+    "blueprintDesc": "Which design artifacts matter in each phase of delivery, who should open which one, and what it saves the team.",
+    "blueprintLink": "Read Guide",
     "metaTitle": "Think4Ever Resources — Product Videos, White Papers and Guides",
     "metaDesc": "Product demonstrations, white papers and practical guidance for understanding software, designing systems and building with shared context.",
     "heroEyebrow": "Resources",
@@ -1158,6 +1169,7 @@
     "cardCaseStudiesLink": "Read stories"
   },
   "securityPage": {
+    "evalContactBtn": "Contact Think4Ever",
     "metaTitle": "Think4Ever Trust & Security: Controlled Agentic Context",
     "metaDesc": "Review repository access, keep humans in the decision loop, choose your coding tools and discuss private deployment for enterprise environments.",
     "heroEyebrow": "Trust & Security",
@@ -1222,6 +1234,10 @@
     "signIn": "Sign in"
   },
   "onboardingPage": {
+    "intentPlaceholder": "Example: Customers can request refunds, managers can review exceptions...",
+    "successTitle": "First system view ready!",
+    "successDesc": "Think4Ever found 4 services, 6 workflows, 12 dependencies, and 8 business rules.",
+    "openMap": "Open System Map →",
     "metaTitle": "Getting Started — Choose Your Workflow | Think4Ever",
     "metaDesc": "Select your path: analyze an existing project or define business intent to start building your living blueprint.",
     "kicker": "Welcome to Think4Ever",
@@ -1336,6 +1352,8 @@
     "zoomedImage": "Zoomed image preview"
   },
   "contact": {
+    "errorsTitle": "Please correct the errors below.",
+    "errorsDesc": "Some required fields are missing or invalid.",
     "eyebrow": "Get in Touch",
     "titlePrefix": "Let's build ",
     "titleHighlight": "together.",
@@ -1423,6 +1441,8 @@
     "metaTitle": "Think4Ever Apps for Windows, Android and iOS",
     "metaDesc": "Download Think4Ever for Windows, Android and iOS. Run Think4Ever locally, with the same capabilities as the Think4Ever web platform.",
     "hero": {
+      "altWindows": "Think4Ever for Windows concept map",
+      "altAndroid": "Think4Ever for Android business flows",
       "eyebrow": "Think4Ever apps",
       "title": "Think4Ever, installed on your device",
       "lead": "Native apps for Windows, Android and iOS bring the full Think4Ever platform to your own device. Run Think4Ever locally, with the same capabilities as the web platform.",
@@ -1861,6 +1881,7 @@
     ]
   },
   "reviewedHandoff": {
+    "customersLink": "See how YogiFi and Insignian Homes built from an approved design",
     "eyebrow": "Welcome to Think4Ever",
     "title": "What do you need to understand",
     "titleHighlight": "or change?",
@@ -2132,6 +2153,13 @@
     "title": "Design and build in **any language**, for teams worldwide."
   },
   "uiLabels": {
+    "visitYoutube": "Visit our YouTube channel",
+    "visitLinkedin": "Visit our LinkedIn page",
+    "enlarge": "Enlarge",
+    "errorTitle": "Unable to load page",
+    "errorDesc": "We encountered a temporary issue while loading this content. Please try reloading or head back home.",
+    "errorReload": "Reload page",
+    "errorHome": "Return home",
     "close": "Close",
     "videoPlayer": "Video player",
     "closeVideo": "Close video",

@@ -76,6 +76,7 @@
     "proofLink": "Pročitajte njihove priče"
   },
   "nav": {
+    "productionHardeningShort": "Provjerite i ispravite kod koji je generirala umjetna inteligencija",
     "language": "Jezik",
     "product": "Proizvod",
     "marketplace": "Marketplace",
@@ -215,6 +216,9 @@
     "watchDemo": "Pogledajte demo"
   },
   "problem": {
+    "layerCode": "Kod",
+    "layerWorkflows": "Radni tokovi",
+    "layerDecisions": "Odluke",
     "eyebrow": "Jaz u kontekstu",
     "title": "AI piše kod brže nego što ga vaš tim može razumjeti. Sa svakim sprintom",
     "card1Tag": "Resetiranje konteksta",
@@ -335,6 +339,7 @@
     "btn": "Analizirajte projekt →"
   },
   "footer": {
+    "legal": "Pravne informacije i privatnost",
     "privacy": "Privatnost",
     "terms": "Uvjeti",
     "contact": "Kontakt",
@@ -433,6 +438,9 @@
     "ctaSubtitle": "Povežite jedan stvarni projekt i pregledajte sustav iza koda."
   },
   "designToCodePage": {
+    "coherenceObjectiveTag": "Odobreni cilj",
+    "coherenceObjective": "Povrati novca ostaju podložni pregledu i vidljivi klijentu.",
+    "coherenceBadge": "Odobreni nacrt",
     "metaTitle": "Razvoj vođen specifikacijom za Claude Code, Codex i Cursor | Think4Ever",
     "metaDesc": "Pretvorite odobrenu poslovnu namjeru u živu specifikaciju, a zatim gradite u Think4Everu ili sa svojim agentom za kodiranje putem Think MCP-a.",
     "heroEyebrow": "Dizajn → Kod",
@@ -1105,6 +1113,9 @@
     "ctaSubtitle": "Povežite postojeći repozitorij ili počnite od cilja za novi sustav."
   },
   "resourcesPage": {
+    "blueprintType": "Vodič",
+    "blueprintDesc": "Koji su projektni artefakti važni u svakoj fazi isporuke, tko bi koji trebao otvoriti i što to timu uštedi.",
+    "blueprintLink": "Pročitaj vodič",
     "metaTitle": "Think4Ever resursi – videozapisi proizvoda, white paperi i vodiči",
     "metaDesc": "Demonstracije proizvoda, white paperi i praktične upute za razumijevanje softvera, dizajn sustava i izradu uz zajednički kontekst.",
     "heroEyebrow": "Resursi",
@@ -1158,6 +1169,7 @@
     "cardCaseStudiesLink": "Pročitajte priče"
   },
   "securityPage": {
+    "evalContactBtn": "Kontaktirajte Think4Ever",
     "metaTitle": "Think4Ever povjerenje i sigurnost: kontrolirani agentni kontekst",
     "metaDesc": "Pregledajte pristup repozitoriju, zadržite ljude u petlji odlučivanja, odaberite svoje alate za kodiranje i razgovarajte o privatnoj implementaciji za okruženja poduzeća.",
     "heroEyebrow": "Povjerenje i sigurnost",
@@ -1222,6 +1234,10 @@
     "signIn": "Prijava"
   },
   "onboardingPage": {
+    "intentPlaceholder": "Primjer: klijenti mogu zatražiti povrat novca, a voditelji mogu pregledati iznimke...",
+    "successTitle": "Vaš prvi prikaz sustava je spreman!",
+    "successDesc": "Think4Ever je pronašao 4 usluge, 6 radnih tokova, 12 ovisnosti i 8 poslovnih pravila.",
+    "openMap": "Otvori kartu sustava →",
     "metaTitle": "Početak rada – odaberite svoj tijek rada | Think4Ever",
     "metaDesc": "Odaberite svoj put: analizirajte postojeći projekt ili definirajte poslovnu namjeru kako biste počeli graditi svoj živi nacrt.",
     "kicker": "Dobro došli u Think4Ever",
@@ -1336,6 +1352,8 @@
     "zoomedImage": "Pregled uvećane slike"
   },
   "contact": {
+    "errorsTitle": "Ispravite pogreške u nastavku.",
+    "errorsDesc": "Neka obavezna polja nedostaju ili nisu valjana.",
     "eyebrow": "Javite nam se",
     "titlePrefix": "Gradimo ",
     "titleHighlight": "zajedno.",
@@ -1423,6 +1441,8 @@
     "metaTitle": "Think4Ever aplikacije za Windows, Android i iOS",
     "metaDesc": "Preuzmite Think4Ever za Windows, Android i iOS. Pokrenite Think4Ever lokalno, s istim mogućnostima kao web-platforma Think4Ever.",
     "hero": {
+      "altWindows": "Think4Ever za Windows: karta koncepata",
+      "altAndroid": "Think4Ever za Android: poslovni tokovi",
       "eyebrow": "Think4Ever aplikacije",
       "title": "Think4Ever, instaliran na vašem uređaju",
       "lead": "Izvorne aplikacije za Windows, Android i iOS donose cijelu Think4Ever platformu na vaš uređaj. Pokrenite Think4Ever lokalno, s istim mogućnostima kao web-platforma.",
@@ -1861,6 +1881,7 @@
     ]
   },
   "reviewedHandoff": {
+    "customersLink": "Pogledajte kako su YogiFi i Insignian Homes gradili iz odobrenog dizajna",
     "eyebrow": "Dobro došli u Think4Ever",
     "title": "Što trebate razumjeti",
     "titleHighlight": "ili promijeniti?",
@@ -2132,6 +2153,13 @@
     "title": "Dizajnirajte i gradite na **bilo kojem jeziku**, za timove diljem svijeta."
   },
   "uiLabels": {
+    "visitYoutube": "Posjetite naš YouTube kanal",
+    "visitLinkedin": "Posjetite našu LinkedIn stranicu",
+    "enlarge": "Povećaj",
+    "errorTitle": "Stranica se nije mogla učitati",
+    "errorDesc": "Došlo je do privremenog problema pri učitavanju ovog sadržaja. Pokušajte ponovno učitati stranicu ili se vratite na početnu.",
+    "errorReload": "Ponovno učitaj stranicu",
+    "errorHome": "Povratak na početnu",
     "close": "Zatvori",
     "videoPlayer": "Video player",
     "closeVideo": "Zatvori video",

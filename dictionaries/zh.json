@@ -76,6 +76,7 @@
     "proofLink": "阅读他们的故事"
   },
   "nav": {
+    "productionHardeningShort": "审计并修复 AI 生成的代码",
     "language": "语言",
     "product": "产品",
     "marketplace": "Marketplace",
@@ -215,6 +216,9 @@
     "watchDemo": "观看演示"
   },
   "problem": {
+    "layerCode": "代码",
+    "layerWorkflows": "工作流",
+    "layerDecisions": "决策",
     "eyebrow": "上下文差距",
     "title": "AI 编写代码的速度，快过团队理解代码的速度。随着每一次迭代，",
     "card1Tag": "上下文重置",
@@ -335,6 +339,7 @@
     "btn": "分析项目 →"
   },
   "footer": {
+    "legal": "法律与隐私",
     "privacy": "隐私",
     "terms": "条款",
     "contact": "联系我们",
@@ -433,6 +438,9 @@
     "ctaSubtitle": "连接一个真实项目，审阅代码背后的系统。"
   },
   "designToCodePage": {
+    "coherenceObjectiveTag": "已批准的目标",
+    "coherenceObjective": "退款仍可供审核，并对客户可见。",
+    "coherenceBadge": "已批准的蓝图",
     "metaTitle": "面向 Claude Code、Codex 和 Cursor 的规范驱动开发 | Think4Ever",
     "metaDesc": "将已批准的业务意图转化为活规范，然后通过 Think MCP，使用 Think4Ever 或您自己的编码智能体进行构建。",
     "heroEyebrow": "设计 → 代码",
@@ -1105,6 +1113,9 @@
     "ctaSubtitle": "连接现有的代码仓库，或从新系统的目标开始。"
   },
   "resourcesPage": {
+    "blueprintType": "教程指南",
+    "blueprintDesc": "交付的每个阶段哪些设计产物最重要、谁应该打开哪一个，以及能为团队节省什么。",
+    "blueprintLink": "阅读指南",
     "metaTitle": "Think4Ever 资源——产品视频、白皮书与指南",
     "metaDesc": "产品演示、白皮书和实用指南，帮助您理解软件、设计系统，并基于共享上下文进行构建。",
     "heroEyebrow": "资源",
@@ -1158,6 +1169,7 @@
     "cardCaseStudiesLink": "阅读案例"
   },
   "securityPage": {
+    "evalContactBtn": "联系 Think4Ever",
     "metaTitle": "Think4Ever 信任与安全：受控的智能体上下文",
     "metaDesc": "审核代码仓库访问权限，让人工始终参与决策，自主选择编码工具，并洽谈面向企业环境的私有化部署。",
     "heroEyebrow": "信任与安全",
@@ -1222,6 +1234,10 @@
     "signIn": "登录"
   },
   "onboardingPage": {
+    "intentPlaceholder": "示例：客户可以申请退款，经理可以审核例外情况……",
+    "successTitle": "你的第一个系统视图已就绪！",
+    "successDesc": "Think4Ever 发现了 4 个服务、6 个工作流、12 个依赖项和 8 条业务规则。",
+    "openMap": "打开系统地图 →",
     "metaTitle": "快速入门——选择您的工作流 | Think4Ever",
     "metaDesc": "选择您的路径：分析现有项目，或定义业务意图，开始构建您的活蓝图。",
     "kicker": "欢迎使用 Think4Ever",
@@ -1336,6 +1352,8 @@
     "zoomedImage": "放大图片预览"
   },
   "contact": {
+    "errorsTitle": "请更正以下错误。",
+    "errorsDesc": "部分必填字段缺失或无效。",
     "eyebrow": "联系我们",
     "titlePrefix": "让我们",
     "titleHighlight": "携手共建。",
@@ -1423,6 +1441,8 @@
     "metaTitle": "适用于 Windows、Android 和 iOS 的 Think4Ever 应用",
     "metaDesc": "下载适用于 Windows、Android 和 iOS 的 Think4Ever。在本地运行 Think4Ever，功能与 Think4Ever 网页平台相同。",
     "hero": {
+      "altWindows": "Windows 版 Think4Ever：概念地图",
+      "altAndroid": "Android 版 Think4Ever：业务流程",
       "eyebrow": "Think4Ever 应用",
       "title": "Think4Ever，安装在您的设备上",
       "lead": "适用于 Windows、Android 和 iOS 的原生应用，将完整的 Think4Ever 平台带到您自己的设备上。在本地运行 Think4Ever，功能与网页平台相同。",
@@ -1861,6 +1881,7 @@
     ]
   },
   "reviewedHandoff": {
+    "customersLink": "了解 YogiFi 和 Insignian Homes 如何基于已批准的设计完成构建",
     "eyebrow": "欢迎使用 Think4Ever",
     "title": "您需要理解",
     "titleHighlight": "或变更什么？",
@@ -2132,6 +2153,13 @@
     "title": "用**任何语言**设计和构建，服务全球团队。"
   },
   "uiLabels": {
+    "visitYoutube": "访问我们的 YouTube 频道",
+    "visitLinkedin": "访问我们的 LinkedIn 主页",
+    "enlarge": "放大",
+    "errorTitle": "无法加载页面",
+    "errorDesc": "加载此内容时出现临时问题。请尝试重新加载，或返回首页。",
+    "errorReload": "重新加载页面",
+    "errorHome": "返回首页",
     "close": "关闭",
     "videoPlayer": "视频播放器",
     "closeVideo": "关闭视频",

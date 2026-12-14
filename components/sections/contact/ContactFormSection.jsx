@@ -134,8 +134,8 @@ export default function ContactFormSection() {
                   <div className="p-4 rounded-xl bg-red-50 border border-red-100 flex items-start gap-3">
                     <AlertCircle className="w-5 h-5 text-foreground shrink-0 mt-0.5" />
                     <div>
-                      <p className="text-sm font-bold text-red-800">Please correct the errors below.</p>
-                      <p className="text-xs text-red-600 mt-1">Some required fields are missing or invalid.</p>
+                      <p className="text-sm font-bold text-red-800">{t('contact.errorsTitle')}</p>
+                      <p className="text-xs text-red-600 mt-1">{t('contact.errorsDesc')}</p>
                     </div>
                   </div>
                 )}
@@ -156,7 +156,7 @@ export default function ContactFormSection() {
                     }
                     className={`w-full px-4 py-3 rounded-xl border text-sm focus:outline-none bg-card transition-colors ${errors.segment ? 'border-red-400 focus:border-red-500' : 'border-border focus:border-[#093cad]'}`}
                   >
-                    <option value="">Select your segment</option>
+                    <option value="">{t('contact.segmentPlaceholder')}</option>
                     {segmentOptions.map((opt, i) => (
                       <option key={i} value={opt}>
                         {opt}
@@ -269,7 +269,7 @@ export default function ContactFormSection() {
                       }
                       className={`w-full px-4 py-3 rounded-xl border text-sm focus:outline-none bg-card transition-colors ${errors.companySize ? 'border-red-400 focus:border-red-500' : 'border-border focus:border-[#093cad]'}`}
                     >
-                      <option value="">Select size</option>
+                      <option value="">{t('contact.sizePlaceholder')}</option>
                       <option value="1-10">1 - 10</option>
                       <option value="11-50">11 - 50</option>
                       <option value="51-200">51 - 200</option>
@@ -360,7 +360,7 @@ export default function ContactFormSection() {
                       className="mt-0.5 rounded border-border text-[#093cad]"
                     />
                     <span className="text-xs text-muted-foreground font-semibold">
-                      I agree to the <Link href="/privacy-policy/" className="text-[#093cad] hover:underline">Privacy Policy</Link>
+                      {t('contact.agreementPrefix')} <Link href="/privacy-policy/" className="text-[#093cad] hover:underline">{t('contact.privacyPolicy')}</Link>
                     </span>
                   </label>
                   {errors.agree && <p className="text-xs text-red-500 font-semibold">{errors.agree}</p>}

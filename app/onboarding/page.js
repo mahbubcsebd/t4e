@@ -173,7 +173,7 @@ export default function OnboardingPage() {
               ) : (
                 <textarea
                   rows={4}
-                  placeholder="Example: Customers can request refunds, managers can review exceptions..."
+                  placeholder={t('onboardingPage.intentPlaceholder')}
                   className="w-full p-4 rounded-xl border border-[#c8d9ed] text-sm focus:outline-none focus:border-[#093cad]"
                 ></textarea>
               )}
@@ -205,17 +205,16 @@ export default function OnboardingPage() {
               </div>
 
               <h2 className="text-2xl font-bold text-[#09090d]">
-                First system view ready!
+                {t('onboardingPage.successTitle')}
               </h2>
 
               <p className="text-xs sm:text-sm text-[#465a75] max-w-md mx-auto">
-                Think4Ever found 4 services, 6 workflows, 12 dependencies, and 8
-                business rules.
+                {t('onboardingPage.successDesc')}
               </p>
 
               <div className="pt-4 flex justify-center gap-4">
                 <Link href="/" className="btn-primary text-xs py-3 px-7">
-                  <span>Open System Map →</span>
+                  <span>{t('onboardingPage.openMap')}</span>
                 </Link>
               </div>
             </div>

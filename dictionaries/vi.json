@@ -76,6 +76,7 @@
     "proofLink": "Đọc câu chuyện của họ"
   },
   "nav": {
+    "productionHardeningShort": "Kiểm tra và sửa mã do AI tạo",
     "language": "Ngôn ngữ",
     "product": "Sản phẩm",
     "marketplace": "Marketplace",
@@ -215,6 +216,9 @@
     "watchDemo": "Xem Demo"
   },
   "problem": {
+    "layerCode": "Mã nguồn",
+    "layerWorkflows": "Quy trình",
+    "layerDecisions": "Quyết định",
     "eyebrow": "Khoảng trống ngữ cảnh",
     "title": "AI viết mã nguồn nhanh hơn khả năng thấu hiểu của đội ngũ. Sau mỗi sprint,",
     "card1Tag": "Ngữ cảnh bị đặt lại",
@@ -335,6 +339,7 @@
     "btn": "Phân tích dự án →"
   },
   "footer": {
+    "legal": "Pháp lý & Quyền riêng tư",
     "privacy": "Quyền riêng tư",
     "terms": "Điều khoản",
     "contact": "Liên hệ",
@@ -433,6 +438,9 @@
     "ctaSubtitle": "Kết nối một dự án thực tế và rà soát hệ thống đứng sau mã nguồn."
   },
   "designToCodePage": {
+    "coherenceObjectiveTag": "Mục tiêu đã duyệt",
+    "coherenceObjective": "Các khoản hoàn tiền vẫn có thể được xem xét và hiển thị cho khách hàng.",
+    "coherenceBadge": "Bản thiết kế đã duyệt",
     "metaTitle": "Phát triển theo đặc tả: Claude Code, Codex, Cursor | Think4Ever",
     "metaDesc": "Biến ý định kinh doanh đã phê duyệt thành đặc tả sống, rồi xây dựng bằng Think4Ever hoặc agent lập trình riêng của quý vị thông qua giao thức Think MCP.",
     "heroEyebrow": "Thiết kế → Mã nguồn",
@@ -1105,6 +1113,9 @@
     "ctaSubtitle": "Kết nối kho lưu trữ hiện có hoặc bắt đầu từ mục tiêu cho một hệ thống mới."
   },
   "resourcesPage": {
+    "blueprintType": "Hướng dẫn chi tiết",
+    "blueprintDesc": "Những tài liệu thiết kế nào quan trọng ở mỗi giai đoạn bàn giao, ai nên mở tài liệu nào và nhóm tiết kiệm được gì.",
+    "blueprintLink": "Đọc hướng dẫn",
     "metaTitle": "Tài nguyên Think4Ever — Video, Sách trắng & Hướng dẫn",
     "metaDesc": "Video demo sản phẩm, sách trắng và hướng dẫn thực tiễn giúp thấu hiểu phần mềm, thiết kế hệ thống và xây dựng hiệu quả trên ngữ cảnh dùng chung.",
     "heroEyebrow": "Tài nguyên",
@@ -1158,6 +1169,7 @@
     "cardCaseStudiesLink": "Đọc câu chuyện"
   },
   "securityPage": {
+    "evalContactBtn": "Liên hệ Think4Ever",
     "metaTitle": "Tin cậy & Bảo mật Think4Ever: Ngữ cảnh Agent có kiểm soát",
     "metaDesc": "Kiểm soát quyền truy cập kho lưu trữ, giữ con người trong vòng ra quyết định, chọn công cụ lập trình và trao đổi triển khai riêng tư cho doanh nghiệp.",
     "heroEyebrow": "Tin cậy & Bảo mật",
@@ -1222,6 +1234,10 @@
     "signIn": "Đăng nhập"
   },
   "onboardingPage": {
+    "intentPlaceholder": "Ví dụ: Khách hàng có thể yêu cầu hoàn tiền, quản lý có thể xem xét các trường hợp ngoại lệ...",
+    "successTitle": "Chế độ xem hệ thống đầu tiên của bạn đã sẵn sàng!",
+    "successDesc": "Think4Ever đã tìm thấy 4 dịch vụ, 6 quy trình, 12 phụ thuộc và 8 quy tắc nghiệp vụ.",
+    "openMap": "Mở bản đồ hệ thống →",
     "metaTitle": "Bắt đầu — Chọn quy trình làm việc | Think4Ever",
     "metaDesc": "Chọn lộ trình phù hợp: phân tích dự án hiện có hoặc định nghĩa ý định kinh doanh để bắt đầu xây dựng bản thiết kế sống cùng Think4Ever ngay hôm nay.",
     "kicker": "Chào mừng đến với Think4Ever",
@@ -1336,6 +1352,8 @@
     "zoomedImage": "Xem trước hình ảnh phóng to"
   },
   "contact": {
+    "errorsTitle": "Vui lòng sửa các lỗi bên dưới.",
+    "errorsDesc": "Một số trường bắt buộc đang thiếu hoặc không hợp lệ.",
     "eyebrow": "Liên hệ ngay",
     "titlePrefix": "Cùng nhau ",
     "titleHighlight": "xây dựng.",
@@ -1423,6 +1441,8 @@
     "metaTitle": "Ứng dụng Think4Ever cho Windows, Android và iOS",
     "metaDesc": "Tải xuống Think4Ever cho Windows, Android và iOS. Chạy Think4Ever cục bộ trên thiết bị của quý vị với đầy đủ tính năng như trên nền tảng web.",
     "hero": {
+      "altWindows": "Think4Ever cho Windows: bản đồ khái niệm",
+      "altAndroid": "Think4Ever cho Android: luồng nghiệp vụ",
       "eyebrow": "Ứng dụng Think4Ever",
       "title": "Think4Ever, cài đặt ngay trên thiết bị của quý vị",
       "lead": "Các ứng dụng gốc cho Windows, Android và iOS mang toàn bộ nền tảng Think4Ever lên thiết bị của quý vị. Chạy Think4Ever cục bộ với đầy đủ khả năng như nền tảng web.",
@@ -1861,6 +1881,7 @@
     ]
   },
   "reviewedHandoff": {
+    "customersLink": "Xem cách YogiFi và Insignian Homes xây dựng từ một thiết kế đã được duyệt",
     "eyebrow": "Chào mừng đến với Think4Ever",
     "title": "Quý vị cần thấu hiểu",
     "titleHighlight": "hay thay đổi điều gì?",
@@ -2132,6 +2153,13 @@
     "title": "Thiết kế và xây dựng bằng **bất kỳ ngôn ngữ nào**, cho các nhóm trên toàn thế giới."
   },
   "uiLabels": {
+    "visitYoutube": "Truy cập kênh YouTube của chúng tôi",
+    "visitLinkedin": "Truy cập trang LinkedIn của chúng tôi",
+    "enlarge": "Phóng to",
+    "errorTitle": "Không thể tải trang",
+    "errorDesc": "Đã xảy ra sự cố tạm thời khi tải nội dung này. Hãy thử tải lại hoặc quay về trang chủ.",
+    "errorReload": "Tải lại trang",
+    "errorHome": "Về trang chủ",
     "close": "Đóng",
     "videoPlayer": "Trình phát video",
     "closeVideo": "Đóng video",

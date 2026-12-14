@@ -76,6 +76,7 @@
     "proofLink": "Lue tarinat"
   },
   "nav": {
+    "productionHardeningShort": "Tarkista ja korjaa tekoälyn tuottama koodi",
     "language": "Kieli",
     "product": "Tuote",
     "marketplace": "Marketplace",
@@ -215,6 +216,9 @@
     "watchDemo": "Katso demo"
   },
   "problem": {
+    "layerCode": "Koodi",
+    "layerWorkflows": "Työnkulut",
+    "layerDecisions": "Päätökset",
     "eyebrow": "Kontekstivaje",
     "title": "Tekoäly kirjoittaa koodia nopeammin kuin tiimi ehtii ymmärtää. Jokaisessa sprintissä",
     "card1Tag": "Konteksti nollautuu",
@@ -335,6 +339,7 @@
     "btn": "Analysoi projekti →"
   },
   "footer": {
+    "legal": "Oikeudelliset tiedot ja tietosuoja",
     "privacy": "Tietosuoja",
     "terms": "Ehdot",
     "contact": "Yhteystiedot",
@@ -433,6 +438,9 @@
     "ctaSubtitle": "Yhdistä yksi oikea projekti ja tarkasta järjestelmä koodin takana."
   },
   "designToCodePage": {
+    "coherenceObjectiveTag": "Hyväksytty tavoite",
+    "coherenceObjective": "Hyvitykset pysyvät tarkistettavina ja asiakkaan nähtävillä.",
+    "coherenceBadge": "Hyväksytty blueprint",
     "metaTitle": "Suunnitelmalähtöinen kehitys Claude Codelle | Think4Ever",
     "metaDesc": "Muunna hyväksytty liiketoimintatavoite eläväksi määrittelyksi ja rakenna Think4Everillä tai omalla koodausagentillasi Think MCP:n kautta.",
     "heroEyebrow": "Suunnittelu → Koodi",
@@ -963,6 +971,9 @@
     "ctaSubtitle": "Yhdistä olemassa oleva tietovarasto tai aloita uuden järjestelmän tavoitteesta."
   },
   "resourcesPage": {
+    "blueprintType": "Opas",
+    "blueprintDesc": "Mitkä suunnitteluartefaktit ovat tärkeitä toimituksen kussakin vaiheessa, kenen kannattaa avata mikäkin ja mitä se säästää tiimiltä.",
+    "blueprintLink": "Lue opas",
     "metaTitle": "Think4Ever-resurssit — videot, white paperit ja oppaat",
     "metaDesc": "Tuote-esittelyjä, white papereita ja käytännön ohjeita ohjelmistojen ymmärtämiseen, järjestelmien suunnitteluun ja rakentamiseen jaetulla kontekstilla.",
     "heroEyebrow": "Resurssit",
@@ -1016,6 +1027,7 @@
     "cardCaseStudiesLink": "Lue tarinat"
   },
   "securityPage": {
+    "evalContactBtn": "Ota yhteyttä Think4Everiin",
     "metaTitle": "Think4Ever tietoturva: hallittu agenttikonteksti",
     "metaDesc": "Tarkasta tietovarastopääsy, pidä ihmiset päätöksenteossa mukana, valitse koodaustyökalut ja keskustele yksityisestä käyttöönotosta yritysympäristöissä.",
     "heroEyebrow": "Luottamus ja tietoturva",
@@ -1080,6 +1092,10 @@
     "signIn": "Kirjaudu sisään"
   },
   "onboardingPage": {
+    "intentPlaceholder": "Esimerkki: Asiakkaat voivat pyytää hyvityksiä ja esihenkilöt voivat tarkistaa poikkeukset...",
+    "successTitle": "Ensimmäinen järjestelmänäkymäsi on valmis!",
+    "successDesc": "Think4Ever löysi 4 palvelua, 6 työnkulkua, 12 riippuvuutta ja 8 liiketoimintasääntöä.",
+    "openMap": "Avaa järjestelmäkartta →",
     "metaTitle": "Aloittaminen — valitse työnkulku | Think4Ever",
     "metaDesc": "Valitse polku: analysoi olemassa oleva projekti tai määrittele liiketoimintatavoite elävän blueprintin rakentamisen aloittamiseksi.",
     "kicker": "Tervetuloa Think4Everiin",
@@ -1194,6 +1210,8 @@
     "zoomedImage": "Suurennettu kuvan esikatselu"
   },
   "contact": {
+    "errorsTitle": "Korjaa alla olevat virheet.",
+    "errorsDesc": "Joitakin pakollisia kenttiä puuttuu tai ne ovat virheellisiä.",
     "eyebrow": "Ota yhteyttä",
     "titlePrefix": "Rakennetaan ",
     "titleHighlight": "yhdessä.",
@@ -1281,6 +1299,8 @@
     "metaTitle": "Think4Ever-sovellukset Windowsille, Androidille & iOS:lle",
     "metaDesc": "Lataa Think4Ever Windowsille, Androidille ja iOS:lle. Käytä Think4Everiä paikallisesti samoilla ominaisuuksilla kuin Think4Ever-verkkoalustalla.",
     "hero": {
+      "altWindows": "Think4Ever Windowsille: käsitekartta",
+      "altAndroid": "Think4Ever Androidille: liiketoimintavirrat",
       "eyebrow": "Think4Ever-sovellukset",
       "title": "Think4Ever asennettuna omalle laitteelle",
       "lead": "Natiivisovellukset Windowsille, Androidille ja iOS:lle tuovat koko Think4Ever-alustan omalle laitteelle. Käytä Think4Everiä paikallisesti samoilla ominaisuuksilla kuin verkkoalustalla.",
@@ -1585,6 +1605,7 @@
     ]
   },
   "reviewedHandoff": {
+    "customersLink": "Katso, miten YogiFi ja Insignian Homes rakensivat hyväksytystä suunnitelmasta",
     "eyebrow": "Tervetuloa Think4Everiin",
     "title": "Mitä halutaan ymmärtää",
     "titleHighlight": "tai muuttaa?",
@@ -1856,6 +1877,13 @@
     "title": "Suunnittele ja rakenna **millä kielellä tahansa**, tiimeille ympäri maailmaa."
   },
   "uiLabels": {
+    "visitYoutube": "Käy YouTube-kanavallamme",
+    "visitLinkedin": "Käy LinkedIn-sivullamme",
+    "enlarge": "Suurenna",
+    "errorTitle": "Sivun lataaminen epäonnistui",
+    "errorDesc": "Sisällön latauksessa tapahtui tilapäinen virhe. Yritä ladata sivu uudelleen tai palaa etusivulle.",
+    "errorReload": "Lataa sivu uudelleen",
+    "errorHome": "Palaa etusivulle",
     "close": "Sulje",
     "videoPlayer": "Videosoitin",
     "closeVideo": "Sulje video",

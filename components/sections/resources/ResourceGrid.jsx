@@ -196,7 +196,7 @@ export default function ResourceGrid() {
                         Customer stories
                       </h3>
                       <p className="text-sm text-muted-foreground mb-8 leading-relaxed">
-                        How EY, YogiFi and Insignian Homes design before they build with Think4Ever.
+                        {t('resourcesPage.cardCaseStudiesDesc')}
                       </p>
                     </div>
                     <Link
@@ -204,7 +204,7 @@ export default function ResourceGrid() {
                       className="mt-auto inline-flex items-center gap-2 text-sm font-bold text-primary hover:text-primary/80 transition-colors w-max"
                     >
                       <BookOpen className="w-4 h-4" />
-                      <span>Read stories</span>
+                      <span>{t('resourcesPage.cardCaseStudiesLink')}</span>
                     </Link>
                   </div>
                 </div>
@@ -216,7 +216,7 @@ export default function ResourceGrid() {
                   <div className="relative w-full h-44 overflow-hidden bg-muted">
                     <Image
                       src="/images/tutorials/design-artifacts-guide/concept-ready.jpg"
-                      alt="Putting the Blueprint to Work"
+                      alt={t('nav.tutorialsMenu.designArtifactsGuide.title')}
                       fill
                       className="object-cover group-hover:scale-105 transition-transform duration-500"
                       sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
@@ -226,13 +226,13 @@ export default function ResourceGrid() {
                   <div className="relative z-10 flex flex-col h-full p-6 sm:p-8">
                     <div>
                       <span className="text-[10px] font-extrabold text-foreground bg-muted px-3 py-1 rounded-full uppercase tracking-wider inline-block mb-4 border border-border">
-                        Tutorial Guide
+                        {t('resourcesPage.blueprintType')}
                       </span>
                       <h3 className="text-lg font-bold text-foreground mb-3 group-hover:text-primary transition-colors duration-300">
-                        Putting the Blueprint to Work
+                        {t('nav.tutorialsMenu.designArtifactsGuide.title')}
                       </h3>
                       <p className="text-sm text-muted-foreground mb-8 leading-relaxed">
-                        Which design artifacts matter in each phase of delivery, who should open which one, and what it saves the team.
+                        {t('resourcesPage.blueprintDesc')}
                       </p>
                     </div>
                     <a
@@ -240,7 +240,7 @@ export default function ResourceGrid() {
                       className="mt-auto inline-flex items-center gap-2 text-sm font-bold text-primary hover:text-primary/80 transition-colors w-max"
                     >
                       <BookOpen className="w-4 h-4" />
-                      <span>Read Guide</span>
+                      <span>{t('resourcesPage.blueprintLink')}</span>
                     </a>
                   </div>
                 </div>

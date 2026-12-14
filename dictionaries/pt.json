@@ -76,6 +76,7 @@
     "proofLink": "Leia suas histórias"
   },
   "nav": {
+    "productionHardeningShort": "Audite e corrija código gerado por IA",
     "language": "Idioma",
     "product": "Produto",
     "marketplace": "Marketplace",
@@ -215,6 +216,9 @@
     "watchDemo": "Assistir Demo"
   },
   "problem": {
+    "layerCode": "Código",
+    "layerWorkflows": "Fluxos de trabalho",
+    "layerDecisions": "Decisões",
     "eyebrow": "A lacuna de contexto",
     "title": "A IA escreve código mais rápido do que sua equipe consegue entendê-lo. A cada sprint,",
     "card1Tag": "Reinícios de contexto",
@@ -335,6 +339,7 @@
     "btn": "Analisar um projeto →"
   },
   "footer": {
+    "legal": "Legal e privacidade",
     "privacy": "Privacidade",
     "terms": "Termos",
     "contact": "Contato",
@@ -433,6 +438,9 @@
     "ctaSubtitle": "Conecte um projeto real e revise o sistema por trás do código."
   },
   "designToCodePage": {
+    "coherenceObjectiveTag": "Objetivo aprovado",
+    "coherenceObjective": "Os reembolsos continuam revisáveis e visíveis ao cliente.",
+    "coherenceBadge": "Blueprint aprovado",
     "metaTitle": "Dev Orientado a Specs: Claude Code, Codex, Cursor | T4E",
     "metaDesc": "Transforme a intenção de negócio aprovada em uma especificação viva e construa com a Think4Ever ou seu agente de código via Think MCP.",
     "heroEyebrow": "Design → Código",
@@ -1105,6 +1113,9 @@
     "ctaSubtitle": "Conecte um repositório existente ou comece pelo objetivo de um novo sistema."
   },
   "resourcesPage": {
+    "blueprintType": "Guia tutorial",
+    "blueprintDesc": "Quais artefatos de design importam em cada fase da entrega, quem deve abrir cada um e o que isso poupa à equipe.",
+    "blueprintLink": "Ler guia",
     "metaTitle": "Recursos da Think4Ever — Vídeos, White Papers e Guias",
     "metaDesc": "Demonstrações do produto, white papers e guias práticos para entender software, projetar sistemas e desenvolver com contexto compartilhado.",
     "heroEyebrow": "Recursos",
@@ -1158,6 +1169,7 @@
     "cardCaseStudiesLink": "Ler histórias"
   },
   "securityPage": {
+    "evalContactBtn": "Fale com a Think4Ever",
     "metaTitle": "Confiança e Segurança Think4Ever: Contexto Agêntico",
     "metaDesc": "Revise o acesso a repositórios, mantenha humanos nas decisões, escolha suas ferramentas de código e avalie implantação privada corporativa.",
     "heroEyebrow": "Confiança e Segurança",
@@ -1222,6 +1234,10 @@
     "signIn": "Entrar"
   },
   "onboardingPage": {
+    "intentPlaceholder": "Exemplo: clientes podem solicitar reembolsos e gerentes podem revisar exceções...",
+    "successTitle": "Sua primeira visão do sistema está pronta!",
+    "successDesc": "A Think4Ever encontrou 4 serviços, 6 fluxos de trabalho, 12 dependências e 8 regras de negócio.",
+    "openMap": "Abrir mapa do sistema →",
     "metaTitle": "Primeiros Passos — Escolha Seu Fluxo | Think4Ever",
     "metaDesc": "Escolha seu caminho: analise um projeto existente ou defina a intenção de negócio para começar a construir seu blueprint vivo na Think4Ever.",
     "kicker": "Boas-vindas à Think4Ever",
@@ -1336,6 +1352,8 @@
     "zoomedImage": "Visualização ampliada da imagem"
   },
   "contact": {
+    "errorsTitle": "Corrija os erros abaixo.",
+    "errorsDesc": "Alguns campos obrigatórios estão ausentes ou são inválidos.",
     "eyebrow": "Entre em Contato",
     "titlePrefix": "Vamos construir ",
     "titleHighlight": "juntos.",
@@ -1423,6 +1441,8 @@
     "metaTitle": "Apps da Think4Ever para Windows, Android e iOS",
     "metaDesc": "Baixe a Think4Ever para Windows, Android e iOS. Execute a plataforma localmente com os mesmos recursos da plataforma web da Think4Ever.",
     "hero": {
+      "altWindows": "Think4Ever para Windows: mapa de conceitos",
+      "altAndroid": "Think4Ever para Android: fluxos de negócio",
       "eyebrow": "Aplicativos Think4Ever",
       "title": "Think4Ever, instalada no seu dispositivo",
       "lead": "Aplicativos nativos para Windows, Android e iOS trazem toda a plataforma Think4Ever para o seu dispositivo. Use a Think4Ever localmente com os mesmos recursos da versão web.",
@@ -1861,6 +1881,7 @@
     ]
   },
   "reviewedHandoff": {
+    "customersLink": "Veja como a YogiFi e a Insignian Homes construíram a partir de um design aprovado",
     "eyebrow": "Boas-vindas à Think4Ever",
     "title": "O que você precisa entender",
     "titleHighlight": "ou alterar?",
@@ -2132,6 +2153,13 @@
     "title": "Projete e crie em **qualquer idioma**, para equipes do mundo todo."
   },
   "uiLabels": {
+    "visitYoutube": "Visite nosso canal no YouTube",
+    "visitLinkedin": "Visite nossa página no LinkedIn",
+    "enlarge": "Ampliar",
+    "errorTitle": "Não foi possível carregar a página",
+    "errorDesc": "Ocorreu um problema temporário ao carregar este conteúdo. Tente recarregar ou volte para o início.",
+    "errorReload": "Recarregar página",
+    "errorHome": "Voltar ao início",
     "close": "Fechar",
     "videoPlayer": "Reprodutor de vídeo",
     "closeVideo": "Fechar vídeo",

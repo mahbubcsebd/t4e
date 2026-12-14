@@ -202,7 +202,7 @@ export default function AppsScreenshots() {
                     <div className="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity duration-200 flex items-center justify-center">
                       <div className="px-3.5 py-1.5 rounded-full bg-white/90 text-foreground text-xs font-bold flex items-center gap-1.5 shadow-lg backdrop-blur-sm">
                         <ZoomIn className="w-4 h-4 text-primary" />
-                        <span>Enlarge</span>
+                        <span>{t('uiLabels.enlarge')}</span>
                       </div>
                     </div>
                   </div>

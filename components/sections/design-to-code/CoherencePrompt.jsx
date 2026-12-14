@@ -57,17 +57,17 @@ export default function CoherencePrompt() {
                         <Target className="w-4 h-4 text-foreground" />
                       </div>
                       <small className="text-[9px] font-extrabold text-foreground uppercase block leading-none">
-                        Approved Objective
+                        {t('designToCodePage.coherenceObjectiveTag')}
                       </small>
                     </div>
 
                     <strong className="text-xs sm:text-sm font-bold text-foreground block leading-snug mb-4">
-                      Refunds remain reviewable and customer-visible.
+                      {t('designToCodePage.coherenceObjective')}
                     </strong>
                   </div>
 
                   <span className="inline-flex w-max items-center gap-1.5 bg-muted text-foreground border border-border text-[9px] font-bold px-2.5 py-1 rounded-md shadow-sm">
-                    Approved blueprint
+                    {t('designToCodePage.coherenceBadge')}
                   </span>
                 </div>
 

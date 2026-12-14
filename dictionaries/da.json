@@ -76,6 +76,7 @@
     "proofLink": "Læs deres kundehistorier"
   },
   "nav": {
+    "productionHardeningShort": "Gennemgå og ret AI-genereret kode",
     "language": "Sprog",
     "product": "Produkt",
     "marketplace": "Marketplace",
@@ -215,6 +216,9 @@
     "watchDemo": "Se demo"
   },
   "problem": {
+    "layerCode": "Kode",
+    "layerWorkflows": "Workflows",
+    "layerDecisions": "Beslutninger",
     "eyebrow": "Kontekstkløften",
     "title": "AI skriver kode hurtigere, end dit team kan nå at forstå den. Med hvert sprint,",
     "card1Tag": "Kontekst nulstilles",
@@ -335,6 +339,7 @@
     "btn": "Analyser et projekt →"
   },
   "footer": {
+    "legal": "Jura og privatliv",
     "privacy": "Privatliv",
     "terms": "Vilkår",
     "contact": "Kontakt",
@@ -433,6 +438,9 @@
     "ctaSubtitle": "Forbind ét rigtigt projekt og gennemgå systemet bag koden."
   },
   "designToCodePage": {
+    "coherenceObjectiveTag": "Godkendt mål",
+    "coherenceObjective": "Refunderinger forbliver til at gennemgå og synlige for kunden.",
+    "coherenceBadge": "Godkendt blueprint",
     "metaTitle": "Spec-drevet udvikling til Claude Code, Codex og Cursor",
     "metaDesc": "Omdan godkendt forretningshensigt til en levende specifikation, og byg med Think4Ever eller din egen kodningsagent via Think MCP.",
     "heroEyebrow": "Design → Kode",
@@ -1105,6 +1113,9 @@
     "ctaSubtitle": "Forbind et eksisterende repository eller begynd med målet for et nyt system."
   },
   "resourcesPage": {
+    "blueprintType": "Vejledning",
+    "blueprintDesc": "Hvilke designartefakter der er vigtige i hver fase af leveringen, hvem der bør åbne hvilke, og hvad det sparer teamet.",
+    "blueprintLink": "Læs vejledningen",
     "metaTitle": "Think4Ever Ressourcer — Produktvideoer, whitepapers & guides",
     "metaDesc": "Produktdemonstrationer, whitepapers og praktiske vejledninger til at forstå software, designe systemer og bygge med fælles kontekst.",
     "heroEyebrow": "Ressourcer",
@@ -1158,6 +1169,7 @@
     "cardCaseStudiesLink": "Læs historier"
   },
   "securityPage": {
+    "evalContactBtn": "Kontakt Think4Ever",
     "metaTitle": "Think4Ever Tillid & Sikkerhed: Kontrolleret agentkontekst",
     "metaDesc": "Gennemgå repository-adgang, hold mennesker i beslutningsloopet, vælg dine kodningsværktøjer og drøft privat udrulning til enterprise-miljøer.",
     "heroEyebrow": "Tillid & Sikkerhed",
@@ -1222,6 +1234,10 @@
     "signIn": "Log ind"
   },
   "onboardingPage": {
+    "intentPlaceholder": "Eksempel: Kunder kan anmode om refunderinger, og ledere kan gennemgå undtagelser...",
+    "successTitle": "Din første systemvisning er klar!",
+    "successDesc": "Think4Ever fandt 4 tjenester, 6 workflows, 12 afhængigheder og 8 forretningsregler.",
+    "openMap": "Åbn systemkort →",
     "metaTitle": "Kom i gang — Vælg din arbejdsgang | Think4Ever",
     "metaDesc": "Vælg din vej: analyser et eksisterende projekt eller definer forretningshensigt for at begynde at bygge dit levende blueprint.",
     "kicker": "Velkommen til Think4Ever",
@@ -1336,6 +1352,8 @@
     "zoomedImage": "Forstørret billedforhåndsvisning"
   },
   "contact": {
+    "errorsTitle": "Ret fejlene nedenfor.",
+    "errorsDesc": "Nogle obligatoriske felter mangler eller er ugyldige.",
     "eyebrow": "Kontakt os",
     "titlePrefix": "Lad os bygge ",
     "titleHighlight": "sammen.",
@@ -1423,6 +1441,8 @@
     "metaTitle": "Think4Ever-apps til Windows, Android og iOS",
     "metaDesc": "Download Think4Ever til Windows, Android og iOS. Kør Think4Ever lokalt med de samme funktioner som Think4Evers webplatform.",
     "hero": {
+      "altWindows": "Think4Ever til Windows: konceptkort",
+      "altAndroid": "Think4Ever til Android: forretningsflows",
       "eyebrow": "Think4Ever-apps",
       "title": "Think4Ever, installeret på din enhed",
       "lead": "Native apps til Windows, Android og iOS bringer hele Think4Ever-platformen direkte til din egen enhed. Kør Think4Ever lokalt med de samme muligheder som webplatformen.",
@@ -1861,6 +1881,7 @@
     ]
   },
   "reviewedHandoff": {
+    "customersLink": "Se, hvordan YogiFi og Insignian Homes byggede ud fra et godkendt design",
     "eyebrow": "Velkommen til Think4Ever",
     "title": "Hvad har du brug for at forstå",
     "titleHighlight": "eller ændre?",
@@ -2132,6 +2153,13 @@
     "title": "Design og byg på **ethvert sprog**, til teams over hele verden."
   },
   "uiLabels": {
+    "visitYoutube": "Besøg vores YouTube-kanal",
+    "visitLinkedin": "Besøg vores LinkedIn-side",
+    "enlarge": "Forstør",
+    "errorTitle": "Siden kunne ikke indlæses",
+    "errorDesc": "Der opstod et midlertidigt problem under indlæsning af dette indhold. Prøv at genindlæse siden, eller gå tilbage til forsiden.",
+    "errorReload": "Genindlæs siden",
+    "errorHome": "Tilbage til forsiden",
     "close": "Luk",
     "videoPlayer": "Videoafspiller",
     "closeVideo": "Luk video",

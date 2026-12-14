@@ -133,8 +133,8 @@ export default function Header() {
       icon: <Puzzle className="w-4 h-4 text-foreground" />,
     },
     {
-      title: 'Customer stories',
-      desc: 'How EY, YogiFi, Insignian Homes and a security analyst design before they build with Think4Ever.',
+      title: t('resourcesPage.cardCaseStudiesTitle'),
+      desc: t('resourcesPage.cardCaseStudiesDesc'),
       href: localizeHref('/customers'),
       icon: <Users className="w-4 h-4 text-foreground" />,
     },
@@ -522,10 +522,10 @@ export default function Header() {
                 </div>
                 <div>
                   <div className="text-xs font-bold text-foreground group-hover/item:text-primary">
-                    Production Hardening
+                    {t('nav.docsMenu.productionHardeningTitle')}
                   </div>
                   <p className="text-[10px] text-muted-foreground mt-0.5">
-                    Audit & fix AI-generated code
+                    {t('nav.productionHardeningShort')}
                   </p>
                 </div>
               </Link>
@@ -892,7 +892,7 @@ export default function Header() {
                         }}
                         className="text-[13px] font-medium text-muted-foreground hover:text-primary transition-colors cursor-pointer"
                       >
-                        Production Hardening
+                        {t('nav.docsMenu.productionHardeningTitle')}
                       </Link>
                     </div>
 </Collapse>

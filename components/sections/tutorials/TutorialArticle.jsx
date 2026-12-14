@@ -116,7 +116,7 @@ export const TutorialArticle = ({ tutorial, children }) => {
             <div className="relative w-full h-[85vh] flex items-center justify-center">
               <Image
                 src={zoomedImgSrc}
-                alt="Zoomed image"
+                alt={t("uiLabels.zoomedImage")}
                 fill
                 className="object-contain"
               />

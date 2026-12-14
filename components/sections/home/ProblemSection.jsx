@@ -95,7 +95,7 @@ export default function ProblemSection() {
                     <div className="p-2 bg-muted text-foreground rounded-lg border border-border shrink-0">
                       <FileCode className="w-4 h-4" />
                     </div>
-                    <span className="text-xs font-bold text-foreground">Code</span>
+                    <span className="text-xs font-bold text-foreground">{t("problem.layerCode")}</span>
                   </div>
                   
                   {/* Layer 2: Workflows */}
@@ -103,7 +103,7 @@ export default function ProblemSection() {
                     <div className="p-2 bg-indigo-50 text-indigo-500 rounded-lg border border-indigo-200 shrink-0">
                       <Workflow className="w-4 h-4" />
                     </div>
-                    <span className="text-xs font-bold text-foreground">Workflows</span>
+                    <span className="text-xs font-bold text-foreground">{t("problem.layerWorkflows")}</span>
                   </div>
                   
                   {/* Layer 3: Decisions */}
@@ -111,7 +111,7 @@ export default function ProblemSection() {
                     <div className="p-2 bg-slate-100 text-slate-500 rounded-lg border border-slate-200 shrink-0">
                       <Users className="w-4 h-4" />
                     </div>
-                    <span className="text-xs font-bold text-foreground">Decisions</span>
+                    <span className="text-xs font-bold text-foreground">{t("problem.layerDecisions")}</span>
                   </div>
                 </div>
               </div>

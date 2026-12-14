@@ -90,7 +90,7 @@ export default function ReviewedHandoff() {
                 href="/customers/"
                 className="inline-flex items-center gap-2 text-sm font-bold text-primary hover:underline group"
               >
-                <span>See how YogiFi and Insignian Homes built from an approved design</span>
+                <span>{t("reviewedHandoff.customersLink")}</span>
                 <ArrowRight className="w-4 h-4 group-hover:translate-x-1 rtl:rotate-180 rtl:group-hover:-translate-x-1 transition-transform" />
               </Link>
             </div>

@@ -76,6 +76,7 @@
     "proofLink": "Baca kisah mereka"
   },
   "nav": {
+    "productionHardeningShort": "Audit dan perbaiki kode buatan AI",
     "language": "Bahasa",
     "product": "Produk",
     "marketplace": "Marketplace",
@@ -215,6 +216,9 @@
     "watchDemo": "Tonton Demo"
   },
   "problem": {
+    "layerCode": "Kode",
+    "layerWorkflows": "Alur kerja",
+    "layerDecisions": "Keputusan",
     "eyebrow": "Celah konteks",
     "title": "AI menulis kode lebih cepat daripada kemampuan tim Anda memahaminya. Di setiap sprint,",
     "card1Tag": "Konteks tereset",
@@ -335,6 +339,7 @@
     "btn": "Analisis proyek →"
   },
   "footer": {
+    "legal": "Hukum & Privasi",
     "privacy": "Privasi",
     "terms": "Ketentuan",
     "contact": "Kontak",
@@ -433,6 +438,9 @@
     "ctaSubtitle": "Hubungkan satu proyek nyata dan tinjau sistem di balik kodenya."
   },
   "designToCodePage": {
+    "coherenceObjectiveTag": "Tujuan yang disetujui",
+    "coherenceObjective": "Pengembalian dana tetap dapat ditinjau dan terlihat oleh pelanggan.",
+    "coherenceBadge": "Blueprint yang disetujui",
     "metaTitle": "Pengembangan Berbasis Spec: Claude Code, Codex, Cursor",
     "metaDesc": "Ubah niat bisnis yang disetujui menjadi spesifikasi hidup, lalu bangun bersama Think4Ever atau agen koding Anda lewat Think MCP.",
     "heroEyebrow": "Desain → Kode",
@@ -1105,6 +1113,9 @@
     "ctaSubtitle": "Hubungkan repositori yang ada atau mulai dari tujuan sistem baru."
   },
   "resourcesPage": {
+    "blueprintType": "Panduan tutorial",
+    "blueprintDesc": "Artefak desain mana yang penting di setiap fase pengiriman, siapa yang sebaiknya membuka yang mana, dan apa yang dihemat tim.",
+    "blueprintLink": "Baca panduan",
     "metaTitle": "Sumber Daya Think4Ever — Video Produk & Panduan",
     "metaDesc": "Demonstrasi produk, white paper, dan panduan praktis untuk memahami perangkat lunak, merancang sistem, dan membangun dengan konteks bersama.",
     "heroEyebrow": "Sumber daya",
@@ -1158,6 +1169,7 @@
     "cardCaseStudiesLink": "Baca kisah"
   },
   "securityPage": {
+    "evalContactBtn": "Hubungi Think4Ever",
     "metaTitle": "Kepercayaan & Keamanan Think4Ever — Konteks Terkendali AI",
     "metaDesc": "Tinjau akses repositori, jaga manusia tetap dalam putaran keputusan, pilih alat koding Anda, dan bahas deployment privat untuk lingkungan enterprise.",
     "heroEyebrow": "Kepercayaan & Keamanan",
@@ -1222,6 +1234,10 @@
     "signIn": "Masuk"
   },
   "onboardingPage": {
+    "intentPlaceholder": "Contoh: pelanggan dapat meminta pengembalian dana, manajer dapat meninjau pengecualian...",
+    "successTitle": "Tampilan sistem pertama Anda sudah siap!",
+    "successDesc": "Think4Ever menemukan 4 layanan, 6 alur kerja, 12 dependensi, dan 8 aturan bisnis.",
+    "openMap": "Buka peta sistem →",
     "metaTitle": "Mulai — Pilih Alur Kerja Anda | Think4Ever",
     "metaDesc": "Pilih jalur Anda: analisis proyek yang sudah ada atau tentukan niat bisnis untuk mulai membangun blueprint hidup Anda bersama tim.",
     "kicker": "Selamat datang di Think4Ever",
@@ -1336,6 +1352,8 @@
     "zoomedImage": "Pratinjau gambar diperbesar"
   },
   "contact": {
+    "errorsTitle": "Perbaiki kesalahan di bawah ini.",
+    "errorsDesc": "Beberapa kolom wajib belum diisi atau tidak valid.",
     "eyebrow": "Hubungi Kami",
     "titlePrefix": "Mari membangun ",
     "titleHighlight": "bersama.",
@@ -1423,6 +1441,8 @@
     "metaTitle": "Aplikasi Think4Ever untuk Windows, Android, dan iOS",
     "metaDesc": "Unduh Think4Ever untuk Windows, Android, dan iOS. Jalankan Think4Ever secara lokal dengan kemampuan yang sama seperti platform web.",
     "hero": {
+      "altWindows": "Think4Ever untuk Windows: peta konsep",
+      "altAndroid": "Think4Ever untuk Android: alur bisnis",
       "eyebrow": "Aplikasi Think4Ever",
       "title": "Think4Ever, terpasang di perangkat Anda",
       "lead": "Aplikasi native untuk Windows, Android, dan iOS menghadirkan seluruh platform Think4Ever ke perangkat Anda sendiri. Jalankan Think4Ever secara lokal, dengan kemampuan yang sama seperti platform web.",
@@ -1861,6 +1881,7 @@
     ]
   },
   "reviewedHandoff": {
+    "customersLink": "Lihat bagaimana YogiFi dan Insignian Homes membangun dari desain yang disetujui",
     "eyebrow": "Selamat datang di Think4Ever",
     "title": "Apa yang perlu Anda pahami",
     "titleHighlight": "atau ubah?",
@@ -2132,6 +2153,13 @@
     "title": "Rancang dan bangun dalam **bahasa apa pun**, untuk tim di seluruh dunia."
   },
   "uiLabels": {
+    "visitYoutube": "Kunjungi kanal YouTube kami",
+    "visitLinkedin": "Kunjungi halaman LinkedIn kami",
+    "enlarge": "Perbesar",
+    "errorTitle": "Halaman tidak dapat dimuat",
+    "errorDesc": "Terjadi masalah sementara saat memuat konten ini. Coba muat ulang atau kembali ke beranda.",
+    "errorReload": "Muat ulang halaman",
+    "errorHome": "Kembali ke beranda",
     "close": "Tutup",
     "videoPlayer": "Pemutar video",
     "closeVideo": "Tutup video",

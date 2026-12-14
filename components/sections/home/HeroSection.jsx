@@ -77,7 +77,7 @@ export default function HeroSection() {
               {/* Integrations */}
               <div className="mt-8 flex flex-col items-center lg:items-start w-full max-md:hidden">
                 <div className="w-full h-[1px] bg-border/50 mb-5"></div>
-                <Eyebrow className="mb-4">Integrations</Eyebrow>
+                <Eyebrow className="mb-4">{t("nav.integrations")}</Eyebrow>
                 <CodingToolPills
                   variant="light"
                   className="justify-center lg:justify-start"

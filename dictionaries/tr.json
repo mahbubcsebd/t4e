@@ -76,6 +76,7 @@
     "proofLink": "Hikâyelerini okuyun"
   },
   "nav": {
+    "productionHardeningShort": "Yapay zekâ üretimi kodu denetle ve düzelt",
     "language": "Dil",
     "product": "Ürün",
     "marketplace": "Marketplace",
@@ -215,6 +216,9 @@
     "watchDemo": "Demoyu izleyin"
   },
   "problem": {
+    "layerCode": "Kod",
+    "layerWorkflows": "İş akışları",
+    "layerDecisions": "Kararlar",
     "eyebrow": "Bağlam boşluğu",
     "title": "Yapay zekâ, ekibinizin anlayabileceğinden daha hızlı kod yazıyor. Her sprintte",
     "card1Tag": "Bağlam sıfırlanır",
@@ -335,6 +339,7 @@
     "btn": "Bir projeyi analiz edin →"
   },
   "footer": {
+    "legal": "Yasal ve Gizlilik",
     "privacy": "Gizlilik",
     "terms": "Koşullar",
     "contact": "İletişim",
@@ -433,6 +438,9 @@
     "ctaSubtitle": "Gerçek bir projeyi bağlayın ve kodun arkasındaki sistemi gözden geçirin."
   },
   "designToCodePage": {
+    "coherenceObjectiveTag": "Onaylı hedef",
+    "coherenceObjective": "İadeler incelenebilir ve müşteri tarafından görülebilir kalır.",
+    "coherenceBadge": "Onaylı plan",
     "metaTitle": "Claude Code, Codex ve Cursor için Spesifikasyon Odaklı Geliştirme",
     "metaDesc": "Onaylanmış iş niyetini canlı bir spesifikasyona dönüştürün, ardından Think4Ever veya kendi kodlama ajanınızla Think MCP üzerinden oluşturun.",
     "heroEyebrow": "Tasarımdan koda",
@@ -1105,6 +1113,9 @@
     "ctaSubtitle": "Mevcut bir depoyu bağlayın veya yeni bir sistemin hedefiyle başlayın."
   },
   "resourcesPage": {
+    "blueprintType": "Eğitim rehberi",
+    "blueprintDesc": "Teslimatın her aşamasında hangi tasarım çıktılarının önemli olduğu, hangisini kimin açması gerektiği ve ekibe neler kazandırdığı.",
+    "blueprintLink": "Rehberi oku",
     "metaTitle": "Think4Ever Kaynaklar: Ürün Videoları, Teknik Raporlar ve Kılavuzlar",
     "metaDesc": "Yazılımı anlamak, sistemleri tasarlamak ve ortak bağlamla oluşturmak için ürün tanıtımları, teknik raporlar ve pratik rehberlik.",
     "heroEyebrow": "Kaynaklar",
@@ -1158,6 +1169,7 @@
     "cardCaseStudiesLink": "Hikâyeleri okuyun"
   },
   "securityPage": {
+    "evalContactBtn": "Think4Ever ile iletişime geçin",
     "metaTitle": "Think4Ever Güven ve Güvenlik: Kontrollü Bağlam",
     "metaDesc": "Depo erişimini gözden geçirin, kararlarda insanı döngüde tutun, kodlama araçlarınızı seçin ve kurumsal ortamlar için özel dağıtımı görüşün.",
     "heroEyebrow": "Güven ve Güvenlik",
@@ -1222,6 +1234,10 @@
     "signIn": "Giriş yapın"
   },
   "onboardingPage": {
+    "intentPlaceholder": "Örnek: Müşteriler iade talep edebilir, yöneticiler istisnaları inceleyebilir...",
+    "successTitle": "İlk sistem görünümünüz hazır!",
+    "successDesc": "Think4Ever 4 hizmet, 6 iş akışı, 12 bağımlılık ve 8 iş kuralı buldu.",
+    "openMap": "Sistem haritasını aç →",
     "metaTitle": "Başlarken: İş Akışınızı Seçin | Think4Ever",
     "metaDesc": "Yolunuzu seçin: mevcut bir projeyi analiz edin veya canlı planınızı oluşturmaya başlamak için iş niyetini tanımlayın.",
     "kicker": "Think4Ever'a hoş geldiniz",
@@ -1336,6 +1352,8 @@
     "zoomedImage": "Yakınlaştırılmış görsel önizlemesi"
   },
   "contact": {
+    "errorsTitle": "Lütfen aşağıdaki hataları düzeltin.",
+    "errorsDesc": "Bazı zorunlu alanlar eksik veya geçersiz.",
     "eyebrow": "İletişime Geçin",
     "titlePrefix": "Birlikte ",
     "titleHighlight": "oluşturalım.",
@@ -1423,6 +1441,8 @@
     "metaTitle": "Windows, Android ve iOS için Think4Ever Uygulamaları",
     "metaDesc": "Think4Ever'ı Windows, Android ve iOS için indirin. Think4Ever'ı yerel olarak, Think4Ever web platformuyla aynı yeteneklerle çalıştırın.",
     "hero": {
+      "altWindows": "Windows için Think4Ever: kavram haritası",
+      "altAndroid": "Android için Think4Ever: iş akışları",
       "eyebrow": "Think4Ever uygulamaları",
       "title": "Think4Ever, cihazınıza kurulu",
       "lead": "Windows, Android ve iOS için yerel uygulamalar, Think4Ever platformunun tamamını kendi cihazınıza getirir. Think4Ever'ı yerel olarak, web platformuyla aynı yeteneklerle çalıştırın.",
@@ -1861,6 +1881,7 @@
     ]
   },
   "reviewedHandoff": {
+    "customersLink": "YogiFi ve Insignian Homes'un onaylı bir tasarımdan nasıl inşa ettiğini görün",
     "eyebrow": "Think4Ever'a hoş geldiniz",
     "title": "Neyi anlamanız",
     "titleHighlight": "veya değiştirmeniz gerekiyor?",
@@ -2132,6 +2153,13 @@
     "title": "**Her dilde** tasarlayın ve geliştirin, dünya genelindeki ekipler için."
   },
   "uiLabels": {
+    "visitYoutube": "YouTube kanalımızı ziyaret edin",
+    "visitLinkedin": "LinkedIn sayfamızı ziyaret edin",
+    "enlarge": "Büyüt",
+    "errorTitle": "Sayfa yüklenemedi",
+    "errorDesc": "Bu içerik yüklenirken geçici bir sorun oluştu. Lütfen sayfayı yenileyin veya ana sayfaya dönün.",
+    "errorReload": "Sayfayı yenile",
+    "errorHome": "Ana sayfaya dön",
     "close": "Kapat",
     "videoPlayer": "Video oynatıcı",
     "closeVideo": "Videoyu kapat",

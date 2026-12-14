@@ -67,7 +67,7 @@ export default function EnterpriseEvaluation() {
                   asChild
                   className="w-full text-sm shadow-lg shadow-primary/25 hover:shadow-xl hover:shadow-primary/25 hover:-translate-y-0.5 transition-all"
                 >
-                  <Link href="/contact-us/">Contact Think4Ever</Link>
+                  <Link href="/contact-us/">{t('securityPage.evalContactBtn')}</Link>
                 </Button>
               </div>
             </div>

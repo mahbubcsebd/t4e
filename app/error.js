@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect } from "react";
+import { useLanguage } from "@/context/LanguageContext";
 import Header from "@/components/layout/Header";
 import Footer from "@/components/layout/Footer";
 import Container from "@/components/layout/Container";
@@ -8,6 +9,7 @@ import SectionCard from "@/components/layout/SectionCard";
 import { AlertCircle, RotateCcw, Home } from "lucide-react";
 import Link from "@/components/ui/AppLink";
 export default function ErrorBoundary({ error, reset }) {
+  const { t } = useLanguage();
   useEffect(() => {
     console.error("Application error:", error);
 
@@ -48,10 +50,10 @@ export default function ErrorBoundary({ error, reset }) {
               </div>
             </div>
             <h1 className="text-2xl sm:text-3xl font-extrabold text-foreground mb-3">
-              Unable to load page
+              {t("uiLabels.errorTitle")}
             </h1>
             <p className="text-sm text-muted-foreground mb-8 leading-relaxed">
-              We encountered a temporary issue while loading this content. Please try reloading or head back home.
+              {t("uiLabels.errorDesc")}
             </p>
             <div className="flex flex-col sm:flex-row gap-3 justify-center">
               <button
@@ -59,14 +61,14 @@ export default function ErrorBoundary({ error, reset }) {
                 className="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-full bg-primary text-primary-foreground font-bold text-sm hover:bg-primary/90 transition-colors shadow-sm"
               >
                 <RotateCcw className="w-4 h-4" />
-                <span>Reload page</span>
+                <span>{t("uiLabels.errorReload")}</span>
               </button>
               <Link
                 href="/"
                 className="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-full bg-muted border border-border text-foreground font-bold text-sm hover:bg-muted/80 transition-colors"
               >
                 <Home className="w-4 h-4" />
-                <span>Return home</span>
+                <span>{t("uiLabels.errorHome")}</span>
               </Link>
             </div>
           </Container>

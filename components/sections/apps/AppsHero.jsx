@@ -63,7 +63,7 @@ export default function AppsHero() {
                 <div className="relative overflow-hidden rounded-t-lg bg-black aspect-[16/10] border border-slate-800">
                   <Image
                     src="/images/apps/win-2.png"
-                    alt="Think4Ever for Windows concept map"
+                    alt={t('appsPage.hero.altWindows')}
                     fill
                     sizes="(max-width: 768px) 100vw, 600px"
                     priority
@@ -89,7 +89,7 @@ export default function AppsHero() {
                 <div className="relative overflow-hidden rounded-[20px] sm:rounded-[24px] aspect-[9/19] bg-black border border-slate-900">
                   <Image
                     src="/images/apps/android-phone-1.png"
-                    alt="Think4Ever for Android business flows"
+                    alt={t('appsPage.hero.altAndroid')}
                     fill
                     sizes="180px"
                     priority
