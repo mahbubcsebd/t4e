@@ -23,6 +23,8 @@ import {
 } from "lucide-react";
 import CenterCarousel from "./CenterCarousel";
 
+// Copy lives in dictionaries (productModel.carousel, same order); the English
+// title/description here are only a fallback.
 const carouselItems = [
   {
     title: "Screens & Navigation",
@@ -157,6 +159,11 @@ const carouselItems = [
 
 export default function ProductModelSection() {
   const { t } = useLanguage();
+  const localizedCopy = t("productModel.carousel");
+  const items = carouselItems.map((item, idx) => ({
+    ...item,
+    ...(Array.isArray(localizedCopy) ? localizedCopy[idx] : null),
+  }));
 
   return (
     <section className="py-6 md:py-8 lg:py-12 " id="product">
@@ -223,7 +230,7 @@ export default function ProductModelSection() {
                   <div className="absolute inset-0 bg-primary blur-2xl opacity-10 rounded-xl"></div>
 
                   <div className="gemini-card rounded-xl p-8 relative overflow-hidden group flex-1 flex flex-col items-center justify-center min-h-[400px]">
-                    <CenterCarousel items={carouselItems} />
+                    <CenterCarousel items={items} />
                   </div>
                 </div>
               </div>

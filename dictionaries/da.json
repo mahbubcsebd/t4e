@@ -242,7 +242,28 @@
     "persp4Title": "Tjenester, API'er og informationsstrømme",
     "centerTag": "LEVENDE BLUEPRINT",
     "centerTitle": "Fælles kontekst, der følger systemet.",
-    "titleHighlight": "Alle perspektiver."
+    "titleHighlight": "Alle perspektiver.",
+    "carousel": [
+      { "title": "Skærme og navigation", "description": "Alle skærme i din applikation på ét visuelt kort, med navigationsstierne imellem dem. Klik senere på en skærm for at finpudse den eller designe dens brugerflade." },
+      { "title": "Forretningsflows", "description": "Trin-for-trin-flows, der viser, hvordan arbejdet bevæger sig gennem din app (bookinger, godkendelser, eskaleringer), så alle er enige om processen, før den bygges." },
+      { "title": "Dataobjekter", "description": "Din komplette datamodel: hver enhed med sine felter og relationerne mellem objekter. Den bliver senere til den rigtige database." },
+      { "title": "Roller og tilladelser", "description": "Hvem der kan se og gøre hvad: hver brugerrolle med sine adgangsrettigheder, knyttet til skærme og handlinger." },
+      { "title": "Forretningsregler", "description": "De politikker og begrænsninger, din applikation håndhæver automatisk: valideringer, grænser, beregninger og betingelser." },
+      { "title": "Integrationer", "description": "De eksterne systemer, din app taler med (betalinger, e-mail, beskeder, tredjeparts-API'er), og hvor hvert enkelt forbindes." },
+      { "title": "Funktionel arkitektur", "description": "Et overblikdokument i plakatformat over hele løsningen, genereret automatisk lige efter dit koncept og klar til at dele med dit team." },
+      { "title": "API-endpoints", "description": "Servicekontrakten: hvert API-endpoint med metode, sti, forespørgsel og svar, broen mellem dine skærme og dine data." },
+      { "title": "Tilstand og livscyklus", "description": "Hvordan centrale objekter bevæger sig mellem tilstande (en booking fra anmodet til bekræftet til gennemført), med overgangene og hvem der kan udløse dem." },
+      { "title": "Events og jobs", "description": "Maskineriet i baggrunden: planlagte jobs, notifikationer og eventdrevne reaktioner, der holder appen i gang, uden at nogen klikker." },
+      { "title": "Krav", "description": "Definér dit MVP's (Minimum Viable Product) funktioner og brugerroller." },
+      { "title": "Koncept", "description": "Opdeler dine krav i individuelle konceptblokke." },
+      { "title": "UI-designs", "description": "Se og interager med de genererede UI-designs til dine koncepter." },
+      { "title": "Konceptoversigt", "description": "Overblik over systemet" },
+      { "title": "Miljø og konfiguration", "description": "Systemets miljø- og konfigurationsparametre" },
+      { "title": "Softwaredokumentation", "description": "Administrér kravdokumentationen til dit projekt." },
+      { "title": "MCP-forbindelse og værktøjer", "description": "Forbind AI-klienter til denne platform via Model Context Protocol" },
+      { "title": "MCP: værktøjer og test", "description": "Forbind AI-klienter til denne platform via Model Context Protocol" },
+      { "title": "Kort over projektstruktur", "description": "Helhedsorienteret overblik over hele projektet" }
+    ]
   },
   "values": {
     "card1Tag": "Klarhed",

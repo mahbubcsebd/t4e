@@ -242,7 +242,28 @@
     "persp4Title": "Palvelut, API:t ja tietovirrat",
     "centerTag": "ELÄVÄ BLUEPRINT",
     "centerTitle": "Jaettu konteksti, joka pysyy järjestelmän mukana.",
-    "titleHighlight": "Kaikki näkökulmat."
+    "titleHighlight": "Kaikki näkökulmat.",
+    "carousel": [
+      { "title": "Näkymät ja navigointi", "description": "Sovelluksen kaikki näkymät yhdellä visuaalisella kartalla, niiden väliset navigointipolut mukaan lukien. Voit myöhemmin napsauttaa mitä tahansa näkymää hioaksesi sitä tai suunnitellaksesi sen käyttöliittymän." },
+      { "title": "Liiketoimintavirrat", "description": "Vaihe vaiheelta etenevät virrat, jotka näyttävät, miten työ kulkee sovelluksessa (varaukset, hyväksynnät, eskaloinnit), jotta kaikki ovat yhtä mieltä prosessista ennen rakentamista." },
+      { "title": "Tietoobjektit", "description": "Täydellinen tietomalli: jokainen entiteetti kenttineen ja objektien väliset suhteet. Siitä tulee myöhemmin varsinainen tietokanta." },
+      { "title": "Roolit ja käyttöoikeudet", "description": "Kuka voi nähdä ja tehdä mitäkin: jokainen käyttäjärooli oikeuksineen, yhdistettynä näkymiin ja toimintoihin." },
+      { "title": "Liiketoimintasäännöt", "description": "Käytännöt ja rajoitteet, joita sovellus noudattaa automaattisesti: validoinnit, rajat, laskennat ja ehdot." },
+      { "title": "Integraatiot", "description": "Ulkoiset järjestelmät, joiden kanssa sovellus kommunikoi (maksut, sähköposti, viestintä, kolmansien osapuolten rajapinnat), ja kunkin liitäntäkohta." },
+      { "title": "Toiminnallinen arkkitehtuuri", "description": "Koko ratkaisun yleiskatsaus yhdellä julisteella, joka luodaan automaattisesti heti konseptin jälkeen ja on valmis jaettavaksi tiimille." },
+      { "title": "API-päätepisteet", "description": "Palvelusopimus: jokainen API-päätepiste menetelmineen, polkuineen, pyyntöineen ja vastauksineen; silta näkymien ja tietojen välillä." },
+      { "title": "Tilat ja elinkaari", "description": "Miten keskeiset objektit siirtyvät tilasta toiseen (varaus pyydetystä vahvistettuun ja valmiiksi), siirtymineen ja niiden käynnistäjineen." },
+      { "title": "Tapahtumat ja ajastetut työt", "description": "Taustalla toimiva koneisto: ajastetut työt, ilmoitukset ja tapahtumapohjaiset reaktiot, jotka pitävät sovelluksen käynnissä ilman napsautuksia." },
+      { "title": "Vaatimukset", "description": "MVP:n (Minimum Viable Product) ominaisuuksien ja käyttäjäroolien määrittely." },
+      { "title": "Konsepti", "description": "Pilkkoo vaatimukset yksittäisiksi konseptilohkoiksi." },
+      { "title": "Käyttöliittymäsuunnitelmat", "description": "Konseptien pohjalta luotujen käyttöliittymäsuunnitelmien tarkastelu ja kokeilu." },
+      { "title": "Konseptin yhteenveto", "description": "Järjestelmän yleiskuva" },
+      { "title": "Ympäristö ja konfiguraatio", "description": "Järjestelmän ympäristö- ja konfiguraatioparametrit" },
+      { "title": "Ohjelmistodokumentaatio", "description": "Projektin vaatimusdokumentaation hallinta." },
+      { "title": "MCP: yhteys ja työkalut", "description": "Tekoälyasiakasohjelmien liittäminen tähän alustaan Model Context Protocolin kautta" },
+      { "title": "MCP: työkalut ja testaus", "description": "Tekoälyasiakasohjelmien liittäminen tähän alustaan Model Context Protocolin kautta" },
+      { "title": "Projektin rakennekartta", "description": "Kokonaisvaltainen näkymä koko projektiin" }
+    ]
   },
   "values": {
     "card1Tag": "Selkeys",

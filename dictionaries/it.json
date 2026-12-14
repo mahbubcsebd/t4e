@@ -242,7 +242,28 @@
     "persp4Title": "Servizi, API e flussi di informazioni",
     "centerTag": "LIVING BLUEPRINT",
     "centerTitle": "Un contesto condiviso che resta con il sistema.",
-    "titleHighlight": "Ogni prospettiva."
+    "titleHighlight": "Ogni prospettiva.",
+    "carousel": [
+      { "title": "Schermate e navigazione", "description": "Tutte le schermate della tua applicazione su un'unica mappa visiva, con i percorsi di navigazione tra di esse. Fai clic su una schermata più avanti per perfezionarla o progettarne l'interfaccia." },
+      { "title": "Flussi di business", "description": "Flussi passo dopo passo che mostrano come il lavoro si muove nella tua app (prenotazioni, approvazioni, escalation), così tutti concordano sul processo prima che venga costruito." },
+      { "title": "Oggetti dati", "description": "Il tuo modello dati completo: ogni entità con i suoi campi e le relazioni tra gli oggetti. In seguito diventa il database reale." },
+      { "title": "Ruoli e permessi", "description": "Chi può vedere e fare cosa: ogni ruolo utente con i suoi diritti di accesso, associato a schermate e azioni." },
+      { "title": "Regole di business", "description": "Le politiche e i vincoli che la tua applicazione applica automaticamente: convalide, limiti, calcoli e condizioni." },
+      { "title": "Integrazioni", "description": "I sistemi esterni con cui comunica la tua app (pagamenti, e-mail, messaggistica, API di terze parti) e dove si collega ciascuno." },
+      { "title": "Architettura funzionale", "description": "Un documento panoramico di una pagina sull'intera soluzione, creato automaticamente subito dopo il tuo concept e pronto da condividere con il team." },
+      { "title": "Endpoint API", "description": "Il contratto di servizio: ogni endpoint API con metodo, percorso, richiesta e risposta, il ponte tra le tue schermate e i tuoi dati." },
+      { "title": "Stati e ciclo di vita", "description": "Come gli oggetti chiave passano da uno stato all'altro (una prenotazione da richiesta a confermata a completata), con le transizioni e chi può attivarle." },
+      { "title": "Eventi e job", "description": "Il meccanismo in background: job pianificati, notifiche e reazioni guidate dagli eventi che mantengono l'app attiva senza che nessuno debba fare clic." },
+      { "title": "Requisiti", "description": "Definisci le funzionalità del tuo MVP (Minimum Viable Product) e i ruoli utente." },
+      { "title": "Concept", "description": "Scompone i tuoi requisiti in singoli blocchi di concept." },
+      { "title": "Design dell'interfaccia", "description": "Visualizza e interagisci con i design dell'interfaccia generati per i tuoi concept." },
+      { "title": "Riepilogo del concept", "description": "Vista d'insieme del sistema" },
+      { "title": "Ambiente e configurazione", "description": "Parametri di ambiente e configurazione del sistema" },
+      { "title": "Documentazione del software", "description": "Gestisci la documentazione dei requisiti per il tuo progetto." },
+      { "title": "MCP: connessione e strumenti", "description": "Collega i client IA a questa piattaforma tramite il Model Context Protocol" },
+      { "title": "MCP: strumenti e test", "description": "Collega i client IA a questa piattaforma tramite il Model Context Protocol" },
+      { "title": "Mappa della struttura del progetto", "description": "Vista olistica dell'intero progetto" }
+    ]
   },
   "values": {
     "card1Tag": "Chiarezza",

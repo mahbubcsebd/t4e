@@ -242,7 +242,28 @@
     "persp4Title": "Servisler, API'ler ve bilgi akışları",
     "centerTag": "CANLI PLAN",
     "centerTitle": "Sistemle birlikte duran ortak bağlam.",
-    "titleHighlight": "Her bakış açısı."
+    "titleHighlight": "Her bakış açısı.",
+    "carousel": [
+      { "title": "Ekranlar ve gezinme", "description": "Uygulamanızın tüm ekranları, aralarındaki gezinme yollarıyla birlikte tek bir görsel haritada. Daha sonra herhangi bir ekrana tıklayarak onu geliştirebilir veya arayüzünü tasarlayabilirsiniz." },
+      { "title": "İş akışları", "description": "İşin uygulamanızda nasıl ilerlediğini adım adım gösteren akışlar (rezervasyonlar, onaylar, yükseltmeler); böylece süreç oluşturulmadan önce herkes üzerinde anlaşır." },
+      { "title": "Veri nesneleri", "description": "Eksiksiz veri modeliniz: her varlık, alanları ve nesneler arasındaki ilişkilerle birlikte. Bu model daha sonra gerçek veritabanına dönüşür." },
+      { "title": "Roller ve izinler", "description": "Kimin neyi görüp yapabileceği: her kullanıcı rolü, erişim haklarıyla birlikte ekranlara ve eylemlere eşlenir." },
+      { "title": "İş kuralları", "description": "Uygulamanızın otomatik olarak uyguladığı ilkeler ve kısıtlar: doğrulamalar, sınırlar, hesaplamalar ve koşullar." },
+      { "title": "Entegrasyonlar", "description": "Uygulamanızın iletişim kurduğu harici sistemler (ödemeler, e-posta, mesajlaşma, üçüncü taraf API'ler) ve her birinin bağlandığı nokta." },
+      { "title": "Fonksiyonel mimari", "description": "Tüm çözüme genel bakış sunan tek posterlik bir belge. Konseptinizin hemen ardından otomatik oluşturulur ve ekibinizle paylaşılmaya hazırdır." },
+      { "title": "API uç noktaları", "description": "Hizmet sözleşmesi: her API uç noktası, yöntemi, yolu, isteği ve yanıtıyla birlikte; ekranlarınız ile verileriniz arasındaki köprü." },
+      { "title": "Durum ve yaşam döngüsü", "description": "Temel nesnelerin durumlar arasında nasıl geçiş yaptığı (talep edilmiş, onaylanmış, tamamlanmış bir rezervasyon) ve geçişleri kimlerin tetikleyebildiği." },
+      { "title": "Olaylar ve görevler", "description": "Arka plandaki mekanizma: zamanlanmış görevler, bildirimler ve olay tabanlı tepkiler; kimse tıklamadan uygulamanın çalışmasını sağlar." },
+      { "title": "Gereksinimler", "description": "MVP (Minimum Uygulanabilir Ürün) özelliklerinizi ve kullanıcı rollerinizi tanımlayın." },
+      { "title": "Konsept", "description": "Gereksinimlerinizi tek tek Konsept Bloklarına ayırır." },
+      { "title": "Arayüz tasarımları", "description": "Konseptleriniz için oluşturulan arayüz tasarımlarını görüntüleyin ve etkileşime geçin." },
+      { "title": "Konsept özeti", "description": "Sisteme üst düzey bakış" },
+      { "title": "Ortam ve yapılandırma", "description": "Sistemin ortam ve yapılandırma parametreleri" },
+      { "title": "Yazılım dokümantasyonu", "description": "Projeniz için gereksinim dokümantasyonunu yönetin." },
+      { "title": "MCP: bağlantı ve araçlar", "description": "Yapay zekâ istemcilerini Model Context Protocol üzerinden bu platforma bağlayın" },
+      { "title": "MCP: araçlar ve test", "description": "Yapay zekâ istemcilerini Model Context Protocol üzerinden bu platforma bağlayın" },
+      { "title": "Proje yapısı haritası", "description": "Projenin tamamına bütünsel bakış" }
+    ]
   },
   "values": {
     "card1Tag": "Netlik",

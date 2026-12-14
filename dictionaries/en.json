@@ -242,7 +242,28 @@
     "persp4Title": "Services, APIs and information flows",
     "centerTag": "LIVING BLUEPRINT",
     "centerTitle": "Shared context that stays with the system.",
-    "titleHighlight": "Every perspective."
+    "titleHighlight": "Every perspective.",
+    "carousel": [
+      { "title": "Screens & Navigation", "description": "Every screen of your application on one visual map, with the navigation paths between them. Click any screen later to refine it or design its UI." },
+      { "title": "Business Flows", "description": "Step-by-step flows showing how work moves through your app — bookings, approvals, escalations — so everyone agrees on the process before it is built." },
+      { "title": "Data Objects", "description": "Your complete data model: every entity with its fields and the relationships between objects. This later becomes the real database." },
+      { "title": "Roles & Permissions", "description": "Who can see and do what — every user role with its access rights, mapped to screens and actions." },
+      { "title": "Business Rules", "description": "The policies and constraints your application enforces automatically — validations, limits, calculations and conditions." },
+      { "title": "Integrations", "description": "The external systems your app talks to — payments, email, messaging, third-party APIs — and where each one connects." },
+      { "title": "Functional Architecture", "description": "A one-poster overview document of the whole solution, built automatically right after your concept — ready to share with your team." },
+      { "title": "API Endpoints", "description": "The service contract: every API endpoint with its method, path, request and response — the bridge between your screens and your data." },
+      { "title": "State & Lifecycle", "description": "How key objects move between states — a booking from requested to confirmed to completed — with the transitions and who can trigger them." },
+      { "title": "Events & Jobs", "description": "The background machinery: scheduled jobs, notifications and event-driven reactions that keep the app running without anyone clicking." },
+      { "title": "Requirements", "description": "Define your MVP (Minimum Viable Product) features and user roles." },
+      { "title": "Concept", "description": "Breaks your requirements down into individual Concept Blocks." },
+      { "title": "UI Designs", "description": "View and interact with generated UI designs for your concepts." },
+      { "title": "Concept Summary", "description": "High level view of the System" },
+      { "title": "Environment & Config", "description": "Environment and Configuration parameters of the System" },
+      { "title": "Software Documentation", "description": "Manage requirements documentation for your project." },
+      { "title": "MCP Connect & Tools", "description": "Connect AI clients to this platform over the Model Context Protocol" },
+      { "title": "MCP — Tools & Test", "description": "Connect AI clients to this platform over the Model Context Protocol" },
+      { "title": "Project Structure Map", "description": "Holistic view of the entire Project" }
+    ]
   },
   "values": {
     "card1Tag": "Clarity",

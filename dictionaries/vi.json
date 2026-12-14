@@ -242,7 +242,28 @@
     "persp4Title": "Dịch vụ, API và luồng thông tin",
     "centerTag": "BẢN THIẾT KẾ SỐNG",
     "centerTitle": "Ngữ cảnh dùng chung luôn gắn liền với hệ thống.",
-    "titleHighlight": "Mọi góc nhìn."
+    "titleHighlight": "Mọi góc nhìn.",
+    "carousel": [
+      { "title": "Màn hình & điều hướng", "description": "Mọi màn hình của ứng dụng trên một bản đồ trực quan, kèm các đường điều hướng giữa chúng. Sau này nhấp vào bất kỳ màn hình nào để tinh chỉnh hoặc thiết kế giao diện." },
+      { "title": "Luồng nghiệp vụ", "description": "Các luồng từng bước cho thấy công việc di chuyển trong ứng dụng như thế nào (đặt chỗ, phê duyệt, chuyển cấp xử lý), để mọi người thống nhất quy trình trước khi xây dựng." },
+      { "title": "Đối tượng dữ liệu", "description": "Mô hình dữ liệu hoàn chỉnh: mỗi thực thể cùng các trường và mối quan hệ giữa các đối tượng. Sau này đây trở thành cơ sở dữ liệu thực tế." },
+      { "title": "Vai trò & quyền hạn", "description": "Ai được xem và làm gì: mỗi vai trò người dùng cùng quyền truy cập, được ánh xạ tới màn hình và hành động." },
+      { "title": "Quy tắc nghiệp vụ", "description": "Các chính sách và ràng buộc mà ứng dụng tự động áp dụng: xác thực, giới hạn, phép tính và điều kiện." },
+      { "title": "Tích hợp", "description": "Các hệ thống bên ngoài mà ứng dụng kết nối (thanh toán, email, nhắn tin, API bên thứ ba) và điểm kết nối của từng hệ thống." },
+      { "title": "Kiến trúc chức năng", "description": "Tài liệu tổng quan một poster về toàn bộ giải pháp, được tạo tự động ngay sau khi có concept và sẵn sàng chia sẻ với nhóm." },
+      { "title": "API endpoint", "description": "Hợp đồng dịch vụ: mỗi API endpoint với phương thức, đường dẫn, yêu cầu và phản hồi, là cầu nối giữa màn hình và dữ liệu." },
+      { "title": "Trạng thái & vòng đời", "description": "Cách các đối tượng chính chuyển giữa các trạng thái (một lượt đặt chỗ từ được yêu cầu, được xác nhận đến hoàn tất), cùng các chuyển đổi và người có thể kích hoạt." },
+      { "title": "Sự kiện & tác vụ", "description": "Bộ máy chạy ngầm: tác vụ theo lịch, thông báo và phản ứng theo sự kiện giúp ứng dụng vận hành mà không cần ai nhấp chuột." },
+      { "title": "Yêu cầu", "description": "Xác định các tính năng MVP (Sản phẩm khả thi tối thiểu) và vai trò người dùng." },
+      { "title": "Concept", "description": "Phân tách yêu cầu thành từng Khối concept riêng lẻ." },
+      { "title": "Thiết kế giao diện", "description": "Xem và tương tác với các thiết kế giao diện được tạo cho concept." },
+      { "title": "Tóm tắt concept", "description": "Cái nhìn tổng quan về hệ thống" },
+      { "title": "Môi trường & cấu hình", "description": "Các tham số môi trường và cấu hình của hệ thống" },
+      { "title": "Tài liệu phần mềm", "description": "Quản lý tài liệu yêu cầu cho dự án." },
+      { "title": "MCP: kết nối & công cụ", "description": "Kết nối các ứng dụng khách AI với nền tảng này qua Model Context Protocol" },
+      { "title": "MCP: công cụ & kiểm thử", "description": "Kết nối các ứng dụng khách AI với nền tảng này qua Model Context Protocol" },
+      { "title": "Bản đồ cấu trúc dự án", "description": "Cái nhìn toàn diện về toàn bộ dự án" }
+    ]
   },
   "values": {
     "card1Tag": "Rõ ràng",

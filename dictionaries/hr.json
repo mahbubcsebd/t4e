@@ -242,7 +242,28 @@
     "persp4Title": "Servisi, API-ji i tokovi informacija",
     "centerTag": "ŽIVI NACRT",
     "centerTitle": "Zajednički kontekst koji ostaje uz sustav.",
-    "titleHighlight": "Svaka perspektiva."
+    "titleHighlight": "Svaka perspektiva.",
+    "carousel": [
+      { "title": "Zasloni i navigacija", "description": "Svi zasloni vaše aplikacije na jednoj vizualnoj karti, s putovima navigacije među njima. Kasnije kliknite bilo koji zaslon kako biste ga doradili ili oblikovali njegovo sučelje." },
+      { "title": "Poslovni tokovi", "description": "Tokovi korak po korak koji prikazuju kako se posao kreće kroz vašu aplikaciju (rezervacije, odobrenja, eskalacije), kako bi se svi složili oko procesa prije izrade." },
+      { "title": "Podatkovni objekti", "description": "Vaš cjelovit podatkovni model: svaki entitet sa svojim poljima i odnosima među objektima. Kasnije postaje stvarna baza podataka." },
+      { "title": "Uloge i dopuštenja", "description": "Tko što može vidjeti i raditi: svaka korisnička uloga sa svojim pravima pristupa, povezana sa zaslonima i radnjama." },
+      { "title": "Poslovna pravila", "description": "Pravila i ograničenja koja vaša aplikacija automatski primjenjuje: provjere, ograničenja, izračuni i uvjeti." },
+      { "title": "Integracije", "description": "Vanjski sustavi s kojima vaša aplikacija komunicira (plaćanja, e-pošta, poruke, API-ji trećih strana) i mjesto na kojem se svaki povezuje." },
+      { "title": "Funkcionalna arhitektura", "description": "Pregledni dokument cijelog rješenja na jednom posteru, automatski izrađen odmah nakon vašeg koncepta i spreman za dijeljenje s timom." },
+      { "title": "API krajnje točke", "description": "Ugovor usluge: svaka API krajnja točka s metodom, putanjom, zahtjevom i odgovorom, most između vaših zaslona i podataka." },
+      { "title": "Stanja i životni ciklus", "description": "Kako ključni objekti prelaze iz stanja u stanje (rezervacija od zatražene preko potvrđene do dovršene), s prijelazima i onima koji ih mogu pokrenuti." },
+      { "title": "Događaji i zadaci", "description": "Mehanizam u pozadini: zakazani zadaci, obavijesti i reakcije na događaje koji održavaju aplikaciju u radu bez ičijeg klika." },
+      { "title": "Zahtjevi", "description": "Definirajte značajke svog MVP-a (minimalno održivog proizvoda) i korisničke uloge." },
+      { "title": "Koncept", "description": "Razlaže vaše zahtjeve na pojedinačne blokove koncepta." },
+      { "title": "Dizajn sučelja", "description": "Pregledajte i isprobajte generirane dizajne sučelja za svoje koncepte." },
+      { "title": "Sažetak koncepta", "description": "Pregled sustava na visokoj razini" },
+      { "title": "Okruženje i konfiguracija", "description": "Parametri okruženja i konfiguracije sustava" },
+      { "title": "Softverska dokumentacija", "description": "Upravljajte dokumentacijom zahtjeva za svoj projekt." },
+      { "title": "MCP: povezivanje i alati", "description": "Povežite AI klijente s ovom platformom putem Model Context Protocola" },
+      { "title": "MCP: alati i testiranje", "description": "Povežite AI klijente s ovom platformom putem Model Context Protocola" },
+      { "title": "Karta strukture projekta", "description": "Cjelovit pogled na cijeli projekt" }
+    ]
   },
   "values": {
     "card1Tag": "Jasnoća",

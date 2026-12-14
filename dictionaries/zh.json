@@ -242,7 +242,28 @@
     "persp4Title": "服务、API 与信息流",
     "centerTag": "活蓝图",
     "centerTitle": "与系统同在的共享上下文。",
-    "titleHighlight": "每一种视角。"
+    "titleHighlight": "每一种视角。",
+    "carousel": [
+      { "title": "界面与导航", "description": "应用的所有界面集中在一张可视化地图上，并标出界面之间的导航路径。之后可点击任意界面进行优化或设计其 UI。" },
+      { "title": "业务流程", "description": "分步骤展示工作如何在您的应用中流转（预订、审批、升级），让所有人在构建之前就流程达成一致。" },
+      { "title": "数据对象", "description": "您的完整数据模型：每个实体的字段以及对象之间的关系。它之后会成为真正的数据库。" },
+      { "title": "角色与权限", "description": "谁可以查看和执行哪些操作：每个用户角色及其访问权限，并映射到界面和操作。" },
+      { "title": "业务规则", "description": "您的应用自动执行的策略与约束：校验、限制、计算和条件。" },
+      { "title": "集成", "description": "您的应用对接的外部系统（支付、邮件、消息、第三方 API），以及各自的接入位置。" },
+      { "title": "功能架构", "description": "整个解决方案的单页海报式概览文档，在您完成概念后自动生成，可直接分享给团队。" },
+      { "title": "API 端点", "description": "服务契约：每个 API 端点的方法、路径、请求和响应，是界面与数据之间的桥梁。" },
+      { "title": "状态与生命周期", "description": "关键对象如何在不同状态间流转（预订从已申请到已确认再到已完成），以及转换条件和可触发转换的人员。" },
+      { "title": "事件与任务", "description": "后台运转机制：定时任务、通知和事件驱动的响应，让应用无需任何人点击即可持续运行。" },
+      { "title": "需求", "description": "定义 MVP（最小可行产品）的功能和用户角色。" },
+      { "title": "概念", "description": "将您的需求拆解为一个个概念块。" },
+      { "title": "UI 设计", "description": "查看并交互体验为您的概念生成的 UI 设计。" },
+      { "title": "概念摘要", "description": "系统的高层视图" },
+      { "title": "环境与配置", "description": "系统的环境与配置参数" },
+      { "title": "软件文档", "description": "管理项目的需求文档。" },
+      { "title": "MCP 连接与工具", "description": "通过 Model Context Protocol 将 AI 客户端连接到此平台" },
+      { "title": "MCP：工具与测试", "description": "通过 Model Context Protocol 将 AI 客户端连接到此平台" },
+      { "title": "项目结构图", "description": "整个项目的全局视图" }
+    ]
   },
   "values": {
     "card1Tag": "清晰",

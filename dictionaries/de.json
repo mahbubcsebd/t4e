@@ -242,7 +242,28 @@
     "persp4Title": "Dienste, APIs und Informationsflüsse",
     "centerTag": "LEBENDIGER BAUPLAN",
     "centerTitle": "Gemeinsamer Kontext, der beim System bleibt.",
-    "titleHighlight": "Jede Perspektive."
+    "titleHighlight": "Jede Perspektive.",
+    "carousel": [
+      { "title": "Bildschirme und Navigation", "description": "Alle Bildschirme Ihrer Anwendung auf einer visuellen Karte, mit den Navigationspfaden dazwischen. Klicken Sie später auf einen Bildschirm, um ihn zu verfeinern oder seine Oberfläche zu gestalten." },
+      { "title": "Geschäftsabläufe", "description": "Schrittweise Abläufe, die zeigen, wie Arbeit durch Ihre App fließt (Buchungen, Freigaben, Eskalationen), damit sich alle vor dem Bau auf den Prozess einigen." },
+      { "title": "Datenobjekte", "description": "Ihr vollständiges Datenmodell: jede Entität mit ihren Feldern und den Beziehungen zwischen den Objekten. Daraus wird später die echte Datenbank." },
+      { "title": "Rollen und Berechtigungen", "description": "Wer was sehen und tun darf: jede Benutzerrolle mit ihren Zugriffsrechten, zugeordnet zu Bildschirmen und Aktionen." },
+      { "title": "Geschäftsregeln", "description": "Die Richtlinien und Einschränkungen, die Ihre Anwendung automatisch durchsetzt: Validierungen, Grenzwerte, Berechnungen und Bedingungen." },
+      { "title": "Integrationen", "description": "Die externen Systeme, mit denen Ihre App kommuniziert (Zahlungen, E-Mail, Messaging, APIs von Drittanbietern) und wo sich jedes davon anbindet." },
+      { "title": "Funktionale Architektur", "description": "Ein Übersichtsdokument der gesamten Lösung auf einem Poster, automatisch direkt nach Ihrem Konzept erstellt und bereit zum Teilen mit Ihrem Team." },
+      { "title": "API-Endpunkte", "description": "Der Servicevertrag: jeder API-Endpunkt mit Methode, Pfad, Anfrage und Antwort, die Brücke zwischen Ihren Bildschirmen und Ihren Daten." },
+      { "title": "Zustände und Lebenszyklus", "description": "Wie wichtige Objekte zwischen Zuständen wechseln (eine Buchung von angefragt über bestätigt bis abgeschlossen), mit den Übergängen und den Personen, die sie auslösen dürfen." },
+      { "title": "Ereignisse und Jobs", "description": "Die Mechanik im Hintergrund: geplante Jobs, Benachrichtigungen und ereignisgesteuerte Reaktionen, die die App am Laufen halten, ohne dass jemand klickt." },
+      { "title": "Anforderungen", "description": "Definieren Sie die Funktionen Ihres MVP (Minimum Viable Product) und die Benutzerrollen." },
+      { "title": "Konzept", "description": "Zerlegt Ihre Anforderungen in einzelne Konzeptblöcke." },
+      { "title": "UI-Designs", "description": "Sehen Sie sich die generierten UI-Designs für Ihre Konzepte an und testen Sie sie interaktiv." },
+      { "title": "Konzeptübersicht", "description": "Überblick über das gesamte System" },
+      { "title": "Umgebung und Konfiguration", "description": "Umgebungs- und Konfigurationsparameter des Systems" },
+      { "title": "Softwaredokumentation", "description": "Verwalten Sie die Anforderungsdokumentation für Ihr Projekt." },
+      { "title": "MCP-Verbindung und Tools", "description": "Verbinden Sie KI-Clients über das Model Context Protocol mit dieser Plattform" },
+      { "title": "MCP: Tools und Tests", "description": "Verbinden Sie KI-Clients über das Model Context Protocol mit dieser Plattform" },
+      { "title": "Projektstrukturkarte", "description": "Ganzheitliche Sicht auf das gesamte Projekt" }
+    ]
   },
   "values": {
     "card1Tag": "Klarheit",

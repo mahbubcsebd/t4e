@@ -242,7 +242,28 @@
     "persp4Title": "Layanan, API, dan aliran informasi",
     "centerTag": "BLUEPRINT HIDUP",
     "centerTitle": "Konteks bersama yang terus melekat pada sistem.",
-    "titleHighlight": "Setiap perspektif."
+    "titleHighlight": "Setiap perspektif.",
+    "carousel": [
+      { "title": "Layar & navigasi", "description": "Setiap layar aplikasi Anda dalam satu peta visual, lengkap dengan jalur navigasi di antaranya. Klik layar mana pun nanti untuk menyempurnakannya atau merancang UI-nya." },
+      { "title": "Alur bisnis", "description": "Alur langkah demi langkah yang menunjukkan bagaimana pekerjaan bergerak di aplikasi Anda (pemesanan, persetujuan, eskalasi), sehingga semua orang sepakat soal prosesnya sebelum dibangun." },
+      { "title": "Objek data", "description": "Model data lengkap Anda: setiap entitas beserta field dan relasi antarobjek. Nantinya ini menjadi database yang sebenarnya." },
+      { "title": "Peran & izin", "description": "Siapa yang dapat melihat dan melakukan apa: setiap peran pengguna dengan hak aksesnya, dipetakan ke layar dan aksi." },
+      { "title": "Aturan bisnis", "description": "Kebijakan dan batasan yang diterapkan aplikasi Anda secara otomatis: validasi, batas, perhitungan, dan kondisi." },
+      { "title": "Integrasi", "description": "Sistem eksternal yang terhubung dengan aplikasi Anda (pembayaran, email, pesan, API pihak ketiga) dan di mana masing-masing terhubung." },
+      { "title": "Arsitektur fungsional", "description": "Dokumen ikhtisar satu poster untuk seluruh solusi, dibuat otomatis tepat setelah konsep Anda dan siap dibagikan ke tim." },
+      { "title": "Endpoint API", "description": "Kontrak layanan: setiap endpoint API beserta metode, path, request, dan response, jembatan antara layar dan data Anda." },
+      { "title": "Status & siklus hidup", "description": "Bagaimana objek penting berpindah antarstatus (pemesanan dari diminta, dikonfirmasi, hingga selesai), lengkap dengan transisi dan siapa yang dapat memicunya." },
+      { "title": "Event & job", "description": "Mesin di balik layar: job terjadwal, notifikasi, dan reaksi berbasis event yang menjaga aplikasi tetap berjalan tanpa perlu ada yang mengklik." },
+      { "title": "Persyaratan", "description": "Tentukan fitur MVP (Minimum Viable Product) dan peran pengguna Anda." },
+      { "title": "Konsep", "description": "Memecah persyaratan Anda menjadi Blok Konsep individual." },
+      { "title": "Desain UI", "description": "Lihat dan berinteraksi dengan desain UI yang dihasilkan untuk konsep Anda." },
+      { "title": "Ringkasan konsep", "description": "Gambaran tingkat tinggi sistem" },
+      { "title": "Lingkungan & konfigurasi", "description": "Parameter lingkungan dan konfigurasi sistem" },
+      { "title": "Dokumentasi perangkat lunak", "description": "Kelola dokumentasi persyaratan untuk proyek Anda." },
+      { "title": "MCP: koneksi & tools", "description": "Hubungkan klien AI ke platform ini melalui Model Context Protocol" },
+      { "title": "MCP: tools & pengujian", "description": "Hubungkan klien AI ke platform ini melalui Model Context Protocol" },
+      { "title": "Peta struktur proyek", "description": "Gambaran menyeluruh seluruh proyek" }
+    ]
   },
   "values": {
     "card1Tag": "Kejelasan",

@@ -230,7 +230,7 @@
   },
   "productModel": {
     "eyebrow": "El plano vivo",
-    "title": "Un sistema. Cada perspectiva.",
+    "title": "Un sistema.",
     "subtitle": "Arquitectura para ingeniería. Flujos de trabajo para operaciones. Reglas de negocio para producto. Un modelo conectado por debajo.",
     "persp1Tag": "INGENIERÍA",
     "persp1Title": "Arquitectura y dependencias",
@@ -242,7 +242,28 @@
     "persp4Title": "Servicios, APIs y flujos de información",
     "centerTag": "PLANO VIVO",
     "centerTitle": "Contexto compartido que permanece con el sistema.",
-    "titleHighlight": "Cada perspectiva."
+    "titleHighlight": "Cada perspectiva.",
+    "carousel": [
+      { "title": "Pantallas y navegación", "description": "Todas las pantallas de tu aplicación en un solo mapa visual, con las rutas de navegación entre ellas. Haz clic en cualquier pantalla más adelante para perfeccionarla o diseñar su interfaz." },
+      { "title": "Flujos de negocio", "description": "Flujos paso a paso que muestran cómo avanza el trabajo en tu app (reservas, aprobaciones, escalados), para que todos acuerden el proceso antes de construirlo." },
+      { "title": "Objetos de datos", "description": "Tu modelo de datos completo: cada entidad con sus campos y las relaciones entre objetos. Más adelante se convierte en la base de datos real." },
+      { "title": "Roles y permisos", "description": "Quién puede ver y hacer qué: cada rol de usuario con sus derechos de acceso, asignados a pantallas y acciones." },
+      { "title": "Reglas de negocio", "description": "Las políticas y restricciones que tu aplicación aplica automáticamente: validaciones, límites, cálculos y condiciones." },
+      { "title": "Integraciones", "description": "Los sistemas externos con los que se comunica tu app (pagos, correo, mensajería, API de terceros) y dónde se conecta cada uno." },
+      { "title": "Arquitectura funcional", "description": "Un documento de una sola lámina con la visión general de toda la solución, generado automáticamente justo después de tu concepto y listo para compartir con tu equipo." },
+      { "title": "Endpoints de API", "description": "El contrato de servicio: cada endpoint de API con su método, ruta, solicitud y respuesta; el puente entre tus pantallas y tus datos." },
+      { "title": "Estados y ciclo de vida", "description": "Cómo pasan los objetos clave de un estado a otro (una reserva, de solicitada a confirmada y completada), con las transiciones y quién puede activarlas." },
+      { "title": "Eventos y tareas", "description": "La maquinaria en segundo plano: tareas programadas, notificaciones y reacciones a eventos que mantienen la app en marcha sin que nadie haga clic." },
+      { "title": "Requisitos", "description": "Define las funciones de tu MVP (producto mínimo viable) y los roles de usuario." },
+      { "title": "Concepto", "description": "Desglosa tus requisitos en Bloques de concepto individuales." },
+      { "title": "Diseños de interfaz", "description": "Consulta e interactúa con los diseños de interfaz generados para tus conceptos." },
+      { "title": "Resumen del concepto", "description": "Vista general del sistema" },
+      { "title": "Entorno y configuración", "description": "Parámetros de entorno y configuración del sistema" },
+      { "title": "Documentación del software", "description": "Gestiona la documentación de requisitos de tu proyecto." },
+      { "title": "MCP: conexión y herramientas", "description": "Conecta clientes de IA a esta plataforma mediante el Model Context Protocol" },
+      { "title": "MCP: herramientas y pruebas", "description": "Conecta clientes de IA a esta plataforma mediante el Model Context Protocol" },
+      { "title": "Mapa de estructura del proyecto", "description": "Vista integral de todo el proyecto" }
+    ]
   },
   "values": {
     "card1Tag": "Claridad",
@@ -302,7 +323,7 @@
   },
   "demo": {
     "eyebrow": "Ver el producto",
-    "title": "Mira Think4Ever funcionar en ambas direcciones.",
+    "title": "Mira Think4Ever funcionar en",
     "subtitle": "Mira cómo un proyecto existente se convierte en un modelo de sistema inspeccionable, luego mira cómo la intención del sistema guía la implementación.",
     "btnCodeToDesign": "Código → Diseño",
     "btnDesignToCode": "Diseño → Código",
