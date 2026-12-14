@@ -62,6 +62,7 @@ const InputError = ({ error, className = "" }) => {
 };
 
 function LegalCheckboxes({
+  tr,
   eula,
   marketing,
   eulaError,
@@ -79,14 +80,14 @@ function LegalCheckboxes({
             className="mt-0.5 w-4 h-4 rounded border-border text-primary focus:ring-primary/30"
           />
           <span>
-            I accept the{" "}
+            {tr("accept")}{" "}
             <a
               href="https://portal.think4ever.com/legal.html"
               target="_blank"
               rel="noopener noreferrer"
               className="text-primary hover:underline font-semibold"
             >
-              EULA, Privacy Policy and Acceptable Use Policy
+              {tr("legal")}
             </a>
           </span>
         </label>
@@ -99,9 +100,17 @@ function LegalCheckboxes({
           onChange={(e) => onMarketingChange(e.target.checked)}
           className="w-4 h-4 rounded border-border text-primary focus:ring-primary/30"
         />
-        <span>Send me product news and updates</span>
+        <span>{tr("marketing")}</span>
       </label>
     </>
+  );
+}
+
+// Replaces {name} placeholders in a translated string.
+function fill(text, vars = {}) {
+  return Object.entries(vars).reduce(
+    (out, [key, value]) => out.split(`{${key}}`).join(String(value)),
+    text,
   );
 }
 
@@ -111,7 +120,9 @@ export default function AuthModal({
   initialTab = "signup",
   modalData = {},
 }) {
-  const { language } = useLanguage();
+  const { language, t } = useLanguage();
+  const tr = (key, vars) => fill(t(`authModal.${key}`), vars);
+  const [codeSentBefore, codeSentAfter = ""] = t("authModal.codeSent").split("{email}");
 
   // Dialog step state: 'auth' | 'code' | 'done'
   const [modalStep, setModalStep] = useState("auth");
@@ -136,7 +147,7 @@ export default function AuthModal({
   const [resendCooldown, setResendCooldown] = useState(0);
 
   // Done redirect state
-  const [doneText, setDoneText] = useState("Opening your workspace…");
+  const [doneText, setDoneText] = useState("");
 
   // Loading & error handling
   const [loading, setLoading] = useState(false);
@@ -209,16 +220,16 @@ export default function AuthModal({
 
     const emailVal = suEmail.trim();
     if (!emailVal) {
-      newErrors.suEmail = "Email is required.";
+      newErrors.suEmail = tr("errEmailRequired");
     } else {
       const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
       if (!emailRegex.test(emailVal)) {
-        newErrors.suEmail = "Please enter a valid email address.";
+        newErrors.suEmail = tr("errEmailInvalid");
       }
     }
 
     if (!suEula) {
-      newErrors.suEula = "You must accept the terms and policies to continue.";
+      newErrors.suEula = tr("errEula");
     }
 
     if (Object.keys(newErrors).length > 0) {
@@ -258,11 +269,11 @@ export default function AuthModal({
       setSiEmail(emailVal);
       setServerError(
         res.data?.error ||
-          "An account with this email already exists. Please sign in."
+          tr("errExists")
       );
     } else {
       setServerError(
-        res.data?.error || "Registration failed. Please check your details."
+        res.data?.error || tr("errRegister")
       );
     }
   };
@@ -274,13 +285,13 @@ export default function AuthModal({
     const emailVal = siEmail.trim();
 
     if (!emailVal) {
-      newErrors.siEmail = "Email is required.";
+      newErrors.siEmail = tr("errEmailRequired");
       setErrors(newErrors);
       return;
     }
     const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
     if (!emailRegex.test(emailVal)) {
-      newErrors.siEmail = "Please enter a valid email address.";
+      newErrors.siEmail = tr("errEmailInvalid");
       setErrors(newErrors);
       return;
     }
@@ -306,7 +317,7 @@ export default function AuthModal({
       setModalStep("code");
     } else {
       setServerError(
-        res.data?.error || "Could not send sign-in code. Please try again."
+        res.data?.error || tr("errSendCode")
       );
     }
   };
@@ -319,11 +330,11 @@ export default function AuthModal({
 
     const emailVal = siEmail.trim();
     if (!emailVal) {
-      newErrors.siEmail = "Email is required.";
+      newErrors.siEmail = tr("errEmailRequired");
     } else {
       const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
       if (!emailRegex.test(emailVal)) {
-        newErrors.siEmail = "Please enter a valid email address.";
+        newErrors.siEmail = tr("errEmailInvalid");
       }
     }
 
@@ -332,7 +343,7 @@ export default function AuthModal({
       if (emailVal) {
         return handleRequestSignInCode();
       }
-      newErrors.siPassword = "Password is required.";
+      newErrors.siPassword = tr("errPassword");
     }
 
     if (Object.keys(newErrors).length > 0) {
@@ -367,7 +378,7 @@ export default function AuthModal({
       setModalStep("code");
     } else {
       setServerError(
-        res.data?.error || "Invalid email or password. Please try again."
+        res.data?.error || tr("errLogin")
       );
     }
   };
@@ -382,7 +393,7 @@ export default function AuthModal({
     if (cleanOtp.length !== 6 || !/^\d{6}$/.test(cleanOtp)) {
       setErrors((prev) => ({
         ...prev,
-        otp: "Please enter the 6-digit numeric code sent to your email.",
+        otp: tr("errOtp"),
       }));
       return;
     }
@@ -412,11 +423,11 @@ export default function AuthModal({
       setSiEmail(codeEmail);
       setModalStep("auth");
       setServerError(
-        res.data?.error || "Account already exists. Please sign in."
+        res.data?.error || tr("errAccountExists")
       );
     } else {
       setServerError(
-        res.data?.error || "Invalid or expired code. Please check and try again."
+        res.data?.error || tr("errCode")
       );
     }
   };
@@ -438,7 +449,7 @@ export default function AuthModal({
     } else {
       setServerError(
         res.data?.error ||
-          "Could not resend code. Please try again in a few moments."
+          tr("errResend")
       );
     }
   };
@@ -451,8 +462,8 @@ export default function AuthModal({
     const modeLabel = intent?.build_mode || modalData?.mode?.title;
     setDoneText(
       modeLabel
-        ? `Your workspace is being created for "${modeLabel}". Opening Think4Ever portal…`
-        : "Opening Think4Ever portal…"
+        ? tr("doneWorkspace", { mode: modeLabel })
+        : tr("doneOpen")
     );
     setModalStep("done");
 
@@ -464,7 +475,8 @@ export default function AuthModal({
 
   return (
     <Dialog open={isOpen} onOpenChange={(open) => { if (!open) onClose(); }}>
-      <DialogContent className="w-[calc(100%-1.5rem)] max-w-[calc(100%-1.5rem)] max-h-[calc(100dvh-1.5rem)] grid-cols-[minmax(0,1fr)] overflow-x-hidden overflow-y-auto overscroll-contain [scrollbar-width:none] [&::-webkit-scrollbar]:hidden sm:w-full sm:max-w-[500px] p-0 rounded-2xl sm:rounded-3xl border border-border shadow-2xl bg-card">
+      <DialogContent className="w-[calc(100%-1.5rem)] max-w-[calc(100%-1.5rem)] grid-cols-[minmax(0,1fr)] overflow-hidden sm:w-full sm:max-w-[500px] p-0 rounded-2xl sm:rounded-3xl border border-border shadow-2xl bg-card">
+        <div className="max-h-[calc(100dvh-1.5rem)] overflow-x-hidden overflow-y-auto overscroll-contain [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
         {/* ──── POPUP STEP 1: AUTH (SIGN UP & SIGN IN) ──── */}
         {modalStep === "auth" && (
           <div className="p-4 pt-5 sm:p-8">
@@ -480,14 +492,10 @@ export default function AuthModal({
 
             <DialogHeader className="mb-3 sm:mb-5 gap-1 text-start">
               <DialogTitle className="text-xl sm:text-2xl font-extrabold text-foreground tracking-tight">
-                {authTab === "signup"
-                  ? "Create your account"
-                  : "Welcome back"}
+                {authTab === "signup" ? tr("signupTitle") : tr("signinTitle")}
               </DialogTitle>
               <DialogDescription className="text-xs sm:text-sm text-foreground/70">
-                {authTab === "signup"
-                  ? "Sign up to open your workspace and start building."
-                  : "Sign in to access your projects and continue."}
+                {authTab === "signup" ? tr("signupDesc") : tr("signinDesc")}
               </DialogDescription>
             </DialogHeader>
 
@@ -507,7 +515,7 @@ export default function AuthModal({
                     : "text-foreground/60 hover:text-foreground",
                 ].join(" ")}
               >
-                Sign up
+                {tr("tabSignup")}
               </button>
               <button
                 type="button"
@@ -523,7 +531,7 @@ export default function AuthModal({
                     : "text-foreground/60 hover:text-foreground",
                 ].join(" ")}
               >
-                Sign in
+                {tr("tabSignin")}
               </button>
             </div>
 
@@ -540,7 +548,7 @@ export default function AuthModal({
               <form onSubmit={handleSignUpSubmit} className="space-y-4">
                 <div>
                   <label className="block text-xs font-semibold text-foreground mb-1.5">
-                    First name <span className="text-foreground/45">(optional)</span>
+                    {tr("firstName")} <span className="text-foreground/45">{tr("optional")}</span>
                   </label>
                   <input
                     type="text"
@@ -554,7 +562,7 @@ export default function AuthModal({
 
                 <div>
                   <label className="block text-xs font-semibold text-foreground mb-1.5">
-                    Email address <span className="text-primary">*</span>
+                    {tr("email")} <span className="text-primary">*</span>
                   </label>
                   <input
                     type="email"
@@ -578,6 +586,7 @@ export default function AuthModal({
                 </div>
 
                 <LegalCheckboxes
+                  tr={tr}
                   eula={suEula}
                   marketing={suMarketing}
                   eulaError={errors.suEula}
@@ -597,7 +606,7 @@ export default function AuthModal({
                     className="inline-flex items-center gap-1.5 text-xs font-semibold text-foreground/60 hover:text-foreground cursor-pointer"
                   >
                     <Lock className="w-3.5 h-3.5" />
-                    <span>Set a password (optional)</span>
+                    <span>{tr("setPassword")}</span>
                     <ChevronDown
                       className={[
                         "w-3.5 h-3.5 transition-transform duration-200",
@@ -613,12 +622,11 @@ export default function AuthModal({
                         autoComplete="new-password"
                         value={suPassword}
                         onChange={(e) => setSuPassword(e.target.value)}
-                        placeholder="10–200 characters, or leave empty"
+                        placeholder={tr("passwordPlaceholder")}
                         className="w-full text-sm text-foreground bg-muted/40 border border-border rounded-xl px-3.5 py-2.5 outline-none focus:border-primary focus:ring-1 focus:ring-primary/20 transition-all"
                       />
                       <p className="text-[11px] text-foreground/45 leading-tight">
-                        Without a password you sign in with a code sent to your
-                        email.
+                        {tr("passwordHint")}
                       </p>
                     </div>
                   )}
@@ -632,7 +640,7 @@ export default function AuthModal({
                   className="w-full"
                 >
                   {loading && <Loader2 className="w-4 h-4 animate-spin me-2" />}
-                  Create account
+                  {tr("createAccount")}
                 </Button>
 
                 {/* Google Sign Up (Rounded-full consistent design) */}
@@ -642,7 +650,7 @@ export default function AuthModal({
                     className="w-full py-3 px-6 inline-flex items-center justify-center gap-2.5 rounded-full border border-border bg-background hover:bg-muted text-sm font-bold text-foreground transition-all shadow-sm"
                   >
                     <GoogleIcon className="w-4 h-4" />
-                    <span>Continue with Google</span>
+                    <span>{tr("google")}</span>
                   </a>
                 </div>
               </form>
@@ -653,7 +661,7 @@ export default function AuthModal({
               <form onSubmit={handleSignInSubmit} className="space-y-4">
                 <div>
                   <label className="block text-xs font-semibold text-foreground mb-1.5">
-                    Email address <span className="text-primary">*</span>
+                    {tr("email")} <span className="text-primary">*</span>
                   </label>
                   <input
                     type="email"
@@ -678,7 +686,7 @@ export default function AuthModal({
 
                 <div>
                   <label className="block text-xs font-semibold text-foreground mb-1.5">
-                    Password <span className="text-primary">*</span>
+                    {tr("password")} <span className="text-primary">*</span>
                   </label>
                   <input
                     type="password"
@@ -701,6 +709,7 @@ export default function AuthModal({
                 </div>
 
                 <LegalCheckboxes
+                  tr={tr}
                   eula={suEula}
                   marketing={suMarketing}
                   eulaError={errors.suEula}
@@ -719,7 +728,7 @@ export default function AuthModal({
                   className="w-full"
                 >
                   {loading && <Loader2 className="w-4 h-4 animate-spin me-2" />}
-                  Sign in
+                  {tr("tabSignin")}
                 </Button>
 
                 {/* Passwordless Sign In Code Link */}
@@ -729,7 +738,7 @@ export default function AuthModal({
                     onClick={handleRequestSignInCode}
                     className="text-xs font-semibold text-primary hover:underline cursor-pointer"
                   >
-                    Email me a sign-in code instead
+                    {tr("codeInstead")}
                   </button>
                 </div>
 
@@ -740,7 +749,7 @@ export default function AuthModal({
                     className="w-full py-3 px-6 inline-flex items-center justify-center gap-2.5 rounded-full border border-border bg-background hover:bg-muted text-sm font-bold text-foreground transition-all shadow-sm"
                   >
                     <GoogleIcon className="w-4 h-4" />
-                    <span>Continue with Google</span>
+                    <span>{tr("google")}</span>
                   </a>
                 </div>
               </form>
@@ -761,7 +770,7 @@ export default function AuthModal({
               className="inline-flex items-center gap-1.5 text-xs font-semibold text-foreground/60 hover:text-foreground mb-4 cursor-pointer"
             >
               <ArrowLeft className="w-3.5 h-3.5 rtl:rotate-180" />
-              Back
+              {tr("back")}
             </button>
 
             <div className="flex items-center justify-center w-12 h-12 rounded-2xl bg-primary/10 text-primary mx-auto mb-4">
@@ -770,10 +779,10 @@ export default function AuthModal({
 
             <DialogHeader className="text-center sm:text-center mb-6">
               <DialogTitle className="text-2xl font-extrabold text-foreground tracking-tight">
-                Enter the 6-digit code
+                {tr("codeTitle")}
               </DialogTitle>
               <DialogDescription className="text-xs sm:text-sm text-foreground/70 max-w-sm mx-auto">
-                We sent a code to <strong className="text-foreground">{codeEmail}</strong>. Check your spam folder too.
+                {codeSentBefore}<strong className="text-foreground">{codeEmail}</strong>{codeSentAfter}
               </DialogDescription>
             </DialogHeader>
 
@@ -821,7 +830,7 @@ export default function AuthModal({
                 className="w-full"
               >
                 {loading && <Loader2 className="w-4 h-4 animate-spin me-2" />}
-                Continue
+                {tr("continue")}
               </Button>
 
               <div className="text-center pt-2">
@@ -837,8 +846,8 @@ export default function AuthModal({
                   ].join(" ")}
                 >
                   {resendCooldown > 0
-                    ? `Resend code in ${resendCooldown}s`
-                    : "Send a new code"}
+                    ? tr("resendIn", { seconds: resendCooldown })
+                    : tr("newCode")}
                 </button>
               </div>
             </form>
@@ -853,7 +862,7 @@ export default function AuthModal({
             </div>
             <DialogHeader className="text-center sm:text-center mb-6">
               <DialogTitle className="text-2xl sm:text-3xl font-extrabold text-foreground tracking-tight">
-                You&rsquo;re in!
+                {tr("doneTitle")}
               </DialogTitle>
               <DialogDescription className="text-sm sm:text-base text-foreground/75 mt-2 leading-relaxed">
                 {doneText}
@@ -863,13 +872,14 @@ export default function AuthModal({
             <div className="pt-2">
               <Button asChild size="lg" className="rounded-full">
                 <a href={`${PORTAL_CONFIG.PORTAL}/`}>
-                  Go to the portal
+                  {tr("doneButton")}
                   <ArrowRight className="w-4 h-4 ms-2 rtl:rotate-180" />
                 </a>
               </Button>
             </div>
           </div>
         )}
+        </div>
       </DialogContent>
     </Dialog>
   );

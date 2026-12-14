@@ -34,3 +34,4 @@ Next.js 16.3.1 (App Router), React 19, JavaScript (jsconfig), Tailwind v4, shadc
 - Showcase (/showcase/, en+es): apps in lib/showcase/apps.js (add a record + screenshot in public/images/showcase/), copy in lib/i18n/showcaseTranslations.js, settings in lib/showcase/config.js. Sitemap picks new apps up automatically; add to public/llms.txt by hand.
 - /compare/ai-app-builders/ = hand-written static HTML in public/compare/ (EN only; listed in app/sitemap.js + public/llms.txt by hand). public/.htaccess has www->apex and /tutorials/ -> /resources/ redirects.
 - First-visit language detection: components/layout/LangAutoRedirect.jsx (inline script on "/" only; saved choice > browser language > time zone map). Time zone -> lang map lives in that file; only enabled langs are used.
+- Auth modal copy: dictionaries `authModal.*` (components/auth/AuthModal.jsx uses t()); keep all langs in sync via i18n:check.
