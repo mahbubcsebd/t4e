@@ -2106,5 +2106,23 @@
     "errAccountExists": "이미 존재하는 계정입니다. 로그인하세요.",
     "errCode": "코드가 올바르지 않거나 만료되었습니다. 확인 후 다시 시도하세요.",
     "errResend": "코드를 다시 보내지 못했습니다. 잠시 후 다시 시도하세요."
+  },
+  "uiLabels": {
+    "close": "닫기",
+    "videoPlayer": "동영상 플레이어",
+    "closeVideo": "동영상 닫기",
+    "youtubePlayer": "YouTube 동영상 플레이어",
+    "zoomedImage": "확대된 이미지",
+    "closeDialog": "대화 상자 닫기",
+    "scrollLeft": "왼쪽으로 스크롤",
+    "scrollRight": "오른쪽으로 스크롤",
+    "closePreview": "미리보기 닫기",
+    "home": "Think4Ever 홈",
+    "toggleMenu": "{menu} 메뉴 열기/닫기",
+    "toggleMobileMenu": "모바일 {menu} 메뉴 열기/닫기",
+    "selectLanguage": "언어 선택",
+    "changeLanguage": "언어를 {language}(으)로 변경",
+    "closeMenu": "메뉴 닫기",
+    "openMenu": "메뉴 열기"
   }
 }

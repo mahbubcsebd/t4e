@@ -3,6 +3,7 @@
 import React, { useState } from "react";
 import Image from "next/image";
 import { Dialog, DialogContent, DialogTitle, DialogDescription } from "@/components/ui/dialog";
+import { useLanguage } from "@/context/LanguageContext";
 
 export function ZoomableImage({
   src,
@@ -17,6 +18,7 @@ export function ZoomableImage({
   style,
   ...props
 }) {
+  const { t } = useLanguage();
   const [isOpen, setIsOpen] = useState(false);
 
   return (
@@ -41,13 +43,13 @@ export function ZoomableImage({
           showCloseButton={false}
         >
           <DialogTitle className="sr-only">{alt}</DialogTitle>
-          <DialogDescription className="sr-only">Zoomed image</DialogDescription>
+          <DialogDescription className="sr-only">{t("uiLabels.zoomedImage")}</DialogDescription>
           <div className="relative max-w-fit max-h-[85vh] mx-auto flex justify-center items-start">
             {/* Custom Close Button Outside of the Image (relative to tight image boundary) */}
             <button
               onClick={() => setIsOpen(false)}
               className="absolute -top-3.5 -end-3.5 text-white/90 hover:text-white bg-black/50 hover:bg-black/70 p-2 rounded-full transition-all duration-200 cursor-pointer z-50 shadow-md border border-white/10"
-              aria-label="Close dialog"
+              aria-label={t("uiLabels.closeDialog")}
             >
               <svg
                 xmlns="http://www.w3.org/2000/svg"

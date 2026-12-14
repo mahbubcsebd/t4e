@@ -419,7 +419,7 @@ export default function Header() {
         <Link
           href={localizeHref('/')}
           className="flex items-center gap-2 shrink-0"
-          aria-label="Think4Ever Home"
+          aria-label={t('uiLabels.home')}
         >
           <Image
             src="/images/t4e-logo.webp"
@@ -446,7 +446,7 @@ export default function Header() {
               onClick={() => setHowItWorksOpen(!howItWorksOpen)}
               onMouseEnter={() => setHowItWorksOpen(true)}
               className="flex items-center gap-1 hover:text-white transition-colors py-2 whitespace-nowrap"
-              aria-label="Toggle Product menu"
+              aria-label={t('uiLabels.toggleMenu').replace('{menu}', t('nav.product', 'Product'))}
             >
               <span>{t('nav.product', 'Product')}</span>
               <ChevronDown className="w-3.5 h-3.5 xl:w-4 xl:h-4 text-white/80 group-hover:text-white group-hover:rotate-180 transition-transform" />
@@ -558,7 +558,7 @@ export default function Header() {
               onClick={() => setResourcesOpen(!resourcesOpen)}
               onMouseEnter={() => setResourcesOpen(true)}
               className="flex items-center gap-1 hover:text-white transition-colors py-2 whitespace-nowrap"
-              aria-label="Toggle Resources menu"
+              aria-label={t('uiLabels.toggleMenu').replace('{menu}', t('nav.resources'))}
             >
               <span>{t('nav.resources')}</span>
               <ChevronDown className="w-3.5 h-3.5 xl:w-4 xl:h-4 text-white/80 group-hover:text-white group-hover:rotate-180 transition-transform" />
@@ -601,7 +601,7 @@ export default function Header() {
               onClick={() => setDocsOpen(!docsOpen)}
               onMouseEnter={() => setDocsOpen(true)}
               className="flex items-center gap-1 hover:text-white transition-colors py-2 whitespace-nowrap"
-              aria-label="Toggle Docs menu"
+              aria-label={t('uiLabels.toggleMenu').replace('{menu}', t('nav.docs', 'Docs'))}
             >
               <span>{t('nav.docs', 'Docs')}</span>
               <ChevronDown className="w-3.5 h-3.5 xl:w-4 xl:h-4 text-white/80 group-hover:text-white group-hover:rotate-180 transition-transform" />
@@ -646,7 +646,7 @@ export default function Header() {
               onClick={() => setTutorialsOpen(!tutorialsOpen)}
               onMouseEnter={() => setTutorialsOpen(true)}
               className="flex items-center gap-1 hover:text-white transition-colors py-2 whitespace-nowrap"
-              aria-label="Toggle Tutorials menu"
+              aria-label={t('uiLabels.toggleMenu').replace('{menu}', t('nav.tutorialsMenu.title', 'Tutorials'))}
             >
               <span>{t('nav.tutorialsMenu.title', 'Tutorials')}</span>
               <ChevronDown className="w-3.5 h-3.5 xl:w-4 xl:h-4 text-white/80 group-hover:text-white group-hover:rotate-180 transition-transform" />
@@ -733,7 +733,7 @@ export default function Header() {
             <button
               onClick={() => setLangDropdownOpen(!langDropdownOpen)}
               className="flex items-center gap-1 text-[13px] xl:text-[14px] 2xl:text-[15px] font-medium text-white/90 hover:text-white transition-colors py-2 px-1"
-              aria-label="Select language"
+              aria-label={t('uiLabels.selectLanguage')}
             >
               <Globe className="w-4 h-4 text-white/90" />
               <span
@@ -771,7 +771,7 @@ export default function Header() {
                           ? 'text-foreground font-bold bg-muted'
                           : 'text-muted-foreground font-medium hover:text-foreground hover:bg-muted'
                       }`}
-                      aria-label={`Change language to ${lang.name}`}
+                      aria-label={t('uiLabels.changeLanguage').replace('{language}', lang.name)}
                     >
                       <div className="flex items-center gap-2">
                         {lang.flag && (<Image
@@ -823,7 +823,7 @@ export default function Header() {
           <button
             onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
             className="grid h-11 w-11 place-items-center text-white hover:text-white/80 transition-colors"
-            aria-label={mobileMenuOpen ? 'Close menu' : 'Open menu'}
+            aria-label={mobileMenuOpen ? t('uiLabels.closeMenu') : t('uiLabels.openMenu')}
             aria-expanded={mobileMenuOpen}
           >
             {mobileMenuOpen ? (
@@ -842,7 +842,7 @@ export default function Header() {
               <button
                 onClick={() => setMobileHowItWorksOpen(!mobileHowItWorksOpen)}
                 className="flex items-center justify-between text-[15px] font-semibold text-[#314865] w-full text-start py-2.5"
-                aria-label="Toggle mobile Product menu"
+                aria-label={t('uiLabels.toggleMobileMenu').replace('{menu}', t('nav.product', 'Product'))}
               >
                 <span>{t('nav.product', 'Product')}</span>
                 <div className={`transition-transform duration-200 ${mobileHowItWorksOpen ? 'rotate-180' : ''}`}>
@@ -926,7 +926,7 @@ export default function Header() {
               <button
                 onClick={() => setMobileResourcesOpen(!mobileResourcesOpen)}
                 className="flex items-center justify-between text-[15px] font-semibold text-[#314865] w-full text-start py-2.5"
-                aria-label="Toggle mobile Resources menu"
+                aria-label={t('uiLabels.toggleMobileMenu').replace('{menu}', t('nav.resources'))}
               >
                 <span>{t('nav.resources')}</span>
                 <div className={`transition-transform duration-200 ${mobileResourcesOpen ? 'rotate-180' : ''}`}>
@@ -972,7 +972,7 @@ export default function Header() {
               <button
                 onClick={() => setMobileDocsOpen(!mobileDocsOpen)}
                 className="flex items-center justify-between text-[15px] font-semibold text-[#314865] w-full text-start py-2.5"
-                aria-label="Toggle mobile Docs menu"
+                aria-label={t('uiLabels.toggleMobileMenu').replace('{menu}', t('nav.docs', 'Docs'))}
               >
                 <span>{t('nav.docs')}</span>
                 <div className={`transition-transform duration-200 ${mobileDocsOpen ? 'rotate-180' : ''}`}>
@@ -1001,7 +1001,7 @@ export default function Header() {
               <button
                 onClick={() => setMobileTutorialsOpen(!mobileTutorialsOpen)}
                 className="flex items-center justify-between text-[15px] font-semibold text-[#314865] w-full text-start py-2.5"
-                aria-label="Toggle mobile Tutorials menu"
+                aria-label={t('uiLabels.toggleMobileMenu').replace('{menu}', t('nav.tutorialsMenu.title', 'Tutorials'))}
               >
                 <span>{t('nav.tutorialsMenu.title', 'Tutorials')}</span>
                 <div className={`transition-transform duration-200 ${mobileTutorialsOpen ? 'rotate-180' : ''}`}>
@@ -1078,7 +1078,7 @@ export default function Header() {
                         handleLanguageChange(lang.code);
                       }}
                       aria-current={language === lang.code ? 'true' : undefined}
-                      aria-label={`Change language to ${lang.name}`}
+                      aria-label={t('uiLabels.changeLanguage').replace('{language}', lang.name)}
                       className={`flex min-h-11 items-center justify-center gap-2 rounded-lg border text-[13px] transition-colors ${
                         language === lang.code
                           ? 'border-primary bg-muted font-bold text-foreground'

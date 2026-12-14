@@ -150,14 +150,14 @@ export default function AppsScreenshots() {
               <button
                 onClick={() => scroll("left")}
                 className="w-9 h-9 rounded-full bg-card hover:bg-muted border border-border flex items-center justify-center text-foreground transition-colors shadow-sm cursor-pointer"
-                aria-label="Scroll left"
+                aria-label={t("uiLabels.scrollLeft")}
               >
                 <ChevronLeft className="w-5 h-5 rtl:rotate-180" />
               </button>
               <button
                 onClick={() => scroll("right")}
                 className="w-9 h-9 rounded-full bg-card hover:bg-muted border border-border flex items-center justify-center text-foreground transition-colors shadow-sm cursor-pointer"
-                aria-label="Scroll right"
+                aria-label={t("uiLabels.scrollRight")}
               >
                 <ChevronRight className="w-5 h-5 rtl:rotate-180" />
               </button>
@@ -237,7 +237,7 @@ export default function AppsScreenshots() {
               <button
                 onClick={() => setZoomImage(null)}
                 className="w-8 h-8 rounded-full bg-muted hover:bg-muted/80 flex items-center justify-center text-muted-foreground hover:text-foreground transition-colors cursor-pointer"
-                aria-label="Close preview"
+                aria-label={t("uiLabels.closePreview")}
               >
                 <X className="w-5 h-5" />
               </button>

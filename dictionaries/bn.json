@@ -2106,5 +2106,23 @@
     "errAccountExists": "অ্যাকাউন্ট ইতিমধ্যে আছে। অনুগ্রহ করে সাইন ইন করুন।",
     "errCode": "কোডটি সঠিক নয় অথবা মেয়াদ শেষ হয়েছে। অনুগ্রহ করে যাচাই করে আবার চেষ্টা করুন।",
     "errResend": "কোড আবার পাঠানো যায়নি। অনুগ্রহ করে কিছুক্ষণ পরে আবার চেষ্টা করুন।"
+  },
+  "uiLabels": {
+    "close": "বন্ধ করুন",
+    "videoPlayer": "ভিডিও প্লেয়ার",
+    "closeVideo": "ভিডিও বন্ধ করুন",
+    "youtubePlayer": "YouTube ভিডিও প্লেয়ার",
+    "zoomedImage": "বড় করা ছবি",
+    "closeDialog": "ডায়ালগ বন্ধ করুন",
+    "scrollLeft": "বামে স্ক্রল করুন",
+    "scrollRight": "ডানে স্ক্রল করুন",
+    "closePreview": "প্রিভিউ বন্ধ করুন",
+    "home": "Think4Ever হোম",
+    "toggleMenu": "{menu} মেনু খুলুন/বন্ধ করুন",
+    "toggleMobileMenu": "মোবাইলের {menu} মেনু খুলুন/বন্ধ করুন",
+    "selectLanguage": "ভাষা নির্বাচন করুন",
+    "changeLanguage": "ভাষা পরিবর্তন করে {language} করুন",
+    "closeMenu": "মেনু বন্ধ করুন",
+    "openMenu": "মেনু খুলুন"
   }
 }

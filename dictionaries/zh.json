@@ -2106,5 +2106,23 @@
     "errAccountExists": "账户已存在，请登录。",
     "errCode": "验证码无效或已过期，请检查后重试。",
     "errResend": "无法重新发送验证码，请稍后再试。"
+  },
+  "uiLabels": {
+    "close": "关闭",
+    "videoPlayer": "视频播放器",
+    "closeVideo": "关闭视频",
+    "youtubePlayer": "YouTube 视频播放器",
+    "zoomedImage": "放大的图片",
+    "closeDialog": "关闭对话框",
+    "scrollLeft": "向左滚动",
+    "scrollRight": "向右滚动",
+    "closePreview": "关闭预览",
+    "home": "Think4Ever 首页",
+    "toggleMenu": "展开或收起“{menu}”菜单",
+    "toggleMobileMenu": "展开或收起移动端“{menu}”菜单",
+    "selectLanguage": "选择语言",
+    "changeLanguage": "将语言切换为{language}",
+    "closeMenu": "关闭菜单",
+    "openMenu": "打开菜单"
   }
 }

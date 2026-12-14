@@ -2106,5 +2106,23 @@
     "errAccountExists": "Аккаунт уже существует. Войдите.",
     "errCode": "Неверный или просроченный код. Проверьте его и повторите попытку.",
     "errResend": "Не удалось отправить код повторно. Повторите попытку чуть позже."
+  },
+  "uiLabels": {
+    "close": "Закрыть",
+    "videoPlayer": "Видеоплеер",
+    "closeVideo": "Закрыть видео",
+    "youtubePlayer": "Видеоплеер YouTube",
+    "zoomedImage": "Увеличенное изображение",
+    "closeDialog": "Закрыть диалоговое окно",
+    "scrollLeft": "Прокрутить влево",
+    "scrollRight": "Прокрутить вправо",
+    "closePreview": "Закрыть предпросмотр",
+    "home": "Главная страница Think4Ever",
+    "toggleMenu": "Открыть или закрыть меню «{menu}»",
+    "toggleMobileMenu": "Открыть или закрыть мобильное меню «{menu}»",
+    "selectLanguage": "Выбрать язык",
+    "changeLanguage": "Изменить язык на {language}",
+    "closeMenu": "Закрыть меню",
+    "openMenu": "Открыть меню"
   }
 }

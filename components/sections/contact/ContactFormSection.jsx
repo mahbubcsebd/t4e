@@ -178,7 +178,7 @@ export default function ContactFormSection() {
                       required
                       aria-required="true"
                       ref={(el) => (fieldRefs.current.firstName = el)}
-                      placeholder="First name"
+                      placeholder={t("contact.firstNamePlaceholder")}
                       value={form.firstName}
                       onChange={(e) =>
                         setForm({ ...form, firstName: e.target.value })
@@ -198,7 +198,7 @@ export default function ContactFormSection() {
                       required
                       aria-required="true"
                       ref={(el) => (fieldRefs.current.lastName = el)}
-                      placeholder="Last name"
+                      placeholder={t("contact.lastNamePlaceholder")}
                       value={form.lastName}
                       onChange={(e) =>
                         setForm({ ...form, lastName: e.target.value })
@@ -221,7 +221,7 @@ export default function ContactFormSection() {
                       required
                       aria-required="true"
                       ref={(el) => (fieldRefs.current.email = el)}
-                      placeholder="you@company.com"
+                      placeholder={t("contact.emailPlaceholder")}
                       value={form.email}
                       onChange={(e) =>
                         setForm({ ...form, email: e.target.value })
@@ -241,7 +241,7 @@ export default function ContactFormSection() {
                       required
                       aria-required="true"
                       ref={(el) => (fieldRefs.current.companyName = el)}
-                      placeholder="Your company"
+                      placeholder={t("contact.companyPlaceholder")}
                       value={form.companyName}
                       onChange={(e) =>
                         setForm({ ...form, companyName: e.target.value })
@@ -288,7 +288,7 @@ export default function ContactFormSection() {
                       required
                       aria-required="true"
                       ref={(el) => (fieldRefs.current.role = el)}
-                      placeholder="e.g., CTO, VP Engineering"
+                      placeholder={t("contact.rolePlaceholder")}
                       value={form.role}
                       onChange={(e) =>
                         setForm({ ...form, role: e.target.value })

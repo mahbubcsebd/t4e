@@ -2106,5 +2106,23 @@
     "errAccountExists": "Hesap zaten var. Lütfen giriş yapın.",
     "errCode": "Kod geçersiz veya süresi dolmuş. Lütfen kontrol edip tekrar deneyin.",
     "errResend": "Kod yeniden gönderilemedi. Lütfen birkaç dakika sonra tekrar deneyin."
+  },
+  "uiLabels": {
+    "close": "Kapat",
+    "videoPlayer": "Video oynatıcı",
+    "closeVideo": "Videoyu kapat",
+    "youtubePlayer": "YouTube video oynatıcı",
+    "zoomedImage": "Büyütülmüş görsel",
+    "closeDialog": "İletişim kutusunu kapat",
+    "scrollLeft": "Sola kaydır",
+    "scrollRight": "Sağa kaydır",
+    "closePreview": "Önizlemeyi kapat",
+    "home": "Think4Ever ana sayfası",
+    "toggleMenu": "{menu} menüsünü aç/kapat",
+    "toggleMobileMenu": "Mobil {menu} menüsünü aç/kapat",
+    "selectLanguage": "Dil seçin",
+    "changeLanguage": "Dili {language} olarak değiştir",
+    "closeMenu": "Menüyü kapat",
+    "openMenu": "Menüyü aç"
   }
 }

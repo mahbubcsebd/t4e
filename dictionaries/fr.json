@@ -2106,5 +2106,23 @@
     "errAccountExists": "Ce compte existe déjà. Veuillez vous connecter.",
     "errCode": "Code invalide ou expiré. Veuillez vérifier et réessayer.",
     "errResend": "Impossible de renvoyer le code. Veuillez réessayer dans quelques instants."
+  },
+  "uiLabels": {
+    "close": "Fermer",
+    "videoPlayer": "Lecteur vidéo",
+    "closeVideo": "Fermer la vidéo",
+    "youtubePlayer": "Lecteur vidéo YouTube",
+    "zoomedImage": "Image agrandie",
+    "closeDialog": "Fermer la boîte de dialogue",
+    "scrollLeft": "Défiler vers la gauche",
+    "scrollRight": "Défiler vers la droite",
+    "closePreview": "Fermer l’aperçu",
+    "home": "Accueil Think4Ever",
+    "toggleMenu": "Afficher ou masquer le menu {menu}",
+    "toggleMobileMenu": "Afficher ou masquer le menu mobile {menu}",
+    "selectLanguage": "Choisir la langue",
+    "changeLanguage": "Changer la langue pour {language}",
+    "closeMenu": "Fermer le menu",
+    "openMenu": "Ouvrir le menu"
   }
 }

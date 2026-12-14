@@ -2106,5 +2106,23 @@
     "errAccountExists": "Account already exists. Please sign in.",
     "errCode": "Invalid or expired code. Please check and try again.",
     "errResend": "Could not resend code. Please try again in a few moments."
+  },
+  "uiLabels": {
+    "close": "Close",
+    "videoPlayer": "Video player",
+    "closeVideo": "Close video",
+    "youtubePlayer": "YouTube video player",
+    "zoomedImage": "Zoomed image",
+    "closeDialog": "Close dialog",
+    "scrollLeft": "Scroll left",
+    "scrollRight": "Scroll right",
+    "closePreview": "Close preview",
+    "home": "Think4Ever home",
+    "toggleMenu": "Toggle {menu} menu",
+    "toggleMobileMenu": "Toggle mobile {menu} menu",
+    "selectLanguage": "Select language",
+    "changeLanguage": "Change language to {language}",
+    "closeMenu": "Close menu",
+    "openMenu": "Open menu"
   }
 }

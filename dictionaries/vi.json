@@ -2106,5 +2106,23 @@
     "errAccountExists": "Tài khoản đã tồn tại. Vui lòng đăng nhập.",
     "errCode": "Mã không hợp lệ hoặc đã hết hạn. Vui lòng kiểm tra và thử lại.",
     "errResend": "Không thể gửi lại mã. Vui lòng thử lại sau ít phút."
+  },
+  "uiLabels": {
+    "close": "Đóng",
+    "videoPlayer": "Trình phát video",
+    "closeVideo": "Đóng video",
+    "youtubePlayer": "Trình phát video YouTube",
+    "zoomedImage": "Hình ảnh phóng to",
+    "closeDialog": "Đóng hộp thoại",
+    "scrollLeft": "Cuộn sang trái",
+    "scrollRight": "Cuộn sang phải",
+    "closePreview": "Đóng bản xem trước",
+    "home": "Trang chủ Think4Ever",
+    "toggleMenu": "Bật/tắt menu {menu}",
+    "toggleMobileMenu": "Bật/tắt menu di động {menu}",
+    "selectLanguage": "Chọn ngôn ngữ",
+    "changeLanguage": "Đổi ngôn ngữ sang {language}",
+    "closeMenu": "Đóng menu",
+    "openMenu": "Mở menu"
   }
 }

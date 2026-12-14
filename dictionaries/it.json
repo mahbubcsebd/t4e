@@ -2106,5 +2106,23 @@
     "errAccountExists": "L’account esiste già. Accedi.",
     "errCode": "Codice non valido o scaduto. Controllalo e riprova.",
     "errResend": "Impossibile reinviare il codice. Riprova tra qualche istante."
+  },
+  "uiLabels": {
+    "close": "Chiudi",
+    "videoPlayer": "Lettore video",
+    "closeVideo": "Chiudi il video",
+    "youtubePlayer": "Lettore video di YouTube",
+    "zoomedImage": "Immagine ingrandita",
+    "closeDialog": "Chiudi la finestra di dialogo",
+    "scrollLeft": "Scorri a sinistra",
+    "scrollRight": "Scorri a destra",
+    "closePreview": "Chiudi l’anteprima",
+    "home": "Home di Think4Ever",
+    "toggleMenu": "Apri o chiudi il menu {menu}",
+    "toggleMobileMenu": "Apri o chiudi il menu mobile {menu}",
+    "selectLanguage": "Seleziona la lingua",
+    "changeLanguage": "Cambia la lingua in {language}",
+    "closeMenu": "Chiudi il menu",
+    "openMenu": "Apri il menu"
   }
 }

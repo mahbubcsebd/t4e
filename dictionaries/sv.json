@@ -2106,5 +2106,23 @@
     "errAccountExists": "Kontot finns redan. Logga in.",
     "errCode": "Ogiltig eller utgången kod. Kontrollera och försök igen.",
     "errResend": "Det gick inte att skicka koden igen. Försök igen om en stund."
+  },
+  "uiLabels": {
+    "close": "Stäng",
+    "videoPlayer": "Videospelare",
+    "closeVideo": "Stäng video",
+    "youtubePlayer": "YouTube-videospelare",
+    "zoomedImage": "Förstorad bild",
+    "closeDialog": "Stäng dialogrutan",
+    "scrollLeft": "Rulla åt vänster",
+    "scrollRight": "Rulla åt höger",
+    "closePreview": "Stäng förhandsvisningen",
+    "home": "Think4Evers startsida",
+    "toggleMenu": "Visa eller dölj menyn {menu}",
+    "toggleMobileMenu": "Visa eller dölj mobilmenyn {menu}",
+    "selectLanguage": "Välj språk",
+    "changeLanguage": "Byt språk till {language}",
+    "closeMenu": "Stäng menyn",
+    "openMenu": "Öppna menyn"
   }
 }

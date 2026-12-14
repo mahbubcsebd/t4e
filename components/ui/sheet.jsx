@@ -6,6 +6,7 @@ import { Dialog as SheetPrimitive } from "radix-ui"
 import { cn } from "@/lib/utils"
 import { Button } from "@/components/ui/button"
 import { XIcon } from "lucide-react"
+import { useLanguage } from "@/context/LanguageContext"
 
 function Sheet({
   ...props
@@ -53,6 +54,7 @@ function SheetContent({
   showCloseButton = true,
   ...props
 }) {
+  const { t } = useLanguage()
   return (
     <SheetPortal>
       <SheetOverlay />
@@ -69,7 +71,7 @@ function SheetContent({
           <SheetPrimitive.Close data-slot="sheet-close" asChild>
             <Button variant="ghost" className="absolute top-4 right-4" size="icon-sm">
               <XIcon />
-              <span className="sr-only">Close</span>
+              <span className="sr-only">{t("uiLabels.close")}</span>
             </Button>
           </SheetPrimitive.Close>
         )}

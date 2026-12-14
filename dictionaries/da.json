@@ -2106,5 +2106,23 @@
     "errAccountExists": "Kontoen findes allerede. Log ind.",
     "errCode": "Ugyldig eller udløbet kode. Tjek den og prøv igen.",
     "errResend": "Koden kunne ikke sendes igen. Prøv igen om et øjeblik."
+  },
+  "uiLabels": {
+    "close": "Luk",
+    "videoPlayer": "Videoafspiller",
+    "closeVideo": "Luk video",
+    "youtubePlayer": "YouTube-videoafspiller",
+    "zoomedImage": "Forstørret billede",
+    "closeDialog": "Luk dialog",
+    "scrollLeft": "Rul til venstre",
+    "scrollRight": "Rul til højre",
+    "closePreview": "Luk forhåndsvisning",
+    "home": "Think4Ever-forsiden",
+    "toggleMenu": "Skift {menu}-menuen",
+    "toggleMobileMenu": "Skift mobilmenuen {menu}",
+    "selectLanguage": "Vælg sprog",
+    "changeLanguage": "Skift sprog til {language}",
+    "closeMenu": "Luk menu",
+    "openMenu": "Åbn menu"
   }
 }

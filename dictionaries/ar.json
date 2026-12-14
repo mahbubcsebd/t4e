@@ -2106,5 +2106,23 @@
     "errAccountExists": "الحساب موجود بالفعل. يرجى تسجيل الدخول.",
     "errCode": "الرمز غير صالح أو منتهي الصلاحية. يرجى التحقق والمحاولة مرة أخرى.",
     "errResend": "تعذّرت إعادة إرسال الرمز. يرجى المحاولة مرة أخرى بعد قليل."
+  },
+  "uiLabels": {
+    "close": "إغلاق",
+    "videoPlayer": "مشغّل الفيديو",
+    "closeVideo": "إغلاق الفيديو",
+    "youtubePlayer": "مشغّل فيديو YouTube",
+    "zoomedImage": "الصورة المكبّرة",
+    "closeDialog": "إغلاق مربع الحوار",
+    "scrollLeft": "التمرير لليسار",
+    "scrollRight": "التمرير لليمين",
+    "closePreview": "إغلاق المعاينة",
+    "home": "الصفحة الرئيسية لـ Think4Ever",
+    "toggleMenu": "تبديل قائمة {menu}",
+    "toggleMobileMenu": "تبديل قائمة {menu} للجوال",
+    "selectLanguage": "اختيار اللغة",
+    "changeLanguage": "تغيير اللغة إلى {language}",
+    "closeMenu": "إغلاق القائمة",
+    "openMenu": "فتح القائمة"
   }
 }

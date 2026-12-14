@@ -2106,5 +2106,23 @@
     "errAccountExists": "Račun već postoji. Prijavite se.",
     "errCode": "Neispravan ili istekao kod. Provjerite ga i pokušajte ponovno.",
     "errResend": "Ponovno slanje koda nije uspjelo. Pokušajte ponovno za nekoliko trenutaka."
+  },
+  "uiLabels": {
+    "close": "Zatvori",
+    "videoPlayer": "Video player",
+    "closeVideo": "Zatvori video",
+    "youtubePlayer": "YouTube video player",
+    "zoomedImage": "Uvećana slika",
+    "closeDialog": "Zatvori dijalog",
+    "scrollLeft": "Pomakni ulijevo",
+    "scrollRight": "Pomakni udesno",
+    "closePreview": "Zatvori pretpregled",
+    "home": "Početna stranica Think4Ever",
+    "toggleMenu": "Prikaži ili sakrij izbornik {menu}",
+    "toggleMobileMenu": "Prikaži ili sakrij mobilni izbornik {menu}",
+    "selectLanguage": "Odaberi jezik",
+    "changeLanguage": "Promijeni jezik u {language}",
+    "closeMenu": "Zatvori izbornik",
+    "openMenu": "Otvori izbornik"
   }
 }

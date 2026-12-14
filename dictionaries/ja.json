@@ -2106,5 +2106,23 @@
     "errAccountExists": "アカウントは既に存在します。サインインしてください。",
     "errCode": "コードが無効か、有効期限が切れています。確認してもう一度お試しください。",
     "errResend": "コードを再送信できませんでした。しばらくしてからもう一度お試しください。"
+  },
+  "uiLabels": {
+    "close": "閉じる",
+    "videoPlayer": "動画プレーヤー",
+    "closeVideo": "動画を閉じる",
+    "youtubePlayer": "YouTube 動画プレーヤー",
+    "zoomedImage": "拡大画像",
+    "closeDialog": "ダイアログを閉じる",
+    "scrollLeft": "左にスクロール",
+    "scrollRight": "右にスクロール",
+    "closePreview": "プレビューを閉じる",
+    "home": "Think4Ever ホーム",
+    "toggleMenu": "{menu}メニューを開閉",
+    "toggleMobileMenu": "モバイルの{menu}メニューを開閉",
+    "selectLanguage": "言語を選択",
+    "changeLanguage": "言語を{language}に変更",
+    "closeMenu": "メニューを閉じる",
+    "openMenu": "メニューを開く"
   }
 }

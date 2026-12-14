@@ -1830,5 +1830,23 @@
     "errAccountExists": "Tili on jo olemassa. Kirjaudu sisään.",
     "errCode": "Virheellinen tai vanhentunut koodi. Tarkista koodi ja yritä uudelleen.",
     "errResend": "Koodin lähettäminen uudelleen epäonnistui. Yritä hetken kuluttua uudelleen."
+  },
+  "uiLabels": {
+    "close": "Sulje",
+    "videoPlayer": "Videosoitin",
+    "closeVideo": "Sulje video",
+    "youtubePlayer": "YouTube-videosoitin",
+    "zoomedImage": "Suurennettu kuva",
+    "closeDialog": "Sulje valintaikkuna",
+    "scrollLeft": "Vieritä vasemmalle",
+    "scrollRight": "Vieritä oikealle",
+    "closePreview": "Sulje esikatselu",
+    "home": "Think4Ever-etusivu",
+    "toggleMenu": "Avaa tai sulje {menu}-valikko",
+    "toggleMobileMenu": "Avaa tai sulje mobiilivalikko {menu}",
+    "selectLanguage": "Valitse kieli",
+    "changeLanguage": "Vaihda kieleksi {language}",
+    "closeMenu": "Sulje valikko",
+    "openMenu": "Avaa valikko"
   }
 }

@@ -2106,5 +2106,23 @@
     "errAccountExists": "Akun sudah ada. Silakan masuk.",
     "errCode": "Kode tidak valid atau kedaluwarsa. Periksa dan coba lagi.",
     "errResend": "Tidak dapat mengirim ulang kode. Silakan coba lagi sebentar lagi."
+  },
+  "uiLabels": {
+    "close": "Tutup",
+    "videoPlayer": "Pemutar video",
+    "closeVideo": "Tutup video",
+    "youtubePlayer": "Pemutar video YouTube",
+    "zoomedImage": "Gambar diperbesar",
+    "closeDialog": "Tutup dialog",
+    "scrollLeft": "Gulir ke kiri",
+    "scrollRight": "Gulir ke kanan",
+    "closePreview": "Tutup pratinjau",
+    "home": "Beranda Think4Ever",
+    "toggleMenu": "Buka/tutup menu {menu}",
+    "toggleMobileMenu": "Buka/tutup menu seluler {menu}",
+    "selectLanguage": "Pilih bahasa",
+    "changeLanguage": "Ubah bahasa ke {language}",
+    "closeMenu": "Tutup menu",
+    "openMenu": "Buka menu"
   }
 }
