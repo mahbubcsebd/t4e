@@ -2107,6 +2107,9 @@
     "errCode": "Código inválido ou expirado. Verifique e tente novamente.",
     "errResend": "Não foi possível reenviar o código. Tente novamente em instantes."
   },
+  "languagesSection": {
+    "title": "Projete e crie em **qualquer idioma**, para equipes do mundo todo."
+  },
   "uiLabels": {
     "close": "Fechar",
     "videoPlayer": "Reprodutor de vídeo",

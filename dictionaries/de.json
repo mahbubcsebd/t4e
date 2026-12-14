@@ -2107,6 +2107,9 @@
     "errCode": "Ungültiger oder abgelaufener Code. Bitte prüfen Sie ihn und versuchen Sie es erneut.",
     "errResend": "Code konnte nicht erneut gesendet werden. Bitte versuchen Sie es in einigen Augenblicken erneut."
   },
+  "languagesSection": {
+    "title": "Entwerfen und bauen in **jeder Sprache**, für Teams weltweit."
+  },
   "uiLabels": {
     "close": "Schließen",
     "videoPlayer": "Videoplayer",

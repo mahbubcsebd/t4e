@@ -2107,6 +2107,9 @@
     "errCode": "Mã không hợp lệ hoặc đã hết hạn. Vui lòng kiểm tra và thử lại.",
     "errResend": "Không thể gửi lại mã. Vui lòng thử lại sau ít phút."
   },
+  "languagesSection": {
+    "title": "Thiết kế và xây dựng bằng **bất kỳ ngôn ngữ nào**, cho các nhóm trên toàn thế giới."
+  },
   "uiLabels": {
     "close": "Đóng",
     "videoPlayer": "Trình phát video",

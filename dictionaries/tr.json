@@ -2107,6 +2107,9 @@
     "errCode": "Kod geçersiz veya süresi dolmuş. Lütfen kontrol edip tekrar deneyin.",
     "errResend": "Kod yeniden gönderilemedi. Lütfen birkaç dakika sonra tekrar deneyin."
   },
+  "languagesSection": {
+    "title": "**Her dilde** tasarlayın ve geliştirin, dünya genelindeki ekipler için."
+  },
   "uiLabels": {
     "close": "Kapat",
     "videoPlayer": "Video oynatıcı",

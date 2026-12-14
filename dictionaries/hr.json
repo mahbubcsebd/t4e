@@ -2107,6 +2107,9 @@
     "errCode": "Neispravan ili istekao kod. Provjerite ga i pokušajte ponovno.",
     "errResend": "Ponovno slanje koda nije uspjelo. Pokušajte ponovno za nekoliko trenutaka."
   },
+  "languagesSection": {
+    "title": "Dizajnirajte i gradite na **bilo kojem jeziku**, za timove diljem svijeta."
+  },
   "uiLabels": {
     "close": "Zatvori",
     "videoPlayer": "Video player",

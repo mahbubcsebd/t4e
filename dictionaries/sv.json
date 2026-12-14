@@ -2107,6 +2107,9 @@
     "errCode": "Ogiltig eller utgången kod. Kontrollera och försök igen.",
     "errResend": "Det gick inte att skicka koden igen. Försök igen om en stund."
   },
+  "languagesSection": {
+    "title": "Designa och bygg på **vilket språk som helst**, för team över hela världen."
+  },
   "uiLabels": {
     "close": "Stäng",
     "videoPlayer": "Videospelare",

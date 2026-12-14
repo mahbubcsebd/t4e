@@ -2107,6 +2107,9 @@
     "errCode": "Code invalide ou expiré. Veuillez vérifier et réessayer.",
     "errResend": "Impossible de renvoyer le code. Veuillez réessayer dans quelques instants."
   },
+  "languagesSection": {
+    "title": "Concevez et créez dans **n'importe quelle langue**, pour des équipes du monde entier."
+  },
   "uiLabels": {
     "close": "Fermer",
     "videoPlayer": "Lecteur vidéo",

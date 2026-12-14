@@ -2107,6 +2107,9 @@
     "errCode": "验证码无效或已过期，请检查后重试。",
     "errResend": "无法重新发送验证码，请稍后再试。"
   },
+  "languagesSection": {
+    "title": "用**任何语言**设计和构建，服务全球团队。"
+  },
   "uiLabels": {
     "close": "关闭",
     "videoPlayer": "视频播放器",

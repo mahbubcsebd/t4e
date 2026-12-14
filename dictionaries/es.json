@@ -2107,6 +2107,9 @@
     "errCode": "Código no válido o caducado. Revísalo e inténtalo de nuevo.",
     "errResend": "No se pudo reenviar el código. Inténtalo de nuevo en unos instantes."
   },
+  "languagesSection": {
+    "title": "Diseña y crea en **cualquier idioma**, para equipos de todo el mundo."
+  },
   "uiLabels": {
     "close": "Cerrar",
     "videoPlayer": "Reproductor de vídeo",

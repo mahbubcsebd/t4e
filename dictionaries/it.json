@@ -2107,6 +2107,9 @@
     "errCode": "Codice non valido o scaduto. Controllalo e riprova.",
     "errResend": "Impossibile reinviare il codice. Riprova tra qualche istante."
   },
+  "languagesSection": {
+    "title": "Progetta e crea in **qualsiasi lingua**, per team di tutto il mondo."
+  },
   "uiLabels": {
     "close": "Chiudi",
     "videoPlayer": "Lettore video",

@@ -1831,6 +1831,9 @@
     "errCode": "Virheellinen tai vanhentunut koodi. Tarkista koodi ja yritä uudelleen.",
     "errResend": "Koodin lähettäminen uudelleen epäonnistui. Yritä hetken kuluttua uudelleen."
   },
+  "languagesSection": {
+    "title": "Suunnittele ja rakenna **millä kielellä tahansa**, tiimeille ympäri maailmaa."
+  },
   "uiLabels": {
     "close": "Sulje",
     "videoPlayer": "Videosoitin",

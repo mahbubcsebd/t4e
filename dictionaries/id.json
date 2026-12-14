@@ -2107,6 +2107,9 @@
     "errCode": "Kode tidak valid atau kedaluwarsa. Periksa dan coba lagi.",
     "errResend": "Tidak dapat mengirim ulang kode. Silakan coba lagi sebentar lagi."
   },
+  "languagesSection": {
+    "title": "Rancang dan bangun dalam **bahasa apa pun**, untuk tim di seluruh dunia."
+  },
   "uiLabels": {
     "close": "Tutup",
     "videoPlayer": "Pemutar video",
