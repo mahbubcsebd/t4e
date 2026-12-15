@@ -1,0 +1,1453 @@
+{
+  "links": {
+    "tasks": "Docs: Mga Gawain",
+    "share": "Docs: Tingnan at Ibahagi",
+    "skills": "Docs: Agent Skills",
+    "mcp": "Docs: Think MCP",
+    "mcpOverview": "Docs: Mga gabay sa pag-set up ng MCP",
+    "mcpCursor": "Docs: Cursor",
+    "thinkp": "Docs: Mag-import ng .thinkp",
+    "api": "Docs: Think API",
+    "agentDocs": "Docs: Mga Dokumento ng Agent",
+    "apps": "Kunin ang mga app",
+    "users": "Docs: Mga User",
+    "onboarding": "Docs: Pagsisimula",
+    "market": "Docs: Marketplace",
+    "lang": "Docs: Mga Wika",
+    "hard": "Docs: Production Hardening",
+    "analyze": "Docs: Reverse Engineering",
+    "create": "Docs: Bumuo ng bagong proyekto",
+    "reqDocs": "Docs: Mga Dokumento ng Requirement",
+    "quality": "Docs: Kalidad ng Code",
+    "ui": "Docs: UI Design",
+    "jira": "Docs: Jira",
+    "theme": "Docs: Mga Theme",
+    "sidekick": "Docs: Sidekick",
+    "settings": "Docs: Mga Setting ng Proyekto",
+    "concept": "Docs: Concept",
+    "eco": "Docs: Mga Integration",
+    "integrations": "Lahat ng integration",
+    "dev": "Docs: Developer Mode",
+    "run": "Docs: Patakbuhin ang app",
+    "publicAccess": "Docs: Pampublikong access",
+    "vscode": "Docs: VS Code",
+    "intent": "Docs: Mag-design mula sa Intent",
+    "issues": "Docs: Mga Issue",
+    "kb": "Docs: Knowledge base",
+    "feedback": "Docs: Feedback",
+    "req": "Docs: Mga Requirement",
+    "keys": "Docs: Mga API Key",
+    "collab": "Docs: Pakikipagtulungan",
+    "others": "Docs: Kasaysayan ng Pagbabago",
+    "portal": "Docs: Portal",
+    "intro": "Docs: Designer",
+    "roles": "Docs: Mga Role at Permission",
+    "diagrams": "Docs: Mga Teknikal na Diagram",
+    "testing": "Docs: Testing",
+    "vc": "Docs: Version Control",
+    "summary": "Docs: Buod ng Concept",
+    "funcArch": "Docs: Functional Architecture",
+    "tClaude": "Tutorial: Mag-design sa Think, Mag-code sa Claude",
+    "tCodex": "Tutorial: Mag-design sa Think, Mag-code sa Codex",
+    "tHarden": "Tutorial: Gawing handa sa production ang mga vibe-coded na app",
+    "tTeam": "Tutorial: Magdagdag ng mga kasamang developer",
+    "tExisting": "Tutorial: Gawing blueprint ang kasalukuyang code",
+    "tIntent": "Tutorial: Bumuo ng app mula sa intent",
+    "bCursor": "Blog: Ang dashboard namin, binuo gamit ang Cursor",
+    "bMarket": "Blog: Ipinakikilala ang Marketplace",
+    "bHarden": "Blog: Mula prototype hanggang production",
+    "bCodeViz": "Blog: Code visualization para sa totoong codebase",
+    "bOneSpec": "Blog: Isang spec, bawat agent",
+    "tRocket": "Tutorial: Ilipat ang Rocket app mo",
+    "tQuantum": "Tutorial: Post-Quantum Security Migration"
+  },
+  "months": [
+    {
+      "id": "december-2026",
+      "month": "Disyembre",
+      "year": 2026,
+      "count": 17,
+      "title": "I-publish. Itabi ang bawat bersyon.",
+      "summary": "Nagiging online ang mga app sa sarili nilang address, kasama ang mga ginawa sa ibang AI builder. Nakatabi ang bawat bersyon ng mga file mo, isinusulat ang blueprint sa harap mo, at puwedeng ihanda ang code mo para sa mga post-quantum standard.",
+      "features": [
+        {
+          "category": "Run",
+          "title": "I-publish ang App",
+          "description": "Ilagay online ang web app sa sarili nitong address, pangalanmo.thinkapp.ai, mula mismo sa workspace. I-offline o i-publish muli sa isang pindot, o gamitin ang sarili mong domain.",
+          "links": [
+            "publicAccess"
+          ]
+        },
+        {
+          "category": "Run",
+          "title": "Dalhin ang app mo mula sa Lovable, Rocket o Emergent",
+          "description": "Mag-import ng app na ginawa sa ibang AI builder. Kinikilala ito ng platform, ikinokonekta ang sarili mong Supabase o MongoDB, at inilalagay online nang buo, kasama ang bahagi ng server.",
+          "links": [
+            "tRocket"
+          ]
+        },
+        {
+          "category": "Build",
+          "title": "Nakatabi ang bawat bersyon ng mga file mo",
+          "description": "Kusang sine-save ang bersyon pagkatapos magtrabaho ng mga agent at pagkatapos ng bawat publish. Buksan ang Versions at bumalik sa alinman; ang kasalukuyang meron ka ay itinatabi muna.",
+          "links": [
+            "vc"
+          ]
+        },
+        {
+          "category": "Security",
+          "title": "Post-Quantum Security Migration",
+          "description": "Hanapin ang bawat gamit ng encryption sa code mo na nasisira ng quantum computer, tingnan kung ano ang pamalit ayon sa NIST o CNSA 2.0, at hayaang baguhin ng mga agent ang code, kasama ang dahilan ng bawat pagbabago.",
+          "links": [
+            "tQuantum"
+          ]
+        },
+        {
+          "category": "Plan",
+          "title": "Blueprint mula sa code sa tatlong antas",
+          "description": "Piliin ang Quick, Detailed o Deep bago gawing blueprint ang kasalukuyang code. Sa Deep, sinusuri sa code at itinatama ang bawat entry.",
+          "links": [
+            "analyze",
+            "tExisting"
+          ]
+        },
+        {
+          "category": "Plan",
+          "title": "Panoorin ang pagsusulat ng blueprint",
+          "description": "Ipinapakita ng live na view ang bawat screen, flow at patakaran ayon sa pangalan habang isinusulat. Para sa pagbabago sa chat, ipinapakita nito kung ano ang idinaragdag, binabago at inaalis.",
+          "links": [
+            "concept"
+          ]
+        },
+        {
+          "category": "Plan",
+          "title": "Mga menu sa blueprint",
+          "description": "Ipinapakita sa canvas ang mga menu ng application mo kasama ang mga screen na binubuksan nila. Dala ng na-import na code ang totoo nitong mga menu, at eksaktong sinusunod ito ng UI build.",
+          "links": [
+            "concept"
+          ]
+        },
+        {
+          "category": "Build",
+          "title": "Mga branch tool: DEV tungong UAT tungong PROD",
+          "description": "Palitan ang branch ng proyekto sa isang aksyon at ilipat ang mga pagbabago mula sa isang branch tungo sa isa pa na may preview muna. Nagtatanong ang mga protektadong branch bago gumawa ng anuman.",
+          "links": [
+            "vc"
+          ]
+        },
+        {
+          "category": "Plan",
+          "title": "Project Plan",
+          "description": "Nagiging plano sa task board ang blueprint: isang task bawat phase, isang task bawat item, at detalyadong sub-task para sa unang phase. Handa nang i-print ang dokumento ng plano.",
+          "links": [
+            "tasks"
+          ]
+        },
+        {
+          "category": "Plan",
+          "title": "Sinusuri sa code ang mga requirement",
+          "description": "Hinahanap na rin ngayon ng Requirements Gap Analysis ang bawat requirement sa code, na may mga file at linya bilang patunay. Makikita mo kung ano ang hiniling, kung ano ang planado at kung ano talaga ang nabuo na.",
+          "links": [
+            "req"
+          ]
+        }
+      ],
+      "also": [
+        {
+          "text": "Mga server function at ang mga key nila"
+        },
+        {
+          "text": "Isang tester agent para sa mga na-publish na app"
+        },
+        {
+          "text": "Kung saan nagmumula ang bawat item ng blueprint"
+        },
+        {
+          "text": "Mga menu at publishing mula sa coding tool mo",
+          "link": "mcp"
+        },
+        {
+          "text": "Pinangangalanan ng hardening review ang branch nito",
+          "link": "hard"
+        },
+        {
+          "text": "Claude Fable 5.2"
+        },
+        {
+          "text": "Mag-import ng project file mula sa listahan ng proyekto",
+          "link": "thinkp"
+        }
+      ]
+    },
+    {
+      "id": "november-2026",
+      "month": "Nobyembre",
+      "year": 2026,
+      "count": 20,
+      "title": "Suriin. I-lock. Ibahagi.",
+      "summary": "Mga tool para suriin at protektahan ang trabaho: tingnan kung gaano na karami ng plano ang nasa code, ihambing ang plano sa hiniling, i-freeze ang napagkasunduang design, at magbahagi ng clickable na preview.",
+      "features": [
+        {
+          "category": "Build",
+          "title": "Gap Analysis",
+          "description": "Gaano na karami ng plano ang nasa code? Bawat item ng concept ay may porsyento, kung ano ang nabuo, kung ano ang kulang, at ang code bilang patunay.",
+          "links": [
+            "tasks"
+          ]
+        },
+        {
+          "category": "Build",
+          "title": "Mula findings tungong mga task",
+          "description": "Patakbuhin ang analysis para sa isang phase o isang task, gawing mga task ang kulang, at ihambing ang dati at ngayon pagkatapos ng ayos.",
+          "links": [
+            "tasks"
+          ]
+        },
+        {
+          "category": "Plan",
+          "title": "Requirements Gap Analysis",
+          "description": "Idagdag ang mga dokumento ng requirement mo at ihambing sa blueprint. Dalawang listahan ang ibabalik: ang hiniling pero kulang, at ang idinagdag na walang humiling.",
+          "links": [
+            "req"
+          ]
+        },
+        {
+          "category": "Design",
+          "title": "Screen Look Check",
+          "description": "Inihahambing ang bawat dinisenyong screen sa parehong screen ng tumatakbong application. Lagyan ng tsek ang mga pagkakaibang gusto mong ayusin at ibigay sa Developer Agent.",
+          "links": [
+            "ui"
+          ]
+        },
+        {
+          "category": "Plan",
+          "title": "Lock Design",
+          "description": "I-freeze ang concept, mga UI screen at requirement. Walang makakapagbago sa mga ito hangga't hindi mo ina-unlock: hindi kasamahan, hindi AI.",
+          "links": []
+        },
+        {
+          "category": "Design",
+          "title": "Nakakakuha ng totoong screen ang mga na-import na proyekto",
+          "description": "Mag-import ng kasalukuyang code at ire-rebuild ng platform ang sariling mga screen ng app sa orihinal na itsura, nakakabit sa concept.",
+          "links": [
+            "analyze",
+            "tExisting"
+          ]
+        },
+        {
+          "category": "Share",
+          "title": "Link ng interactive na preview",
+          "description": "Magbahagi ng full-screen at clickable na preview ng mga screen lang. Gumagana ang mga button at navigation; walang ibang ipinapakita.",
+          "links": [
+            "share"
+          ]
+        },
+        {
+          "category": "Team",
+          "title": "Mga Agent Skill ng Kumpanya",
+          "description": "Isulat nang minsan ang mga permanenteng tagubilin ng kumpanya mo. Sinusunod ito ng bawat agent sa bawat proyekto.",
+          "links": [
+            "skills"
+          ]
+        },
+        {
+          "category": "Connect",
+          "title": "Mas marami mula sa coding tool mo",
+          "description": "I-edit ang concept item por item, patakbuhin ang buong task board at magsimula ng Gap Analysis mula sa Claude Code, Cursor o Codex.",
+          "links": [
+            "mcp"
+          ]
+        },
+        {
+          "category": "Share",
+          "title": "Dala ng export ang buong design",
+          "description": "Kasama na sa .thinkp file ang mga style, menu, larawan at dokumento, at puwede itong i-import bilang bagong proyekto.",
+          "links": [
+            "thinkp"
+          ]
+        },
+        {
+          "category": "Team",
+          "title": "Siyam na role ng team na umiiral saanman",
+          "description": "Mula Administrator hanggang Viewer: tinutukoy na ng role kung ano talaga ang magagawa ng isang tao, sa workspace, sa Developer Mode, sa Sidekick at mula sa coding tool. Ang bawat team ay nakakakita lang ng sarili nitong mga proyekto.",
+          "links": [
+            "roles"
+          ]
+        },
+        {
+          "category": "Build",
+          "title": "Piliin ang branch mo; hindi nawawala ang trabaho sa Commit",
+          "description": "Piliin ang branch na pinagtatrabahuhan ng proyekto, o gumawa ng bago. Ligtas ang uncommitted mong trabaho sa Update at Commit, kahit nauna na ang repository.",
+          "links": [
+            "vc"
+          ]
+        }
+      ],
+      "also": [
+        {
+          "text": "Nagiging mga task ang mga finding ng hardening",
+          "link": "hard"
+        },
+        {
+          "text": "Porsyento para sa bawat hardening check",
+          "link": "hard"
+        },
+        {
+          "text": "Ang bagong ideya ay nakakakuha muna ng buong analysis",
+          "link": "intent"
+        },
+        {
+          "text": "Alam ng Developer Agent ang workspace",
+          "link": "dev"
+        },
+        {
+          "text": "Pamahalaan ang mga token, idagdag sa Cursor",
+          "link": "mcpCursor"
+        },
+        {
+          "text": "Mas malinaw na mga phase"
+        },
+        {
+          "text": "Dala ng mga dokumento ang pangalan ng proyekto mo"
+        },
+        {
+          "text": "Explorer: i-collapse lahat, i-expand lahat"
+        }
+      ]
+    },
+    {
+      "id": "october-2026",
+      "month": "Oktubre",
+      "year": 2026,
+      "count": 13,
+      "title": "Bukas sa mga tool mo",
+      "summary": "Maaaring bumuo at magpatakbo ng app sa think4ever cloud ang AI coding tool mo, halos lahat ng ginagawa ng web ay saklaw ng app, at mababasa na parang inihandang business document ang mga ulat.",
+      "features": [
+        {
+          "category": "Connect",
+          "title": "Bumuo at magpatakbo mula sa coding tool mo",
+          "description": "Makakasulat ng mga file, makakapag-install ng package, makakapagsimula ng app, makakabasa ng mga log nito at makakapag-publish nito sa think4ever cloud ang Claude Code, Cursor o Codex.",
+          "links": [
+            "mcp",
+            "tClaude",
+            "tCodex",
+            "bCursor"
+          ]
+        },
+        {
+          "category": "Connect",
+          "title": "Public API 1.0",
+          "description": "Saklaw na ng API ang halos buong workspace: code import, version control, mga dokumento, talakayan, share link at iba pa.",
+          "links": [
+            "api"
+          ]
+        },
+        {
+          "category": "AI",
+          "title": "Mga analytical na business report",
+          "description": "Labing-isang uri ng ulat na may mga chart, talahanayan at konklusyon sa payak na wika ng negosyo. Ibahagi sa link o i-download bilang PDF.",
+          "links": [
+            "agentDocs"
+          ]
+        },
+        {
+          "category": "App",
+          "title": "Nagiging ganap na client ang app",
+          "description": "Saklaw ng bersyon 1.0.1 ang halos lahat ng ginagawa ng web workspace, sa walong wika, na may Windows installer.",
+          "links": [
+            "apps"
+          ]
+        },
+        {
+          "category": "Team",
+          "title": "Maayos na pagtanggap sa mga bagong miyembro ng team",
+          "description": "Nakakatanggap ng welcome e-mail ang bagong miyembro at pinipili niya ang sarili niyang password sa unang sign-in. Itinatakda sa isang hakbang ang mga detalye, role at access sa proyekto.",
+          "links": [
+            "users",
+            "tTeam"
+          ]
+        },
+        {
+          "category": "Account",
+          "title": "Magsimula sa “Ano ang gusto mong buuin?”",
+          "description": "Piliin ang landas mo sa unang page. Sumasama ang sagot mo sa sign-up, at bubukas ang workspace sa hakbang na iyon.",
+          "links": [
+            "onboarding"
+          ]
+        },
+        {
+          "category": "Account",
+          "title": "Mag-sign in gamit ang code na ipinadala sa e-mail",
+          "description": "Hindi kailangan ng password: isang anim-na-digit na code ang magsa-sign in sa iyo. Mas simple na rin ang mga patakaran sa password.",
+          "links": []
+        },
+        {
+          "category": "Marketplace",
+          "title": "Kumpletong workflow ng pag-hire",
+          "description": "Mag-hire ng ilang freelancer sa iisang trabaho, baguhin ang mga alok bilang may-numerong bersyon, at sundan ang shared na activity timeline sa chat.",
+          "links": [
+            "market",
+            "bMarket"
+          ]
+        }
+      ],
+      "also": [
+        {
+          "text": "Ganap na nababasa ang na-import na code"
+        },
+        {
+          "text": "Mga gabay na hakbang-hakbang"
+        },
+        {
+          "text": "Gamit ng mga agent task ang model mo"
+        },
+        {
+          "text": "Mga dagdag sa Sidekick sa app"
+        },
+        {
+          "text": "Bagong logo; hindi gumagalaw ang mga larawan"
+        }
+      ]
+    },
+    {
+      "id": "september-2026",
+      "month": "Setyembre",
+      "year": 2026,
+      "count": 11,
+      "title": "Ang wika mo. Handa sa production.",
+      "summary": "Ang buong produkto sa walong wika, go-live review para sa kasalukuyang code, at marketplace na kilala ang proyekto mo.",
+      "marker": "Huling nandito tatlong buwan na ang nakararaan? Bago para sa iyo ang lahat ng nasa itaas ng linyang ito.",
+      "features": [
+        {
+          "category": "Workspace",
+          "title": "Walong wika",
+          "description": "English, Spanish, Portuguese, French, German, Hindi, Dutch at Arabic na may right-to-left na layout. Sinusundan ka saanman ng iisang pagpili.",
+          "links": [
+            "lang"
+          ]
+        },
+        {
+          "category": "AI",
+          "title": "Sumasagot ang AI sa wika mo",
+          "description": "Sumasagot sa piniling wika mo ang Sidekick, ang build chat at ang design chat. Sumusunod din dito ang mga e-mail at notification.",
+          "links": [
+            "lang"
+          ]
+        },
+        {
+          "category": "Build",
+          "title": "Production Hardening",
+          "description": "Go-live review ng code mo: 39 na check sa 9 na lugar, score at grade na A–E, na may ebidensya at inirerekomendang ayos sa bawat check.",
+          "links": [
+            "hard",
+            "tHarden",
+            "bHarden"
+          ]
+        },
+        {
+          "category": "Build",
+          "title": "Ayusin ang mga finding sa isang click",
+          "description": "Ibigay ang mga finding sa mga agent ng think4ever, o kopyahin ang handang fix request para sa Claude Code, Cursor o Codex. I-download ang review bilang PDF.",
+          "links": [
+            "hard"
+          ]
+        },
+        {
+          "category": "Build",
+          "title": "Mas nauunawaan ang na-import na code",
+          "description": "Natutukoy ang teknolohiya mula sa code mo. Wasto nang inilalarawan ang mga proyektong React, Next.js, Remix, Supabase at Firebase.",
+          "links": [
+            "analyze"
+          ]
+        },
+        {
+          "category": "Marketplace",
+          "title": "Pag-hire na kilala ang proyekto mo",
+          "description": "Dina-draft ng “Ask Think” ang job post mula sa proyekto mo, at ang bawat proposal ay may AI fit score na may mga lakas at alalahanin.",
+          "links": [
+            "market"
+          ]
+        },
+        {
+          "category": "Marketplace",
+          "title": "Eksaktong access na kailangan ng freelancer",
+          "description": "Nagbibigay ang kontrata ng workspace login o token para sa sariling coding tool ng freelancer, para sa mga piniling proyekto. Kusa itong nagtatapos.",
+          "links": [
+            "market"
+          ]
+        },
+        {
+          "category": "AI",
+          "title": "Claude Opus 5.5, at mabilis na pagpapalit ng model",
+          "description": "Bagong top model. Kung patuloy na pumapalya ang isang model, inililipat ng pop-up sa isa pa ang ganoong uri ng trabaho sa dalawang click.",
+          "links": [
+            "settings"
+          ]
+        }
+      ],
+      "also": [
+        {
+          "text": "I-edit ang text sa design preview"
+        },
+        {
+          "text": "Mga profile, review at naka-save na paghahanap"
+        },
+        {
+          "text": "Marketplace mula sa workspace"
+        }
+      ]
+    },
+    {
+      "id": "august-2026",
+      "month": "Agosto",
+      "year": 2026,
+      "count": 16,
+      "title": "Malinaw na landas mula ideya hanggang tumatakbong app",
+      "summary": "Isang start wizard, isang “Ano ang susunod?” na board, mga share link para sa sarili mong mga customer, totoong PDF at Word file, at mga build na humihinto sa halip na pumalya.",
+      "features": [
+        {
+          "category": "Workspace",
+          "title": "Start wizard",
+          "description": "Isang tanong ang itinatanong ng bagong proyekto: suriin ang kasalukuyang code, o mag-design mula sa ideya. Saka ka dadalhin doon.",
+          "links": [
+            "create"
+          ]
+        },
+        {
+          "category": "Workspace",
+          "title": "“Ano ang susunod?” na board",
+          "description": "Limang hakbang mula concept hanggang tumatakbong app, na bawat isa ay minarkahang tapos, ginagawa o handa. I-click ang hakbang para simulan ito.",
+          "links": []
+        },
+        {
+          "category": "Share",
+          "title": "View at Share",
+          "description": "Magbahagi ng malinis na read-only na view ng proyekto sa pamamagitan ng link, para sa mga taong walang account. Ikaw ang pipili ng mga seksyon at petsa ng pagtatapos.",
+          "links": [
+            "share"
+          ]
+        },
+        {
+          "category": "Share",
+          "title": "Totoong PDF at Word file",
+          "description": "I-export ang mga dokumento ng requirement at ang Functional Architecture bilang .pdf at .docx, at ang teksto ng requirement sa limang format.",
+          "links": [
+            "reqDocs"
+          ]
+        },
+        {
+          "category": "Build",
+          "title": "Mga build na humihinto sa halip na pumalya",
+          "description": "Mas mabilis na ang pagbuo ng app mula sa design, at ang hakbang na pumapalya ay humihinto sa plano para maipagpatuloy mo.",
+          "links": [
+            "tasks"
+          ]
+        },
+        {
+          "category": "Build",
+          "title": "Code Quality scan",
+          "description": "I-scan ang proyekto para sa mga bug, vulnerability at code smell, na may severity at oras ng pag-aayos. Ipadala ang mga finding sa mga agent para ayusin.",
+          "links": [
+            "quality"
+          ]
+        },
+        {
+          "category": "Build",
+          "title": "Mapa ng Application Architecture",
+          "description": "Interactive na mapa ng kasalukuyang codebase: ang mga bahagi nito, ang mga component sa loob at kung paano sila magkakaugnay.",
+          "links": [
+            "bCodeViz"
+          ]
+        },
+        {
+          "category": "Design",
+          "title": "Mga thumbnail, View Mode at chat sa page",
+          "description": "Makita ang totoong larawan ng bawat screen, i-click ang mga design na parang bisita, at magtanong tungkol sa page nang hindi ito binabago.",
+          "links": [
+            "ui"
+          ]
+        }
+      ],
+      "also": [
+        {
+          "text": "I-publish sa Jira",
+          "link": "jira"
+        },
+        {
+          "text": "Pinasimpleng mga task"
+        },
+        {
+          "text": "Patakbuhin ang App mula sa Design mode"
+        },
+        {
+          "text": "Ligtas na mga upload"
+        },
+        {
+          "text": "Mas simpleng menu, mas mabilis na pagbubukas"
+        },
+        {
+          "text": "Magagamit sa phone"
+        },
+        {
+          "text": "Mga screen na naka-grupo ayon sa module"
+        },
+        {
+          "text": "Mag-sign in diretso sa trabaho"
+        }
+      ]
+    },
+    {
+      "id": "july-2026",
+      "month": "Hulyo",
+      "year": 2026,
+      "count": 18,
+      "title": "173 theme, at AI na nagtatanong muna",
+      "summary": "Lumago ang visual na bahagi, naging mas ligtas at mas matatag katrabaho ang AI, at nabuo sa mga phase ang malalaking ideya.",
+      "features": [
+        {
+          "category": "Design",
+          "title": "173 handang theme",
+          "description": "Piliin ang itsura ng mga screen mo mula sa katalogo ng kumpletong theme, na bawat isa ay may screenshot at live demo.",
+          "links": [
+            "theme"
+          ]
+        },
+        {
+          "category": "Design",
+          "title": "Sarili mong theme, o ang style ng website mo",
+          "description": "Ilarawan ang itsura at bubuo ang AI ng theme. O maglagay ng address ng website at gamitin muli ang mga kulay, font at logo nito.",
+          "links": [
+            "theme"
+          ]
+        },
+        {
+          "category": "AI",
+          "title": "Nagtatanong ang AI bago magbago ng anuman",
+          "description": "Sa parehong chat, ipinapakita ng AI kung ano ang plano nitong baguhin at naghihintay ng “Confirm & Apply” o “Reject”.",
+          "links": [
+            "sidekick"
+          ]
+        },
+        {
+          "category": "Plan",
+          "title": "Mga Phase (Roadmap)",
+          "description": "Hatiin ang concept sa mga pinangalanang phase, i-filter ang canvas ayon sa phase at bumuo ng isang phase bawat pagkakataon.",
+          "links": [
+            "concept"
+          ]
+        },
+        {
+          "category": "Build",
+          "title": "Bumuo kasama namin o gamit ang sarili mong tool",
+          "description": "Pindutin ang Build at pumili: mga agent ng think4ever, o Claude Code, Cursor, Codex at anim pang tool na direktang bumabasa ng design mo.",
+          "links": [
+            "mcp",
+            "bOneSpec"
+          ]
+        },
+        {
+          "category": "AI",
+          "title": "Project Memory",
+          "description": "Natatandaan bawat proyekto ang mga desisyon, limitasyon at kagustuhan at ginagamit sa mga susunod na session. Maaari mo itong tingnan at i-edit.",
+          "links": []
+        },
+        {
+          "category": "AI",
+          "title": "Piliin ang model ayon sa uri ng trabaho",
+          "description": "Pumili ng model nang magkahiwalay para sa concept, UI design, diagram, chat, pagbuo at mga dokumento. Sumali sa listahan ang GLM-5.2 at Kimi K3.",
+          "links": [
+            "settings"
+          ]
+        },
+        {
+          "category": "Marketplace",
+          "title": "Freelance marketplace",
+          "description": "Mag-post ng trabaho, magpadala ng proposal, magkasundo sa kontrata at mag-chat nang live. Nakakakuha ng access ang freelancer sa napagkasunduang proyekto habang tumatakbo ang kontrata.",
+          "links": [
+            "market",
+            "bMarket"
+          ]
+        }
+      ],
+      "also": [
+        {
+          "text": "Piliin kung aling mga page ang bubuuin"
+        },
+        {
+          "text": "Isang pagbabago sa lahat ng screen"
+        },
+        {
+          "text": "Kusang nakakabawi"
+        },
+        {
+          "text": "Page ng Functional Architecture",
+          "link": "funcArch"
+        },
+        {
+          "text": "Window ng Environment Variables"
+        },
+        {
+          "text": "I-download ang proyekto, i-export ang database"
+        },
+        {
+          "text": "Mas komportableng Sidekick"
+        },
+        {
+          "text": "Resibo ng binago ng AI"
+        },
+        {
+          "text": "Labing-isang rehiyon sa sign-up"
+        },
+        {
+          "text": "Marketplace sa app"
+        }
+      ]
+    },
+    {
+      "id": "june-2026",
+      "month": "Hunyo",
+      "year": 2026,
+      "count": 18,
+      "title": "Hawak na ng Sidekick ang manibela",
+      "summary": "Nagbago ang hugis ng workspace, nagsimulang gumawa ang assistant sa halip na maglarawan lang, at nagbukas ang platform sa ibang mga tool.",
+      "marker": "Huling nandito anim na buwan na ang nakararaan? Bago para sa iyo ang lahat ng nasa itaas ng linyang ito.",
+      "features": [
+        {
+          "category": "AI",
+          "title": "Ang Sidekick ang nagki-click",
+          "description": "Sumasagot nang live ang assistant at kumikilos: binabago nito ang concept, gumagawa ng mga task, binubuksan ang tamang page at pinapatakbo ang mga aksyon sa menu para sa iyo.",
+          "links": [
+            "sidekick"
+          ]
+        },
+        {
+          "category": "AI",
+          "title": "Bumuo, magpatakbo at mag-import mula sa chat",
+          "description": "Hilingin sa Sidekick na gumawa o magbago ng mga UI screen, magsimula o magpahinto ng app mo, magpakita ng mga log nito, o mag-import ng code mula sa GitHub.",
+          "links": [
+            "sidekick"
+          ]
+        },
+        {
+          "category": "Connect",
+          "title": "Ang plano mo sa loob ng Claude Code, Cursor at Codex",
+          "description": "Kumokonekta ang mga AI coding tool sa pamamagitan ng MCP at gumagana mula sa parehong concept, design at mga task. May mga gabay sa pag-set up para sa siyam na tool.",
+          "links": [
+            "mcpOverview",
+            "tClaude",
+            "tCodex"
+          ]
+        },
+        {
+          "category": "Connect",
+          "title": "Public API",
+          "description": "Dokumentadong API na may mga access token na ikaw mismo ang gumagawa, naglilimita at nagbabawi, at console para subukan ang mga call.",
+          "links": [
+            "api"
+          ]
+        },
+        {
+          "category": "Plan",
+          "title": "Labing-isang layer ng concept",
+          "description": "Apat na bagong layer: API Endpoints, State at Lifecycle, Events at Jobs, Environment at Config. Saklaw na ng plano ang buong produkto.",
+          "links": [
+            "concept"
+          ]
+        },
+        {
+          "category": "App",
+          "title": "App ng think4ever para sa Windows at Android",
+          "description": "Mga proyekto, concept canvas, mga requirement, UI preview, Sidekick at developer workspace sa isang native app.",
+          "links": [
+            "apps"
+          ]
+        },
+        {
+          "category": "Workspace",
+          "title": "Bagong layout, dark theme",
+          "description": "Nasa itaas ang mga menu, nakadikit sa kaliwa ang Sidekick sa bawat page, at dark theme na may light/dark na switch.",
+          "links": []
+        },
+        {
+          "category": "Connect",
+          "title": "Sampung connector",
+          "description": "Jira, Confluence, Figma, GitHub, Slack, Notion, Linear, Sentry, Google Drive at OneDrive. Ikabit ang mga item sa chat o hayaang hanapin ng AI.",
+          "links": [
+            "eco",
+            "integrations"
+          ]
+        }
+      ],
+      "also": [
+        {
+          "text": "Nagsisimula bilang usapan ang mga bagong proyekto"
+        },
+        {
+          "text": "Mga talakayan sa anumang item ng concept"
+        },
+        {
+          "text": "Kasaysayan ng mga Pagbabago",
+          "link": "others"
+        },
+        {
+          "text": "Ang buong proyekto sa iisang file"
+        },
+        {
+          "text": "Aprubahan ang mga requirement bago ang build"
+        },
+        {
+          "text": "Architecture view at listahan ng object"
+        },
+        {
+          "text": "Nakakaligtas ang mga build sa mga pagkaantala"
+        },
+        {
+          "text": "Kasaysayan ng chat at mga pop-up ng tanong"
+        },
+        {
+          "text": "Mga tool ng Developer Mode",
+          "link": "dev"
+        },
+        {
+          "text": "Magpatuloy gamit ang Google"
+        }
+      ]
+    },
+    {
+      "id": "may-2026",
+      "month": "Mayo",
+      "year": 2026,
+      "count": 17,
+      "title": "Mula ideya hanggang tumatakbong code sa iisang lugar",
+      "summary": "Ang buwang naging iisang konektadong tool ang produkto: magplano ng proyekto, lumipat sa code, hayaang buuin ng mga agent nang hakbang-hakbang, patakbuhin at magbahagi ng pampublikong link.",
+      "features": [
+        {
+          "category": "Build",
+          "title": "Sumasali ang Developer Mode sa workspace",
+          "description": "Iisang sign-in, dalawang view ng parehong proyekto. Lumipat mula design tungong code: AI coding chat, file editor, terminal, database at browser para sa tumatakbong app mo.",
+          "links": [
+            "dev"
+          ]
+        },
+        {
+          "category": "Build",
+          "title": "Mga layunin na may planong aaprubahan mo",
+          "description": "Ilarawan ang gusto mo. Gagawa ang mga agent ng draft na planong hakbang-hakbang; susuriin mo ito, aalisin ang tsek sa ilang hakbang, at patatakbuhin. Laktawan, i-pause o kanselahin anumang oras.",
+          "links": [
+            "tasks"
+          ]
+        },
+        {
+          "category": "Build",
+          "title": "Bumuo mula sa design mo",
+          "description": "Inihahambing ng “From Design” ang code sa concept at mga UI design mo at pinaplano ang gawaing magsasara sa agwat.",
+          "links": []
+        },
+        {
+          "category": "Build",
+          "title": "Patakbuhin ang app mo at magbahagi ng pampublikong link",
+          "description": "Tumatakbo ang app sa loob ng workspace. Isang switch ang magbibigay dito ng pampublikong address na mabubuksan ng sinuman.",
+          "links": [
+            "run",
+            "publicAccess"
+          ]
+        },
+        {
+          "category": "Plan",
+          "title": "Library ng Solution Design",
+          "description": "299 na handang panimulang punto sa 10 industriya. Maghanap, mag-preview at mag-apply ng isa sa isang click: kasama ang mga screen, flow, data, role at patakaran.",
+          "links": []
+        },
+        {
+          "category": "Connect",
+          "title": "VS Code extension",
+          "description": "I-edit ang mga file ng proyekto sa VS Code, panatilihing two-way na naka-sync ang lokal na folder, makipag-usap sa mga agent at ibalik sa kanila ang mga error ng terminal.",
+          "links": [
+            "vscode"
+          ]
+        },
+        {
+          "category": "Workspace",
+          "title": "Magsimula sa “Ano ang gusto mong buuin?”",
+          "description": "Ilarawan ang ideya sa sarili mong salita, mag-attach ng mga file, o mag-import ng kasalukuyang code mula sa GitHub, ZIP o repository mo.",
+          "links": [
+            "intent",
+            "tIntent"
+          ]
+        },
+        {
+          "category": "Team",
+          "title": "Mga Company User na may role",
+          "description": "Magdagdag ng mga miyembro ng team, bigyan sila ng role at magpasya kada proyekto kung sino ang may access. Ang bawat miyembro ay nakakakita lang ng pinapayagan ng role niya.",
+          "links": [
+            "users",
+            "tTeam"
+          ]
+        }
+      ],
+      "also": [
+        {
+          "text": "Code tungong concept"
+        },
+        {
+          "text": "Sumasagot ang Sidekick nang hindi nagbabago ng anuman"
+        },
+        {
+          "text": "Nagmumungkahi ng mga task ang pagbabago sa concept"
+        },
+        {
+          "text": "Gumawa lang ng mga page na kulang"
+        },
+        {
+          "text": "Mga diagram mula sa prompt"
+        },
+        {
+          "text": "Limitahan ang puwedeng baguhin ng agent"
+        },
+        {
+          "text": "Pag-reset ng password gamit ang code sa e-mail"
+        },
+        {
+          "text": "Mga rehiyon ng India at Australia"
+        },
+        {
+          "text": "Welcome ang anumang technology stack"
+        }
+      ]
+    },
+    {
+      "id": "april-2026",
+      "month": "Abril",
+      "year": 2026,
+      "count": 11,
+      "title": "Patakbuhin ang proyekto kung saan mo ito pinaplano",
+      "summary": "Lumago ang workspace mula “magplano at bumuo” tungo sa lugar kung saan puwede ring patakbuhin ng team ang proyekto: mga issue, knowledge base, feedback form at koneksyon sa Jira.",
+      "features": [
+        {
+          "category": "Team",
+          "title": "Issue tracker",
+          "description": "Mag-ulat at sundan ang mga bug, feature at task sa loob ng proyekto: mga view na listahan, board at buod, mga filter, komento at file attachment.",
+          "links": [
+            "issues"
+          ]
+        },
+        {
+          "category": "Team",
+          "title": "Knowledge base",
+          "description": "Wiki para sa bawat proyekto na may block editor, auto-save, kasaysayan ng bersyon, mga template, tag at Markdown export.",
+          "links": [
+            "kb"
+          ]
+        },
+        {
+          "category": "Share",
+          "title": "Mga feedback form sa pampublikong link",
+          "description": "Gumawa ng survey, poll o feedback form at ibahagi sa link. Sumasagot ang mga tao nang walang account; puwedeng i-export sa CSV ang mga resulta.",
+          "links": [
+            "feedback"
+          ]
+        },
+        {
+          "category": "Plan",
+          "title": "Magsimula ng concept mula sa mga dokumento mo",
+          "description": "Mag-attach ng mga requirement, spec o tala. Isinusulat ng AI ang mga requirement mula rito o binubuo ang buong concept.",
+          "links": [
+            "req"
+          ]
+        },
+        {
+          "category": "AI",
+          "title": "Mas maraming AI model, kasama ang Grok",
+          "description": "Mas bagong model ng Claude, GPT, Gemini at DeepSeek, at Grok bilang bagong provider. Hindi na pinuputol ang mahahabang sagot.",
+          "links": []
+        },
+        {
+          "category": "Connect",
+          "title": "Koneksyon sa Jira",
+          "description": "Magkonekta ng proyekto sa Jira at dalhin ang mga issue nito sa issue tracker ng platform, na tugma ang status at priority.",
+          "links": [
+            "jira"
+          ]
+        },
+        {
+          "category": "AI",
+          "title": "Gumagana saanman ang sarili mong key",
+          "description": "Gumagana ang mga dokumento at presentasyon sa key ng anumang provider, at maraming agent ang puwedeng gumamit ng iisang key nang sabay.",
+          "links": [
+            "keys"
+          ]
+        },
+        {
+          "category": "Team",
+          "title": "Mga komento at mention sa iisang lugar",
+          "description": "Nakalap sa iisang page ang lahat ng thread ng komento, ang mga @mention mo at bawat aktibong share link.",
+          "links": [
+            "collab"
+          ]
+        }
+      ],
+      "also": [
+        {
+          "text": "Mga dagdag na tagubilin para sa build"
+        },
+        {
+          "text": "Test data na kusang nag-aayos"
+        },
+        {
+          "text": "Mas mayamang view ng seguridad at test case"
+        }
+      ]
+    },
+    {
+      "id": "march-2026",
+      "month": "Marso",
+      "year": 2026,
+      "count": 15,
+      "title": "I-edit ang anuman, i-undo ang anuman",
+      "summary": "Mga requirement na nagpapanatiling magkaayon ang plano, kasaysayang mababalikan, mga design tool para sa bawat elemento, at ang unang account portal.",
+      "features": [
+        {
+          "category": "Plan",
+          "title": "Mga requirement na nag-a-update ng plano",
+          "description": "I-edit ang mga requirement at magmumungkahi ang AI ng katugmang pagbabago sa concept, na may dahilan ang bawat isa. Lagyan ng tsek ang gusto mo at i-apply.",
+          "links": [
+            "req"
+          ]
+        },
+        {
+          "category": "Plan",
+          "title": "Kasaysayan ng Pagbabago na may revert sa isang click",
+          "description": "Nakalista ang bawat pagbabago ng AI sa concept na may oras at paglalarawan. Isang click ang magbabalik sa concept sa bago ang pagbabagong iyon.",
+          "links": [
+            "others"
+          ]
+        },
+        {
+          "category": "Design",
+          "title": "I-edit ang anumang elemento sa design preview",
+          "description": "I-right-click ang elemento para direktang baguhin ang laki ng teksto, kulay at espasyo nito, o piliin ang “Ask AI to Change” para sa elementong iyon lang.",
+          "links": [
+            "ui"
+          ]
+        },
+        {
+          "category": "Design",
+          "title": "20 layout ng page na may live preview",
+          "description": "Piliin ang istruktura ng page bago bumuo: sidebar, dashboard, hero, grid, split screen at iba pa, na may preview sa desktop, tablet at phone.",
+          "links": [
+            "ui"
+          ]
+        },
+        {
+          "category": "Design",
+          "title": "Sarili mong mga larawan sa design",
+          "description": "Mag-upload ng logo, larawan o media na may tagubilin gaya ng “gamitin ito bilang pangunahing logo” at ilalagay ito ng AI.",
+          "links": [
+            "ui"
+          ]
+        },
+        {
+          "category": "Build",
+          "title": "Code editor at ZIP upload",
+          "description": "Magbukas ng anumang source file sa built-in na editor, at magdala ng kasalukuyang codebase bilang ZIP na hanggang 500 MB.",
+          "links": [
+            "analyze"
+          ]
+        },
+        {
+          "category": "Account",
+          "title": "Ang account portal",
+          "description": "Mag-sign up nang minsan at pumasok sa workspace mo sa isang click, naka-sign in na. Nandoon din ang profile, mga setting at suporta mo.",
+          "links": [
+            "portal"
+          ]
+        },
+        {
+          "category": "Plan",
+          "title": "Maghanap sa buong concept",
+          "description": "Isang search box ang nakakahanap ng mga screen, flow, data object, role, integration at patakaran, at lumulundag sa resulta.",
+          "links": [
+            "concept"
+          ]
+        }
+      ],
+      "also": [
+        {
+          "text": "Nakasulat na buod para sa bawat screen"
+        },
+        {
+          "text": "Iisang navigation sa lahat ng page"
+        },
+        {
+          "text": "Mga live na indicator na “Gumagana ang AI”"
+        },
+        {
+          "text": "Mga Container"
+        },
+        {
+          "text": "Kasaysayan ng commit, diff at revert",
+          "link": "vc"
+        },
+        {
+          "text": "Database export"
+        },
+        {
+          "text": "User Guide at My Profile"
+        }
+      ]
+    },
+    {
+      "id": "february-2026",
+      "month": "Pebrero",
+      "year": 2026,
+      "count": 11,
+      "title": "Isang workspace, anim na layer",
+      "summary": "Lumago ang concept mula mga screen lang tungo sa buong larawan ng produkto, at lumipat ang lahat sa iisang workspace ng proyekto.",
+      "features": [
+        {
+          "category": "Plan",
+          "title": "Concept na may anim na layer",
+          "description": "Kasunod ng mga screen: Business Flows, Data Objects, Roles at Permissions, Integrations at Business Rules. Binubuo at ine-edit ng Sidekick ang anim na ito.",
+          "links": [
+            "concept"
+          ]
+        },
+        {
+          "category": "Workspace",
+          "title": "Ang bagong Project Workspace",
+          "description": "Iisang menu para sa lahat sa proyekto: mga layer ng concept, UI design, diagram, dokumento, task, database, source code at version control.",
+          "links": [
+            "intro"
+          ]
+        },
+        {
+          "category": "Plan",
+          "title": "Dalhin ang kasalukuyan mong code",
+          "description": "Ituro ang platform sa isang codebase at isusulat nito ang concept mula sa code, na may live na window ng progress.",
+          "links": [
+            "analyze",
+            "tExisting",
+            "bCodeViz"
+          ]
+        },
+        {
+          "category": "Plan",
+          "title": "Tingnan ang concept sa pamamagitan ng isang role",
+          "description": "Pumili ng role at maha-highlight ang mga screen na maaabot nito. Inililista ng bawat screen kung sino ang may access.",
+          "links": [
+            "roles"
+          ]
+        },
+        {
+          "category": "Design",
+          "title": "Binubuo sa background ang mga design at diagram",
+          "description": "Binubuo ang mga UI design at diagram ng arkitektura habang patuloy kang nagtatrabaho, at lumilitaw sa sarili nilang page kapag handa na.",
+          "links": [
+            "diagrams"
+          ]
+        },
+        {
+          "category": "Team",
+          "title": "Mga user, grupo at permission",
+          "description": "Magdagdag ng mga user ng team, ilagay sila sa mga handang grupo at tukuyin kung ano ang puwedeng gawin ng bawat grupo. Itinatago ng interface ang hindi puwedeng gamitin ng user.",
+          "links": [
+            "users"
+          ]
+        },
+        {
+          "category": "AI",
+          "title": "Gamitin ang sarili mong AI key",
+          "description": "Idagdag ang sarili mong key ng provider sa My API Keys at patakbuhin ang lahat ng gawaing AI gamit ang mga ito.",
+          "links": [
+            "keys"
+          ]
+        },
+        {
+          "category": "Build",
+          "title": "Mas mahusay na pagpaplano ng build at kontrol sa task",
+          "description": "Pinaplano nang paunti-unti ang mas malalaking build, talagang humihinto ang task kapag Cancel, at may mga filter, cancel-all at live status ang listahan ng task.",
+          "links": [
+            "tasks"
+          ]
+        }
+      ],
+      "also": [
+        {
+          "text": "I-export at i-import ang concept"
+        },
+        {
+          "text": "Mabilis na pagsisimula sa walang lamang concept"
+        },
+        {
+          "text": "Sumasagot ng mga tanong ang chat ng proyekto"
+        }
+      ]
+    },
+    {
+      "id": "january-2026",
+      "month": "Enero",
+      "year": 2026,
+      "count": 6,
+      "title": "Ikaw ang pipili ng teknolohiya at ng itsura",
+      "summary": "Dalawang desisyong dating mag-isang ginagawa ng AI ang naging sa iyo: kung ano ang ginamit sa pagbuo ng produkto, at kung ano ang itsura nito.",
+      "features": [
+        {
+          "category": "Build",
+          "title": "Technology Stack",
+          "description": "Piliin ang backend, database at front end mo mula sa mahahabang listahan. Susundin na ng bawat agent at bawat dokumento ang pinili mo.",
+          "links": [
+            "settings"
+          ]
+        },
+        {
+          "category": "Design",
+          "title": "Theme gallery",
+          "description": "Pumili ng isa sa 34 na handang color theme para sa UI design mo at i-preview muna sa mga sample na elemento. (Sa ngayon, 173 na ang nasa katalogo.)",
+          "links": [
+            "theme"
+          ]
+        },
+        {
+          "category": "AI",
+          "title": "Test Case Agent",
+          "description": "Mga test case na isinulat mula sa code mo: may numerong hakbang, inaasahang resulta ng bawat hakbang, mga priority at tag, naka-grupo ayon sa lugar.",
+          "links": [
+            "testing"
+          ]
+        },
+        {
+          "category": "Build",
+          "title": "Mas maaasahang mga Git commit",
+          "description": "Gumagana na ngayon ang pag-commit sa bagong folder, pinipili ang tamang branch at kinukuha muna ang pinakabagong pagbabago.",
+          "links": [
+            "vc"
+          ]
+        }
+      ],
+      "also": [
+        {
+          "text": "Concept toolbar sa tatlong menu"
+        },
+        {
+          "text": "Puwedeng magsimula sa wala ang Developer Agent"
+        }
+      ]
+    },
+    {
+      "id": "december-2025",
+      "month": "Disyembre",
+      "year": 2025,
+      "count": 6,
+      "title": "Ang repository mo, ang mga dokumento mo",
+      "summary": "Dalawang bagay na hiniling agad ng mga team: koneksyon sa sarili nilang code repository, at mga tapos na dokumentong isinulat mula sa concept.",
+      "marker": "Huling nandito isang taon na ang nakararaan? Bago para sa iyo ang lahat ng nasa itaas ng linyang ito.",
+      "features": [
+        {
+          "category": "Build",
+          "title": "Version Control",
+          "description": "Ikonekta ang proyekto sa GitHub, GitLab, plain Git o SVN. Mag-commit, mag-update at basahin ang buong log ng bawat operasyon.",
+          "links": [
+            "vc"
+          ]
+        },
+        {
+          "category": "Build",
+          "title": "Nagko-commit ang Developer Agent ng sarili nitong gawa",
+          "description": "Pagkatapos ng matagumpay na coding task, kino-commit ng agent ang mga pagbabago sa repository mo, na ang sarili nitong paliwanag ang mensahe.",
+          "links": [
+            "vc"
+          ]
+        },
+        {
+          "category": "Share",
+          "title": "Mga dokumentong isinulat mula sa concept mo",
+          "description": "Concept Summary, Functional Specification, Technical Specification at Database Design Document, na may cover page at talaan ng nilalaman ang bawat isa.",
+          "links": [
+            "reqDocs",
+            "summary"
+          ]
+        },
+        {
+          "category": "Share",
+          "title": "I-export bilang SVG at PNG",
+          "description": "I-download ang concept bilang malinis na vector drawing o larawan, at ang anumang flow diagram bilang larawan.",
+          "links": []
+        }
+      ],
+      "also": [
+        {
+          "text": "Tumatanggap ng malayang teksto ang mga tanong sa requirement"
+        },
+        {
+          "text": "Diretso sa bagong proyekto"
+        }
+      ]
+    },
+    {
+      "id": "november-2025",
+      "month": "Nobyembre",
+      "year": 2025,
+      "count": 4,
+      "title": "Nagtatanong ang AI bago bumuo",
+      "summary": "Tinutulungan ka na ngayon ng platform na alamin kung ano talaga ang gusto mo bago may iguhit.",
+      "features": [
+        {
+          "category": "Plan",
+          "title": "Analyze Requirements",
+          "description": "Maglarawan ng magaspang na ideya. Magtatanong ang AI ng mga paglilinaw, na may opsyong “Let AI decide”, at gagawing nakasulat na requirement at concept ang mga sagot mo.",
+          "links": [
+            "intent",
+            "req"
+          ]
+        },
+        {
+          "category": "Plan",
+          "title": "Nananatili sa concept ang mga requirement",
+          "description": "Bawat concept ay may nakasulat na paglalarawan ng dapat gawin ng system. Basahin, i-edit at i-save ito anumang oras.",
+          "links": [
+            "req"
+          ]
+        },
+        {
+          "category": "Plan",
+          "title": "Mga elementong Card at Chart",
+          "description": "Puwede nang maglaman ng mga card at chart ang mga screen sa concept, at ginagamit ito ng AI kapag angkop.",
+          "links": []
+        },
+        {
+          "category": "AI",
+          "title": "Hinahayaan ka ng Voice Assistant na tapusin ang pangungusap",
+          "description": "Hindi ka na pinuputol ng maikling pause: mas matagal nang naghihintay ang assistant bago sumagot.",
+          "links": []
+        }
+      ],
+      "also": []
+    },
+    {
+      "id": "october-2025",
+      "month": "Oktubre",
+      "year": 2025,
+      "count": 11,
+      "title": "Mula concept tungo sa mga clickable na screen",
+      "summary": "Ang buwang natutong mag-design ang platform. Isang button ang gagawing totoong mga page ang concept na puwede mong i-click at baguhin sa pamamagitan ng paglalarawan ng gusto mo.",
+      "features": [
+        {
+          "category": "Design",
+          "title": "Build UI Design",
+          "description": "Isang button ang gagawing kumpletong set ng totoong mga page ang concept mo, na may iisang style at gumaganang navigation sa pagitan nila.",
+          "links": [
+            "ui"
+          ]
+        },
+        {
+          "category": "Design",
+          "title": "I-click ang design mo na parang app",
+          "description": "Buksan ang mga dinisenyong page sa tab ng browser, lumundag sa anumang page mula sa Pages menu, at sundan ang mga link sa pagitan ng mga screen.",
+          "links": [
+            "ui"
+          ]
+        },
+        {
+          "category": "Design",
+          "title": "Baguhin ang page sa pamamagitan ng paglalarawan",
+          "description": "Sa Modify Page chat, sasabihin mo kung ano ang dapat magbago. Nakikita ng AI ang page na gaya ng nakikita mo at binabago lang ang hiniling mo.",
+          "links": [
+            "ui"
+          ]
+        },
+        {
+          "category": "Design",
+          "title": "Undo at kasaysayan ng bersyon para sa bawat page",
+          "description": "Itinatabi ang bawat pagbabago sa page. Bumalik sa anumang naunang bersyon sa isang click; walang nawawala.",
+          "links": [
+            "ui"
+          ]
+        },
+        {
+          "category": "Plan",
+          "title": "Mga diagram ng arkitektura mula sa isang concept",
+          "description": "Isang button ang gagawa ng kumpletong set ng diagram mula sa concept mo: user flow, data flow, database schema, sequence, deployment, seguridad at iba pa.",
+          "links": [
+            "diagrams"
+          ]
+        },
+        {
+          "category": "AI",
+          "title": "Security Agent",
+          "description": "Security review ng code mo: mga isyu ayon sa severity kasama ang mga apektadong file at reference sa CWE at OWASP. I-download bilang Word report.",
+          "links": [
+            "agentDocs"
+          ]
+        }
+      ],
+      "also": [
+        {
+          "text": "Flow-diagram editor na may sariling Sidekick"
+        },
+        {
+          "text": "Bumubuo ang mga agent mula sa plano mo"
+        },
+        {
+          "text": "Subukan ang screen bilang clickable na mock-up"
+        },
+        {
+          "text": "I-export ang concept bilang larawan"
+        },
+        {
+          "text": "Mas malaking data ang kaya ng Analytical Agent"
+        }
+      ]
+    },
+    {
+      "id": "september-2025",
+      "month": "Setyembre",
+      "year": 2025,
+      "count": 8,
+      "title": "Gawing plano ang ideya mo sa pamamagitan ng pakikipag-usap",
+      "summary": "Dito nagsisimula ang kuwento: workspace na may mga proyekto, visual na concept canvas, AI chat at team ng mga AI agent. Noong Setyembre, natutong makinig ang platform, at bumuo mula sa narinig nito.",
+      "features": [
+        {
+          "category": "AI",
+          "title": "Gawing concept ang ideya mo sa pakikipag-usap",
+          "description": "Itinatanong ng Voice Assistant kung ano ang gusto mong buuin, binabasa pabalik ang buod at iginuguhit para sa iyo ang concept.",
+          "links": []
+        },
+        {
+          "category": "Build",
+          "title": "Build sa isang click",
+          "description": "Ibinibigay ng Build button ang concept mo sa mga AI agent at dinadala ka sa listahan ng task kapag tapos na ang trabaho.",
+          "links": [
+            "tasks"
+          ]
+        },
+        {
+          "category": "AI",
+          "title": "Analytical Agent",
+          "description": "Magtanong tungkol sa data mo at kumuha ng ulat na may mga talahanayan, chart at konklusyon, na binuo lang mula sa totoong data mo.",
+          "links": []
+        },
+        {
+          "category": "Build",
+          "title": "Proyektong handa mula unang minuto",
+          "description": "Awtomatikong nakakakuha ang bawat bagong proyekto ng sarili nitong folder at sarili nitong database. Walang kailangang i-set up nang mano-mano.",
+          "links": []
+        }
+      ],
+      "also": [
+        {
+          "text": "Kilalanin ang Sidekick",
+          "link": "sidekick"
+        },
+        {
+          "text": "Mas ligtas na mga edit ng AI sa concept"
+        },
+        {
+          "text": "Napapanatili ng mga tab ng proyekto ang puwesto nila"
+        },
+        {
+          "text": "Ipinapaliwanag ng QA Agent kung bakit hindi nagsimula ang app"
+        }
+      ]
+    }
+  ]
+}

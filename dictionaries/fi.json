@@ -1604,7 +1604,7 @@
       },
       {
         "tag": "Uutta",
-        "text": "Asiakkaat voivat nyt antaa kehotteita sekä suunnitella ja rakentaa artefakteja 25 kielellä"
+        "text": "Asiakkaat voivat nyt antaa kehotteita sekä suunnitella ja rakentaa artefakteja 26 kielellä"
       }
     ]
   },
@@ -1877,9 +1877,6 @@
     "errCode": "Virheellinen tai vanhentunut koodi. Tarkista koodi ja yritä uudelleen.",
     "errResend": "Koodin lähettäminen uudelleen epäonnistui. Yritä hetken kuluttua uudelleen."
   },
-  "languagesSection": {
-    "title": "Suunnittele ja rakenna **millä kielellä tahansa**, tiimeille ympäri maailmaa."
-  },
   "uiLabels": {
     "visitYoutube": "Käy YouTube-kanavallamme",
     "visitLinkedin": "Käy LinkedIn-sivullamme",
@@ -1901,6 +1898,8 @@
     "toggleMenu": "Avaa tai sulje {menu}-valikko",
     "toggleMobileMenu": "Avaa tai sulje mobiilivalikko {menu}",
     "selectLanguage": "Valitse kieli",
+    "searchLanguage": "Hae kieltä",
+    "noLanguageFound": "Kieltä ei löytynyt",
     "changeLanguage": "Vaihda kieleksi {language}",
     "closeMenu": "Sulje valikko",
     "openMenu": "Avaa valikko"

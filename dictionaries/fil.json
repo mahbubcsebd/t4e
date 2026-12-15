@@ -1,0 +1,2240 @@
+{
+  "portalStart": {
+    "startHere": "MAGSIMULA DITO",
+    "titleA": "Ano ang gusto mong",
+    "titleB": "buuin?",
+    "subMobile": "Ilarawan mo. Idi-design namin, saka bubuuin.",
+    "subDesktop": "Pumili ng landas, magkuwento nang kaunti, at mag-sign up — magbubukas ang workspace mo sa hakbang na iyon, handa nang gamitin.",
+    "signup": "Magpatuloy at mag-sign up",
+    "haveAccount": "May account na ako",
+    "haveAccountShort": "May account na?",
+    "signIn": "Mag-sign in",
+    "installApp": "O i-install ang app",
+    "send": "Gawin ang blueprint ko",
+    "orSignUp": "o mag-sign up nang libre gamit ang",
+    "google": "Google",
+    "email": "Email",
+    "finePre": "Sa pagpapatuloy, tinatanggap mo ang",
+    "terms": "Mga Tuntunin",
+    "finePost": "at ang",
+    "privacy": "Patakaran sa Privacy",
+    "perk": "Libreng plan na may 500 credit",
+    "compactLine": "Libreng plan na may 500 credit · Walang credit card · Ginagamit ng EY, YogiFi at Insignian Homes",
+    "phrases": {
+      "p1": "I-design ang system mo",
+      "p2": "Gawin ang UX/UI mo",
+      "p3": "I-map ang code mo",
+      "p4": "Buhay na blueprint",
+      "p5": "Bumuo gamit ang AI mo",
+      "p6": "I-audit ang code mo"
+    },
+    "modeLabel": "Mode ng pagbuo",
+    "modes": {
+      "design": {
+        "eyebrow": "Intent → System design",
+        "title": "Mag-design mula sa intent",
+        "description": "Ilarawan ang gusto mong buuin. Gagawin ito ng Think4Ever na blueprint na puwedeng suriin, na may mga role, workflow, patakaran at acceptance criteria — saka ito bubuuin.",
+        "promptLabel": "Ano ang gusto mong buuin?",
+        "placeholder": "Isang field service app kung saan nakakakuha ng trabaho ang mga technician, nagtatala ng mga piyesa at nagsasara ng mga work order",
+        "preparing": "Ayos — inihahanda na namin ang blueprint mo. Mag-sign up at buuin natin ito.",
+        "required": "Kailangang sagutan kung ano ang gusto mong buuin."
+      },
+      "analyze": {
+        "eyebrow": "Code → Pag-unawa",
+        "title": "Suriin ang kasalukuyang code",
+        "description": "Magdala ng totoong proyekto — public na GitHub URL ngayon, o ZIP / konektadong repository kapag nasa loob ka na. I-import namin ito at imamapa ang system sa visual na view na puwedeng suriin.",
+        "promptLabel": "Ilarawan ang mga pokus ng proyekto o ang URL ng repository",
+        "placeholder": "hal. https://github.com/owner/repository o ilarawan ang mga bahagi ng codebase na gusto mong maunawaan at i-visualize...",
+        "preparing": "Ayos — ima-map na namin ang repository mo. Mag-sign up at buuin natin ito.",
+        "required": "Kailangan ang mga pokus ng proyekto o ang URL ng repository."
+      },
+      "harden": {
+        "eyebrow": "Code → Handa na sa production",
+        "title": "Production hardening",
+        "description": "I-import ang codebase mo, i-map ang system, at ia-audit ito ng mga reviewer agent batay sa checklist ng kahandaan sa production: seguridad, configuration, pagiging maaasahan, data, observability, deploy at iba pa.",
+        "promptLabel": "Ilarawan ang mga partikular na alalahanin sa seguridad o arkitektura",
+        "placeholder": "hal. Audit checklist para sa seguridad, configuration, pagiging maaasahan, data, observability at kahandaan sa deploy...",
+        "preparing": "Ayos — inihahanda na namin ang production review mo. Mag-sign up at buuin natin ito.",
+        "required": "Kailangan ang mga alalahanin sa seguridad o arkitektura."
+      },
+      "prototype": {
+        "eyebrow": "Ideya → Gumaganang prototype",
+        "title": "Mabilis na prototype",
+        "description": "Ilarawan ang ideya at makakuha ng gumaganang prototype na direktang binuo mula sa panig ng dev. Puwedeng sumunod ang production hardening at mas malalim na design.",
+        "promptLabel": "Ano ang dapat gawin ng prototype?",
+        "placeholder": "Isang habit tracker na may pang-araw-araw na streak at screen para sa lingguhang review",
+        "preparing": "Ayos — inihahanda na namin ang prototype mo. Mag-sign up at buuin natin ito.",
+        "required": "Kailangang sagutan kung ano ang dapat gawin ng prototype."
+      }
+    },
+    "noCard": "Walang credit card",
+    "seoH1": "Ginagawa ng Think4Ever na buhay na blueprint ang ideya o code mo.",
+    "seeHowItWorks": "Tingnan kung paano gumagana",
+    "proofPre": "Ang mga team sa",
+    "proofAnd": "at",
+    "proofPost": "ay nagdi-design bago bumuo gamit ang Think4Ever.",
+    "proofLink": "Basahin ang kanilang mga kuwento"
+  },
+  "nav": {
+    "productionHardeningShort": "I-audit at ayusin ang AI-generated na code",
+    "language": "Wika",
+    "product": "Produkto",
+    "marketplace": "Marketplace",
+    "howItWorks": "Paano gumagana",
+    "howItWorksDesc": "Kumonekta, Suriin, Baguhin",
+    "codeToDesign": "Code → Design",
+    "codeToDesignDesc": "I-reverse engineer ang code tungo sa mga visual",
+    "designToCode": "Design → Code",
+    "designToCodeDesc": "Gawing totoong code ang mga system",
+    "integrations": "Mga Integration",
+    "resources": "Mga Resource",
+    "resourceLibrary": "Resource library",
+    "library": "Resource Library",
+    "libraryDesc": "Tuklasin ang koleksyon namin ng mga resource.",
+    "resourceLibraryDesc": "Tuklasin ang koleksyon namin ng mga resource.",
+    "blog": "Blog",
+    "blogDesc": "Basahin ang mga pinakabagong balita at artikulo.",
+    "productVideos": "Mga video ng produkto",
+    "whitePapers": "Mga white paper at gabay",
+    "docs": "Docs",
+    "faq": "FAQ",
+    "faqDesc": "Mga madalas itanong.",
+    "tutorialsBack": "Bumalik sa Mga Tutorial",
+    "recommendedTutorials": "Mga Inirerekomendang Tutorial",
+    "pricing": "Presyo",
+    "customers": "Mga Customer",
+    "more": "Iba pa",
+    "showcase": "Showcase",
+    "signIn": "Mag-sign in",
+    "startFree": "Magsimula nang libre",
+    "docsMenu": {
+      "onboardingTitle": "Customer Onboarding",
+      "onboardingDesc": "1 - Magsimula sa Think4ever.",
+      "designerTitle": "Think4ever Designer",
+      "designerDesc": "7 - Alamin kung paano mag-map ng mga system.",
+      "workspaceTitle": "Customer Workspace",
+      "workspaceDesc": "2 - Pamamahala ng Workspace mo",
+      "developerTitle": "Think4ever Developer",
+      "developerDesc": "8 - Teknikal na gabay para sa mga developer.",
+      "createProjectTitle": "Bumuo ng Bagong Proyekto",
+      "createProjectDesc": "3 - Gawin ang bago mong proyekto.",
+      "mcpTitle": "Think MCP",
+      "mcpDesc": "9 - Claude, Codex at Cursor.",
+      "reverseEngTitle": "Reverse Engineering ng Kasalukuyang Proyekto",
+      "reverseEngDesc": "4 - I-import ang kasalukuyan mong codebase.",
+      "apiTitle": "Think API",
+      "apiDesc": "11 - Pamahalaan ang mga token sa pamamagitan ng code.",
+      "productionHardeningTitle": "Production Hardening",
+      "productionHardeningDesc": "5 - Tasahin ang kahandaan ng proyekto mo sa production.",
+      "portalTitle": "Think4ever Portal",
+      "portalDesc": "12 - Pamahalaan ang dashboard ng team mo",
+      "marketplaceTitle": "Marketplace",
+      "marketplaceDesc": "6 - Maghanap ng mga freelancer, mag-hire, o ma-hire.",
+      "vscodeTitle": "VS Code Plugin",
+      "vscodeDesc": "13 - Gamitin ang T4E sa loob ng VS Code.",
+      "gapAnalysisTitle": "Gap Analysis",
+      "gapAnalysisDesc": "10 - Tingnan kung ano ang nabuo na at ano ang kulang.",
+      "versionControlTitle": "Version Control",
+      "versionControlDesc": "14 - Ikonekta ang repository at magtrabaho gamit ang mga branch."
+    },
+    "tutorialsMenu": {
+      "title": "Mga Tutorial",
+      "designInThink": {
+        "title": "Mag-design sa Think, Mag-code sa Claude",
+        "desc": "Ikonekta ang Claude Code at buuin ang proyekto mo"
+      },
+      "designInThinkCodex": {
+        "title": "Mag-design sa Think, Mag-code sa Codex",
+        "desc": "Ikonekta ang OpenAI Codex at buuin ang proyekto mo"
+      },
+      "vibeCodedProductionReady": {
+        "title": "Gawing Handa sa Production ang mga Vibe-Coded na App",
+        "desc": "I-harden at i-audit ang AI-generated na code para sa enterprise"
+      },
+      "addCoDevelopers": {
+        "title": "Magdagdag ng mga Kasamang Developer at Collaborator",
+        "desc": "Idagdag ang mga miyembro ng team bilang company user"
+      },
+      "turnExistingCode": {
+        "title": "Gawing Living Blueprint ang Kasalukuyang Code",
+        "desc": "Suriin ang repository mo at gumawa ng mga design artifact"
+      },
+      "buildFromIntent": {
+        "title": "Bumuo ng Application mula sa Intent",
+        "desc": "Magsimula sa business outcome para makabuo ng app"
+      },
+      "designArtifactsGuide": {
+        "title": "Gamitin ang Blueprint",
+        "desc": "Paano gamitin ang mga design artifact ng Think4Ever sa buong SDLC"
+      },
+      "moveRocketApp": {
+        "title": "Ilipat ang Rocket App Mo sa Think4Ever",
+        "desc": "Dalhin ang Rocket code mo at i-publish bago mag-Dis 31"
+      },
+      "moveAnythingApp": {
+        "title": "Ilipat ang Anything App Mo sa Think4Ever",
+        "desc": "Dalhin ang Anything app mo at ang mga Postgres record nito"
+      },
+      "postQuantumMigration": {
+        "title": "Post-Quantum Security Migration",
+        "desc": "Hanapin at palitan ang cryptography na bulnerable sa quantum"
+      }
+    },
+    "apps": "Mga App",
+    "whatsNew": "Mga Bago",
+    "whatsNewDesc": "Bawat bagong feature, buwan-buwan."
+  },
+  "hero": {
+    "eyebrow": "Ang legacy code o AI-generated na code ay lumilikha ng mga blind spot na walang nakakakita.",
+    "titlePrefix": "Unawain ang system. ",
+    "titleHighlight": "Baguhin ito nang may kumpiyansa.",
+    "subtitle": "Gawing shared at nasusuring system map ang codebase sa loob ng ilang minuto—at panatilihing nakaayon sa business intent ang bawat pagbabago.",
+    "ctaPrimary": "Suriin ang proyekto →",
+    "ctaSecondary": "Panoorin ang demo ↗",
+    "micro": "Walang credit card · Panatilihin ang mga coding tool mo",
+    "cardOneBadge": "CODE → DESIGN",
+    "cardOneTitle": "Unawain at i-visualize ang system mo.",
+    "cardOneRepoTag": "KASALUKUYANG PROYEKTO",
+    "cardOneRepoName": "appointment-platform",
+    "cardOneBlueprintTag": "LIVING BLUEPRINT",
+    "cardOneBlueprintName": "Ang konektadong system",
+    "cardTwoBadge": "DESIGN → CODE",
+    "cardTwoTitle": "Bumuo ng mga system na tapat sa business intent.",
+    "cardTwoIntentTag": "APRUBADONG LAYUNIN",
+    "cardTwoIntentName": "Nananatiling nasusuri at nakikita ng customer ang mga refund.",
+    "cardTwoImplTag": "IMPLEMENTASYON",
+    "cardTwoImplName": "Patakaran, workflow at acceptance criteria",
+    "cardTwoStatus": "✓ napanatili ang layunin",
+    "tabOne": "CODE → DESIGN",
+    "tabTwo": "DESIGN → CODE",
+    "cardOneFooter": "Real-time na naka-sync ang buhay na mapa ng repository",
+    "cardTwoFooter": "Ipinapatupad ang aprubadong intent bago patakbuhin ang code",
+    "nodeBooking": "Booking",
+    "nodePayments": "Mga Bayad",
+    "nodeRefundRule": "Patakaran sa refund",
+    "nodeUI": "UI",
+    "watchDemo": "Panoorin ang Demo"
+  },
+  "problem": {
+    "layerCode": "Code",
+    "layerWorkflows": "Mga Workflow",
+    "layerDecisions": "Mga Desisyon",
+    "eyebrow": "Ang agwat sa context",
+    "title": "Mas mabilis magsulat ng code ang AI kaysa sa kayang unawain ng team mo. Sa bawat sprint,",
+    "card1Tag": "Nare-reset ang context",
+    "card1Title": "Bawat gawain ay nagsisimula sa mga piraso",
+    "card1Desc": "Bawat session ng agent ay bahagi lang ng system ang muling binubuo.",
+    "card2Tag": "Magkakaiba ang nakikita ng mga team",
+    "card2Title": "Nasa iba't ibang lugar ang kaalaman",
+    "card2Desc": "Naglalayo ang code, mga workflow at mga desisyon sa negosyo.",
+    "card3Tag": "Huli na lumilitaw ang epekto",
+    "card3Title": "Ang lokal na pagbabago ay nagiging pagbabago sa buong system",
+    "card3Desc": "Ang isang desisyon ay maaaring magbago ng mga API, data, workflow, UI at test.",
+    "titleHighlight": "lumalaki ang agwat."
+  },
+  "productModel": {
+    "eyebrow": "Ang living blueprint",
+    "title": "Iisang system.",
+    "subtitle": "Arkitektura para sa engineering. Mga workflow para sa operasyon. Mga patakaran sa negosyo para sa produkto. Iisang konektadong modelo sa ilalim.",
+    "persp1Tag": "ENGINEERING",
+    "persp1Title": "Arkitektura at mga dependency",
+    "persp2Tag": "PRODUKTO",
+    "persp2Title": "Mga journey at patakaran sa negosyo",
+    "persp3Tag": "OPERASYON",
+    "persp3Title": "Mga workflow at exception",
+    "persp4Tag": "ARKITEKTURA AT DATA",
+    "persp4Title": "Mga serbisyo, API at daloy ng impormasyon",
+    "centerTag": "LIVING BLUEPRINT",
+    "centerTitle": "Shared na context na nananatili sa system.",
+    "titleHighlight": "Bawat perspektiba.",
+    "carousel": [
+      {
+        "title": "Mga Screen at Navigation",
+        "description": "Bawat screen ng application mo sa iisang visual na mapa, kasama ang mga landas ng navigation sa pagitan nila. I-click ang kahit anong screen mamaya para pinuhin ito o i-design ang UI nito."
+      },
+      {
+        "title": "Mga Business Flow",
+        "description": "Mga hakbang-hakbang na flow na nagpapakita kung paano dumadaloy ang trabaho sa app mo — mga booking, approval, escalation — para magkasundo ang lahat sa proseso bago ito buuin."
+      },
+      {
+        "title": "Mga Data Object",
+        "description": "Ang kumpletong data model mo: bawat entity kasama ang mga field nito at ang mga ugnayan ng mga object. Ito ang magiging totoong database mamaya."
+      },
+      {
+        "title": "Mga Role at Permission",
+        "description": "Sino ang puwedeng makakita at gumawa ng ano — bawat user role kasama ang mga karapatan nito sa access, naka-map sa mga screen at aksyon."
+      },
+      {
+        "title": "Mga Business Rule",
+        "description": "Ang mga patakaran at limitasyong awtomatikong ipinapatupad ng application mo — mga validation, limitasyon, kalkulasyon at kondisyon."
+      },
+      {
+        "title": "Mga Integration",
+        "description": "Ang mga panlabas na system na kinakausap ng app mo — mga bayad, email, messaging, third-party API — at kung saan kumokonekta ang bawat isa."
+      },
+      {
+        "title": "Functional Architecture",
+        "description": "Isang dokumentong overview ng buong solusyon sa iisang poster, awtomatikong ginagawa pagkatapos ng concept mo — handa nang ibahagi sa team mo."
+      },
+      {
+        "title": "Mga API Endpoint",
+        "description": "Ang kontrata ng serbisyo: bawat API endpoint kasama ang method, path, request at response nito — ang tulay sa pagitan ng mga screen at data mo."
+      },
+      {
+        "title": "State at Lifecycle",
+        "description": "Kung paano lumilipat ng state ang mga pangunahing object — ang booking mula hiniling tungong kumpirmado hanggang natapos — kasama ang mga transition at kung sino ang puwedeng mag-trigger."
+      },
+      {
+        "title": "Mga Event at Job",
+        "description": "Ang makinaryang tumatakbo sa background: mga naka-iskedyul na job, notification at reaksyong hatid ng event na nagpapanatiling tumatakbo ang app nang walang nagki-click."
+      },
+      {
+        "title": "Mga Requirement",
+        "description": "Tukuyin ang mga feature ng MVP (Minimum Viable Product) at mga user role mo."
+      },
+      {
+        "title": "Concept",
+        "description": "Hinahati ang mga requirement mo sa magkakahiwalay na Concept Block."
+      },
+      {
+        "title": "Mga UI Design",
+        "description": "Tingnan at gamitin ang mga nabuong UI design para sa mga concept mo."
+      },
+      {
+        "title": "Buod ng Concept",
+        "description": "Pangkalahatang tanaw ng System"
+      },
+      {
+        "title": "Environment at Config",
+        "description": "Mga parameter ng Environment at Configuration ng System"
+      },
+      {
+        "title": "Software Documentation",
+        "description": "Pamahalaan ang dokumentasyon ng mga requirement para sa proyekto mo."
+      },
+      {
+        "title": "MCP Connect at Mga Tool",
+        "description": "Ikonekta ang mga AI client sa platform na ito sa pamamagitan ng Model Context Protocol"
+      },
+      {
+        "title": "MCP — Mga Tool at Test",
+        "description": "Ikonekta ang mga AI client sa platform na ito sa pamamagitan ng Model Context Protocol"
+      },
+      {
+        "title": "Project Structure Map",
+        "description": "Holistikong tanaw ng buong Proyekto"
+      }
+    ]
+  },
+  "values": {
+    "card1Tag": "Linaw",
+    "card1Title": "Tingnan kung paano gumagana ang buong system.",
+    "card1Desc": "Ibigay sa bawat role ang view na kailangan nito, nakakonekta sa iisang pinagmumulan ng pag-unawa.",
+    "card2Tag": "Pagkakaugnay",
+    "card2Title": "Panatilihing tapat sa intent ang bawat pagbabago.",
+    "card2Desc": "Ihambing ang iminumungkahing implementasyon sa mga aprubadong patakaran sa negosyo at makita ang epekto nito sa buong system.",
+    "card3Tag": "Kontrol",
+    "card3Title": "Piliin kung paano ginagawa ang trabaho.",
+    "card3Desc": "Panatilihing pare-pareho ang nasuring context sa iba't ibang coding tool, model at execution environment.",
+    "compatTitle": "Panatilihin ang mga coding tool mo.",
+    "compatDesc": "Ibahagi ang parehong nasuring context sa Claude Code, Codex, Cursor, Windsurf at iba pang MCP client."
+  },
+  "coherence": {
+    "eyebrow": "Pagkakaugnay sa aksyon",
+    "titlePrefix": "Aprubahan ang intent. ",
+    "titleHighlight": "Makita ang epekto bago ang execution.",
+    "subtitle": "Alamin kung kailan sumasalungat ang iminumungkahing pagbabago sa aprubadong patakaran—at kung ano pa ang naaapektuhan nito.",
+    "approvedTag": "APRUBADONG BUSINESS INTENT",
+    "approvedTitle": "Ipadala lang ang mga order kapag kumpirmado na ang bayad.",
+    "approvedDesc": "",
+    "proposedTag": "IMINUMUNGKAHING IMPLEMENTASYON",
+    "proposedTitle": "Ilabas para ipadala ang mga order sa sandaling matapos ang checkout.",
+    "proposedDesc": "",
+    "alertTag": "COHERENCE CHECK",
+    "alertTitle": "Sumasalungat ang pagbabagong ito sa aprubadong intent.",
+    "alertDesc": "Lutasin ang desisyon bago ang execution.",
+    "impactTag": "EPEKTO NG PAGBABAGO",
+    "impactTitle": "Naaapektuhan ng pagbabagong ito",
+    "nodes": [
+      "Patakaran sa refund",
+      "Payments API",
+      "UI ng customer",
+      "Mga Notification",
+      "Mga acceptance test"
+    ]
+  },
+  "persistent": {
+    "eyebrow": "Persistent na context para sa mga tao at agent",
+    "title": "Umunawa sa Think4Ever. Mag-code kahit saan.",
+    "subtitle": "Ibigay sa bawat coding agent ang parehong nasuring context ng system."
+  },
+  "howItWorks": {
+    "eyebrow": "Paano gumagana",
+    "title": "Kumonekta. Suriin.",
+    "step1Num": "HAKBANG 1",
+    "step1Title": "Kumonekta",
+    "step1Desc": "Mag-link ng repository o mag-upload ng proyekto.",
+    "step2Num": "HAKBANG 2",
+    "step2Title": "Suriin",
+    "step2Desc": "I-validate ang system map kasama ang mga taong nakakaalam nito.",
+    "step3Num": "HAKBANG 3",
+    "step3Title": "Baguhin",
+    "step3Desc": "Bumuo sa Think4Ever o dalhin ang aprubadong context sa coding agent mo.",
+    "titleHighlight": "Baguhin."
+  },
+  "demo": {
+    "eyebrow": "Tingnan ang produkto",
+    "title": "Panoorin ang Think4Ever na gumagana sa",
+    "subtitle": "Tingnan kung paano nagiging nasusuring modelo ng system ang kasalukuyang proyekto, saka kung paano ginagabayan ng nasuring intent ng system ang implementasyon.",
+    "btnCodeToDesign": "Code → Design",
+    "btnDesignToCode": "Design → Code",
+    "titleHighlight": "magkabilang direksyon."
+  },
+  "cta": {
+    "title": "I-upload ang codebase na kinatatakutan mo.",
+    "subtitle": "Sa loob ng ilang minuto, makikita mo kung paano ito talaga gumagana—at kung ano ang tatamaan ng bawat pagbabago.",
+    "btn": "Suriin ang proyekto →"
+  },
+  "footer": {
+    "legal": "Legal at Privacy",
+    "privacy": "Privacy",
+    "terms": "Mga Tuntunin",
+    "contact": "Makipag-ugnayan",
+    "faq": "FAQ",
+    "trust": "Tiwala at Seguridad",
+    "copyright": "© 2026 Think4Ever™"
+  },
+  "howItWorksPage": {
+    "heroEyebrow": "Paano gumagana",
+    "heroTitlePrefix": "Mula code tungo sa shared na pag-unawa ",
+    "heroTitleHighlight": "tungo sa magkakaugnay na pagbabago.",
+    "heroSubtitle": "Ikonekta ang kasalukuyang proyekto o tukuyin kung ano ang dapat buuin. Suriin ang iisang system map, saka baguhin ito gamit ang shared na context.",
+    "heroCtaPrimary": "Magsimula nang libre →",
+    "heroCtaSecondary": "Tuklasin ang Code → Design",
+    "heroMicro": "Walang credit card · Panatilihin ang editor, stack at mga coding tool mo",
+    "twoWaysEyebrow": "Dalawang paraan",
+    "twoWaysTitle": "Magsimula sa code o sa intent.",
+    "twoWaysSubtitle": "Nagtatagpo ang dalawang landas sa iisang living blueprint: shared na context para sa mga tao at coding agent.",
+    "explorePath1": "Tuklasin ang Code to Design",
+    "explorePath2": "Tuklasin ang Design to Code",
+    "path1Tag": "Code → Design",
+    "path1Title": "Suriin ang kasalukuyang proyekto",
+    "path1Desc": "Ikonekta ang repository o mag-upload ng proyekto. Imamapa ng Think4Ever ang istruktura, mga dependency, workflow at patakaran.",
+    "path1Pills": [
+      "arkitektura",
+      "mga dependency",
+      "mga business flow"
+    ],
+    "path1BlogLink": "Tingnan ang limang view na kailangan ng mga engineer bago baguhin ang codebase",
+    "path2Tag": "Design → Code",
+    "path2Title": "Tukuyin ang bagong system",
+    "path2Desc": "Itala ang mga layunin, role, workflow, patakaran at acceptance criteria bago ang code.",
+    "path2Pills": [
+      "business intent",
+      "mga desisyon",
+      "acceptance criteria"
+    ],
+    "controlEyebrow": "Ang control point",
+    "controlTitle": "Aprubahan ang intent. Makita ang epekto bago ang execution.",
+    "controlSubtitle": "Ihambing ang iminumungkahing implementasyon sa mga aprubadong patakaran at ibunyag kung ano pa ang naaapektuhan ng pagbabago.",
+    "controlList": [
+      "Gawing nakikita ang mga nakatagong palagay",
+      "Lutasin ang mga salungatan ng intent at implementasyon",
+      "Bigyan ang mga coding agent ng matibay na context"
+    ],
+    "approvedTag": "Aprubadong patakaran sa negosyo",
+    "approvedRule": "Kailangang suriin ang mga refund sa loob ng 24 oras",
+    "divergence": "Nagmumungkahi ang implementasyon ng 48 oras — kailangan ng review",
+    "proofPills": [
+      "Desisyon ng tao",
+      "Na-update na criteria",
+      "Context ng agent"
+    ],
+    "ctaTitle": "Magsimula sa isang totoong proyekto.",
+    "ctaSubtitle": "Tingnan ang system sa likod ng code bago magpabago sa agent.",
+    "metaTitle": "Paano Gumagana ang Think4Ever — Mula Code o Intent",
+    "metaDesc": "Tingnan kung paano pinag-uugnay ng Think4Ever ang code at design: magsimula sa codebase o business intent, gumawa ng living blueprint at gabayan ang AI."
+  },
+  "codeToDesignPage": {
+    "metaTitle": "I-visualize ang Anumang Codebase | Think4Ever",
+    "metaDesc": "Mag-import ng repo at kumuha ng laging napapanahong mapa ng arkitektura, mga dependency, workflow at patakaran sa negosyo. Unawain ang anumang codebase sa ilang minuto.",
+    "heroEyebrow": "Code → Design",
+    "heroTitlePrefix": "Unawain at i-visualize ang anumang codebase ",
+    "heroTitleHighlight": "sa ilang minuto.",
+    "heroSubtitle": "Gawing shared na system map ang mga file—arkitektura, workflow, dependency at patakaran sa negosyo—bago baguhin ng sinuman ang code.",
+    "heroCtaPrimary": "Magsimula nang libre →",
+    "heroCtaSecondary": "Panoorin ang product demo ↗",
+    "seeSystemEyebrow": "Tingnan ang system",
+    "seeSystemTitle": "Tingnan ang system—hindi isa na namang buod ng code.",
+    "seeSystemSubtitle": "Ikinokonekta ng Think4Ever ang istruktura at gawi na nakakalat sa repository tungo sa iisang modelong puwedeng suriin.",
+    "seeSystemLinkText": "Alamin kung ano ang dapat ipakita ng mahusay na codebase visualization",
+    "seeSystemList": [
+      "Arkitektura at mga hangganan ng serbisyo",
+      "Mga dependency at paggalaw ng data",
+      "Mga business workflow at patakaran",
+      "Epekto ng pagbabago sa buong system"
+    ],
+    "whereHelpsEyebrow": "Saan ito nakakatulong",
+    "whereHelpsTitle": "Unawain ang epekto ng pagbabago bago ito gawin.",
+    "card1Tag": "Onboarding",
+    "card1Title": "Mas mabilis na makapag-orient",
+    "card1Desc": "Bigyan ang mga engineer ng system map sa halip na isa pang round ng paghuhukay sa repository.",
+    "card2Tag": "Modernization",
+    "card2Title": "Ibunyag ang epekto sa buong system",
+    "card2Desc": "Tingnan ang mga dependency, workflow at patakarang maaaring tamaan ng iminumungkahing pagbabago.",
+    "card3Tag": "Kahandaan ng agent",
+    "card3Title": "Ibigay sa mga agent ang system",
+    "card3Desc": "Dalhin ang nasuring context ng system sa coding agent na ginagamit na ng team mo.",
+    "quote": "Nagiging kapaki-pakinabang ang nabuong pag-unawa kapag kaya itong suriin, itama at gamitin ng team para gabayan ang susunod na pagbabago.",
+    "proofPills": [
+      "Suriin ang access sa repository",
+      "Review ng tao",
+      "Panatilihin ang editor at stack mo"
+    ],
+    "ctaTitle": "Itigil ang paghula kung paano gumagana ang proyekto.",
+    "ctaSubtitle": "Ikonekta ang isang totoong proyekto at suriin ang system sa likod ng code."
+  },
+  "designToCodePage": {
+    "coherenceObjectiveTag": "Aprubadong Layunin",
+    "coherenceObjective": "Nananatiling nasusuri at nakikita ng customer ang mga refund.",
+    "coherenceBadge": "Aprubadong blueprint",
+    "metaTitle": "Spec-Driven Development para sa Claude Code at Cursor",
+    "metaDesc": "Gawing living spec ang aprubadong business intent, saka bumuo gamit ang Think4Ever o ang sarili mong coding agent sa pamamagitan ng Think MCP.",
+    "heroEyebrow": "Design → Code",
+    "heroTitlePrefix": "Gawing ",
+    "heroTitleHighlight": "magkakaugnay na implementasyon ang aprubadong intent.",
+    "heroSubtitle": "Tukuyin kung ano ang dapat totoo, suriin ito kasama ang mga may-ari nito, saka bumuo gamit ang shared na context.",
+    "heroCtaPrimary": "Magsimula nang libre →",
+    "heroCtaSecondary": "Panoorin ang product demo ↗",
+    "coherenceEyebrow": "Pagkakaugnay",
+    "coherenceTitle": "Mas kailangan ng mga agent kaysa sa prompt.",
+    "coherenceSubtitle": "Ibigay sa kanila ang mga aprubadong patakaran, ugnayan at acceptance criteria bago magsimula ang implementasyon.",
+    "coherenceList": [
+      "Suriin ang mga layunin at patakaran sa negosyo",
+      "Gawing tahasan ang mga desisyon sa arkitektura",
+      "Ikonekta ang acceptance criteria sa implementasyon",
+      "Lutasin ang paglihis bago ang execution"
+    ],
+    "handoffEyebrow": "Isang nasuring handoff",
+    "handoffTitle": "Aprubahan ang system. Bumuo sa tool na pipiliin mo.",
+    "step1Num": "01",
+    "step1Title": "Tukuyin ang intent",
+    "step1Desc": "Itala ang layunin, mga role, workflow, patakaran at acceptance criteria.",
+    "step2Num": "02",
+    "step2Title": "Suriin ang system",
+    "step2Desc": "Hayaang aprubahan ng engineering at ng mga may-ari ng negosyo ang iisang system bago maging tanging katotohanan ang code.",
+    "step3Num": "03",
+    "step3Title": "Magbago nang may context",
+    "step3Desc": "Bumuo sa Think4Ever o dalhin ang aprubadong context sa coding agent na compatible sa MCP.",
+    "ctaTitle": "Ibigay sa coding agent mo ang buong system.",
+    "ctaSubtitle": "Magsimula sa layunin. Suriin ang blueprint. Saka bumuo."
+  },
+  "integrationsPage": {
+    "metaTitle": "Mga Integration — Think4Ever MCP at Coding Agent",
+    "metaDesc": "Dalhin ang nasuring context ng system ng Think4Ever sa Claude Code, Codex, Cursor, Windsurf at iba pang tool na compatible sa MCP.",
+    "heroEyebrow": "Mga Integration",
+    "heroTitlePrefix": "Bigyan ang bawat coding agent ng ",
+    "heroTitleHighlight": "parehong context ng system.",
+    "heroSubtitle": "Panatilihing matatag ang pag-unawa kahit nagbabago ang mga agent, model at editor.",
+    "heroCtaPrimary": "Magsimula nang libre →",
+    "heroCtaSecondary": "Tingnan ang mga gabay sa integration ↗",
+    "chooseEyebrow": "Piliin ang koneksyon",
+    "chooseTitle": "Dapat mas tumagal ang context kaysa sa session ng agent.",
+    "card1Tag": "Think MCP",
+    "card1Title": "Context ng system sa pamamagitan ng MCP",
+    "card1Desc": "Ilantad ang nasuring blueprint sa mga sinusuportahang MCP client bago sila magplano o magbago ng code.",
+    "card1List": [
+      "Claude Code",
+      "Codex",
+      "Cursor at Windsurf"
+    ],
+    "card2Tag": "VS Code",
+    "card2Title": "Pag-unawa sa loob ng editor",
+    "card2Desc": "Ilapit ang system map sa gawaing development sa pamamagitan ng Think4Ever extension.",
+    "card2List": [
+      "Manatili sa kasalukuyang editor",
+      "Gamitin ang nasuring context",
+      "Iwasang palitan ang workflow"
+    ],
+    "card3Tag": "Think API",
+    "card3Title": "Ikonekta ang workflow mo",
+    "card3Desc": "Gamitin ang mga API at integration point ng Think4Ever para ikonekta ang mga proyekto, tool at proseso ng enterprise.",
+    "card3List": [
+      "Mga custom na workflow",
+      "Mga sistema ng proyekto",
+      "Enterprise integration"
+    ],
+    "modelsEyebrow": "Pagpili ng model",
+    "modelsTitle": "Pumili ng mga model nang hindi nawawala ang system.",
+    "modelsSubtitle": "Panatilihing independent sa anumang model o harness ang nasuring context; gumamit ng frontier o open-weight na mga model kung saan bagay ang bawat isa.",
+    "model1Tag": "Frontier",
+    "model1Title": "Malalim na pangangatwiran",
+    "model1Desc": "Gamitin kung saan mahalaga ang kalabuan at pagpapasya sa antas ng system.",
+    "model2Tag": "Open weight",
+    "model2Title": "Paulit-ulit na gawain",
+    "model2Desc": "Gamitin kung saan sinusuportahan ito ng gawain at ng mga operating control.",
+    "ctaTitle": "Panatilihin ang mga tool mo. Pagandahin ang context nila.",
+    "ctaSubtitle": "Magkonekta ng proyekto, suriin ang blueprint at dalhin ito sa coding workflow mo."
+  },
+  "discoverRole": {
+    "eyebrow": "Para kanino ito",
+    "title": "Tuklasin ang",
+    "highlight": "Role mo",
+    "coverCount": "6",
+    "coverWord": "role",
+    "coverText": "na kailangan ang Think4Ever pero hindi pa alam.",
+    "coverCta": "Hanapin ang sa iyo",
+    "roleLabel": "Role",
+    "useLabel": "Paano nila ginagamit ang Think4Ever",
+    "roles": [
+      {
+        "name": "Mga Product Manager",
+        "who": "Mga product owner, business analyst, delivery manager",
+        "desc": "Aprubahan ang intent. Tiyaking nabuo ito.",
+        "question": "“Tutugma ba ang ilalabas sa inaprubahan namin?”",
+        "openFirst": [
+          "Mga Requirement",
+          "Mga business flow",
+          "Mga business rule",
+          "Mga UI design"
+        ],
+        "routine": [
+          "Aprubahan ang mga requirement at alisin ang tsek sa mga wala sa saklaw.",
+          "Lakarin ang mga pangunahing flow at i-click ang UI preview kasama ang mga stakeholder.",
+          "Suriin ang severity ng bawat patakaran at ang gawi kapag nilabag, saka aprubahan ang build plan ayon sa phase."
+        ],
+        "outcome": "Tumutugma ang ilalabas sa inaprubahan, na mas kaunti ang huling-minutong sorpresa at may masusubaybayang linya mula patakaran hanggang code.",
+        "caption": "Review ng mga requirement sa Think4Ever: mga layunin, user role at epic, na bawat isa ay may tsek."
+      },
+      {
+        "name": "Mga Developer",
+        "who": "Mga engineer na gumagamit ng Claude Code, Cursor, Codex at iba pang agent",
+        "desc": "Itigil ang paulit-ulit na pagpapaliwanag ng produkto sa bawat agent.",
+        "question": "“Bakit ko paulit-ulit na ipinapaliwanag ang produktong ito sa bawat agent?”",
+        "openFirst": [
+          "Concept map at mga buod",
+          "Mga data object",
+          "Mga business rule",
+          "Mga UI design"
+        ],
+        "routine": [
+          "Ikonekta nang minsan ang Claude Code, Cursor o Codex sa proyekto sa pamamagitan ng MCP.",
+          "Ipakuha sa agent ang concept, schema at mga patakaran bago magsulat ng code.",
+          "Sa minanang repo, basahin muna ang mga buod ng block at mga flow."
+        ],
+        "outcome": "Mas kaunting re-prompting at rework, mga agent na tumitigil sa pag-imbento ng schema, at onboarding sa hindi pamilyar na code nang hindi ito binabasa linya por linya, sa editor na gamit mo na.",
+        "caption": "Think MCP Server na naghahatid ng blueprint sa VS Code, Cursor, Codex, Gemini CLI at Claude Code."
+      },
+      {
+        "name": "Mga Software Architect",
+        "who": "Mga architect at tech lead",
+        "desc": "Ang arkitektura mo, ipinapatupad sa bawat agent.",
+        "question": "“Paano ko iingatan ang design kapag sampung agent ang sumusulat ng code?”",
+        "openFirst": [
+          "Teknikal na arkitektura",
+          "Mga data object",
+          "Mga integration map",
+          "Concept map"
+        ],
+        "routine": [
+          "Suriin ang arkitektura ayon sa layer at ang ERD bago magsimula ang build.",
+          "Ikonekta ang mga agent ng team sa pamamagitan ng MCP para pare-pareho ang kontratang binabasa nila.",
+          "Tingnan ang epekto sa blueprint bago aprubahan ang pagbabago, at magpatakbo ng hardening bago ang bawat release."
+        ],
+        "outcome": "Arkitekturang ipinapatupad, hindi lang dinodokumento, at ligtas na refactoring at modernization ng mga legacy na system.",
+        "caption": "Teknikal na arkitektura ayon sa layer, na bawat block ay naka-link sa mga source file nito."
+      },
+      {
+        "name": "Mga Business Leader",
+        "who": "CEO, CIO, CTO, CFO",
+        "desc": "I-scale ang AI development nang hindi nawawalan ng kontrol sa binubuo.",
+        "question": "“May kontrol at balik ba kami sa ginagastos namin sa AI development?”",
+        "openFirst": [
+          "Ulat ng production readiness",
+          "Mga dokumento ng requirement",
+          "Mga phase ng roadmap"
+        ],
+        "routine": [
+          "Tingnan ang readiness score at grade ng bawat release candidate.",
+          "Basahin ang Concept Summary ng mga programang itinataguyod mo.",
+          "Hingin ang mga phase ng roadmap bago ang budget, hindi pagkatapos."
+        ],
+        "outcome": "Iisang governed na talaan sa mga team, vendor at agent, kaalamang nananatili sa kumpanya, at ebidensyang handa kapag nagtanong ang mga auditor o customer.",
+        "caption": "Ulat ng production readiness na may readiness score na 57 at mga check na bumagsak, may babala at pumasa."
+      },
+      {
+        "name": "Mga Consulting Partner",
+        "who": "Mga systems integrator at delivery partner",
+        "desc": "Mula kickoff hanggang handover, nang hindi nawawala ang context.",
+        "question": "“Paano ako maghahatid ng governed na resulta at maiaabot ito nang maayos?”",
+        "openFirst": [
+          "Functional architecture",
+          "Mga dokumento ng requirement",
+          "Build plan"
+        ],
+        "routine": [
+          "I-map ang kasalukuyang system ng kliyente sa unang linggo.",
+          "Magkasundo sa saklaw at mga phase sa blueprint, hindi sa mga slide.",
+          "Ihatid ang blueprint at ang mga muling nabuong spec kasama ng code."
+        ],
+        "outcome": "Isang paulit-ulit na paraan ng paghahatid na maibebenta bilang resulta: unawain, i-encode, buuin, pamahalaan. Napapasa sa kliyente ang kaalaman sa halip na umalis kasama ng team.",
+        "caption": "Build plan na puwedeng suriin: bawat hakbang ay nagsasaad ng mga page, API at data na binubuo nito at ng agent na bumubuo."
+      },
+      {
+        "name": "Quality Assurance (QA)",
+        "who": "QA, seguridad, risk at compliance",
+        "desc": "Suriin ang system, hindi lang ang mga pagbabago sa code.",
+        "question": "“Ano ang dapat gawin nito, at mapapatunayan ko bang ginagawa nga?”",
+        "openFirst": [
+          "Mga business flow",
+          "Mga business rule",
+          "Mga role at permission",
+          "Ulat ng kahandaan"
+        ],
+        "routine": [
+          "Humango ng mga test case mula sa mga landas ng pagkabigo ng flow at mga paglabag sa patakaran.",
+          "Subukan ang access isang role bawat pagkakataon laban sa permissions matrix.",
+          "Gamitin ang mga data flow diagram, security diagram at ulat ng hardening bilang ebidensya sa review."
+        ],
+        "outcome": "Dokumentasyon, mga data flow at naka-link na patakaran para sa code na hindi mo isinulat, at mga findings na nakaranggo ayon sa severity sa halip na nakabaon sa scan log.",
+        "caption": "Mga business rule sa payak na wika at bilang mga expression, kasama ang severity at kung ano ang mangyayari kapag nilabag."
+      }
+    ],
+    "sub": "Iisang Living Blueprint, anim na pasukan. Magkakaugnay ang mga requirement, flow, patakaran, data, arkitektura at screen, at bawat role ay nagsisimula sa view na sumasagot sa sarili nitong tanong.",
+    "coverBody": "Mula sa sponsor na pumipirma hanggang sa agent na sumusulat ng code, iisang nasuring talaan ang pinagtatrabahuhan ng lahat.",
+    "guideLink": "Basahin: Gamitin ang Blueprint",
+    "panelAlt": "Buod ng Concept Ready: 75 blueprint item ang nabuo mula sa isang talata ng intent",
+    "moreLabel": "Tingnan ang una nilang i-click",
+    "openFirstLabel": "Sa Living Blueprint, buksan muna",
+    "routineLabel": "Isang maikling routine",
+    "outcomeLabel": "Ano ang makukuha nila",
+    "startFree": "Magsimula nang libre",
+    "fullPlaybook": "Buong playbook",
+    "close": "Isara"
+  },
+  "pricingPage": {
+    "metaTitle": "Presyo ng Think4Ever — Walang Subscription",
+    "metaDesc": "Presyo ng Think4Ever: magsimula nang libre, walang subscription. 90 credit kada buwan bawat proyekto. Think New para sa solo, Think Big hanggang 25 tao.",
+    "heroEyebrow": "Presyo",
+    "heroTitlePrefix": "Magsimula sa proyektong ",
+    "heroTitleHighlight": "takot kang galawin",
+    "heroSubtitle": "Suriin ang system, tingnan ang blueprint at ang epekto ng pagbabago. Magsimula nang libre, saka bumili ng credit kapag kailangan. Bumuo nang solo gamit ang Think New, o dalhin ang buong team sa iisang workspace gamit ang Think Big.",
+    "heroNoFee": "Walang subscription. Bayaran lang ang mga proyektong pinapanatili mo at ang AI na ginagamit mo.",
+    "heroCtaPrimary": "Magsimula nang libre →",
+    "heroMicro": "Hindi kailangan ng credit card para sa libreng plan",
+    "noFee": "Walang buwanang bayad sa subscription",
+    "plan1Tag": "THINK FREE",
+    "plan1Name": "Think Free",
+    "plan1Price": "Libre",
+    "plan1Desc": "Bumuo, magpalawak o mag-modernize ng totoong bagay bago gumastos ng kahit singko.",
+    "plan1Limits": [
+      {
+        "val": "1",
+        "label": "User"
+      },
+      {
+        "val": "1",
+        "label": "Proyekto"
+      },
+      {
+        "val": "500",
+        "label": "Credit"
+      }
+    ],
+    "plan1List": [
+      "500 orchestration credit, isang beses lang",
+      "Libre ang 1 proyekto mo",
+      "Bumuo ng bago, palawakin ang kasalukuyan, i-modernize ang legacy",
+      "Ikonekta ang Claude Code, Cursor o Codex sa pamamagitan ng MCP",
+      "BYOK (dalhin ang sarili mong model)",
+      "Mag-upgrade kapag lampas na sa libreng limitasyon"
+    ],
+    "plan1Btn": "Magsimula nang libre",
+    "plan2Tag": "THINK NEW",
+    "plan2Badge": "POPULAR",
+    "plan2Name": "Think New",
+    "plan2Price": "$0.05/credit",
+    "plan2Desc": "Para sa mga solo developer, freelancer at tagapagtatag ng startup.",
+    "plan2FeeNote": "Bayaran ang mga proyektong pinapanatili mo at ang AI na ginagamit mo. Bawat proyekto: 90 credit kada buwan ($4.50)",
+    "plan2Limits": [
+      {
+        "val": "1",
+        "label": "User"
+      },
+      {
+        "val": "10",
+        "label": "Proyekto"
+      }
+    ],
+    "plan2PacksLabel": "Mga credit pack sa $0.05 kada credit",
+    "plan2Packs": [
+      {
+        "price": "$25",
+        "credits": "500 credit"
+      },
+      {
+        "price": "$50",
+        "credits": "1,000 credit"
+      },
+      {
+        "price": "$75",
+        "credits": "1,500 credit"
+      },
+      {
+        "price": "$100",
+        "credits": "2,000 credit"
+      }
+    ],
+    "plan2List": [
+      "Sarili mong company workspace",
+      "Bumuo ng bago, palawakin ang kasalukuyan, i-modernize ang legacy",
+      "Ikonekta ang Claude Code, Cursor o Codex sa pamamagitan ng MCP",
+      "BYOK (dalhin ang sarili mong model)",
+      "Naipapasa sa susunod na buwan ang mga biniling credit"
+    ],
+    "plan2Btn": "Kunin ang Think New",
+    "plan3Tag": "THINK BIG",
+    "plan3Badge": "PARA SA MGA TEAM",
+    "plan3Name": "Think Big",
+    "plan3Price": "$0.06/credit",
+    "plan3Desc": "Para sa mga developer team na sabay-sabay na naghahatid sa iisang shared na workspace.",
+    "plan3FeeNote": "Bayaran ang mga proyektong pinapanatili mo at ang AI na ginagamit mo. Bawat proyekto: 90 credit kada buwan ($5.40)",
+    "plan3Limits": [
+      {
+        "val": "25",
+        "label": "User"
+      },
+      {
+        "val": "25",
+        "label": "Proyekto"
+      }
+    ],
+    "plan3PacksLabel": "Mga credit pack sa $0.06 kada credit",
+    "plan3Packs": [
+      {
+        "price": "$180",
+        "credits": "3,000 credit"
+      },
+      {
+        "price": "$360",
+        "credits": "6,000 credit"
+      },
+      {
+        "price": "$480",
+        "credits": "8,000 credit"
+      },
+      {
+        "price": "$960",
+        "credits": "16,000 credit"
+      }
+    ],
+    "plan3List": [
+      "Lahat ng nasa Think New, para sa buong team",
+      "Isang company workspace na may 25 shared na proyekto",
+      "Mga credit pack sa iisang shared na pool",
+      "Magdagdag ng mga company user na may role at access kada proyekto",
+      "Mga admin control at limitasyon sa paggamit",
+      "Sabay-sabay na nagko-code ang bawat miyembro sa pamamagitan ng MCP",
+      "Priority na system orchestration",
+      "Naipapasa sa susunod na buwan ang mga biniling credit"
+    ],
+    "plan3Btn": "Kunin ang Think Big",
+    "plan4Tag": "THINK BLUE",
+    "plan4Name": "Think Blue",
+    "plan4Price": "Custom",
+    "plan4Desc": "Para sa mga organisasyong may masalimuot na environment, mas malaking saklaw at nakaangkop na deployment.",
+    "plan4Limits": [
+      {
+        "val": "Custom",
+        "label": "User"
+      },
+      {
+        "val": "Custom",
+        "label": "Proyekto"
+      },
+      {
+        "val": "Custom",
+        "label": "Credit"
+      }
+    ],
+    "plan4List": [
+      "Mag-scale tungo sa mga enterprise team",
+      "Mga opsyon sa pribadong deployment",
+      "Mga custom na pool ng paggamit at kontrol sa gastos",
+      "Mga stage gate at confidence scoring",
+      "Nakalaang suporta at onboarding"
+    ],
+    "plan4Btn": "Makipag-ugnayan sa sales",
+    "howEyebrow": "Paano gumagana",
+    "howTitle": "Isang kumpanya. Isang workspace.",
+    "howHighlight": "Isang pool ng credit.",
+    "howSubtitle": "Mga company account ang Think New at Think Big. Magkakasama sa sarili mong workspace ang mga proyekto, user at credit mo, kaya walang nakakalat sa mga personal na account.",
+    "howSteps": [
+      {
+        "num": "1",
+        "title": "Mag-sign up",
+        "desc": "Ang taong nag-sign up ang nagiging administrator ng kumpanya."
+      },
+      {
+        "num": "2",
+        "title": "Kunin ang workspace mo",
+        "desc": "May sarili kang server ang kumpanya mo. Nandoon ang lahat ng proyekto, user at credit nito."
+      },
+      {
+        "num": "3",
+        "title": "Bumili ng credit pack",
+        "desc": "Pumili ng pack kapag kailangan mo ng credit. Gumagamit ng 90 credit kada buwan ang bawat proyekto, gumagamit ng credit ang gawaing AI habang ginagamit, at naipapasa sa susunod na buwan ang mga biniling credit."
+      },
+      {
+        "num": "4",
+        "title": "Idagdag ang team mo",
+        "desc": "Sa Think Big, nagdaragdag ang administrator ng mga company user, pumipili ng role ng bawat isa at ng mga proyektong puwede nilang buksan. Lahat ay kumukuha sa shared na credit."
+      }
+    ],
+    "teamsEyebrow": "Think Big",
+    "teamsHeadingHighlight": "Think Big:",
+    "teamsTitle": "Binuo para sa mga team na nagtatrabaho sa iisang system",
+    "teamsSubtitle": "Ang magkakahiwalay na account ay magkakahiwalay na workspace, hating credit at mga proyektong walang ibang makakabukas. Inilalagay ng Think Big ang buong team sa iisang Living Blueprint.",
+    "teamsValues": [
+      {
+        "title": "Iisang shared na blueprint kada proyekto",
+        "desc": "Iisang concept, flow, patakaran at screen ang pinagtatrabahuhan ng lahat, kaya hindi nagkakalayo ang mga design."
+      },
+      {
+        "title": "Mga role at access kada proyekto",
+        "desc": "Bigyan ang bawat isa ng role gaya ng Developer, Project Manager o QA Engineer, at buksan lang ang mga proyektong kailangan nila. I-deactivate ang sinuman agad."
+      },
+      {
+        "title": "Pinagsamang credit na may admin cap",
+        "desc": "Mas maraming nakukuha ang abalang kasamahan at mas kaunti ang mas tahimik, kaya walang credit na naiiwang nakatengga sa account ng iba."
+      },
+      {
+        "title": "Parallel na pag-code gamit ang mga tool mo",
+        "desc": "Ikinokonekta ng bawat miyembro ang sarili niyang session ng Claude Code, Cursor o Codex sa parehong proyekto sa pamamagitan ng Think MCP server."
+      },
+      {
+        "title": "Magdala ng mga freelancer kapag kailangan",
+        "desc": "Mag-hire sa pamamagitan ng Think4Ever Marketplace at bigyan ang mga freelancer ng limitadong access sa mga proyekto mo na nagtatapos kasabay ng kontrata."
+      }
+    ],
+    "teamsSideCard": {
+      "title": "Isang team ng 8, sa dalawang paraan",
+      "desc": "Ang nakukuha ng team mo sa magkakahiwalay na Think New account kumpara sa iisang Think Big workspace.",
+      "col1": {
+        "title": "8 × Think New",
+        "workspaces": "8 magkakahiwalay",
+        "credits": "Hati sa 8 account",
+        "projects": "Bawat isa ay nakakulong sa isang tao",
+        "admin": "Wala sa buong team",
+        "price": "$0.05"
+      },
+      "col2": {
+        "title": "Think Big",
+        "workspaces": "1 shared",
+        "credits": "Iisang shared na pool",
+        "projects": "25, bukas sa buong team",
+        "admin": "Mga role, access, cap",
+        "price": "$0.06"
+      }
+    },
+    "labelWorkspaces": "Mga Workspace",
+    "labelCredits": "Credit",
+    "labelProjects": "Mga Proyekto",
+    "labelAdmin": "Administrator",
+    "labelPrice": "Presyo kada credit",
+    "labelShared": "Shared",
+    "estimateEyebrow": "Tantiyahin ang gastos mo",
+    "estimateTitle": "Tingnan kung magkano ang babayaran mo kada buwan",
+    "estimateSubtitle": "Piliin kung ilang proyekto ang pananatilihin mo at gaano karaming gawaing AI ang gagawin mo. Nakadepende ang paggamit sa gawaing ginawa at sa mga model na pinili mo.",
+    "estimateProjectsLabel": "Mga proyektong pinapanatili mo",
+    "estimateProjectsOne": "{n} proyekto",
+    "estimateProjectsMany": "{n} proyekto",
+    "estimateProjectsHint": "Gumagamit ng 90 credit kada buwan ang bawat proyekto. Kasama sa Think Free ang 1 proyekto nang walang bayad.",
+    "estimateLabel": "Credit ng gawaing AI kada buwan",
+    "estimateUnit": "credit",
+    "estimateHint": "Gumagamit ang mga tantiya ng presyo kada credit. Bumibili ka ng credit nang pack, at naipapasa ang hindi mo nagamit.",
+    "estimateFree": "Think Free, 1 proyekto at 500 credit na isang beses lang",
+    "estimateNew": "Think New, 1 user, hanggang 10 proyekto",
+    "estimateBig": "Think Big, hanggang 25 user at 25 proyekto",
+    "estimateOverFree": "Lampas sa libreng limitasyon",
+    "estimateNewMax": "Hanggang 10 proyekto",
+    "estimateNote": "Kasama ang {credits} credit kada buwan para sa {projects} sa Think New at Think Big",
+    "estimatePerMonth": "/buwan",
+    "estimatePresets": "Mga halimbawang halaga",
+    "compareEyebrow": "Ihambing ang mga plan",
+    "compareTitle": "Lahat ng nasa bawat plan",
+    "compareColPlan": "Plan",
+    "compareGroupLimits": "Mga limitasyon ng plan",
+    "compareValCustom": "Custom",
+    "compareValNone": "Wala",
+    "compareRowSubscription": "Subscription",
+    "compareRowUsers": "Mga User",
+    "compareValNewUsers": "1 (administrator)",
+    "compareValBigUsers": "Hanggang 25, kasama ang administrator",
+    "compareRowProjects": "Mga Proyekto",
+    "compareValNewProjects": "Hanggang 10",
+    "compareValBigProjects": "Hanggang 25, shared",
+    "compareRowProjectFee": "Bayad sa proyekto",
+    "compareValFree": "Libre",
+    "compareValProjectFee": "90 credit kada buwan bawat isa",
+    "compareGroupCredits": "Credit",
+    "compareRowIncluded": "Kasamang credit",
+    "compareValFreeCredits": "500, isang beses",
+    "compareRowPerCredit": "Presyo kada credit",
+    "compareValNewRate": "$0.05",
+    "compareValBigRate": "$0.06",
+    "compareRowPacks": "Mga credit pack",
+    "compareValNewPacks": "$25, $50, $75, $100",
+    "compareValBigPacks": "$180, $360, $480, $960",
+    "compareRowPurchased": "Mga biniling credit",
+    "compareValRollOver": "Naipapasa buwan-buwan",
+    "compareGroupDesign": "Design at pagbuo",
+    "compareRowBuild": "Bumuo ng bago, palawakin ang kasalukuyan, i-modernize ang legacy",
+    "compareRowBlueprint": "Living Blueprint: concept, flow, patakaran, data, arkitektura",
+    "compareRowByok": "BYOK (dalhin ang sarili mong model)",
+    "compareRowMcp": "Ikonekta ang Claude Code, Cursor o Codex sa pamamagitan ng MCP",
+    "compareValForEveryMember": "✓ Para sa bawat miyembro",
+    "compareGroupTeam": "Team at administrasyon",
+    "compareRowWorkspace": "Company workspace",
+    "compareRowUsersRoles": "Mga company user na may role",
+    "compareRowProjectAccess": "Access kada proyekto",
+    "compareRowSharedPool": "Shared na credit pool na may admin cap",
+    "compareRowPriority": "Priority na system orchestration",
+    "compareGroupEnterprise": "Enterprise",
+    "compareRowPrivate": "Mga opsyon sa pribadong deployment",
+    "compareRowStageGates": "Mga stage gate at confidence scoring",
+    "compareRowSupport": "Nakalaang suporta at onboarding",
+    "limitsEyebrow": "Mga limitasyon ng proyekto",
+    "limitsTitle": "Naabot mo na ang limitasyon ng proyekto? May mga opsyon ka.",
+    "limitsSubtitle": "Bawat proyekto sa workspace mo ay binibilang sa limitasyon ng plan mo, kahit sino ang gumawa. Nakapirmi ang mga limitasyon: 1 proyekto sa Think Free, 10 sa Think New at 25 sa Think Big. Kapag naabot mo na ang sa iyo, puwede kang:",
+    "limitsCards": [
+      {
+        "title": "Magbura ng proyekto",
+        "desc": "Magbakante ng puwesto sa pagbura ng proyektong hindi mo na kailangan. Naka-archive nang 6 na buwan ang mga binurang proyekto at hindi na sinisingil."
+      },
+      {
+        "title": "I-upgrade ang plan mo",
+        "desc": "Lumipat mula Think New tungong Think Big para sa hanggang 25 proyekto, o kausapin kami tungkol sa Think Blue."
+      }
+    ],
+    "costEyebrow": "Kontrol sa gastos",
+    "costTitle": "Kontrolin ang pagpili ng model nang hindi nawawala ang context.",
+    "costSubtitle": "Panatilihing independent sa iisang provider ang blueprint. Gamitin ang mga sinusuportahang key at itabi ang mahal na reasoning para sa gawaing nangangailangan nito.",
+    "card1Title": "Mga orchestration credit",
+    "card1Desc": "Bumili ng credit nang pack kapag kailangan mo. Gumagamit ng 90 credit kada buwan ang bawat proyekto, at gumagamit ng credit ang gawaing AI ayon sa gawaing ginawa. Naipapasa buwan-buwan ang mga biniling credit.",
+    "card2Title": "Dalhin ang sarili mong key",
+    "card2Desc": "Gamitin ang mga sinusuportahang credential ng provider kung available, sa halip na pilitin ang lahat ng paggamit ng model sa iisang bundle.",
+    "card3Title": "Mga enterprise control",
+    "card3Desc": "Pag-usapan sa Think4Ever ang pribadong deployment, mga custom na kontrol sa paggamit at mga pangangailangan sa suporta.",
+    "faqEyebrow": "FAQ",
+    "faqTitle": "Mga tanong tungkol sa mga plan",
+    "faqLinkText": "Paano: Mag-design sa Think, Mag-code sa Claude",
+    "faqItems": [
+      {
+        "q": "May subscription ba?",
+        "a": "Wala. Walang subscription ang Think Free, Think New at Think Big. Sa Think New at Think Big, gumagamit ng 90 credit kada buwan ang bawat proyektong pinapanatili mo, at gumagamit ng credit ang gawaing AI habang ginagamit. Ang binibili mo lang na credit pack ang babayaran mo. Libre ang iisang proyekto ng Think Free, at may sari-saring presyo ang Think Blue para sa bawat organisasyon."
+      },
+      {
+        "q": "Bakit gumagamit ng credit kada buwan ang mga proyekto?",
+        "a": "Tumatakbo ang bawat proyekto sa hosted na workspace ng kumpanya mo. Sinasaklaw ng buwanang credit ng proyekto ang pag-host, pag-imbak at pagpapanatiling handa nito para sa team mo."
+      },
+      {
+        "q": "Kailan sinisingil ang mga credit ng proyekto?",
+        "a": "Kinukuha ang 90 credit mula sa credit pool mo kapag gumawa ka ng proyekto, at muli bawat buwan pagkatapos nito. Hindi nire-refund ang credit para sa bahagi ng buwan kapag nagbura ka ng proyekto."
+      },
+      {
+        "q": "Gumagamit ba ng credit ang mga naka-archive o binurang proyekto?",
+        "a": "Hindi. Hindi sinisingil ang mga naka-archive at binurang proyekto. Naka-archive nang 6 na buwan ang mga binurang proyekto."
+      },
+      {
+        "q": "Paano gumagana ang mga credit pack?",
+        "a": "$25, $50, $75 o $100 ang mga pack ng Think New, sa $0.05 kada credit. $180, $360, $480 o $960 ang mga pack ng Think Big, sa $0.06 kada credit. Bumili ng pack kapag kailangan mo ng dagdag na credit. Parehong kumukuha sa mga biniling credit ang mga proyekto at ang gawaing AI mo."
+      },
+      {
+        "q": "Bakit mas mahal ang credit ng Think Big?",
+        "a": "Kasama sa credit ng Think Big ang kailangan ng mga team para magtulungan: shared na workspace at credit pool, hanggang 25 user, mga role at access kada proyekto, at mga admin control."
+      },
+      {
+        "q": "Naipapasa ba ang hindi nagamit na credit?",
+        "a": "Naipapasa buwan-buwan ang mga biniling credit hanggang magamit mo ang mga ito. Isang beses na grant ang 500 credit ng Think Free at hindi nare-renew."
+      },
+      {
+        "q": "Ano ang mangyayari kapag naubusan kami ng credit?",
+        "a": "Humihinto ang gawaing AI hanggang bumili ka ng isa pang pack. Kung kulang ang credit para sa buwanang singil ng proyekto, naka-pause ang proyektong iyon hanggang makapagdagdag ka ng credit. Sa Think Free, lumipat sa Think New o Think Big para makakuha ng mas maraming credit."
+      },
+      {
+        "q": "Ano ang mangyayari kapag naabot namin ang limitasyon ng proyekto?",
+        "a": "Nakapirmi ang mga limitasyon ng proyekto. Magbura ng proyekto para makapagsimula ng bago, o mag-upgrade sa plan na may mas mataas na limitasyon. Naka-archive nang 6 na buwan ang mga binurang proyekto."
+      },
+      {
+        "q": "Sino ang administrator?",
+        "a": "Ang taong nag-sign up. Pinamamahalaan ng administrator ang mga user, role, access sa proyekto at credit, at nakikita niya ang bawat proyekto sa company workspace."
+      },
+      {
+        "q": "Kailangan ba ng sariling Think4Ever account ng mga miyembro ng team ko?",
+        "a": "Hindi. Sa Think Big, gumagawa ang administrator ng mga company user sa loob ng workspace mo na may login at pansamantalang password. Nakakatanggap ng email ang bawat user at siya mismo ang magse-set ng password niya sa unang sign-in. Hindi sila nagsa-sign up o nagbabayad nang hiwalay."
+      },
+      {
+        "q": "Ano ang nakikita ng bawat miyembro ng team?",
+        "a": "Ang mga proyektong itinalaga lang ng administrator sa bawat user ang nakikita niya, kasama ang anumang proyektong ginawa niya mismo. Nakikita ng administrator ang lahat ng proyekto ng kumpanya."
+      },
+      {
+        "q": "Sino ang nagbabayad sa paggamit ng AI?",
+        "a": "Binabayaran mula sa shared na credit pool ng kumpanya ang lahat ng gawaing AI ng bawat user. Sa Think Big, puwedeng magtakda ang administrator ng mga cap para walang user o proyektong lumampas sa bahagi nito."
+      },
+      {
+        "q": "Paano ko aalisin ang access ng isang tao?",
+        "a": "Puwedeng i-deactivate ng administrator ang user anumang oras, at agad na mawawala ang access niya."
+      },
+      {
+        "q": "Puwede ko bang gamitin ang sarili kong coding tool?",
+        "a": "Oo, sa bawat plan. Makakabuo ang Claude Code, Cursor, Codex at iba pang tool na compatible sa MCP mula sa Think4Ever design mo sa pamamagitan ng Think MCP server, sa sarili mong subscription. Tingnan ang {link}."
+      },
+      {
+        "q": "Puwede ko bang dalhin ang sarili kong model?",
+        "a": "Oo. Sinusuportahan ng bawat plan ang BYOK, kaya puwede kang gumamit ng mga sinusuportahang credential ng provider sa halip na ilagay ang lahat ng paggamit ng model sa iisang bundle."
+      },
+      {
+        "q": "Naka-subscribe ako sa Think New o Think Big. Ano ang mangyayari sa plan ko?",
+        "a": "Mananatili muna ang kasalukuyan mong plan. Kokontakin ka namin nang hindi bababa sa 60 araw bago magbago ang anuman, at ipapakita namin kung magkano ang babayaran mo sa bagong presyo."
+      }
+    ],
+    "ctaEyebrow": "Magsimula nang libre",
+    "ctaTitle": "I-upload ang codebase na kinatatakutan mo.",
+    "ctaSubtitle": "Sa loob ng ilang minuto, makikita mo kung paano ito talaga gumagana, at kung ano ang tatamaan ng bawat pagbabago.",
+    "ctaBtnPrimary": "Suriin ang proyekto →",
+    "ctaBtnSecondary": "Kausapin ang sales",
+    "customerQuote": {
+      "quote": "Gumagaan ang paglikha ng software. Humihirap ang pamamahala nito. Ginagawang malinaw, masusubaybayan at maaaring i-audit ng Think4Ever ang buong paglalakbay.",
+      "author": "Vernon A. Huerta",
+      "role": "Partner, EY Caribbean Technology Consulting Lead",
+      "link": "Basahin kung paano mas mabilis na nakabubuo ang EY ng magkakaugnay na application gamit ang Think4Ever"
+    }
+  },
+  "marketplacesPage": {
+    "metaTitle": "Think4Ever Marketplace: outsourcing para sa panahon ng AI",
+    "metaDesc": "Dito natatapos ang trabaho ng mga freelancer na gumagamit ng AI at ng mga enterprise. I-outsource ang gawain o buong proyekto at tumanggap ng mga proposal na may AI score."
+  },
+  "faqPage": {
+    "metaTitle": "FAQ ng Think4Ever — Living Blueprint, Code at MCP",
+    "metaDesc": "Mga sagot tungkol sa living blueprint ng Think4Ever, Code to Design, Design to Code, change-impact analysis, mga coding agent, MCP at pagsisimula.",
+    "heroEyebrow": "Mga madalas itanong",
+    "heroTitlePrefix": "Mga sagot ",
+    "heroTitleHighlight": "bago ka magkonekta ng proyekto.",
+    "heroSubtitle": "Kung paano lumilikha ang Think4Ever ng shared na pag-unawa sa system at dinadala ito sa pagbabagong pinapatakbo ng AI.",
+    "heroCtaPrimary": "Magsimula nang libre",
+    "heroCtaSecondary": "Tingnan kung paano gumagana",
+    "items": [
+      {
+        "q": "Ano ang living blueprint ng Think4Ever?",
+        "a": "Ang living blueprint ay isang persistent at nasusuring system map. Pinag-uugnay nito ang arkitektura, mga dependency, workflow, patakaran sa negosyo, mga role at acceptance criteria para sa mga tao at coding agent."
+      },
+      {
+        "q": "Ano ang ibig sabihin ng Code → Design?",
+        "a": "Nagsisimula ang Code → Design sa kasalukuyang proyekto. Sinusuri ng Think4Ever ang istruktura at mga ugnayan nito at inihaharap ang system bilang modelong puwedeng siyasatin, sa halip na hayaang nakakalat sa mga file ang pag-unawa."
+      },
+      {
+        "q": "Ano ang ibig sabihin ng Design → Code?",
+        "a": "Ang “Design” ay system design—hindi lang interface design. Kasama rito ang arkitektura, workflow, data, role, patakaran sa negosyo at acceptance criteria na dapat gumabay sa implementasyon."
+      },
+      {
+        "q": "Pinapalitan ba ng Think4Ever ang Claude Code, Codex, Cursor o Windsurf?",
+        "a": "Hindi. Puwedeng bumuo ang mga team sa Think4Ever o gamitin ang nasuring blueprint nito bilang context para sa mga sinusuportahang panlabas na coding tool."
+      },
+      {
+        "q": "Paano nakakatulong ang Think4Ever sa change-impact analysis?",
+        "a": "Pinag-uugnay ng blueprint ang mga component, dependency, workflow at patakaran para makita ng mga team kung ano ang maaaring maapektuhan ng iminumungkahing pagbabago bago ang execution."
+      },
+      {
+        "q": "Paano pinapanatili ng Think4Ever ang business intent?",
+        "a": "Inaaprubahan ng mga team ang mga patakaran sa negosyo at acceptance criteria, saka inihahambing ang iminumungkahing implementasyon sa intent na iyon bago ang execution."
+      },
+      {
+        "q": "Ano ang Think MCP?",
+        "a": "Ang Think MCP ang integration layer na nagbibigay ng nasuring context ng Think4Ever sa mga sinusuportahang coding client na compatible sa MCP."
+      },
+      {
+        "q": "Puwede ba akong magsimula sa kasalukuyang repository?",
+        "a": "Oo. Ang workflow ng Code → Design ay partikular na ginawa para unawain at i-visualize ang kasalukuyang proyekto."
+      },
+      {
+        "q": "Puwede ba akong magsimula sa bagong layunin sa negosyo?",
+        "a": "Oo. Nagsisimula ang workflow ng Design → Code sa system na dapat buuin at bumubuo ng nasuring context bago ang implementasyon."
+      },
+      {
+        "q": "Paano ko susuriin ang mga kinakailangan sa seguridad at deployment?",
+        "a": "Nag-iiba ayon sa environment ang access sa repository, mga daloy ng data ng model provider at mga kinakailangan sa deployment. Tingnan ang overview ng Trust & Security para sa mga detalye ng enterprise."
+      }
+    ],
+    "ctaTitle": "Magsimula sa isang totoong proyekto.",
+    "ctaSubtitle": "Magkonekta ng kasalukuyang repository o magsimula sa layunin ng bagong system."
+  },
+  "resourcesPage": {
+    "blueprintType": "Gabay sa Tutorial",
+    "blueprintDesc": "Aling mga design artifact ang mahalaga sa bawat yugto ng delivery, sino ang dapat magbukas ng alin, at ano ang natitipid ng team.",
+    "blueprintLink": "Basahin ang Gabay",
+    "metaTitle": "Mga Resource ng Think4Ever — Video, White Paper at Gabay",
+    "metaDesc": "Mga product demo, white paper at praktikal na gabay para unawain ang software, mag-design ng mga system at bumuo gamit ang shared na context.",
+    "heroEyebrow": "Mga Resource",
+    "heroTitlePrefix": "Unawain ang system ",
+    "heroTitleHighlight": "sa likod ng code.",
+    "heroSubtitle": "Tingnan kung paano nagiging shared na pag-unawa sa system ang code—at kung paano pinagbubuti ng context na iyon ang pagbabagong pinapatakbo ng AI.",
+    "videosEyebrow": "Mga video ng produkto",
+    "videosTitle": "Panoorin ang produktong gumagana sa magkabilang direksyon.",
+    "videosSubtitle": "Totoong product demo—hindi mga pangakong konseptwal na feature.",
+    "video1Type": "Product demo · Code → Design",
+    "video1Title": "Unawain at i-visualize ang kasalukuyang proyekto",
+    "video1Desc": "Tingnan kung paano kinukuha ng Think4Ever ang code ng software at inilalantad ang istruktura ng system sa likod nito.",
+    "video1Link": "Panoorin ang video ↗",
+    "video2Type": "Product demo · Design → Code",
+    "video2Title": "Bumuo mula sa dinisenyong system",
+    "video2Desc": "Tingnan kung paano gumagalaw tungo sa implementasyon ang business intent at system design.",
+    "video2Link": "Panoorin ang video ↗",
+    "thinkingEyebrow": "Mga tampok na pananaw",
+    "thinkingTitle": "Tuklasin ang operating model.",
+    "guide1Type": "White paper",
+    "guide1Title": "Think Design: Muling pagtukoy sa AI coding harness para sa enterprise software development",
+    "guide1Desc": "Isang balangkas para lumampas sa prompt-to-code tungo sa nakabalangkas at nasuring context ng system.",
+    "guide1Link": "Basahin ang white paper ↗",
+    "guide2Type": "MCP at mga ecosystem ng agent",
+    "guide2Title": "Isang spec, bawat agent",
+    "guide2Desc": "Kung paano makapagbibigay ang Think4Ever at MCP ng pare-parehong modelo ng system sa mga coding agent.",
+    "guide2Link": "Basahin ang artikulo ↗",
+    "perspEyebrow": "Mga perspektiba sa engineering",
+    "perspTitle": "Baguhin ang masalimuot na software nang hindi nawawala ang context.",
+    "card1Type": "Perspektiba",
+    "card1Title": "Think4Ever vs. vibe coding",
+    "card1Desc": "Bakit mahalaga ang intent ng system, review at pagkakaugnay kapag naging madali na ang paglikha.",
+    "card1Link": "Basahin ang artikulo ↗",
+    "card2Type": "Arkitektura",
+    "card2Title": "Architecture-first na agentic development",
+    "card2Desc": "Gamitin ang tahasang istruktura ng system para gabayan ang agentic na implementasyon.",
+    "card2Link": "Basahin ang artikulo ↗",
+    "card3Type": "Pagsisimula",
+    "card3Title": "Paano gumagana ang Think4Ever",
+    "card3Desc": "Kumonekta o maglarawan, suriin ang blueprint, at bumuo gamit ang shared na context.",
+    "card3Link": "Tuklasin ang workflow →",
+    "card4Type": "Engineering at Arkitektura",
+    "card4Title": "Code Visualization para sa Totoong Codebase",
+    "card4Desc": "Limang view na kailangan ng mga engineer para unawain ang masalimuot na system bago ito baguhin.",
+    "card4Link": "Basahin ang Gabay ↗",
+    "ctaTitle": "Handa nang lumipat mula pagbabasa tungong pagtingin?",
+    "ctaSubtitle": "Magsimula sa isang totoong proyekto at siyasatin ang system sa likod ng code.",
+    "cardCaseStudiesType": "Mga Case Study",
+    "cardCaseStudiesTitle": "Mga kuwento ng customer",
+    "cardCaseStudiesDesc": "Kung paano nagdi-design bago bumuo ang EY, YogiFi, Insignian Homes at isang security analyst gamit ang Think4Ever.",
+    "cardCaseStudiesLink": "Basahin ang mga kuwento"
+  },
+  "securityPage": {
+    "evalContactBtn": "Makipag-ugnayan sa Think4Ever",
+    "metaTitle": "Trust at Security ng Think4Ever: Kontroladong Context",
+    "metaDesc": "Suriin ang access sa repository, panatilihin ang tao sa loop ng desisyon, piliin ang mga coding tool mo at pag-usapan ang pribadong deployment para sa enterprise.",
+    "heroEyebrow": "Trust at Security",
+    "heroTitlePrefix": "Kontrolin kung ano ang alam ng mga agent ",
+    "heroTitleHighlight": "bago nila baguhin ang code.",
+    "heroSubtitle": "Limitahan ang access sa repository, suriin ang system map at panatilihin ang punto ng desisyon ng tao bago ang execution.",
+    "heroCtaPrimary": "Pag-usapan ang pangangailangan ng enterprise →",
+    "heroCtaSecondary": "Magsimula nang libre",
+    "principlesEyebrow": "Mga prinsipyo ng operasyon",
+    "principlesTitle": "Pamahalaan ang context, access at execution.",
+    "card1Tag": "Access",
+    "card1Title": "Suriin ang access sa repository",
+    "card1Desc": "Gawing tahasang hakbang ang access sa proyekto at ikonekta lang ang mga source na kailangan para sa trabaho.",
+    "card2Tag": "Review",
+    "card2Title": "Aprubahan ang intent bago ang execution",
+    "card2Desc": "Suriin at itama ang blueprint bago ito maging context ng agent.",
+    "card3Tag": "Pagpili",
+    "card3Title": "Ihiwalay ang pagpili ng tool sa context",
+    "card3Desc": "Gamitin ang Think4Ever o ibahagi ang nasuring context sa mga sinusuportahang tool sa pamamagitan ng MCP.",
+    "card4Tag": "Deployment",
+    "card4Title": "Pag-usapan ang mga pribadong environment",
+    "card4Desc": "Maaaring saklawin ng mga enterprise plan ang pribadong deployment, kontrol sa paggamit at mga pangangailangan sa suporta.",
+    "evalEyebrow": "Pagsusuri ng enterprise",
+    "evalTitle": "Suriin ang environment sa paligid ng code mo.",
+    "evalSubtitle": "Suriin ang access sa repository, mga model provider, deployment environment at kontrol ng team ayon sa iyong mga kinakailangan sa operasyon.",
+    "evalList": [
+      "Access sa repository at proyekto",
+      "Mga daloy ng data ng model provider",
+      "Topolohiya ng deployment",
+      "Kontrol sa paggamit at suporta"
+    ],
+    "reviewTitle": "Dalhin ang mga kinakailangan mo sa team.",
+    "reviewDesc": "Pag-usapan ang access sa repository, mga model provider, paghawak ng data, topolohiya ng deployment at inaasahang suporta bago ang rollout.",
+    "ctaTitle": "Kailangan mo bang suriin ang Think4Ever?",
+    "ctaSubtitle": "Dalhin sa team ang mga kinakailangan mo sa deployment, model at governance."
+  },
+  "registerPage": {
+    "metaTitle": "Gumawa ng Account Mo — Think4Ever",
+    "metaDesc": "Gumawa ng Think4Ever account para magsimulang magsuri ng mga software project o mag-design ng mga system mula sa business intent.",
+    "title": "Tingnan ang system ",
+    "titleHighlight": "bago ito baguhin ng AI.",
+    "subtitle": "Gumawa ng account, saka suriin ang proyekto o magsimula sa business intent.",
+    "benefit1Title": "Suriin ang kasalukuyang proyekto",
+    "benefit1Desc": "Ikonekta ang GitHub, mag-upload ng ZIP o sumubok ng sample nang hindi nagbabahagi ng code.",
+    "benefit2Title": "Magsimula sa business intent",
+    "benefit2Desc": "Tukuyin kung ano ang dapat totoo at suriin ang system bago ang implementasyon.",
+    "benefit3Title": "Mag-code sa tool na pipiliin mo",
+    "benefit3Desc": "Dalhin ang aprubadong context sa Claude Code, Codex, Cursor at iba pang MCP client.",
+    "cardTitle": "Gumawa ng account mo",
+    "cardSub": "Walang credit card. Makuha ang una mong view ng system bago pumili ng plan.",
+    "btnGoogle": "Magpatuloy gamit ang Google",
+    "divider": "o gamitin ang email",
+    "fullName": "Buong pangalan",
+    "workEmail": "Email sa trabaho",
+    "password": "Password",
+    "passwordHint": "10+ character na may malaki/maliit na titik, numero at simbolo.",
+    "dataRegion": "Rehiyon ng data",
+    "termsCheck": "Sumasang-ayon ako sa Mga Tuntunin at Patakaran sa Privacy.",
+    "marketingCheck": "Magpadala ng mga update sa produkto at praktikal na gabay. Opsyonal.",
+    "btnSubmit": "Gumawa ng libreng account",
+    "alreadyAccount": "May account na?",
+    "signIn": "Mag-sign in"
+  },
+  "onboardingPage": {
+    "intentPlaceholder": "Halimbawa: Makakahiling ng refund ang mga customer, masusuri ng mga manager ang mga exception...",
+    "successTitle": "Handa na ang unang view ng system!",
+    "successDesc": "Nakahanap ang Think4Ever ng 4 na serbisyo, 6 na workflow, 12 dependency, at 8 patakaran sa negosyo.",
+    "openMap": "Buksan ang System Map →",
+    "metaTitle": "Pagsisimula — Piliin ang Workflow Mo | Think4Ever",
+    "metaDesc": "Piliin ang landas mo: suriin ang kasalukuyang proyekto o tukuyin ang business intent para simulan ang living blueprint mo.",
+    "kicker": "Maligayang pagdating sa Think4Ever",
+    "step1Title": "Ano ang kailangan mong unawain o baguhin?",
+    "step1Sub": "Piliin ang pinakamabilis na landas tungo sa kapaki-pakinabang na view ng system. Puwede kang magpalit ng landas mamaya.",
+    "path1Badge": "Inirerekomenda",
+    "path1Tag": "Code → Pag-unawa",
+    "path1Title": "Suriin ang kasalukuyang proyekto",
+    "path1Desc": "Gawing visual at nasusuring mapa ng system ang proyekto.",
+    "path1Cta": "Suriin ang proyekto →",
+    "path2Tag": "Intent → System design",
+    "path2Title": "Mag-design mula sa intent",
+    "path2Desc": "Tukuyin kung ano ang dapat totoo at suriin ang system bago ang implementasyon.",
+    "path2Cta": "Mag-design ng system →",
+    "back": "Bumalik",
+    "continue": "Magpatuloy"
+  },
+  "contactPage": {
+    "heroEyebrow": "Makipag-ugnayan sa Amin",
+    "heroTitlePrefix": "Makipag-ugnayan sa ",
+    "heroTitleHighlight": "team ng Think4Ever.",
+    "heroSubtitle": "Ilagay ang mga detalye mo at agad kang babalikan ng isang miyembro ng team ng Think4Ever.",
+    "segment": "Iyong Segment",
+    "firstName": "Pangalan",
+    "lastName": "Apelyido",
+    "email": "Email sa Trabaho",
+    "companyName": "Pangalan ng Kumpanya",
+    "companySize": "Laki ng Kumpanya",
+    "role": "Iyong Role",
+    "primaryNeed": "Pangunahing Pangangailangan (hanggang 5, ayon sa ranggo)",
+    "interests": "Ano ang pinaka-interesado ka?",
+    "interestsPlaceholder": "Ikuwento ang partikular mong use case, mga hamon, o kung anong mga feature ang gusto mong makita...",
+    "agree": "Sumasang-ayon ako sa Patakaran sa Privacy at pumapayag akong kontakin.",
+    "btnSubmit": "Makipag-ugnayan sa Amin",
+    "sending": "Ipinapadala...",
+    "officeInfo": "Impormasyon ng Opisina",
+    "hq": "Punong Tanggapan",
+    "hqAddress": "161 Bay Street, 27th Floor\nToronto, ON M5J2S1",
+    "emailTitle": "Email",
+    "emailVal": "info@think4ever.com",
+    "successTitle": "Salamat sa pakikipag-ugnayan!",
+    "successMsg": "Natanggap namin ang mensahe mo at babalikan ka namin sa lalong madaling panahon.",
+    "okay": "Okay",
+    "metaTitle": "Makipag-ugnayan sa Amin - Think4Ever",
+    "metaDesc": "Makipag-ugnayan sa Think4Ever para pag-usapan ang pag-unawa sa code, living blueprint, change-impact analysis at shared na context para sa mga tao at agent."
+  },
+  "privacyPolicyPage": {
+    "metaTitle": "Patakaran sa Privacy - Think4Ever",
+    "metaDesc": "Alamin kung paano kinokolekta, ginagamit, isinisiwalat at pinoprotektahan ng Think4Ever ang personal mong impormasyon kapag ginamit mo ang aming site.",
+    "heroEyebrow": "Legal at Privacy",
+    "heroTitlePrefix": "Think4Ever ",
+    "heroTitleHighlight": "Patakaran sa Privacy",
+    "heroSubtitle": "Alamin kung paano namin kinokolekta, ginagamit at pinoprotektahan ang data mo kapag ginagamit ang Think4Ever.",
+    "effectiveDate": "Petsa ng Bisa: Abril 13, 2026",
+    "lastUpdated": "Huling Na-update: Abril 13, 2026",
+    "intro1": "Salamat sa pagbisita sa Think4Ever (\"kami,\" \"namin,\" o \"amin\"). Ipinapaliwanag ng Patakaran sa Privacy na ito kung paano namin kinokolekta, ginagamit, isinisiwalat at pinoprotektahan ang personal mong impormasyon kapag binisita mo ang website namin o ginamit ang aming mga serbisyo.",
+    "intro2": "Sa paggamit ng aming Site, sumasang-ayon ka sa mga gawaing inilalarawan sa Patakaran sa Privacy na ito. Pakibasa nang mabuti ang patakarang ito. Kung hindi ka sumasang-ayon sa mga tuntunin ng Patakaran sa Privacy na ito, pakihinto ang paggamit ng Site.",
+    "sec1Title": "1. Impormasyong Kinokolekta Namin",
+    "sec1Sub1": "1.1 Impormasyong Direkta Mong Ibinibigay",
+    "sec1Text1": "Kinokolekta namin ang impormasyong kusang-loob mong ibinibigay kapag gumagawa ka ng account, nagsusumite ng contact form, humihiling ng early access, nagsa-subscribe sa mga update, o direktang nakikipag-ugnayan sa amin. Kasama rito ang pangalan mo, email address, mga detalye ng kumpanya, job title at mga kinakailangan ng proyekto.",
+    "sec1Sub2": "1.2 Impormasyong Awtomatikong Kinokolekta",
+    "sec1Text2": "Kapag binisita mo ang aming Site, awtomatiko kaming kumokolekta ng ilang teknikal na impormasyon, kabilang ang IP address mo, uri ng browser, impormasyon ng device, operating system, mga referring URL at pattern ng interaksyon sa pamamagitan ng mga cookie at katulad na teknolohiya.",
+    "sec2Title": "2. Paano Namin Ginagamit ang Impormasyon Mo",
+    "sec2Text": "Ginagamit namin ang kinokolektang impormasyon para ibigay at pagbutihin ang aming mga serbisyo, iproseso ang mga kahilingan, i-personalize ang karanasan ng user, ipaalam ang mga update sa produkto, tiyakin ang seguridad at pagsunod, at suriin ang performance ng application.",
+    "sec3Title": "3. Pagbabahagi at Pagsisiwalat ng Data",
+    "sec3Text": "Hindi namin ibinebenta ang personal mong data. Maaari kaming magbahagi ng impormasyon sa mga pinagkakatiwalaang third-party na service provider (gaya ng mga partner sa hosting, analytics at authentication) para lang patakbuhin ang aming platform, o kapag iniatas ng batas.",
+    "sec4Title": "4. Seguridad at Pagpapanatili ng Data",
+    "sec4Text": "Nagpapatupad kami ng mga administratibo, teknikal at pisikal na pananggalang na pamantayan sa industriya para protektahan ang personal mong data laban sa hindi awtorisadong access, pagbabago o pagkasira.",
+    "sec5Title": "5. Makipag-ugnayan sa Amin",
+    "sec5Text": "Kung mayroon kang mga tanong o alalahanin tungkol sa Patakaran sa Privacy na ito, makipag-ugnayan sa amin sa info@think4ever.com."
+  },
+  "termsPage": {
+    "metaTitle": "Mga Tuntunin at Kundisyon - Think4Ever",
+    "metaDesc": "Mga Tuntunin at Kundisyon na namamahala sa paggamit ng mga platform at serbisyo ng Think4Ever. Pakibasa nang mabuti bago gamitin ang aming mga serbisyo.",
+    "heroEyebrow": "Legal at Mga Tuntunin",
+    "heroTitlePrefix": "Think4Ever ",
+    "heroTitleHighlight": "Mga Tuntunin at Kundisyon",
+    "heroSubtitle": "Pakibasa nang mabuti ang mga tuntunin at kundisyong ito bago gamitin ang Think4Ever.",
+    "effectiveDate": "Petsa ng Bisa: Hunyo 6, 2026",
+    "lastUpdated": "Huling Na-update: Hunyo 6, 2026",
+    "sec1Title": "1. Pagtanggap sa mga Tuntunin",
+    "sec1Text": "Sa pag-access o paggamit ng suite ng mga AI application na ibinibigay ng Think4Ever Global Inc. (\"Think4Ever,\" \"kami,\" \"namin,\" o \"amin\"), sumasang-ayon kang saklaw ka ng mga Tuntunin at Kundisyong ito. Kung hindi ka sumasang-ayon sa mga Tuntuning ito, hindi mo maaaring i-access o gamitin ang mga Serbisyo.",
+    "sec2Title": "2. Paglalarawan at Saklaw ng mga Serbisyo",
+    "sec2Text": "Nagbibigay ang Think4Ever ng mga advanced na agentic AI platform na idinisenyo para pabilisin ang Software Development Life Cycle (SDLC) at pagandahin ang mga workflow sa engineering. Ang platform ay binuo para lang sa autonomous na software development at pamamahala ng SDLC.",
+    "sec3Title": "3. Imprastraktura at Kalidad ng Serbisyo",
+    "sec3Text": "Nakatuon ang Think4Ever na magbigay ng kalidad sa aming mga autonomous na output. Nakabatay ang aming operating model sa mga top-tier na Large Language Model (LLM). Hindi kami nagpapalit-palit ng iba't ibang tier ng LLM para makatipid sa gastos sa operasyon.",
+    "sec4Title": "4. Mga Obligasyon ng User at Pinahihintulutang Paggamit",
+    "sec4Text": "Sumasang-ayon kang gagamitin ang mga Serbisyo para lang sa mga legal na layunin. Hindi ka dapat gumawa ng malisyosong code, sumubok na i-reverse-engineer ang mga agentic na arkitektura, o maglagay ng sensitibong hindi naka-encrypt na personal na data nang walang angkop na enterprise agreement.",
+    "sec5Title": "5. Intellectual Property at Pagmamay-ari ng Code",
+    "sec5Text": "Pananatili sa iyo ang buong pagmamay-ari ng code, mga spec at data input na ibinibigay mo sa Think4Ever. Nananatiling intellectual property mo ang mga blueprint ng system at nabuong code.",
+    "sec6Title": "6. Impormasyon sa Pakikipag-ugnayan",
+    "sec6Text": "Para sa anumang tanong tungkol sa mga Tuntuning ito, makipag-ugnayan sa amin sa info@think4ever.com."
+  },
+  "blogPage": {
+    "heroEyebrow": "Engineering at Arkitektura",
+    "heroTitlePrefix": "Mga Pananaw, Framework at ",
+    "heroTitleHighlight": "White Paper",
+    "heroSubtitle": "Tuklasin ang malalalim na teknikal na artikulo, mga pattern ng arkitektura at gabay sa engineering para sa pagbuo ng software gamit ang AI.",
+    "searchPlaceholder": "Maghanap ng mga artikulo...",
+    "readMore": "Basahin ang Artikulo →",
+    "readTutorial": "Basahin ang Tutorial →",
+    "backToArticles": "Bumalik sa mga Artikulo",
+    "recommendedReading": "Inirerekomendang Basahin",
+    "categories": {
+      "all": "Lahat ng Artikulo",
+      "architecture": "Arkitektura",
+      "mcp": "Think MCP",
+      "whitepaper": "White Paper"
+    },
+    "metaTitle": "Blog ng Think4Ever — Mga Pananaw sa AI Engineering",
+    "metaDesc": "Basahin ang mga white paper, framework ng arkitektura at pananaw sa engineering tungkol sa software development na pinapatakbo ng AI na may shared na context.",
+    "zoomedImage": "Preview ng pinalaking larawan"
+  },
+  "contact": {
+    "errorsTitle": "Pakitama ang mga error sa ibaba.",
+    "errorsDesc": "May mga kinakailangang field na kulang o hindi balido.",
+    "eyebrow": "Makipag-ugnayan",
+    "titlePrefix": "Magbuo tayo ",
+    "titleHighlight": "nang magkasama.",
+    "title": "Makipag-ugnayan sa Amin",
+    "subtitle": "Ilagay ang mga detalye mo at agad kang babalikan ng isang miyembro ng team ng Think4Ever.",
+    "segmentLabel": "Iyong Segment",
+    "segmentPlaceholder": "Piliin ang segment mo",
+    "firstNameLabel": "Pangalan",
+    "firstNamePlaceholder": "Ilagay ang pangalan mo",
+    "lastNameLabel": "Apelyido",
+    "lastNamePlaceholder": "Ilagay ang apelyido mo",
+    "emailLabel": "Email sa Trabaho",
+    "emailPlaceholder": "ikaw@kumpanya.com",
+    "companyLabel": "Pangalan ng Kumpanya",
+    "companyPlaceholder": "Ang kumpanya mo",
+    "sizeLabel": "Laki ng Kumpanya",
+    "sizePlaceholder": "Piliin ang laki",
+    "roleLabel": "Iyong Role",
+    "rolePlaceholder": "hal., CTO, VP Engineering",
+    "needsLabel": "Pangunahing Pangangailangan (pumili ng hanggang 5)",
+    "interestsLabel": "Ano ang pinaka-interesado ka?",
+    "interestsPlaceholder": "Ikuwento ang partikular mong use case, mga hamon, o kung anong mga feature ang gusto mong makita...",
+    "thankYou": "Salamat sa pagtulong sa aming maunawaan ang pangangailangan ng negosyo mo.",
+    "agreementPrefix": "Sumasang-ayon ako sa",
+    "privacyPolicy": "Patakaran sa Privacy",
+    "agreementSuffix": "at pumapayag akong kontakin.",
+    "submitBtn": "Isumite",
+    "submittingBtn": "Ipinapadala...",
+    "requiredError": "Kailangan ang field na ito",
+    "requiredSuffix": "ay kailangan",
+    "invalidEmail": "Maglagay ng balidong email address",
+    "minLength": "ay dapat hindi bababa sa",
+    "maxLength": "ay hindi dapat lumampas sa",
+    "characters": "character",
+    "officeTitle": "Impormasyon ng Opisina",
+    "hqLabel": "Punong Tanggapan",
+    "hqAddress": "161 Bay Street, 27th Floor",
+    "hqCity": "Toronto, ON M5J2S1",
+    "emailHeading": "Email",
+    "emailAddress": "info@think4ever.com",
+    "options": {
+      "segment": [
+        "Mga Independent Developer",
+        "Mga Startup at Bagong Negosyo",
+        "Software at SaaS",
+        "Mga Systems Integrator / Consultant",
+        "Enterprise at Katamtamang Laking Negosyo"
+      ],
+      "size": [
+        "1 - 10",
+        "11 - 50",
+        "51 - 200",
+        "500+"
+      ],
+      "needs": [
+        "Baguhin at ayusin ang kasalukuyang code",
+        "I-design nang tama ang arkitektura sa simula",
+        "Pasimplehin ang SDLC stack gamit ang mas kaunting tool",
+        "Bumuo ng mga AI agent o automation workflow",
+        "Panatilihing magkaayon ang mga system habang lumalaki ang pagiging masalimuot",
+        "Makita nang real time ang mga dependency ng system at epekto ng pagbabago",
+        "Bawasan ang rework dahil sa watak-watak na delivery",
+        "Pagbutihin ang governance, mga approval at kontrol",
+        "Ligtas na i-modernize ang mga legacy na system",
+        "Suriin ang Think4Ever para sa hinaharap na paggamit"
+      ]
+    },
+    "successTitle": "Salamat sa pakikipag-ugnayan!",
+    "successMsg": "Natanggap namin ang mensahe mo at babalikan ka namin sa lalong madaling panahon.",
+    "okay": "Okay"
+  },
+  "layout": {
+    "metaTitle": "Think4Ever: Spec-Driven AI Development at Code Map",
+    "metaDesc": "Gawing living blueprint ang ideya o code mo: arkitektura, workflow at patakarang sinusunod ng mga AI coding agent. Gumagana sa Claude Code, Codex at Cursor. Libre.",
+    "breadcrumbHome": "Home"
+  },
+  "notFoundPage": {
+    "eyebrow": "Error 404",
+    "title": "Hindi nahanap ang page",
+    "description": "Wala o inilipat na ang page na hinahanap mo. Ibalik ka natin sa pagbuo at pag-unawa sa codebase mo.",
+    "ctaPrimary": "Suriin ang proyekto",
+    "ctaSecondary": "Bumalik sa home"
+  },
+  "appsPage": {
+    "metaTitle": "Mga App ng Think4Ever para sa Windows, Android at iOS",
+    "metaDesc": "I-download ang Think4Ever para sa Windows, Android at iOS. Patakbuhin ang Think4Ever nang lokal, na may parehong kakayahan ng web platform ng Think4Ever.",
+    "hero": {
+      "altWindows": "Concept map ng Think4Ever para sa Windows",
+      "altAndroid": "Mga business flow ng Think4Ever para sa Android",
+      "eyebrow": "Mga app ng Think4Ever",
+      "title": "Think4Ever, naka-install sa device mo",
+      "lead": "Dinadala ng mga native app para sa Windows, Android at iOS ang buong Think4Ever platform sa sarili mong device. Patakbuhin ang Think4Ever nang lokal, na may parehong kakayahan ng web platform.",
+      "note": "Libreng i-download. Mag-sign in para magsimula.",
+      "getOnStore": "Kunin sa",
+      "getOnPlay": "Kunin sa",
+      "microsoftStore": "Microsoft Store",
+      "googlePlay": "Google Play",
+      "getOnAppStore": "I-download sa",
+      "appStore": "App Store",
+      "titlePrefix": "Think4Ever, ",
+      "titleHighlight": "naka-install sa device mo"
+    },
+    "benefits": {
+      "eyebrow": "Bakit gagamitin ang mga app",
+      "title": "Ang buong platform, saan ka man magtrabaho",
+      "subtitle": "Lahat ng ginagawa mo sa think4ever.com, mula sa pag-map ng codebase hanggang sa pag-apruba ng blueprint, tumatakbo na ngayon sa native app.",
+      "items": [
+        {
+          "title": "Patakbuhin ang Think4Ever nang lokal",
+          "desc": "Gamitin ang Think4Ever sa sarili mong device, bilang native app sa halip na tab ng browser."
+        },
+        {
+          "title": "Parehong kakayahan ng web",
+          "desc": "Mag-design mula sa intent, suriin ang kasalukuyang code, repasuhin ang Living Blueprint at i-validate ang mga pagbabago, gaya ng ginagawa mo sa think4ever.com."
+        },
+        {
+          "title": "Tingnan ang buong system mo",
+          "desc": "Mga mapa ng arkitektura at dependency, workflow, UI screen, patakaran sa negosyo, daloy ng data at koneksyon ng API sa iisang view."
+        },
+        {
+          "title": "I-validate muna ang mga pagbabago",
+          "desc": "Ang mga coherence check, impact analysis at conflict detection ay nagbababala sa mga mapanganib na pagbabago bago may isulat na code."
+        },
+        {
+          "title": "Gumagana sa mga coding agent mo",
+          "desc": "Ibahagi ang aprubadong context sa Claude Code, Cursor, Windsurf, Codex at iba pang MCP client."
+        },
+        {
+          "title": "Mag-review kahit nasaan",
+          "desc": "Tingnan ang blueprint, sundan ang build o aprubahan ang pagbabago mula sa Android phone o tablet mo."
+        }
+      ]
+    },
+    "platforms": {
+      "eyebrow": "I-download",
+      "title": "Piliin ang platform mo",
+      "windows": {
+        "title": "Think4Ever para sa Windows",
+        "badge": "Microsoft Store · Libre",
+        "desc": "Ang buong multi-agent development platform ng Think4Ever sa Windows PC mo. Gawing handa-sa-production na mga system ang mga ideya at kasalukuyang code sa iisang visual na workspace, nang hindi nagpapalipat-lipat ng tool.",
+        "features": [
+          "Native na Windows app",
+          "Tingnan kung paano binuo, ikinonekta at ide-deploy ang mga application mo",
+          "Parehong kakayahan ng web platform",
+          "Nag-i-install at nag-a-update sa pamamagitan ng Microsoft Store"
+        ]
+      },
+      "android": {
+        "title": "Think4Ever para sa Android",
+        "badge": "Google Play · Libre",
+        "desc": "Ang Think4Ever sa Android phone o tablet mo, para makapag-review ka ng mga blueprint, makasunod sa mga build at makapag-apruba ng mga pagbabago kahit wala sa mesa mo.",
+        "features": [
+          "Native na Android app para sa mga phone at tablet",
+          "Parehong kakayahan ng web platform",
+          "Data safety sa Play Store: walang kinokolektang data o ibinabahagi sa mga third party"
+        ]
+      },
+      "ios": {
+        "title": "Think4Ever para sa iOS",
+        "badge": "App Store · Libre",
+        "desc": "Ang Think4Ever sa iPhone o iPad mo, para makapag-review ka ng mga blueprint, makasunod sa mga build at makapag-apruba ng mga pagbabago kahit wala sa mesa mo.",
+        "features": [
+          "Native na iOS app para sa iPhone at iPad",
+          "Parehong kakayahan ng web platform",
+          "Libreng i-download sa App Store"
+        ]
+      }
+    },
+    "screenshots": {
+      "eyebrow": "Mga Screenshot",
+      "title": "Tingnan ang mga app na gumagana",
+      "subtitle": "I-scroll ang bawat hanay para makakita ng higit pa.",
+      "windowsTitle": "Windows",
+      "androidTitle": "Android",
+      "iosTitle": "iOS",
+      "windows": [
+        {
+          "src": "/images/apps/win-2.png",
+          "title": "Concept map"
+        },
+        {
+          "src": "/images/apps/win-3.png",
+          "title": "Arkitektura ng screen at block"
+        },
+        {
+          "src": "/images/apps/win-4.png",
+          "title": "Mga business flow"
+        },
+        {
+          "src": "/images/apps/win-5.png",
+          "title": "Mga role at permission"
+        },
+        {
+          "src": "/images/apps/win-6.png",
+          "title": "Mga UI design"
+        },
+        {
+          "src": "/images/apps/win-7.png",
+          "title": "Mga teknikal na diagram"
+        }
+      ],
+      "android": [
+        {
+          "src": "/images/apps/android-phone-1.png",
+          "title": "Mga business flow",
+          "type": "tall"
+        },
+        {
+          "src": "/images/apps/android-phone-2.png",
+          "title": "Functional architecture",
+          "type": "tall"
+        },
+        {
+          "src": "/images/apps/android-phone-3.png",
+          "title": "Mga data object",
+          "type": "tall"
+        },
+        {
+          "src": "/images/apps/android-phone-6.png",
+          "title": "Concept map",
+          "type": "tall"
+        },
+        {
+          "src": "/images/apps/android-phone-7.png",
+          "title": "Mga UI design",
+          "type": "tall"
+        },
+        {
+          "src": "/images/apps/android-tablet-2.png",
+          "title": "Ang mga proyekto mo, sa tablet",
+          "type": "wide"
+        },
+        {
+          "src": "/images/apps/android-tablet-1.png",
+          "title": "Mga business flow, sa tablet",
+          "type": "wide"
+        },
+        {
+          "src": "/images/apps/android-tablet-3.png",
+          "title": "Concept, sa tablet",
+          "type": "wide"
+        }
+      ],
+      "ios": [
+        {
+          "src": "/images/apps/ios-phone-1.jpg",
+          "title": "Mag-sign in",
+          "type": "tall"
+        },
+        {
+          "src": "/images/apps/ios-phone-2.jpg",
+          "title": "Concept map",
+          "type": "tall"
+        },
+        {
+          "src": "/images/apps/ios-phone-3.jpg",
+          "title": "Functional architecture",
+          "type": "tall"
+        },
+        {
+          "src": "/images/apps/ios-phone-4.jpg",
+          "title": "Mga business flow",
+          "type": "tall"
+        },
+        {
+          "src": "/images/apps/ios-phone-5.jpg",
+          "title": "Mga UI design",
+          "type": "tall"
+        },
+        {
+          "src": "/images/apps/ios-phone-6.jpg",
+          "title": "Mga data object",
+          "type": "tall"
+        },
+        {
+          "src": "/images/apps/ios-phone-7.jpg",
+          "title": "Mga teknikal na diagram",
+          "type": "tall"
+        },
+        {
+          "src": "/images/apps/ios-phone-8.jpg",
+          "title": "Arkitektura ng seguridad",
+          "type": "tall"
+        },
+        {
+          "src": "/images/apps/ios-phone-9.jpg",
+          "title": "Marketplace",
+          "type": "tall"
+        }
+      ]
+    },
+    "steps": {
+      "eyebrow": "Magsimula",
+      "title": "Gumagana sa tatlong hakbang",
+      "items": [
+        {
+          "num": "1",
+          "title": "I-download",
+          "desc": "I-install ang Think4Ever mula sa Microsoft Store, Google Play o App Store."
+        },
+        {
+          "num": "2",
+          "title": "Mag-sign in",
+          "desc": "Mag-sign in gamit ang Think4Ever account mo, o gumawa ng libre."
+        },
+        {
+          "num": "3",
+          "title": "Magsimula ng proyekto",
+          "desc": "Magkonekta ng repository o ilarawan kung ano ang gusto mong buuin, saka suriin ang system map na gagawin ng Think4Ever."
+        }
+      ]
+    },
+    "faq": {
+      "eyebrow": "FAQ",
+      "title": "Mga tanong tungkol sa mga app",
+      "items": [
+        {
+          "question": "Magagawa ba ng mga app ang lahat ng ginagawa ng web platform?",
+          "answer": "Oo. Parehong kakayahan ng Think4Ever sa web ang mayroon ang mga app para sa Windows, Android at iOS."
+        },
+        {
+          "question": "Magkano ang mga app?",
+          "answer": "Libreng i-download ang mga app, na may in-app purchase para sa mga bayad na plan. Ang Think4Ever plan mo ang nagtatakda ng mga proyekto, user at credit mo.",
+          "pricingLink": "Tingnan ang presyo."
+        },
+        {
+          "question": "Magagamit ko ba ang kasalukuyan kong Think4Ever account?",
+          "answer": "Oo. Mag-sign in gamit ang parehong account na ginagamit mo sa think4ever.com."
+        },
+        {
+          "question": "Ano ang mga system requirement para sa Windows?",
+          "type": "table",
+          "rows": [
+            {
+              "label": "Operating system",
+              "value": "Windows 10 bersyon 17763.0 o mas mataas"
+            },
+            {
+              "label": "Memory",
+              "value": "8 GB"
+            },
+            {
+              "label": "Video memory",
+              "value": "1 GB"
+            },
+            {
+              "label": "DirectX",
+              "value": "Bersyon 10"
+            },
+            {
+              "label": "Laki ng download",
+              "value": "Humigit-kumulang 41.4 MB"
+            },
+            {
+              "label": "Pag-install",
+              "value": "I-install sa hanggang sampung Windows device habang naka-sign in sa Microsoft account mo"
+            }
+          ]
+        },
+        {
+          "question": "Ano ang mga system requirement para sa Android?",
+          "type": "table",
+          "rows": [
+            {
+              "label": "Operating system",
+              "value": "Android 11 pataas"
+            },
+            {
+              "label": "Mga device",
+              "value": "Mga phone at tablet"
+            }
+          ]
+        },
+        {
+          "question": "Ano ang mga system requirement para sa iPhone at iPad?",
+          "type": "table",
+          "rows": [
+            {
+              "label": "Operating system",
+              "value": "iOS 15.0 o mas bago, iPadOS 15.0 o mas bago"
+            },
+            {
+              "label": "Mga device",
+              "value": "iPhone at iPad"
+            },
+            {
+              "label": "Laki ng download",
+              "value": "Humigit-kumulang 32 MB"
+            },
+            {
+              "label": "Wika",
+              "value": "English"
+            }
+          ]
+        }
+      ]
+    },
+    "cta": {
+      "eyebrow": "I-download ang Think4Ever",
+      "title": "Unawain ang system. Baguhin ito nang may kumpiyansa.",
+      "desc": "Kunin ang native app para sa Windows, Android o iOS at simulang i-map ang una mong proyekto ngayon."
+    }
+  },
+  "showcasePage": {
+    "metaTitle": "Binuo gamit ang Think4Ever: Mga App ng Komunidad",
+    "metaDesc": "Tuklasin ang mga app na binuo sa Think4Ever: kalusugan, edukasyon, negosyo at iba pa. Subukan nang live, tingnan kung paano ginawa, at isumite ang sarili mo."
+  },
+  "customersPage": {
+    "metaTitle": "Mga kuwento ng customer | Think4Ever",
+    "metaDesc": "Paano ginagamit ng mga consulting firm, founder, enterprise at security team ang Think4Ever para mag-design bago bumuo.",
+    "stories": {
+      "ey": {
+        "metaTitle": "Paano mas mabilis bumuo ng magkakaugnay na app ang EY",
+        "metaDesc": "Ginagamit ng EY Caribbean ang Think4Ever sa software ng kliyente, dala ang business intent, patakaran at acceptance criteria mula unang usapan hanggang sa na-release na code."
+      },
+      "insignianHomes": {
+        "metaTitle": "Paano pinalitan ng Insignian Homes ng sariling CRM ang SaaS",
+        "metaDesc": "Ginagamit ng exporter ng home textile na Insignian Homes ang Think4Ever para bumuo ng sarili nitong SaaS app, simula sa CRM, para bawasan ang gastos sa subscription."
+      },
+      "securityIncidentResponse": {
+        "metaTitle": "Mula walang docs tungong handa sa incident | Think4Ever",
+        "metaDesc": "Ginagamit ng developer at security analyst na si Jake Williams ang Think4Ever para gumawa ng mga diagram ng arkitektura, user flow at data flow mula sa codebase."
+      },
+      "yogifi": {
+        "metaTitle": "Paano binuo ng YogiFi ang teacher portal gamit ang Think4Ever",
+        "metaDesc": "Sa limitadong resources, ginamit ng founder ng YogiFi ang Think4Ever para i-design ang Smart Yoga teacher portal mula requirements hanggang code, testing at deployment."
+      }
+    }
+  },
+  "contextGap": {
+    "eyebrow": "Ang agwat sa context",
+    "titleBefore": "Mas mabilis magsulat ng code ang AI kaysa sa kayang",
+    "titleHighlight": "unawain ng team mo",
+    "titleAfter": ".",
+    "caption": "Pagtatrabaho nang walang shared na system map kumpara sa pagtatrabaho sa Think4Ever",
+    "area": "Aspeto",
+    "withoutTitle": "Walang shared na mapa",
+    "withTitle": "Gamit ang Think4Ever",
+    "compareShow": "Ihambing sa pagtatrabaho nang walang shared na mapa",
+    "compareHide": "Itago ang paghahambing",
+    "rows": {
+      "context": {
+        "label": "Context",
+        "without": "Bawat gawain ay nagsisimula sa mga piraso. Iba-ibang bahagi ng system ang nakukuha ng bawat agent.",
+        "with": "Parehong nasuring context ng system ang nakukuha ng bawat coding agent."
+      },
+      "knowledge": {
+        "label": "Kaalaman",
+        "without": "Nasa iba't ibang lugar ang code, workflow at desisyon sa negosyo at naglalayo sa isa't isa.",
+        "with": "Iisang konektadong modelo ng mga requirement, patakaran, flow at arkitektura."
+      },
+      "changes": {
+        "label": "Mga pagbabago",
+        "without": "Tahimik na nagiging pagbabago sa buong system ang lokal na pagbabago.",
+        "with": "Makita ang epekto bago may isagawa."
+      },
+      "tools": {
+        "label": "Mga tool",
+        "without": "Paulit-ulit mong ipinapaliwanag ang produkto sa bawat agent at bawat bagong kasamahan.",
+        "with": "Panatilihin ang mga coding tool mo. Iisang blueprint ang binabasa ng Claude Code, Cursor, Codex at iba pa."
+      }
+    },
+    "cta": "Magsimula nang libre",
+    "note": "Libreng plan na may 500 credit. Walang credit card."
+  },
+  "whatsNewPage": {
+    "metaTitle": "Mga bago sa think4ever | Think4Ever",
+    "metaDesc": "Lahat ng natutunan ng think4ever mula Setyembre 2025, buwan-buwan: 202 bagong feature para magplano, mag-design, bumuo at magbahagi ng software gamit ang AI.",
+    "eyebrow": "Setyembre 2025 – Disyembre 2026",
+    "titleLine1": "Mga bago",
+    "titleLine2Prefix": "sa ",
+    "lead": "Nasubukan mo na ba ang think4ever noon? Narito ang lahat ng natutunan nito mula noon, buwan-buwan, sa payak na salita.",
+    "seeLatest": "Tingnan ang pinakabago",
+    "downloadPdf": "I-download bilang PDF",
+    "chartAria": "Mga bagong feature kada buwan",
+    "chartHint": "Bawat bar ay isang buwan. Ang taas nito ay ang bilang ng mga bagong magagawa mo. I-click ang bar para lumundag sa buwang iyon.",
+    "chartTotal": "{total} bagong bagay sa {months} buwan",
+    "newLabel": "bago",
+    "searchLabel": "Maghanap ng mga feature",
+    "searchPlaceholder": "Maghanap ng feature, hal. Jira, theme, Cursor",
+    "jumpLabel": "Lumundag sa buwan",
+    "filterAria": "I-filter ayon sa aspeto",
+    "filterAll": "Lahat",
+    "alsoNew": "Bago rin",
+    "emptyText": "Walang tugma sa paghahanap na iyon. Subukan ang ibang salita, o",
+    "showEverything": "ipakita ang lahat",
+    "categories": {
+      "Run": "Takbo",
+      "Security": "Seguridad",
+      "Build": "Buuin",
+      "Plan": "Plano",
+      "Design": "Design",
+      "AI": "AI",
+      "Connect": "Konekta",
+      "Share": "Ibahagi",
+      "Team": "Team",
+      "Workspace": "Workspace",
+      "Marketplace": "Marketplace",
+      "App": "App",
+      "Account": "Account"
+    },
+    "results": "{count} resulta",
+    "clearSearch": "I-clear ang paghahanap"
+  },
+  "newsTicker": {
+    "label": "Pinakabago",
+    "dismiss": "Isara ang balita",
+    "ariaLabel": "Pinakabago mula sa Think4Ever",
+    "items": [
+      {
+        "tag": "Migration",
+        "text": "Sinusuportahan na ng Think4Ever ang madaling migration ng mga **Anything** app",
+        "link": "/tutorials/move-your-anything-app-to-think4ever/"
+      },
+      {
+        "tag": "Migration",
+        "text": "Sinusuportahan na ng Think4Ever ang madaling migration ng mga **Rocket** app",
+        "link": "/tutorials/move-your-rocket-app-to-think4ever/"
+      },
+      {
+        "tag": "Bago",
+        "text": "Sinusuportahan na ng Think4Ever ang security migration tungo sa Post-Quantum Cryptography",
+        "link": "/tutorials/post-quantum-security-migration/"
+      },
+      {
+        "tag": "Bago",
+        "text": "Puwede nang mag-prompt, mag-design at bumuo ng mga artifact ang mga customer sa 26 wika"
+      }
+    ]
+  },
+  "reviewedHandoff": {
+    "customersLink": "Tingnan kung paano bumuo ang YogiFi at Insignian Homes mula sa aprubadong design",
+    "eyebrow": "Maligayang pagdating sa Think4Ever",
+    "title": "Ano ang kailangan mong unawain",
+    "titleHighlight": "o baguhin?",
+    "subtitle": "Piliin ang pinakamabilis na landas tungo sa kapaki-pakinabang na view ng system. Puwede kang magpalit ng landas mamaya.",
+    "recommended": "Inirerekomenda",
+    "steps": [
+      {
+        "category": "CODE → PAG-UNAWA",
+        "title": "Suriin ang kasalukuyang code",
+        "desc": "Gawing visual at nasusuring mapa ng system ang proyekto."
+      },
+      {
+        "category": "CODE → HANDA NA SA PRODUCTION",
+        "title": "Production hardening",
+        "desc": "I-import ang codebase mo, i-map ang system, saka hayaang i-audit ito ng mga reviewer agent batay sa checklist ng kahandaan sa production: seguridad, configuration, pagiging maaasahan, data, observability, deploy at iba pa."
+      },
+      {
+        "category": "INTENT → SYSTEM DESIGN",
+        "title": "Mag-design mula sa intent",
+        "desc": "Tukuyin kung ano ang dapat totoo at suriin ang system bago ang implementasyon."
+      }
+    ]
+  },
+  "marketplace": {
+    "hero": {
+      "eyebrow": "Think4Ever Marketplace",
+      "titlePrefix": "Ang outsourcing marketplace para sa ",
+      "titleHighlight": "panahon ng AI.",
+      "subtitle": "Dito natatapos ang trabaho ng mga freelancer na gumagamit ng AI at ng mga enterprise. I-outsource ang isang gawain o buong proyekto, mismo sa loob ng Think4Ever: isinusulat ng ThinkBrain ang job post at sinusukat ang mga proposal, at nagsisimula ang na-hire mo sa proyekto mo nang walang pagbabahagi ng repo o setup.",
+      "findTalent": "Maghanap ng Talent",
+      "findWork": "Maghanap ng Trabaho",
+      "topExpertise": "Nangungunang Kadalubhasaan",
+      "exp1": "AI Development",
+      "exp2": "Design",
+      "exp3": "System Architecture",
+      "exp4": "Data Science",
+      "exp5": "Marketing",
+      "imgAlt": "Pagtutulungan ng team sa Think4Ever Marketplace",
+      "feat1": "Isinusulat ng ThinkBrain ang job post mo",
+      "feat2": "May score ang mga proposal laban sa mga requirement mo",
+      "feat3": "Access na ikaw ang kumokontrol, inaalis kapag natapos ang kontrata"
+    },
+    "cta": {
+      "g1": "Libreng sumali sa Think Free plan",
+      "g2": "Isinusulat ng ThinkBrain ang job post at mga screening question mo",
+      "g3": "May score ang mga proposal laban sa mga requirement mo",
+      "g4": "Access na ikaw ang kumokontrol, awtomatikong inaalis kapag natapos ang kontrata",
+      "eyebrow": "Magsimula ngayon",
+      "titlePrefix": "I-post ang una mong trabaho sa loob ng ",
+      "titleHighlight": "ilang minuto.",
+      "startHiring": "Magsimulang Mag-hire",
+      "apply": "Mag-apply bilang Talent"
+    },
+    "twoWays": {
+      "title": "Dalawang paraan",
+      "highlight": "ng pagtatrabaho",
+      "card1Title": "Task freelancing",
+      "card1Desc": "Gawing job listing ang item sa backlog, refactor ng module, custom na application o anumang gawain, at mag-hire ng espesyalista para rito.",
+      "card2Title": "Full-project outsourcing",
+      "card2Desc": "Ipaubaya ang buong proyekto ng design at development sa panlabas na team o agency. Nasa iyo ang buong visibility, audit trail at kontrol sa eksaktong maa-access nila."
+    },
+    "expertise": {
+      "eyebrow": "Mag-browse ng Kadalubhasaan",
+      "title": "Maghanap ng mga freelancer para sa",
+      "highlight": "bawat uri ng trabaho",
+      "desc": "Nagpo-post ng mga proposal ang mga freelancer at agency na gumagamit ng AI para sa bawat uri ng trabaho, mula sa isang gawain hanggang sa buong proyekto.",
+      "modalDesc": "Pumili ng espesyalisasyon para maghanap ng mga freelancer",
+      "cat": {
+        "1": "Development at IT",
+        "2": "Mga Serbisyo ng AI",
+        "3": "Design at Creative",
+        "4": "Sales at Marketing",
+        "5": "Pagsusulat at Pagsasalin",
+        "6": "Admin at Customer Support",
+        "7": "Data Science at Analytics",
+        "9": "Engineering at Arkitektura"
+      },
+      "subs": {
+        "WebDevelopment": "Web Development",
+        "MobileDevelopment": "Mobile Development",
+        "EcommerceDevelopment": "Ecommerce Development",
+        "DesktopApplicationDevelopment": "Desktop Application Development",
+        "GameDesignDevelopment": "Game Design at Development",
+        "ScriptsUtilities": "Mga Script at Utility",
+        "QATesting": "QA at Testing",
+        "WebMobileDesign": "Web at Mobile Design",
+        "ProductManagementScrum": "Product Management at Scrum",
+        "BlockchainCryptocurrency": "Blockchain at Cryptocurrency",
+        "DatabaseManagementAdministration": "Database Management at Administration",
+        "ERPCRMSoftware": "ERP/CRM Software",
+        "InformationSecurityCompliance": "Information Security at Compliance",
+        "NetworkSystemAdministration": "Network at System Administration",
+        "DevOpsSolutionArchitecture": "DevOps at Solution Architecture",
+        "AIAgentDevelopment": "AI Agent Development",
+        "AIAppsIntegration": "AI Apps at Integration",
+        "AIChatbotDevelopment": "AI Chatbot Development",
+        "MachineLearningDeepLearning": "Machine Learning at Deep Learning",
+        "GenerativeAIModeling": "Generative AI Modeling",
+        "PromptEngineering": "Prompt Engineering",
+        "AIDataAnnotationTraining": "AI Data Annotation at Training",
+        "AIContentArt": "AI Content at Art",
+        "AIAutomationWorkflows": "AI Automation at mga Workflow",
+        "BrandingLogoDesign": "Branding at Logo Design",
+        "GraphicEditorialPresentationDesign": "Graphic, Editorial at Presentation Design",
+        "ArtIllustration": "Sining at Ilustrasyon",
+        "WebAppDesignUIUX": "Web at App Design (UI/UX)",
+        "ProductDesign": "Product Design",
+        "VideoAnimation": "Video at Animation",
+        "MotionGraphics": "Motion Graphics",
+        "AudioMusicProduction": "Audio at Music Production",
+        "Photography": "Photography",
+        "PerformingArts": "Sining ng Pagtatanghal",
+        "NFTARVRGameArt": "NFT, AR/VR at Game Art",
+        "PackagingPrintDesign": "Packaging at Print Design",
+        "FashionMerchandise": "Fashion at Merchandise",
+        "DigitalMarketing": "Digital Marketing",
+        "SocialMediaMarketing": "Social Media Marketing",
+        "SEOSearchMarketing": "SEO at Search Marketing",
+        "LeadGenerationTelemarketing": "Lead Generation at Telemarketing",
+        "MarketingPRBrandStrategy": "Marketing, PR at Brand Strategy",
+        "EmailMarketingAutomation": "Email at Marketing Automation",
+        "EcommerceMarketing": "Ecommerce Marketing",
+        "MarketingAnalytics": "Marketing Analytics",
+        "ContentWriting": "Content Writing",
+        "SalesMarketingCopywriting": "Sales at Marketing Copywriting",
+        "EditingProofreading": "Editing at Proofreading",
+        "ProfessionalBusinessWriting": "Propesyonal at Business Writing",
+        "TechnicalWriting": "Technical Writing",
+        "BookeBookWriting": "Pagsusulat ng Libro at eBook",
+        "ScriptwritingCreativeWriting": "Scriptwriting at Creative Writing",
+        "TranslationLocalization": "Pagsasalin at Localization",
+        "LanguageTutoringInterpretation": "Pagtuturo ng Wika at Interpretasyon",
+        "VirtualAssistance": "Virtual Assistance",
+        "DataEntryTranscription": "Data Entry at Transcription",
+        "ProjectManagement": "Project Management",
+        "MarketResearchProductReviews": "Market Research at Product Review",
+        "CustomerServiceTechSupport": "Customer Service at Tech Support",
+        "CommunityManagementModeration": "Community Management at Moderation",
+        "EcommerceManagement": "Ecommerce Management",
+        "DataAnalysisBusinessIntelligence": "Data Analysis at Business Intelligence",
+        "DataVisualization": "Data Visualization",
+        "DataExtractionETL": "Data Extraction / ETL",
+        "DataMiningManagement": "Data Mining at Management",
+        "ExperimentationTesting": "Experimentation at Testing",
+        "BuildingLandscapeArchitecture": "Building at Landscape Architecture",
+        "InteriorTradeShowDesign": "Interior at Trade Show Design",
+        "3DModelingCAD": "3D Modeling at CAD",
+        "CivilStructuralEngineering": "Civil at Structural Engineering",
+        "MechanicalEnergyEngineering": "Mechanical at Energy Engineering",
+        "ElectricalElectronicEngineering": "Electrical at Electronic Engineering",
+        "ChemicalEngineering": "Chemical Engineering",
+        "PhysicalSciences": "Physical Sciences",
+        "ContractManufacturing": "Contract Manufacturing"
+      }
+    },
+    "howItWorks": {
+      "eyebrow": "Gabay sa Platform",
+      "titlePrefix": "Paano ito ",
+      "titleHighlight": "gumagana",
+      "subtitle": "Mag-hire ng mga freelancer at agency na gumagamit ng AI, o hanapin ang susunod mong proyekto, nang hindi umaalis sa Think4Ever.",
+      "tabHiring": "Para sa pag-hire",
+      "tabFinding": "Para sa paghahanap ng trabaho",
+      "h1Title": "Ilarawan ang kailangan mo",
+      "h1Desc": "Mag-type ng maikling kahilingan at gagawa ang ThinkBrain ng draft ng job post, budget at mga screening question para sa iyo. Puwede mong ikonekta ang isang Think4Ever na proyekto para maging tumpak ang post. Ang pagkonekta ng proyekto ay hindi nagbibigay ng access kaninuman.",
+      "h2Title": "Kumuha ng mga proposal na may score",
+      "h2Desc": "Sinusukat ng ThinkBrain ang bawat proposal laban sa mga requirement mo, kaya makakapunta ka agad sa mga pinakaangkop. Mag-message, mag-shortlist o tumanggi sa isang click.",
+      "h3Title": "Mag-alok ng kontrata na may access na pinili mo",
+      "h3Desc": "Piliin ang role ng freelancer, ang mga proyektong maaabot niya, at ang uri ng access: login sa workspace mo, MCP token na limitado sa proyekto para sa mga tool gaya ng Claude Code, Codex o Cursor, o pareho. Ang trabahong hindi nangangailangan ng proyekto mo ay puwedeng walang access.",
+      "h4Title": "Ipagawa ang trabaho sa workspace mo",
+      "h4Desc": "Nananatili sa proyekto mo ang lahat ng binubuo nila. Kapag natapos ang kontrata, awtomatikong inaalis ang access at binabawi ang mga token.",
+      "w1Title": "Mag-sign up nang libre",
+      "w1Desc": "Libreng Think4Ever account (Think Free) lang ang kailangan mo.",
+      "w2Title": "I-set up ang profile mo",
+      "w2Desc": "Idagdag ang headline, mga kasanayan at karanasan mo. Nakikita ito ng mga kliyente sa tabi ng bawat proposal na ipinapadala mo.",
+      "w3Title": "Maghanap ng trabaho at magpadala ng proposal",
+      "w3Desc": "Maghanap at mag-filter ng mga trabaho ayon sa kategorya, budget at antas ng karanasan. Ipadala ang iyong approach, sarili mong rate at timeline, at mga sagot sa mga screening question.",
+      "w4Title": "Tanggapin ang kontrata at magsimula",
+      "w4Desc": "Awtomatikong naka-set up ang access mo. Magtrabaho sa workspace ng kliyente, o kumonekta mula sa Claude Code, Codex o Cursor gamit ang mga detalye ng MCP sa kontrata mo."
+    },
+    "comparison": {
+      "title": "Bakit Think4Ever Marketplace",
+      "col1": "Karaniwang freelance marketplace",
+      "col2": "Think4Ever Marketplace",
+      "f1": "Mga job post",
+      "t1": "Isinusulat nang mano-mano, madalas malabo",
+      "th1": "Dina-draft ng ThinkBrain mula sa maikling prompt, kasama ang saklaw, deliverable at mga screening question",
+      "f2": "Pagpili ng freelancer",
+      "t2": "Ikaw mismo ang magbabasa ng bawat proposal",
+      "th2": "Sinusukat ng ThinkBrain ang bawat proposal laban sa mga requirement mo",
+      "f3": "Onboarding",
+      "t3": "Ilang araw ng pagbabahagi ng repo at setup ng environment",
+      "th3": "Agarang access sa mga proyekto at tool na pipiliin mo",
+      "f4": "Kontrol",
+      "t4": "Mga panlabas na repo, limitadong visibility",
+      "th4": "Access ayon sa role, mga audit trail, nananatili sa workspace mo ang trabaho",
+      "f5": "Pagpepresyo ng trabaho",
+      "t5": "Mga pangkalahatang tantiya",
+      "th5": "Ang mga freelancer ang nagtatakda ng sarili nilang rate at timeline"
+    },
+    "faq": {
+      "eyebrow": "May mga Tanong?",
+      "title": "Mga Madalas",
+      "highlight": "Itanong",
+      "desc": "Lahat ng kailangan mong malaman tungkol sa pag-hire at pagtatrabaho sa Think4Ever Marketplace.",
+      "q1": "Kailangan ba ng Think4Ever account ang mga kliyente at freelancer?",
+      "a1": "Oo. Sa mga Think4Ever account dumadaan ang pag-post, pag-apply, pagmemensahe at mga kontrata. Puwedeng magsimula ang mga freelancer sa libreng plan.",
+      "q2": "Paano ako magpo-post ng trabaho?",
+      "a2": "Buksan ang Marketplace, pumunta sa Jobs at i-click ang Post a job. Ilarawan sa ThinkBrain ang kailangan mo, i-click ang Apply to form, suriin ang mga detalye, at i-post. Puwede ka ring mag-attach ng PRD, statement of work o mga design.",
+      "q3": "Puwede ba akong mag-post ng trabaho nang walang Think4Ever na proyekto?",
+      "a3": "Oo. Ilarawan ang trabaho o i-attach ang PRD mo at i-post ito. Bago bigyan ng access ang freelancer, gumawa ng proyekto sa workspace mo para doon maitabi ang trabaho nila at maging iyo ito.",
+      "q4": "Naibabahagi ba sa mga aplikante ang proyekto kapag ikinonekta ito sa trabaho?",
+      "a4": "Hindi. Pinapahintulutan lang ng pagkonekta ng proyekto ang ThinkBrain na basahin ito para isulat ang post at sukatin ang mga proposal. Walang makakakuha ng access hangga't hindi ka nag-aalok ng kontrata na may access at tinatanggap ito ng freelancer.",
+      "q5": "Paano pinipili ang mga freelancer?",
+      "a5": "Sinusukat ng ThinkBrain ang bawat proposal laban sa mga requirement mo at sa nakakonektang proyekto, at ipinapaliwanag ang score nito. Ikaw ang gagawa ng huling pasya.",
+      "q6": "Paano itinatakda ang mga presyo at timeline?",
+      "a6": "Ng freelancer. Alam ng mga freelancer ang sarili nilang bilis sa mga AI coding tool, kaya nagbibigay sila ng sarili nilang rate at timeline sa halip na pangkalahatang tantiya.",
+      "q7": "Paano gumagana ang bayad?",
+      "a7": "Direkta sa pagitan mo at ng freelancer. Ang halaga sa kontrata ay talaan para sa inyong dalawa, hindi singil.",
+      "q8": "Anong access ang makukuha ng freelancer, at kailan ito natatapos?",
+      "a8": "Ang role, mga proyekto at uri ng access lang na pinili mo sa kontrata: login sa workspace mo, MCP token na limitado sa proyekto, o pareho. Awtomatikong inaalis ang access at binabawi ang mga token kapag natapos ang kontrata o nakumpleto ang proyekto.",
+      "q9": "Puwede ko bang i-outsource ang buong proyekto sa isang team?",
+      "a9": "Oo. Hinahayaan ng full-project outsourcing ang isang agency o team na hawakan ang design at development mula simula hanggang katapusan, habang nasa iyo ang visibility, mga audit trail at kontrol sa maaabot nila."
+    }
+  },
+  "authModal": {
+    "signupTitle": "Gumawa ng account mo",
+    "signinTitle": "Welcome back",
+    "signupDesc": "Mag-sign up para buksan ang workspace mo at magsimulang bumuo.",
+    "signinDesc": "Mag-sign in para ma-access ang mga proyekto mo at magpatuloy.",
+    "tabSignup": "Mag-sign up",
+    "tabSignin": "Mag-sign in",
+    "firstName": "Pangalan",
+    "optional": "(opsyonal)",
+    "email": "Email address",
+    "password": "Password",
+    "accept": "Tinatanggap ko ang",
+    "legal": "EULA, Patakaran sa Privacy at Patakaran sa Katanggap-tanggap na Paggamit",
+    "marketing": "Padalhan ako ng balita at update sa produkto",
+    "setPassword": "Magtakda ng password (opsyonal)",
+    "passwordPlaceholder": "10–200 character, o iwanang walang laman",
+    "passwordHint": "Kung walang password, mag-sign in gamit ang code na ipinadala sa email mo.",
+    "createAccount": "Gumawa ng account",
+    "google": "Magpatuloy gamit ang Google",
+    "codeInstead": "I-email sa akin ang sign-in code",
+    "back": "Bumalik",
+    "codeTitle": "Ilagay ang 6-digit na code",
+    "codeSent": "Nagpadala kami ng code sa {email}. Tingnan din ang spam folder mo.",
+    "continue": "Magpatuloy",
+    "resendIn": "Ipadala muli ang code sa loob ng {seconds}s",
+    "newCode": "Magpadala ng bagong code",
+    "doneTitle": "Nakapasok ka na!",
+    "doneOpen": "Binubuksan ang Think4Ever portal…",
+    "doneWorkspace": "Ginagawa ang workspace mo para sa “{mode}”. Binubuksan ang Think4Ever portal…",
+    "doneButton": "Pumunta sa portal",
+    "errEmailRequired": "Kailangan ang email.",
+    "errEmailInvalid": "Maglagay ng balidong email address.",
+    "errEula": "Kailangan mong tanggapin ang mga tuntunin at patakaran para magpatuloy.",
+    "errPassword": "Kailangan ang password.",
+    "errOtp": "Ilagay ang 6-digit na numerong code na ipinadala sa email mo.",
+    "errExists": "May account na gamit ang email na ito. Mag-sign in na lang.",
+    "errRegister": "Nabigo ang pagpaparehistro. Pakisuri ang mga detalye mo.",
+    "errSendCode": "Hindi maipadala ang sign-in code. Pakisubukan muli.",
+    "errLogin": "Mali ang email o password. Pakisubukan muli.",
+    "errAccountExists": "May account na. Mag-sign in na lang.",
+    "errCode": "Mali o expired na ang code. Pakisuri at subukan muli.",
+    "errResend": "Hindi maipadala muli ang code. Pakisubukan muli sa ilang sandali."
+  },
+  "uiLabels": {
+    "visitYoutube": "Bisitahin ang YouTube channel namin",
+    "visitLinkedin": "Bisitahin ang LinkedIn page namin",
+    "enlarge": "Palakihin",
+    "errorTitle": "Hindi ma-load ang page",
+    "errorDesc": "Nagkaroon kami ng pansamantalang problema habang nilo-load ang content na ito. Pakisubukang i-reload o bumalik sa home.",
+    "errorReload": "I-reload ang page",
+    "errorHome": "Bumalik sa home",
+    "close": "Isara",
+    "videoPlayer": "Video player",
+    "closeVideo": "Isara ang video",
+    "youtubePlayer": "YouTube video player",
+    "zoomedImage": "Pinalaking larawan",
+    "closeDialog": "Isara ang dialog",
+    "scrollLeft": "Mag-scroll pakaliwa",
+    "scrollRight": "Mag-scroll pakanan",
+    "closePreview": "Isara ang preview",
+    "home": "Home ng Think4Ever",
+    "toggleMenu": "I-toggle ang menu ng {menu}",
+    "toggleMobileMenu": "I-toggle ang mobile na menu ng {menu}",
+    "selectLanguage": "Pumili ng wika",
+    "searchLanguage": "Maghanap ng wika",
+    "noLanguageFound": "Walang nahanap na wika",
+    "changeLanguage": "Palitan ang wika sa {language}",
+    "closeMenu": "Isara ang menu",
+    "openMenu": "Buksan ang menu"
+  }
+}

@@ -1880,7 +1880,7 @@
       },
       {
         "tag": "Novo",
-        "text": "Korisnici sada mogu zadavati promptove, dizajnirati i izrađivati artefakte na 25 jezika"
+        "text": "Korisnici sada mogu zadavati promptove, dizajnirati i izrađivati artefakte na 26 jezika"
       }
     ]
   },
@@ -2153,9 +2153,6 @@
     "errCode": "Neispravan ili istekao kod. Provjerite ga i pokušajte ponovno.",
     "errResend": "Ponovno slanje koda nije uspjelo. Pokušajte ponovno za nekoliko trenutaka."
   },
-  "languagesSection": {
-    "title": "Dizajnirajte i gradite na **bilo kojem jeziku**, za timove diljem svijeta."
-  },
   "uiLabels": {
     "visitYoutube": "Posjetite naš YouTube kanal",
     "visitLinkedin": "Posjetite našu LinkedIn stranicu",
@@ -2177,6 +2174,8 @@
     "toggleMenu": "Prikaži ili sakrij izbornik {menu}",
     "toggleMobileMenu": "Prikaži ili sakrij mobilni izbornik {menu}",
     "selectLanguage": "Odaberi jezik",
+    "searchLanguage": "Traži jezik",
+    "noLanguageFound": "Jezik nije pronađen",
     "changeLanguage": "Promijeni jezik u {language}",
     "closeMenu": "Zatvori izbornik",
     "openMenu": "Otvori izbornik"

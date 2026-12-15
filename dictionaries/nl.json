@@ -1937,7 +1937,7 @@
       },
       {
         "tag": "Nieuw",
-        "text": "Klanten kunnen nu in 25 talen prompten, artefacten ontwerpen en bouwen"
+        "text": "Klanten kunnen nu in 26 talen prompten, artefacten ontwerpen en bouwen"
       }
     ]
   },
@@ -2210,9 +2210,6 @@
     "errCode": "Ongeldige of verlopen code. Controleer de code en probeer het opnieuw.",
     "errResend": "Code kon niet opnieuw worden verzonden. Probeer het over enkele ogenblikken opnieuw."
   },
-  "languagesSection": {
-    "title": "Ontwerp en bouw in **elke taal**, voor teams wereldwijd."
-  },
   "uiLabels": {
     "visitYoutube": "Bezoek ons YouTube-kanaal",
     "visitLinkedin": "Bezoek onze LinkedIn-pagina",
@@ -2234,6 +2231,8 @@
     "toggleMenu": "Menu {menu} in-/uitschakelen",
     "toggleMobileMenu": "Mobiel menu {menu} in-/uitschakelen",
     "selectLanguage": "Taal kiezen",
+    "searchLanguage": "Zoek een taal",
+    "noLanguageFound": "Geen taal gevonden",
     "changeLanguage": "Taal wijzigen naar {language}",
     "closeMenu": "Menu sluiten",
     "openMenu": "Menu openen"

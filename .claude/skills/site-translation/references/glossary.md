@@ -268,3 +268,45 @@ In es, "Blueprint vivo" and "plano vivo" are both used. Use "plano vivo" everywh
 | business rules | peraturan perniagaan |
 | business flows | aliran perniagaan |
 | readiness report | laporan kesediaan |
+
+## fil (Filipino)
+
+| en | fil |
+|---|---|
+| living blueprint / Living Blueprint | buhay na blueprint (blog prose); "Living Blueprint" kept in tutorials/UI |
+| blueprint | blueprint |
+| coding agent | coding agent |
+| production-ready | handa na para sa production |
+| co-developer | kasamang developer |
+| codebase | codebase |
+| AI app builder | AI app builder |
+| hardening | pagpapatibay (Production Hardening kept in English) |
+| AI | AI |
+| customer stories | mga kuwento ng customer |
+| tutorial | tutorial |
+| What's New | Mga Bago |
+| app | app |
+| business rules | mga patakaran sa negosyo |
+| business flows | mga daloy ng negosyo |
+| readiness report | ulat ng kahandaan |
+
+## hy (Armenian)
+
+| en | hy |
+|---|---|
+| living blueprint / Living Blueprint | կենդանի blueprint (prose); "Living Blueprint" kept in tutorials/UI |
+| blueprint | blueprint |
+| coding agent | կոդավորման գործակալ (coding agent in UI) |
+| production-ready | պատրաստ production-ի համար |
+| co-developer | համածրագրավորող |
+| codebase | կոդի բազա |
+| AI app builder | AI հավելվածների կառուցիչ |
+| hardening | ամրապնդում (Production Hardening kept in English) |
+| AI | AI |
+| customer stories | հաճախորդների պատմություններ |
+| tutorial | ձեռնարկ |
+| What's New | Նորություններ |
+| app | հավելված |
+| business rules | բիզնես կանոններ |
+| business flows | բիզնես հոսքեր |
+| readiness report | պատրաստության հաշվետվություն |

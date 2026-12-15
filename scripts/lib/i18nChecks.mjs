@@ -122,7 +122,10 @@ export function compareMarkdown(enText, otherText, { lang, dateLocale }) {
 
 // The language group in a redirect rule, e.g. (es|fr|de) -> ["es","fr","de"].
 export function redirectLangGroups(text) {
-  return [...text.matchAll(/\((?:\?:)?((?:[a-z]{2}\|)+[a-z]{2})\)/g)].map(([, group]) => group.split("|"));
+  const asset = new Set(["js", "css"]); // (js|css) is a file-type group, not a language group
+  return [...text.matchAll(/\((?:\?:)?((?:[a-z]{2,3}\|)+[a-z]{2,3})\)/g)]
+    .map(([, group]) => group.split("|"))
+    .filter((group) => !group.every((code) => asset.has(code)));
 }
 
 export function missingFromGroups(groups, codes) {

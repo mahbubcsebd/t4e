@@ -1880,7 +1880,7 @@
       },
       {
         "tag": "Yeni",
-        "text": "Müşteriler artık 25 dilde istem yazabilir, tasarlayabilir ve yapıt oluşturabilir"
+        "text": "Müşteriler artık 26 dilde istem yazabilir, tasarlayabilir ve yapıt oluşturabilir"
       }
     ]
   },
@@ -2153,9 +2153,6 @@
     "errCode": "Kod geçersiz veya süresi dolmuş. Lütfen kontrol edip tekrar deneyin.",
     "errResend": "Kod yeniden gönderilemedi. Lütfen birkaç dakika sonra tekrar deneyin."
   },
-  "languagesSection": {
-    "title": "**Her dilde** tasarlayın ve geliştirin, dünya genelindeki ekipler için."
-  },
   "uiLabels": {
     "visitYoutube": "YouTube kanalımızı ziyaret edin",
     "visitLinkedin": "LinkedIn sayfamızı ziyaret edin",
@@ -2177,6 +2174,8 @@
     "toggleMenu": "{menu} menüsünü aç/kapat",
     "toggleMobileMenu": "Mobil {menu} menüsünü aç/kapat",
     "selectLanguage": "Dil seçin",
+    "searchLanguage": "Dil ara",
+    "noLanguageFound": "Dil bulunamadı",
     "changeLanguage": "Dili {language} olarak değiştir",
     "closeMenu": "Menüyü kapat",
     "openMenu": "Menüyü aç"

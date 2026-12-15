@@ -1880,7 +1880,7 @@
       },
       {
         "tag": "Nouveau",
-        "text": "Les clients peuvent désormais formuler leurs prompts, concevoir et créer des artefacts en 25 langues"
+        "text": "Les clients peuvent désormais formuler leurs prompts, concevoir et créer des artefacts en 26 langues"
       }
     ]
   },
@@ -2153,9 +2153,6 @@
     "errCode": "Code invalide ou expiré. Veuillez vérifier et réessayer.",
     "errResend": "Impossible de renvoyer le code. Veuillez réessayer dans quelques instants."
   },
-  "languagesSection": {
-    "title": "Concevez et créez dans **n'importe quelle langue**, pour des équipes du monde entier."
-  },
   "uiLabels": {
     "visitYoutube": "Visitez notre chaîne YouTube",
     "visitLinkedin": "Visitez notre page LinkedIn",
@@ -2177,6 +2174,8 @@
     "toggleMenu": "Afficher ou masquer le menu {menu}",
     "toggleMobileMenu": "Afficher ou masquer le menu mobile {menu}",
     "selectLanguage": "Choisir la langue",
+    "searchLanguage": "Rechercher une langue",
+    "noLanguageFound": "Aucune langue trouvée",
     "changeLanguage": "Changer la langue pour {language}",
     "closeMenu": "Fermer le menu",
     "openMenu": "Ouvrir le menu"

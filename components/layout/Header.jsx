@@ -5,6 +5,7 @@ import { Button } from '@/components/ui/button';
 import { useLanguage } from '@/context/LanguageContext';
 import { useAuthModal } from '@/context/AuthModalContext';
 import Collapse from '@/components/ui/Collapse';
+import LanguageCombobox from '@/components/layout/LanguageCombobox';
 import {
   BookOpen,
   Briefcase,
@@ -45,9 +46,6 @@ function HighlightedTitle({ title, word }) {
   );
 }
 
-// The desktop language menu switches to two columns above this many languages.
-const LANG_COLUMNS_THRESHOLD = 6;
-
 export default function Header() {
   const { t, language, setLanguage, availableLanguages, getLocalizedPathname } =
     useLanguage();
@@ -57,7 +55,6 @@ export default function Header() {
 
   const handleLanguageChange = (newLangCode) => {
     setLanguage(newLangCode);
-    setLangDropdownOpen(false);
   };
 
   const scrollToHandoff = (closeMenu) => {
@@ -87,7 +84,6 @@ export default function Header() {
   };
 
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
-  const [langDropdownOpen, setLangDropdownOpen] = useState(false);
   const [resourcesOpen, setResourcesOpen] = useState(false);
   const [docsOpen, setDocsOpen] = useState(false);
   const [howItWorksOpen, setHowItWorksOpen] = useState(false);
@@ -97,21 +93,6 @@ export default function Header() {
   const [tutorialsOpen, setTutorialsOpen] = useState(false);
   const [mobileTutorialsOpen, setMobileTutorialsOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
-  const desktopLangDropdownRef = useRef(null);
-
-  useEffect(() => {
-    const handleClickOutside = (event) => {
-      const isOutsideDesktop =
-        desktopLangDropdownRef.current &&
-        !desktopLangDropdownRef.current.contains(event.target);
-
-      if (isOutsideDesktop) {
-        setLangDropdownOpen(false);
-      }
-    };
-    document.addEventListener('mousedown', handleClickOutside);
-    return () => document.removeEventListener('mousedown', handleClickOutside);
-  }, []);
 
   useEffect(() => {
     const handleScroll = () => {
@@ -120,10 +101,6 @@ export default function Header() {
     window.addEventListener('scroll', handleScroll, { passive: true });
     return () => window.removeEventListener('scroll', handleScroll);
   }, []);
-
-  const currentLang =
-    availableLanguages.find((l) => l.code === language) ||
-    availableLanguages[0];
 
   const resourcesLinks = [
     {
@@ -729,69 +706,17 @@ export default function Header() {
         {/* Right Action Items */}
         <div className="hidden lg:flex items-center gap-2 xl:gap-3 shrink-0">
           {/* Language Selector Dropdown */}
-          <div className="relative" ref={desktopLangDropdownRef}>
-            <button
-              onClick={() => setLangDropdownOpen(!langDropdownOpen)}
-              className="flex items-center gap-1 text-[13px] xl:text-[14px] 2xl:text-[15px] font-medium text-white/90 hover:text-white transition-colors py-2 px-1"
-              aria-label={t('uiLabels.selectLanguage')}
-            >
-              <Globe className="w-4 h-4 text-white/90" />
-              <span
-                className="uppercase text-white font-semibold"
-                translate="no"
-              >
-                {currentLang.code}
-              </span>
-              <ChevronDown
-                className={`w-3.5 h-3.5 text-white/90 transition-transform duration-200 ${langDropdownOpen ? 'rotate-180' : ''}`}
-              />
-            </button>
-
-            <div
-              className={`absolute end-0 top-full mt-1 ${availableLanguages.length > LANG_COLUMNS_THRESHOLD ? 'w-96 grid grid-cols-2' : 'w-36'} max-h-[70vh] overflow-y-auto bg-white rounded-2xl shadow-[0_8px_30px_rgb(0,0,0,0.08)] border border-border py-2 z-50 transition-all duration-200 ${
-                langDropdownOpen
-                  ? 'opacity-100 visible translate-y-0'
-                  : 'opacity-0 invisible -translate-y-2'
-              }`}
-            >
-              {availableLanguages.map((lang) => {
-                  const targetHref = getLocalizedPathname
-                    ? getLocalizedPathname(lang.code, pathname, language)
-                    : '#';
-                  return (
-                    <a
-                      key={lang.code}
-                      href={targetHref}
-                      onClick={(e) => {
-                        e.preventDefault();
-                        handleLanguageChange(lang.code);
-                      }}
-                      className={`w-full flex items-center justify-between px-4 py-2 text-[13px] transition-colors ${
-                        language === lang.code
-                          ? 'text-foreground font-bold bg-muted'
-                          : 'text-muted-foreground font-medium hover:text-foreground hover:bg-muted'
-                      }`}
-                      aria-label={t('uiLabels.changeLanguage').replace('{language}', lang.name)}
-                    >
-                      <div className="flex items-center gap-2">
-                        {lang.flag && (<Image
-                          src={`https://flagcdn.com/w20/${lang.flag}.png`}
-                          alt={lang.name}
-                          width={18}
-                          height={13}
-                          unoptimized
-                          className="w-[18px] h-[13px] shadow-[0_0_2px_rgba(0,0,0,0.2)] object-cover"
-                        />)}
-                        <span translate="no" lang={lang.htmlLang}>{lang.name}</span>
-                      </div>
-                      {language === lang.code && (
-                        <span className="text-primary text-xs">✓</span>
-                      )}
-                    </a>
-                  );
-                })}
-            </div>
-          </div>
+          <LanguageCombobox
+            languages={availableLanguages}
+            currentCode={language}
+            getHref={(code) =>
+              getLocalizedPathname ? getLocalizedPathname(code, pathname, language) : '#'
+            }
+            onSelect={handleLanguageChange}
+            triggerLabel={t('uiLabels.selectLanguage')}
+            searchLabel={t('uiLabels.searchLanguage')}
+            emptyLabel={t('uiLabels.noLanguageFound')}
+          />
 
           {/* Sign in text link */}
           <Button

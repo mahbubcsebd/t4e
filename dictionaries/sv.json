@@ -1880,7 +1880,7 @@
       },
       {
         "tag": "Nytt",
-        "text": "Kunder kan nu ställa prompter, designa och bygga artefakter på 25 språk"
+        "text": "Kunder kan nu ställa prompter, designa och bygga artefakter på 26 språk"
       }
     ]
   },
@@ -2153,9 +2153,6 @@
     "errCode": "Ogiltig eller utgången kod. Kontrollera och försök igen.",
     "errResend": "Det gick inte att skicka koden igen. Försök igen om en stund."
   },
-  "languagesSection": {
-    "title": "Designa och bygg på **vilket språk som helst**, för team över hela världen."
-  },
   "uiLabels": {
     "visitYoutube": "Besök vår YouTube-kanal",
     "visitLinkedin": "Besök vår LinkedIn-sida",
@@ -2177,6 +2174,8 @@
     "toggleMenu": "Visa eller dölj menyn {menu}",
     "toggleMobileMenu": "Visa eller dölj mobilmenyn {menu}",
     "selectLanguage": "Välj språk",
+    "searchLanguage": "Sök språk",
+    "noLanguageFound": "Inget språk hittades",
     "changeLanguage": "Byt språk till {language}",
     "closeMenu": "Stäng menyn",
     "openMenu": "Öppna menyn"

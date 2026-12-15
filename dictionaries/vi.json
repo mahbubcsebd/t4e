@@ -1880,7 +1880,7 @@
       },
       {
         "tag": "Mới",
-        "text": "Khách hàng giờ đây có thể ra lệnh, thiết kế và xây dựng tạo phẩm bằng 25 ngôn ngữ"
+        "text": "Khách hàng giờ đây có thể ra lệnh, thiết kế và xây dựng tạo phẩm bằng 26 ngôn ngữ"
       }
     ]
   },
@@ -2153,9 +2153,6 @@
     "errCode": "Mã không hợp lệ hoặc đã hết hạn. Vui lòng kiểm tra và thử lại.",
     "errResend": "Không thể gửi lại mã. Vui lòng thử lại sau ít phút."
   },
-  "languagesSection": {
-    "title": "Thiết kế và xây dựng bằng **bất kỳ ngôn ngữ nào**, cho các nhóm trên toàn thế giới."
-  },
   "uiLabels": {
     "visitYoutube": "Truy cập kênh YouTube của chúng tôi",
     "visitLinkedin": "Truy cập trang LinkedIn của chúng tôi",
@@ -2177,6 +2174,8 @@
     "toggleMenu": "Bật/tắt menu {menu}",
     "toggleMobileMenu": "Bật/tắt menu di động {menu}",
     "selectLanguage": "Chọn ngôn ngữ",
+    "searchLanguage": "Tìm ngôn ngữ",
+    "noLanguageFound": "Không tìm thấy ngôn ngữ",
     "changeLanguage": "Đổi ngôn ngữ sang {language}",
     "closeMenu": "Đóng menu",
     "openMenu": "Mở menu"

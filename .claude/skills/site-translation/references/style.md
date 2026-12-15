@@ -175,3 +175,21 @@ All languages:
 - Date: 10 Disember 2026. Months: Januari, Februari, Mac, April, Mei, Jun, Julai, Ogos, September, Oktober, November, Disember. readTime: "5 min bacaan".
 - English keep-terms take no suffixes; use "untuk", "bagi", "dengan" around them.
 - UI labels the reader clicks stay in English in tutorials.
+
+## fil Filipino (Tagalog-based, Philippines)
+- Register: polite-neutral B2B, second person singular "mo" / "iyong" (not "ka po", no "po/opo"). Natural business Filipino: common tech terms stay in English ("deploy", "workflow", "feature"); do not coin deep-Tagalog words ("salaysayan", "kompyuter" only if needed).
+- Buttons: short imperative with -um-/mag- verbs ("Magsimula", "Gumawa ng blueprint"). Keep UI labels short.
+- Linking: "ng" for of/object marker, "sa" for to/in/at, "na/-ng" ligature ("bagong feature", "awtomatikong proseso"). English keep-terms take no suffixes; use "ng", "sa", "para sa" around them.
+- Quotes: "…". Dash: en dash with spaces. Numbers: 1,000.50 (comma thousands, point decimal). Prices stay in `$`.
+- Date: 10 Disyembre 2026. Months: Enero, Pebrero, Marso, Abril, Mayo, Hunyo, Hulyo, Agosto, Setyembre, Oktubre, Nobyembre, Disyembre. readTime: "5 min na pagbabasa".
+- UI labels the reader clicks stay in English in tutorials.
+
+## hy Armenian (Eastern Armenian, Armenia)
+- Register: formal plural "Դուք" (you), B2B; avoid the pronoun where the verb carries it. Never mix "դու" and "Դուք".
+- Script: Armenian. Product names, acronyms, code, UI labels the reader clicks and tool names stay in Latin (API, MCP, Think4Ever, Living Blueprint in tutorials/UI). Common nouns use Armenian: կոդ, հավելված, ծրագրավորող, օգտատեր.
+- Buttons: short imperative, plural-polite ("Սկսել", "Ստեղծել blueprint"). Keep UI strings short.
+- Quotes: «…». Dash: en dash with spaces. Numbers: 1 000,50 (space thousands, comma decimal) only where the English uses separators; keep `$` prices as in English.
+- Date (blog `date`): must equal Node ICU hy-AM output: "20 հոկտեմբերի, 2026 թ." (day, genitive lowercase month, year with "թ."). Months: հունվարի, փետրվարի, մարտի, ապրիլի, մայիսի, հունիսի, հուլիսի, օգոստոսի, սեպտեմբերի, հոկտեմբերի, նոյեմբերի, դեկտեմբերի. Tutorial dates stay ISO. readTime: "5 րոպե ընթերցանություն".
+- What's New `month` labels: Armenian nominative capitalised ("Դեկտեմբեր 2026").
+- English keep-terms take Armenian case endings after a hyphen only when needed; prefer rephrasing ("API-ի", "MCP-ով").
+- Fonts: Noto Sans Armenian (font key "armenian").

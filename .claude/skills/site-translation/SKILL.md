@@ -29,6 +29,8 @@ The single source of truth is `lib/i18n/config.js` (`LOCALES`). Never hardcode a
 | hi | Hindi | Devanagari | ltr | live |
 | hu | Hungarian | Latin | ltr | live |
 | ms | Malay | Latin | ltr | live |
+| fil | Filipino | Latin | ltr | live |
+| hy | Armenian | Armenian | ltr | live |
 
 ## Hard rules
 

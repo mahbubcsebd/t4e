@@ -2081,7 +2081,7 @@
       },
       {
         "tag": "Nuevo",
-        "text": "Los clientes ya pueden pedir, diseñar y crear artefactos en 25 idiomas"
+        "text": "Los clientes ya pueden pedir, diseñar y crear artefactos en 26 idiomas"
       }
     ]
   },
@@ -2153,9 +2153,6 @@
     "errCode": "Código no válido o caducado. Revísalo e inténtalo de nuevo.",
     "errResend": "No se pudo reenviar el código. Inténtalo de nuevo en unos instantes."
   },
-  "languagesSection": {
-    "title": "Diseña y crea en **cualquier idioma**, para equipos de todo el mundo."
-  },
   "uiLabels": {
     "visitYoutube": "Visita nuestro canal de YouTube",
     "visitLinkedin": "Visita nuestra página de LinkedIn",
@@ -2177,6 +2174,8 @@
     "toggleMenu": "Alternar el menú {menu}",
     "toggleMobileMenu": "Alternar el menú móvil {menu}",
     "selectLanguage": "Seleccionar idioma",
+    "searchLanguage": "Buscar idioma",
+    "noLanguageFound": "No se encontró ningún idioma",
     "changeLanguage": "Cambiar el idioma a {language}",
     "closeMenu": "Cerrar menú",
     "openMenu": "Abrir menú"

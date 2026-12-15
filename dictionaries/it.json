@@ -1880,7 +1880,7 @@
       },
       {
         "tag": "Novità",
-        "text": "I clienti ora possono scrivere prompt, progettare e creare artefatti in 25 lingue"
+        "text": "I clienti ora possono scrivere prompt, progettare e creare artefatti in 26 lingue"
       }
     ]
   },
@@ -2153,9 +2153,6 @@
     "errCode": "Codice non valido o scaduto. Controllalo e riprova.",
     "errResend": "Impossibile reinviare il codice. Riprova tra qualche istante."
   },
-  "languagesSection": {
-    "title": "Progetta e crea in **qualsiasi lingua**, per team di tutto il mondo."
-  },
   "uiLabels": {
     "visitYoutube": "Visita il nostro canale YouTube",
     "visitLinkedin": "Visita la nostra pagina LinkedIn",
@@ -2177,6 +2174,8 @@
     "toggleMenu": "Apri o chiudi il menu {menu}",
     "toggleMobileMenu": "Apri o chiudi il menu mobile {menu}",
     "selectLanguage": "Seleziona la lingua",
+    "searchLanguage": "Cerca lingua",
+    "noLanguageFound": "Nessuna lingua trovata",
     "changeLanguage": "Cambia la lingua in {language}",
     "closeMenu": "Chiudi il menu",
     "openMenu": "Apri il menu"

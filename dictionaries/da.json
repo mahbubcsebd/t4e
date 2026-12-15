@@ -1880,7 +1880,7 @@
       },
       {
         "tag": "Nyt",
-        "text": "Kunder kan nu skrive prompts, designe og bygge artefakter på 25 sprog"
+        "text": "Kunder kan nu skrive prompts, designe og bygge artefakter på 26 sprog"
       }
     ]
   },
@@ -2153,9 +2153,6 @@
     "errCode": "Ugyldig eller udløbet kode. Tjek den og prøv igen.",
     "errResend": "Koden kunne ikke sendes igen. Prøv igen om et øjeblik."
   },
-  "languagesSection": {
-    "title": "Design og byg på **ethvert sprog**, til teams over hele verden."
-  },
   "uiLabels": {
     "visitYoutube": "Besøg vores YouTube-kanal",
     "visitLinkedin": "Besøg vores LinkedIn-side",
@@ -2177,6 +2174,8 @@
     "toggleMenu": "Skift {menu}-menuen",
     "toggleMobileMenu": "Skift mobilmenuen {menu}",
     "selectLanguage": "Vælg sprog",
+    "searchLanguage": "Søg efter sprog",
+    "noLanguageFound": "Intet sprog fundet",
     "changeLanguage": "Skift sprog til {language}",
     "closeMenu": "Luk menu",
     "openMenu": "Åbn menu"

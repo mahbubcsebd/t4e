@@ -1937,7 +1937,7 @@
       },
       {
         "tag": "Nou",
-        "text": "Clienții pot acum să scrie prompturi, să proiecteze și să creeze artefacte în 25 de limbi"
+        "text": "Clienții pot acum să scrie prompturi, să proiecteze și să creeze artefacte în 26 de limbi"
       }
     ]
   },
@@ -2210,9 +2210,6 @@
     "errCode": "Cod invalid sau expirat. Verificați și încercați din nou.",
     "errResend": "Codul nu a putut fi retrimis. Încercați din nou peste câteva momente."
   },
-  "languagesSection": {
-    "title": "Proiectați și construiți în **orice limbă**, pentru echipe din întreaga lume."
-  },
   "uiLabels": {
     "visitYoutube": "Vizitați canalul nostru YouTube",
     "visitLinkedin": "Vizitați pagina noastră LinkedIn",
@@ -2234,6 +2231,8 @@
     "toggleMenu": "Comutați meniul {menu}",
     "toggleMobileMenu": "Comutați meniul mobil {menu}",
     "selectLanguage": "Alegeți limba",
+    "searchLanguage": "Caută o limbă",
+    "noLanguageFound": "Nicio limbă găsită",
     "changeLanguage": "Schimbați limba în {language}",
     "closeMenu": "Închideți meniul",
     "openMenu": "Deschideți meniul"

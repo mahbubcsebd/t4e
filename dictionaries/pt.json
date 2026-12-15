@@ -1880,7 +1880,7 @@
       },
       {
         "tag": "Novo",
-        "text": "Os clientes agora podem fazer prompts, projetar e criar artefatos em 25 idiomas"
+        "text": "Os clientes agora podem fazer prompts, projetar e criar artefatos em 26 idiomas"
       }
     ]
   },
@@ -2153,9 +2153,6 @@
     "errCode": "Código inválido ou expirado. Verifique e tente novamente.",
     "errResend": "Não foi possível reenviar o código. Tente novamente em instantes."
   },
-  "languagesSection": {
-    "title": "Projete e crie em **qualquer idioma**, para equipes do mundo todo."
-  },
   "uiLabels": {
     "visitYoutube": "Visite nosso canal no YouTube",
     "visitLinkedin": "Visite nossa página no LinkedIn",
@@ -2177,6 +2174,8 @@
     "toggleMenu": "Alternar o menu {menu}",
     "toggleMobileMenu": "Alternar o menu móvel {menu}",
     "selectLanguage": "Selecionar idioma",
+    "searchLanguage": "Pesquisar idioma",
+    "noLanguageFound": "Nenhum idioma encontrado",
     "changeLanguage": "Alterar o idioma para {language}",
     "closeMenu": "Fechar menu",
     "openMenu": "Abrir menu"

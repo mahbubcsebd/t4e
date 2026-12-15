@@ -1,7 +1,7 @@
 # Client language list (26) vs site status
 
 Source: client language picker (`t4e-lp-list`). Site source of truth: `lib/i18n/config.js`.
-Checked: 2026-12-14.
+Checked: 2026-12-15.
 
 - [x] = enabled on site
 - [ ] = not on site yet (todo)
@@ -10,12 +10,12 @@ Checked: 2026-12-14.
 |---|------|---------------|-----------|--------|---------|
 | 1 | [x] | en | en | English | English |
 | 2 | [x] | ar | ar | العربية | Arabic |
-| 3 | [ ] | hy | - | Հայերեն | Armenian |
+| 3 | [x] | hy | hy | Հայերեն | Armenian |
 | 4 | [x] | bg | bg | Български | Bulgarian |
 | 5 | [x] | zh-CN | zh | 简体中文 | Chinese (Simplified) |
 | 6 | [x] | da | da | Dansk | Danish |
 | 7 | [x] | nl | nl | Nederlands | Dutch |
-| 8 | [ ] | fil | - | Filipino | Filipino |
+| 8 | [x] | fil | fil | Filipino | Filipino |
 | 9 | [x] | fi | fi | Suomi | Finnish |
 | 10 | [x] | fr | fr | Français | French |
 | 11 | [x] | de | de | Deutsch | German |
@@ -37,15 +37,15 @@ Checked: 2026-12-14.
 
 ## Summary
 - Client total: **26**
-- Done: **24**
-- Todo (2): Armenian (hy), Filipino (fil)
+- Done: **26**
+- Todo (0): none
 
 ## Site-only (not in client list)
 - [ ] el Greek (disabled)
 - [ ] hr Croatian (disabled)
 - [ ] bn Bangla (disabled)
 
-Site total enabled: 24 (extras el, hr, bn are disabled for now; files kept).
+Site total enabled: 26 (extras el, hr, bn are disabled for now; files kept).
 
 ## Notes
 - Client code `zh-CN` = site `zh`; client `pt-BR` = site `pt` (htmlLang pt-BR).

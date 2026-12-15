@@ -1880,7 +1880,7 @@
       },
       {
         "tag": "Neu",
-        "text": "Kunden können jetzt in 25 Sprachen Prompts schreiben, Artefakte entwerfen und erstellen"
+        "text": "Kunden können jetzt in 26 Sprachen Prompts schreiben, Artefakte entwerfen und erstellen"
       }
     ]
   },
@@ -2153,9 +2153,6 @@
     "errCode": "Ungültiger oder abgelaufener Code. Bitte prüfen Sie ihn und versuchen Sie es erneut.",
     "errResend": "Code konnte nicht erneut gesendet werden. Bitte versuchen Sie es in einigen Augenblicken erneut."
   },
-  "languagesSection": {
-    "title": "Entwerfen und bauen in **jeder Sprache**, für Teams weltweit."
-  },
   "uiLabels": {
     "visitYoutube": "Besuche unseren YouTube-Kanal",
     "visitLinkedin": "Besuche unsere LinkedIn-Seite",
@@ -2177,6 +2174,8 @@
     "toggleMenu": "Menü „{menu}“ ein- oder ausklappen",
     "toggleMobileMenu": "Mobiles Menü „{menu}“ ein- oder ausklappen",
     "selectLanguage": "Sprache auswählen",
+    "searchLanguage": "Sprache suchen",
+    "noLanguageFound": "Keine Sprache gefunden",
     "changeLanguage": "Sprache auf {language} ändern",
     "closeMenu": "Menü schließen",
     "openMenu": "Menü öffnen"

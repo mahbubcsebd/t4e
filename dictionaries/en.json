@@ -1880,7 +1880,7 @@
       },
       {
         "tag": "New",
-        "text": "Customers can now prompt, design and build artifacts in 25 languages"
+        "text": "Customers can now prompt, design and build artifacts in 26 languages"
       }
     ]
   },
@@ -2153,9 +2153,6 @@
     "errCode": "Invalid or expired code. Please check and try again.",
     "errResend": "Could not resend code. Please try again in a few moments."
   },
-  "languagesSection": {
-    "title": "Design and build in **any language**, for teams worldwide."
-  },
   "uiLabels": {
     "visitYoutube": "Visit our YouTube channel",
     "visitLinkedin": "Visit our LinkedIn page",
@@ -2177,6 +2174,8 @@
     "toggleMenu": "Toggle {menu} menu",
     "toggleMobileMenu": "Toggle mobile {menu} menu",
     "selectLanguage": "Select language",
+    "searchLanguage": "Search language",
+    "noLanguageFound": "No language found",
     "changeLanguage": "Change language to {language}",
     "closeMenu": "Close menu",
     "openMenu": "Open menu"

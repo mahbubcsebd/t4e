@@ -1880,7 +1880,7 @@
       },
       {
         "tag": "新增",
-        "text": "客户现在可以使用 25 种语言提示、设计和构建工件"
+        "text": "客户现在可以使用 26 种语言提示、设计和构建工件"
       }
     ]
   },
@@ -2153,9 +2153,6 @@
     "errCode": "验证码无效或已过期，请检查后重试。",
     "errResend": "无法重新发送验证码，请稍后再试。"
   },
-  "languagesSection": {
-    "title": "用**任何语言**设计和构建，服务全球团队。"
-  },
   "uiLabels": {
     "visitYoutube": "访问我们的 YouTube 频道",
     "visitLinkedin": "访问我们的 LinkedIn 主页",
@@ -2177,6 +2174,8 @@
     "toggleMenu": "展开或收起“{menu}”菜单",
     "toggleMobileMenu": "展开或收起移动端“{menu}”菜单",
     "selectLanguage": "选择语言",
+    "searchLanguage": "搜索语言",
+    "noLanguageFound": "未找到语言",
     "changeLanguage": "将语言切换为{language}",
     "closeMenu": "关闭菜单",
     "openMenu": "打开菜单"

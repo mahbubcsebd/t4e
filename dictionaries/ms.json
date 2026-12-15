@@ -1937,7 +1937,7 @@
       },
       {
         "tag": "Baharu",
-        "text": "Pelanggan kini boleh memberi prompt, mereka bentuk dan membina artifak dalam 25 bahasa"
+        "text": "Pelanggan kini boleh memberi prompt, mereka bentuk dan membina artifak dalam 26 bahasa"
       }
     ]
   },
@@ -2210,9 +2210,6 @@
     "errCode": "Kod tidak sah atau telah tamat tempoh. Sila semak dan cuba lagi.",
     "errResend": "Tidak dapat menghantar semula kod. Sila cuba lagi sebentar lagi."
   },
-  "languagesSection": {
-    "title": "Reka bentuk dan bina dalam **mana-mana bahasa**, untuk pasukan di seluruh dunia."
-  },
   "uiLabels": {
     "visitYoutube": "Lawati saluran YouTube kami",
     "visitLinkedin": "Lawati halaman LinkedIn kami",
@@ -2234,6 +2231,8 @@
     "toggleMenu": "Togol menu {menu}",
     "toggleMobileMenu": "Togol menu mudah alih {menu}",
     "selectLanguage": "Pilih bahasa",
+    "searchLanguage": "Cari bahasa",
+    "noLanguageFound": "Bahasa tidak ditemui",
     "changeLanguage": "Tukar bahasa kepada {language}",
     "closeMenu": "Tutup menu",
     "openMenu": "Buka menu"

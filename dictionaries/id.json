@@ -1880,7 +1880,7 @@
       },
       {
         "tag": "Baru",
-        "text": "Pelanggan kini dapat membuat prompt, mendesain, dan membangun artefak dalam 25 bahasa"
+        "text": "Pelanggan kini dapat membuat prompt, mendesain, dan membangun artefak dalam 26 bahasa"
       }
     ]
   },
@@ -2153,9 +2153,6 @@
     "errCode": "Kode tidak valid atau kedaluwarsa. Periksa dan coba lagi.",
     "errResend": "Tidak dapat mengirim ulang kode. Silakan coba lagi sebentar lagi."
   },
-  "languagesSection": {
-    "title": "Rancang dan bangun dalam **bahasa apa pun**, untuk tim di seluruh dunia."
-  },
   "uiLabels": {
     "visitYoutube": "Kunjungi kanal YouTube kami",
     "visitLinkedin": "Kunjungi halaman LinkedIn kami",
@@ -2177,6 +2174,8 @@
     "toggleMenu": "Buka/tutup menu {menu}",
     "toggleMobileMenu": "Buka/tutup menu seluler {menu}",
     "selectLanguage": "Pilih bahasa",
+    "searchLanguage": "Cari bahasa",
+    "noLanguageFound": "Bahasa tidak ditemukan",
     "changeLanguage": "Ubah bahasa ke {language}",
     "closeMenu": "Tutup menu",
     "openMenu": "Buka menu"

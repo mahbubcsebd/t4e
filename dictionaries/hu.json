@@ -1937,7 +1937,7 @@
       },
       {
         "tag": "Új",
-        "text": "Az ügyfelek mostantól 25 nyelven adhatnak promptot, tervezhetnek és építhetnek műtermékeket"
+        "text": "Az ügyfelek mostantól 26 nyelven adhatnak promptot, tervezhetnek és építhetnek műtermékeket"
       }
     ]
   },
@@ -2210,9 +2210,6 @@
     "errCode": "Érvénytelen vagy lejárt kód. Kérjük, ellenőrizze, és próbálja újra.",
     "errResend": "A kódot nem sikerült újraküldeni. Kérjük, próbálja újra néhány pillanat múlva."
   },
-  "languagesSection": {
-    "title": "Tervezzen és építsen **bármely nyelven**, világszerte működő csapatoknak."
-  },
   "uiLabels": {
     "visitYoutube": "Látogasson el a YouTube-csatornánkra",
     "visitLinkedin": "Látogasson el a LinkedIn-oldalunkra",
@@ -2234,6 +2231,8 @@
     "toggleMenu": "{menu} menü be- és kikapcsolása",
     "toggleMobileMenu": "Mobil {menu} menü be- és kikapcsolása",
     "selectLanguage": "Nyelv kiválasztása",
+    "searchLanguage": "Nyelv keresése",
+    "noLanguageFound": "Nem található nyelv",
     "changeLanguage": "Nyelv módosítása erre: {language}",
     "closeMenu": "Menü bezárása",
     "openMenu": "Menü megnyitása"
