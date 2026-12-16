@@ -1,5 +1,4 @@
 ---
-unlisted: true
 title: "Як перенести свій застосунок Emergent до Think4Ever і створити звіт Production Hardening"
 seoTitle: "Перенесіть застосунок Emergent до Think4Ever: Production Hardening"
 date: '2026-12-09'

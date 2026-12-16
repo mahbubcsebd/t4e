@@ -1,5 +1,4 @@
 ---
-unlisted: true
 title: 'Как перенести приложение Emergent в Think4Ever и создать отчёт об укреплении для продакшена'
 seoTitle: "Перенос приложения Emergent в Think4Ever: укрепление"
 date: '2026-12-09'

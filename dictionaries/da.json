@@ -138,6 +138,14 @@
       "versionControlDesc": "14 - Forbind et repository og arbejd med branches."
     },
     "tutorialsMenu": {
+      "moveLovableApp": {
+        "title": "Flyt og hærd din Lovable-app i Think4Ever",
+        "desc": "Tag dit Lovable-projekt med, inklusive hosting"
+      },
+      "moveEmergentApp": {
+        "title": "Flyt og hærd din Emergent-app i Think4Ever",
+        "desc": "Tag din Emergent-kode med til Think4Ever-platformen"
+      },
       "title": "Vejledninger",
       "designInThink": {
         "title": "Design i Think, kod i Claude",
@@ -1867,6 +1875,16 @@
         "tag": "Migrer",
         "text": "Think4Ever understøtter nu nem migrering af **Anything**-apps",
         "link": "/tutorials/move-your-anything-app-to-think4ever/"
+      },
+      {
+        "tag": "Migrer",
+        "text": "Think4Ever understøtter nu nem migrering af **Lovable**-apps",
+        "link": "/tutorials/move-your-lovable-app-to-think4ever/"
+      },
+      {
+        "tag": "Migrer",
+        "text": "Think4Ever understøtter nu nem migrering af **Emergent**-apps",
+        "link": "/tutorials/move-your-emergent-app-to-think4ever/"
       },
       {
         "tag": "Migrer",

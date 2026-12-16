@@ -1,5 +1,4 @@
 ---
-unlisted: true
 title: '手順ガイド：LovableのアプリをThink4Everへ移行しハードニングレポートを生成'
 seoTitle: "LovableのアプリをThink4Everへ移行：Production Hardening"
 date: '2026-12-04'

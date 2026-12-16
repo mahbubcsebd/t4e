@@ -1,5 +1,4 @@
 ---
-unlisted: true
 title: 'Guide: Flytta din Emergent-app och skapa härdningsrapport'
 seoTitle: "Flytta Emergent-app till Think4Ever: Produktionshärdning"
 date: '2026-12-09'

@@ -1,5 +1,4 @@
 ---
-unlisted: true
 title: 'Cum să vă mutați aplicația Lovable în Think4Ever și să generați un raport Production Hardening'
 seoTitle: "Mutați aplicația Lovable în Think4Ever: Production Hardening"
 date: '2026-12-04'

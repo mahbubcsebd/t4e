@@ -1,5 +1,4 @@
 ---
-unlisted: true
 title: "Comment : transférer votre app Lovable vers Think4Ever et générer un rapport Production Hardening"
 seoTitle: "Transférer votre app Lovable et l'auditer (Think4Ever)"
 date: "2026-12-04"

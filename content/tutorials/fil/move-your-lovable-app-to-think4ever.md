@@ -1,5 +1,4 @@
 ---
-unlisted: true
 title: "Paano: Ilipat ang Lovable App Mo sa Think4Ever at bumuo ng Production Hardening report"
 seoTitle: "Ilipat ang Lovable App sa Think4Ever: Production Hardening"
 date: '2026-12-04'

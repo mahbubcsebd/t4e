@@ -138,6 +138,14 @@
       "versionControlDesc": "14 - Свържете хранилище и работете с клонове."
     },
     "tutorialsMenu": {
+      "moveLovableApp": {
+        "title": "Преместете Lovable приложението си в Think4Ever и направете Hardening",
+        "desc": "Прехвърлете проекта си от Lovable заедно с хостинга"
+      },
+      "moveEmergentApp": {
+        "title": "Преместете Emergent приложението си в Think4Ever и направете Hardening",
+        "desc": "Прехвърлете кода си от Emergent в платформата Think4Ever"
+      },
       "title": "Ръководства",
       "designInThink": {
         "title": "Проектирайте в Think, кодирайте в Claude",
@@ -1867,6 +1875,16 @@
         "tag": "Миграция",
         "text": "Think4Ever вече поддържа лесно прехвърляне на **Anything** приложения",
         "link": "/tutorials/move-your-anything-app-to-think4ever/"
+      },
+      {
+        "tag": "Миграция",
+        "text": "Think4Ever вече поддържа лесно прехвърляне на **Lovable** приложения",
+        "link": "/tutorials/move-your-lovable-app-to-think4ever/"
+      },
+      {
+        "tag": "Миграция",
+        "text": "Think4Ever вече поддържа лесно прехвърляне на **Emergent** приложения",
+        "link": "/tutorials/move-your-emergent-app-to-think4ever/"
       },
       {
         "tag": "Миграция",

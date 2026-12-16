@@ -1,5 +1,4 @@
 ---
-unlisted: true
 title: "Ինչպես. տեղափոխել Ձեր Lovable հավելվածը Think4Ever և ստեղծել Production Hardening հաշվետվություն"
 seoTitle: "Lovable հավելվածի տեղափոխում Think4Ever. Production Hardening"
 date: '2026-12-04'

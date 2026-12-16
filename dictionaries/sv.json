@@ -138,6 +138,14 @@
       "versionControlDesc": "14 - Anslut ett repository och arbeta med grenar."
     },
     "tutorialsMenu": {
+      "moveLovableApp": {
+        "title": "Flytta din Lovable-app till Think4Ever och skapa härdningsrapport",
+        "desc": "Ta med ditt Lovable-projekt, inklusive hosting"
+      },
+      "moveEmergentApp": {
+        "title": "Flytta din Emergent-app till Think4Ever och skapa härdningsrapport",
+        "desc": "Ta med din Emergent-kod till Think4Ever-plattformen"
+      },
       "title": "Guider",
       "designInThink": {
         "title": "Designa i Think, koda i Claude",
@@ -1867,6 +1875,16 @@
         "tag": "Migrera",
         "text": "Think4Ever stöder nu enkel migrering av **Anything**-appar",
         "link": "/tutorials/move-your-anything-app-to-think4ever/"
+      },
+      {
+        "tag": "Migrera",
+        "text": "Think4Ever stöder nu enkel migrering av **Lovable**-appar",
+        "link": "/tutorials/move-your-lovable-app-to-think4ever/"
+      },
+      {
+        "tag": "Migrera",
+        "text": "Think4Ever stöder nu enkel migrering av **Emergent**-appar",
+        "link": "/tutorials/move-your-emergent-app-to-think4ever/"
       },
       {
         "tag": "Migrera",

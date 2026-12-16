@@ -138,6 +138,14 @@
       "versionControlDesc": "14 - リポジトリ連携とブランチ運用。"
     },
     "tutorialsMenu": {
+      "moveLovableApp": {
+        "title": "LovableアプリをThink4Everへ移行しハードニングレポートを生成",
+        "desc": "ホスティングも含めてLovableプロジェクトを移行"
+      },
+      "moveEmergentApp": {
+        "title": "EmergentアプリをThink4Everへ移行しハードニングレポートを生成",
+        "desc": "EmergentのコードをThink4Everプラットフォームへ"
+      },
       "title": "チュートリアル",
       "designInThink": {
         "title": "Thinkで設計し、Claudeで実装する",
@@ -1867,6 +1875,16 @@
         "tag": "移行",
         "text": "Think4Everは**Anything**アプリの簡単な移行に対応しました",
         "link": "/tutorials/move-your-anything-app-to-think4ever/"
+      },
+      {
+        "tag": "移行",
+        "text": "Think4Everは**Lovable**アプリの簡単な移行に対応しました",
+        "link": "/tutorials/move-your-lovable-app-to-think4ever/"
+      },
+      {
+        "tag": "移行",
+        "text": "Think4Everは**Emergent**アプリの簡単な移行に対応しました",
+        "link": "/tutorials/move-your-emergent-app-to-think4ever/"
       },
       {
         "tag": "移行",

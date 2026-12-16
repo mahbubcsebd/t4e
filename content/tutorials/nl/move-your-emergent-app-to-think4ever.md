@@ -1,5 +1,4 @@
 ---
-unlisted: true
 title: 'Handleiding: uw Emergent-app verhuizen naar Think4Ever en een Production Hardening-rapport genereren'
 seoTitle: "Uw Emergent-app verhuizen naar Think4Ever: hardening"
 date: '2026-12-09'

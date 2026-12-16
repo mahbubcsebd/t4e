@@ -1,5 +1,4 @@
 ---
-unlisted: true
 title: 'Näin siirrätte Emergent-sovelluksen ja kovennatte sen'
 seoTitle: "Emergent-sovellus Think4Everiin: tuotantoon kovennus"
 date: '2026-12-09'

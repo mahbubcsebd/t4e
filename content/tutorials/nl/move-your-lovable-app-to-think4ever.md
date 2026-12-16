@@ -1,5 +1,4 @@
 ---
-unlisted: true
 title: 'Handleiding: uw Lovable-app verhuizen naar Think4Ever en een Production Hardening-rapport genereren'
 seoTitle: "Uw Lovable-app verhuizen naar Think4Ever: hardening"
 date: '2026-12-04'

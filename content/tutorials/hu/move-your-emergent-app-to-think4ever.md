@@ -1,5 +1,4 @@
 ---
-unlisted: true
 title: "Útmutató: Az Emergent-alkalmazás áthelyezése a Think4Ever-be, és Production Hardening jelentés készítése"
 seoTitle: "Emergent-alkalmazás áthelyezése: Production Hardening"
 date: "2026-12-09"

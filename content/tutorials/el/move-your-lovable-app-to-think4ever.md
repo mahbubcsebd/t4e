@@ -1,5 +1,4 @@
 ---
-unlisted: true
 title: "Οδηγός: Μεταφέρετε την εφαρμογή σας από το Lovable στο Think4Ever και δημιουργήστε αναφορά Production Hardening"
 seoTitle: "Μεταφορά της εφαρμογής σας από το Lovable στο Think4Ever: Production Hardening"
 date: '2026-12-04'

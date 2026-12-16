@@ -138,6 +138,14 @@
       "versionControlDesc": "14 - Ikonekta ang repository at magtrabaho gamit ang mga branch."
     },
     "tutorialsMenu": {
+      "moveLovableApp": {
+        "title": "Ilipat ang Lovable App Mo sa Think4Ever at bumuo ng Production Hardening report",
+        "desc": "Dalhin ang Lovable project mo, kasama ang hosting"
+      },
+      "moveEmergentApp": {
+        "title": "Ilipat ang Emergent App Mo sa Think4Ever at bumuo ng Production Hardening report",
+        "desc": "Dalhin ang Emergent code mo sa Think4Ever Platform"
+      },
       "title": "Mga Tutorial",
       "designInThink": {
         "title": "Mag-design sa Think, Mag-code sa Claude",
@@ -1924,6 +1932,16 @@
         "tag": "Migration",
         "text": "Sinusuportahan na ng Think4Ever ang madaling migration ng mga **Anything** app",
         "link": "/tutorials/move-your-anything-app-to-think4ever/"
+      },
+      {
+        "tag": "Migration",
+        "text": "Sinusuportahan na ng Think4Ever ang madaling migration ng mga **Lovable** app",
+        "link": "/tutorials/move-your-lovable-app-to-think4ever/"
+      },
+      {
+        "tag": "Migration",
+        "text": "Sinusuportahan na ng Think4Ever ang madaling migration ng mga **Emergent** app",
+        "link": "/tutorials/move-your-emergent-app-to-think4ever/"
       },
       {
         "tag": "Migration",

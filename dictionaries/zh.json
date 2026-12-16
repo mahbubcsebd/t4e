@@ -138,6 +138,14 @@
       "versionControlDesc": "14 - 连接代码仓库并使用分支协作。"
     },
     "tutorialsMenu": {
+      "moveLovableApp": {
+        "title": "将您的 Lovable 应用迁移到 Think4Ever 并生成 Production Hardening 报告",
+        "desc": "连同托管一起迁移您的 Lovable 项目"
+      },
+      "moveEmergentApp": {
+        "title": "将您的 Emergent 应用迁移到 Think4Ever 并生成 Production Hardening 报告",
+        "desc": "将您的 Emergent 代码带到 Think4Ever 平台"
+      },
       "title": "教程",
       "designInThink": {
         "title": "在 Think 中设计，在 Claude 中编码",
@@ -1867,6 +1875,16 @@
         "tag": "迁移",
         "text": "Think4Ever 现已支持轻松迁移 **Anything** 应用",
         "link": "/tutorials/move-your-anything-app-to-think4ever/"
+      },
+      {
+        "tag": "迁移",
+        "text": "Think4Ever 现已支持轻松迁移 **Lovable** 应用",
+        "link": "/tutorials/move-your-lovable-app-to-think4ever/"
+      },
+      {
+        "tag": "迁移",
+        "text": "Think4Ever 现已支持轻松迁移 **Emergent** 应用",
+        "link": "/tutorials/move-your-emergent-app-to-think4ever/"
       },
       {
         "tag": "迁移",

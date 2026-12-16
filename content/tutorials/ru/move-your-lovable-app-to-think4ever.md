@@ -1,5 +1,4 @@
 ---
-unlisted: true
 title: 'Как перенести приложение Lovable в Think4Ever и получить отчёт Production Hardening'
 seoTitle: "Перенос приложения Lovable в Think4Ever: укрепление"
 date: '2026-12-04'

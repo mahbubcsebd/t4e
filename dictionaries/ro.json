@@ -138,6 +138,14 @@
       "versionControlDesc": "14 - Conectați un repository și lucrați cu branch-uri."
     },
     "tutorialsMenu": {
+      "moveLovableApp": {
+        "title": "Mutați aplicația Lovable în Think4Ever și generați un raport Production Hardening",
+        "desc": "Aduceți proiectul Lovable, cu găzduire inclusă"
+      },
+      "moveEmergentApp": {
+        "title": "Mutați aplicația Emergent în Think4Ever și generați un raport Production Hardening",
+        "desc": "Aduceți codul Emergent în platforma Think4Ever"
+      },
       "title": "Tutoriale",
       "designInThink": {
         "title": "Proiectați în Think, programați în Claude",
@@ -1924,6 +1932,16 @@
         "tag": "Migrare",
         "text": "Think4Ever acceptă acum migrarea ușoară a aplicațiilor **Anything**",
         "link": "/tutorials/move-your-anything-app-to-think4ever/"
+      },
+      {
+        "tag": "Migrare",
+        "text": "Think4Ever acceptă acum migrarea ușoară a aplicațiilor **Lovable**",
+        "link": "/tutorials/move-your-lovable-app-to-think4ever/"
+      },
+      {
+        "tag": "Migrare",
+        "text": "Think4Ever acceptă acum migrarea ușoară a aplicațiilor **Emergent**",
+        "link": "/tutorials/move-your-emergent-app-to-think4ever/"
       },
       {
         "tag": "Migrare",

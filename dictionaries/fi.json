@@ -138,6 +138,14 @@
       "versionControlDesc": "14 - Yhdistä tietovarasto ja työskentele haarojen kanssa."
     },
     "tutorialsMenu": {
+      "moveLovableApp": {
+        "title": "Siirrä Lovable-sovellus Think4Everiin ja koventakaa se",
+        "desc": "Tuo Lovable-projektinne, hosting mukaan lukien"
+      },
+      "moveEmergentApp": {
+        "title": "Siirrä Emergent-sovellus Think4Everiin ja koventakaa se",
+        "desc": "Tuo Emergent-koodinne Think4Ever-alustalle"
+      },
       "title": "Oppaat",
       "designInThink": {
         "title": "Suunnittele Thinkissä, koodaa Claudessa",
@@ -1591,6 +1599,16 @@
         "tag": "Siirrä",
         "text": "Think4Ever tukee nyt **Anything**-sovellusten helppoa siirtoa",
         "link": "/tutorials/move-your-anything-app-to-think4ever/"
+      },
+      {
+        "tag": "Siirrä",
+        "text": "Think4Ever tukee nyt **Lovable**-sovellusten helppoa siirtoa",
+        "link": "/tutorials/move-your-lovable-app-to-think4ever/"
+      },
+      {
+        "tag": "Siirrä",
+        "text": "Think4Ever tukee nyt **Emergent**-sovellusten helppoa siirtoa",
+        "link": "/tutorials/move-your-emergent-app-to-think4ever/"
       },
       {
         "tag": "Siirrä",

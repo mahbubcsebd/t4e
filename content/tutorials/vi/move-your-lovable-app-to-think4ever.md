@@ -1,5 +1,4 @@
 ---
-unlisted: true
 title: 'Hướng dẫn: Chuyển ứng dụng Lovable sang Think4Ever và tạo báo cáo Production Hardening'
 seoTitle: "Đưa ứng dụng Lovable sang Think4Ever: Production Hardening"
 date: '2026-12-04'

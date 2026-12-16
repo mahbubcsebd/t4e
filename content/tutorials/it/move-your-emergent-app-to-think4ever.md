@@ -1,5 +1,4 @@
 ---
-unlisted: true
 title: 'Come: spostare la propria app Emergent su Think4Ever e generare un report di Production Hardening'
 seoTitle: 'Come spostare la sua app Emergent su Think4Ever'
 date: '2026-12-09'

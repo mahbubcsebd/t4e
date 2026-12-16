@@ -138,6 +138,14 @@
       "versionControlDesc": "14 - Csatlakoztasson tárolót, és dolgozzon ágakkal."
     },
     "tutorialsMenu": {
+      "moveLovableApp": {
+        "title": "Lovable-alkalmazás áthelyezése a Think4Everre és Production Hardening jelentés",
+        "desc": "Hozza át Lovable-projektjét, tárhellyel együtt"
+      },
+      "moveEmergentApp": {
+        "title": "Emergent-alkalmazás áthelyezése a Think4Everre és Production Hardening jelentés",
+        "desc": "Hozza át Emergent-kódját a Think4Ever platformra"
+      },
       "title": "Oktatóanyagok",
       "designInThink": {
         "title": "Tervezés a Thinkben, kódolás a Claude-ban",
@@ -1924,6 +1932,16 @@
         "tag": "Migráció",
         "text": "A Think4Ever mostantól támogatja az **Anything**-alkalmazások egyszerű migrációját",
         "link": "/tutorials/move-your-anything-app-to-think4ever/"
+      },
+      {
+        "tag": "Migráció",
+        "text": "A Think4Ever mostantól támogatja a **Lovable**-alkalmazások egyszerű migrációját",
+        "link": "/tutorials/move-your-lovable-app-to-think4ever/"
+      },
+      {
+        "tag": "Migráció",
+        "text": "A Think4Ever mostantól támogatja az **Emergent**-alkalmazások egyszerű migrációját",
+        "link": "/tutorials/move-your-emergent-app-to-think4ever/"
       },
       {
         "tag": "Migráció",

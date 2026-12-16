@@ -1,5 +1,4 @@
 ---
-unlisted: true
 title: 'Kako preseliti svoju Lovable aplikaciju na Think4Ever i izraditi izvješće Production Hardening'
 seoTitle: 'Lovable aplikacija na Think4Ever: Production Hardening'
 date: '2026-12-04'

@@ -138,6 +138,14 @@
       "versionControlDesc": "14 - Միացրեք repository և աշխատեք ճյուղերով։"
     },
     "tutorialsMenu": {
+      "moveLovableApp": {
+        "title": "Տեղափոխեք Ձեր Lovable հավելվածը Think4Ever և ստեղծեք Production Hardening հաշվետվություն",
+        "desc": "Տեղափոխեք Ձեր Lovable նախագիծը՝ հոսթինգի հետ միասին"
+      },
+      "moveEmergentApp": {
+        "title": "Տեղափոխեք Ձեր Emergent հավելվածը Think4Ever և ստեղծեք Production Hardening հաշվետվություն",
+        "desc": "Բերեք Ձեր Emergent կոդը Think4Ever հարթակ"
+      },
       "title": "Ձեռնարկներ",
       "designInThink": {
         "title": "Նախագծել Think-ում, կոդավորել Claude-ով",
@@ -1924,6 +1932,16 @@
         "tag": "Միգրացիա",
         "text": "Think4Ever-ն այժմ աջակցում է **Anything** հավելվածների հեշտ միգրացիային",
         "link": "/tutorials/move-your-anything-app-to-think4ever/"
+      },
+      {
+        "tag": "Միգրացիա",
+        "text": "Think4Ever-ն այժմ աջակցում է **Lovable** հավելվածների հեշտ միգրացիային",
+        "link": "/tutorials/move-your-lovable-app-to-think4ever/"
+      },
+      {
+        "tag": "Միգրացիա",
+        "text": "Think4Ever-ն այժմ աջակցում է **Emergent** հավելվածների հեշտ միգրացիային",
+        "link": "/tutorials/move-your-emergent-app-to-think4ever/"
       },
       {
         "tag": "Միգրացիա",

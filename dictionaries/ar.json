@@ -138,6 +138,14 @@
       "versionControlDesc": "14 - اربط مستودعًا واعمل مع الفروع."
     },
     "tutorialsMenu": {
+      "moveLovableApp": {
+        "title": "نقل تطبيق Lovable إلى Think4Ever وإنشاء تقرير التحصين للإنتاج",
+        "desc": "انقل مشروعك من Lovable مع الاستضافة"
+      },
+      "moveEmergentApp": {
+        "title": "نقل تطبيق Emergent إلى Think4Ever وإنشاء تقرير التحصين للإنتاج",
+        "desc": "انقل شيفرة Emergent إلى منصة Think4Ever"
+      },
       "title": "الأدلة التعليمية",
       "designInThink": {
         "title": "التصميم في Think والبرمجة في Claude",
@@ -1867,6 +1875,16 @@
         "tag": "ترحيل",
         "text": "يدعم Think4Ever الآن الترحيل السهل لتطبيقات **Anything**",
         "link": "/tutorials/move-your-anything-app-to-think4ever/"
+      },
+      {
+        "tag": "ترحيل",
+        "text": "يدعم Think4Ever الآن الترحيل السهل لتطبيقات **Lovable**",
+        "link": "/tutorials/move-your-lovable-app-to-think4ever/"
+      },
+      {
+        "tag": "ترحيل",
+        "text": "يدعم Think4Ever الآن الترحيل السهل لتطبيقات **Emergent**",
+        "link": "/tutorials/move-your-emergent-app-to-think4ever/"
       },
       {
         "tag": "ترحيل",

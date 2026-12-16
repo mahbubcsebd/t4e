@@ -138,6 +138,14 @@
       "versionControlDesc": "14 - Povežite repozitorij i radite s granama."
     },
     "tutorialsMenu": {
+      "moveLovableApp": {
+        "title": "Prebacite svoju Lovable aplikaciju na Think4Ever i izradite izvješće Production Hardening",
+        "desc": "Prenesite svoj Lovable projekt, uključujući hosting"
+      },
+      "moveEmergentApp": {
+        "title": "Prebacite svoju Emergent aplikaciju na Think4Ever i izradite izvješće Production Hardening",
+        "desc": "Prenesite svoj Emergent kôd na platformu Think4Ever"
+      },
       "title": "Vodiči",
       "designInThink": {
         "title": "Dizajn u Thinku, kod u Claudeu",
@@ -1867,6 +1875,16 @@
         "tag": "Migracija",
         "text": "Think4Ever sada podržava jednostavnu migraciju **Anything** aplikacija",
         "link": "/tutorials/move-your-anything-app-to-think4ever/"
+      },
+      {
+        "tag": "Migracija",
+        "text": "Think4Ever sada podržava jednostavnu migraciju **Lovable** aplikacija",
+        "link": "/tutorials/move-your-lovable-app-to-think4ever/"
+      },
+      {
+        "tag": "Migracija",
+        "text": "Think4Ever sada podržava jednostavnu migraciju **Emergent** aplikacija",
+        "link": "/tutorials/move-your-emergent-app-to-think4ever/"
       },
       {
         "tag": "Migracija",

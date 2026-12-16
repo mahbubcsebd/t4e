@@ -138,6 +138,14 @@
       "versionControlDesc": "14 - রিপোজিটরি সংযুক্ত করে ব্রাঞ্চে কাজ করুন।"
     },
     "tutorialsMenu": {
+      "moveLovableApp": {
+        "title": "আপনার Lovable অ্যাপ Think4Ever-এ এনে Production Hardening রিপোর্ট তৈরি করুন",
+        "desc": "হোস্টিংসহ আপনার Lovable প্রজেক্ট নিয়ে আসুন"
+      },
+      "moveEmergentApp": {
+        "title": "আপনার Emergent অ্যাপ Think4Ever-এ এনে Production Hardening রিপোর্ট তৈরি করুন",
+        "desc": "আপনার Emergent কোড Think4Ever প্ল্যাটফর্মে নিয়ে আসুন"
+      },
       "title": "টিউটোরিয়াল",
       "designInThink": {
         "title": "Think-এ ডিজাইন, Claude-এ কোড",
@@ -1867,6 +1875,16 @@
         "tag": "মাইগ্রেট",
         "text": "Think4Ever এখন **Anything** অ্যাপের সহজ মাইগ্রেশন সমর্থন করে",
         "link": "/tutorials/move-your-anything-app-to-think4ever/"
+      },
+      {
+        "tag": "মাইগ্রেট",
+        "text": "Think4Ever এখন **Lovable** অ্যাপের সহজ মাইগ্রেশন সমর্থন করে",
+        "link": "/tutorials/move-your-lovable-app-to-think4ever/"
+      },
+      {
+        "tag": "মাইগ্রেট",
+        "text": "Think4Ever এখন **Emergent** অ্যাপের সহজ মাইগ্রেশন সমর্থন করে",
+        "link": "/tutorials/move-your-emergent-app-to-think4ever/"
       },
       {
         "tag": "মাইগ্রেট",

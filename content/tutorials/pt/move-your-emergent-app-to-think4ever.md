@@ -1,5 +1,4 @@
 ---
-unlisted: true
 title: 'Como mover seu app do Emergent e gerar relatório de Production Hardening'
 seoTitle: "Migre do Emergent para a Think4Ever: Production Hardening"
 date: '2026-12-09'

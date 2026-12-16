@@ -138,6 +138,14 @@
       "versionControlDesc": "14 - Een repository koppelen en werken met branches."
     },
     "tutorialsMenu": {
+      "moveLovableApp": {
+        "title": "Uw Lovable-app verhuizen naar Think4Ever en een Production Hardening-rapport genereren",
+        "desc": "Verhuis uw Lovable-project, inclusief hosting"
+      },
+      "moveEmergentApp": {
+        "title": "Uw Emergent-app verhuizen naar Think4Ever en een Production Hardening-rapport genereren",
+        "desc": "Breng uw Emergent-code naar het Think4Ever-platform"
+      },
       "title": "Handleidingen",
       "designInThink": {
         "title": "Ontwerpen in Think, coderen in Claude",
@@ -1924,6 +1932,16 @@
         "tag": "Migreren",
         "text": "Think4Ever ondersteunt nu eenvoudige migratie van **Anything**-apps",
         "link": "/tutorials/move-your-anything-app-to-think4ever/"
+      },
+      {
+        "tag": "Migreren",
+        "text": "Think4Ever ondersteunt nu eenvoudige migratie van **Lovable**-apps",
+        "link": "/tutorials/move-your-lovable-app-to-think4ever/"
+      },
+      {
+        "tag": "Migreren",
+        "text": "Think4Ever ondersteunt nu eenvoudige migratie van **Emergent**-apps",
+        "link": "/tutorials/move-your-emergent-app-to-think4ever/"
       },
       {
         "tag": "Migreren",

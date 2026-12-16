@@ -138,6 +138,14 @@
       "versionControlDesc": "14 - Bir depo bağlayın ve dallarla çalışın."
     },
     "tutorialsMenu": {
+      "moveLovableApp": {
+        "title": "Lovable Uygulamanızı Think4Ever'a Taşıyın ve Production Hardening raporu oluşturun",
+        "desc": "Lovable projenizi barındırma dahil taşıyın"
+      },
+      "moveEmergentApp": {
+        "title": "Emergent Uygulamanızı Think4Ever'a Taşıyın ve Production Hardening raporu oluşturun",
+        "desc": "Emergent kodunuzu Think4Ever Platformuna getirin"
+      },
       "title": "Eğitimler",
       "designInThink": {
         "title": "Think'te Tasarlayın, Claude'da Kodlayın",
@@ -1867,6 +1875,16 @@
         "tag": "Taşıma",
         "text": "Think4Ever artık **Anything** uygulamalarının kolay taşınmasını destekliyor",
         "link": "/tutorials/move-your-anything-app-to-think4ever/"
+      },
+      {
+        "tag": "Taşıma",
+        "text": "Think4Ever artık **Lovable** uygulamalarının kolay taşınmasını destekliyor",
+        "link": "/tutorials/move-your-lovable-app-to-think4ever/"
+      },
+      {
+        "tag": "Taşıma",
+        "text": "Think4Ever artık **Emergent** uygulamalarının kolay taşınmasını destekliyor",
+        "link": "/tutorials/move-your-emergent-app-to-think4ever/"
       },
       {
         "tag": "Taşıma",

@@ -1,5 +1,4 @@
 ---
-unlisted: true
 title: 'Как да преместите Emergent приложение и направите Hardening'
 seoTitle: "Преместване на Emergent приложение в Think4Ever: Hardening"
 date: '2026-12-09'

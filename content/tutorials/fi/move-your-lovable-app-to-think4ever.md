@@ -1,5 +1,4 @@
 ---
-unlisted: true
 title: 'Näin siirrätte Lovable-sovelluksen ja kovennatte sen'
 seoTitle: "Lovable-sovellus Think4Everiin: tuotantoon kovennus"
 date: '2026-12-04'

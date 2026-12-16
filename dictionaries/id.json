@@ -138,6 +138,14 @@
       "versionControlDesc": "14 - Hubungkan repositori dan bekerja dengan branch."
     },
     "tutorialsMenu": {
+      "moveLovableApp": {
+        "title": "Pindahkan Aplikasi Lovable Anda ke Think4Ever dan buat laporan Production Hardening",
+        "desc": "Pindahkan proyek Lovable Anda, termasuk hosting"
+      },
+      "moveEmergentApp": {
+        "title": "Pindahkan Aplikasi Emergent Anda ke Think4Ever dan buat laporan Production Hardening",
+        "desc": "Bawa kode Emergent Anda ke Platform Think4Ever"
+      },
       "title": "Tutorial",
       "designInThink": {
         "title": "Merancang di Think, Mengkode di Claude",
@@ -1867,6 +1875,16 @@
         "tag": "Migrasi",
         "text": "Think4Ever kini mendukung migrasi mudah untuk aplikasi **Anything**",
         "link": "/tutorials/move-your-anything-app-to-think4ever/"
+      },
+      {
+        "tag": "Migrasi",
+        "text": "Think4Ever kini mendukung migrasi mudah untuk aplikasi **Lovable**",
+        "link": "/tutorials/move-your-lovable-app-to-think4ever/"
+      },
+      {
+        "tag": "Migrasi",
+        "text": "Think4Ever kini mendukung migrasi mudah untuk aplikasi **Emergent**",
+        "link": "/tutorials/move-your-emergent-app-to-think4ever/"
       },
       {
         "tag": "Migrasi",

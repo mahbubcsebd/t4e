@@ -1,5 +1,4 @@
 ---
-unlisted: true
 title: "কীভাবে: আপনার Lovable অ্যাপ Think4Ever-এ সরিয়ে Production Hardening রিপোর্ট তৈরি করবেন"
 seoTitle: "Lovable অ্যাপ Think4Ever-এ সরান: Production Hardening"
 date: '2026-12-04'

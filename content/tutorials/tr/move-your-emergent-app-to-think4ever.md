@@ -1,5 +1,4 @@
 ---
-unlisted: true
 title: "Nasıl Yapılır: Emergent Uygulamanızı Think4Ever'a Taşıyın ve Production Hardening Raporu Oluşturun"
 seoTitle: "Emergent Uygulamanızı Think4Ever'a Taşıyın ve Sağlamlaştırın"
 date: "2026-12-09"

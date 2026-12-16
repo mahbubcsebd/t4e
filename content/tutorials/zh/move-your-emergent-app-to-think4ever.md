@@ -1,5 +1,4 @@
 ---
-unlisted: true
 title: "操作指南：将您的 Emergent 应用迁移到 Think4Ever 并生成 Production Hardening 报告"
 seoTitle: "将 Emergent 应用迁移到 Think4Ever：Production Hardening"
 date: '2026-12-09'

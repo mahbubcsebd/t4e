@@ -138,6 +138,14 @@
       "versionControlDesc": "14 - Conecte um repositório e trabalhe com branches."
     },
     "tutorialsMenu": {
+      "moveLovableApp": {
+        "title": "Migre seu app do Lovable para a Think4Ever e gere um relatório de Production Hardening",
+        "desc": "Traga seu projeto do Lovable, com hospedagem incluída"
+      },
+      "moveEmergentApp": {
+        "title": "Migre seu app do Emergent para a Think4Ever e gere um relatório de Production Hardening",
+        "desc": "Traga seu código do Emergent para a plataforma Think4Ever"
+      },
       "title": "Tutoriais",
       "designInThink": {
         "title": "Projete no Think, Programe no Claude",
@@ -1867,6 +1875,16 @@
         "tag": "Migrar",
         "text": "A Think4Ever agora oferece migração simples para apps **Anything**",
         "link": "/tutorials/move-your-anything-app-to-think4ever/"
+      },
+      {
+        "tag": "Migrar",
+        "text": "A Think4Ever agora oferece migração simples para apps **Lovable**",
+        "link": "/tutorials/move-your-lovable-app-to-think4ever/"
+      },
+      {
+        "tag": "Migrar",
+        "text": "A Think4Ever agora oferece migração simples para apps **Emergent**",
+        "link": "/tutorials/move-your-emergent-app-to-think4ever/"
       },
       {
         "tag": "Migrar",

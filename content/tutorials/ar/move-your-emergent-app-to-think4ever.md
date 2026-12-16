@@ -1,5 +1,4 @@
 ---
-unlisted: true
 title: 'كيفية نقل تطبيق Emergent الخاص بك إلى Think4Ever وإنشاء تقرير التحصين للإنتاج'
 seoTitle: "نقل تطبيق Emergent إلى Think4Ever والتحصين للإنتاج"
 date: '2026-12-09'

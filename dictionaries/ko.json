@@ -138,6 +138,14 @@
       "versionControlDesc": "14 - 리포지토리 연결 및 브랜치 작업."
     },
     "tutorialsMenu": {
+      "moveLovableApp": {
+        "title": "Lovable 앱을 Think4Ever로 이전하고 프로덕션 하드닝 보고서 생성하기",
+        "desc": "호스팅까지 포함해 Lovable 프로젝트 이전하기"
+      },
+      "moveEmergentApp": {
+        "title": "Emergent 앱을 Think4Ever로 이전하고 프로덕션 하드닝 보고서 생성하기",
+        "desc": "Emergent 코드를 Think4Ever 플랫폼으로 가져오기"
+      },
       "title": "튜토리얼",
       "designInThink": {
         "title": "Think에서 설계하고 Claude로 코딩하기",
@@ -1867,6 +1875,16 @@
         "tag": "마이그레이션",
         "text": "Think4Ever가 이제 **Anything** 앱의 간편한 이전을 지원합니다",
         "link": "/tutorials/move-your-anything-app-to-think4ever/"
+      },
+      {
+        "tag": "마이그레이션",
+        "text": "Think4Ever가 이제 **Lovable** 앱의 간편한 이전을 지원합니다",
+        "link": "/tutorials/move-your-lovable-app-to-think4ever/"
+      },
+      {
+        "tag": "마이그레이션",
+        "text": "Think4Ever가 이제 **Emergent** 앱의 간편한 이전을 지원합니다",
+        "link": "/tutorials/move-your-emergent-app-to-think4ever/"
       },
       {
         "tag": "마이그레이션",

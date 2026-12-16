@@ -1,5 +1,4 @@
 ---
-unlisted: true
 title: "Ինչպես. տեղափոխել Ձեր Emergent հավելվածը Think4Ever և ստեղծել Production Hardening հաշվետվություն"
 seoTitle: "Emergent հավելվածի տեղափոխում Think4Ever. Production Hardening"
 date: '2026-12-09'

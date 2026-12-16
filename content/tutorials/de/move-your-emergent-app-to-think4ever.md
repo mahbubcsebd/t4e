@@ -1,5 +1,4 @@
 ---
-unlisted: true
 title: 'Anleitung: Ihre Emergent-App zu Think4Ever umziehen und einen Production-Hardening-Bericht erstellen'
 seoTitle: 'Emergent-App umziehen und Production Hardening ausführen'
 date: '2026-12-09'

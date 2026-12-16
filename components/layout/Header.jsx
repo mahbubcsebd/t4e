@@ -352,6 +352,19 @@ export default function Header() {
     },
     {
       title: t(
+        'nav.tutorialsMenu.moveEmergentApp.title',
+        'Move Your Emergent App to Think4Ever and generate a Production Hardening report',
+      ),
+      desc: t(
+        'nav.tutorialsMenu.moveEmergentApp.desc',
+        'Bring your Emergent code into the Think4Ever Platform',
+      ),
+      highlightWord: 'Emergent',
+      href: '/tutorials/move-your-emergent-app-to-think4ever/',
+      icon: <Code className="w-4 h-4 text-foreground" />,
+    },
+    {
+      title: t(
         'nav.tutorialsMenu.moveAnythingApp.title',
         'Move Your Anything App to Think4Ever',
       ),
@@ -374,6 +387,19 @@ export default function Header() {
       ),
       href: '/tutorials/post-quantum-security-migration/',
       icon: <Shield className="w-4 h-4 text-foreground" />,
+    },
+    {
+      title: t(
+        'nav.tutorialsMenu.moveLovableApp.title',
+        'Move Your Lovable App to Think4Ever and generate a Production Hardening report',
+      ),
+      desc: t(
+        'nav.tutorialsMenu.moveLovableApp.desc',
+        'Bring your Lovable project over, hosting included',
+      ),
+      highlightWord: 'Lovable',
+      href: '/tutorials/move-your-lovable-app-to-think4ever/',
+      icon: <Code className="w-4 h-4 text-foreground" />,
     },
   ];
 

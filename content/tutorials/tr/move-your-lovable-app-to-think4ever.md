@@ -1,5 +1,4 @@
 ---
-unlisted: true
 title: "Nasıl Yapılır: Lovable Uygulamanızı Think4Ever'a Taşıyın ve Production Hardening raporu oluşturun"
 seoTitle: "Lovable Uygulamanızı Think4Ever'a Taşıyın: Production Hardening"
 date: "2026-12-04"

@@ -1,5 +1,4 @@
 ---
-unlisted: true
 title: 'Guide: Flytta din Lovable-app och skapa härdningsrapport'
 seoTitle: "Flytta Lovable-app till Think4Ever: Produktionshärdning"
 date: '2026-12-04'

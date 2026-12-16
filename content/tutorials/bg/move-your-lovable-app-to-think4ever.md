@@ -1,5 +1,4 @@
 ---
-unlisted: true
 title: 'Как да преместите Lovable приложение и направите Hardening'
 seoTitle: "Преместване на Lovable приложение в Think4Ever: Hardening"
 date: '2026-12-04'

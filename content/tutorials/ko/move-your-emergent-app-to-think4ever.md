@@ -1,5 +1,4 @@
 ---
-unlisted: true
 title: '방법: Emergent 앱을 Think4Ever로 이전하고 프로덕션 하드닝 보고서 생성하기'
 seoTitle: "Emergent 앱 Think4Ever 이전 및 프로덕션 하드닝 가이드"
 date: '2026-12-09'

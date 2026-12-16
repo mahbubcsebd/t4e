@@ -1,5 +1,4 @@
 ---
-unlisted: true
 title: "Útmutató: A Lovable-alkalmazás áthelyezése a Think4Ever-be, és Production Hardening jelentés készítése"
 seoTitle: "Lovable-alkalmazás áthelyezése: Production Hardening"
 date: "2026-12-04"

@@ -138,6 +138,14 @@
       "versionControlDesc": "14 - Підключіть репозиторій і працюйте з гілками."
     },
     "tutorialsMenu": {
+      "moveLovableApp": {
+        "title": "Перенесіть застосунок Lovable до Think4Ever і створіть звіт Production Hardening",
+        "desc": "Перенесіть свій проєкт Lovable разом із хостингом"
+      },
+      "moveEmergentApp": {
+        "title": "Перенесіть застосунок Emergent до Think4Ever і створіть звіт Production Hardening",
+        "desc": "Перенесіть свій код Emergent на платформу Think4Ever"
+      },
       "title": "Посібники",
       "designInThink": {
         "title": "Проєктуйте в Think, пишіть код у Claude",
@@ -1924,6 +1932,16 @@
         "tag": "Міграція",
         "text": "Think4Ever тепер підтримує просту міграцію застосунків **Anything**",
         "link": "/tutorials/move-your-anything-app-to-think4ever/"
+      },
+      {
+        "tag": "Міграція",
+        "text": "Think4Ever тепер підтримує просту міграцію застосунків **Lovable**",
+        "link": "/tutorials/move-your-lovable-app-to-think4ever/"
+      },
+      {
+        "tag": "Міграція",
+        "text": "Think4Ever тепер підтримує просту міграцію застосунків **Emergent**",
+        "link": "/tutorials/move-your-emergent-app-to-think4ever/"
       },
       {
         "tag": "Міграція",

@@ -138,6 +138,14 @@
       "versionControlDesc": "14 - Συνδέστε ένα αποθετήριο και δουλέψτε με κλάδους."
     },
     "tutorialsMenu": {
+      "moveLovableApp": {
+        "title": "Μεταφέρετε την εφαρμογή σας από το Lovable στο Think4Ever και δημιουργήστε αναφορά Production Hardening",
+        "desc": "Μεταφέρετε το έργο σας από το Lovable, μαζί με τη φιλοξενία"
+      },
+      "moveEmergentApp": {
+        "title": "Μεταφέρετε την εφαρμογή σας από το Emergent στο Think4Ever και δημιουργήστε αναφορά Production Hardening",
+        "desc": "Φέρτε τον κώδικά σας από το Emergent στην πλατφόρμα Think4Ever"
+      },
       "title": "Οδηγοί",
       "designInThink": {
         "title": "Σχεδιάστε στο Think, κωδικοποιήστε στο Claude",
@@ -1867,6 +1875,16 @@
         "tag": "Μεταφορά",
         "text": "Το Think4Ever υποστηρίζει πλέον εύκολη μεταφορά εφαρμογών **Anything**",
         "link": "/tutorials/move-your-anything-app-to-think4ever/"
+      },
+      {
+        "tag": "Μεταφορά",
+        "text": "Το Think4Ever υποστηρίζει πλέον εύκολη μεταφορά εφαρμογών **Lovable**",
+        "link": "/tutorials/move-your-lovable-app-to-think4ever/"
+      },
+      {
+        "tag": "Μεταφορά",
+        "text": "Το Think4Ever υποστηρίζει πλέον εύκολη μεταφορά εφαρμογών **Emergent**",
+        "link": "/tutorials/move-your-emergent-app-to-think4ever/"
       },
       {
         "tag": "Μεταφορά",

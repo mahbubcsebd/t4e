@@ -1,5 +1,4 @@
 ---
-unlisted: true
 title: 'Cómo: Mover tu aplicación de Lovable a Think4Ever y generar un informe de Production Hardening'
 seoTitle: "Mover tu app de Lovable a Think4Ever: Production Hardening"
 date: '2026-12-04'

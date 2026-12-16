@@ -1,5 +1,4 @@
 ---
-unlisted: true
 title: 'Sådan flytter og hærder du din Emergent-app i Think4Ever'
 seoTitle: "Flyt din Emergent-app til Think4Ever: Produktionshærdning"
 date: '2026-12-09'

@@ -138,6 +138,14 @@
       "versionControlDesc": "14 - रिपॉजिटरी जोड़ें और ब्रांच के साथ काम करें।"
     },
     "tutorialsMenu": {
+      "moveLovableApp": {
+        "title": "अपना Lovable ऐप Think4Ever पर लाएँ और Production Hardening रिपोर्ट बनाएँ",
+        "desc": "होस्टिंग सहित अपना Lovable प्रोजेक्ट ले आएँ"
+      },
+      "moveEmergentApp": {
+        "title": "अपना Emergent ऐप Think4Ever पर लाएँ और Production Hardening रिपोर्ट बनाएँ",
+        "desc": "अपना Emergent कोड Think4Ever प्लेटफ़ॉर्म पर लाएँ"
+      },
       "title": "ट्यूटोरियल",
       "designInThink": {
         "title": "Think में डिज़ाइन करें, Claude में कोड करें",
@@ -1867,6 +1875,16 @@
         "tag": "माइग्रेट",
         "text": "Think4Ever अब **Anything** ऐप्स के आसान माइग्रेशन का समर्थन करता है",
         "link": "/tutorials/move-your-anything-app-to-think4ever/"
+      },
+      {
+        "tag": "माइग्रेट",
+        "text": "Think4Ever अब **Lovable** ऐप्स के आसान माइग्रेशन का समर्थन करता है",
+        "link": "/tutorials/move-your-lovable-app-to-think4ever/"
+      },
+      {
+        "tag": "माइग्रेट",
+        "text": "Think4Ever अब **Emergent** ऐप्स के आसान माइग्रेशन का समर्थन करता है",
+        "link": "/tutorials/move-your-emergent-app-to-think4ever/"
       },
       {
         "tag": "माइग्रेट",

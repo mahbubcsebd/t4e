@@ -1,5 +1,4 @@
 ---
-unlisted: true
 title: "Cara: Memindahkan Aplikasi Emergent Anda ke Think4Ever dan membuat laporan Production Hardening"
 seoTitle: "Pindahkan Aplikasi Emergent ke Think4Ever: Production Hardening"
 date: "2026-12-09"

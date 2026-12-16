@@ -138,6 +138,14 @@
       "versionControlDesc": "14 - Kết nối kho lưu trữ và làm việc với các nhánh."
     },
     "tutorialsMenu": {
+      "moveLovableApp": {
+        "title": "Chuyển ứng dụng Lovable sang Think4Ever và tạo báo cáo Production Hardening",
+        "desc": "Mang dự án Lovable của bạn sang, gồm cả lưu trữ"
+      },
+      "moveEmergentApp": {
+        "title": "Chuyển ứng dụng Emergent sang Think4Ever và tạo báo cáo Production Hardening",
+        "desc": "Đưa mã Emergent của bạn vào nền tảng Think4Ever"
+      },
       "title": "Hướng dẫn",
       "designInThink": {
         "title": "Thiết kế trên Think, lập trình trên Claude",
@@ -1867,6 +1875,16 @@
         "tag": "Chuyển đổi",
         "text": "Think4Ever hiện hỗ trợ chuyển đổi dễ dàng các ứng dụng **Anything**",
         "link": "/tutorials/move-your-anything-app-to-think4ever/"
+      },
+      {
+        "tag": "Chuyển đổi",
+        "text": "Think4Ever hiện hỗ trợ chuyển đổi dễ dàng các ứng dụng **Lovable**",
+        "link": "/tutorials/move-your-lovable-app-to-think4ever/"
+      },
+      {
+        "tag": "Chuyển đổi",
+        "text": "Think4Ever hiện hỗ trợ chuyển đổi dễ dàng các ứng dụng **Emergent**",
+        "link": "/tutorials/move-your-emergent-app-to-think4ever/"
       },
       {
         "tag": "Chuyển đổi",
