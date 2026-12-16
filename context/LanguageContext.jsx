@@ -66,10 +66,19 @@ export function LanguageProvider({ children, lang = DEFAULT_LANG, dictionary = e
   const language = lang;
   const locale = getLocale(language);
 
+  // The root (English) provider must not write here: parent effects run after
+  // child effects, so it would undo the lang/dir of the nested [lang] provider.
   useEffect(() => {
-    document.documentElement.lang = locale.htmlLang;
-    document.documentElement.dir = locale.dir;
-  }, [locale]);
+    if (language === DEFAULT_LANG) return undefined;
+    const root = document.documentElement;
+    root.lang = locale.htmlLang;
+    root.dir = locale.dir;
+    return () => {
+      const fallback = getLocale(DEFAULT_LANG);
+      root.lang = fallback.htmlLang;
+      root.dir = fallback.dir;
+    };
+  }, [language, locale]);
 
   const value = useMemo(() => {
     const setLanguage = async (target) => {

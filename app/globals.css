@@ -445,8 +445,9 @@ mark {
   font-weight: 500;
   text-decoration: none;
 }
-.news-arrow { margin-left: 8px; color: #64748b; transition: transform 0.25s ease; }
+.news-arrow { margin-inline-start: 8px; color: #64748b; transition: transform 0.25s ease; }
 a.news-item:hover .news-arrow { transform: translateX(3px); color: #ff7a1a; }
+[dir="rtl"] a.news-item:hover .news-arrow { transform: translateX(-3px); }
 a.news-item:hover,
 a.news-item:hover b { color: #ff7a1a; }
 a.news-item:hover .news-text {

@@ -83,7 +83,7 @@ function NewsItem({ item, language, isHidden }) {
       tabIndex={isHidden ? -1 : undefined}
     >
       {content}
-      <span className="news-arrow" aria-hidden="true">
+      <span className="news-arrow rtl:-scale-x-100" aria-hidden="true">
         →
       </span>
     </a>

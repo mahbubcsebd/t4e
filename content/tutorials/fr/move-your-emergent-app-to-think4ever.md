@@ -1,584 +1,391 @@
 ---
-title: "Comment : transférer votre app Emergent vers Think4Ever et générer un rapport Production Hardening"
-seoTitle: "Transférer votre app Emergent et l'auditer (Think4Ever)"
-date: "2026-12-09"
-description: "Transférez votre application Emergent vers Think4Ever, connectez MongoDB, publiez en HTTPS et lancez un audit Production Hardening."
+title: 'Transférez votre application Emergent vers Think4Ever et obtenez un rapport Production Hardening'
+seoTitle: 'De Emergent à Think4Ever : Production Hardening'
+date: '2026-12-17'
+description: 'Exportez le code de votre application Emergent, importez-le dans Think4Ever et obtenez un rapport Production Hardening : score, constats sourcés et correctifs.'
 author: "Sunil"
 category: "Migration"
-readTime: "11 min de lecture"
+readTime: "6 min de lecture"
 hideThumbnail: true
 ---
 
 <section>
-<h2 class="text-2xl font-bold text-gray-900 mb-4">Vue d'ensemble</h2>
+<p class="mt-4">Exportez votre code une fois, importez-le une fois et laissez neuf agents relecteurs le vérifier. Vous obtenez un score de préparation, un verdict pour chaque contrôle et les fichiers à l'origine de chaque constat.</p>
 
-<p class="mt-4">Vous pouvez désormais transférer une application construite avec Emergent vers Think4Ever. Il s'agit d'une application web dotée de son propre serveur et d'une base de données MongoDB. <strong>Vous apportez le code, indiquez l'adresse de votre propre base de données et cliquez sur Publish.</strong> Environ une minute plus tard, l'application est en ligne à sa propre adresse, avec ses pages et son serveur réunis, et vous la faites évoluer ici par la suite.</p>
-
-<p class="mt-4">Ce guide suit un exemple concret, un tableau de tâches pour une équipe.</p>
-
-<div class="mt-6 rounded-xl border border-[#1D63E0]/20 bg-[#1D63E0]/5 p-5 text-gray-800">
-<p><strong>Ce dont vous avez besoin :</strong> le code de votre application dans un dépôt GitHub (Emergent l'y enregistre) et votre propre base de données MongoDB. Une offre gratuite sur MongoDB Atlas suffit.</p>
+<figure class="my-10">
+<div class="w-full max-w-full mx-auto overflow-hidden rounded-xl border border-gray-100 shadow-sm">
+<img src="/images/tutorials/hardening/report-summary.png" width="1511" height="636" alt="Synthèse de préparation à la production d&#x27;un rapport d&#x27;exemple : score 33, note E, avec 14 échecs, 20 avertissements, 2 réussites et 3 non applicables" class="w-full h-auto" />
 </div>
+</figure>
+
 </section>
 
 <section>
-<h2 class="text-2xl font-bold text-gray-900 mb-4 mt-10">Ce que Think4Ever fait automatiquement</h2>
+<h2 class="text-2xl font-bold text-gray-900 mb-4 mt-10">Avant de commencer</h2>
 
 <ul class="list-disc pl-6 mt-4 space-y-2">
-<li>Reconnaît que l'application a été créée avec Emergent, avec sa partie web et sa partie serveur.</li>
-<li>Identifie les paquets réellement utilisés par la partie serveur et installe ceux-ci.</li>
-<li>Exécute la partie serveur à la même adresse que les pages, comme elle fonctionnait dans Emergent.</li>
-<li>Choisit le nom de la base de données et génère le secret avec lequel l'application signe ses sessions de connexion.</li>
-<li>Vérifie l'adresse de votre base de données avant de lancer la moindre compilation.</li>
-<li>Compile l'application, lui attribue une adresse en HTTPS et la met en ligne.</li>
-<li>Interroge l'application publiée pour vérifier que sa partie serveur a démarré et que la base de données répond, puis vous informe du résultat.</li>
+<li>Un projet Emergent avec une offre payante. Avec l'offre gratuite, Emergent affiche les fichiers mais ne vous les remet pas.</li>
+<li>Un compte GitHub</li>
+<li>Un compte Think4Ever. <a href="/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">Inscrivez-vous sur think4ever.com</a>. L'offre gratuite, Think Free, n'a pas de frais de plateforme et comprend 500 crédits et un projet, utilisé avec votre propre clé d'IA.</li>
 </ul>
 
-<p class="mt-4">Créez un compte Think4Ever sur <a href="/fr/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">think4ever.com</a> avant de commencer.</p>
 </section>
 
 <section>
-<h2 class="text-2xl font-bold text-gray-900 mb-4 mt-10">Ce qui est transféré et ce qui reste sur place</h2>
+<h2 class="text-2xl font-bold text-gray-900 mb-4 mt-10">Ce qui est transféré</h2>
 
-<p class="mt-4">Certaines parties de votre application suivent le code. D'autres restent dans Emergent, et vous les remplacez par vos propres services.</p>
+<p class="mt-4">Uniquement votre code : la partie web en React et le serveur en Python. Il n'est pas nécessaire de configurer une base MongoDB pour obtenir le rapport.</p>
+<p class="mt-4">Les enregistrements, les fichiers téléversés, la clé d'IA d'Emergent et la page de connexion d'Emergent restent chez Emergent.</p>
 
-<div class="overflow-x-auto mt-6 mb-8 border border-gray-200 rounded-lg">
-<table class="w-full text-left border-collapse">
-<thead>
-<tr class="bg-gray-50 border-b border-gray-200">
-<th class="py-3 px-4 font-semibold text-gray-900 border-r border-gray-200 w-2/5"><strong>Élément de votre app</strong></th>
-<th class="py-3 px-4 font-semibold text-gray-900"><strong>Après la migration</strong></th>
-</tr>
-</thead>
-<tbody class="divide-y divide-gray-200">
-<tr>
-<td class="py-3 px-4 text-gray-800 border-r border-gray-200">Le code de l'application, partie web et partie serveur</td>
-<td class="py-3 px-4 text-gray-800">Dans votre projet Think4Ever. Vous le modifiez ici désormais.</td>
-</tr>
-<tr>
-<td class="py-3 px-4 text-gray-800 border-r border-gray-200">La base de données</td>
-<td class="py-3 px-4 text-gray-800">Votre propre base de données MongoDB. L'application y configure d'elle-même ce dont elle a besoin.</td>
-</tr>
-<tr>
-<td class="py-3 px-4 text-gray-800 border-r border-gray-200">Les données et fichiers importés dans Emergent</td>
-<td class="py-3 px-4 text-gray-800">Ils restent sur place : Emergent ne permet pas d'accéder à sa base de données depuis l'extérieur. La nouvelle base démarre vide.</td>
-</tr>
-<tr>
-<td class="py-3 px-4 text-gray-800 border-r border-gray-200">La clé IA d'Emergent</td>
-<td class="py-3 px-4 text-gray-800">Elle ne fonctionne qu'à l'intérieur d'Emergent. Vous saisissez votre propre clé du service d'IA utilisé par votre application ; la fenêtre indique lequel.</td>
-</tr>
-<tr>
-<td class="py-3 px-4 text-gray-800 border-r border-gray-200">Connexion via la page propre d'Emergent</td>
-<td class="py-3 px-4 text-gray-800">Cette page appartient à Emergent et n'est pas transférée. Demandez à l'agent ici d'ajouter votre propre système de connexion.</td>
-</tr>
-</tbody>
-</table>
-</div>
 </section>
 
 <section>
-<h2 class="text-2xl font-bold text-gray-900 mb-4 mt-10">Étape 1 : Sortir le code d'Emergent</h2>
+<h2 class="text-2xl font-bold text-gray-900 mb-4 mt-10">Étape 1 : sortir le code de Emergent</h2>
 
-<p class="mt-4">Emergent transmet l'ensemble du projet via GitHub. Vous n'avez à le faire qu'une seule fois.</p>
-
-<ol class="list-decimal pl-6 mt-4 space-y-4">
-<li>Dans Emergent, ouvrez votre projet. Cliquez sur le bouton <strong>+</strong> en bas à gauche de la zone de message et choisissez <strong>Save to GitHub</strong>.</li>
+<ol class="list-decimal pl-6 mt-4 space-y-2">
+<li>Dans Emergent, ouvrez votre projet.</li>
+<li>Cliquez sur <strong>+</strong> en bas à gauche de la zone de message et choisissez <strong>Save to GitHub</strong>.</li>
+<li>Autorisez Emergent à utiliser votre compte GitHub, choisissez ou créez un dépôt, puis cliquez sur <strong>Save</strong>. Notez la branche si elle vous est demandée.</li>
+<li>Ouvrez le dépôt sur GitHub. S'il est <strong>public</strong>, copiez son adresse. S'il est <strong>privé</strong>, choisissez <strong>Code → Download ZIP</strong>.</li>
 </ol>
-
-<figure class="my-10">
-<div class="w-full md:max-w-[640px] mx-auto overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/emergent/emergent-1.jpg" alt="Le menu + dans Emergent avec Save to GitHub" class="w-full h-auto" />
-</div>
-</figure>
-
-<ol class="list-decimal pl-6 mt-4 space-y-4" start="2">
-<li>Autorisez Emergent à accéder à votre compte GitHub, choisissez ou créez un dépôt et cliquez sur <strong>Save</strong>.</li>
-</ol>
-
-<p class="mt-4">Le dépôt est maintenant dans votre compte GitHub. Vous aurez besoin de son adresse à l'étape 3. Si vous préférez un fichier, ouvrez le dépôt sur GitHub et choisissez <strong>Code</strong>, puis <strong>Download ZIP</strong>.</p>
-
-<div class="mt-6 rounded-xl border border-[#1D63E0]/20 bg-[#1D63E0]/5 p-5 text-gray-800">
-<p><strong>Save to GitHub</strong> fait partie des offres payantes d'Emergent. Sur l'offre gratuite, Emergent affiche les fichiers mais ne permet pas de les exporter.</p>
-</div>
-</section>
-
-<section>
-<h2 class="text-2xl font-bold text-gray-900 mb-4 mt-10">Étape 2 : Créer une base de données</h2>
-
-<p class="mt-4">Dans Emergent, la base de données de votre application est hébergée par Emergent. Ici, l'application utilise une base MongoDB qui vous appartient. Si vous en avez déjà une, récupérez sa chaîne de connexion et passez directement à l'étape 3. Sinon, en créer une gratuitement prend quelques minutes :</p>
-
-<ol class="list-decimal pl-6 mt-4 space-y-4">
-<li>Sur <a href="https://cloud.mongodb.com" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">cloud.mongodb.com</a>, créez un compte et un cluster, et choisissez <strong>Free</strong>. MongoDB Atlas crée un utilisateur de base de données pour vous et n'affiche son mot de passe qu'une seule fois : conservez-le.</li>
-</ol>
-
-<ol class="list-decimal pl-6 mt-4 space-y-4" start="2">
-<li>Ouvrez <strong>Network Access</strong>, cliquez sur <strong>Add IP Address</strong>, saisissez <code>0.0.0.0/0</code> et cliquez sur <strong>Confirm</strong>. Votre application s'exécute sur un hébergeur sans adresses IP fixes ; la base doit donc accepter les connexions de partout, protégée par le nom d'utilisateur et le mot de passe.</li>
-</ol>
-
-<figure class="my-10">
-<div class="w-full md:max-w-[560px] mx-auto overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/emergent/emergent-2.jpg" alt="Add IP Access List Entry dans MongoDB Atlas avec 0.0.0.0/0" class="w-full h-auto" />
-</div>
-</figure>
-
-<ol class="list-decimal pl-6 mt-4 space-y-4" start="3">
-<li>Ouvrez votre cluster, cliquez sur <strong>Connect</strong>, choisissez <strong>Drivers</strong> et copiez la chaîne de connexion. Remplacez <code>&lt;db_password&gt;</code> par le mot de passe de l'utilisateur de la base de données.</li>
-</ol>
-
-<figure class="my-10">
-<div class="w-full md:max-w-[560px] mx-auto overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/emergent/emergent-3.jpg" alt="Connexion au cluster avec la chaîne Drivers" class="w-full h-auto" />
-</div>
-</figure>
-</section>
-
-<section>
-<h2 class="text-2xl font-bold text-gray-900 mb-4 mt-10">Étape 3 : Importer le code dans Think4Ever</h2>
-
-<ol class="list-decimal pl-6 mt-4 space-y-4">
-<li>Dans Think4Ever, cliquez sur <strong>Create New Project</strong>. Sur le premier écran, choisissez <strong>Analyze existing code</strong>.</li>
-</ol>
-
-<figure class="my-10">
-<div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/emergent/emergent-4.jpg" alt="Choisir Analyze existing code" class="w-full h-auto" />
-</div>
-</figure>
-
-<ol class="list-decimal pl-6 mt-4 space-y-4" start="2">
-<li>Choisissez d'où provient le code : <strong>Public GitHub URL</strong>, <strong>Connect a repository</strong> pour un dépôt privé, ou <strong>Upload a ZIP</strong>.</li>
-</ol>
-
-<figure class="my-10">
-<div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/emergent/emergent-5.jpg" alt="Choisir la provenance du code" class="w-full h-auto" />
-</div>
-</figure>
-
-<ol class="list-decimal pl-6 mt-4 space-y-4" start="3">
-<li>Collez l'adresse du dépôt ou sélectionnez le ZIP, puis cliquez sur <strong>Import</strong>. L'importation prend quelques secondes.</li>
-</ol>
-
-<figure class="my-10">
-<div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/emergent/emergent-6.jpg" alt="Importer votre projet sous forme de ZIP" class="w-full h-auto" />
-</div>
-</figure>
-</section>
-
-<section>
-<h2 class="text-2xl font-bold text-gray-900 mb-4 mt-10">Étape 4 : Publier</h2>
-
-<p class="mt-4">Une fois le code importé, la fenêtre <strong>Publish App</strong> s'ouvre automatiquement. La première ligne indique ce qu'elle a détecté : une application React avec un serveur Python, créée avec Emergent, avec MongoDB. En dessous, la fenêtre précise ce qui n'est pas repris. Elle ne demande qu'une chose.</p>
-
-<figure class="my-10">
-<div class="w-full md:max-w-[640px] mx-auto overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/emergent/emergent-7.jpg" alt="Fenêtre Publish App avant la saisie de la chaîne de connexion" class="w-full h-auto" />
-</div>
-</figure>
-
-<ol class="list-decimal pl-6 mt-4 space-y-4">
-<li>Choisissez l'adresse. Un nom est déjà prérempli ; modifiez-le si vous le souhaitez. La ligne sous le champ indique immédiatement si l'adresse est disponible.</li>
-</ol>
-
-<ol class="list-decimal pl-6 mt-4 space-y-4" start="2">
-<li>Collez la chaîne de connexion de l'étape 2 dans <strong>MongoDB connection string</strong>. Elle est transmise directement à l'environnement où s'exécute votre application ; Think4Ever ne la conserve pas.</li>
-</ol>
-
-<ol class="list-decimal pl-6 mt-4 space-y-4" start="3">
-<li>Cliquez sur <strong>Publish</strong>.</li>
-</ol>
-
-<figure class="my-10">
-<div class="w-full md:max-w-[640px] mx-auto overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/emergent/emergent-8.jpg" alt="Fenêtre Publish App avec la chaîne de connexion saisie" class="w-full h-auto" />
-</div>
-</figure>
-
-<p class="mt-4">La chaîne de connexion est contrôlée avant toute compilation. Si le texte générique du mot de passe est encore présent, ou s'il s'agit de l'adresse interne qu'Emergent utilisait sur sa propre machine, la fenêtre le signale aussitôt et rien n'est publié.</p>
-
-<p class="mt-4">La fenêtre affiche chaque étape. Cela prend environ une minute. Vous pouvez fermer la fenêtre ; la publication continue.</p>
-
-<figure class="my-10">
-<div class="w-full md:max-w-[640px] mx-auto overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/emergent/emergent-9.jpg" alt="Progression de la publication : préparation, lecture, envoi, compilation, mise en ligne" class="w-full h-auto" />
-</div>
-</figure>
-</section>
-
-<section>
-<h2 class="text-2xl font-bold text-gray-900 mb-4 mt-10">Étape 5 : Votre application est en ligne</h2>
-
-<p class="mt-4">La fenêtre affiche l'adresse. Dessous, Think4Ever indique ce qu'il a constaté en interrogeant l'application publiée : la partie serveur répond, tout comme sa base de données.</p>
-
-<figure class="my-10">
-<div class="w-full md:max-w-[640px] mx-auto overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/emergent/emergent-10.jpg" alt="L'application est en ligne et son serveur ainsi que sa base répondent" class="w-full h-auto" />
-</div>
-</figure>
-
-<p class="mt-4">Si la base de données ne répond pas, ce même emplacement indique pourquoi et ce qu'il faut modifier, le plus souvent la règle de l'étape 2 sous <strong>Network Access</strong> ou le mot de passe dans la chaîne de connexion.</p>
-
-<figure class="my-10">
-<div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/emergent/emergent-11.jpg" alt="Le tableau de tâches à sa nouvelle adresse" class="w-full h-auto" />
-</div>
-<figcaption class="text-center text-sm text-gray-500 mt-2">L'application à sa nouvelle adresse.</figcaption>
-</figure>
-</section>
-
-<section>
-<h2 class="text-2xl font-bold text-gray-900 mb-4 mt-10">Étape 6 : Modifier l'application</h2>
-
-<p class="mt-4">Cliquez sur le bouton <strong>Dev Mode</strong>. Les fichiers de votre application s'affichent à droite, la discussion avec l'agent développeur à gauche, et le haut de la page indique où l'application est en ligne.</p>
-
-<figure class="my-10">
-<div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/emergent/emergent-12.jpg" alt="Dev Mode avec la discussion de l'agent développeur et les fichiers de l'application" class="w-full h-auto" />
-</div>
-</figure>
-
-<p class="mt-4">Demandez une modification avec vos propres mots, comme vous le faisiez dans Emergent. Indiquez la modification et le souhait de la mettre en ligne dans un seul message :</p>
-
-<blockquote class="border-l-4 border-[#314865] bg-[#314865]/5 py-2 px-6 rounded-r-lg text-gray-900 font-medium not-italic my-6">
-<p>Ajoute une priorité aux tâches : Low, Normal ou High. Permets de la choisir lors de l'ajout d'une tâche (Normal par défaut), enregistre-la avec la tâche et affiche-la à côté du responsable dans la liste. Mets ensuite à jour l'application en ligne.</p>
-</blockquote>
-
-<p class="mt-4">L'agent montre d'abord ce qu'il va faire. <strong>Rien ne change tant que vous ne cliquez pas sur Confirm &amp; Apply.</strong></p>
-
-<figure class="my-10">
-<div class="w-full md:max-w-[480px] mx-auto overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/emergent/emergent-13.jpg" alt="Le plan de l'agent avec Confirm & Apply" class="w-full h-auto" />
-</div>
-</figure>
-
-<p class="mt-4">Ensuite, il modifie le code et met à jour l'application en ligne. Cette modification a touché les deux parties de l'application : la partie serveur enregistre désormais la priorité avec chaque tâche, et la partie web la demande et l'affiche. Dans cet exemple, cela a pris environ deux minutes.</p>
-
-<figure class="my-10">
-<div class="w-full md:max-w-[520px] mx-auto overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/emergent/emergent-14.jpg" alt="L'agent rapporte les modifications sur la partie serveur et la partie web" class="w-full h-auto" />
-</div>
-</figure>
-
-<figure class="my-10">
-<div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/emergent/emergent-15.jpg" alt="Le tableau de tâches avec le nouveau champ de priorité" class="w-full h-auto" />
-</div>
-<figcaption class="text-center text-sm text-gray-500 mt-2">L'application à son adresse, avec la modification.</figcaption>
-</figure>
-
-<p class="mt-4">Si vous demandez une modification sans demander sa mise en ligne, l'agent modifie uniquement le code. Mettez-la en ligne plus tard avec <strong>Update the app</strong>.</p>
-</section>
-
-<section>
-<h2 class="text-2xl font-bold text-gray-900 mb-4 mt-10">Étape 7 : Tester l'application</h2>
-
-<p class="mt-4">Demandez dans la même discussion :</p>
-
-<blockquote class="border-l-4 border-[#314865] bg-[#314865]/5 py-2 px-6 rounded-r-lg text-gray-900 font-medium not-italic my-6">
-<p>Teste l'application en ligne : ajoute une tâche intitulée « Appeler le fournisseur », responsable « Anna », n'importe quelle échéance et priorité High. Vérifie qu'elle apparaît dans la liste avec sa priorité, puis marque-la comme terminée et vérifie qu'elle est comptabilisée sous Done.</p>
-</blockquote>
-
-<p class="mt-4">L'agent testeur ouvre votre application publiée dans son propre navigateur, clique à travers les écrans comme le ferait un utilisateur et rapporte ce qui fonctionne et ce qui ne fonctionne pas. Chaque anomalie détectée est enregistrée comme un ticket que vous pouvez confier à l'agent développeur.</p>
-
-<figure class="my-10">
-<div class="w-full md:max-w-[520px] mx-auto overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/emergent/emergent-16.jpg" alt="L'agent testeur parcourt l'application en ligne et présente son rapport" class="w-full h-auto" />
-</div>
-</figure>
-
-<p class="mt-4">Le testeur travaille sur l'application qui est en ligne : publiez donc toute modification avant de demander un test.</p>
-</section>
-
-<section>
-<h2 class="text-2xl font-bold text-gray-900 mb-4 mt-10">Étape 8 : Démarrer, arrêter et mettre à jour</h2>
-
-<p class="mt-4">Tout se trouve dans une seule fenêtre, <strong>Publish App</strong>. En Dev Mode, elle est dans le menu <strong>Run</strong> ; en Design Mode, sous <strong>MCP &amp; Tools</strong>.</p>
-
-<div class="overflow-x-auto mt-6 mb-8 border border-gray-200 rounded-lg">
-<table class="w-full text-left border-collapse">
-<thead>
-<tr class="bg-gray-50 border-b border-gray-200">
-<th class="py-3 px-4 font-semibold text-gray-900 border-r border-gray-200 w-2/5"><strong>Vous voulez</strong></th>
-<th class="py-3 px-4 font-semibold text-gray-900"><strong>Faites ceci</strong></th>
-</tr>
-</thead>
-<tbody class="divide-y divide-gray-200">
-<tr>
-<td class="py-3 px-4 text-gray-800 border-r border-gray-200">Démarrer l'application (la mettre en ligne)</td>
-<td class="py-3 px-4 text-gray-800">Cliquez sur <strong>Publish</strong></td>
-</tr>
-<tr>
-<td class="py-3 px-4 text-gray-800 border-r border-gray-200">Mettre en ligne une modification du code</td>
-<td class="py-3 px-4 text-gray-800">Cliquez sur <strong>Update the app</strong>, ou demandez à l'agent : « mets à jour l'application en ligne »</td>
-</tr>
-<tr>
-<td class="py-3 px-4 text-gray-800 border-r border-gray-200">Arrêter l'application</td>
-<td class="py-3 px-4 text-gray-800">Cliquez sur <strong>Take offline</strong></td>
-</tr>
-<tr>
-<td class="py-3 px-4 text-gray-800 border-r border-gray-200">La redémarrer après un arrêt</td>
-<td class="py-3 px-4 text-gray-800">Collez à nouveau la chaîne de connexion et cliquez sur <strong>Publish</strong>. L'adresse et le nom de la base sont mémorisés, vos données restent donc en place</td>
-</tr>
-<tr>
-<td class="py-3 px-4 text-gray-800 border-r border-gray-200">Revenir à un état antérieur des fichiers</td>
-<td class="py-3 px-4 text-gray-800">Cliquez sur <strong>Versions</strong> et choisissez celle voulue</td>
-</tr>
-<tr>
-<td class="py-3 px-4 text-gray-800 border-r border-gray-200">Voir pourquoi une mise à jour n'a pas abouti</td>
-<td class="py-3 px-4 text-gray-800">La fenêtre affiche la raison. <strong>Show the build log</strong> ouvre le journal complet</td>
-</tr>
-<tr>
-<td class="py-3 px-4 text-gray-800 border-r border-gray-200">Utiliser votre propre domaine</td>
-<td class="py-3 px-4 text-gray-800">Saisissez-le sous <strong>Your own domain</strong> et cliquez sur <strong>Connect</strong></td>
-</tr>
-<tr>
-<td class="py-3 px-4 text-gray-800 border-r border-gray-200">Changer la base de données ou la clé d'un autre service</td>
-<td class="py-3 px-4 text-gray-800"><strong>Settings</strong>, puis <strong>Save and update the app</strong></td>
-</tr>
-</tbody>
-</table>
-</div>
-
-<p class="mt-4"><strong>Take offline</strong> demande confirmation au préalable. L'adresse cesse de répondre au bout d'environ trente secondes. Votre projet, votre code et les données de votre base ne sont pas affectés.</p>
-
-<figure class="my-10">
-<div class="w-full md:max-w-[560px] mx-auto overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/emergent/emergent-17.jpg" alt="Confirmation Take the app offline?" class="w-full h-auto" />
-</div>
-</figure>
-
-<p class="mt-4">Pour redémarrer l'application, collez la chaîne de connexion et cliquez sur <strong>Publish</strong>. Think4Ever ne conserve pas la chaîne de connexion et la redemande donc une fois ; l'adresse est mémorisée.</p>
-
-<figure class="my-10">
-<div class="w-full md:max-w-[640px] mx-auto overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/emergent/emergent-18.jpg" alt="Publish App après mise hors ligne de l'application" class="w-full h-auto" />
-</div>
-</figure>
-</section>
-
-<section>
-<h2 class="text-2xl font-bold text-gray-900 mb-4 mt-10">Étape 9 : Ce qui fonctionne différemment ici</h2>
-
-<ul class="list-disc pl-6 mt-4 space-y-2">
-<li>La partie serveur de votre application s'exécute lorsqu'elle répond à une requête. Une tâche planifiée qu'elle exécutait sur sa propre minuterie ou une connexion persistante maintenue ouverte ne s'exécute pas ici ; la fenêtre vous le signale avant la publication si votre application en contient.</li>
-<li>Les fichiers que votre application enregistre sur le disque de son serveur sont temporaires ici. Les fichiers importés devant être conservés nécessitent un service de stockage ; l'agent peut en ajouter un.</li>
-<li>Toute clé lue par la partie serveur au démarrage apparaît dans la fenêtre sous forme d'un champ dédié. Saisissez-la avant de publier : sans elle, la partie serveur risque de ne pas démarrer, et la fenêtre nomme alors cette clé.</li>
-</ul>
-
-<p class="mt-4">Une partie serveur embarquant des bibliothèques très lourdes (apprentissage automatique, navigateur embarqué) peut être trop volumineuse pour s'exécuter ici. La fenêtre vous l'indique en précisant la taille.</p>
-</section>
-
-<section>
-<h2 class="text-2xl font-bold text-gray-900 mb-4 mt-10">Étape 10 : Durcir votre application pour la production</h2>
-
-<p class="mt-4">Votre application est en ligne et vous l'avez testée. Avant de communiquer l'adresse à de vrais utilisateurs, vérifiez que le code est prêt pour eux. Emergent vous a permis d'obtenir rapidement une application fonctionnelle ; Production Hardening vous indique ce qu'il faut pour l'exploiter de manière sûre et fiable.</p>
-
-<h3 class="text-xl font-bold text-gray-900 mb-3 mt-8">10.1 Ce que fait Production Hardening</h3>
-
-<p class="mt-4">Il analyse votre code par rapport à une liste de contrôle de préparation à la production couvrant neuf piliers : Security ; Configuration &amp; Environment ; Reliability &amp; Error Handling ; Data &amp; Database ; Observability ; Performance &amp; Scalability ; Build, Deploy &amp; Operations ; Testing &amp; Quality ; et Privacy &amp; Compliance. Vous obtenez trois éléments en retour :</p>
-
-<ul class="list-disc pl-6 mt-4 space-y-2">
-<li>un score et une note de préparation à la production,</li>
-<li>un verdict pour chaque vérification, accompagné des preuves trouvées dans votre code,</li>
-<li>des demandes de correction à confier à l'agent développeur de Think4Ever ou à votre propre agent de codage.</li>
-</ul>
 
 <figure class="my-10">
 <div class="w-full md:max-w-[760px] mx-auto overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/production-hardening-report.jpg" alt="Rapport Production Hardening : score de préparation, technologies détectées et premières vérifications du pilier Security" class="w-full h-auto" />
+<img src="/images/tutorials/emergent/emergent-save-to-github.png" width="1234" height="421" alt="Le menu + de la zone de message d&#x27;Emergent avec Save to GitHub repéré" class="w-full h-auto" />
+</div>
+<figcaption class="mt-3 text-sm text-center text-gray-500">Save to GitHub se trouve dans le menu + de la zone de message.</figcaption>
+</figure>
+
+</section>
+
+<section>
+<h2 class="text-2xl font-bold text-gray-900 mb-4 mt-10">Étape 2 : importer le code dans Think4Ever</h2>
+
+<ol class="list-decimal pl-6 mt-4 space-y-2">
+<li>Dans Think4Ever, créez un nouveau projet. Sur le premier écran, repérez <strong>Production hardening</strong> et choisissez <strong>Harden a project</strong>.</li>
+<li>Choisissez la provenance du code :
+<ul class="list-disc pl-6 mt-2 space-y-2">
+<li><strong>Public GitHub URL</strong> pour un dépôt public. Collez son adresse et choisissez la branche où vous avez enregistré.</li>
+<li><strong>Upload a ZIP</strong> pour un dépôt privé. Choisissez le ZIP de l'étape 1.</li>
+</ul>
+</li>
+<li>Cliquez sur <strong>Import</strong>.</li>
+</ol>
+
+<figure class="my-10">
+<div class="w-full max-w-full mx-auto overflow-hidden rounded-xl border border-gray-100 shadow-sm">
+<img src="/images/tutorials/emergent/think4ever-onboarding.png" width="1256" height="424" alt="Premier écran de Think4Ever avec la carte Production hardening repérée" class="w-full h-auto" />
+</div>
+<figcaption class="mt-3 text-sm text-center text-gray-500">Choisissez Production hardening, et non Analyze existing code.</figcaption>
+</figure>
+
+<figure class="my-10">
+<div class="w-full max-w-full mx-auto overflow-hidden rounded-xl border border-gray-100 shadow-sm">
+<img src="/images/tutorials/hardening/hardening-import-options.png" width="1512" height="684" alt="Choix de la base de code à durcir, avec Upload a ZIP et Public GitHub URL repérés" class="w-full h-auto" />
+</div>
+<figcaption class="mt-3 text-sm text-center text-gray-500">Choisissez le ZIP ou l'adresse GitHub publique.</figcaption>
+</figure>
+
+<figure class="my-10">
+<div class="w-full md:max-w-[640px] mx-auto overflow-hidden rounded-xl border border-gray-100 shadow-sm">
+<img src="/images/tutorials/emergent/upload-zip.png" width="852" height="330" alt="Téléversement du projet en ZIP, avec un fichier choisi et le bouton Import repéré" class="w-full h-auto" />
+</div>
+<figcaption class="mt-3 text-sm text-center text-gray-500">Avec un ZIP : choisissez le fichier, puis Import.</figcaption>
+</figure>
+
+</section>
+
+<section>
+<h2 class="text-2xl font-bold text-gray-900 mb-4 mt-10">Étape 3 : laisser la revue se dérouler</h2>
+
+<p class="mt-4">La revue démarre automatiquement après l'import. Think4Ever cartographie d'abord votre application : sa technologie (React, Python et MongoDB), flux métier, rôles, permissions et objets de données.</p>
+
+<figure class="my-10">
+<div class="w-full md:max-w-[640px] mx-auto overflow-hidden rounded-xl border border-gray-100 shadow-sm">
+<img src="/images/tutorials/hardening/building-concept.png" width="724" height="160" alt="Message : le concept est construit à partir de votre base de code, la revue Production Hardening démarre juste après" class="w-full h-auto" />
 </div>
 </figure>
 
-<p class="mt-4">Pour en savoir plus sur le rapport, ses piliers et ses vérifications, consultez la <a href="/docs/production_hardening/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">documentation Production Hardening</a>.</p>
+<p class="mt-4">Neuf agents relecteurs parcourent ensuite la liste de contrôles, un par domaine : sécurité, configuration et environnement, fiabilité et gestion des erreurs, données et base de données, observabilité, performance et évolutivité, build, déploiement et exploitation, tests et qualité, et confidentialité et conformité.</p>
 
-<h3 class="text-xl font-bold text-gray-900 mb-3 mt-8">10.2 Lancer un audit</h3>
+<figure class="my-10">
+<div class="w-full max-w-full mx-auto overflow-hidden rounded-xl border border-gray-100 shadow-sm">
+<img src="/images/tutorials/hardening/review-in-progress.png" width="1512" height="696" alt="Revue en cours à 44 %, avec les domaines terminés cochés et les résultats qui apparaissent dans la liste" class="w-full h-auto" />
+</div>
+<figcaption class="mt-3 text-sm text-center text-gray-500">Les contrôles apparaissent à mesure que chaque domaine se termine. Vous pouvez fermer la fenêtre, la revue continue.</figcaption>
+</figure>
 
-<ol class="list-decimal pl-6 mt-4 space-y-4">
-<li>Sur l'écran d'accueil de Think4Ever, choisissez <strong>Production Hardening</strong>.</li>
-<li>Importez le même code que vous avez transféré précédemment : collez l'URL GitHub publique (vous pouvez sélectionner une branche) ou importez un ZIP. Si le dépôt créé pour vous par Emergent est privé, téléchargez-le depuis GitHub en ZIP (<strong>Code → Download ZIP</strong>) et importez ce fichier. Les dépôts privés doivent être importés au format ZIP.</li>
-<li>Think4Ever détecte la pile technique (pour cette application, une partie web React avec un serveur Python et MongoDB) et analyse le code pour cartographier ses flux métier, ses rôles et permissions et ses objets de données. L'audit démarre dès que cette carte est prête.</li>
-<li>Un agent évaluateur par pilier parcourt ses vérifications, et vous pouvez suivre la progression pilier par pilier. Vous pouvez fermer la fenêtre ; l'audit continue en arrière-plan.</li>
+<div class="mt-6 rounded-xl border border-[#1D63E0]/20 bg-[#1D63E0]/5 p-5 text-gray-800">
+<p><strong>Les valeurs de votre .env restent hors de la revue.</strong> Les relecteurs ne voient que les noms des variables. Le dépôt entier n'est jamais envoyé au modèle.</p>
+</div>
+
+</section>
+
+<section>
+<h2 class="text-2xl font-bold text-gray-900 mb-4 mt-10">Étape 4 : lire votre rapport</h2>
+
+<ol class="list-decimal pl-6 mt-4 space-y-2">
+<li>Commencez par la synthèse en haut. Elle affiche votre score et votre note, le nombre de contrôles par statut et les problèmes les plus urgents.</li>
+<li>Utilisez les filtres au-dessus de la liste. Ouvrez d'abord <strong>Failed</strong>, puis <strong>Warnings</strong>.</li>
+<li>Ouvrez un contrôle pour voir le constat, les fichiers et les lignes concernés, et le correctif recommandé.</li>
 </ol>
 
-<h3 class="text-xl font-bold text-gray-900 mb-3 mt-8">Ce que consultent les évaluateurs</h3>
+<figure class="my-10">
+<div class="w-full md:max-w-[760px] mx-auto overflow-hidden rounded-xl border border-gray-100 shadow-sm">
+<img src="/images/tutorials/hardening/report-checklist.png" width="890" height="758" alt="Liste du rapport avec les filtres échecs, avertissements, réussites et non applicables, affichant les contrôles de sécurité" class="w-full h-auto" />
+</div>
+<figcaption class="mt-3 text-sm text-center text-gray-500">La liste de contrôles d'un rapport d'exemple issu d'une autre application, avec les filtres en haut.</figcaption>
+</figure>
 
-<p class="mt-4">Chaque évaluateur reçoit le résumé du concept, le profil technologique, l'arborescence des fichiers de l'espace de travail et des fichiers clés tels que les manifestes de dépendances, le Dockerfile, la configuration CI, le README et les points d'entrée. Il peut demander des fichiers supplémentaires, jusqu'à trois séries de huit. Les valeurs des fichiers <code>.env</code> sont remplacées uniquement par les noms de variables, les fichiers de plus de 400 Ko ne sont jamais lus et l'ensemble du dépôt n'est jamais envoyé au modèle.</p>
-
-<p class="mt-4">L'audit travaille uniquement sur la copie du code présente dans votre espace de travail Think4Ever. Il ne se connecte jamais à votre ordinateur ni au dépôt d'origine. Le résumé de l'exécution et chaque verdict, avec sa preuve et sa recommandation, sont enregistrés avec votre projet.</p>
-
-<blockquote class="border-l-4 border-[#314865] bg-[#314865]/5 py-2 px-6 rounded-r-lg text-gray-900 font-medium not-italic my-6">
-<p><strong>Vos secrets restent en dehors de l'audit.</strong> Votre chaîne de connexion MongoDB n'est jamais stockée par Think4Ever, et toutes les clés des fichiers <code>.env</code> sont réduites à leur seul nom avant que quoi que ce soit soit envoyé au modèle.</p>
-</blockquote>
-
-<h3 class="text-xl font-bold text-gray-900 mb-3 mt-8">10.3 Lire le rapport</h3>
-
-<p class="mt-4">Chaque vérification aboutit à l'un des quatre statuts suivants :</p>
+<h3 class="text-xl font-bold text-gray-900 mb-3 mt-8">Signification de chaque statut</h3>
 
 <div class="overflow-x-auto mt-6 mb-8 border border-gray-200 rounded-lg">
 <table class="w-full text-left border-collapse">
-<thead>
-<tr class="bg-gray-50 border-b border-gray-200">
-<th class="py-3 px-4 font-semibold text-gray-900 border-r border-gray-200 w-1/4"><strong>Statut</strong></th>
-<th class="py-3 px-4 font-semibold text-gray-900"><strong>Signification</strong></th>
-</tr>
-</thead>
 <tbody class="divide-y divide-gray-200">
 <tr>
-<td class="py-3 px-4 text-gray-800 border-r border-gray-200"><strong>Passed</strong></td>
-<td class="py-3 px-4 text-gray-800">L'évaluateur a trouvé la preuve que la vérification est satisfaite.</td>
+<td class="py-3 px-4 text-gray-800 align-top"><strong>Passed (réussi)</strong></td>
+<td class="py-3 px-4 text-gray-800 align-top">Le code montre que le contrôle est satisfait.</td>
 </tr>
 <tr>
-<td class="py-3 px-4 text-gray-800 border-r border-gray-200"><strong>Warning</strong></td>
-<td class="py-3 px-4 text-gray-800">Partiellement satisfaite. Indique une sévérité qui vous aide à prioriser la correction.</td>
+<td class="py-3 px-4 text-gray-800 align-top"><strong>Warning (avertissement)</strong></td>
+<td class="py-3 px-4 text-gray-800 align-top">Partiellement satisfait, avec une gravité.</td>
 </tr>
 <tr>
-<td class="py-3 px-4 text-gray-800 border-r border-gray-200"><strong>Failed</strong></td>
-<td class="py-3 px-4 text-gray-800">Non satisfaite. Indique une sévérité (une valeur par défaut pour la vérification, que l'évaluateur peut ajuster selon le constat précis).</td>
+<td class="py-3 px-4 text-gray-800 align-top"><strong>Failed (échec)</strong></td>
+<td class="py-3 px-4 text-gray-800 align-top">Non satisfait, avec une gravité.</td>
 </tr>
 <tr>
-<td class="py-3 px-4 text-gray-800 border-r border-gray-200"><strong>Not applicable</strong></td>
-<td class="py-3 px-4 text-gray-800">La vérification ne s'applique pas à la pile détectée ; elle est donc ignorée avant qu'aucun évaluateur ne s'exécute. Une vérification qui se termine sans verdict est enregistrée comme erreur et apparaît également ici.</td>
+<td class="py-3 px-4 text-gray-800 align-top"><strong>Not applicable (non applicable)</strong></td>
+<td class="py-3 px-4 text-gray-800 align-top">Ne concerne pas votre application. Exclu du score.</td>
 </tr>
 </tbody>
 </table>
 </div>
 
-<p class="mt-4">Chaque résultat explique le raisonnement et cite exactement les fichiers et plages de lignes sur lesquels il repose, afin que vous puissiez ouvrir le code et constater le problème par vous-même. Utilisez les filtres au-dessus de la liste de contrôle pour n'afficher que les vérifications en échec, en avertissement, réussies ou non applicables. Commencez par <strong>Failed</strong>.</p>
+<h3 class="text-xl font-bold text-gray-900 mb-3 mt-8">Signification de chaque note</h3>
 
-<p class="mt-4">L'en-tête du rapport résume l'exécution : score et note, décompte par statut, résumé en langage clair des problèmes les plus urgents, heure de début et durée de l'audit, pile détectée, nombre de fichiers analysés, ainsi que le modèle et le nombre d'appels au modèle utilisés.</p>
+<div class="overflow-x-auto mt-6 mb-8 border border-gray-200 rounded-lg">
+<table class="w-full text-left border-collapse">
+<thead>
+<tr class="bg-gray-50 border-b border-gray-200"><th class="py-3 px-4 font-semibold text-gray-900">Note</th><th class="py-3 px-4 font-semibold text-gray-900">Score</th></tr>
+</thead>
+<tbody class="divide-y divide-gray-200">
+<tr>
+<td class="py-3 px-4 text-gray-800 align-top">A</td>
+<td class="py-3 px-4 text-gray-800 align-top">90 et plus</td>
+</tr>
+<tr>
+<td class="py-3 px-4 text-gray-800 align-top">B</td>
+<td class="py-3 px-4 text-gray-800 align-top">75 à 89</td>
+</tr>
+<tr>
+<td class="py-3 px-4 text-gray-800 align-top">C</td>
+<td class="py-3 px-4 text-gray-800 align-top">60 à 74</td>
+</tr>
+<tr>
+<td class="py-3 px-4 text-gray-800 align-top">D</td>
+<td class="py-3 px-4 text-gray-800 align-top">40 à 59</td>
+</tr>
+<tr>
+<td class="py-3 px-4 text-gray-800 align-top">E</td>
+<td class="py-3 px-4 text-gray-800 align-top">Moins de 40</td>
+</tr>
+</tbody>
+</table>
+</div>
 
-<h3 class="text-xl font-bold text-gray-900 mb-3 mt-8">Comment le score est calculé</h3>
+<h3 class="text-xl font-bold text-gray-900 mb-3 mt-8">Calcul du score</h3>
 
-<blockquote class="border-l-4 border-[#314865] bg-[#314865]/5 py-2 px-6 rounded-r-lg text-gray-900 font-medium not-italic my-6">
-<p>Score = 100 × (Passed + 0.5 × Warnings) ÷ (Passed + Warnings + Failed)</p>
-</blockquote>
+<p class="mt-4">Un contrôle réussi compte pour un, un avertissement pour un demi et un échec pour zéro. Le score est ce total en pourcentage de tous les contrôles notés.</p>
 
-<p class="mt-4">Le résultat est arrondi à l'entier le plus proche. Les vérifications non applicables et celles sans verdict sont exclues, afin qu'une petite application ne soit pas pénalisée pour des fonctionnalités qu'elle ne possède pas. La sévérité ne modifie pas le score ; elle détermine seulement l'ordre dans lequel vous corrigez les points relevés. Par exemple, 25 vérifications réussies, 6 avertissements et 4 échecs donnent 100 × (25 + 3) ÷ 35 = 80.</p>
+<p class="mt-4">Le rapport d'exemple compte 2 réussites, 20 avertissements et 14 échecs : (2 + 10) ÷ 36 = <strong>33</strong>. La gravité ne change pas le score. Servez-vous-en pour décider quoi corriger en premier.</p>
 
-<h3 class="text-xl font-bold text-gray-900 mb-3 mt-8">10.4 Corriger les constats</h3>
-
-<p class="mt-4">Vous pouvez tout corriger d'un coup ou un constat à la fois :</p>
-
-<ul class="list-disc pl-6 mt-4 space-y-2">
-<li><strong>Fix findings</strong> transmet toutes les vérifications en échec ainsi que les avertissements de sévérité critique et élevée, jusqu'à 12 à la fois.</li>
-<li><strong>Fix this check</strong>, à côté de n'importe quel résultat, ne transmet que ce constat précis.</li>
-</ul>
-
-<p class="mt-4">Dans les deux cas, vous choisissez ensuite qui effectue la correction.</p>
-
-<h3 class="text-xl font-bold text-gray-900 mb-3 mt-8">Option 1 : L'agent développeur de Think4Ever</h3>
-
-<ol class="list-decimal pl-6 mt-4 space-y-4">
-<li>L'agent lit les fichiers cités comme preuves.</li>
-<li>Avant de modifier quoi que ce soit, il présente un plan : chaque fichier qu'il va créer, modifier ou supprimer, ce que fait chaque changement et quelles vérifications il résout.</li>
-<li>Cliquez sur <strong>Confirm &amp; Apply</strong> pour continuer, ou sur <strong>Reject</strong> pour abandonner le plan. Rien ne change tant que vous ne confirmez pas.</li>
-</ol>
-
-<p class="mt-4">Cette option consomme des crédits de la plateforme. L'agent écrit directement dans les fichiers de votre espace de travail Think4Ever et exécute ensuite les tests ou vérifications lint existants du projet, s'il y en a. Il n'ouvre pas de pull request ni de commit à votre place ; commitez et poussez depuis la fenêtre Version Control (GitHub, GitLab ou Bitbucket). Cliquez ensuite sur <strong>Update the app</strong> dans la fenêtre <strong>Publish App</strong> (ou demandez à l'agent de mettre la modification en ligne) pour que les correctifs atteignent votre adresse publique.</p>
-
-<h3 class="text-xl font-bold text-gray-900 mb-3 mt-8">Option 2 : Votre propre agent de codage (MCP)</h3>
-
-<p class="mt-4">Copiez la demande de correction dans Claude Code, Cursor ou Codex. Elle contient les constats, les preuves, les correctifs recommandés et les appels thinkMCP que votre outil peut utiliser pour récupérer l'intégralité des résultats et des règles de notation. Votre outil modifie votre copie locale du code avec votre propre abonnement, sans consommer de crédits Think4Ever.</p>
-
-<blockquote class="border-l-4 border-[#314865] bg-[#314865]/5 py-2 px-6 rounded-r-lg text-gray-900 font-medium not-italic my-6">
-<p><strong>Important :</strong> l'audit analyse toujours la copie du code présente dans votre espace de travail Think4Ever. Si vous corrigez des points localement, réimportez le code ou réécrivez-le via l'API fichiers avant de relancer l'audit. Sinon, la prochaine exécution évaluera l'ancien code.</p>
-</blockquote>
-
-<h3 class="text-xl font-bold text-gray-900 mb-3 mt-8">10.5 Vérifier et maintenir le durcissement</h3>
-
-<p class="mt-4">Il n'y a pas d'étape de vérification distincte : c'est l'audit suivant qui fait office de vérification. Cliquez sur <strong>Run again</strong> après chaque série de corrections et avant chaque mise en production. Cela permet de détecter les régressions, comme un secret revenu dans le code ou une vérification d'autorisation supprimée. Les exécutions précédentes restent dans l'historique des audits pour comparer vos scores dans le temps, et <strong>PDF</strong> exporte n'importe quel rapport pour le partager avec votre équipe ou un client.</p>
-
-<p class="mt-4">Production Hardening lit le code, mais ne compile pas, n'exécute pas et ne teste pas l'application. Deux éléments le complètent :</p>
+<h3 class="text-xl font-bold text-gray-900 mb-3 mt-8">Points à examiner de près dans une application Emergent</h3>
 
 <ul class="list-disc pl-6 mt-4 space-y-2">
-<li>L'agent testeur (voir Tester l'application) parcourt l'application en ligne une fois les correctifs publiés.</li>
-<li>Un test d'intrusion avant une version majeure, car un test d'intrusion attaque l'application en cours d'exécution, ce qu'une analyse statique ne peut pas faire.</li>
+<li><strong>Accès à la base de données :</strong> traitez en urgence les constats sur la manière dont le code gère la chaîne de connexion ou le mot de passe MongoDB.</li>
+<li><strong>Connexion :</strong> si votre application utilise la page de connexion d'Emergent, prévoyez la vôtre. Les constats de sécurité montrent si les pages et les données sont protégées.</li>
+<li><strong>Téléversements et tâches planifiées :</strong> ici, les constats de fiabilité et de données impliquent souvent d'ajouter un stockage de fichiers ou de déplacer le traitement ailleurs.</li>
 </ul>
 
-<h3 class="text-xl font-bold text-gray-900 mb-3 mt-8">Ce qu'il faut examiner attentivement dans une application Emergent</h3>
-
-<p class="mt-4">Certains aspects de cette migration méritent une attention particulière lors de la lecture du rapport :</p>
-
-<ul class="list-disc pl-6 mt-4 space-y-2">
-<li><strong>La base de données.</strong> Votre règle réseau MongoDB est ouverte à <code>0.0.0.0/0</code> ; le nom d'utilisateur et le mot de passe de la base sont donc ce qui la protège. Traitez comme urgent tout constat portant sur la gestion de la chaîne de connexion ou des identifiants.</li>
-<li><strong>La connexion.</strong> La page de connexion d'Emergent n'a pas été transférée avec votre application. Si vous avez demandé à l'agent développeur d'ajouter votre propre authentification, les constats Security indiqueront si les routes et les données sont effectivement protégées.</li>
-<li><strong>Fichiers importés et tâches de fond.</strong> Les fichiers enregistrés sur le disque du serveur sont temporaires et les tâches planifiées par minuterie ne s'exécutent pas (Étape 9). Les constats Reliability et Data dans ces domaines impliquent généralement d'ajouter un service de stockage ou de déplacer ces traitements.</li>
-</ul>
-
-<h3 class="text-xl font-bold text-gray-900 mb-3 mt-8">Bon à savoir</h3>
-
-<ul class="list-disc pl-6 mt-4 space-y-2">
-<li>Il ne remplace pas l'analyse de sécurité propre à votre plateforme. Continuez à l'utiliser ; Production Hardening ajoute les huit autres piliers et fonctionne sur du code de n'importe quelle provenance.</li>
-<li>Le rapport ne constitue pas une certification SOC 2. C'est une preuve de ce qui a été vérifié et constaté. SOC 2 est une attestation délivrée par un auditeur indépendant. Les vérifications SEC-03, SEC-09, PRIV-01 et PRIV-02 couvrent des contrôles examinés lors des audits SOC 2 et RGPD.</li>
-<li>Automatisez-le. Démarrez une analyse avec <code>POST /v1/projects/{id}/hardening/run</code> en utilisant un jeton d'accès doté du scope <code>agents:submit</code> (la lecture d'un audit nécessite <code>projects:read</code>). Les jetons peuvent être limités à des projets spécifiques. <code>get_hardening_checklist</code> avec <code>include_instructions</code> renvoie la liste de contrôle et les règles de notation via l'API ou MCP.</li>
-</ul>
 </section>
 
 <section>
-<h2 class="text-2xl font-bold text-gray-900 mb-4 mt-10">Conseils et FAQ</h2>
+<h2 class="text-2xl font-bold text-gray-900 mb-4 mt-10">Étape 5 : corriger les constats</h2>
+
+<p class="mt-4">Corrigez un constat avec <strong>Fix this check</strong>, dans le contrôle ouvert. Ou cliquez sur <strong>Fix findings</strong> en bas du rapport pour envoyer tous les échecs ainsi que les avertissements critiques et élevés, jusqu'à 12 à la fois.</p>
+
+<figure class="my-10">
+<div class="w-full md:max-w-[640px] mx-auto overflow-hidden rounded-xl border border-gray-100 shadow-sm">
+<img src="/images/tutorials/hardening/fix-this-check.png" width="754" height="630" alt="Un contrôle ouvert avec le constat, la preuve, la recommandation et le bouton Fix this check repéré" class="w-full h-auto" />
+</div>
+<figcaption class="mt-3 text-sm text-center text-gray-500">Un contrôle ouvert : constat, preuve, recommandation et Fix this check.</figcaption>
+</figure>
+
+<figure class="my-10">
+<div class="w-full max-w-full mx-auto overflow-hidden rounded-xl border border-gray-100 shadow-sm">
+<img src="/images/tutorials/hardening/fix-findings.png" width="1512" height="42" alt="Barre en bas du rapport indiquant le nombre de constats prêts à corriger, avec le bouton Fix findings repéré" class="w-full h-auto" />
+</div>
+<figcaption class="mt-3 text-sm text-center text-gray-500">Fix findings envoie ensemble les plus importants.</figcaption>
+</figure>
+
+<h3 class="text-xl font-bold text-gray-900 mb-3 mt-8">Choisir qui corrige</h3>
+
+<div class="overflow-x-auto mt-6 mb-8 border border-gray-200 rounded-lg">
+<table class="w-full text-left border-collapse">
+<thead>
+<tr class="bg-gray-50 border-b border-gray-200"><th class="py-3 px-4 font-semibold text-gray-900"></th><th class="py-3 px-4 font-semibold text-gray-900">Agents think4ever (mode DEV)</th><th class="py-3 px-4 font-semibold text-gray-900">Votre propre outil de codage via MCP</th></tr>
+</thead>
+<tbody class="divide-y divide-gray-200">
+<tr>
+<td class="py-3 px-4 text-gray-800 align-top"><strong>Votre rôle</strong></td>
+<td class="py-3 px-4 text-gray-800 align-top">Lisez les changements prévus, puis cliquez sur <strong>Confirm &amp; Apply</strong> ou <strong>Reject</strong>.</td>
+<td class="py-3 px-4 text-gray-800 align-top">Copiez la demande de correctif dans Claude Code, Cursor, Codex ou un autre outil MCP.</td>
+</tr>
+<tr>
+<td class="py-3 px-4 text-gray-800 align-top"><strong>Où le code change</strong></td>
+<td class="py-3 px-4 text-gray-800 align-top">Dans votre espace de travail Think4Ever</td>
+<td class="py-3 px-4 text-gray-800 align-top">Dans votre copie locale</td>
+</tr>
+<tr>
+<td class="py-3 px-4 text-gray-800 align-top"><strong>Coût</strong></td>
+<td class="py-3 px-4 text-gray-800 align-top">Crédits Think4Ever</td>
+<td class="py-3 px-4 text-gray-800 align-top">Votre propre abonnement, sans crédits</td>
+</tr>
+<tr>
+<td class="py-3 px-4 text-gray-800 align-top"><strong>Avant la revue suivante</strong></td>
+<td class="py-3 px-4 text-gray-800 align-top">Rien à faire</td>
+<td class="py-3 px-4 text-gray-800 align-top">Réimportez le code modifié, sinon la revue note l'ancien code.</td>
+</tr>
+</tbody>
+</table>
+</div>
+
+<figure class="my-10">
+<div class="w-full md:max-w-[560px] mx-auto overflow-hidden rounded-xl border border-gray-100 shadow-sm">
+<img src="/images/tutorials/hardening/choose-fixer.png" width="787" height="811" alt="Comment voulez-vous corriger : Claude Code, Cursor, Codex ou les agents think4ever en mode DEV" class="w-full h-auto" />
+</div>
+<figcaption class="mt-3 text-sm text-center text-gray-500">Choisissez votre outil ou les agents think4ever.</figcaption>
+</figure>
+
+<figure class="my-10">
+<div class="w-full md:max-w-[440px] mx-auto overflow-hidden rounded-xl border border-gray-100 shadow-sm">
+<img src="/images/tutorials/hardening/confirm-and-apply.png" width="502" height="811" alt="Changements prévus listés fichier par fichier, avec les boutons Reject et Confirm and Apply" class="w-full h-auto" />
+</div>
+<figcaption class="mt-3 text-sm text-center text-gray-500">Le plan liste chaque fichier. Rien ne change sans votre confirmation.</figcaption>
+</figure>
+
+<div class="mt-6 rounded-xl border border-[#1D63E0]/20 bg-[#1D63E0]/5 p-5 text-gray-800">
+<p><strong>Les correctifs n'apparaissent pas tout seuls dans Emergent.</strong> Les agents ne font pas de commit à votre place. Pour les enregistrer, faites un commit et un push depuis la fenêtre <strong>Version Control</strong>. Si vous continuez à développer dans Emergent, récupérez-y la dernière version depuis GitHub avant d'utiliser à nouveau Save to GitHub, afin d'éviter les conflits entre les deux copies.</p>
+</div>
+
+</section>
+
+<section>
+<h2 class="text-2xl font-bold text-gray-900 mb-4 mt-10">Étape 6 : relancer et exporter le rapport</h2>
+
+<ol class="list-decimal pl-6 mt-4 space-y-2">
+<li>Cliquez sur <strong>Run again</strong>. La nouvelle revue montre si vos correctifs ont fonctionné.</li>
+<li>Comparez le nouveau score aux exécutions précédentes dans l'historique.</li>
+<li>Répétez les étapes 5 et 6 jusqu'à obtenir un résultat satisfaisant.</li>
+<li>Cliquez sur <strong>PDF</strong> pour exporter le rapport et le partager.</li>
+</ol>
+
+<figure class="my-10">
+<div class="w-full md:max-w-[640px] mx-auto overflow-hidden rounded-xl border border-gray-100 shadow-sm">
+<img src="/images/tutorials/hardening/run-again-pdf.png" width="766" height="290" alt="Haut du rapport avec une flèche vers Run again et le bouton PDF repéré" class="w-full h-auto" />
+</div>
+<figcaption class="mt-3 text-sm text-center text-gray-500">Run again et PDF se trouvent en haut à droite du rapport.</figcaption>
+</figure>
+
+</section>
+
+<section>
+<h2 class="text-2xl font-bold text-gray-900 mb-4 mt-10">Bon à savoir</h2>
+
+<ul class="list-disc pl-6 mt-4 space-y-2">
+<li><strong>La revue lit uniquement le code.</strong> Elle ne compile, n'exécute ni ne teste votre application et ne voit pas les réglages de votre base de données. Les fichiers de plus de 400 KB ne sont pas lus.</li>
+<li><strong>Ce n'est pas une certification SOC 2.</strong> C'est une preuve de ce qui a été vérifié. SEC-03, SEC-09, PRIV-01 et PRIV-02 couvrent des contrôles examinés lors des audits SOC 2 et RGPD.</li>
+<li><strong>Elle ne remplace ni un scan de sécurité ni un test d'intrusion.</strong> Utilisez-les en complément du rapport.</li>
+<li><strong>Vous pouvez l'automatiser.</strong> Appelez <code>POST /v1/projects/{id}/hardening/run</code> avec un jeton disposant de la portée <code>agents:submit</code>. La lecture des résultats exige <code>projects:read</code>.</li>
+</ul>
+
+</section>
+
+<section data-faq>
+<h2 class="text-2xl font-bold text-gray-900 mb-4 mt-10">Questions</h2>
 
 <div class="space-y-4 mt-6">
 <details class="group border border-gray-200 rounded-lg bg-white overflow-hidden">
 <summary class="flex justify-between items-center font-medium cursor-pointer list-none p-4 text-gray-900 hover:bg-gray-50 transition-colors">
-<span>Puis-je transférer mon application Emergent avec l'offre gratuite ?</span>
+<span>Combien de temps dure une revue ?</span>
 <span class="transition group-open:rotate-180">
 <svg fill="none" height="24" shape-rendering="geometricPrecision" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24" width="24"><path d="M6 9l6 6 6-6"></path></svg>
 </span>
 </summary>
 <div class="p-4 text-gray-600 border-t border-gray-100">
-<p>La fonctionnalité <strong>Save to GitHub</strong> d'Emergent fait partie de ses offres payantes. Sur l'offre gratuite, Emergent affiche les fichiers mais ne permet pas de les récupérer ; vous ne pouvez donc pas sortir le code via GitHub.</p>
+<p>Cela dépend de votre code. Le rapport d'exemple a pris 3 minutes 45 secondes pour 86 fichiers.</p>
 </div>
 </details>
 
 <details class="group border border-gray-200 rounded-lg bg-white overflow-hidden">
 <summary class="flex justify-between items-center font-medium cursor-pointer list-none p-4 text-gray-900 hover:bg-gray-50 transition-colors">
-<span>Mes données et fichiers importés suivront-ils ?</span>
+<span>À quelle fréquence la lancer ?</span>
 <span class="transition group-open:rotate-180">
 <svg fill="none" height="24" shape-rendering="geometricPrecision" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24" width="24"><path d="M6 9l6 6 6-6"></path></svg>
 </span>
 </summary>
 <div class="p-4 text-gray-600 border-t border-gray-100">
-<p>Non. Emergent ne permet pas d'accéder à sa base de données depuis l'extérieur ; les enregistrements et fichiers importés restent donc sur place. La nouvelle base MongoDB démarre vide et l'application y crée d'elle-même ce dont elle a besoin.</p>
+<p>Après chaque série de correctifs et avant chaque mise en production.</p>
 </div>
 </details>
 
 <details class="group border border-gray-200 rounded-lg bg-white overflow-hidden">
 <summary class="flex justify-between items-center font-medium cursor-pointer list-none p-4 text-gray-900 hover:bg-gray-50 transition-colors">
-<span>Pourquoi la base de données accepte-t-elle les connexions depuis 0.0.0.0/0 ?</span>
+<span>Est-ce possible avec l'offre gratuite d'Emergent ?</span>
 <span class="transition group-open:rotate-180">
 <svg fill="none" height="24" shape-rendering="geometricPrecision" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24" width="24"><path d="M6 9l6 6 6-6"></path></svg>
 </span>
 </summary>
 <div class="p-4 text-gray-600 border-t border-gray-100">
-<p>Votre application s'exécute sur un hébergeur sans adresses IP fixes ; la base de données doit donc accepter les connexions de partout. Ce sont le nom d'utilisateur et le mot de passe de la base qui la protègent.</p>
+<p>Non. Save to GitHub exige une offre Emergent payante.</p>
 </div>
 </details>
 
 <details class="group border border-gray-200 rounded-lg bg-white overflow-hidden">
 <summary class="flex justify-between items-center font-medium cursor-pointer list-none p-4 text-gray-900 hover:bg-gray-50 transition-colors">
-<span>Think4Ever conserve-t-il ma chaîne de connexion ?</span>
+<span>Mes enregistrements et fichiers téléversés sont-ils transférés ?</span>
 <span class="transition group-open:rotate-180">
 <svg fill="none" height="24" shape-rendering="geometricPrecision" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24" width="24"><path d="M6 9l6 6 6-6"></path></svg>
 </span>
 </summary>
 <div class="p-4 text-gray-600 border-t border-gray-100">
-<p>Non. Elle est transmise directement à l'environnement où s'exécute votre application. C'est pourquoi Think4Ever vous la redemande lorsque vous redémarrez l'application après un arrêt.</p>
+<p>Non. Seul le code est importé.</p>
 </div>
 </details>
 
 <details class="group border border-gray-200 rounded-lg bg-white overflow-hidden">
 <summary class="flex justify-between items-center font-medium cursor-pointer list-none p-4 text-gray-900 hover:bg-gray-50 transition-colors">
-<span>Mon système de connexion venait d'Emergent. Que faire maintenant ?</span>
+<span>Think4Ever est-il affilié à Emergent ?</span>
 <span class="transition group-open:rotate-180">
 <svg fill="none" height="24" shape-rendering="geometricPrecision" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24" width="24"><path d="M6 9l6 6 6-6"></path></svg>
 </span>
 </summary>
 <div class="p-4 text-gray-600 border-t border-gray-100">
-<p>La page de connexion d'Emergent appartient à Emergent et n'est pas transférée. Demandez à l'agent développeur dans Think4Ever d'ajouter votre propre système de connexion.</p>
+<p>Non.</p>
 </div>
 </details>
 </div>
 
-<p class="mt-8 text-gray-600"><strong>Prêt à transférer votre application ?</strong> Démarrez gratuitement sur <a href="/fr/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">think4ever.com</a>, choisissez <strong>Analyze existing code</strong> et importez votre projet Emergent.</p>
+</section>
+
+<section>
+<h2 class="text-2xl font-bold text-gray-900 mb-4 mt-10">À lire ensuite</h2>
+
+<ul class="list-disc pl-6 mt-4 space-y-2">
+<li><a href="https://think4ever.com/docs/production_hardening/" class="text-blue-600 hover:underline">Documentation Production Hardening</a></li>
+<li><a href="/tutorials/add-co-developers-and-collaborators/" class="text-blue-600 hover:underline">Ajouter des co-développeurs et des collaborateurs à votre projet</a></li>
+<li><a href="/tutorials/build-an-application-from-intent-in-think4ever/" class="text-blue-600 hover:underline">Créer une application à partir de l'intention dans Think4Ever</a></li>
+</ul>
+
 </section>

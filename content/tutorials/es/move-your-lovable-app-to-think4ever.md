@@ -1,713 +1,359 @@
 ---
-title: 'Cómo: Mover tu aplicación de Lovable a Think4Ever y generar un informe de Production Hardening'
-seoTitle: "Mover tu app de Lovable a Think4Ever: Production Hardening"
-date: '2026-12-04'
-description: 'Trae tu app de Lovable a Think4Ever. Publícala con HTTPS, con o sin base de datos, funciones de servidor e IA, y sigue cambiándola aquí.'
+title: 'Lleva tu app de Lovable a Think4Ever y obtén un informe de Production Hardening'
+seoTitle: 'De Lovable a Think4Ever: Production Hardening'
+date: '2026-12-17'
+description: 'Exporta el código de tu app de Lovable, impórtalo en Think4Ever y obtén un informe de Production Hardening con puntuación, hallazgos citados y correcciones.'
 author: 'Sunil'
 category: 'Migración'
-readTime: '13 min de lectura'
+readTime: '6 min de lectura'
 hideThumbnail: true
 ---
 
 <section>
-<h2 class="text-2xl font-bold text-gray-900 mb-4">Visión general</h2>
+<p class="mt-4">Exporta tu código una vez, impórtalo una vez y deja que nueve agentes revisores lo comprueben. Obtienes una puntuación de preparación, un veredicto por cada comprobación y los archivos detrás de cada hallazgo.</p>
 
-<p class="mt-4">Ahora puedes traer a Think4Ever un proyecto que creaste con Lovable, y Think4Ever lo aloja. <strong>Tú traes el código y pulsas Publish. Think4Ever lo configura todo y ejecuta tu aplicación de nuestro lado</strong>, en tu propia dirección con HTTPS. A partir de ahí sigue trabajando en ella dentro de Think4Ever: pide cambios con tus propias palabras, como lo hacías en Lovable, y los agentes cambian el código y actualizan la aplicación en vivo.</p>
-
-<p class="mt-4">Hay dos formas de mover una aplicación de Lovable. La suya depende de lo que hace la aplicación:</p>
-
-<div class="grid md:grid-cols-2 gap-4 mt-6">
-<div class="rounded-xl border border-gray-200 bg-white p-5 shadow-sm">
-<span class="inline-block text-xs font-semibold uppercase tracking-wider text-[#1D63E0] bg-[#1D63E0]/10 border border-[#1D63E0]/20 rounded-full px-2.5 py-0.5">Camino A</span>
-<p class="mt-3 text-lg font-bold text-gray-900">Una aplicación sin base de datos</p>
-<p class="mt-2 text-sm text-gray-600">No guarda datos en un servidor: una calculadora, una herramienta, un sitio, una página de aterrizaje.</p>
-<p class="mt-3 text-sm text-gray-800"><strong>Necesita:</strong> solo el código. No hay ninguna cuenta que conectar ni nada que introducir.</p>
-<p class="mt-2 text-sm text-gray-800"><strong>En línea en:</strong> alrededor de un minuto.</p>
+<figure class="my-10">
+<div class="w-full max-w-full mx-auto overflow-hidden rounded-xl border border-gray-100 shadow-sm">
+<img src="/images/tutorials/hardening/report-summary.png" width="1511" height="636" alt="Resumen de preparación para producción de un informe de ejemplo: puntuación 33, nota E, con 14 fallidas, 20 advertencias, 2 superadas y 3 no aplicables" class="w-full h-auto" />
 </div>
-<div class="rounded-xl border border-gray-200 bg-white p-5 shadow-sm">
-<span class="inline-block text-xs font-semibold uppercase tracking-wider text-[#1D63E0] bg-[#1D63E0]/10 border border-[#1D63E0]/20 rounded-full px-2.5 py-0.5">Camino B</span>
-<p class="mt-3 text-lg font-bold text-gray-900">Una aplicación con base de datos, funciones de servidor o IA</p>
-<p class="mt-2 text-sm text-gray-600">Guarda datos, permite iniciar sesión, ejecuta funciones de servidor o usa la IA de Lovable.</p>
-<p class="mt-3 text-sm text-gray-800"><strong>Necesita:</strong> el código y un proyecto de Supabase propio, conectado con un clic.</p>
-<p class="mt-2 text-sm text-gray-800"><strong>En línea en:</strong> alrededor de un minuto. Las tablas y las funciones se configuran por ti.</p>
-</div>
-</div>
+</figure>
 
-<p class="mt-6">Los dos caminos empiezan igual: saca el código de Lovable y lo trae a Think4Ever. Esa parte se describe una sola vez. Después sigue el camino que corresponda a tu aplicación. Ambos terminan en el mismo lugar: una aplicación en línea que puedes cambiar, probar, detener e iniciar desde una sola ventana.</p>
 </section>
 
 <section>
-<h2 class="text-2xl font-bold text-gray-900 mb-4 mt-10">Lo que Think4Ever hace por sí solo</h2>
+<h2 class="text-2xl font-bold text-gray-900 mb-4 mt-10">Antes de empezar</h2>
 
 <ul class="list-disc pl-6 mt-4 space-y-2">
-<li>Reconoce que la aplicación se hizo con Lovable, qué tipo de proyecto de Lovable es y qué necesita.</li>
-<li>La instala y la compila como lo hacía Lovable.</li>
-<li>Sugiere una dirección y comprueba que esté libre.</li>
-<li><strong>Solo Camino B:</strong> rellena la dirección y la clave de tu proyecto de Supabase, crea allí las tablas de la aplicación y pone en tu sitio sus funciones de servidor. Averigua qué claves leen las funciones y solo te pide esas.</li>
-<li><strong>Solo Camino B:</strong> hace que las solicitudes que sus funciones envían a la IA de Lovable las responda Claude.</li>
-<li>Compila la aplicación, le asigna una dirección con HTTPS y la pone en línea.</li>
+<li>Un proyecto de Lovable</li>
+<li>Una cuenta de GitHub</li>
+<li>Una cuenta de Think4Ever. <a href="/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">Regístrate en think4ever.com</a>. El plan gratuito, Think Free, no tiene cuota de plataforma e incluye 500 créditos y un proyecto, usado con tu propia clave de IA.</li>
 </ul>
 
-<p class="mt-4">Antes de empezar, regístrate en Think4Ever en <a href="/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">think4ever.com</a>. El plan gratuito, Think Free, no tiene cuota de plataforma e incluye 500 créditos.</p>
+</section>
+
+<section>
+<h2 class="text-2xl font-bold text-gray-900 mb-4 mt-10">Qué se traslada</h2>
+
+<p class="mt-4">Solo tu código. Las filas de la base de datos, las cuentas de usuario y las claves se quedan donde están. No necesitas conectar Supabase para obtener el informe.</p>
+
 </section>
 
 <section>
 <h2 class="text-2xl font-bold text-gray-900 mb-4 mt-10">Paso 1: Saca el código de Lovable</h2>
 
-<p class="mt-4">Lovable entrega el proyecto completo a través de Git. Esto se hace una sola vez, para los dos caminos.</p>
-
-<ol class="list-decimal pl-6 mt-4 space-y-4">
-<li>En Lovable abre tu proyecto. Abre el menú con el nombre del proyecto y elige <strong>Settings</strong>.</li>
-<li>Abre <strong>Developer</strong>, después <strong>Git</strong>, y elige <strong>GitHub</strong>.</li>
-</ol>
-
-<figure class="my-10">
-<div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/lovable/lovable-1.jpg" alt="Ajustes de Lovable: Developer, Git, GitHub" class="w-full h-auto" />
-</div>
-</figure>
-
-<ol class="list-decimal pl-6 mt-4 space-y-4" start="3">
-<li>Pulsa <strong>Add connection</strong> y permita que Lovable usa tu cuenta de GitHub. Lovable crea un repositorio con el código de tu proyecto.</li>
+<ol class="list-decimal pl-6 mt-4 space-y-2">
+<li>En Lovable, abre tu proyecto. Abre el menú con el nombre del proyecto y elige <strong>Settings</strong>.</li>
+<li>Abre <strong>Developer</strong>, luego <strong>Git</strong>, y elige <strong>GitHub</strong>.</li>
+<li>Pulsa <strong>Add connection</strong> y permite que Lovable use tu cuenta de GitHub. Lovable crea un repositorio nuevo con el código de tu proyecto.</li>
+<li>Abre el repositorio en GitHub. Si es <strong>público</strong>, copia su dirección. Si es <strong>privado</strong>, elige <strong>Code → Download ZIP</strong>.</li>
 </ol>
 
 <figure class="my-10">
 <div class="w-full md:max-w-[760px] mx-auto overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/lovable/lovable-2.jpg" alt="Add connection a GitHub en Lovable" class="w-full h-auto" />
+<img src="/images/tutorials/lovable/lovable-git-settings.png" width="1030" height="478" alt="Ajustes de Lovable con Developer y Git abiertos y la fila de GitHub marcada" class="w-full h-auto" />
 </div>
-</figure>
-
-<p class="mt-4">El repositorio ya está en tu cuenta de GitHub. Necesitas tu dirección en el paso siguiente. Si prefieres un archivo, abre el repositorio en GitHub y elige <strong>Code → Download ZIP</strong>.</p>
-</section>
-
-<section>
-<h2 class="text-2xl font-bold text-gray-900 mb-4 mt-10">Paso 2: Trae el código a Think4Ever</h2>
-
-<ol class="list-decimal pl-6 mt-4 space-y-4">
-<li>En Think4Ever pulsa <strong>Create New Project</strong>. En la primera pantalla elige <strong>Analyze existing code</strong>.</li>
-</ol>
-
-<figure class="my-10">
-<div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/lovable/lovable-3.jpg" alt="Elige Analyze existing code" class="w-full h-auto" />
-</div>
-</figure>
-
-<ol class="list-decimal pl-6 mt-4 space-y-4" start="2">
-<li>Elige de dónde viene el código: <strong>Public GitHub URL</strong>, <strong>Connect a repository</strong> para uno privado, o <strong>Upload a ZIP</strong>.</li>
-</ol>
-
-<figure class="my-10">
-<div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/lovable/lovable-4.jpg" alt="Elige de dónde viene el código" class="w-full h-auto" />
-</div>
-</figure>
-
-<ol class="list-decimal pl-6 mt-4 space-y-4" start="3">
-<li>Pega la dirección del repositorio, o elige el ZIP, y pulsa <strong>Import</strong>. La importación tarda unos segundos.</li>
-</ol>
-
-<figure class="my-10">
-<div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/lovable/lovable-16.jpg" alt="Subir el proyecto como ZIP e importarlo" class="w-full h-auto" />
-</div>
-</figure>
-
-<p class="mt-4">Cuando el código está dentro, la ventana <strong>Publish App</strong> se abre sola. Lo que te pide a continuación depende de tu aplicación: sigue con el <strong>Camino A</strong> si tu aplicación no guarda datos, o con el <strong>Camino B</strong> si tiene base de datos, funciones de servidor o IA.</p>
-</section>
-
-<section>
-<h2 class="text-2xl font-bold text-gray-900 mb-4 mt-10">Camino A: una aplicación de Lovable sin base de datos</h2>
-
-<p class="mt-4">Este ejemplo traslada una calculadora nutricional.</p>
-
-<h3 class="text-xl font-bold text-gray-900 mb-3 mt-8">Publica</h3>
-
-<p class="mt-4">La primera línea de la ventana <strong>Publish App</strong> dice lo que encontró: una aplicación React, hecha con Lovable. Ya hay un nombre para la dirección; cámbialo si quieres. La línea bajo el campo indica al momento si la dirección está libre. Pulsa <strong>Publish</strong>.</p>
-
-<figure class="my-10">
-<div class="w-full md:max-w-[600px] mx-auto overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/lovable/lovable-17.jpg" alt="Ventana Publish App con un nombre para la dirección" class="w-full h-auto" />
-</div>
-</figure>
-
-<p class="mt-4">La ventana muestra cada paso. Tarda alrededor de un minuto. Puede cerrar la ventana; la publicación continúa.</p>
-
-<figure class="my-10">
-<div class="w-full md:max-w-[600px] mx-auto overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/lovable/lovable-18.jpg" alt="Progreso de la publicación, paso a paso" class="w-full h-auto" />
-</div>
-</figure>
-
-<h3 class="text-xl font-bold text-gray-900 mb-3 mt-8">Tu aplicación está en línea</h3>
-
-<p class="mt-4">La ventana muestra la dirección. <strong>Open</strong> abre la aplicación, <strong>Copy</strong> copia la dirección.</p>
-
-<figure class="my-10">
-<div class="w-full md:max-w-[600px] mx-auto overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/lovable/lovable-19.jpg" alt="La aplicación está en línea" class="w-full h-auto" />
-</div>
+<figcaption class="mt-3 text-sm text-center text-gray-500">Developer → Git y después GitHub.</figcaption>
 </figure>
 
 <figure class="my-10">
 <div class="w-full md:max-w-[640px] mx-auto overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/lovable/lovable-20.jpg" alt="La calculadora nutricional en tu nueva dirección" class="w-full h-auto" />
+<img src="/images/tutorials/lovable/lovable-add-connection.png" width="798" height="344" alt="Pantalla Connect project de Lovable con el botón Add connection marcado" class="w-full h-auto" />
 </div>
-<figcaption class="text-center text-sm text-gray-500 mt-2">La calculadora nutricional, trasladada desde Lovable, en tu nueva dirección.</figcaption>
+<figcaption class="mt-3 text-sm text-center text-gray-500">Add connection vincula tu cuenta de GitHub.</figcaption>
 </figure>
 
-<p class="mt-4">Tu aplicación está trasladada. Para cambiarla, probarla, o detenerla e iniciarla, vaya a <strong>Después del traslado</strong> más abajo.</p>
 </section>
 
 <section>
-<h2 class="text-2xl font-bold text-gray-900 mb-4 mt-10">Camino B: una aplicación de Lovable con base de datos, funciones de servidor e IA</h2>
+<h2 class="text-2xl font-bold text-gray-900 mb-4 mt-10">Paso 2: Lleva el código a Think4Ever</h2>
 
-<p class="mt-4">Este ejemplo traslada un sitio que lista eventos para desarrolladores. Tiene cuatro tablas, cuatro funciones de servidor, inicio de sesión, y tres de sus funciones usan la IA de Lovable.</p>
-
-<p class="mt-4"><strong>Lo que necesitas:</strong> una cuenta de Supabase con un proyecto nuevo y vacío. Basta con uno gratuito. Inicia sesión en él una sola vez. No hay nada que copiar de él ni SQL que ejecutar.</p>
-
-<h3 class="text-xl font-bold text-gray-900 mb-3 mt-8">Qué se traslada y qué se queda</h3>
-
-<div class="overflow-x-auto mt-6 mb-8 border border-gray-200 rounded-lg">
-<table class="w-full text-left border-collapse">
-<thead>
-<tr class="bg-gray-50 border-b border-gray-200">
-<th class="py-3 px-4 font-semibold text-gray-900 border-r border-gray-200 w-2/5"><strong>Parte de tu aplicación</strong></th>
-<th class="py-3 px-4 font-semibold text-gray-900"><strong>Después del traslado</strong></th>
-</tr>
-</thead>
-<tbody class="divide-y divide-gray-200">
-<tr>
-<td class="py-3 px-4 text-gray-800 border-r border-gray-200">El código de la aplicación</td>
-<td class="py-3 px-4 text-gray-800">En tu proyecto de Think4Ever. A partir de ahora lo cambia aquí.</td>
-</tr>
-<tr>
-<td class="py-3 px-4 text-gray-800 border-r border-gray-200">Tablas, reglas e inicio de sesión</td>
-<td class="py-3 px-4 text-gray-800">Se crean en tu propio proyecto de Supabase, igual que estaban.</td>
-</tr>
-<tr>
-<td class="py-3 px-4 text-gray-800 border-r border-gray-200">Funciones de servidor</td>
-<td class="py-3 px-4 text-gray-800">Se ejecutan en tu propio proyecto de Supabase.</td>
-</tr>
-<tr>
-<td class="py-3 px-4 text-gray-800 border-r border-gray-200">La IA de Lovable</td>
-<td class="py-3 px-4 text-gray-800">Solo responde dentro de Lovable. Las mismas solicitudes las responde Claude, con tu propia clave de Anthropic.</td>
-</tr>
-<tr>
-<td class="py-3 px-4 text-gray-800 border-r border-gray-200">Filas y cuentas de usuario de la base de datos de Lovable</td>
-<td class="py-3 px-4 text-gray-800">Se quedan allí; la base de datos nueva empieza vacía. Las personas se registran de nuevo en la aplicación trasladada.</td>
-</tr>
-</tbody>
-</table>
-</div>
-
-<h3 class="text-xl font-bold text-gray-900 mb-3 mt-8">Conecta tu proyecto de Supabase</h3>
-
-<p class="mt-4">La primera línea de la ventana <strong>Publish App</strong> dice lo que encontró: una aplicación React, hecha con Lovable, con Supabase. La ventana también lista las funciones de servidor de la aplicación y las claves que leen.</p>
-
-<ol class="list-decimal pl-6 mt-4 space-y-4">
-<li><strong>Elige la dirección.</strong> Ya hay un nombre; cámbialo si quieres. La línea bajo el campo indica al momento si la dirección está libre.</li>
-<li><strong>Pulsa Connect Supabase.</strong> Se abre una ventana de Supabase. Inicia sesión si te lo pide, elige tu organización y pulsa <strong>Authorize</strong>. La ventana se cierra sola.</li>
-<li><strong>Elige el proyecto de Supabase para esta aplicación:</strong> el nuevo y vacío. La ventana lista los proyectos de esa organización.</li>
+<ol class="list-decimal pl-6 mt-4 space-y-2">
+<li>En Think4Ever, crea un proyecto nuevo. En la primera pantalla, busca <strong>Production hardening</strong> y elige <strong>Harden a project</strong>.</li>
+<li>Elige de dónde viene el código:
+<ul class="list-disc pl-6 mt-2 space-y-2">
+<li><strong>Public GitHub URL</strong> para un repositorio público. Pega su dirección y elige una rama.</li>
+<li><strong>Upload a ZIP</strong> para un repositorio privado. Elige el ZIP del paso 1.</li>
+</ul>
+</li>
+<li>Pulsa <strong>Import</strong>.</li>
 </ol>
 
 <figure class="my-10">
-<div class="w-full md:max-w-[600px] mx-auto overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/lovable/lovable-5.jpg" alt="Elige el proyecto de Supabase de la aplicación" class="w-full h-auto" />
+<div class="w-full max-w-full mx-auto overflow-hidden rounded-xl border border-gray-100 shadow-sm">
+<img src="/images/tutorials/lovable/think4ever-onboarding.png" width="1232" height="421" alt="Primera pantalla de Think4Ever con la tarjeta Production hardening marcada" class="w-full h-auto" />
 </div>
+<figcaption class="mt-3 text-sm text-center text-gray-500">Elige Production hardening, no Analyze existing code.</figcaption>
 </figure>
 
-<p class="mt-4">Elige la organización que tiene tu proyecto. Supabase da acceso a una organización cada vez. Si elegiste otra, pulsa <strong>Connect again</strong> y elige allí esa organización. Supabase se conecta una sola vez: tu próxima aplicación solo pregunta qué proyecto de Supabase usa.</p>
-
-<p class="mt-4">La ventana muestra ahora tu proyecto de Supabase. Tu dirección y tu clave se rellenan por ti. Las tablas y las funciones de servidor se configuran cuando publicas.</p>
-
 <figure class="my-10">
-<div class="w-full md:max-w-[600px] mx-auto overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/lovable/lovable-6.jpg" alt="Proyecto de Supabase conectado, funciones de servidor listadas" class="w-full h-auto" />
+<div class="w-full max-w-full mx-auto overflow-hidden rounded-xl border border-gray-100 shadow-sm">
+<img src="/images/tutorials/hardening/hardening-import-options.png" width="1512" height="684" alt="Selección del código que se va a reforzar, con Upload a ZIP y Public GitHub URL marcados" class="w-full h-auto" />
 </div>
-</figure>
-
-<h3 class="text-xl font-bold text-gray-900 mb-3 mt-8">Introduce las claves de tus funciones</h3>
-
-<p class="mt-4">Las funciones de servidor a menudo leen claves de otros servicios. Think4Ever averigua los nombres de las claves que leen tus funciones, así que solo se te piden esas. Pulsa <strong>Enter the keys</strong>.</p>
-
-<figure class="my-10">
-<div class="w-full md:max-w-[480px] mx-auto overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/lovable/lovable-7.jpg" alt="Claves de tus funciones" class="w-full h-auto" />
-</div>
-</figure>
-
-<ul class="list-disc pl-6 mt-4 space-y-2">
-<li><strong>Una clave que introduce va directamente a tu proyecto de Supabase.</strong> Think4Ever no la guarda.</li>
-<li><strong>Tu clave de Anthropic</strong> se pide cuando una función usa la IA de Lovable. La IA de Lovable solo responde dentro de Lovable; con tu clave, las mismas solicitudes las responde Claude. Tus funciones no se reescriben.</li>
-<li><strong>Las demás claves</strong> son las que tu aplicación ya tenía en Lovable. En este ejemplo es la clave de un servicio que lee páginas web. Introduce las que usa tu aplicación; una función cuya clave falta no funciona hasta que la introduces.</li>
-</ul>
-
-<p class="mt-4">Puede publicar primero e introducir las claves después: la ventana guarda la lista e indica qué claves faltan por introducir.</p>
-
-<h3 class="text-xl font-bold text-gray-900 mb-3 mt-8">Publica</h3>
-
-<p class="mt-4">Pulsa <strong>Publish</strong>. Think4Ever crea las tablas en tu proyecto de Supabase, pone las funciones en tu sitio, compila la aplicación y la pone en línea. En este ejemplo tardó menos de un minuto. Puede cerrar la ventana; la publicación continúa.</p>
-
-<figure class="my-10">
-<div class="w-full md:max-w-[600px] mx-auto overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/lovable/lovable-8.jpg" alt="Publicando: tablas y funciones en tu proyecto de Supabase" class="w-full h-auto" />
-</div>
-</figure>
-
-<h3 class="text-xl font-bold text-gray-900 mb-3 mt-8">Tu aplicación está en línea</h3>
-
-<p class="mt-4">La ventana muestra la dirección, el proyecto de Supabase y que todas las funciones están en tu sitio.</p>
-
-<figure class="my-10">
-<div class="w-full md:max-w-[600px] mx-auto overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/lovable/lovable-9.jpg" alt="La aplicación está en línea con tu proyecto de Supabase y tus funciones" class="w-full h-auto" />
-</div>
-</figure>
-
-<blockquote class="border-l-4 border-[#314865] bg-[#314865]/5 py-2 px-6 rounded-r-lg text-gray-900 font-medium not-italic my-6">
-<p><strong>¿Las personas inician sesión en tu aplicación? Indica a Supabase la nueva dirección.</strong> La ventana muestra qué introducir en <strong>Left for you to do</strong>: en Supabase abre <strong>Authentication → URL Configuration</strong> y ponga allí las dos direcciones. Sin esto, el inicio de sesión envía a las personas a la dirección antigua.</p>
-</blockquote>
-
-<figure class="my-10">
-<div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/lovable/lovable-10.jpg" alt="El sitio de eventos en tu nueva dirección" class="w-full h-auto" />
-</div>
-<figcaption class="text-center text-sm text-gray-500 mt-2">El sitio de eventos, trasladado desde Lovable, en tu nueva dirección.</figcaption>
-</figure>
-
-<p class="mt-4">En tu proyecto de Supabase puedes ver lo que se configuró. Las tablas de la aplicación:</p>
-
-<figure class="my-10">
-<div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/lovable/lovable-11.jpg" alt="Las tablas de la aplicación en Supabase" class="w-full h-auto" />
-</div>
-</figure>
-
-<p class="mt-4">Y tus funciones de servidor:</p>
-
-<figure class="my-10">
-<div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/lovable/lovable-12.jpg" alt="Las funciones de servidor de la aplicación en Supabase" class="w-full h-auto" />
-</div>
-</figure>
-</section>
-
-<section>
-<h2 class="text-2xl font-bold text-gray-900 mb-4 mt-10">Después del traslado: cambia, prueba y ejecuta tu aplicación</h2>
-
-<p class="mt-4">A partir de aquí, todas las aplicaciones funcionan igual, sea cual sea el camino por el que llegaron.</p>
-
-<h3 class="text-xl font-bold text-gray-900 mb-3 mt-8">Cambia la aplicación</h3>
-
-<p class="mt-4">Pulsa el botón <strong>Dev Mode</strong>. Los archivos de tu aplicación están a la derecha, el chat con el agente desarrollador a la izquierda, y la parte superior de la página muestra dónde está en línea la aplicación.</p>
-
-<figure class="my-10">
-<div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/lovable/lovable-21.jpg" alt="Dev Mode con el chat del agente desarrollador" class="w-full h-auto" />
-</div>
-</figure>
-
-<p class="mt-4">Pide un cambio con tus propias palabras, como lo hacía en Lovable. Indica el cambio y que lo quieres en línea, en un solo mensaje. Para la calculadora nutricional del Camino A:</p>
-
-<blockquote class="border-l-4 border-[#314865] bg-[#314865]/5 py-2 px-6 rounded-r-lg text-gray-900 font-medium not-italic my-6">
-<p>Añade una línea corta bajo el título en la cabecera: "Free for everyone. No sign-up needed." Después actualiza la aplicación en vivo.</p>
-</blockquote>
-
-<p class="mt-4">El agente primero muestra lo que va a hacer. <strong>Nada cambia hasta que pulsas Confirm &amp; Apply.</strong></p>
-
-<figure class="my-10">
-<div class="w-full md:max-w-[480px] mx-auto overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/lovable/lovable-22.jpg" alt="El agente desarrollador muestra el cambio antes de aplicarlo" class="w-full h-auto" />
-</div>
-</figure>
-
-<p class="mt-4">Entonces cambia el código y actualiza la aplicación en vivo. En este ejemplo tardó unos dos minutos.</p>
-
-<figure class="my-10">
-<div class="w-full md:max-w-[600px] mx-auto overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/lovable/lovable-23.jpg" alt="El agente informa de que el cambio está en línea" class="w-full h-auto" />
-</div>
+<figcaption class="mt-3 text-sm text-center text-gray-500">Elige el ZIP o la dirección pública de GitHub.</figcaption>
 </figure>
 
 <figure class="my-10">
 <div class="w-full md:max-w-[640px] mx-auto overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/lovable/lovable-24.jpg" alt="La calculadora con la nueva línea bajo el título" class="w-full h-auto" />
+<img src="/images/tutorials/lovable/upload-zip.png" width="712" height="263" alt="Subida del proyecto como ZIP, con un archivo elegido y el botón Import marcado" class="w-full h-auto" />
 </div>
-<figcaption class="text-center text-sm text-gray-500 mt-2">La aplicación en tu dirección, con el cambio.</figcaption>
+<figcaption class="mt-3 text-sm text-center text-gray-500">Con un ZIP: elige el archivo y luego Import.</figcaption>
 </figure>
 
-<h3 class="text-xl font-bold text-gray-900 mb-3 mt-8">Cuando un cambio necesita la base de datos</h3>
-
-<p class="mt-4">Para una aplicación del Camino B funciona igual. Para el sitio de eventos:</p>
-
-<blockquote class="border-l-4 border-[#314865] bg-[#314865]/5 py-2 px-6 rounded-r-lg text-gray-900 font-medium not-italic my-6">
-<p>Añade a los eventos un texto opcional "Organizer": guárdalo con el evento y muéstralo en la tarjeta del evento cuando esté definido. Después actualiza la aplicación en vivo.</p>
-</blockquote>
-
-<p class="mt-4">Este cambio necesita una columna nueva en la base de datos, así que el plan incluye un archivo para ello. Nada cambia hasta que pulsas <strong>Confirm &amp; Apply</strong>.</p>
-
-<figure class="my-10">
-<div class="w-full md:max-w-[480px] mx-auto overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/lovable/lovable-13.jpg" alt="El plan incluye un cambio en la base de datos" class="w-full h-auto" />
-</div>
-</figure>
-
-<p class="mt-4">Entonces cambia el código y actualiza la aplicación en vivo. En este ejemplo tardó algo más de un minuto.</p>
-
-<figure class="my-10">
-<div class="w-full md:max-w-[520px] mx-auto overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/lovable/lovable-14.jpg" alt="El cambio está terminado y publicado" class="w-full h-auto" />
-</div>
-</figure>
-
-<p class="mt-4">Think4Ever añadió la columna en tu proyecto de Supabase durante la actualización: la tabla de eventos tiene una columna más. <strong>Tú no ejecutas nada a mano.</strong></p>
-
-<figure class="my-10">
-<div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/lovable/lovable-15.jpg" alt="La tabla de eventos tiene una columna más" class="w-full h-auto" />
-</div>
-</figure>
-
-<p class="mt-4">Cuando un cambio afecta a una función de servidor, esa función se vuelve a poner en tu sitio durante la actualización. Las demás se quedan como están. Un cambio que eliminaría datos se te muestra primero y solo se ejecuta cuando tú dices que sí.</p>
-
-<p class="mt-4">Si pides un cambio sin pedir que se ponga en línea, el agente solo cambia el código. Ponlo en línea más tarde con <strong>Update the app</strong>.</p>
-
-<h3 class="text-xl font-bold text-gray-900 mb-3 mt-8">Prueba la aplicación</h3>
-
-<p class="mt-4">Pídelo en el mismo chat e indica qué comprobar:</p>
-
-<blockquote class="border-l-4 border-[#314865] bg-[#314865]/5 py-2 px-6 rounded-r-lg text-gray-900 font-medium not-italic my-6">
-<p>Prueba la aplicación en vivo: comprueba que la línea "Free for everyone. No sign-up needed." aparece bajo el título, luego introduce edad 35, altura 70 y peso 180 y comprueba que se calculan los resultados.</p>
-</blockquote>
-
-<p class="mt-4">El agente probador abre tu aplicación publicada en un navegador propio, la recorre como lo haría una persona e informa de lo que funciona y lo que no. Un problema que encuentre se guarda como una incidencia que puede pasar al agente desarrollador.</p>
-
-<figure class="my-10">
-<div class="w-full md:max-w-[600px] mx-auto overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/lovable/lovable-25.jpg" alt="Informe del agente probador" class="w-full h-auto" />
-</div>
-</figure>
-
-<p class="mt-4">El probador trabaja sobre la aplicación que está en línea, así que publica un cambio antes de pedir su prueba. En una aplicación con base de datos, puede leer la base de datos pero no cambiarla.</p>
-
-<h3 class="text-xl font-bold text-gray-900 mb-3 mt-8">Iniciar, detener y actualizar</h3>
-
-<p class="mt-4">Todo está en una sola ventana, <strong>Publish App</strong>. En Dev Mode está en el menú <strong>Run</strong>; en Design Mode está en <strong>MCP &amp; Tools</strong>.</p>
-
-<div class="overflow-x-auto mt-6 mb-8 border border-gray-200 rounded-lg">
-<table class="w-full text-left border-collapse">
-<thead>
-<tr class="bg-gray-50 border-b border-gray-200">
-<th class="py-3 px-4 font-semibold text-gray-900 border-r border-gray-200 w-2/5"><strong>Quiere</strong></th>
-<th class="py-3 px-4 font-semibold text-gray-900"><strong>Haz esto</strong></th>
-</tr>
-</thead>
-<tbody class="divide-y divide-gray-200">
-<tr>
-<td class="py-3 px-4 text-gray-800 border-r border-gray-200">Iniciar la aplicación (ponerla en línea)</td>
-<td class="py-3 px-4 text-gray-800">Pulsa <strong>Publish</strong></td>
-</tr>
-<tr>
-<td class="py-3 px-4 text-gray-800 border-r border-gray-200">Poner en línea un cambio del código</td>
-<td class="py-3 px-4 text-gray-800">Pulsa <strong>Update the app</strong>, o pide al agente: "actualiza la aplicación en vivo"</td>
-</tr>
-<tr>
-<td class="py-3 px-4 text-gray-800 border-r border-gray-200">Detener la aplicación</td>
-<td class="py-3 px-4 text-gray-800">Pulsa <strong>Take offline</strong></td>
-</tr>
-<tr>
-<td class="py-3 px-4 text-gray-800 border-r border-gray-200">Iniciarla de nuevo tras detenerla</td>
-<td class="py-3 px-4 text-gray-800">Pulsa <strong>Publish</strong>. La dirección es la misma y, en el Camino B, Supabase sigue conectado; no hay nada que volver a introducir</td>
-</tr>
-<tr>
-<td class="py-3 px-4 text-gray-800 border-r border-gray-200">Volver a un estado anterior de los archivos</td>
-<td class="py-3 px-4 text-gray-800">Pulsa <strong>Versions</strong> y elige el que quierass</td>
-</tr>
-<tr>
-<td class="py-3 px-4 text-gray-800 border-r border-gray-200">Ver por qué una actualización no terminó</td>
-<td class="py-3 px-4 text-gray-800">La ventana muestra el motivo. <strong>Show the build log</strong> abre el registro completo</td>
-</tr>
-<tr>
-<td class="py-3 px-4 text-gray-800 border-r border-gray-200">Usar tu propio dominio</td>
-<td class="py-3 px-4 text-gray-800">Escríbelo en <strong>Your own domain</strong> y pulsa <strong>Connect</strong></td>
-</tr>
-<tr>
-<td class="py-3 px-4 text-gray-800 border-r border-gray-200">Cambiar una clave de otro servicio</td>
-<td class="py-3 px-4 text-gray-800">Claves de tus funciones de servidor: <strong>Enter the keys</strong>. Otras claves: <strong>Settings</strong> y después <strong>Save and update the app</strong></td>
-</tr>
-</tbody>
-</table>
-</div>
-
-<p class="mt-4"><strong>Take offline</strong> pregunta primero. La dirección deja de responder en unos treinta segundos. Tu proyecto y tu código no se tocan, y en el Camino B tampoco las tablas, las funciones ni los datos de Supabase.</p>
-
-<figure class="my-10">
-<div class="w-full md:max-w-[440px] mx-auto overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/lovable/lovable-26.jpg" alt="Confirmación de Take offline" class="w-full h-auto" />
-</div>
-</figure>
-
-<p class="mt-4">Para iniciar la aplicación de nuevo pulsa <strong>Publish</strong>. La dirección se recuerda, y también el proyecto de Supabase.</p>
-
-<figure class="my-10">
-<div class="w-full md:max-w-[600px] mx-auto overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/lovable/lovable-27.jpg" alt="Publicar de nuevo en la misma dirección" class="w-full h-auto" />
-</div>
-</figure>
-
-<h3 class="text-xl font-bold text-gray-900 mb-3 mt-8">Entienda tu aplicación</h3>
-
-<p class="mt-4">Think4Ever puede leer el código que trajiste y construir a partir de él el <strong>Living Blueprint (Blueprint vivo)</strong> de la aplicación: sus pantallas, flujos de negocio, datos, roles y reglas. Abre el proyecto y pulsa <strong>Analyze my codebase</strong>. Consulta <a href="/tutorials/turn-existing-code-into-a-living-blueprint/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">Cómo: Convertir el código existente en un Blueprint vivo</a> para ver el recorrido completo.</p>
 </section>
 
 <section>
-<h2 class="text-2xl font-bold text-gray-900 mb-4 mt-10">Generar un informe de Production Hardening</h2>
+<h2 class="text-2xl font-bold text-gray-900 mb-4 mt-10">Paso 3: Deja que se ejecute la revisión</h2>
 
-<p class="mt-4">Tu app de Lovable ya está en línea en Think4Ever, y puedes cambiarla y probarla desde una sola ventana. El último paso antes de invitar a usuarios reales es averiguar si el código está listo para producción. Para eso sirve el informe de Production Hardening.</p>
+<p class="mt-4">La revisión empieza sola tras la importación. Think4Ever primero traza el mapa de tu app: flujos de negocio, roles, permisos y objetos de datos.</p>
 
-<h3 class="text-xl font-bold text-gray-900 mb-3 mt-8">Qué hace Production Hardening</h3>
+<figure class="my-10">
+<div class="w-full md:max-w-[640px] mx-auto overflow-hidden rounded-xl border border-gray-100 shadow-sm">
+<img src="/images/tutorials/hardening/building-concept.png" width="724" height="160" alt="Mensaje: se está construyendo el concepto a partir de tu base de código y la revisión de Production Hardening empieza justo después" class="w-full h-auto" />
+</div>
+</figure>
 
-<p class="mt-4">Revisa tu código frente a una lista de comprobación de preparación para producción que abarca nueve pilares: Seguridad; Configuración y entorno; Fiabilidad y gestión de errores; Datos y base de datos; Observabilidad; Rendimiento y escalabilidad; Compilación, despliegue y operaciones; Pruebas y calidad; y Privacidad y cumplimiento. Funciona con código de cualquier origen: plataformas de vibe coding como Lovable, agentes de programación o equipos convencionales. Recibe tres cosas:</p>
+<p class="mt-4">Después, nueve agentes revisores recorren la lista de comprobación, uno por área: seguridad, configuración y entorno, fiabilidad y gestión de errores, datos y base de datos, observabilidad, rendimiento y escalabilidad, compilación, despliegue y operaciones, pruebas y calidad, y privacidad y cumplimiento.</p>
 
-<ul class="list-disc pl-6 mt-4 space-y-2">
-<li>una puntuación de preparación para producción (Production Readiness Score) y una nota,</li>
-<li>un veredicto para cada comprobación, con la evidencia que se encontró en tu código,</li>
-<li>solicitudes de corrección que puede entregar al agente desarrollador de Think4Ever o a tu propio agente de programación.</li>
-</ul>
+<figure class="my-10">
+<div class="w-full max-w-full mx-auto overflow-hidden rounded-xl border border-gray-100 shadow-sm">
+<img src="/images/tutorials/hardening/review-in-progress.png" width="1512" height="696" alt="Revisión en curso al 44 %, con las áreas terminadas marcadas y los resultados apareciendo en la lista" class="w-full h-auto" />
+</div>
+<figcaption class="mt-3 text-sm text-center text-gray-500">Las comprobaciones aparecen a medida que termina cada área. Puedes cerrar la ventana y la revisión sigue en marcha.</figcaption>
+</figure>
+
+<div class="mt-6 rounded-xl border border-[#1D63E0]/20 bg-[#1D63E0]/5 p-5 text-gray-800">
+<p><strong>Los valores de tu .env quedan fuera de la revisión.</strong> Los revisores solo ven los nombres de las variables. El repositorio completo nunca se envía al modelo.</p>
+</div>
+
+</section>
+
+<section>
+<h2 class="text-2xl font-bold text-gray-900 mb-4 mt-10">Paso 4: Lee tu informe</h2>
+
+<ol class="list-decimal pl-6 mt-4 space-y-2">
+<li>Empieza por el resumen de arriba. Muestra tu puntuación y tu nota, el número de comprobaciones por estado y los problemas más urgentes.</li>
+<li>Usa los filtros que hay sobre la lista. Abre primero <strong>Failed</strong> y después <strong>Warnings</strong>.</li>
+<li>Abre una comprobación para ver el hallazgo, los archivos y líneas que hay detrás y la corrección recomendada.</li>
+</ol>
 
 <figure class="my-10">
 <div class="w-full md:max-w-[760px] mx-auto overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/production-hardening-report.jpg" alt="El informe de Production Hardening: puntuación de preparación, tecnología detectada y las primeras comprobaciones del pilar de Seguridad" class="w-full h-auto" />
+<img src="/images/tutorials/hardening/report-checklist.png" width="890" height="758" alt="Lista del informe con filtros de fallidas, advertencias, superadas y no aplicables, mostrando las comprobaciones de seguridad" class="w-full h-auto" />
 </div>
+<figcaption class="mt-3 text-sm text-center text-gray-500">La lista de comprobación de un informe de ejemplo, con los filtros arriba.</figcaption>
 </figure>
 
-<p class="mt-4">Encuentra más detalles sobre el informe, sus pilares y sus comprobaciones en la <a href="/docs/production_hardening/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">documentación de Production Hardening</a>.</p>
-
-<h3 class="text-xl font-bold text-gray-900 mb-3 mt-8">Inicia una revisión</h3>
-
-<ol class="list-decimal pl-6 mt-4 space-y-4">
-<li>En la pantalla de incorporación de Think4Ever, elige <strong>Production Hardening</strong>.</li>
-<li>Importa el mismo código que trasladaste antes: pega la URL pública de GitHub (puedes elegir una rama) o sube un ZIP. Usa el repositorio que Lovable creó en el Paso 1. Si es privado, descárgalo de GitHub como ZIP (<strong>Code → Download ZIP</strong>) y sube ese archivo. Los repositorios privados deben importarse como ZIP.</li>
-<li>Think4Ever detecta la pila tecnológica (por ejemplo, una app React, más Supabase en una app de la Ruta B) y analiza el código para mapear sus flujos de negocio, roles y permisos, y objetos de datos. La revisión empieza cuando este mapa está listo.</li>
-<li>Un agente revisor por pilar recorre sus comprobaciones, y puede seguir el avance pilar por pilar. Puede cerrar la ventana; la revisión sigue en marcha.</li>
-</ol>
-
-<h3 class="text-xl font-bold text-gray-900 mb-3 mt-8">Qué miran los revisores</h3>
-
-<p class="mt-4">Cada revisor recibe el resumen del concepto, el perfil tecnológico, el árbol de archivos del espacio de trabajo y archivos clave como los manifiestos de dependencias, el Dockerfile, la configuración de CI, el README y los puntos de entrada. Puede pedir más archivos, hasta tres rondas de ocho. Los valores de los archivos <code>.env</code> se sustituyen solo por los nombres de las variables, los archivos de más de 400 KB nunca se leen y el repositorio completo nunca se envía al modelo.</p>
-
-<p class="mt-4">La revisión trabaja solo sobre la copia del código de tu espacio de trabajo de Think4Ever. Nunca se conecta a tu ordenador ni al repositorio original. El resumen de la ejecución y cada veredicto, con su evidencia y su recomendación, se guardan con tu proyecto.</p>
-
-<blockquote class="border-l-4 border-[#314865] bg-[#314865]/5 py-2 px-6 rounded-r-lg text-gray-900 font-medium not-italic my-6">
-<p><strong>Tus claves quedan fuera de la revisión.</strong> Las claves que introdujiste para tus funciones de servidor fueron directamente a tu proyecto de Supabase y Think4Ever no las guarda, y los valores de los archivos <code>.env</code> se reducen a sus nombres antes de enviar nada al modelo.</p>
-</blockquote>
-
-<h3 class="text-xl font-bold text-gray-900 mb-3 mt-8">Lee el informe</h3>
-
-<p class="mt-4">Cada comprobación termina en uno de cuatro estados:</p>
+<h3 class="text-xl font-bold text-gray-900 mb-3 mt-8">Qué significa cada estado</h3>
 
 <div class="overflow-x-auto mt-6 mb-8 border border-gray-200 rounded-lg">
 <table class="w-full text-left border-collapse">
-<thead>
-<tr class="bg-gray-50 border-b border-gray-200">
-<th class="py-3 px-4 font-semibold text-gray-900 border-r border-gray-200 w-1/4"><strong>Estado</strong></th>
-<th class="py-3 px-4 font-semibold text-gray-900"><strong>Qué significa</strong></th>
-</tr>
-</thead>
 <tbody class="divide-y divide-gray-200">
 <tr>
-<td class="py-3 px-4 text-gray-800 border-r border-gray-200"><strong>Passed</strong> (superada)</td>
-<td class="py-3 px-4 text-gray-800">El revisor encontró evidencia de que la comprobación se cumple.</td>
+<td class="py-3 px-4 text-gray-800 align-top"><strong>Passed (superada)</strong></td>
+<td class="py-3 px-4 text-gray-800 align-top">El código demuestra que se cumple.</td>
 </tr>
 <tr>
-<td class="py-3 px-4 text-gray-800 border-r border-gray-200"><strong>Warning</strong> (aviso)</td>
-<td class="py-3 px-4 text-gray-800">Se cumple en parte. Lleva una gravedad que indica con qué urgencia tratarla.</td>
+<td class="py-3 px-4 text-gray-800 align-top"><strong>Warning (advertencia)</strong></td>
+<td class="py-3 px-4 text-gray-800 align-top">Se cumple en parte, con una gravedad.</td>
 </tr>
 <tr>
-<td class="py-3 px-4 text-gray-800 border-r border-gray-200"><strong>Failed</strong> (fallida)</td>
-<td class="py-3 px-4 text-gray-800">No se cumple. Lleva una gravedad (un valor por defecto de la comprobación, que el revisor puede ajustar para el hallazgo concreto).</td>
+<td class="py-3 px-4 text-gray-800 align-top"><strong>Failed (fallida)</strong></td>
+<td class="py-3 px-4 text-gray-800 align-top">No se cumple, con una gravedad.</td>
 </tr>
 <tr>
-<td class="py-3 px-4 text-gray-800 border-r border-gray-200"><strong>Not applicable</strong> (no aplicable)</td>
-<td class="py-3 px-4 text-gray-800">La comprobación no puede aplicarse a la pila detectada, así que se omite antes de que actúe ningún revisor. Una comprobación que termina sin veredicto se registra como error y también se lista aquí.</td>
+<td class="py-3 px-4 text-gray-800 align-top"><strong>Not applicable (no aplicable)</strong></td>
+<td class="py-3 px-4 text-gray-800 align-top">No encaja con tu app. Queda fuera de la puntuación.</td>
 </tr>
 </tbody>
 </table>
 </div>
 
-<p class="mt-4">Cada resultado explica su razonamiento y cita los archivos y rangos de líneas exactos en los que se basa, para que puedas abrir el código y ver el problema tú mismo. Usa los filtros sobre la lista para mostrar solo las comprobaciones fallidas, con aviso, superadas o no aplicables. Empieza por <strong>Failed</strong>.</p>
+<h3 class="text-xl font-bold text-gray-900 mb-3 mt-8">Qué significa cada nota</h3>
 
-<p class="mt-4">El encabezado del informe resume la ejecución: puntuación y nota, recuento por estado, un resumen en lenguaje sencillo de los problemas más urgentes, cuándo empezó la ejecución y cuánto tardó, la pila detectada, el número de archivos analizados, y el modelo y el número de llamadas al modelo utilizadas.</p>
+<div class="overflow-x-auto mt-6 mb-8 border border-gray-200 rounded-lg">
+<table class="w-full text-left border-collapse">
+<thead>
+<tr class="bg-gray-50 border-b border-gray-200"><th class="py-3 px-4 font-semibold text-gray-900">Nota</th><th class="py-3 px-4 font-semibold text-gray-900">Puntuación</th></tr>
+</thead>
+<tbody class="divide-y divide-gray-200">
+<tr>
+<td class="py-3 px-4 text-gray-800 align-top">A</td>
+<td class="py-3 px-4 text-gray-800 align-top">90 o más</td>
+</tr>
+<tr>
+<td class="py-3 px-4 text-gray-800 align-top">B</td>
+<td class="py-3 px-4 text-gray-800 align-top">75 a 89</td>
+</tr>
+<tr>
+<td class="py-3 px-4 text-gray-800 align-top">C</td>
+<td class="py-3 px-4 text-gray-800 align-top">60 a 74</td>
+</tr>
+<tr>
+<td class="py-3 px-4 text-gray-800 align-top">D</td>
+<td class="py-3 px-4 text-gray-800 align-top">40 a 59</td>
+</tr>
+<tr>
+<td class="py-3 px-4 text-gray-800 align-top">E</td>
+<td class="py-3 px-4 text-gray-800 align-top">Menos de 40</td>
+</tr>
+</tbody>
+</table>
+</div>
 
 <h3 class="text-xl font-bold text-gray-900 mb-3 mt-8">Cómo se calcula la puntuación</h3>
 
-<blockquote class="border-l-4 border-[#314865] bg-[#314865]/5 py-2 px-6 rounded-r-lg text-gray-900 font-medium not-italic my-6">
-<p>Puntuación = 100 × (Passed + 0,5 × Warnings) ÷ (Passed + Warnings + Failed)</p>
-</blockquote>
+<p class="mt-4">Una comprobación superada cuenta como uno, una advertencia como medio y una fallida como cero. La puntuación es ese total como porcentaje de todas las comprobaciones evaluadas.</p>
 
-<p class="mt-4">El resultado se redondea a un número entero. Las comprobaciones no aplicables y las que no tienen veredicto se dejan fuera, de modo que una app pequeña no se penaliza por funciones que no tiene. La gravedad no cambia la puntuación; solo decide el orden en que corrige las cosas. Por ejemplo, 25 superadas, 6 avisos y 4 fallidas dan 100 × (25 + 3) ÷ 35 = 80.</p>
+<p class="mt-4">El informe de ejemplo tiene 2 superadas, 20 advertencias y 14 fallidas: (2 + 10) ÷ 36 = <strong>33</strong>. La gravedad no cambia la puntuación. Úsala para decidir qué corregir primero.</p>
 
-<h3 class="text-xl font-bold text-gray-900 mb-3 mt-8">Corrige los hallazgos</h3>
-
-<p class="mt-4">Puede corregirlo todo de una vez o hallazgo por hallazgo:</p>
+<h3 class="text-xl font-bold text-gray-900 mb-3 mt-8">Qué esperar en tu app</h3>
 
 <ul class="list-disc pl-6 mt-4 space-y-2">
-<li><strong>Fix findings</strong> entrega todas las comprobaciones fallidas más los avisos de gravedad crítica y alta, hasta 12 a la vez.</li>
-<li><strong>Fix this check</strong>, junto a cualquier resultado, entrega solo ese hallazgo.</li>
+<li><strong>Sin base de datos:</strong> las comprobaciones de base de datos, como Row Level Security, se marcan como no aplicables.</li>
+<li><strong>Base de datos, funciones de servidor o IA:</strong> se aplica la lista completa. Lee primero seguridad y datos y base de datos.</li>
 </ul>
 
-<p class="mt-4">En ambos casos, después elige quién hace la corrección.</p>
+</section>
 
-<h3 class="text-xl font-bold text-gray-900 mb-3 mt-8">Opción 1: el agente desarrollador de Think4Ever</h3>
+<section>
+<h2 class="text-2xl font-bold text-gray-900 mb-4 mt-10">Paso 5: Corrige los hallazgos</h2>
 
-<ol class="list-decimal pl-6 mt-4 space-y-4">
-<li>El agente lee los archivos citados como evidencia.</li>
-<li>Antes de cambiar nada, muestra un plan: cada archivo que creará, actualizará o eliminará, qué hace cada cambio y qué comprobaciones aborda.</li>
-<li>Pulsa <strong>Confirm &amp; Apply</strong> para seguir adelante, o <strong>Reject</strong> para descartar el plan. No cambia nada hasta que confirmes.</li>
-</ol>
+<p class="mt-4">Corrige un hallazgo con <strong>Fix this check</strong>, dentro de la comprobación abierta. O pulsa <strong>Fix findings</strong> al final del informe para enviar todas las fallidas más las advertencias críticas y altas, hasta 12 a la vez.</p>
 
-<p class="mt-4">Esta opción consume créditos de la plataforma. El agente escribe directamente en los archivos de tu espacio de trabajo de Think4Ever y después ejecuta las pruebas o el lint existentes del proyecto, si los hay. No abre un pull request ni hace commit por ti; haz commit y push desde la ventana Version Control (GitHub, GitLab o Bitbucket). Después pulsa <strong>Update the app</strong> (o pide al agente que ponga el cambio en línea) para que las correcciones lleguen a tu dirección en vivo. En una app de la Ruta B, cualquier cambio de base de datos del plan se aplica durante la actualización, y todo lo que borraría datos se te muestra antes.</p>
+<figure class="my-10">
+<div class="w-full md:max-w-[640px] mx-auto overflow-hidden rounded-xl border border-gray-100 shadow-sm">
+<img src="/images/tutorials/hardening/fix-this-check.png" width="754" height="630" alt="Una comprobación abierta con el hallazgo, la evidencia, la recomendación y el botón Fix this check marcado" class="w-full h-auto" />
+</div>
+<figcaption class="mt-3 text-sm text-center text-gray-500">Una comprobación abierta: hallazgo, evidencia, recomendación y Fix this check.</figcaption>
+</figure>
 
-<h3 class="text-xl font-bold text-gray-900 mb-3 mt-8">Opción 2: tu propio agente de programación (MCP)</h3>
+<figure class="my-10">
+<div class="w-full max-w-full mx-auto overflow-hidden rounded-xl border border-gray-100 shadow-sm">
+<img src="/images/tutorials/hardening/fix-findings.png" width="1512" height="42" alt="Barra al final del informe con el número de hallazgos listos para corregir y el botón Fix findings marcado" class="w-full h-auto" />
+</div>
+<figcaption class="mt-3 text-sm text-center text-gray-500">Fix findings envía juntos los más importantes.</figcaption>
+</figure>
 
-<p class="mt-4">Copia la solicitud de corrección en Claude Code, Cursor o Codex. Contiene los hallazgos, la evidencia, las correcciones recomendadas y las llamadas a thinkMCP que tu herramienta puede usar para obtener los resultados completos y las reglas de calificación. Tu herramienta edita su copia local del código con tu propia suscripción, así que no se consumen créditos de Think4Ever.</p>
-
-<blockquote class="border-l-4 border-[#314865] bg-[#314865]/5 py-2 px-6 rounded-r-lg text-gray-900 font-medium not-italic my-6">
-<p><strong>Importante:</strong> la revisión siempre audita la copia del código de tu espacio de trabajo de Think4Ever. Si corrige cosas en local, vuelve a importar el código o escríbalo de vuelta mediante la API de archivos antes de ejecutar la revisión otra vez. Si no, la siguiente ejecución calificará el código antiguo.</p>
-</blockquote>
-
-<h3 class="text-xl font-bold text-gray-900 mb-3 mt-8">Verifica y mantén la app reforzada</h3>
-
-<p class="mt-4">No hay un paso de verificación aparte: la siguiente revisión es la verificación. Pulsa <strong>Run again</strong> después de cada ronda de correcciones y antes de cada versión. Así se detectan regresiones, como un secreto que volvió al código o una comprobación de autorización que se eliminó. Las ejecuciones anteriores permanecen en el historial de revisiones para que pueda comparar las puntuaciones con el tiempo, y <strong>PDF</strong> exporta cualquier informe para compartirlo con tu equipo o con un cliente.</p>
-
-<p class="mt-4">Production Hardening lee el código, pero no compila, ejecuta ni prueba la app. Dos cosas lo complementan:</p>
-
-<ul class="list-disc pl-6 mt-4 space-y-2">
-<li>El agente probador (mira Test the app) pone a prueba la app en vivo después de publicar las correcciones.</li>
-<li>Una prueba de penetración antes de una versión importante, porque una prueba de penetración ataca la aplicación en ejecución, algo que una revisión estática no puede hacer.</li>
-</ul>
-
-<h3 class="text-xl font-bold text-gray-900 mb-3 mt-8">Qué esperar en cada ruta</h3>
+<h3 class="text-xl font-bold text-gray-900 mb-3 mt-8">Elige quién lo corrige</h3>
 
 <div class="overflow-x-auto mt-6 mb-8 border border-gray-200 rounded-lg">
 <table class="w-full text-left border-collapse">
 <thead>
-<tr class="bg-gray-50 border-b border-gray-200">
-<th class="py-3 px-4 font-semibold text-gray-900 border-r border-gray-200 w-1/3"><strong>Ruta</strong></th>
-<th class="py-3 px-4 font-semibold text-gray-900"><strong>En qué suele centrarse el informe</strong></th>
-</tr>
+<tr class="bg-gray-50 border-b border-gray-200"><th class="py-3 px-4 font-semibold text-gray-900"></th><th class="py-3 px-4 font-semibold text-gray-900">Agentes de think4ever (modo DEV)</th><th class="py-3 px-4 font-semibold text-gray-900">Tu propia herramienta de programación por MCP</th></tr>
 </thead>
 <tbody class="divide-y divide-gray-200">
 <tr>
-<td class="py-3 px-4 text-gray-800 border-r border-gray-200"><strong>Ruta A</strong>: sin base de datos</td>
-<td class="py-3 px-4 text-gray-800">Las comprobaciones que necesitan una base de datos o un servidor, como Row Level Security, se marcan como No aplicables y se dejan fuera de la puntuación. Espera que el foco esté en la configuración, la compilación y el despliegue, el rendimiento y la seguridad del front-end.</td>
+<td class="py-3 px-4 text-gray-800 align-top"><strong>Qué haces tú</strong></td>
+<td class="py-3 px-4 text-gray-800 align-top">Lee los cambios previstos y pulsa <strong>Confirm &amp; Apply</strong> o <strong>Reject</strong>.</td>
+<td class="py-3 px-4 text-gray-800 align-top">Copia la solicitud de corrección en Claude Code, Cursor, Codex u otra herramienta MCP.</td>
 </tr>
 <tr>
-<td class="py-3 px-4 text-gray-800 border-r border-gray-200"><strong>Ruta B</strong>: Supabase, funciones, IA</td>
-<td class="py-3 px-4 text-gray-800">Entra en juego la lista completa. Tu app habla con Supabase desde el navegador, así que se aplican las comprobaciones sobre la base de datos expuesta al cliente, como Row Level Security. Lee primero los hallazgos de Seguridad y de Datos y base de datos, y fíjese bien en cómo el inicio de sesión protege cada tabla y cada función de servidor.</td>
+<td class="py-3 px-4 text-gray-800 align-top"><strong>Dónde cambia el código</strong></td>
+<td class="py-3 px-4 text-gray-800 align-top">En tu espacio de trabajo de Think4Ever</td>
+<td class="py-3 px-4 text-gray-800 align-top">En tu copia local</td>
+</tr>
+<tr>
+<td class="py-3 px-4 text-gray-800 align-top"><strong>Coste</strong></td>
+<td class="py-3 px-4 text-gray-800 align-top">Créditos de Think4Ever</td>
+<td class="py-3 px-4 text-gray-800 align-top">Tu propia suscripción, sin créditos</td>
+</tr>
+<tr>
+<td class="py-3 px-4 text-gray-800 align-top"><strong>Antes de la siguiente revisión</strong></td>
+<td class="py-3 px-4 text-gray-800 align-top">Nada</td>
+<td class="py-3 px-4 text-gray-800 align-top">Vuelve a importar el código modificado o la revisión evaluará el código antiguo.</td>
 </tr>
 </tbody>
 </table>
 </div>
 
-<blockquote class="border-l-4 border-[#314865] bg-[#314865]/5 py-2 px-6 rounded-r-lg text-gray-900 font-medium not-italic my-6">
-<p><strong>Consejo:</strong> después de corregir los hallazgos relacionados con el inicio de sesión, confirma que también hizo el paso manual de <strong>Left for you to do</strong>: configurar las dos direcciones en Supabase <strong>Authentication → URL Configuration</strong>. La revisión lee tu código, no tu configuración de Supabase.</p>
-</blockquote>
+<figure class="my-10">
+<div class="w-full md:max-w-[560px] mx-auto overflow-hidden rounded-xl border border-gray-100 shadow-sm">
+<img src="/images/tutorials/hardening/choose-fixer.png" width="787" height="811" alt="¿Cómo quieres corregirlo? Claude Code, Cursor, Codex o los agentes de think4ever en modo DEV" class="w-full h-auto" />
+</div>
+<figcaption class="mt-3 text-sm text-center text-gray-500">Elige tu herramienta o los agentes de think4ever.</figcaption>
+</figure>
 
-<h3 class="text-xl font-bold text-gray-900 mb-3 mt-8">Conviene saber</h3>
+<figure class="my-10">
+<div class="w-full md:max-w-[440px] mx-auto overflow-hidden rounded-xl border border-gray-100 shadow-sm">
+<img src="/images/tutorials/hardening/confirm-and-apply.png" width="502" height="811" alt="Cambios previstos listados archivo por archivo, con los botones Reject y Confirm and Apply" class="w-full h-auto" />
+</div>
+<figcaption class="mt-3 text-sm text-center text-gray-500">El plan enumera cada archivo. Nada cambia hasta que confirmes.</figcaption>
+</figure>
 
-<ul class="list-disc pl-6 mt-4 space-y-2">
-<li>No sustituye el análisis de seguridad propio de tu plataforma. Sigue usándolo; Production Hardening añade los otros ocho pilares y funciona con código de cualquier origen.</li>
-<li>El informe no es una certificación SOC 2. Es evidencia de lo que se comprobó y de lo que se encontró. SOC 2 es una atestación de un auditor independiente. Las comprobaciones SEC-03, SEC-09, PRIV-01 y PRIV-02 cubren controles que examinan las revisiones de SOC 2 y del RGPD.</li>
-<li>Automatízalo. Inicia una ejecución con <code>POST /v1/projects/{id}/hardening/run</code> usando un token de acceso con el ámbito <code>agents:submit</code> (leer una revisión requiere <code>projects:read</code>). Los tokens se pueden limitar a proyectos concretos. <code>get_hardening_checklist</code> con <code>include_instructions</code> devuelve la lista de comprobación y las reglas de calificación a través de la API o de MCP.</li>
-</ul>
+<div class="mt-6 rounded-xl border border-[#1D63E0]/20 bg-[#1D63E0]/5 p-5 text-gray-800">
+<p><strong>Guardar las correcciones en GitHub también cambia tu proyecto de Lovable.</strong> Los agentes no hacen commit por ti. Cuando haces commit y push desde la ventana <strong>Version Control</strong> al repositorio que creó Lovable, Lovable incorpora esos commits a tu proyecto. Para mantenerlos separados, haz push a otro repositorio.</p>
+</div>
+
 </section>
 
 <section>
-<h2 class="text-2xl font-bold text-gray-900 mb-4 mt-10">Consejos y preguntas frecuentes</h2>
+<h2 class="text-2xl font-bold text-gray-900 mb-4 mt-10">Paso 6: Vuelve a ejecutar y exporta el informe</h2>
+
+<ol class="list-decimal pl-6 mt-4 space-y-2">
+<li>Pulsa <strong>Run again</strong>. La nueva revisión muestra si tus correcciones funcionaron.</li>
+<li>Compara la nueva puntuación con las ejecuciones anteriores en el historial.</li>
+<li>Repite los pasos 5 y 6 hasta que el resultado te convenza.</li>
+<li>Pulsa <strong>PDF</strong> para exportar el informe y compartirlo.</li>
+</ol>
+
+<figure class="my-10">
+<div class="w-full md:max-w-[640px] mx-auto overflow-hidden rounded-xl border border-gray-100 shadow-sm">
+<img src="/images/tutorials/hardening/run-again-pdf.png" width="766" height="290" alt="Parte superior del informe con una flecha hacia Run again y el botón PDF marcado" class="w-full h-auto" />
+</div>
+<figcaption class="mt-3 text-sm text-center text-gray-500">Run again y PDF están arriba a la derecha del informe.</figcaption>
+</figure>
+
+</section>
+
+<section>
+<h2 class="text-2xl font-bold text-gray-900 mb-4 mt-10">Conviene saber</h2>
+
+<ul class="list-disc pl-6 mt-4 space-y-2">
+<li><strong>La revisión solo lee código.</strong> No compila, ejecuta ni prueba tu app, y no puede ver tu configuración de Supabase. Los archivos de más de 400 KB no se leen.</li>
+<li><strong>No es una certificación SOC 2.</strong> Es una evidencia de lo que se comprobó. SEC-03, SEC-09, PRIV-01 y PRIV-02 cubren controles que examinan las auditorías SOC 2 y RGPD.</li>
+<li><strong>No sustituye un análisis de seguridad ni una prueba de penetración.</strong> Úsalos junto con el informe.</li>
+<li><strong>Puedes automatizarlo.</strong> Llama a <code>POST /v1/projects/{id}/hardening/run</code> con un token que tenga el alcance <code>agents:submit</code>. Leer los resultados requiere <code>projects:read</code>.</li>
+</ul>
+
+</section>
+
+<section data-faq>
+<h2 class="text-2xl font-bold text-gray-900 mb-4 mt-10">Preguntas</h2>
+
 <div class="space-y-4 mt-6">
 <details class="group border border-gray-200 rounded-lg bg-white overflow-hidden">
 <summary class="flex justify-between items-center font-medium cursor-pointer list-none p-4 text-gray-900 hover:bg-gray-50 transition-colors">
-<span>¿Qué camino es el mío?</span>
+<span>¿Cuánto tarda una revisión?</span>
 <span class="transition group-open:rotate-180">
 <svg fill="none" height="24" shape-rendering="geometricPrecision" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24" width="24"><path d="M6 9l6 6 6-6"></path></svg>
 </span>
 </summary>
 <div class="p-4 text-gray-600 border-t border-gray-100">
-<p>No tienes que decidirlo de antemano. Después de la importación, la ventana Publish App dice lo que encontró. Si menciona Supabase o lista funciones de servidor, sigue el Camino B; si no, el Camino A.</p>
+<p>Depende de tu código. El informe de ejemplo tardó 3 minutos y 45 segundos con 86 archivos.</p>
 </div>
 </details>
 
 <details class="group border border-gray-200 rounded-lg bg-white overflow-hidden">
 <summary class="flex justify-between items-center font-medium cursor-pointer list-none p-4 text-gray-900 hover:bg-gray-50 transition-colors">
-<span>¿Se trasladan también los datos de mi aplicación de Lovable?</span>
+<span>¿Con qué frecuencia conviene ejecutarla?</span>
 <span class="transition group-open:rotate-180">
 <svg fill="none" height="24" shape-rendering="geometricPrecision" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24" width="24"><path d="M6 9l6 6 6-6"></path></svg>
 </span>
 </summary>
 <div class="p-4 text-gray-600 border-t border-gray-100">
-<p>No. Las tablas, las reglas y el inicio de sesión se crean de nuevo en tu propio proyecto de Supabase, pero las filas y las cuentas de usuario de la base de datos de Lovable se quedan allí. La base de datos nueva empieza vacía, y las personas se registran de nuevo en la aplicación trasladada.</p>
+<p>Después de cada ronda de correcciones y antes de cada versión.</p>
 </div>
 </details>
 
 <details class="group border border-gray-200 rounded-lg bg-white overflow-hidden">
 <summary class="flex justify-between items-center font-medium cursor-pointer list-none p-4 text-gray-900 hover:bg-gray-50 transition-colors">
-<span>¿Por qué necesito una clave de Anthropic?</span>
+<span>¿Se trasladan mis datos de Lovable?</span>
 <span class="transition group-open:rotate-180">
 <svg fill="none" height="24" shape-rendering="geometricPrecision" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24" width="24"><path d="M6 9l6 6 6-6"></path></svg>
 </span>
 </summary>
 <div class="p-4 text-gray-600 border-t border-gray-100">
-<p>Solo si las funciones de tu aplicación usan la IA de Lovable. Esa IA solo responde dentro de Lovable. Con tu propia clave de Anthropic, las mismas solicitudes las responde Claude, y sus funciones no se reescriben.</p>
-</div>
-</details>
-
-<details class="group border border-gray-200 rounded-lg bg-white overflow-hidden">
-<summary class="flex justify-between items-center font-medium cursor-pointer list-none p-4 text-gray-900 hover:bg-gray-50 transition-colors">
-<span>¿Guarda Think4Ever mis claves?</span>
-<span class="transition group-open:rotate-180">
-<svg fill="none" height="24" shape-rendering="geometricPrecision" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24" width="24"><path d="M6 9l6 6 6-6"></path></svg>
-</span>
-</summary>
-<div class="p-4 text-gray-600 border-t border-gray-100">
-<p>No. Una clave que introduces para tus funciones va directamente a tu proyecto de Supabase. Think4Ever no la guarda.</p>
-</div>
-</details>
-
-<details class="group border border-gray-200 rounded-lg bg-white overflow-hidden">
-<summary class="flex justify-between items-center font-medium cursor-pointer list-none p-4 text-gray-900 hover:bg-gray-50 transition-colors">
-<span>Di "actualiza la aplicación en vivo".</span>
-<span class="transition group-open:rotate-180">
-<svg fill="none" height="24" shape-rendering="geometricPrecision" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24" width="24"><path d="M6 9l6 6 6-6"></path></svg>
-</span>
-</summary>
-<div class="p-4 text-gray-600 border-t border-gray-100">
-<p>Pon el cambio y la petición de publicarlo en un solo mensaje, y el agente hace las dos cosas. Publica antes de pedir una prueba: el agente probador siempre trabaja sobre la aplicación que está en línea.</p>
-</div>
-</details>
-
-<details class="group border border-gray-200 rounded-lg bg-white overflow-hidden">
-<summary class="flex justify-between items-center font-medium cursor-pointer list-none p-4 text-gray-900 hover:bg-gray-50 transition-colors">
-<span>¿Puedo importar un repositorio privado?</span>
-<span class="transition group-open:rotate-180">
-<svg fill="none" height="24" shape-rendering="geometricPrecision" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24" width="24"><path d="M6 9l6 6 6-6"></path></svg>
-</span>
-</summary>
-<div class="p-4 text-gray-600 border-t border-gray-100">
-<p>Sí. Elige <strong>Connect a repository</strong>, o descarga el repositorio como ZIP y elige <strong>Upload a ZIP</strong>.</p>
-</div>
-</details>
-
-<details class="group border border-gray-200 rounded-lg bg-white overflow-hidden">
-<summary class="flex justify-between items-center font-medium cursor-pointer list-none p-4 text-gray-900 hover:bg-gray-50 transition-colors">
-<span>¿Qué dirección recibe mi aplicación?</span>
-<span class="transition group-open:rotate-180">
-<svg fill="none" height="24" shape-rendering="geometricPrecision" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24" width="24"><path d="M6 9l6 6 6-6"></path></svg>
-</span>
-</summary>
-<div class="p-4 text-gray-600 border-t border-gray-100">
-<p>Un nombre que tú eliges en thinkapp.ai con HTTPS, por ejemplo <a href="https://nutrition-calculator.thinkapp.ai" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">nutrition-calculator.thinkapp.ai</a>. También puedes conectar tu propio dominio en <strong>Your own domain</strong>.</p>
+<p>No. Solo se importa el código.</p>
 </div>
 </details>
 
@@ -719,35 +365,20 @@ hideThumbnail: true
 </span>
 </summary>
 <div class="p-4 text-gray-600 border-t border-gray-100">
-<p>No. Escribimos esta guía para ayudar a quienes construyen en Lovable a traer tus aplicaciones a Think4Ever y seguir trabajando en ellas aquí.</p>
+<p>No.</p>
 </div>
 </details>
-
-<details class="group border border-gray-200 rounded-lg bg-white overflow-hidden">
-<summary class="flex justify-between items-center font-medium cursor-pointer list-none p-4 text-gray-900 hover:bg-gray-50 transition-colors">
-<span>¿Cuánto cuesta?</span>
-<span class="transition group-open:rotate-180">
-<svg fill="none" height="24" shape-rendering="geometricPrecision" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24" width="24"><path d="M6 9l6 6 6-6"></path></svg>
-</span>
-</summary>
-<div class="p-4 text-gray-600 border-t border-gray-100">
-<p>No hay cuota de plataforma. Think Free cuesta $0 e incluye 500 créditos y un proyecto, y tú traes tu propia clave de IA. Si trasladas más de una aplicación, los paquetes de créditos Think New empiezan en $25 por 500 créditos, con proyectos ilimitados, y solo pagas lo que usas.</p>
-</div>
-</details>
-
-<details class="group border border-gray-200 rounded-lg bg-white overflow-hidden">
-<summary class="flex justify-between items-center font-medium cursor-pointer list-none p-4 text-gray-900 hover:bg-gray-50 transition-colors">
-<span>¿Puedo seguir construyendo con Claude Code o Cursor?</span>
-<span class="transition group-open:rotate-180">
-<svg fill="none" height="24" shape-rendering="geometricPrecision" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24" width="24"><path d="M6 9l6 6 6-6"></path></svg>
-</span>
-</summary>
-<div class="p-4 text-gray-600 border-t border-gray-100">
-<p>Sí. Conéctalos a tu proyecto a través del Think MCP Server. Las herramientas externas funcionan con tu propia suscripción y no consumen créditos de Think4Ever.</p>
-</div>
-</details>
-
 </div>
 
-<p class="mt-8 text-gray-600"><strong>¿Listo para trasladar tu aplicación?</strong> Empieza gratis en <a href="/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">think4ever.com</a>, elige <strong>Analyze existing code</strong> y trae tu proyecto de Lovable.</p>
+</section>
+
+<section>
+<h2 class="text-2xl font-bold text-gray-900 mb-4 mt-10">Sigue leyendo</h2>
+
+<ul class="list-disc pl-6 mt-4 space-y-2">
+<li><a href="https://think4ever.com/docs/production_hardening/" class="text-blue-600 hover:underline">Documentación de Production Hardening</a></li>
+<li><a href="/tutorials/add-co-developers-and-collaborators/" class="text-blue-600 hover:underline">Cómo añadir codesarrolladores y colaboradores a tu proyecto</a></li>
+<li><a href="/tutorials/build-an-application-from-intent-in-think4ever/" class="text-blue-600 hover:underline">Cómo crear una aplicación a partir de la intención en Think4Ever</a></li>
+</ul>
+
 </section>

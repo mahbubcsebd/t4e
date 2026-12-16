@@ -1,713 +1,359 @@
 ---
-title: "Cara: Pindahkan Aplikasi Lovable Anda ke Think4Ever dan jana laporan Production Hardening"
-seoTitle: "Pindahkan Aplikasi Lovable Anda ke Think4Ever: Production Hardening"
-date: "2026-12-04"
-description: "Bawa aplikasi Lovable Anda ke Think4Ever. Terbitkan dengan HTTPS, dengan atau tanpa pangkalan data, fungsi pelayan dan AI, kemudian terus ubahnya di sini."
+title: 'Pindahkan aplikasi Lovable anda ke Think4Ever dan dapatkan laporan Production Hardening'
+seoTitle: 'Daripada Lovable ke Think4Ever: Production Hardening'
+date: '2026-12-17'
+description: 'Eksport kod aplikasi Lovable anda, import ke Think4Ever dan dapatkan laporan Production Hardening dengan skor, penemuan bersumber dan pembetulan.'
 author: 'Sunil'
 category: "Migrasi"
-readTime: "13 min bacaan"
+readTime: "6 min bacaan"
 hideThumbnail: true
 ---
 
 <section>
-<h2 class="text-2xl font-bold text-gray-900 mb-4">Gambaran Keseluruhan</h2>
+<p class="mt-4">Eksport kod sekali, import sekali, dan biarkan sembilan ejen penyemak memeriksanya. Anda mendapat skor kesediaan, keputusan bagi setiap semakan, dan fail di sebalik setiap penemuan.</p>
 
-<p class="mt-4">Anda kini boleh membawa projek yang Anda bina dengan Lovable ke Think4Ever, dan Think4Ever menghoskannya. <strong>Anda membawa kod dan menekan Publish. Think4Ever menyediakan segalanya dan menjalankan aplikasi Anda di pihak kami</strong>, pada alamatnya sendiri dengan HTTPS. Selepas itu Anda terus mengusahakannya di dalam Think4Ever: minta perubahan dengan kata-kata Anda sendiri, seperti dalam Lovable, dan ejen mengubah kod serta mengemas kini aplikasi langsung.</p>
-
-<p class="mt-4">Terdapat dua cara memindahkan aplikasi Lovable. Yang mana satu milik Anda bergantung pada apa yang dilakukan aplikasi:</p>
-
-<div class="grid md:grid-cols-2 gap-4 mt-6">
-<div class="rounded-xl border border-gray-200 bg-white p-5 shadow-sm">
-<span class="inline-block text-xs font-semibold uppercase tracking-wider text-[#1D63E0] bg-[#1D63E0]/10 border border-[#1D63E0]/20 rounded-full px-2.5 py-0.5">Laluan A</span>
-<p class="mt-3 text-lg font-bold text-gray-900">Aplikasi tanpa pangkalan data</p>
-<p class="mt-2 text-sm text-gray-600">Ia tidak menyimpan data pada pelayan: kalkulator, alat, laman, halaman pendaratan.</p>
-<p class="mt-3 text-sm text-gray-800"><strong>Anda perlukan:</strong> hanya kod. Tiada akaun untuk disambungkan dan tiada apa untuk dimasukkan.</p>
-<p class="mt-2 text-sm text-gray-800"><strong>Dalam talian dalam:</strong> kira-kira seminit.</p>
+<figure class="my-10">
+<div class="w-full max-w-full mx-auto overflow-hidden rounded-xl border border-gray-100 shadow-sm">
+<img src="/images/tutorials/hardening/report-summary.png" width="1511" height="636" alt="Ringkasan kesediaan pengeluaran daripada laporan contoh: skor 33, gred E, dengan 14 gagal, 20 amaran, 2 lulus dan 3 tidak berkenaan" class="w-full h-auto" />
 </div>
-<div class="rounded-xl border border-gray-200 bg-white p-5 shadow-sm">
-<span class="inline-block text-xs font-semibold uppercase tracking-wider text-[#1D63E0] bg-[#1D63E0]/10 border border-[#1D63E0]/20 rounded-full px-2.5 py-0.5">Laluan B</span>
-<p class="mt-3 text-lg font-bold text-gray-900">Aplikasi dengan pangkalan data, fungsi pelayan atau AI</p>
-<p class="mt-2 text-sm text-gray-600">Ia menyimpan data, mendaftarkan masuk orang, menjalankan fungsi pelayan atau menggunakan AI Lovable.</p>
-<p class="mt-3 text-sm text-gray-800"><strong>Anda perlukan:</strong> kod dan projek Supabase milik Anda sendiri, disambungkan dengan satu klik.</p>
-<p class="mt-2 text-sm text-gray-800"><strong>Dalam talian dalam:</strong> kira-kira seminit. Jadual dan fungsi disediakan untuk Anda.</p>
-</div>
-</div>
+</figure>
 
-<p class="mt-6">Kedua-dua laluan bermula dengan cara yang sama: Anda mengeluarkan kod daripada Lovable dan membawanya ke Think4Ever. Bahagian itu diterangkan sekali sahaja. Kemudian ikut laluan yang sesuai dengan aplikasi Anda. Kedua-duanya berakhir di tempat yang sama, aplikasi yang dalam talian dan yang boleh Anda ubah, uji, hentikan dan mulakan daripada satu tetingkap.</p>
 </section>
 
 <section>
-<h2 class="text-2xl font-bold text-gray-900 mb-4 mt-10">Apa yang Think4Ever lakukan sendiri</h2>
+<h2 class="text-2xl font-bold text-gray-900 mb-4 mt-10">Sebelum anda bermula</h2>
 
 <ul class="list-disc pl-6 mt-4 space-y-2">
-<li>Mengenali bahawa aplikasi dibuat dengan Lovable, jenis projek Lovable yang mana, dan apa yang diperlukannya.</li>
-<li>Memasang dan membinanya seperti cara Lovable melakukannya.</li>
-<li>Mencadangkan alamat dan menyemak bahawa ia bebas.</li>
-<li><strong>Laluan B sahaja:</strong> mengisi alamat dan kunci projek Supabase Anda, mencipta jadual aplikasi di sana dan meletakkan fungsi pelayannya di tempat. Ia mencari kunci yang dibaca fungsi dan hanya meminta yang itu daripada Anda.</li>
-<li><strong>Laluan B sahaja:</strong> membuatkan permintaan yang dihantar fungsi Anda kepada AI Lovable dijawab oleh Claude.</li>
-<li>Membina aplikasi, memberinya alamat dengan HTTPS dan meletakkannya dalam talian.</li>
+<li>Sebuah projek Lovable</li>
+<li>Akaun GitHub</li>
+<li>Akaun Think4Ever. <a href="/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">Daftar di think4ever.com</a>. Pelan percuma, Think Free, tiada yuran platform dan merangkumi 500 kredit serta satu projek, digunakan dengan kunci AI anda sendiri.</li>
 </ul>
 
-<p class="mt-4">Daftar untuk Think4Ever di <a href="/ms/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">think4ever.com</a> sebelum Anda bermula. Pelan percuma, Think Free, tiada yuran platform dan termasuk 500 kredit.</p>
+</section>
+
+<section>
+<h2 class="text-2xl font-bold text-gray-900 mb-4 mt-10">Apa yang dipindahkan</h2>
+
+<p class="mt-4">Hanya kod anda. Baris pangkalan data, akaun pengguna dan kunci kekal di tempatnya. Anda tidak perlu menyambung Supabase untuk mendapatkan laporan.</p>
+
 </section>
 
 <section>
 <h2 class="text-2xl font-bold text-gray-900 mb-4 mt-10">Langkah 1: Keluarkan kod daripada Lovable</h2>
 
-<p class="mt-4">Lovable menyerahkan keseluruhan projek melalui Git. Anda melakukannya sekali, untuk kedua-dua laluan.</p>
-
-<ol class="list-decimal pl-6 mt-4 space-y-4">
-<li>Dalam Lovable buka projek Anda. Buka menu dengan nama projek dan pilih <strong>Settings</strong>.</li>
+<ol class="list-decimal pl-6 mt-4 space-y-2">
+<li>Di Lovable, buka projek anda. Buka menu dengan nama projek dan pilih <strong>Settings</strong>.</li>
 <li>Buka <strong>Developer</strong>, kemudian <strong>Git</strong>, dan pilih <strong>GitHub</strong>.</li>
-</ol>
-
-<figure class="my-10">
-<div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/lovable/lovable-1.jpg" alt="Tetapan Lovable: Developer, Git, GitHub" class="w-full h-auto" />
-</div>
-</figure>
-
-<ol class="list-decimal pl-6 mt-4 space-y-4" start="3">
-<li>Tekan <strong>Add connection</strong> dan benarkan Lovable menggunakan akaun GitHub Anda. Lovable mencipta repositori dengan kod projek Anda.</li>
+<li>Tekan <strong>Add connection</strong> dan benarkan Lovable menggunakan akaun GitHub anda. Lovable mencipta repositori baharu dengan kod projek anda.</li>
+<li>Buka repositori di GitHub. Jika ia <strong>awam</strong>, salin alamatnya. Jika ia <strong>peribadi</strong>, pilih <strong>Code → Download ZIP</strong>.</li>
 </ol>
 
 <figure class="my-10">
 <div class="w-full md:max-w-[760px] mx-auto overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/lovable/lovable-2.jpg" alt="Add connection ke GitHub dalam Lovable" class="w-full h-auto" />
+<img src="/images/tutorials/lovable/lovable-git-settings.png" width="1030" height="478" alt="Tetapan Lovable dengan Developer dan Git dibuka serta baris GitHub ditandakan" class="w-full h-auto" />
 </div>
-</figure>
-
-<p class="mt-4">Repositori kini berada dalam akaun GitHub Anda. Anda memerlukan alamatnya dalam langkah seterusnya. Jika Anda lebih suka fail, buka repositori di GitHub dan pilih <strong>Code → Download ZIP</strong>.</p>
-</section>
-
-<section>
-<h2 class="text-2xl font-bold text-gray-900 mb-4 mt-10">Langkah 2: Bawa kod ke dalam Think4Ever</h2>
-
-<ol class="list-decimal pl-6 mt-4 space-y-4">
-<li>Dalam Think4Ever tekan <strong>Create New Project</strong>. Pada skrin pertama pilih <strong>Analyze existing code</strong>.</li>
-</ol>
-
-<figure class="my-10">
-<div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/lovable/lovable-3.jpg" alt="Pilih Analyze existing code" class="w-full h-auto" />
-</div>
-</figure>
-
-<ol class="list-decimal pl-6 mt-4 space-y-4" start="2">
-<li>Pilih dari mana kod datang: <strong>Public GitHub URL</strong>, <strong>Connect a repository</strong> untuk yang peribadi, atau <strong>Upload a ZIP</strong>.</li>
-</ol>
-
-<figure class="my-10">
-<div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/lovable/lovable-4.jpg" alt="Pilih dari mana kod datang" class="w-full h-auto" />
-</div>
-</figure>
-
-<ol class="list-decimal pl-6 mt-4 space-y-4" start="3">
-<li>Tampal alamat repositori, atau pilih ZIP, dan tekan <strong>Import</strong>. Import mengambil masa beberapa saat.</li>
-</ol>
-
-<figure class="my-10">
-<div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/lovable/lovable-16.jpg" alt="Muat naik projek sebagai ZIP dan importnya" class="w-full h-auto" />
-</div>
-</figure>
-
-<p class="mt-4">Apabila kod masuk, tetingkap <strong>Publish App</strong> terbuka sendiri. Apa yang diminta seterusnya bergantung pada aplikasi Anda: teruskan dengan <strong>Laluan A</strong> jika aplikasi Anda tidak menyimpan data, atau dengan <strong>Laluan B</strong> jika ia mempunyai pangkalan data, fungsi pelayan atau AI.</p>
-</section>
-
-<section>
-<h2 class="text-2xl font-bold text-gray-900 mb-4 mt-10">Laluan A: Aplikasi Lovable tanpa pangkalan data</h2>
-
-<p class="mt-4">Contoh ini memindahkan kalkulator pemakanan.</p>
-
-<h3 class="text-xl font-bold text-gray-900 mb-3 mt-8">Terbitkan</h3>
-
-<p class="mt-4">Baris pertama tetingkap <strong>Publish App</strong> menyatakan apa yang ditemuinya: aplikasi React, dibuat dengan Lovable. Satu nama untuk alamat sudah diisi; ubahnya jika mahu. Baris di bawah medan menyatakan serta-merta sama ada alamat itu bebas. Tekan <strong>Publish</strong>.</p>
-
-<figure class="my-10">
-<div class="w-full md:max-w-[600px] mx-auto overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/lovable/lovable-17.jpg" alt="Tetingkap Publish App dengan nama untuk alamat" class="w-full h-auto" />
-</div>
-</figure>
-
-<p class="mt-4">Tetingkap menunjukkan setiap langkah. Ia mengambil masa kira-kira seminit. Anda boleh menutup tetingkap; penerbitan diteruskan.</p>
-
-<figure class="my-10">
-<div class="w-full md:max-w-[600px] mx-auto overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/lovable/lovable-18.jpg" alt="Kemajuan penerbitan, langkah demi langkah" class="w-full h-auto" />
-</div>
-</figure>
-
-<h3 class="text-xl font-bold text-gray-900 mb-3 mt-8">Aplikasi Anda dalam talian</h3>
-
-<p class="mt-4">Tetingkap menunjukkan alamat. <strong>Open</strong> membuka aplikasi, <strong>Copy</strong> menyalin alamat.</p>
-
-<figure class="my-10">
-<div class="w-full md:max-w-[600px] mx-auto overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/lovable/lovable-19.jpg" alt="Aplikasi dalam talian" class="w-full h-auto" />
-</div>
+<figcaption class="mt-3 text-sm text-center text-gray-500">Developer → Git, kemudian GitHub.</figcaption>
 </figure>
 
 <figure class="my-10">
 <div class="w-full md:max-w-[640px] mx-auto overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/lovable/lovable-20.jpg" alt="Kalkulator pemakanan pada alamat barunya" class="w-full h-auto" />
+<img src="/images/tutorials/lovable/lovable-add-connection.png" width="798" height="344" alt="Skrin Connect project Lovable dengan butang Add connection ditandakan" class="w-full h-auto" />
 </div>
-<figcaption class="text-center text-sm text-gray-500 mt-2">Kalkulator pemakanan, dipindahkan daripada Lovable, pada alamat barunya.</figcaption>
+<figcaption class="mt-3 text-sm text-center text-gray-500">Add connection memautkan akaun GitHub anda.</figcaption>
 </figure>
 
-<p class="mt-4">Aplikasi Anda telah dipindahkan. Untuk mengubahnya, mengujinya, atau menghentikan dan memulakannya, pergi ke <strong>Selepas perpindahan</strong> di bawah.</p>
 </section>
 
 <section>
-<h2 class="text-2xl font-bold text-gray-900 mb-4 mt-10">Laluan B: Aplikasi Lovable dengan pangkalan data, fungsi pelayan dan AI</h2>
+<h2 class="text-2xl font-bold text-gray-900 mb-4 mt-10">Langkah 2: Bawa kod ke Think4Ever</h2>
 
-<p class="mt-4">Contoh ini memindahkan laman yang menyenaraikan acara untuk pembangun. Ia mempunyai empat jadual, empat fungsi pelayan, log masuk, dan tiga fungsinya menggunakan AI Lovable.</p>
-
-<p class="mt-4"><strong>Apa yang Anda perlukan:</strong> akaun Supabase dengan projek baharu yang kosong di dalamnya. Yang percuma sudah mencukupi. Anda log masuk kepadanya sekali. Tiada apa untuk disalin daripadanya dan tiada SQL untuk dijalankan.</p>
-
-<h3 class="text-xl font-bold text-gray-900 mb-3 mt-8">Apa yang berpindah, dan apa yang kekal</h3>
-
-<div class="overflow-x-auto mt-6 mb-8 border border-gray-200 rounded-lg">
-<table class="w-full text-left border-collapse">
-<thead>
-<tr class="bg-gray-50 border-b border-gray-200">
-<th class="py-3 px-4 font-semibold text-gray-900 border-r border-gray-200 w-2/5"><strong>Bahagian aplikasi Anda</strong></th>
-<th class="py-3 px-4 font-semibold text-gray-900"><strong>Selepas perpindahan</strong></th>
-</tr>
-</thead>
-<tbody class="divide-y divide-gray-200">
-<tr>
-<td class="py-3 px-4 text-gray-800 border-r border-gray-200">Kod aplikasi</td>
-<td class="py-3 px-4 text-gray-800">Dalam projek Think4Ever Anda. Anda mengubahnya di sini mulai sekarang.</td>
-</tr>
-<tr>
-<td class="py-3 px-4 text-gray-800 border-r border-gray-200">Jadual, peraturan dan log masuk</td>
-<td class="py-3 px-4 text-gray-800">Dicipta dalam projek Supabase milik Anda sendiri, sama seperti sebelumnya.</td>
-</tr>
-<tr>
-<td class="py-3 px-4 text-gray-800 border-r border-gray-200">Fungsi pelayan</td>
-<td class="py-3 px-4 text-gray-800">Berjalan dalam projek Supabase milik Anda sendiri.</td>
-</tr>
-<tr>
-<td class="py-3 px-4 text-gray-800 border-r border-gray-200">AI Lovable</td>
-<td class="py-3 px-4 text-gray-800">Ia hanya menjawab di dalam Lovable. Permintaan yang sama dijawab oleh Claude, dengan kunci Anthropic milik Anda sendiri.</td>
-</tr>
-<tr>
-<td class="py-3 px-4 text-gray-800 border-r border-gray-200">Baris dan akaun pengguna dalam pangkalan data Lovable</td>
-<td class="py-3 px-4 text-gray-800">Ia kekal di sana; pangkalan data baharu bermula kosong. Orang mendaftar semula dalam aplikasi yang dipindahkan.</td>
-</tr>
-</tbody>
-</table>
-</div>
-
-<h3 class="text-xl font-bold text-gray-900 mb-3 mt-8">Sambungkan projek Supabase Anda</h3>
-
-<p class="mt-4">Baris pertama tetingkap <strong>Publish App</strong> menyatakan apa yang ditemuinya: aplikasi React, dibuat dengan Lovable, dengan Supabase. Tetingkap juga menyenaraikan fungsi pelayan aplikasi dan kunci yang dibacanya.</p>
-
-<ol class="list-decimal pl-6 mt-4 space-y-4">
-<li><strong>Pilih alamat.</strong> Satu nama sudah diisi; ubahnya jika mahu. Baris di bawah medan menyatakan serta-merta sama ada alamat itu bebas.</li>
-<li><strong>Tekan Connect Supabase.</strong> Tetingkap Supabase terbuka. Log masuk jika diminta, pilih organisasi Anda dan tekan <strong>Authorize</strong>. Tetingkap tertutup sendiri.</li>
-<li><strong>Pilih projek Supabase untuk aplikasi ini:</strong> yang baharu dan kosong. Tetingkap menyenaraikan projek organisasi itu.</li>
+<ol class="list-decimal pl-6 mt-4 space-y-2">
+<li>Di Think4Ever, cipta projek baharu. Pada skrin pertama, cari <strong>Production hardening</strong> dan pilih <strong>Harden a project</strong>.</li>
+<li>Pilih sumber kod:
+<ul class="list-disc pl-6 mt-2 space-y-2">
+<li><strong>Public GitHub URL</strong> untuk repositori awam. Tampal alamatnya dan pilih branch.</li>
+<li><strong>Upload a ZIP</strong> untuk repositori peribadi. Pilih ZIP daripada Langkah 1.</li>
+</ul>
+</li>
+<li>Tekan <strong>Import</strong>.</li>
 </ol>
 
 <figure class="my-10">
-<div class="w-full md:max-w-[600px] mx-auto overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/lovable/lovable-5.jpg" alt="Pilih projek Supabase untuk aplikasi" class="w-full h-auto" />
+<div class="w-full max-w-full mx-auto overflow-hidden rounded-xl border border-gray-100 shadow-sm">
+<img src="/images/tutorials/lovable/think4ever-onboarding.png" width="1232" height="421" alt="Skrin pertama Think4Ever dengan kad Production hardening ditandakan" class="w-full h-auto" />
 </div>
+<figcaption class="mt-3 text-sm text-center text-gray-500">Pilih Production hardening, bukan Analyze existing code.</figcaption>
 </figure>
 
-<p class="mt-4">Pilih organisasi yang mempunyai projek Anda. Supabase memberi akses bagi satu organisasi pada satu masa. Jika Anda memilih yang lain, tekan <strong>Connect again</strong> dan pilih organisasi itu di sana. Anda menyambung Supabase sekali: aplikasi Anda yang seterusnya hanya bertanya projek Supabase mana yang digunakannya.</p>
-
-<p class="mt-4">Tetingkap kini menunjukkan projek Supabase Anda. Alamat dan kuncinya diisi untuk Anda. Jadual dan fungsi pelayan disediakan apabila Anda menerbitkan.</p>
-
 <figure class="my-10">
-<div class="w-full md:max-w-[600px] mx-auto overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/lovable/lovable-6.jpg" alt="Projek Supabase disambungkan, fungsi pelayan disenaraikan" class="w-full h-auto" />
+<div class="w-full max-w-full mx-auto overflow-hidden rounded-xl border border-gray-100 shadow-sm">
+<img src="/images/tutorials/hardening/hardening-import-options.png" width="1512" height="684" alt="Pemilihan pangkalan kod untuk diperkukuh, dengan Upload a ZIP dan Public GitHub URL ditandakan" class="w-full h-auto" />
 </div>
-</figure>
-
-<h3 class="text-xl font-bold text-gray-900 mb-3 mt-8">Masukkan kunci fungsi Anda</h3>
-
-<p class="mt-4">Fungsi pelayan sering membaca kunci perkhidmatan lain. Think4Ever mencari nama kunci yang dibaca fungsi Anda, jadi Anda hanya diminta yang itu. Tekan <strong>Enter the keys</strong>.</p>
-
-<figure class="my-10">
-<div class="w-full md:max-w-[480px] mx-auto overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/lovable/lovable-7.jpg" alt="Kunci fungsi Anda" class="w-full h-auto" />
-</div>
-</figure>
-
-<ul class="list-disc pl-6 mt-4 space-y-2">
-<li><strong>Kunci yang Anda masukkan terus ke projek Supabase Anda.</strong> Think4Ever tidak menyimpannya.</li>
-<li><strong>Kunci Anthropic Anda</strong> diminta apabila sesuatu fungsi menggunakan AI Lovable. AI Lovable hanya menjawab di dalam Lovable; dengan kunci Anda, permintaan yang sama dijawab oleh Claude. Fungsi Anda tidak ditulis semula.</li>
-<li><strong>Kunci lain</strong> ialah yang sudah dimiliki aplikasi Anda dalam Lovable. Dalam contoh ini ia ialah kunci perkhidmatan yang membaca halaman web. Masukkan yang digunakan aplikasi Anda; fungsi yang kuncinya tiada tidak berfungsi sehingga Anda memasukkannya.</li>
-</ul>
-
-<p class="mt-4">Anda boleh menerbitkan dahulu dan memasukkan kunci kemudian: tetingkap menyimpan senarai dan menyatakan kunci mana yang belum dimasukkan.</p>
-
-<h3 class="text-xl font-bold text-gray-900 mb-3 mt-8">Terbitkan</h3>
-
-<p class="mt-4">Tekan <strong>Publish</strong>. Think4Ever mencipta jadual dalam projek Supabase Anda, meletakkan fungsi di tempatnya, membina aplikasi dan meletakkannya dalam talian. Dalam contoh ini ia mengambil masa kurang seminit. Anda boleh menutup tetingkap; penerbitan diteruskan.</p>
-
-<figure class="my-10">
-<div class="w-full md:max-w-[600px] mx-auto overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/lovable/lovable-8.jpg" alt="Menerbitkan: jadual dan fungsi dalam projek Supabase Anda" class="w-full h-auto" />
-</div>
-</figure>
-
-<h3 class="text-xl font-bold text-gray-900 mb-3 mt-8">Aplikasi Anda dalam talian</h3>
-
-<p class="mt-4">Tetingkap menunjukkan alamat, projek Supabase, dan bahawa semua fungsi sudah di tempatnya.</p>
-
-<figure class="my-10">
-<div class="w-full md:max-w-[600px] mx-auto overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/lovable/lovable-9.jpg" alt="Aplikasi dalam talian dengan projek Supabase dan fungsinya" class="w-full h-auto" />
-</div>
-</figure>
-
-<blockquote class="border-l-4 border-[#314865] bg-[#314865]/5 py-2 px-6 rounded-r-lg text-gray-900 font-medium not-italic my-6">
-<p><strong>Orang log masuk ke aplikasi Anda? Beritahu Supabase alamat baharunya.</strong> Tetingkap menunjukkan apa yang perlu dimasukkan di bawah <strong>Left for you to do</strong>: dalam Supabase buka <strong>Authentication → URL Configuration</strong> dan tetapkan dua alamat di sana. Tanpa ini, log masuk menghantar orang ke alamat lama.</p>
-</blockquote>
-
-<figure class="my-10">
-<div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/lovable/lovable-10.jpg" alt="Laman acara pada alamat barunya" class="w-full h-auto" />
-</div>
-<figcaption class="text-center text-sm text-gray-500 mt-2">Laman acara, dipindahkan daripada Lovable, pada alamat barunya.</figcaption>
-</figure>
-
-<p class="mt-4">Dalam projek Supabase Anda, Anda boleh melihat apa yang disediakan. Jadual aplikasi:</p>
-
-<figure class="my-10">
-<div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/lovable/lovable-11.jpg" alt="Jadual aplikasi dalam Supabase" class="w-full h-auto" />
-</div>
-</figure>
-
-<p class="mt-4">Dan fungsi pelayannya:</p>
-
-<figure class="my-10">
-<div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/lovable/lovable-12.jpg" alt="Fungsi pelayan aplikasi dalam Supabase" class="w-full h-auto" />
-</div>
-</figure>
-</section>
-
-<section>
-<h2 class="text-2xl font-bold text-gray-900 mb-4 mt-10">Selepas perpindahan: ubah, uji dan jalankan aplikasi Anda</h2>
-
-<p class="mt-4">Mulai sini, setiap aplikasi berfungsi dengan cara yang sama, laluan mana pun yang membawanya masuk.</p>
-
-<h3 class="text-xl font-bold text-gray-900 mb-3 mt-8">Ubah aplikasi</h3>
-
-<p class="mt-4">Tekan butang <strong>Dev Mode</strong>. Fail aplikasi Anda berada di kanan, sembang dengan ejen pembangun di kiri, dan bahagian atas halaman menunjukkan di mana aplikasi dalam talian.</p>
-
-<figure class="my-10">
-<div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/lovable/lovable-21.jpg" alt="Dev Mode dengan sembang ejen pembangun" class="w-full h-auto" />
-</div>
-</figure>
-
-<p class="mt-4">Minta perubahan dengan kata-kata Anda sendiri, seperti yang Anda lakukan dalam Lovable. Nyatakan perubahan dan bahawa Anda mahu ia dalam talian, dalam satu mesej. Untuk kalkulator pemakanan dari Laluan A:</p>
-
-<blockquote class="border-l-4 border-[#314865] bg-[#314865]/5 py-2 px-6 rounded-r-lg text-gray-900 font-medium not-italic my-6">
-<p>Tambah satu baris pendek di bawah tajuk dalam pengepala: "Free for everyone. No sign-up needed." Kemudian kemas kini aplikasi langsung.</p>
-</blockquote>
-
-<p class="mt-4">Ejen mula-mula menunjukkan apa yang akan dilakukannya. <strong>Tiada apa berubah sehingga Anda menekan Confirm &amp; Apply.</strong></p>
-
-<figure class="my-10">
-<div class="w-full md:max-w-[480px] mx-auto overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/lovable/lovable-22.jpg" alt="Ejen pembangun menunjukkan perubahan sebelum menggunakannya" class="w-full h-auto" />
-</div>
-</figure>
-
-<p class="mt-4">Kemudian ia mengubah kod dan mengemas kini aplikasi langsung. Dalam contoh ini ia mengambil masa kira-kira dua minit.</p>
-
-<figure class="my-10">
-<div class="w-full md:max-w-[600px] mx-auto overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/lovable/lovable-23.jpg" alt="Ejen melaporkan perubahan sudah dalam talian" class="w-full h-auto" />
-</div>
+<figcaption class="mt-3 text-sm text-center text-gray-500">Pilih ZIP atau alamat GitHub awam.</figcaption>
 </figure>
 
 <figure class="my-10">
 <div class="w-full md:max-w-[640px] mx-auto overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/lovable/lovable-24.jpg" alt="Kalkulator dengan baris baharu di bawah tajuk" class="w-full h-auto" />
+<img src="/images/tutorials/lovable/upload-zip.png" width="712" height="263" alt="Muat naik projek sebagai ZIP, dengan fail dipilih dan butang Import ditandakan" class="w-full h-auto" />
 </div>
-<figcaption class="text-center text-sm text-gray-500 mt-2">Aplikasi pada alamatnya, dengan perubahan.</figcaption>
+<figcaption class="mt-3 text-sm text-center text-gray-500">Dengan ZIP: pilih fail, kemudian Import.</figcaption>
 </figure>
 
-<h3 class="text-xl font-bold text-gray-900 mb-3 mt-8">Apabila perubahan memerlukan pangkalan data</h3>
-
-<p class="mt-4">Untuk aplikasi dari Laluan B ia berfungsi dengan cara yang sama. Untuk laman acara:</p>
-
-<blockquote class="border-l-4 border-[#314865] bg-[#314865]/5 py-2 px-6 rounded-r-lg text-gray-900 font-medium not-italic my-6">
-<p>Tambah teks "Organizer" pilihan pada acara: simpan bersama acara dan tunjukkannya pada kad acara apabila ia ditetapkan. Kemudian kemas kini aplikasi langsung.</p>
-</blockquote>
-
-<p class="mt-4">Perubahan ini memerlukan lajur baharu dalam pangkalan data, jadi pelan mempunyai fail untuknya. Tiada apa berubah sehingga Anda menekan <strong>Confirm &amp; Apply</strong>.</p>
-
-<figure class="my-10">
-<div class="w-full md:max-w-[480px] mx-auto overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/lovable/lovable-13.jpg" alt="Pelan termasuk perubahan pangkalan data" class="w-full h-auto" />
-</div>
-</figure>
-
-<p class="mt-4">Kemudian ia mengubah kod dan mengemas kini aplikasi langsung. Dalam contoh ini ia mengambil masa sedikit lebih daripada seminit.</p>
-
-<figure class="my-10">
-<div class="w-full md:max-w-[520px] mx-auto overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/lovable/lovable-14.jpg" alt="Perubahan selesai dan diterbitkan" class="w-full h-auto" />
-</div>
-</figure>
-
-<p class="mt-4">Think4Ever menambah lajur dalam projek Supabase Anda semasa kemas kini: jadual acara mempunyai satu lajur lebih. <strong>Anda tidak menjalankan apa-apa secara manual.</strong></p>
-
-<figure class="my-10">
-<div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/lovable/lovable-15.jpg" alt="Jadual acara mempunyai satu lajur lebih" class="w-full h-auto" />
-</div>
-</figure>
-
-<p class="mt-4">Apabila perubahan menyentuh fungsi pelayan, fungsi itu diletakkan semula semasa kemas kini. Yang lain dibiarkan seperti sedia ada. Perubahan yang akan membuang data ditunjukkan kepada Anda dahulu dan hanya berjalan selepas Anda berkata ya.</p>
-
-<p class="mt-4">Jika Anda meminta perubahan tanpa meminta ia dalam talian, ejen hanya mengubah kod. Letakkan dalam talian kemudian dengan <strong>Update the app</strong>.</p>
-
-<h3 class="text-xl font-bold text-gray-900 mb-3 mt-8">Uji aplikasi</h3>
-
-<p class="mt-4">Tanya dalam sembang yang sama, dan nyatakan apa yang hendak disemak:</p>
-
-<blockquote class="border-l-4 border-[#314865] bg-[#314865]/5 py-2 px-6 rounded-r-lg text-gray-900 font-medium not-italic my-6">
-<p>Uji aplikasi langsung: semak bahawa baris "Free for everyone. No sign-up needed." ditunjukkan di bawah tajuk, kemudian masukkan umur 35, ketinggian 70 dan berat 180 dan semak bahawa keputusan dikira.</p>
-</blockquote>
-
-<p class="mt-4">Ejen penguji membuka aplikasi terbitan Anda dalam pelayarnya sendiri, mengklik melaluinya seperti yang dilakukan seseorang dan melaporkan apa yang berfungsi dan apa yang tidak. Masalah yang ditemuinya disimpan sebagai isu yang boleh Anda serahkan kepada ejen pembangun.</p>
-
-<figure class="my-10">
-<div class="w-full md:max-w-[600px] mx-auto overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/lovable/lovable-25.jpg" alt="Laporan daripada ejen penguji" class="w-full h-auto" />
-</div>
-</figure>
-
-<p class="mt-4">Penguji bekerja pada aplikasi yang dalam talian, jadi terbitkan perubahan sebelum Anda meminta ujiannya. Untuk aplikasi dengan pangkalan data, ia boleh membaca pangkalan data Anda tetapi tidak mengubahnya.</p>
-
-<h3 class="text-xl font-bold text-gray-900 mb-3 mt-8">Mula, henti dan kemas kini</h3>
-
-<p class="mt-4">Semuanya dalam satu tetingkap, <strong>Publish App</strong>. Dalam Dev Mode ia berada dalam menu <strong>Run</strong>; dalam Design Mode ia di bawah <strong>MCP &amp; Tools</strong>.</p>
-
-<div class="overflow-x-auto mt-6 mb-8 border border-gray-200 rounded-lg">
-<table class="w-full text-left border-collapse">
-<thead>
-<tr class="bg-gray-50 border-b border-gray-200">
-<th class="py-3 px-4 font-semibold text-gray-900 border-r border-gray-200 w-2/5"><strong>Anda mahu</strong></th>
-<th class="py-3 px-4 font-semibold text-gray-900"><strong>Lakukan ini</strong></th>
-</tr>
-</thead>
-<tbody class="divide-y divide-gray-200">
-<tr>
-<td class="py-3 px-4 text-gray-800 border-r border-gray-200">Mulakan aplikasi (letakkan dalam talian)</td>
-<td class="py-3 px-4 text-gray-800">Tekan <strong>Publish</strong></td>
-</tr>
-<tr>
-<td class="py-3 px-4 text-gray-800 border-r border-gray-200">Letakkan perubahan kod dalam talian</td>
-<td class="py-3 px-4 text-gray-800">Tekan <strong>Update the app</strong>, atau minta ejen: "update the live app"</td>
-</tr>
-<tr>
-<td class="py-3 px-4 text-gray-800 border-r border-gray-200">Hentikan aplikasi</td>
-<td class="py-3 px-4 text-gray-800">Tekan <strong>Take offline</strong></td>
-</tr>
-<tr>
-<td class="py-3 px-4 text-gray-800 border-r border-gray-200">Mulakannya semula selepas berhenti</td>
-<td class="py-3 px-4 text-gray-800">Tekan <strong>Publish</strong>. Alamat sama, dan bagi Laluan B Supabase masih disambungkan; tiada apa untuk dimasukkan semula</td>
-</tr>
-<tr>
-<td class="py-3 px-4 text-gray-800 border-r border-gray-200">Kembali ke keadaan fail yang terdahulu</td>
-<td class="py-3 px-4 text-gray-800">Tekan <strong>Versions</strong> dan pilih yang Anda mahu</td>
-</tr>
-<tr>
-<td class="py-3 px-4 text-gray-800 border-r border-gray-200">Lihat sebab kemas kini tidak selesai</td>
-<td class="py-3 px-4 text-gray-800">Tetingkap menunjukkan sebabnya. <strong>Show the build log</strong> membuka keseluruhan log</td>
-</tr>
-<tr>
-<td class="py-3 px-4 text-gray-800 border-r border-gray-200">Gunakan domain Anda sendiri</td>
-<td class="py-3 px-4 text-gray-800">Taip di bawah <strong>Your own domain</strong> dan tekan <strong>Connect</strong></td>
-</tr>
-<tr>
-<td class="py-3 px-4 text-gray-800 border-r border-gray-200">Tukar kunci perkhidmatan lain</td>
-<td class="py-3 px-4 text-gray-800">Kunci fungsi pelayan Anda: <strong>Enter the keys</strong>. Kunci lain: <strong>Settings</strong>, kemudian <strong>Save and update the app</strong></td>
-</tr>
-</tbody>
-</table>
-</div>
-
-<p class="mt-4"><strong>Take offline</strong> bertanya dahulu. Alamat berhenti menjawab dalam masa kira-kira setengah minit. Projek dan kod Anda tidak disentuh, dan bagi Laluan B begitu juga jadual, fungsi dan data dalam Supabase.</p>
-
-<figure class="my-10">
-<div class="w-full md:max-w-[440px] mx-auto overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/lovable/lovable-26.jpg" alt="Pengesahan Take offline" class="w-full h-auto" />
-</div>
-</figure>
-
-<p class="mt-4">Untuk memulakan aplikasi semula tekan <strong>Publish</strong>. Alamat diingati, begitu juga projek Supabase.</p>
-
-<figure class="my-10">
-<div class="w-full md:max-w-[600px] mx-auto overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/lovable/lovable-27.jpg" alt="Terbitkan semula pada alamat yang sama" class="w-full h-auto" />
-</div>
-</figure>
-
-<h3 class="text-xl font-bold text-gray-900 mb-3 mt-8">Fahami aplikasi Anda</h3>
-
-<p class="mt-4">Think4Ever boleh membaca kod yang Anda bawa dan membina <strong>Blueprint Hidup</strong> aplikasi daripadanya: skrin, aliran perniagaan, data, peranan dan peraturannya. Buka projek dan tekan <strong>Analyze my codebase</strong>. Lihat <a href="/ms/tutorials/turn-existing-code-into-a-living-blueprint/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">Cara: Ubah Kod Sedia Ada menjadi Blueprint Hidup</a> untuk panduan penuh.</p>
 </section>
 
 <section>
-<h2 class="text-2xl font-bold text-gray-900 mb-4 mt-10">Jana laporan Production Hardening</h2>
+<h2 class="text-2xl font-bold text-gray-900 mb-4 mt-10">Langkah 3: Biarkan semakan berjalan</h2>
 
-<p class="mt-4">Aplikasi Lovable Anda kini hidup di Think4Ever, dan Anda boleh mengubah serta mengujinya daripada satu tetingkap. Langkah terakhir sebelum menjemput pengguna sebenar ialah mengetahui sama ada kod itu sedia untuk pengeluaran. Itulah gunanya laporan Production Hardening.</p>
+<p class="mt-4">Semakan bermula dengan sendirinya selepas import. Think4Ever terlebih dahulu memetakan aplikasi anda: aliran perniagaan, peranan, kebenaran dan objek data.</p>
 
-<h3 class="text-xl font-bold text-gray-900 mb-3 mt-8">Apa yang dilakukan Production Hardening</h3>
+<figure class="my-10">
+<div class="w-full md:max-w-[640px] mx-auto overflow-hidden rounded-xl border border-gray-100 shadow-sm">
+<img src="/images/tutorials/hardening/building-concept.png" width="724" height="160" alt="Mesej: konsep sedang dibina daripada pangkalan kod anda, dan semakan Production Hardening bermula sejurus selepas itu" class="w-full h-auto" />
+</div>
+</figure>
 
-<p class="mt-4">Ia menyemak kod Anda berdasarkan senarai semak kesediaan pengeluaran yang merangkumi sembilan tonggak: Keselamatan; Konfigurasi &amp; Persekitaran; Kebolehpercayaan &amp; Pengendalian Ralat; Data &amp; Pangkalan Data; Kebolehperhatian; Prestasi &amp; Kebolehskalaan; Binaan, Penempatan &amp; Operasi; Ujian &amp; Kualiti; dan Privasi &amp; Pematuhan. Ia berfungsi pada kod daripada mana-mana sumber: platform vibe-coding seperti Lovable, ejen pengekodan, atau pasukan konvensional. Anda mendapat tiga perkara:</p>
+<p class="mt-4">Kemudian sembilan ejen penyemak melalui senarai semak, satu bagi setiap bidang: keselamatan, konfigurasi dan persekitaran, kebolehpercayaan dan pengendalian ralat, data dan pangkalan data, kebolehcerapan, prestasi dan kebolehskalaan, binaan, penggunaan dan operasi, pengujian dan kualiti, serta privasi dan pematuhan.</p>
 
-<ul class="list-disc pl-6 mt-4 space-y-2">
-<li>Production Readiness Score dan gred,</li>
-<li>keputusan bagi setiap semakan, dengan bukti yang ditemuinya dalam kod Anda,</li>
-<li>permintaan pembetulan yang boleh Anda serahkan kepada ejen pembangun Think4Ever atau ejen pengekodan Anda sendiri.</li>
-</ul>
+<figure class="my-10">
+<div class="w-full max-w-full mx-auto overflow-hidden rounded-xl border border-gray-100 shadow-sm">
+<img src="/images/tutorials/hardening/review-in-progress.png" width="1512" height="696" alt="Semakan sedang berjalan pada 44 peratus, bidang selesai ditanda dan keputusan muncul dalam senarai semak" class="w-full h-auto" />
+</div>
+<figcaption class="mt-3 text-sm text-center text-gray-500">Semakan muncul apabila setiap bidang selesai. Anda boleh menutup tetingkap dan semakan tetap berjalan.</figcaption>
+</figure>
+
+<div class="mt-6 rounded-xl border border-[#1D63E0]/20 bg-[#1D63E0]/5 p-5 text-gray-800">
+<p><strong>Nilai .env anda tidak dimasukkan dalam semakan.</strong> Penyemak hanya melihat nama pemboleh ubah. Seluruh repositori tidak pernah dihantar kepada model.</p>
+</div>
+
+</section>
+
+<section>
+<h2 class="text-2xl font-bold text-gray-900 mb-4 mt-10">Langkah 4: Baca laporan anda</h2>
+
+<ol class="list-decimal pl-6 mt-4 space-y-2">
+<li>Mulakan dengan ringkasan di bahagian atas. Ia menunjukkan skor dan gred, bilangan semakan mengikut status, dan isu paling mendesak.</li>
+<li>Gunakan penapis di atas senarai semak. Buka <strong>Failed</strong> dahulu, kemudian <strong>Warnings</strong>.</li>
+<li>Buka satu semakan untuk melihat penemuan, fail dan baris berkaitan, serta pembetulan yang disyorkan.</li>
+</ol>
 
 <figure class="my-10">
 <div class="w-full md:max-w-[760px] mx-auto overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/production-hardening-report.jpg" alt="Laporan Production Hardening: skor kesediaan, teknologi yang dikesan dan semakan pertama tonggak Keselamatan" class="w-full h-auto" />
+<img src="/images/tutorials/hardening/report-checklist.png" width="890" height="758" alt="Senarai semak laporan dengan penapis gagal, amaran, lulus dan tidak berkenaan, memaparkan semakan keselamatan" class="w-full h-auto" />
 </div>
+<figcaption class="mt-3 text-sm text-center text-gray-500">Senarai semak daripada laporan contoh, dengan penapis di bahagian atas.</figcaption>
 </figure>
 
-<p class="mt-4">Baca lebih lanjut tentang laporan, tonggak dan semakannya dalam <a href="/docs/production_hardening/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">dokumentasi Production Hardening</a>.</p>
-
-<h3 class="text-xl font-bold text-gray-900 mb-3 mt-8">Mulakan semakan</h3>
-
-<ol class="list-decimal pl-6 mt-4 space-y-4">
-<li>Pada skrin orientasi Think4Ever, pilih <strong>Production Hardening</strong>.</li>
-<li>Import kod yang sama yang Anda pindahkan tadi: tampal URL GitHub awam (Anda boleh memilih cabang) atau muat naik ZIP. Gunakan repositori yang dicipta Lovable dalam Langkah 1. Jika ia peribadi, muat turunnya daripada GitHub sebagai ZIP (<strong>Code → Download ZIP</strong>) dan muat naik itu. Repositori peribadi mesti diimport sebagai ZIP.</li>
-<li>Think4Ever mengesan tindanan teknologi (contohnya aplikasi React, serta Supabase untuk aplikasi Laluan B) dan menganalisis kod untuk memetakan aliran perniagaan, peranan dan kebenaran, serta objek data. Semakan bermula setelah peta ini siap.</li>
-<li>Satu ejen penyemak bagi setiap tonggak menjalankan semakannya, dan Anda boleh menyaksikan kemajuan tonggak demi tonggak. Anda boleh menutup tetingkap; semakan terus berjalan.</li>
-</ol>
-
-<h3 class="text-xl font-bold text-gray-900 mb-3 mt-8">Apa yang diperiksa oleh penyemak</h3>
-
-<p class="mt-4">Setiap penyemak menerima ringkasan konsep, profil teknologi, pepohon fail ruang kerja, dan fail utama seperti manifes kebergantungan, Dockerfile, konfigurasi CI, README dan titik masuk. Ia boleh meminta lebih banyak fail, sehingga tiga pusingan lapan fail. Nilai dalam fail <code>.env</code> digantikan dengan nama pemboleh ubah sahaja, fail melebihi 400 KB tidak pernah dibaca, dan keseluruhan repositori tidak pernah dihantar kepada model.</p>
-
-<p class="mt-4">Semakan hanya berfungsi pada salinan kod dalam ruang kerja Think4Ever Anda. Ia tidak pernah menyambung ke komputer Anda atau repositori asal. Ringkasan larian dan setiap keputusan, dengan bukti dan cadangannya, disimpan bersama projek Anda.</p>
-
-<blockquote class="border-l-4 border-[#314865] bg-[#314865]/5 py-2 px-6 rounded-r-lg text-gray-900 font-medium not-italic my-6">
-<p><strong>Kunci Anda kekal di luar semakan.</strong> Kunci yang Anda masukkan untuk fungsi pelayan terus ke projek Supabase Anda dan tidak disimpan oleh Think4Ever, dan sebarang nilai dalam fail <code>.env</code> dikurangkan kepada namanya sebelum apa-apa dihantar kepada model.</p>
-</blockquote>
-
-<h3 class="text-xl font-bold text-gray-900 mb-3 mt-8">Baca laporan</h3>
-
-<p class="mt-4">Setiap semakan berakhir dengan satu daripada empat status:</p>
+<h3 class="text-xl font-bold text-gray-900 mb-3 mt-8">Maksud setiap status</h3>
 
 <div class="overflow-x-auto mt-6 mb-8 border border-gray-200 rounded-lg">
 <table class="w-full text-left border-collapse">
-<thead>
-<tr class="bg-gray-50 border-b border-gray-200">
-<th class="py-3 px-4 font-semibold text-gray-900 border-r border-gray-200 w-1/4"><strong>Status</strong></th>
-<th class="py-3 px-4 font-semibold text-gray-900"><strong>Maksudnya</strong></th>
-</tr>
-</thead>
 <tbody class="divide-y divide-gray-200">
 <tr>
-<td class="py-3 px-4 text-gray-800 border-r border-gray-200"><strong>Passed</strong></td>
-<td class="py-3 px-4 text-gray-800">Penyemak menemui bukti bahawa semakan dipenuhi.</td>
+<td class="py-3 px-4 text-gray-800 align-top"><strong>Passed (lulus)</strong></td>
+<td class="py-3 px-4 text-gray-800 align-top">Kod menunjukkan semakan dipenuhi.</td>
 </tr>
 <tr>
-<td class="py-3 px-4 text-gray-800 border-r border-gray-200"><strong>Warning</strong></td>
-<td class="py-3 px-4 text-gray-800">Dipenuhi sebahagian. Membawa keterukan yang memberitahu seberapa segera ia perlu ditangani.</td>
+<td class="py-3 px-4 text-gray-800 align-top"><strong>Warning (amaran)</strong></td>
+<td class="py-3 px-4 text-gray-800 align-top">Dipenuhi sebahagiannya, dengan tahap keterukan.</td>
 </tr>
 <tr>
-<td class="py-3 px-4 text-gray-800 border-r border-gray-200"><strong>Failed</strong></td>
-<td class="py-3 px-4 text-gray-800">Tidak dipenuhi. Membawa keterukan (lalai bagi semakan, yang boleh dilaraskan penyemak untuk penemuan tertentu).</td>
+<td class="py-3 px-4 text-gray-800 align-top"><strong>Failed (gagal)</strong></td>
+<td class="py-3 px-4 text-gray-800 align-top">Tidak dipenuhi, dengan tahap keterukan.</td>
 </tr>
 <tr>
-<td class="py-3 px-4 text-gray-800 border-r border-gray-200"><strong>Not applicable</strong></td>
-<td class="py-3 px-4 text-gray-800">Semakan tidak boleh terpakai pada tindanan yang dikesan, jadi ia dilangkau sebelum mana-mana penyemak berjalan. Semakan yang berakhir tanpa keputusan direkodkan sebagai ralat dan turut disenaraikan di sini.</td>
+<td class="py-3 px-4 text-gray-800 align-top"><strong>Not applicable (tidak berkenaan)</strong></td>
+<td class="py-3 px-4 text-gray-800 align-top">Tidak sesuai dengan aplikasi anda. Tidak dikira dalam skor.</td>
 </tr>
 </tbody>
 </table>
 </div>
 
-<p class="mt-4">Setiap keputusan menerangkan alasannya dan memetik fail dan julat baris yang tepat yang menjadi asasnya, supaya Anda boleh membuka kod dan melihat sendiri masalahnya. Gunakan penapis di atas senarai semak untuk menunjukkan hanya semakan yang gagal, amaran, lulus atau tidak terpakai. Mulakan dengan <strong>Failed</strong>.</p>
+<h3 class="text-xl font-bold text-gray-900 mb-3 mt-8">Maksud setiap gred</h3>
 
-<p class="mt-4">Pengepala laporan meringkaskan larian: skor dan gred, kiraan bagi setiap status, ringkasan dalam bahasa mudah tentang isu paling mendesak, bila larian bermula dan berapa lama ia mengambil masa, tindanan yang dikesan, bilangan fail yang diimbas, serta model dan bilangan panggilan model yang digunakan.</p>
+<div class="overflow-x-auto mt-6 mb-8 border border-gray-200 rounded-lg">
+<table class="w-full text-left border-collapse">
+<thead>
+<tr class="bg-gray-50 border-b border-gray-200"><th class="py-3 px-4 font-semibold text-gray-900">Gred</th><th class="py-3 px-4 font-semibold text-gray-900">Skor</th></tr>
+</thead>
+<tbody class="divide-y divide-gray-200">
+<tr>
+<td class="py-3 px-4 text-gray-800 align-top">A</td>
+<td class="py-3 px-4 text-gray-800 align-top">90 ke atas</td>
+</tr>
+<tr>
+<td class="py-3 px-4 text-gray-800 align-top">B</td>
+<td class="py-3 px-4 text-gray-800 align-top">75 hingga 89</td>
+</tr>
+<tr>
+<td class="py-3 px-4 text-gray-800 align-top">C</td>
+<td class="py-3 px-4 text-gray-800 align-top">60 hingga 74</td>
+</tr>
+<tr>
+<td class="py-3 px-4 text-gray-800 align-top">D</td>
+<td class="py-3 px-4 text-gray-800 align-top">40 hingga 59</td>
+</tr>
+<tr>
+<td class="py-3 px-4 text-gray-800 align-top">E</td>
+<td class="py-3 px-4 text-gray-800 align-top">Bawah 40</td>
+</tr>
+</tbody>
+</table>
+</div>
 
 <h3 class="text-xl font-bold text-gray-900 mb-3 mt-8">Cara skor dikira</h3>
 
-<blockquote class="border-l-4 border-[#314865] bg-[#314865]/5 py-2 px-6 rounded-r-lg text-gray-900 font-medium not-italic my-6">
-<p>Skor = 100 × (Passed + 0.5 × Warnings) ÷ (Passed + Warnings + Failed)</p>
-</blockquote>
+<p class="mt-4">Semakan yang lulus dikira satu, amaran setengah, dan yang gagal sifar. Skor ialah jumlah tersebut sebagai peratusan daripada semua semakan yang digredkan.</p>
 
-<p class="mt-4">Hasilnya dibundarkan kepada nombor bulat. Semakan tidak terpakai dan semakan tanpa keputusan ditinggalkan, jadi aplikasi kecil tidak dihukum kerana ciri yang tidak dimilikinya. Keterukan tidak mengubah skor; ia hanya menentukan susunan Anda membetulkan perkara. Contohnya, 25 lulus, 6 amaran dan 4 gagal memberi 100 × (25 + 3) ÷ 35 = 80.</p>
+<p class="mt-4">Laporan contoh mempunyai 2 lulus, 20 amaran dan 14 gagal: (2 + 10) ÷ 36 = <strong>33</strong>. Tahap keterukan tidak mengubah skor. Gunakannya untuk menentukan apa yang perlu dibetulkan dahulu.</p>
 
-<h3 class="text-xl font-bold text-gray-900 mb-3 mt-8">Betulkan penemuan</h3>
-
-<p class="mt-4">Anda boleh membetulkan semuanya sekali gus atau satu penemuan pada satu masa:</p>
+<h3 class="text-xl font-bold text-gray-900 mb-3 mt-8">Apa yang dijangka bagi aplikasi anda</h3>
 
 <ul class="list-disc pl-6 mt-4 space-y-2">
-<li><strong>Fix findings</strong> menyerahkan semua semakan yang gagal serta amaran keterukan kritikal dan tinggi, sehingga 12 pada satu masa.</li>
-<li><strong>Fix this check</strong>, di sebelah mana-mana keputusan, menyerahkan hanya satu penemuan itu.</li>
+<li><strong>Tiada pangkalan data:</strong> semakan pangkalan data, seperti Row Level Security, ditanda tidak berkenaan.</li>
+<li><strong>Pangkalan data, fungsi pelayan atau AI:</strong> senarai semak penuh terpakai. Baca keselamatan serta data dan pangkalan data dahulu.</li>
 </ul>
 
-<p class="mt-4">Dengan cara mana pun, Anda kemudian memilih siapa yang membuat pembetulan.</p>
+</section>
 
-<h3 class="text-xl font-bold text-gray-900 mb-3 mt-8">Pilihan 1: Ejen pembangun Think4Ever</h3>
+<section>
+<h2 class="text-2xl font-bold text-gray-900 mb-4 mt-10">Langkah 5: Betulkan penemuan</h2>
 
-<ol class="list-decimal pl-6 mt-4 space-y-4">
-<li>Ejen membaca fail yang dipetik sebagai bukti.</li>
-<li>Sebelum mengubah apa-apa, ia menunjukkan pelan: setiap fail yang akan dicipta, dikemas kini atau dipadam, apa yang dilakukan setiap perubahan, dan semakan mana yang ditangani oleh perubahan itu.</li>
-<li>Tekan <strong>Confirm &amp; Apply</strong> untuk meneruskan, atau <strong>Reject</strong> untuk membuang pelan. Tiada apa berubah sehingga Anda mengesahkan.</li>
-</ol>
+<p class="mt-4">Betulkan satu penemuan dengan <strong>Fix this check</strong> dalam semakan yang dibuka. Atau tekan <strong>Fix findings</strong> di bahagian bawah laporan untuk menghantar semua semakan gagal serta amaran kritikal dan tinggi, sehingga 12 sekali gus.</p>
 
-<p class="mt-4">Pilihan ini menggunakan kredit platform. Ejen menulis terus ke fail dalam ruang kerja Think4Ever Anda dan menjalankan ujian atau lint sedia ada projek selepas itu, jika ada. Ia tidak membuka pull request atau komit untuk Anda; komit dan tolak daripada tetingkap Version Control (GitHub, GitLab atau Bitbucket). Kemudian tekan <strong>Update the app</strong> (atau minta ejen meletakkan perubahan dalam talian) supaya pembetulan sampai ke alamat langsung Anda. Untuk aplikasi Laluan B, sebarang perubahan pangkalan data dalam pelan digunakan semasa kemas kini, dan apa-apa yang akan memadam data ditunjukkan kepada Anda dahulu.</p>
+<figure class="my-10">
+<div class="w-full md:max-w-[640px] mx-auto overflow-hidden rounded-xl border border-gray-100 shadow-sm">
+<img src="/images/tutorials/hardening/fix-this-check.png" width="754" height="630" alt="Semakan dibuka dengan penemuan, bukti, cadangan dan butang Fix this check ditandakan" class="w-full h-auto" />
+</div>
+<figcaption class="mt-3 text-sm text-center text-gray-500">Semakan dibuka: penemuan, bukti, cadangan dan Fix this check.</figcaption>
+</figure>
 
-<h3 class="text-xl font-bold text-gray-900 mb-3 mt-8">Pilihan 2: Ejen pengekodan Anda sendiri (MCP)</h3>
+<figure class="my-10">
+<div class="w-full max-w-full mx-auto overflow-hidden rounded-xl border border-gray-100 shadow-sm">
+<img src="/images/tutorials/hardening/fix-findings.png" width="1512" height="42" alt="Bar di bahagian bawah laporan dengan bilangan penemuan sedia dibetulkan dan butang Fix findings ditandakan" class="w-full h-auto" />
+</div>
+<figcaption class="mt-3 text-sm text-center text-gray-500">Fix findings menghantar yang paling penting bersama-sama.</figcaption>
+</figure>
 
-<p class="mt-4">Salin permintaan pembetulan ke dalam Claude Code, Cursor atau Codex. Ia mengandungi penemuan, bukti, pembetulan yang disyorkan, dan panggilan thinkMCP yang boleh digunakan alat Anda untuk mengambil keputusan penuh dan peraturan penggredan. Alat Anda menyunting salinan kod tempatan Anda di bawah langganannya sendiri, jadi tiada kredit Think4Ever digunakan.</p>
-
-<blockquote class="border-l-4 border-[#314865] bg-[#314865]/5 py-2 px-6 rounded-r-lg text-gray-900 font-medium not-italic my-6">
-<p><strong>Penting:</strong> semakan sentiasa mengaudit salinan kod dalam ruang kerja Think4Ever Anda. Jika Anda membetulkan secara tempatan, import semula kod atau tulis kembali melalui API fail sebelum menjalankan semakan semula. Jika tidak, larian seterusnya akan menggredkan kod lama.</p>
-</blockquote>
-
-<h3 class="text-xl font-bold text-gray-900 mb-3 mt-8">Sahkan dan kekalkan keadaan terukuh</h3>
-
-<p class="mt-4">Tiada langkah pengesahan berasingan: semakan seterusnya ialah pengesahan. Tekan <strong>Run again</strong> selepas setiap pusingan pembetulan dan sebelum setiap keluaran. Ini mengesan regresi seperti rahsia yang menyelinap kembali ke dalam kod atau semakan kebenaran yang telah dibuang. Larian terdahulu kekal dalam sejarah semakan supaya Anda boleh membandingkan skor dari semasa ke semasa, dan <strong>PDF</strong> mengeksport mana-mana laporan untuk dikongsi dengan pasukan atau pelanggan Anda.</p>
-
-<p class="mt-4">Production Hardening membaca kod tetapi tidak membina, menjalankan atau menguji aplikasi. Dua perkara melengkapinya:</p>
-
-<ul class="list-disc pl-6 mt-4 space-y-2">
-<li>Ejen penguji (lihat Uji aplikasi) menguji aplikasi langsung selepas pembetulan diterbitkan.</li>
-<li>Ujian penembusan sebelum keluaran utama, kerana ujian penembusan menyerang aplikasi yang sedang berjalan, yang tidak dapat dilakukan oleh semakan statik.</li>
-</ul>
-
-<h3 class="text-xl font-bold text-gray-900 mb-3 mt-8">Apa yang dijangka bagi setiap laluan</h3>
+<h3 class="text-xl font-bold text-gray-900 mb-3 mt-8">Pilih siapa yang membetulkan</h3>
 
 <div class="overflow-x-auto mt-6 mb-8 border border-gray-200 rounded-lg">
 <table class="w-full text-left border-collapse">
 <thead>
-<tr class="bg-gray-50 border-b border-gray-200">
-<th class="py-3 px-4 font-semibold text-gray-900 border-r border-gray-200 w-1/3"><strong>Laluan</strong></th>
-<th class="py-3 px-4 font-semibold text-gray-900"><strong>Apa yang biasanya ditumpukan laporan</strong></th>
-</tr>
+<tr class="bg-gray-50 border-b border-gray-200"><th class="py-3 px-4 font-semibold text-gray-900"></th><th class="py-3 px-4 font-semibold text-gray-900">Ejen think4ever (mod DEV)</th><th class="py-3 px-4 font-semibold text-gray-900">Alat pengekodan anda sendiri melalui MCP</th></tr>
 </thead>
 <tbody class="divide-y divide-gray-200">
 <tr>
-<td class="py-3 px-4 text-gray-800 border-r border-gray-200"><strong>Laluan A</strong>: tiada pangkalan data</td>
-<td class="py-3 px-4 text-gray-800">Semakan yang memerlukan pangkalan data atau pelayan, seperti Row Level Security, ditandakan Not applicable dan ditinggalkan daripada skor. Jangkakan tumpuan pada konfigurasi, binaan dan penempatan, prestasi dan keselamatan bahagian hadapan.</td>
+<td class="py-3 px-4 text-gray-800 align-top"><strong>Apa yang anda lakukan</strong></td>
+<td class="py-3 px-4 text-gray-800 align-top">Baca perubahan yang dirancang, kemudian tekan <strong>Confirm &amp; Apply</strong> atau <strong>Reject</strong>.</td>
+<td class="py-3 px-4 text-gray-800 align-top">Salin permintaan pembetulan ke dalam Claude Code, Cursor, Codex atau alat MCP lain.</td>
 </tr>
 <tr>
-<td class="py-3 px-4 text-gray-800 border-r border-gray-200"><strong>Laluan B</strong>: Supabase, fungsi, AI</td>
-<td class="py-3 px-4 text-gray-800">Senarai semak penuh digunakan. Aplikasi Anda berhubung dengan Supabase daripada pelayar, jadi semakan tentang pangkalan data yang didedahkan kepada klien, seperti Row Level Security, terpakai. Baca penemuan Keselamatan dan Data &amp; Pangkalan Data dahulu, dan teliti cara log masuk melindungi setiap jadual dan fungsi pelayan.</td>
+<td class="py-3 px-4 text-gray-800 align-top"><strong>Tempat kod berubah</strong></td>
+<td class="py-3 px-4 text-gray-800 align-top">Di ruang kerja Think4Ever anda</td>
+<td class="py-3 px-4 text-gray-800 align-top">Di salinan setempat anda</td>
+</tr>
+<tr>
+<td class="py-3 px-4 text-gray-800 align-top"><strong>Kos</strong></td>
+<td class="py-3 px-4 text-gray-800 align-top">Kredit Think4Ever</td>
+<td class="py-3 px-4 text-gray-800 align-top">Langganan anda sendiri, tanpa kredit</td>
+</tr>
+<tr>
+<td class="py-3 px-4 text-gray-800 align-top"><strong>Sebelum semakan seterusnya</strong></td>
+<td class="py-3 px-4 text-gray-800 align-top">Tiada apa-apa</td>
+<td class="py-3 px-4 text-gray-800 align-top">Import semula kod yang diubah, jika tidak semakan akan menilai kod lama.</td>
 </tr>
 </tbody>
 </table>
 </div>
 
-<blockquote class="border-l-4 border-[#314865] bg-[#314865]/5 py-2 px-6 rounded-r-lg text-gray-900 font-medium not-italic my-6">
-<p><strong>Petua:</strong> selepas membetulkan penemuan berkaitan log masuk, sahkan Anda juga telah melakukan langkah manual di bawah <strong>Left for you to do</strong>: menetapkan dua alamat dalam Supabase <strong>Authentication → URL Configuration</strong>. Semakan membaca kod Anda, bukan tetapan Supabase Anda.</p>
-</blockquote>
+<figure class="my-10">
+<div class="w-full md:max-w-[560px] mx-auto overflow-hidden rounded-xl border border-gray-100 shadow-sm">
+<img src="/images/tutorials/hardening/choose-fixer.png" width="787" height="811" alt="Bagaimana anda mahu membetulkannya: Claude Code, Cursor, Codex atau ejen think4ever dalam mod DEV" class="w-full h-auto" />
+</div>
+<figcaption class="mt-3 text-sm text-center text-gray-500">Pilih alat sendiri atau ejen think4ever.</figcaption>
+</figure>
 
-<h3 class="text-xl font-bold text-gray-900 mb-3 mt-8">Baik untuk diketahui</h3>
+<figure class="my-10">
+<div class="w-full md:max-w-[440px] mx-auto overflow-hidden rounded-xl border border-gray-100 shadow-sm">
+<img src="/images/tutorials/hardening/confirm-and-apply.png" width="502" height="811" alt="Perubahan dirancang disenaraikan mengikut fail, dengan butang Reject dan Confirm and Apply" class="w-full h-auto" />
+</div>
+<figcaption class="mt-3 text-sm text-center text-gray-500">Pelan menyenaraikan setiap fail. Tiada apa berubah sehingga anda mengesahkan.</figcaption>
+</figure>
 
-<ul class="list-disc pl-6 mt-4 space-y-2">
-<li>Ia tidak menggantikan imbasan keselamatan platform Anda sendiri. Teruskan menggunakannya; Production Hardening menambah lapan tonggak lain dan berfungsi pada kod daripada mana-mana sumber.</li>
-<li>Laporan bukan pensijilan SOC 2. Ia ialah bukti tentang apa yang disemak dan apa yang ditemui. SOC 2 ialah perakuan daripada juruaudit bebas. Semakan SEC-03, SEC-09, PRIV-01 dan PRIV-02 merangkumi kawalan yang diperiksa oleh semakan SOC 2 dan GDPR.</li>
-<li>Automasikannya. Mulakan larian dengan <code>POST /v1/projects/{id}/hardening/run</code> menggunakan token akses dengan skop <code>agents:submit</code> (membaca semakan memerlukan <code>projects:read</code>). Token boleh dihadkan kepada projek tertentu. <code>get_hardening_checklist</code> dengan <code>include_instructions</code> mengembalikan senarai semak dan peraturan penggredan melalui API atau MCP.</li>
-</ul>
+<div class="mt-6 rounded-xl border border-[#1D63E0]/20 bg-[#1D63E0]/5 p-5 text-gray-800">
+<p><strong>Menyimpan pembetulan ke GitHub turut mengubah projek Lovable anda.</strong> Ejen tidak membuat commit untuk anda. Apabila anda membuat commit dan push dari tetingkap <strong>Version Control</strong> ke repositori yang dicipta Lovable, Lovable menarik commit itu ke dalam projek anda. Untuk mengasingkannya, push ke repositori lain.</p>
+</div>
+
 </section>
 
 <section>
-<h2 class="text-2xl font-bold text-gray-900 mb-4 mt-10">Petua dan Soalan Lazim</h2>
+<h2 class="text-2xl font-bold text-gray-900 mb-4 mt-10">Langkah 6: Jalankan semula dan eksport laporan</h2>
+
+<ol class="list-decimal pl-6 mt-4 space-y-2">
+<li>Tekan <strong>Run again</strong>. Semakan baharu menunjukkan sama ada pembetulan anda berjaya.</li>
+<li>Bandingkan skor baharu dengan larian terdahulu dalam sejarah.</li>
+<li>Ulangi Langkah 5 dan 6 sehingga anda berpuas hati dengan hasilnya.</li>
+<li>Tekan <strong>PDF</strong> untuk mengeksport laporan dan berkongsinya.</li>
+</ol>
+
+<figure class="my-10">
+<div class="w-full md:max-w-[640px] mx-auto overflow-hidden rounded-xl border border-gray-100 shadow-sm">
+<img src="/images/tutorials/hardening/run-again-pdf.png" width="766" height="290" alt="Bahagian atas laporan dengan anak panah ke Run again dan butang PDF ditandakan" class="w-full h-auto" />
+</div>
+<figcaption class="mt-3 text-sm text-center text-gray-500">Run again dan PDF berada di bahagian atas kanan laporan.</figcaption>
+</figure>
+
+</section>
+
+<section>
+<h2 class="text-2xl font-bold text-gray-900 mb-4 mt-10">Untuk pengetahuan anda</h2>
+
+<ul class="list-disc pl-6 mt-4 space-y-2">
+<li><strong>Semakan hanya membaca kod.</strong> Ia tidak membina, menjalankan atau menguji aplikasi anda, dan tidak dapat melihat tetapan Supabase anda. Fail melebihi 400 KB tidak dibaca.</li>
+<li><strong>Ini bukan pensijilan SOC 2.</strong> Ia bukti tentang apa yang telah disemak. SEC-03, SEC-09, PRIV-01 dan PRIV-02 meliputi kawalan yang diperiksa dalam semakan SOC 2 dan GDPR.</li>
+<li><strong>Ia tidak menggantikan imbasan keselamatan atau ujian penembusan.</strong> Gunakan kedua-duanya bersama laporan.</li>
+<li><strong>Anda boleh mengautomasikannya.</strong> Panggil <code>POST /v1/projects/{id}/hardening/run</code> dengan token yang mempunyai skop <code>agents:submit</code>. Membaca keputusan memerlukan <code>projects:read</code>.</li>
+</ul>
+
+</section>
+
+<section data-faq>
+<h2 class="text-2xl font-bold text-gray-900 mb-4 mt-10">Soalan</h2>
+
 <div class="space-y-4 mt-6">
 <details class="group border border-gray-200 rounded-lg bg-white overflow-hidden">
 <summary class="flex justify-between items-center font-medium cursor-pointer list-none p-4 text-gray-900 hover:bg-gray-50 transition-colors">
-<span>Laluan yang mana milik saya?</span>
+<span>Berapa lama semakan mengambil masa?</span>
 <span class="transition group-open:rotate-180">
 <svg fill="none" height="24" shape-rendering="geometricPrecision" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24" width="24"><path d="M6 9l6 6 6-6"></path></svg>
 </span>
 </summary>
 <div class="p-4 text-gray-600 border-t border-gray-100">
-<p>Anda tidak perlu memutuskan lebih awal. Selepas import, tetingkap Publish App menyatakan apa yang ditemuinya. Jika ia menyebut Supabase atau menyenaraikan fungsi pelayan, ikut Laluan B; jika tidak, Laluan A.</p>
+<p>Ia bergantung pada kod anda. Laporan contoh mengambil 3 minit 45 saat untuk 86 fail.</p>
 </div>
 </details>
 
 <details class="group border border-gray-200 rounded-lg bg-white overflow-hidden">
 <summary class="flex justify-between items-center font-medium cursor-pointer list-none p-4 text-gray-900 hover:bg-gray-50 transition-colors">
-<span>Adakah data dalam aplikasi Lovable saya turut berpindah?</span>
+<span>Berapa kerap saya perlu menjalankannya?</span>
 <span class="transition group-open:rotate-180">
 <svg fill="none" height="24" shape-rendering="geometricPrecision" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24" width="24"><path d="M6 9l6 6 6-6"></path></svg>
 </span>
 </summary>
 <div class="p-4 text-gray-600 border-t border-gray-100">
-<p>Tidak. Jadual, peraturan dan log masuk dicipta semula dalam projek Supabase milik Anda sendiri, tetapi baris dan akaun pengguna dalam pangkalan data Lovable kekal di sana. Pangkalan data baharu bermula kosong, dan orang mendaftar semula dalam aplikasi yang dipindahkan.</p>
+<p>Selepas setiap pusingan pembetulan dan sebelum setiap keluaran.</p>
 </div>
 </details>
 
 <details class="group border border-gray-200 rounded-lg bg-white overflow-hidden">
 <summary class="flex justify-between items-center font-medium cursor-pointer list-none p-4 text-gray-900 hover:bg-gray-50 transition-colors">
-<span>Mengapa saya memerlukan kunci Anthropic?</span>
+<span>Adakah data Lovable saya turut berpindah?</span>
 <span class="transition group-open:rotate-180">
 <svg fill="none" height="24" shape-rendering="geometricPrecision" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24" width="24"><path d="M6 9l6 6 6-6"></path></svg>
 </span>
 </summary>
 <div class="p-4 text-gray-600 border-t border-gray-100">
-<p>Hanya jika fungsi aplikasi Anda menggunakan AI Lovable. AI itu hanya menjawab di dalam Lovable. Dengan kunci Anthropic Anda sendiri, permintaan yang sama dijawab oleh Claude, dan fungsi Anda tidak ditulis semula.</p>
-</div>
-</details>
-
-<details class="group border border-gray-200 rounded-lg bg-white overflow-hidden">
-<summary class="flex justify-between items-center font-medium cursor-pointer list-none p-4 text-gray-900 hover:bg-gray-50 transition-colors">
-<span>Adakah Think4Ever menyimpan kunci saya?</span>
-<span class="transition group-open:rotate-180">
-<svg fill="none" height="24" shape-rendering="geometricPrecision" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24" width="24"><path d="M6 9l6 6 6-6"></path></svg>
-</span>
-</summary>
-<div class="p-4 text-gray-600 border-t border-gray-100">
-<p>Tidak. Kunci yang Anda masukkan untuk fungsi Anda terus ke projek Supabase Anda. Think4Ever tidak menyimpannya.</p>
-</div>
-</details>
-
-<details class="group border border-gray-200 rounded-lg bg-white overflow-hidden">
-<summary class="flex justify-between items-center font-medium cursor-pointer list-none p-4 text-gray-900 hover:bg-gray-50 transition-colors">
-<span>Katakan "update the live app".</span>
-<span class="transition group-open:rotate-180">
-<svg fill="none" height="24" shape-rendering="geometricPrecision" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24" width="24"><path d="M6 9l6 6 6-6"></path></svg>
-</span>
-</summary>
-<div class="p-4 text-gray-600 border-t border-gray-100">
-<p>Letakkan perubahan dan permintaan untuk menerbitkannya dalam satu mesej, dan ejen melakukan kedua-duanya. Terbitkan sebelum Anda meminta ujian: ejen penguji sentiasa bekerja pada aplikasi yang dalam talian.</p>
-</div>
-</details>
-
-<details class="group border border-gray-200 rounded-lg bg-white overflow-hidden">
-<summary class="flex justify-between items-center font-medium cursor-pointer list-none p-4 text-gray-900 hover:bg-gray-50 transition-colors">
-<span>Bolehkah saya mengimport repositori peribadi?</span>
-<span class="transition group-open:rotate-180">
-<svg fill="none" height="24" shape-rendering="geometricPrecision" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24" width="24"><path d="M6 9l6 6 6-6"></path></svg>
-</span>
-</summary>
-<div class="p-4 text-gray-600 border-t border-gray-100">
-<p>Ya. Pilih <strong>Connect a repository</strong>, atau muat turun repositori sebagai ZIP dan pilih <strong>Upload a ZIP</strong>.</p>
-</div>
-</details>
-
-<details class="group border border-gray-200 rounded-lg bg-white overflow-hidden">
-<summary class="flex justify-between items-center font-medium cursor-pointer list-none p-4 text-gray-900 hover:bg-gray-50 transition-colors">
-<span>Apakah alamat yang diperoleh aplikasi saya?</span>
-<span class="transition group-open:rotate-180">
-<svg fill="none" height="24" shape-rendering="geometricPrecision" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24" width="24"><path d="M6 9l6 6 6-6"></path></svg>
-</span>
-</summary>
-<div class="p-4 text-gray-600 border-t border-gray-100">
-<p>Nama pilihan Anda di thinkapp.ai dengan HTTPS, contohnya <a href="https://nutrition-calculator.thinkapp.ai" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">nutrition-calculator.thinkapp.ai</a>. Anda juga boleh menyambungkan domain sendiri di bawah <strong>Your own domain</strong>.</p>
+<p>Tidak. Hanya kod diimport.</p>
 </div>
 </details>
 
@@ -719,35 +365,20 @@ hideThumbnail: true
 </span>
 </summary>
 <div class="p-4 text-gray-600 border-t border-gray-100">
-<p>Tidak. Kami menulis panduan ini untuk membantu pembina Lovable membawa aplikasi mereka ke Think4Ever dan terus mengusahakannya di sini.</p>
+<p>Tidak.</p>
 </div>
 </details>
-
-<details class="group border border-gray-200 rounded-lg bg-white overflow-hidden">
-<summary class="flex justify-between items-center font-medium cursor-pointer list-none p-4 text-gray-900 hover:bg-gray-50 transition-colors">
-<span>Berapakah kosnya?</span>
-<span class="transition group-open:rotate-180">
-<svg fill="none" height="24" shape-rendering="geometricPrecision" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24" width="24"><path d="M6 9l6 6 6-6"></path></svg>
-</span>
-</summary>
-<div class="p-4 text-gray-600 border-t border-gray-100">
-<p>Tiada yuran platform. Think Free ialah $0 dan termasuk 500 kredit, satu projek, dan Anda membawa kunci AI sendiri. Jika Anda memindahkan lebih daripada satu aplikasi, pakej kredit Think New bermula pada $25 untuk 500 kredit, dengan projek tanpa had, dan Anda hanya membayar untuk apa yang digunakan.</p>
-</div>
-</details>
-
-<details class="group border border-gray-200 rounded-lg bg-white overflow-hidden">
-<summary class="flex justify-between items-center font-medium cursor-pointer list-none p-4 text-gray-900 hover:bg-gray-50 transition-colors">
-<span>Bolehkah saya terus membina dengan Claude Code atau Cursor?</span>
-<span class="transition group-open:rotate-180">
-<svg fill="none" height="24" shape-rendering="geometricPrecision" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24" width="24"><path d="M6 9l6 6 6-6"></path></svg>
-</span>
-</summary>
-<div class="p-4 text-gray-600 border-t border-gray-100">
-<p>Ya. Sambungkannya ke projek Anda melalui Think MCP Server. Alat luaran berjalan pada langganan Anda sendiri dan tidak menggunakan kredit Think4Ever.</p>
-</div>
-</details>
-
 </div>
 
-<p class="mt-8 text-gray-600"><strong>Bersedia memindahkan aplikasi Anda?</strong> Mulakan secara percuma di <a href="/ms/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">think4ever.com</a>, pilih <strong>Analyze existing code</strong>, dan bawa projek Lovable Anda.</p>
+</section>
+
+<section>
+<h2 class="text-2xl font-bold text-gray-900 mb-4 mt-10">Bacaan lanjut</h2>
+
+<ul class="list-disc pl-6 mt-4 space-y-2">
+<li><a href="https://think4ever.com/docs/production_hardening/" class="text-blue-600 hover:underline">Dokumentasi Production Hardening</a></li>
+<li><a href="/tutorials/add-co-developers-and-collaborators/" class="text-blue-600 hover:underline">Cara menambah pembangun bersama dan kolaborator ke projek anda</a></li>
+<li><a href="/tutorials/build-an-application-from-intent-in-think4ever/" class="text-blue-600 hover:underline">Cara membina aplikasi daripada niat dalam Think4Ever</a></li>
+</ul>
+
 </section>
