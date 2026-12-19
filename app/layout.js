@@ -1,4 +1,4 @@
-import { DM_Sans } from "next/font/google";
+import "./fonts.css";
 import "./globals.css";
 import { LanguageProvider } from "@/context/LanguageContext";
 import { AuthModalProvider } from "@/context/AuthModalContext";
@@ -9,14 +9,6 @@ import ChunkErrorHandler from "@/components/chunk-error-handler";
 import { NON_DEFAULT_LANGS, ENABLED_LOCALES } from "@/lib/i18n/config";
 
 
-const dmSans = DM_Sans({
-  variable: "--font-dm-sans",
-  subsets: ["latin"],
-  weight: ["300", "400", "500", "700", "900"],
-  // No late font swap: on a very slow first visit the size-matched fallback stays for that page.
-  // The font is preloaded by scripts/set-html-lang.mjs, so it is normally there for first paint.
-  display: "optional",
-});
 
 export const metadata = {
   // Fixed on purpose: preview deploys must never leak their address into canonicals.
@@ -55,7 +47,7 @@ const LANG_SCRIPT = String.raw`var m=location.pathname.match(/^\/(${NON_DEFAULT_
 
 export default function RootLayout({ children }) {
   return (
-    <html lang="en" data-scroll-behavior="smooth" className={`${dmSans.variable} h-full antialiased scroll-smooth`} suppressHydrationWarning>
+    <html lang="en" data-scroll-behavior="smooth" className="h-full antialiased scroll-smooth" suppressHydrationWarning>
       <head>
         <meta name="google" content="notranslate" />
         {/* Static export has one root <html>; set lang/dir for other languages before paint. */}

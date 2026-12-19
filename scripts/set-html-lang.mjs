@@ -1,7 +1,7 @@
 // Runs after every build, on the HTML in out/:
 // 1. Static export has one root layout, so every page is emitted with <html lang="en">.
 //    Rewrite lang (and dir for RTL) of each language folder to match.
-// 2. Static export drops Next's font preload. Add it, so text does not wrap again
+// 2. Static export has no font preload. Add it, so text does not wrap again
 //    (and move the page) when the font arrives late.
 import fs from "node:fs";
 import path from "node:path";
@@ -9,7 +9,7 @@ import { ENABLED_LOCALES, DEFAULT_LANG } from "../lib/i18n/config.js";
 
 const OUT_DIR = "out";
 const FONT_URL = "/_next/static/media";
-const PRELOADED_FONT = /-s\.p\.woff2$/; // Next's suffix for fonts declared with preload
+const PRELOADED_FONT = /^dm-sans-latin-wght-normal\..*\.woff2$/; // DM Sans latin file from app/fonts.css
 const LOCALES = new Map(
   ENABLED_LOCALES.filter((l) => l.code !== DEFAULT_LANG).map((l) => [l.code, l]),
 );
