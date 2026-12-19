@@ -1,7 +1,8 @@
 ---
 title: "White paper: Think Design – redefiniranje AI harnessa za kodiranje u razvoju softvera za poduzeća"
-seoTitle: "Što nedostaje vašem AI harnessu: kontekst dizajna | Think4Ever"
+seoTitle: 'Što nedostaje vašem AI harnessu: kontekst dizajna'
 description: "Razvoj vođen AI-jem premjestio je usko grlo s pisanja sintakse na upravljanje kontekstom i provjeru. Saznajte kako Think Design temelji agentno izvršavanje na dizajnerskim ugovorima."
+seoDescription: 'Razvoj vođen AI-jem premjestio je usko grlo na kontekst i provjeru. Saznajte kako Think Design temelji agentno izvršavanje na dizajnerskim ugovorima.'
 date: "18. travnja 2026."
 readTime: "8 min čitanja"
 category: "White paper"

@@ -1,8 +1,9 @@
 ---
 title: "Οδηγός: Μεταφέρετε την εφαρμογή σας από το Anything στο Think4Ever"
-seoTitle: "Το Anything κλείνει: πώς να μεταφέρετε την εφαρμογή σας από το Anything (πρώην Create) στο Think4Ever"
+seoTitle: 'Το Anything κλείνει: μεταφέρετε την εφαρμογή στο Think4Ever'
 date: '2026-12-10'
 description: "Το Anything (πρώην Create) κλείνει. Φέρτε την εφαρμογή σας από το Anything στο Think4Ever: εξαγάγετέ την, συνδέστε τη δική σας βάση δεδομένων Neon Postgres, δημοσιεύστε με HTTPS και συνεχίστε να την αλλάζετε και να τη δοκιμάζετε εδώ."
+seoDescription: 'Το Anything (πρώην Create) κλείνει. Εξαγάγετε την εφαρμογή, συνδέστε τη δική σας Neon Postgres, δημοσιεύστε με HTTPS και συνεχίστε στο Think4Ever.'
 author: 'Sunil'
 category: "Μετάβαση"
 readTime: "10 λεπτά ανάγνωσης"

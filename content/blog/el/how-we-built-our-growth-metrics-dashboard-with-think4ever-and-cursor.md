@@ -1,6 +1,8 @@
 ---
 title: "Πώς χτίσαμε το dashboard μετρικών ανάπτυξης με το Think4Ever και το Cursor"
+seoTitle: 'Πώς χτίσαμε το growth dashboard με Think4Ever και Cursor'
 description: "Σχεδιάστε το σύστημα στο Think4Ever, δώστε ένα build brief στο Cursor και ελέγξτε το αποτέλεσμα με βάση τον σχεδιασμό. Έτσι χτίσαμε σε δύο ημέρες το εσωτερικό μας dashboard μετρικών ανάπτυξης."
+seoDescription: 'Σχεδιάστε στο Think4Ever, δώστε build brief στο Cursor και ελέγξτε το αποτέλεσμα με τον σχεδιασμό. Έτσι χτίσαμε σε δύο ημέρες το growth dashboard μας.'
 date: "17 Νοεμβρίου 2026"
 readTime: "8 λεπτά ανάγνωσης"
 category: "Προϊόν"

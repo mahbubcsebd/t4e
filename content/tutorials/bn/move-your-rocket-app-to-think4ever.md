@@ -1,8 +1,9 @@
 ---
 title: "কীভাবে: আপনার Rocket.new অ্যাপ Think4Ever-এ সরাবেন"
-seoTitle: "Rocket.new বন্ধ হচ্ছে: আপনার Rocket.new অ্যাপ Think4Ever-এ সরানোর উপায়"
+seoTitle: 'Rocket.new বন্ধ হচ্ছে: অ্যাপ Think4Ever-এ সরান'
 date: '2026-12-03'
 description: "Rocket.new 2026 সালের 31 ডিসেম্বর বন্ধ হচ্ছে। আপনার Rocket.new কোড এক্সপোর্ট করুন, HTTPS সহ Think4Ever-এ পাবলিশ করুন, আপনার Supabase ডেটা রাখুন, তারপর অ্যাপ বদলান, টেস্ট করুন ও চালান।"
+seoDescription: 'Rocket.new 31 ডিসেম্বর 2026-এ বন্ধ হচ্ছে। কোড এক্সপোর্ট করুন, HTTPS সহ Think4Ever-এ পাবলিশ করুন, Supabase ডেটা রাখুন, তারপর অ্যাপ বদলান ও চালান।'
 author: 'Sunil'
 category: "মাইগ্রেশন"
 readTime: "10 মিনিটের পড়া"

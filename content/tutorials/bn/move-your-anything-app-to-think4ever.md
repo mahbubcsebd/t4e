@@ -1,8 +1,9 @@
 ---
 title: "কীভাবে: আপনার Anything অ্যাপ Think4Ever-এ সরাবেন"
-seoTitle: "Anything বন্ধ হচ্ছে: আপনার Anything (আগের Create) অ্যাপ Think4Ever-এ সরানোর উপায়"
+seoTitle: 'Anything বন্ধ হচ্ছে: আপনার অ্যাপ Think4Ever-এ সরান'
 date: '2026-12-10'
 description: "Anything (আগের Create) বন্ধ হচ্ছে। আপনার Anything অ্যাপ Think4Ever-এ আনুন: এক্সপোর্ট করুন, নিজের Neon Postgres ডাটাবেস যুক্ত করুন, HTTPS-এ পাবলিশ করুন, তারপর এখানেই বদলান ও টেস্ট করুন।"
+seoDescription: 'Anything (আগের Create) বন্ধ হচ্ছে। অ্যাপ এক্সপোর্ট করুন, নিজের Neon Postgres যুক্ত করুন, HTTPS-এ পাবলিশ করুন এবং Think4Ever-এ কাজ চালিয়ে যান।'
 author: 'Sunil'
 category: "মাইগ্রেশন"
 readTime: "10 মিনিটের পড়া"

@@ -1,6 +1,7 @@
 ---
 title: "Agentni razvoj s arhitekturom na prvom mjestu uz Think4Ever™"
 description: "Razvoju softvera uz AI treba jača arhitektura sustava, a ne brže generiranje koda. Pogledajte kako Think4Ever pristup „prvo dizajn” zaključava nacrt prije početka kodiranja."
+seoDescription: 'Razvoju softvera uz AI treba jača arhitektura, a ne brži kod. Pogledajte kako Think4Ever pristup „prvo dizajn” zaključava nacrt prije početka kodiranja.'
 date: "28. ožujka 2026."
 readTime: "7 min čitanja"
 category: "Arhitektura"

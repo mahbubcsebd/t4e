@@ -1,6 +1,8 @@
 ---
 title: "Kako smo izgradili nadzornu ploču metrika rasta uz Think4Ever i Cursor"
+seoTitle: 'Kako smo uz Think4Ever i Cursor izgradili growth dashboard'
 description: "Osmislite sustav u think4everu, predajte Cursoru brief za izradu i provjerite rezultat prema dizajnu. Evo kako smo u dva dana izgradili internu nadzornu ploču metrika rasta."
+seoDescription: 'Osmislite sustav u think4everu, predajte Cursoru brief za izradu i provjerite rezultat prema dizajnu. Tako smo u dva dana izgradili internu ploču metrika rasta.'
 date: "17. studenoga 2026."
 readTime: "8 min čitanja"
 category: "Proizvod"

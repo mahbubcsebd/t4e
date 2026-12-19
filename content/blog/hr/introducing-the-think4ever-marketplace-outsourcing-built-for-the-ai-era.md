@@ -2,6 +2,7 @@
 title: "Predstavljamo Think4Ever Marketplace: outsourcing za doba umjetne inteligencije"
 seoTitle: "Think4Ever Marketplace: outsourcing za AI eru"
 description: "Povjerite zadatak ili cijeli projekt unutar Think4Evera. ThinkBrain piše oglas i ocjenjuje ponude, a vaš suradnik radi u vašem projektu bez dijeljenja repozitorija."
+seoDescription: 'Povjerite zadatak ili cijeli projekt unutar Think4Evera. ThinkBrain piše oglas i ocjenjuje ponude, a vaš suradnik radi u projektu bez dijeljenja repozitorija.'
 date: "10. studenoga 2026."
 readTime: "7 min čitanja"
 category: "Proizvod"

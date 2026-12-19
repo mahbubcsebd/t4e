@@ -2,6 +2,7 @@
 title: "Kontekst nije namjera: živi nacrt kao sustav evidencije za softver izgrađen uz AI"
 seoTitle: "Kontekst nije namjera: živi nacrt za softver izgrađen uz AI"
 description: "Kako živi, odobreni nacrt dopunjuje AI agente za kodiranje i po čemu se razlikuje od pretraživanja koda i automatski generiranih wikija repozitorija: živa dokumentacija."
+seoDescription: 'Kako živi, odobreni nacrt dopunjuje AI agente za kodiranje i po čemu se razlikuje od pretraživanja koda i automatskih wikija repozitorija: živa dokumentacija.'
 date: "20. listopada 2026."
 readTime: "8 min čitanja"
 category: "Arhitektura"

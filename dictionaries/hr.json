@@ -329,7 +329,7 @@
   },
   "howItWorks": {
     "eyebrow": "Kako radi",
-    "title": "Povežite. Pregledajte.",
+    "title": "Razvoj vođen specifikacijama: povežite, pregledajte,",
     "step1Num": "KORAK 1",
     "step1Title": "Povežite",
     "step1Desc": "Povežite repozitorij ili učitajte projekt.",
@@ -415,7 +415,7 @@
     "metaDesc": "Saznajte kako Think4Ever povezuje kod i dizajn: krenite od postojeće baze koda ili poslovne namjere, izradite živi nacrt i precizno vodite AI promjene."
   },
   "codeToDesignPage": {
-    "metaTitle": "Vizualizirajte bilo koju bazu koda: arhitektura iz koda | Think4Ever",
+    "metaTitle": "Dijagrami arhitekture iz koda: vizualizirajte bilo koju bazu",
     "metaDesc": "Uvezite repozitorij i dobijte uvijek aktualnu kartu arhitekture, ovisnosti, tijekova rada i poslovnih pravila. Razumite bilo koju bazu koda u nekoliko minuta.",
     "heroEyebrow": "Kod → Dizajn",
     "heroTitlePrefix": "Vizualizirajte bilo koju bazu koda dijagramima arhitekture ",
@@ -457,7 +457,7 @@
     "coherenceObjectiveTag": "Odobreni cilj",
     "coherenceObjective": "Povrati novca ostaju podložni pregledu i vidljivi klijentu.",
     "coherenceBadge": "Odobreni nacrt",
-    "metaTitle": "Razvoj vođen specifikacijom za Claude Code, Codex i Cursor | Think4Ever",
+    "metaTitle": "Razvoj vođen specifikacijom za Claude Code, Codex, Cursor",
     "metaDesc": "Pretvorite odobrenu poslovnu namjeru u živu specifikaciju, a zatim gradite u Think4Everu ili sa svojim agentom za kodiranje putem Think MCP-a.",
     "heroEyebrow": "Dizajn → Kod",
     "heroTitlePrefix": "Razvoj vođen specifikacijama: pretvorite odobrenu namjeru u ",
@@ -466,7 +466,7 @@
     "heroCtaPrimary": "Počnite besplatno →",
     "heroCtaSecondary": "Pogledajte demo proizvoda ↗",
     "coherenceEyebrow": "Koherentnost",
-    "coherenceTitle": "Agentima treba više od prompta.",
+    "coherenceTitle": "Razvoj vođen specifikacijama agentima daje više od prompta.",
     "coherenceSubtitle": "Dajte im odobrena pravila, veze i kriterije prihvaćanja prije početka implementacije.",
     "coherenceList": [
       "Pregledajte ciljeve i poslovna pravila",
@@ -489,7 +489,7 @@
     "ctaSubtitle": "Počnite od cilja. Pregledajte nacrt. Zatim gradite."
   },
   "integrationsPage": {
-    "metaTitle": "Integracije – Think4Ever MCP, agenti za kodiranje i alati za developere",
+    "metaTitle": "Think4Ever integracije: MCP, agenti za kodiranje, dev alati",
     "metaDesc": "Prenesite pregledani kontekst sustava iz Think4Evera u Claude Code, Codex, Cursor, Windsurf i druge alate kompatibilne s MCP-om.",
     "heroEyebrow": "Integracije",
     "heroTitlePrefix": "Dajte svakom agentu za kodiranje ",
@@ -674,7 +674,7 @@
   },
   "pricingPage": {
     "metaTitle": "Cijene Think4Evera – bez pretplate, plaćate što koristite",
-    "metaDesc": "Cijene Think4Evera: počnite besplatno, bez pretplate. 90 kredita mjesečno po projektu koji zadržite, plus AI koji koristite. Think New za pojedince, Think Big za do 25 osoba.",
+    "metaDesc": "Cijene Think4Evera: počnite besplatno, bez pretplate. 90 kredita mjesečno po projektu, plus AI koji koristite. Think New za pojedince, Think Big do 25 osoba.",
     "heroEyebrow": "Cijene",
     "heroTitlePrefix": "Počnite s projektom ",
     "heroTitleHighlight": "koji se bojite dirati",
@@ -1145,7 +1145,7 @@
     "blueprintType": "Vodič",
     "blueprintDesc": "Koji su projektni artefakti važni u svakoj fazi isporuke, tko bi koji trebao otvoriti i što to timu uštedi.",
     "blueprintLink": "Pročitaj vodič",
-    "metaTitle": "Think4Ever resursi – videozapisi proizvoda, white paperi i vodiči",
+    "metaTitle": "Think4Ever resursi: videozapisi, white paperi i vodiči",
     "metaDesc": "Demonstracije proizvoda, white paperi i praktične upute za razumijevanje softvera, dizajn sustava i izradu uz zajednički kontekst.",
     "heroEyebrow": "Resursi",
     "heroTitlePrefix": "Razumite sustav ",
@@ -1199,8 +1199,8 @@
   },
   "securityPage": {
     "evalContactBtn": "Kontaktirajte Think4Ever",
-    "metaTitle": "Think4Ever povjerenje i sigurnost: kontrolirani agentni kontekst",
-    "metaDesc": "Pregledajte pristup repozitoriju, zadržite ljude u petlji odlučivanja, odaberite svoje alate za kodiranje i razgovarajte o privatnoj implementaciji za okruženja poduzeća.",
+    "metaTitle": "Think4Ever povjerenje i sigurnost: kontrolirani kontekst",
+    "metaDesc": "Pregledajte pristup repozitoriju, zadržite ljude u petlji odlučivanja, odaberite alate za kodiranje i razgovarajte o privatnoj implementaciji za poduzeća.",
     "heroEyebrow": "Povjerenje i sigurnost",
     "heroTitlePrefix": "Kontrolirajte što agenti znaju ",
     "heroTitleHighlight": "prije nego što promijene kod.",
@@ -1455,8 +1455,8 @@
     "okay": "U redu"
   },
   "layout": {
-    "metaTitle": "Think4Ever: AI razvoj vođen specifikacijom i žive karte baze koda",
-    "metaDesc": "Pretvorite ideju ili postojeći kod u živi nacrt: arhitekturu, tijekove rada i pravila koje slijede vaši AI agenti za kodiranje. Radi s Claude Codeom, Codexom i Cursorom. Počnite besplatno.",
+    "metaTitle": "Think4Ever: AI razvoj vođen specifikacijom, žive karte koda",
+    "metaDesc": "Pretvorite ideju ili postojeći kod u živi nacrt koji slijede vaši AI agenti za kodiranje. Radi s Claude Codeom, Codexom i Cursorom. Počnite besplatno.",
     "breadcrumbHome": "Početna"
   },
   "notFoundPage": {
@@ -1787,28 +1787,28 @@
     }
   },
   "showcasePage": {
-    "metaTitle": "Izgrađeno s Think4Everom: aplikacije naše zajednice | Think4Ever",
-    "metaDesc": "Otkrijte aplikacije koje su ljudi izgradili na Think4Everu: zdravlje, obrazovanje, poslovanje i više. Isprobajte ih uživo, saznajte kako su nastale i pošaljite svoju."
+    "metaTitle": "Izgrađeno s Think4Everom: aplikacije naše zajednice",
+    "metaDesc": "Otkrijte aplikacije izgrađene na Think4Everu: zdravlje, obrazovanje, poslovanje i više. Isprobajte ih uživo, saznajte kako su nastale i pošaljite svoju."
   },
   "customersPage": {
     "metaTitle": "Priče korisnika | Think4Ever",
     "metaDesc": "Kako konzultantske tvrtke, osnivači, poduzeća i sigurnosni timovi koriste Think4Ever za osmišljavanje prije izgradnje.",
     "stories": {
       "ey": {
-        "metaTitle": "Kako EY Caribbean brže gradi koherentne aplikacije | Priča korisnika",
-        "metaDesc": "EY Caribbean koristi Think4Ever za isporuku klijentskog softvera, prenoseći poslovnu namjeru, politike i kriterije prihvaćanja od prvog razgovora do objavljenog koda."
+        "metaTitle": "Kako EY Caribbean brže gradi koherentne aplikacije",
+        "metaDesc": "EY Caribbean koristi Think4Ever za isporuku softvera klijentima, prenoseći poslovnu namjeru, politike i kriterije prihvaćanja od prvog razgovora do koda."
       },
       "insignianHomes": {
-        "metaTitle": "Kako Insignian Homes zamjenjuje SaaS vlastitim CRM-om | Priča korisnika",
-        "metaDesc": "Izvoznik kućnog tekstila Insignian Homes koristi Think4Ever za izradu internih verzija svojih SaaS aplikacija, počevši od CRM-a, kako bi smanjio troškove pretplata i rasap SaaS-a."
+        "metaTitle": "Kako Insignian Homes zamjenjuje SaaS vlastitim CRM-om",
+        "metaDesc": "Izvoznik kućnog tekstila Insignian Homes koristi Think4Ever za izradu vlastitih verzija SaaS aplikacija, počevši od CRM-a, kako bi smanjio troškove pretplata."
       },
       "securityIncidentResponse": {
-        "metaTitle": "Od nulte dokumentacije do spremnosti za incidente uz Think4Ever | Priča korisnika",
-        "metaDesc": "Developer i sigurnosni analitičar Jake Williams koristi Think4Ever za generiranje dijagrama arhitekture, korisničkih tokova i tokova podataka izravno iz baze koda."
+        "metaTitle": "Od nulte dokumentacije do spremnosti za incidente",
+        "metaDesc": "Developer i sigurnosni analitičar Jake Williams uz Think4Ever generira dijagrame arhitekture, korisničkih tokova i tokova podataka izravno iz koda."
       },
       "yogifi": {
-        "metaTitle": "Kako je YogiFi izgradio portal za učitelje uz Think4Ever | Priča korisnika",
-        "metaDesc": "S ograničenim resursima, osnivač YogiFija koristio je Think4Ever za dizajn portala za učitelje Smart Yoga i njegov put od zahtjeva do koda, testiranja i implementacije."
+        "metaTitle": "Kako je YogiFi izgradio portal za učitelje uz Think4Ever",
+        "metaDesc": "S ograničenim resursima, osnivač YogiFija uz Think4Ever je dizajnirao portal za učitelje Smart Yoga, od zahtjeva do koda, testiranja i implementacije."
       }
     }
   },

@@ -1,6 +1,7 @@
 ---
 title: "Think4Ever white paper o multimodalnom usmjeravanju"
 description: "Ovaj white paper opisuje ekonomske i tehničke prednosti Think4Ever multimodalnog usmjeravanja: orkestraciju po zadacima koja povećava prinos kredita i smanjuje trošak tokena."
+seoDescription: 'Ovaj white paper opisuje prednosti Think4Ever multimodalnog usmjeravanja: orkestraciju po zadacima koja povećava prinos kredita i smanjuje trošak tokena.'
 date: "26. kolovoza 2026."
 readTime: "8 min čitanja"
 category: "White paper"

@@ -1,5 +1,6 @@
 ---
 title: 'Kako dodati suradnike u razvoju i kolaboratore u svoj projekt'
+seoTitle: 'Dodavanje suradnika u razvoju i kolaboratora u projekt'
 date: '2026-10-08'
 description: 'Saznajte kako dodati članove tima u svoj Think4Ever račun kao korisnike tvrtke s određenim ulogama i pristupom projektima.'
 author: 'Sunil'

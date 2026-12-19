@@ -1,8 +1,9 @@
 ---
 title: "Οδηγός: Μεταφέρετε την εφαρμογή σας από το Rocket.new στο Think4Ever"
-seoTitle: "Το Rocket.new κλείνει: πώς να μεταφέρετε την εφαρμογή σας από το Rocket.new στο Think4Ever"
+seoTitle: 'Το Rocket.new κλείνει: μεταφέρετε εφαρμογή στο Think4Ever'
 date: '2026-12-03'
 description: "Το Rocket.new κλείνει στις 31 Δεκ 2026. Εξαγάγετε τον κώδικά σας από το Rocket.new, δημοσιεύστε τον στο Think4Ever με HTTPS, κρατήστε τα δεδομένα σας στο Supabase και μετά αλλάξτε, δοκιμάστε και εκτελέστε την εφαρμογή σας."
+seoDescription: 'Το Rocket.new κλείνει στις 31 Δεκ 2026. Εξαγάγετε τον κώδικα, δημοσιεύστε στο Think4Ever με HTTPS, κρατήστε τα δεδομένα Supabase και συνεχίστε να δοκιμάζετε.'
 author: 'Sunil'
 category: "Μετάβαση"
 readTime: "10 λεπτά ανάγνωσης"

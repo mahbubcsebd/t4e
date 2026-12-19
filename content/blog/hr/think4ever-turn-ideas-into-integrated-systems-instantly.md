@@ -1,6 +1,8 @@
 ---
 title: "Think4Ever – pretvorite ideje u integrirane sustave. Trenutno"
+seoTitle: 'Think4Ever: pretvorite ideje u integrirane sustave'
 description: "Kako se AI agenti za kodiranje šire, uska grla je arhitekturna cjelovitost. Think4Ever protokol „prvo dizajn” fiksira arhitekturu i podatkovne ugovore prije kodiranja."
+seoDescription: 'Kako se AI agenti šire, usko grlo je arhitekturna cjelovitost. Think4Ever protokol „prvo dizajn” fiksira arhitekturu i podatkovne ugovore prije koda.'
 date: "20. ožujka 2026."
 readTime: "9 min čitanja"
 category: "Inženjering"

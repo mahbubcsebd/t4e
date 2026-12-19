@@ -1,6 +1,7 @@
 ---
 title: "Stavljanje nacrta u rad"
 description: "Kako koristiti artefakte dizajna koje generira Think4Ever, po fazi SDLC-a i ulozi: zahtjevi, tijekovi, pravila, podaci, arhitektura, UI dizajni i izvješća o spremnosti."
+seoDescription: 'Kako koristiti artefakte dizajna koje generira Think4Ever, po fazi SDLC-a i ulozi: zahtjevi, tijekovi, pravila, podaci, arhitektura, UI i izvješća o spremnosti.'
 category: "Dizajn i izrada"
 readTime: "8 min čitanja"
 hideThumbnail: true
