@@ -2,6 +2,7 @@ import assert from "node:assert/strict";
 import { test } from "node:test";
 import {
   duplicates,
+  hardeningPageIssues,
   internalPath,
   orphanPaths,
   pageIssues,
@@ -59,6 +60,12 @@ test("finds pages nothing links to; a self link does not count", () => {
     { path: "/b/", links: ["/b/"] },
   ];
   assert.deepEqual(orphanPaths(pages), ["/b/"]);
+});
+
+test("hardening page needs crawlable checklist text with 3 Observability checks", () => {
+  assert.deepEqual(hardeningPageIssues("<h3>Observability (3 checks)</h3><td>Structured logging with levels</td>"), []);
+  assert.equal(hardeningPageIssues("<h3>Observability (5 checks)</h3><img>").length, 3);
+  assert.deepEqual(hardeningPageIssues(""), ["page not readable"]);
 });
 
 test("validates the day range", () => {

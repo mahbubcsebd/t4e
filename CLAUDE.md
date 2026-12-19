@@ -11,7 +11,7 @@ Next.js 16.3.1 (App Router), React 19, JavaScript (jsconfig), Tailwind v4, shadc
 - test: app has none; scripts: npm run test:scripts
 - i18n:check: translation parity vs en (keys, placeholders, md tags, wiring)
 - images: WebP copies of images over 200 KB + lib/imageVariants.json; run after adding a large image. Render via webpOf/imgVariantProps (lib/optimizedImage.js); originals stay for og:image
-- seo:check: audits live site -> reports/ (weekly via .github/workflows/site-health.yml)
+- seo:check: audits live site -> reports/ (also checks /docs/production_hardening/ shows the 39-check text; weekly via .github/workflows/site-health.yml)
 - stats: PostHog page view report -> reports/ (needs POSTHOG_PERSONAL_API_KEY in .env.local)
 - public/t4e-analytics.js is a copy of the portal's /public/js/t4e-analytics.js; keep identical and bump ?v in app/layout.js
 - lib/docsRoutes.js lists /docs/ pages (separate repo) for the sitemap

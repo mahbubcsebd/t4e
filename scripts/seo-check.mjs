@@ -2,7 +2,7 @@
 // Usage: npm run seo:check [-- --base https://think4ever.com]
 // Exits 1 when a marketing page, redirect or internal link is broken.
 import { mkdir, writeFile } from "node:fs/promises";
-import { duplicates, internalPath, orphanPaths, pageIssues, pageWarnings, parsePage } from "./lib/seoChecks.mjs";
+import { duplicates, hardeningPageIssues, internalPath, orphanPaths, pageIssues, pageWarnings, parsePage } from "./lib/seoChecks.mjs";
 
 const SITE = "https://think4ever.com";
 const baseIndex = process.argv.indexOf("--base");
@@ -122,6 +122,11 @@ const docsSummary = docs.length
     ]
   : [];
 
+const hardeningPage = docs.find((p) => new URL(p.url).pathname === "/docs/production_hardening/");
+const docsContentIssues = hardeningPage
+  ? hardeningPageIssues(hardeningPage.body).map((issue) => `${hardeningPage.url}: ${issue}`)
+  : [];
+
 const errorCount = marketingIssues.length + redirectIssues.length + fileIssues.length + brokenLinks.length;
 const report = [
   `# SEO report: ${BASE}`,
@@ -136,6 +141,7 @@ const report = [
   section("Duplicate descriptions", duplicateLines("description")),
   section("Docs pages linked but not in sitemap", missingFromSitemap),
   section("Docs summary (fix in the docs repo)", docsSummary),
+  section("Docs content checks (fix in the docs repo)", docsContentIssues),
 ].join("\n");
 
 await mkdir("reports", { recursive: true });

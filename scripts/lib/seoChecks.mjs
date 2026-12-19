@@ -96,3 +96,12 @@ export function duplicates(pages, field) {
   }
   return [...groups].filter(([, urls]) => urls.length > 1).map(([value, urls]) => ({ value, urls }));
 }
+
+const HARDENING_TEXT = ["Structured logging", "Observability (3 checks)"];
+
+// The production hardening docs page must show its checklist as text (H7), with 3 Observability checks.
+export function hardeningPageIssues(body) {
+  if (!body) return ["page not readable"];
+  const missing = HARDENING_TEXT.filter((text) => !body.includes(text)).map((text) => `"${text}" not in page source`);
+  return /Observability \((?!3 checks)\d+ checks\)/.test(body) ? [...missing, "Observability heading is not 3 checks"] : missing;
+}
