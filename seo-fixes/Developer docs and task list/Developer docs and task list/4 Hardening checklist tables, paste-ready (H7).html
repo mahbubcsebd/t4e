@@ -1,0 +1,119 @@
+<h3>Security Checks (11 checks)</h3>
+<table>
+  <thead>
+    <tr><th scope="col">Check</th><th scope="col">Title</th><th scope="col">What the check requires</th><th scope="col">Default severity</th></tr>
+  </thead>
+  <tbody>
+    <tr><th scope="row">SEC-01</th><td>No secrets in the codebase</td><td>API keys, passwords, tokens and private keys must never be committed; secrets come from the environment.</td><td>Critical</td></tr>
+    <tr><th scope="row">SEC-02</th><td>Authentication &amp; session hardening</td><td>Passwords hashed with a strong algorithm, sessions/tokens expire, cookies carry HttpOnly/Secure/SameSite.</td><td>Critical</td></tr>
+    <tr><th scope="row">SEC-03</th><td>Server-side authorization on every endpoint</td><td>Every route that reads or changes protected data checks the caller's role and ownership on the server.</td><td>Critical</td></tr>
+    <tr><th scope="row">SEC-04</th><td>Input validation &amp; injection safety</td><td>Untrusted input is validated; SQL/NoSQL/command injection and XSS are prevented.</td><td>High</td></tr>
+    <tr><th scope="row">SEC-05</th><td>Security headers &amp; CORS policy</td><td>Security headers (helmet/CSP/HSTS) are set and CORS is restricted to known origins.</td><td>High</td></tr>
+    <tr><th scope="row">SEC-06</th><td>Rate limiting &amp; brute-force protection</td><td>Login and expensive endpoints are rate limited; there is protection against credential stuffing.</td><td>High</td></tr>
+    <tr><th scope="row">SEC-07</th><td>Dependency hygiene &amp; known vulnerabilities</td><td>Dependencies are pinned via a lockfile and free of well-known vulnerable or abandoned packages.</td><td>High</td></tr>
+    <tr><th scope="row">SEC-08</th><td>File upload &amp; path traversal safety</td><td>Uploaded files are size/type limited and stored safely; user-supplied paths cannot escape their directory.</td><td>High</td></tr>
+    <tr><th scope="row">SEC-09</th><td>Row Level Security &amp; tenant isolation</td><td>Database tables exposed to clients (Supabase/PostgREST/Firebase rules/Hasura) enforce row-level policies that match the roles and ownership in the concept; no permissive "allow all" policies.</td><td>Critical</td></tr>
+    <tr><th scope="row">SEC-10</th><td>Secret abstraction &amp; runtime injection</td><td>Credentials are never embedded in source or client bundles; server-side secrets come from a vault/secret manager or runtime environment, and only publishable keys reach the browser.</td><td>Critical</td></tr>
+    <tr><th scope="row">SEC-11</th><td>Zero-trust auth: token rotation, session lifespan, MFA/SSO hooks</td><td>Access tokens are short-lived and refreshed/rotated, sessions expire and can be revoked, and the auth layer has a place to enforce MFA/SSO for enterprise users.</td><td>High</td></tr>
+  </tbody>
+</table>
+
+<h3>Configurations &amp; Environment (3 checks)</h3>
+<table>
+  <thead>
+    <tr><th scope="col">Check</th><th scope="col">Title</th><th scope="col">What the check requires</th><th scope="col">Default severity</th></tr>
+  </thead>
+  <tbody>
+    <tr><th scope="row">CFG-01</th><td>Environment-driven configuration</td><td>All environment-specific values (DB, URLs, keys, feature flags) are read from the environment, not hardcoded.</td><td>High</td></tr>
+    <tr><th scope="row">CFG-02</th><td>Production mode &amp; debug switches</td><td>Debug mode, verbose errors and development-only endpoints are off in production.</td><td>High</td></tr>
+    <tr><th scope="row">CFG-03</th><td>Separate settings per environment</td><td>Dev, test and production settings are separable (profiles, env files, config layering).</td><td>Medium</td></tr>
+  </tbody>
+</table>
+
+<h3>Reliability &amp; Error Handling (4 checks)</h3>
+<table>
+  <thead>
+    <tr><th scope="col">Check</th><th scope="col">Title</th><th scope="col">What the check requires</th><th scope="col">Default severity</th></tr>
+  </thead>
+  <tbody>
+    <tr><th scope="row">REL-01</th><td>Global error handling</td><td>Uncaught errors are caught, logged and turned into safe responses without leaking stack traces.</td><td>High</td></tr>
+    <tr><th scope="row">REL-02</th><td>Graceful shutdown</td><td>The process handles SIGTERM/SIGINT: stops accepting requests, finishes in-flight work and closes DB connections.</td><td>Medium</td></tr>
+    <tr><th scope="row">REL-03</th><td>Timeouts &amp; retries for external calls</td><td>HTTP/DB/queue calls have timeouts; transient failures are retried with backoff where appropriate.</td><td>Medium</td></tr>
+    <tr><th scope="row">REL-04</th><td>Health &amp; readiness endpoints</td><td>The service exposes health/readiness endpoints the platform can probe.</td><td>Medium</td></tr>
+  </tbody>
+</table>
+
+<h3>Data &amp; Database (5 checks)</h3>
+<table>
+  <thead>
+    <tr><th scope="col">Check</th><th scope="col">Title</th><th scope="col">What the check requires</th><th scope="col">Default severity</th></tr>
+  </thead>
+  <tbody>
+    <tr><th scope="row">DB-01</th><td>Schema migrations &amp; versioning</td><td>Database changes are applied through versioned migrations, not ad-hoc scripts.</td><td>High</td></tr>
+    <tr><th scope="row">DB-02</th><td>Connection pooling &amp; limits</td><td>Database access uses a bounded connection pool with sane limits and timeouts.</td><td>Medium</td></tr>
+    <tr><th scope="row">DB-03</th><td>Constraints &amp; data integrity</td><td>Tables carry primary keys, foreign keys, NOT NULL and unique constraints where the concept requires them.</td><td>Medium</td></tr>
+    <tr><th scope="row">DB-04</th><td>Indexes on query paths</td><td>Columns used in filters, joins and sorts are indexed.</td><td>Medium</td></tr>
+    <tr><th scope="row">DB-05</th><td>Backup &amp; restore strategy</td><td>There is a documented backup/restore approach for persistent data.</td><td>Medium</td></tr>
+  </tbody>
+</table>
+
+<h3>Observability (3 checks)</h3>
+<table>
+  <thead>
+    <tr><th scope="col">Check</th><th scope="col">Title</th><th scope="col">What the check requires</th><th scope="col">Default severity</th></tr>
+  </thead>
+  <tbody>
+    <tr><th scope="row">OBS-01</th><td>Structured logging with levels</td><td>Logs are structured (JSON or a logging library), use levels, and never contain secrets or PII.</td><td>Medium</td></tr>
+    <tr><th scope="row">OBS-02</th><td>Request logging &amp; correlation IDs</td><td>Each request is logged with method, path, status, latency and a correlation/request id.</td><td>Low</td></tr>
+    <tr><th scope="row">OBS-03</th><td>Error tracking &amp; metrics hooks</td><td>Runtime errors and key metrics reach a monitoring tool (Sentry, OpenTelemetry, Prometheus, CloudWatch…).</td><td>Medium</td></tr>
+  </tbody>
+</table>
+
+<h3>Performance &amp; Scalability (4 checks)</h3>
+<table>
+  <thead>
+    <tr><th scope="col">Check</th><th scope="col">Title</th><th scope="col">What the check requires</th><th scope="col">Default severity</th></tr>
+  </thead>
+  <tbody>
+    <tr><th scope="row">PERF-01</th><td>Stateless, horizontally scalable services</td><td>No per-process in-memory state (sessions, caches, uploads on local disk) that breaks with more than one instance.</td><td>High</td></tr>
+    <tr><th scope="row">PERF-02</th><td>Compression, caching &amp; static assets</td><td>Responses are compressed, static assets have cache headers / hashed names, and expensive reads are cached.</td><td>Low</td></tr>
+    <tr><th scope="row">PERF-03</th><td>Pagination &amp; N+1 queries</td><td>List endpoints are paginated and loops do not issue one query per row.</td><td>Medium</td></tr>
+    <tr><th scope="row">PERF-04</th><td>Background work for long tasks</td><td>Slow operations (emails, exports, AI calls, reports) run outside the request cycle.</td><td>Low</td></tr>
+  </tbody>
+</table>
+
+<h3>Build, Deploy &amp; Operations (4 checks)</h3>
+<table>
+  <thead>
+    <tr><th scope="col">Check</th><th scope="col">Title</th><th scope="col">What the check requires</th><th scope="col">Default severity</th></tr>
+  </thead>
+  <tbody>
+    <tr><th scope="row">OPS-01</th><td>Reproducible builds &amp; runtime pinning</td><td>Lockfiles are committed, the runtime version is pinned (engines/.nvmrc/.python-version/Dockerfile FROM tag) and the container image is lean.</td><td>Medium</td></tr>
+    <tr><th scope="row">OPS-02</th><td>CI pipeline runs tests &amp; lint</td><td>Every push runs the test suite and linters automatically.</td><td>Medium</td></tr>
+    <tr><th scope="row">OPS-03</th><td>Hardened container / process runtime</td><td>Containers run as a non-root user, define a HEALTHCHECK and do not bake secrets into the image.</td><td>Medium</td></tr>
+    <tr><th scope="row">OPS-04</th><td>Runbook &amp; environment documentation</td><td>README documents setup, every required env var, how to run migrations and how to deploy/rollback.</td><td>Low</td></tr>
+  </tbody>
+</table>
+
+<h3>Testing &amp; Quality (3 checks)</h3>
+<table>
+  <thead>
+    <tr><th scope="col">Check</th><th scope="col">Title</th><th scope="col">What the check requires</th><th scope="col">Default severity</th></tr>
+  </thead>
+  <tbody>
+    <tr><th scope="row">QA-01</th><td>Automated tests cover critical paths</td><td>Unit/integration tests exist for the core business flows in the concept and can run headlessly.</td><td>High</td></tr>
+    <tr><th scope="row">QA-02</th><td>Linting &amp; formatting configured</td><td>A linter and formatter are configured and wired into scripts/CI.</td><td>Low</td></tr>
+    <tr><th scope="row">QA-03</th><td>Type safety / static analysis</td><td>Typed languages use strict settings; dynamic languages use type hints and a checker where practical.</td><td>Low</td></tr>
+  </tbody>
+</table>
+
+<h3>Privacy &amp; Compliance (2 checks)</h3>
+<table>
+  <thead>
+    <tr><th scope="col">Check</th><th scope="col">Title</th><th scope="col">What the check requires</th><th scope="col">Default severity</th></tr>
+  </thead>
+  <tbody>
+    <tr><th scope="row">PRIV-01</th><td>PII handling &amp; data minimization</td><td>Personal data is identified, stored only when needed, encrypted where sensitive and deletable on request.</td><td>High</td></tr>
+    <tr><th scope="row">PRIV-02</th><td>Audit trail for sensitive actions</td><td>Admin and money/permission-changing actions are recorded with who/when.</td><td>Medium</td></tr>
+  </tbody>
+</table>
