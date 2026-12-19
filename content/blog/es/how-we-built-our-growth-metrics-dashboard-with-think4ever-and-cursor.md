@@ -1,5 +1,6 @@
 ---
 title: "Cómo creamos nuestro panel de métricas con think4ever y Cursor"
+seoTitle: "Nuestro panel de crecimiento, hecho con Think4Ever y Cursor"
 description: "Diseña el sistema en think4ever, entrega un brief a Cursor y comprueba el resultado frente al diseño. Así creamos en dos días nuestro panel interno de métricas."
 date: "17 de noviembre de 2026"
 readTime: "8 min de lectura"

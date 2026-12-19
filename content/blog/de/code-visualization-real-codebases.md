@@ -178,27 +178,27 @@ hideThumbnail: true
 
 <div class="space-y-6">
   <div>
-    <h4 class="font-bold text-gray-900 mb-2">Was ist Code-Visualisierung?</h4>
+    <h3 class="font-bold text-gray-900 mb-2">Was ist Code-Visualisierung?</h3>
     <p>Code-Visualisierung ist die Darstellung von Softwarestruktur, Abhängigkeiten, Verhalten oder Architektur als prüfbares visuelles Modell — etwa Dateikarten, Abhängigkeitsgraphen, Aufrufgraphen, Laufzeit-Traces, Sequenzdiagramme oder übergeordnete Architekturansichten.</p>
   </div>
   <div>
-    <h4 class="font-bold text-gray-900 mb-2">Wie visualisiert man eine große Codebasis am besten?</h4>
+    <h3 class="font-bold text-gray-900 mb-2">Wie visualisiert man eine große Codebasis am besten?</h3>
     <p>Beginnen Sie mit einer konkreten Frage und einem abgegrenzten Bereich des Systems. Nutzen Sie geschichtete Ansichten mit Suche, Filterung und Drill-down, statt alle Dateien und Kanten in einen einzigen Graphen zu laden.</p>
   </div>
   <div>
-    <h4 class="font-bold text-gray-900 mb-2">Worin liegt der Unterschied zwischen einem Code-Graphen und einem Architekturdiagramm?</h4>
+    <h3 class="font-bold text-gray-900 mb-2">Worin liegt der Unterschied zwischen einem Code-Graphen und einem Architekturdiagramm?</h3>
     <p>Ein Code-Graph leitet Beziehungen meist aus Implementierungsdetails wie Importen, Aufrufen oder Paketen ab. Ein Architekturdiagramm betont Verantwortlichkeiten und Grenzen auf höherer Ebene. Am wertvollsten sind beide, wenn Sie nahtlos zwischen ihnen wechseln können.</p>
   </div>
   <div>
-    <h4 class="font-bold text-gray-900 mb-2">Können Codebasis-Visualisierungen automatisch aktuell bleiben?</h4>
+    <h3 class="font-bold text-gray-900 mb-2">Können Codebasis-Visualisierungen automatisch aktuell bleiben?</h3>
     <p>Generierte Ansichten lassen sich aus Code, Konfiguration oder Laufzeitdaten auffrischen; echte „Aktualität“ verlangt aber auch Klarheit über Quell-Revision und letzte Prüfung. Geschäftsintention und Systemgrenzen bedürfen zudem oft menschlicher Bestätigung.</p>
   </div>
   <div>
-    <h4 class="font-bold text-gray-900 mb-2">Verbessert Code-Visualisierung die Ergebnisse von KI-Coding?</h4>
+    <h3 class="font-bold text-gray-900 mb-2">Verbessert Code-Visualisierung die Ergebnisse von KI-Coding?</h3>
     <p>Ja, sofern sie Teil eines strukturierten, geprüften Kontexts ist, auf den das KI-Tool zugreifen kann. Ein statisches Bild allein genügt nicht; Agenten benötigen nachvollziehbare Beziehungen, relevante Regeln und gezielten Abruf je Aufgabe.</p>
   </div>
   <div>
-    <h4 class="font-bold text-gray-900 mb-2">Was sollte ein Visualisierungstool vor einer Änderung zeigen?</h4>
+    <h3 class="font-bold text-gray-900 mb-2">Was sollte ein Visualisierungstool vor einer Änderung zeigen?</h3>
     <p>Mindestens die betroffene Komponente, ihre vorgelagerten und nachgelagerten Abhängigkeiten, den geänderten Ablauf sowie die Tests oder Regeln, die korrektes Verhalten definieren.</p>
   </div>
 </div>

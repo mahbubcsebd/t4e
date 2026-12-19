@@ -1,5 +1,6 @@
 ---
 title: "Cum să adăugați codezvoltatori și colaboratori în proiectul dumneavoastră"
+seoTitle: "Cum adăugați codezvoltatori și colaboratori în proiect"
 date: '2026-10-08'
 description: "Aflați cum să adăugați membri ai echipei în contul dumneavoastră Think4Ever ca utilizatori ai companiei, cu roluri și acces la proiecte bine definite."
 author: 'Sunil'
@@ -21,7 +22,7 @@ hideThumbnail: true
 <li>Văd doar proiectele pe care le dețin sau pe care le acordați dumneavoastră.</li>
 </ul>
 
-<p class="mt-4">Folosiți utilizatorii companiei pentru propria echipă: dezvoltatori, designeri, testeri și analiști de business. Pentru a angaja talente din exterior, folosiți <a href="/ro/marketplace/" class="text-blue-600 hover:underline">Think4Ever Marketplace</a>. Un freelancer care acceptă un contract din Marketplace este adăugat automat în aceeași listă de utilizatori, cu rolul și proiectele stabilite în contract.</p>
+<p class="mt-4">Folosiți utilizatorii companiei pentru propria echipă: dezvoltatori, designeri, testeri și analiști de business. Pentru a angaja talente din exterior, folosiți <a href="/ro/marketplaces/" class="text-blue-600 hover:underline">Think4Ever Marketplace</a>. Un freelancer care acceptă un contract din Marketplace este adăugat automat în aceeași listă de utilizatori, cu rolul și proiectele stabilite în contract.</p>
 </section>
 
 <section>

@@ -99,6 +99,8 @@
     "docs": "ドキュメント",
     "faq": "FAQ",
     "faqDesc": "よくある質問。",
+    "compare": "AIアプリビルダーを比較",
+    "compareDesc": "Think4EverをLovable、Bolt、Replitなどと比較。",
     "tutorialsBack": "チュートリアル一覧へ戻る",
     "recommendedTutorials": "おすすめのチュートリアル",
     "pricing": "料金プラン",
@@ -147,6 +149,10 @@
         "desc": "EmergentのコードをThink4Everプラットフォームへ"
       },
       "title": "チュートリアル",
+      "howToUseMarketplace": {
+        "title": "Marketplaceの使い方",
+        "desc": "フリーランサーの採用や仕事探しを手順で解説。"
+      },
       "designInThink": {
         "title": "Thinkで設計し、Claudeで実装する",
         "desc": "Claude Codeを連携してプロジェクトを構築"
@@ -196,7 +202,7 @@
     "eyebrow": "レガシーコードやAI生成コードは、誰にも見えない死角を生み出します。",
     "titlePrefix": "システムを理解する。",
     "titleHighlight": "自信を持って変更する。",
-    "subtitle": "数分でコードベースを共有・レビュー可能なシステムマップに変換し、あらゆる変更をビジネス上の意図と一致させ続けます。",
+    "subtitle": "生きたブループリントから始める仕様駆動開発：数分でコードベースを共有・レビュー可能なシステムマップに変換し、あらゆる変更をビジネス上の意図と一致させ続けます。",
     "ctaPrimary": "プロジェクトを分析 →",
     "ctaSecondary": "デモを見る ↗",
     "micro": "クレジットカード不要 · 既存のコーディングツールをそのまま利用",
@@ -321,7 +327,7 @@
   },
   "howItWorks": {
     "eyebrow": "仕組み",
-    "title": "連携し、レビューし、",
+    "title": "仕様駆動開発：連携し、レビューし、",
     "step1Num": "ステップ 1",
     "step1Title": "連携",
     "step1Desc": "リポジトリを連携するかプロジェクトをアップロードします。",
@@ -412,11 +418,11 @@
     "heroEyebrow": "Code → Design",
     "heroTitlePrefix": "あらゆるコードベースを数分で",
     "heroTitleHighlight": "理解・可視化する。",
-    "heroSubtitle": "誰もコードを変更する前に、ファイル群をアーキテクチャ、ワークフロー、依存関係、ビジネスルールを備えた共有システムマップに変えます。",
+    "heroSubtitle": "コードからアーキテクチャ図を生成：誰もコードを変更する前に、ファイル群をアーキテクチャ、ワークフロー、依存関係、ビジネスルールを備えた共有システムマップに変えます。",
     "heroCtaPrimary": "無料で始める →",
     "heroCtaSecondary": "製品デモを見る ↗",
     "seeSystemEyebrow": "システムを見る",
-    "seeSystemTitle": "単なるコード要約ではなく、システムそのものを見る。",
+    "seeSystemTitle": "単なるコード要約ではなく、生きたアーキテクチャ図でシステムを見る。",
     "seeSystemSubtitle": "Think4Everは、リポジトリに散らばった構造と振る舞いをひとつのレビュー可能なモデルへ統合します。",
     "seeSystemLinkText": "効果的なコードベース可視化が示すべき要素を学ぶ",
     "seeSystemList": [
@@ -454,11 +460,11 @@
     "heroEyebrow": "Design → Code",
     "heroTitlePrefix": "承認された意図を",
     "heroTitleHighlight": "一貫性のある実装へ。",
-    "heroSubtitle": "満たすべき要件を定義し、責任者とレビューした上で、共有コンテキストをもとに構築を進めます。",
+    "heroSubtitle": "チームのための仕様駆動開発：満たすべき要件を定義し、責任者とレビューした上で、共有コンテキストをもとに構築を進めます。",
     "heroCtaPrimary": "無料で始める →",
     "heroCtaSecondary": "製品デモを見る ↗",
     "coherenceEyebrow": "一貫性",
-    "coherenceTitle": "エージェントにはプロンプト以上の情報が必要です。",
+    "coherenceTitle": "仕様駆動開発は、エージェントにプロンプト以上の情報を与えます。",
     "coherenceSubtitle": "実装を始める前に、承認済みのルール、関連性、受け入れ基準を提供します。",
     "coherenceList": [
       "目的とビジネスルールをレビューする",
@@ -2197,5 +2203,10 @@
     "changeLanguage": "言語を{language}に変更",
     "closeMenu": "メニューを閉じる",
     "openMenu": "メニューを開く"
+  },
+  "langBanner": {
+    "text": "Think4Everは日本語でご覧いただけます。",
+    "action": "日本語で表示",
+    "dismiss": "閉じる"
   }
 }

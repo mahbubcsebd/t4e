@@ -1,7 +1,8 @@
 ---
 title: "Teknik Doküman: Think Design - Kurumsal Yazılım Geliştirme için Yapay Zekâ Kodlama Harness'ını Yeniden Tanımlamak"
-seoTitle: "Yapay Zekâ Kodlama Harness'ınızda Eksik Olan: Tasarım Bağlamı"
+seoTitle: "Yapay Zekâ Harness'ınızda Eksik Olan: Tasarım Bağlamı"
 description: "Yapay zekâ destekli geliştirme darboğazı bağlam yönetimine ve doğrulamaya kaydırdı. Think Design'ın ajan yürütmesini tasarım sözleşmelerine nasıl dayandırdığını öğrenin."
+seoDescription: "Yapay zekâ, darboğazı kod yazmaktan bağlam yönetimine ve doğrulamaya kaydırdı. Think Design'ın ajanları tasarım sözleşmelerine nasıl dayandırdığını görün."
 date: "18 Nisan 2026"
 readTime: "8 dk okuma"
 category: "Teknik doküman"
@@ -247,7 +248,7 @@ image: "/images/blog/white-paper-think-design-thumbnail.jpg"
 <div class="grid grid-cols-1 gap-4 md:hidden">
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-sm flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">Birincil Etkileşim Zemini</h4>
+<h3 class="text-sm font-bold text-gray-900">Birincil Etkileşim Zemini</h3>
 </div>
 <div class="flex flex-col gap-1">
 <span class="text-[10px] font-bold text-gray-400 uppercase tracking-wider">Kod Merkezli Harness (Geleneksel)</span>
@@ -261,7 +262,7 @@ image: "/images/blog/white-paper-think-design-thumbnail.jpg"
 
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-sm flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">Doğrulama Aşaması</h4>
+<h3 class="text-sm font-bold text-gray-900">Doğrulama Aşaması</h3>
 </div>
 <div class="flex flex-col gap-1">
 <span class="text-[10px] font-bold text-gray-400 uppercase tracking-wider">Kod Merkezli Harness (Geleneksel)</span>
@@ -275,7 +276,7 @@ image: "/images/blog/white-paper-think-design-thumbnail.jpg"
 
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-sm flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">Mimari Tutarlılık</h4>
+<h3 class="text-sm font-bold text-gray-900">Mimari Tutarlılık</h3>
 </div>
 <div class="flex flex-col gap-1">
 <span class="text-[10px] font-bold text-gray-400 uppercase tracking-wider">Kod Merkezli Harness (Geleneksel)</span>
@@ -289,7 +290,7 @@ image: "/images/blog/white-paper-think-design-thumbnail.jpg"
 
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-sm flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">Yeniden Düzenleme Verimliliği</h4>
+<h3 class="text-sm font-bold text-gray-900">Yeniden Düzenleme Verimliliği</h3>
 </div>
 <div class="flex flex-col gap-1">
 <span class="text-[10px] font-bold text-gray-400 uppercase tracking-wider">Kod Merkezli Harness (Geleneksel)</span>
@@ -303,7 +304,7 @@ image: "/images/blog/white-paper-think-design-thumbnail.jpg"
 
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-sm flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">Token Verimliliği</h4>
+<h3 class="text-sm font-bold text-gray-900">Token Verimliliği</h3>
 </div>
 <div class="flex flex-col gap-1">
 <span class="text-[10px] font-bold text-gray-400 uppercase tracking-wider">Kod Merkezli Harness (Geleneksel)</span>
@@ -317,7 +318,7 @@ image: "/images/blog/white-paper-think-design-thumbnail.jpg"
 
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-sm flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">Kurumsal Hazırlık</h4>
+<h3 class="text-sm font-bold text-gray-900">Kurumsal Hazırlık</h3>
 </div>
 <div class="flex flex-col gap-1">
 <span class="text-[10px] font-bold text-gray-400 uppercase tracking-wider">Kod Merkezli Harness (Geleneksel)</span>

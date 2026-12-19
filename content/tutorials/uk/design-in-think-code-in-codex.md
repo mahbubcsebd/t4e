@@ -1,5 +1,6 @@
 ---
 title: "Як проєктувати в Think і кодувати в Codex"
+date: '2026-10-15'
 description: "Дізнайтеся, як підключити OpenAI Codex до Think4Ever через MCP і збудувати свій проєкт."
 category: "Розробка"
 readTime: "5 хв читання"

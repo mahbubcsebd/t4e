@@ -1,5 +1,6 @@
 ---
 title: 'Anleitung: In Think entwerfen, in Codex programmieren'
+date: '2026-10-15'
 description: 'Erfahren Sie, wie Sie Ihre App in Think4Ever entwerfen, OpenAI Codex über MCP anbinden und Ihr Projekt direkt lokal aus dem Bauplan bauen.'
 category: 'Entwicklung'
 readTime: '5 Min. Lesezeit'

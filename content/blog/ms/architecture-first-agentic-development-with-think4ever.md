@@ -1,6 +1,8 @@
 ---
 title: "Pembangunan agentik mengutamakan seni bina dengan Think4Ever™"
+seoTitle: "Pembangunan agentik mengutamakan seni bina | Think4Ever"
 description: "Pembangunan perisian AI memerlukan seni bina sistem yang lebih kukuh, bukan penjanaan kod yang lebih pantas. Lihat cara pendekatan design-first Think4Ever mengunci blueprint sebelum pengekodan bermula."
+seoDescription: "Pembangunan AI memerlukan seni bina yang lebih kukuh, bukan kod yang lebih pantas. Lihat cara Think4Ever mengunci blueprint sebelum pengekodan bermula."
 date: "28 Mac 2026"
 readTime: "7 min bacaan"
 category: "Seni Bina"
@@ -84,7 +86,7 @@ image: "/images/blog/architecture-first-agentic-development-thumbnail.jpg"
 <div class="grid grid-cols-1 gap-4 md:hidden">
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-[0_2px_12px_-3px_rgba(0,0,0,0.05)] flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">Ciri Baharu</h4>
+<h3 class="text-sm font-bold text-gray-900">Ciri Baharu</h3>
 <span class="text-[9px] font-bold text-zinc-400 bg-zinc-100 px-2 py-0.5 rounded">01</span>
 </div>
 <div class="flex flex-col gap-0.5">
@@ -99,7 +101,7 @@ image: "/images/blog/architecture-first-agentic-development-thumbnail.jpg"
 
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-[0_2px_12px_-3px_rgba(0,0,0,0.05)] flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">Hutang Teknikal</h4>
+<h3 class="text-sm font-bold text-gray-900">Hutang Teknikal</h3>
 <span class="text-[9px] font-bold text-zinc-400 bg-zinc-100 px-2 py-0.5 rounded">02</span>
 </div>
 <div class="flex flex-col gap-0.5">
@@ -114,7 +116,7 @@ image: "/images/blog/architecture-first-agentic-development-thumbnail.jpg"
 
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-[0_2px_12px_-3px_rgba(0,0,0,0.05)] flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">Orientasi</h4>
+<h3 class="text-sm font-bold text-gray-900">Orientasi</h3>
 <span class="text-[9px] font-bold text-zinc-400 bg-zinc-100 px-2 py-0.5 rounded">03</span>
 </div>
 <div class="flex flex-col gap-0.5">
@@ -129,7 +131,7 @@ image: "/images/blog/architecture-first-agentic-development-thumbnail.jpg"
 
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-[0_2px_12px_-3px_rgba(0,0,0,0.05)] flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">Pemfaktoran Semula</h4>
+<h3 class="text-sm font-bold text-gray-900">Pemfaktoran Semula</h3>
 <span class="text-[9px] font-bold text-zinc-400 bg-zinc-100 px-2 py-0.5 rounded">04</span>
 </div>
 <div class="flex flex-col gap-0.5">

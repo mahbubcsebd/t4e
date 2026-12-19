@@ -21,7 +21,7 @@ hideThumbnail: true
 <li>他们只能看到自己拥有或您授权给他们的项目。</li>
 </ul>
 
-<p class="mt-4">公司用户适用于您自己的团队：开发人员、设计师、测试人员和业务分析师。如需聘请外部人才，请使用 <a href="/zh/marketplace/" class="text-blue-600 hover:underline">Think4Ever Marketplace</a>。接受 Marketplace 合同的自由职业者会自动加入同一用户列表，其角色和项目均按合同设定。</p>
+<p class="mt-4">公司用户适用于您自己的团队：开发人员、设计师、测试人员和业务分析师。如需聘请外部人才，请使用 <a href="/zh/marketplaces/" class="text-blue-600 hover:underline">Think4Ever Marketplace</a>。接受 Marketplace 合同的自由职业者会自动加入同一用户列表，其角色和项目均按合同设定。</p>
 </section>
 
 <section>

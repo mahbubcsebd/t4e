@@ -1,5 +1,6 @@
 ---
 title: 'Cómo hacerlo: Hacer que las aplicaciones de Vibe-Coding estén listas para producción'
+date: '2026-10-15'
 seoTitle: "Cómo preparar una app vibe-coded para producción (lista)"
 description: 'Audita una app creada con IA en seguridad, configuración, fiabilidad, datos y despliegue, y corrige lo que falte antes del lanzamiento.'
 category: 'Development'

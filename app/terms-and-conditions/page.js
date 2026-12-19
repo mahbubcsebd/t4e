@@ -2,10 +2,15 @@ import { getLocalizedMetadata } from "@/lib/metadata";
 import Header from "@/components/layout/Header";
 import Footer from "@/components/layout/Footer";
 import TermsContent from "@/components/sections/legal/TermsContent";
+import JsonLd from "@/components/JsonLd";
+import { buildPageLd } from "@/lib/pageLd";
 
-export default function TermsAndConditionsPage() {
+// Also rendered by the matching app/[lang] page, which passes params.lang.
+export default async function TermsAndConditionsPage({ params }) {
+  const { lang = "en" } = (await params) ?? {};
   return (
     <div className="min-h-screen flex flex-col bg-white">
+      <JsonLd data={buildPageLd({ lang, dictKey: "termsPage", path: "/terms-and-conditions/" })} />
       <Header />
       <main className="flex-grow">
         <TermsContent />

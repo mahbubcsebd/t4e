@@ -63,22 +63,22 @@ image: "/images/blog/ideas-integrated-systems-thumbnail.jpg"
 <p>Think4Ever는 다양한 사용자층 전반에서 완전히 오케스트레이션된 AI 엔지니어링 팀처럼 작동합니다:</p>
 <ul class="space-y-6 mt-6">
 <li>
-<h4 class="font-bold text-gray-900">개인 사용자 ("Vibe Coding")</h4>
+<h3 class="font-bold text-gray-900">개인 사용자 ("Vibe Coding")</h3>
 <p>자연어 아이디어에서 실행 가능한 앱까지 초고속으로 제작할 수 있습니다.</p>
 <p class="text-sm italic text-gray-500">예시: 백엔드가 자동 생성되는 피트니스 앱 구축.</p>
 </li>
 <li>
-<h4 class="font-bold text-gray-900">제품 관리자</h4>
+<h3 class="font-bold text-gray-900">제품 관리자</h3>
 <p>엔지니어링 스프린트 없이도 비즈니스 요구사항에서 직접 기능 프로토타입을 만들어 흐름을 검증할 수 있습니다.</p>
 <p class="text-sm italic text-gray-500">예시: 작동하는 데이터 모델을 갖춘 실시간 로열티 리워드 기능 시연.</p>
 </li>
 <li>
-<h4 class="font-bold text-gray-900">중소기업</h4>
+<h3 class="font-bold text-gray-900">중소기업</h3>
 <p>최소한의 관리 부담으로 핵심 업무 프로세스를 자동화합니다.</p>
 <p class="text-sm italic text-gray-500">예시: 웹 양식을 내부 API와 연결하는 부동산 리드 접수 자동화.</p>
 </li>
 <li>
-<h4 class="font-bold text-gray-900">컨설팅 및 에이전시</h4>
+<h3 class="font-bold text-gray-900">컨설팅 및 에이전시</h3>
 <p>높은 수익성을 유지하면서 복잡한 맞춤형 솔루션을 납품할 수 있는 확장형 엔진을 제공합니다.</p>
 <p class="text-sm italic text-gray-500">예시: 맞춤형 리테일 재고 관리 시스템의 고난도 아키텍처 구축.</p>
 </li>

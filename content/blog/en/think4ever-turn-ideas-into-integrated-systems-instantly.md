@@ -63,22 +63,22 @@ image: "/images/blog/ideas-integrated-systems-thumbnail.jpg"
 <p>Think4Ever functions as a fully orchestrated AI engineering team across various segments:</p>
 <ul class="space-y-6 mt-6">
 <li>
-<h4 class="font-bold text-gray-900">Individual Users ("Vibe Coding")</h4>
+<h3 class="font-bold text-gray-900">Individual Users ("Vibe Coding")</h3>
 <p>High-velocity creation from natural language ideas to running apps.</p>
 <p class="text-sm italic text-gray-500">Example: Building a fitness app with automated backend generation.</p>
 </li>
 <li>
-<h4 class="font-bold text-gray-900">Product Managers</h4>
+<h3 class="font-bold text-gray-900">Product Managers</h3>
 <p>Functional prototyping directly from business requirements to validate flows without engineering sprints.</p>
 <p class="text-sm italic text-gray-500">Example: Demonstrating a live loyalty rewards feature with a working data model.</p>
 </li>
 <li>
-<h4 class="font-bold text-gray-900">Small Businesses</h4>
+<h3 class="font-bold text-gray-900">Small Businesses</h3>
 <p>Automating core processes with minimal overhead.</p>
 <p class="text-sm italic text-gray-500">Example: Real estate lead intake automation connecting web forms to internal APIs.</p>
 </li>
 <li>
-<h4 class="font-bold text-gray-900">Consulting & Agencies</h4>
+<h3 class="font-bold text-gray-900">Consulting & Agencies</h3>
 <p>Scalable engine for delivering complex custom solutions with increased margins.</p>
 <p class="text-sm italic text-gray-500">Example: Handling heavy architectural lifting for custom retail inventory systems.</p>
 </li>

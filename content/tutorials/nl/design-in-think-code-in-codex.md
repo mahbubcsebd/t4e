@@ -1,5 +1,6 @@
 ---
 title: 'Handleiding: ontwerpen in Think, coderen in Codex'
+date: '2026-10-15'
 description: 'Leer hoe u OpenAI Codex via MCP verbindt met Think4Ever en uw project bouwt vanuit de goedgekeurde levende blueprint en schermen.'
 category: 'Ontwikkeling'
 readTime: '5 min leestijd'

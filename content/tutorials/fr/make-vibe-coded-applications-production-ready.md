@@ -1,5 +1,6 @@
 ---
 title: "Comment : rendre des applications vibe-coded prêtes pour la production"
+date: '2026-10-15'
 seoTitle: "Rendre une app vibe-coded prête pour la production (guide)"
 description: "Auditez une application générée par IA sur la sécurité, la configuration, la fiabilité, les données et le déploiement avant sa mise en ligne."
 category: "Développement"

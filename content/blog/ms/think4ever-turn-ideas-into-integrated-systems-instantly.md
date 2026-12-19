@@ -1,6 +1,7 @@
 ---
 title: "Think4Ever - Ubah Idea menjadi Sistem Bersepadu. Serta-merta"
 description: "Apabila ejen pengekodan AI berleluasa, kesesakan ialah integriti seni bina. Protokol reka bentuk-dahulu Think4Ever menetapkan seni bina dan kontrak data sebelum pengekodan."
+seoDescription: "Apabila ejen pengekodan ada di mana-mana, kesesakan ialah seni bina. Think4Ever menetapkan seni bina dan kontrak data sebelum pengekodan."
 date: "20 Mac 2026"
 readTime: "9 min bacaan"
 category: "Kejuruteraan"
@@ -63,22 +64,22 @@ image: "/images/blog/ideas-integrated-systems-thumbnail.jpg"
 <p>Think4Ever berfungsi sebagai pasukan kejuruteraan AI yang diorkestrasi sepenuhnya merentas pelbagai segmen:</p>
 <ul class="space-y-6 mt-6">
 <li>
-<h4 class="font-bold text-gray-900">Pengguna Individu ("Vibe Coding")</h4>
+<h3 class="font-bold text-gray-900">Pengguna Individu ("Vibe Coding")</h3>
 <p>Penciptaan berkelajuan tinggi daripada idea bahasa semula jadi kepada aplikasi yang berjalan.</p>
 <p class="text-sm italic text-gray-500">Contoh: Membina aplikasi kecergasan dengan penjanaan bahagian belakang automatik.</p>
 </li>
 <li>
-<h4 class="font-bold text-gray-900">Pengurus Produk</h4>
+<h3 class="font-bold text-gray-900">Pengurus Produk</h3>
 <p>Prototaip fungsian terus daripada keperluan perniagaan untuk mengesahkan aliran tanpa sprint kejuruteraan.</p>
 <p class="text-sm italic text-gray-500">Contoh: Mendemonstrasikan ciri ganjaran kesetiaan secara langsung dengan model data yang berfungsi.</p>
 </li>
 <li>
-<h4 class="font-bold text-gray-900">Perniagaan Kecil</h4>
+<h3 class="font-bold text-gray-900">Perniagaan Kecil</h3>
 <p>Mengautomasikan proses teras dengan overhed minimum.</p>
 <p class="text-sm italic text-gray-500">Contoh: Automasi pengambilan prospek hartanah yang menghubungkan borang web dengan API dalaman.</p>
 </li>
 <li>
-<h4 class="font-bold text-gray-900">Perundingan & Agensi</h4>
+<h3 class="font-bold text-gray-900">Perundingan & Agensi</h3>
 <p>Enjin berskala untuk menyampaikan penyelesaian tersuai yang kompleks dengan margin yang lebih tinggi.</p>
 <p class="text-sm italic text-gray-500">Contoh: Mengendalikan kerja seni bina yang berat untuk sistem inventori runcit tersuai.</p>
 </li>

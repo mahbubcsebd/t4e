@@ -2,6 +2,7 @@
 title: "Tek Spesifikasyon, Her Ajan: Ajan Tabanlı Geliştirici Ekosistemini Think4Ever ve MCP ile Birleştirmek"
 seoTitle: "Tek Spesifikasyon, Her Ajan: Think4Ever ve MCP"
 description: "Yapay zekâ kodlama asistanları hızla yaygınlaştı. Think4Ever'ın Model Context Protocol (MCP) ile evrensel bir mimari sunucusu olarak nasıl hizmet verdiğini öğrenin."
+seoDescription: "Yapay zekâ kodlama asistanları çoğaldı. Think4Ever'ın MCP ile her ajan için nasıl evrensel bir mimari sunucusu olduğunu öğrenin."
 date: "12 Nisan 2026"
 readTime: "6 dk okuma"
 category: "MCP ve ajan ekosistemleri"
@@ -151,7 +152,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 <div class="bg-gray-50 border border-gray-100 rounded-xl p-5 shadow-sm">
 <div class="flex items-center gap-2 mb-3">
 <span class="text-lg">⌨️</span>
-<h4 class="font-bold text-gray-900">Geliştirici Ortamı A: Claude Code ile Terminal Arayüzü</h4>
+<h3 class="font-bold text-gray-900">Geliştirici Ortamı A: Claude Code ile Terminal Arayüzü</h3>
 </div>
 <div class="space-y-3 text-sm font-mono bg-white border border-gray-100 rounded-lg p-4 break-words overflow-x-auto">
 <p class="text-primary font-semibold"><span class="text-gray-400">$</span> claude-code "Oda kontrolü ve rezervasyon mikro servislerini iskeletle."</p>
@@ -168,7 +169,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 <div class="bg-gray-50 border border-gray-100 rounded-xl p-5 shadow-sm">
 <div class="flex items-center gap-2 mb-3">
 <span class="text-lg">🎨</span>
-<h4 class="font-bold text-gray-900">Geliştirici Ortamı B: Cursor ile IDE Çalışma Alanı</h4>
+<h3 class="font-bold text-gray-900">Geliştirici Ortamı B: Cursor ile IDE Çalışma Alanı</h3>
 </div>
 <div class="space-y-3 text-sm font-mono bg-white border border-gray-100 rounded-lg p-4 break-words overflow-x-auto">
 <p class="text-primary font-semibold"><span class="text-gray-400">Yapay Zekâ Sohbeti:</span> @think4ever-mcp Operasyon panomuz için ön yüz yönetim ekranlarını oluştur.</p>
@@ -192,7 +193,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 <div class="grid grid-cols-1 gap-4 md:hidden">
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-[0_2px_12px_-3px_rgba(0,0,0,0.05)] flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">Bağlam Ömrü</h4>
+<h3 class="text-sm font-bold text-gray-900">Bağlam Ömrü</h3>
 <span class="text-[9px] font-bold text-zinc-400 bg-zinc-100 px-2 py-0.5 rounded">01</span>
 </div>
 <div class="flex flex-col gap-0.5">
@@ -207,7 +208,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-[0_2px_12px_-3px_rgba(0,0,0,0.05)] flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">Araçlar Arası Birlikte Çalışabilirlik</h4>
+<h3 class="text-sm font-bold text-gray-900">Araçlar Arası Birlikte Çalışabilirlik</h3>
 <span class="text-[9px] font-bold text-zinc-400 bg-zinc-100 px-2 py-0.5 rounded">02</span>
 </div>
 <div class="flex flex-col gap-0.5">
@@ -222,7 +223,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-[0_2px_12px_-3px_rgba(0,0,0,0.05)] flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">Mimari Uygulatma</h4>
+<h3 class="text-sm font-bold text-gray-900">Mimari Uygulatma</h3>
 <span class="text-[9px] font-bold text-zinc-400 bg-zinc-100 px-2 py-0.5 rounded">03</span>
 </div>
 <div class="flex flex-col gap-0.5">
@@ -237,7 +238,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-[0_2px_12px_-3px_rgba(0,0,0,0.05)] flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">Token Tüketim Verimliliği</h4>
+<h3 class="text-sm font-bold text-gray-900">Token Tüketim Verimliliği</h3>
 <span class="text-[9px] font-bold text-zinc-400 bg-zinc-100 px-2 py-0.5 rounded">04</span>
 </div>
 <div class="flex flex-col gap-0.5">
@@ -252,7 +253,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-[0_2px_12px_-3px_rgba(0,0,0,0.05)] flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">Geliştirici Özerkliği</h4>
+<h3 class="text-sm font-bold text-gray-900">Geliştirici Özerkliği</h3>
 <span class="text-[9px] font-bold text-zinc-400 bg-zinc-100 px-2 py-0.5 rounded">05</span>
 </div>
 <div class="flex flex-col gap-0.5">

@@ -63,22 +63,22 @@ image: "/images/blog/ideas-integrated-systems-thumbnail.jpg"
 <p>Think4Ever vận hành như một đội ngũ kỹ thuật AI được điều phối hoàn chỉnh trên nhiều phân khúc khác nhau:</p>
 <ul class="space-y-6 mt-6">
 <li>
-<h4 class="font-bold text-gray-900">Người dùng cá nhân (“Vibe Coding”)</h4>
+<h3 class="font-bold text-gray-900">Người dùng cá nhân (“Vibe Coding”)</h3>
 <p>Tạo ứng dụng tốc độ cao từ ý tưởng ngôn ngữ tự nhiên thành ứng dụng chạy thực tế.</p>
 <p class="text-sm italic text-gray-500">Ví dụ: Xây dựng ứng dụng thể dục kèm hệ thống backend tự động sinh.</p>
 </li>
 <li>
-<h4 class="font-bold text-gray-900">Quản lý Sản phẩm</h4>
+<h3 class="font-bold text-gray-900">Quản lý Sản phẩm</h3>
 <p>Tạo nguyên mẫu chức năng trực tiếp từ yêu cầu nghiệp vụ để kiểm chứng luồng người dùng mà không cần chờ sprint kỹ thuật.</p>
 <p class="text-sm italic text-gray-500">Ví dụ: Trình diễn tính năng thưởng khách hàng thân thiết chạy thật cùng mô hình dữ liệu hoạt động đầy đủ.</p>
 </li>
 <li>
-<h4 class="font-bold text-gray-900">Doanh nghiệp nhỏ</h4>
+<h3 class="font-bold text-gray-900">Doanh nghiệp nhỏ</h3>
 <p>Tự động hóa các quy trình cốt lõi với chi phí vận hành tối thiểu.</p>
 <p class="text-sm italic text-gray-500">Ví dụ: Tự động hóa tiếp nhận khách hàng tiềm năng bất động sản, kết nối biểu mẫu web trực tiếp tới các API nội bộ.</p>
 </li>
 <li>
-<h4 class="font-bold text-gray-900">Công ty Tư vấn &amp; Agency</h4>
+<h3 class="font-bold text-gray-900">Công ty Tư vấn &amp; Agency</h3>
 <p>Nền tảng có khả năng mở rộng để bàn giao các giải pháp tùy chỉnh phức tạp với biên lợi nhuận cao hơn.</p>
 <p class="text-sm italic text-gray-500">Ví dụ: Đảm nhận phần thiết kế kiến trúc nặng cho các hệ thống quản lý tồn kho bán lẻ tùy chỉnh.</p>
 </li>

@@ -2,11 +2,22 @@
 import React, { useState, useEffect } from "react";
 import Image from "next/image";
 import { ZoomableImage } from "@/components/ZoomableImage";
+import { webpOf } from "@/lib/optimizedImage";
 import { Dialog, DialogContent, DialogTitle } from "@/components/ui/dialog";
 import { useLanguage } from "@/context/LanguageContext";
+import { dateLocale } from "@/lib/i18n/config";
+
+// ISO dates are UTC midnight; formatting in UTC keeps the day the same everywhere.
+const formatDate = (iso, language) =>
+  new Date(iso).toLocaleDateString(dateLocale(language), {
+    day: "numeric",
+    month: "long",
+    year: "numeric",
+    timeZone: "UTC",
+  });
 
 export const TutorialArticle = ({ tutorial, children }) => {
-  const { t } = useLanguage();
+  const { t, language } = useLanguage();
   const [zoomedImgSrc, setZoomedImgSrc] = useState(null);
 
   // Dynamically query all images rendered via ReactMarkdown
@@ -56,6 +67,12 @@ export const TutorialArticle = ({ tutorial, children }) => {
             {tutorial.title}
           </h1>
 
+          {tutorial.date && (
+            <time dateTime={tutorial.date} className="block text-sm font-medium text-muted-foreground">
+              {formatDate(tutorial.date, language)}
+            </time>
+          )}
+
           {/* Meta */}
           {/* <div className="flex flex-wrap items-center justify-center sm:justify-start gap-x-8 gap-y-4 text-[13px] text-muted-foreground font-medium">
             <div className="flex items-center gap-3">
@@ -83,7 +100,7 @@ export const TutorialArticle = ({ tutorial, children }) => {
             className="animate-fade-up mb-12 relative aspect-[2/1] overflow-hidden rounded-2xl border border-border/80 shadow-md group"
           >
             <ZoomableImage
-              src={tutorial.image}
+              src={webpOf(tutorial.image)}
               alt={tutorial.title}
               fill
               className="object-cover transition-transform duration-700 group-hover:scale-105"

@@ -1,8 +1,9 @@
 ---
 title: "Cara: Memindahkan Aplikasi Rocket.new Anda ke Think4Ever"
-seoTitle: "Rocket.new Akan Tutup: Cara Memindahkan Aplikasi Rocket.new Anda ke Think4Ever"
+seoTitle: "Rocket.new Akan Tutup: Pindahkan Aplikasi ke Think4Ever"
 date: "2026-12-03"
 description: "Rocket.new tutup pada 31 Desember 2026. Ekspor kode Rocket.new Anda, publikasikan di Think4Ever dengan HTTPS, pertahankan data Supabase Anda, lalu ubah, uji, dan jalankan aplikasi Anda."
+seoDescription: "Rocket.new tutup pada 31 Desember 2026. Ekspor kode Anda, publikasikan di Think4Ever dengan HTTPS, pertahankan data Supabase, lalu lanjutkan pengembangan."
 author: 'Sunil'
 category: "Migrasi"
 readTime: "10 menit baca"
@@ -617,4 +618,5 @@ hideThumbnail: true
 </div>
 </details>
 </div>
+<p class="mt-6"><a href="/compare/ai-app-builders/" class="text-blue-600 hover:underline">Bandingkan Think4Ever dengan pembuat aplikasi AI lainnya</a></p>
 </section>

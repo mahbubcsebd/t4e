@@ -310,3 +310,38 @@ In es, "Blueprint vivo" and "plano vivo" are both used. Use "plano vivo" everywh
 | business rules | բիզնես կանոններ |
 | business flows | բիզնես հոսքեր |
 | readiness report | պատրաստության հաշվետվություն |
+
+## Search phrases (all languages)
+
+Used in the home, /design-to-code/ and /code-to-design/ subtitles and in search titles. Keep one wording per language.
+
+| lang | spec-driven development | architecture diagrams |
+|---|---|---|
+| es | desarrollo guiado por especificaciones | diagramas de arquitectura |
+| fr | développement piloté par les spécifications | diagrammes d'architecture |
+| de | Spec-Driven Development | Architekturdiagramme |
+| it | sviluppo guidato da specifiche | diagrammi di architettura |
+| id | pengembangan berbasis spesifikasi | diagram arsitektur |
+| tr | spesifikasyon odaklı geliştirme | mimari diyagramlar |
+| vi | phát triển theo đặc tả | sơ đồ kiến trúc |
+| da | specifikationsdrevet udvikling | arkitekturdiagrammer |
+| sv | specifikationsdriven utveckling | arkitekturdiagram |
+| fi | määrittelylähtöinen kehitys | arkkitehtuurikaaviot |
+| bg | разработка, водена от спецификации | архитектурни диаграми |
+| ja | 仕様駆動開発 | アーキテクチャ図 |
+| ko | 명세 기반 개발 | 아키텍처 다이어그램 |
+| ar | التطوير القائم على المواصفات | مخططات معمارية |
+| pt | desenvolvimento orientado a especificações | diagramas de arquitetura |
+| ru | разработка на основе спецификаций | диаграммы архитектуры |
+| zh | 规范驱动开发 | 架构图 |
+| nl | specificatiegedreven ontwikkeling | architectuurdiagrammen |
+| uk | розробка на основі специфікацій | діаграми архітектури |
+| ro | dezvoltare bazată pe specificații | diagrame de arhitectură |
+| hi | स्पेसिफ़िकेशन-आधारित डेवलपमेंट | आर्किटेक्चर डायग्राम |
+| hu | specifikációvezérelt fejlesztés | architektúradiagramok |
+| ms | pembangunan dipacu spesifikasi | gambar rajah seni bina |
+| fil | spec-driven development | mga architecture diagram |
+| hy | սպեցիֆիկացիայով առաջնորդվող մշակում | ճարտարապետական սխեմաներ |
+| el | ανάπτυξη βάσει προδιαγραφών | διαγράμματα αρχιτεκτονικής |
+| hr | razvoj vođen specifikacijama | dijagrami arhitekture |
+| bn | স্পেসিফিকেশন-চালিত ডেভেলপমেন্ট | আর্কিটেকচার ডায়াগ্রাম |

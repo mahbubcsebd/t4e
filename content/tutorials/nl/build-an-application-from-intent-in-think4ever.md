@@ -1,5 +1,6 @@
 ---
 title: "Handleiding: een applicatie bouwen vanuit intentie"
+date: '2026-10-10'
 description: "Leer hoe u start vanuit een bedrijfsdoel en Think4Ever dit laat omzetten in een levende blueprint om schermen te ontwerpen en te bouwen."
 ---
 

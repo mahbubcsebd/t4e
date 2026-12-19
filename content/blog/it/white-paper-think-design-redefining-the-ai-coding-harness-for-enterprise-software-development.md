@@ -1,6 +1,6 @@
 ---
 title: "White paper: Think Design, ridefinire l'harness di coding AI per lo sviluppo software enterprise"
-seoTitle: "Che cosa manca al suo harness di coding AI: il contesto di design"
+seoTitle: "Cosa manca al suo harness di coding AI: il contesto"
 description: "Lo sviluppo con l'AI ha spostato il collo di bottiglia su contesto e verifica. Scopra come Think Design ancora l'esecuzione agentica ai contratti di design."
 date: "18 aprile 2026"
 readTime: "8 min di lettura"
@@ -247,7 +247,7 @@ Prompt &mdash;&gt; [ Specifica di design e contratti di sistema ] &mdash;&gt; [ 
 <div class="grid grid-cols-1 gap-4 md:hidden">
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-sm flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">Substrato primario di interazione</h4>
+<h3 class="text-sm font-bold text-gray-900">Substrato primario di interazione</h3>
 </div>
 <div class="flex flex-col gap-1">
 <span class="text-[10px] font-bold text-gray-400 uppercase tracking-wider">Harness incentrato sul codice (tradizionale)</span>
@@ -261,7 +261,7 @@ Prompt &mdash;&gt; [ Specifica di design e contratti di sistema ] &mdash;&gt; [ 
 
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-sm flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">Fase di validazione</h4>
+<h3 class="text-sm font-bold text-gray-900">Fase di validazione</h3>
 </div>
 <div class="flex flex-col gap-1">
 <span class="text-[10px] font-bold text-gray-400 uppercase tracking-wider">Harness incentrato sul codice (tradizionale)</span>
@@ -275,7 +275,7 @@ Prompt &mdash;&gt; [ Specifica di design e contratti di sistema ] &mdash;&gt; [ 
 
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-sm flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">Coerenza architetturale</h4>
+<h3 class="text-sm font-bold text-gray-900">Coerenza architetturale</h3>
 </div>
 <div class="flex flex-col gap-1">
 <span class="text-[10px] font-bold text-gray-400 uppercase tracking-wider">Harness incentrato sul codice (tradizionale)</span>
@@ -289,7 +289,7 @@ Prompt &mdash;&gt; [ Specifica di design e contratti di sistema ] &mdash;&gt; [ 
 
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-sm flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">Efficienza del refactoring</h4>
+<h3 class="text-sm font-bold text-gray-900">Efficienza del refactoring</h3>
 </div>
 <div class="flex flex-col gap-1">
 <span class="text-[10px] font-bold text-gray-400 uppercase tracking-wider">Harness incentrato sul codice (tradizionale)</span>
@@ -303,7 +303,7 @@ Prompt &mdash;&gt; [ Specifica di design e contratti di sistema ] &mdash;&gt; [ 
 
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-sm flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">Efficienza in token</h4>
+<h3 class="text-sm font-bold text-gray-900">Efficienza in token</h3>
 </div>
 <div class="flex flex-col gap-1">
 <span class="text-[10px] font-bold text-gray-400 uppercase tracking-wider">Harness incentrato sul codice (tradizionale)</span>
@@ -317,7 +317,7 @@ Prompt &mdash;&gt; [ Specifica di design e contratti di sistema ] &mdash;&gt; [ 
 
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-sm flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">Idoneità enterprise</h4>
+<h3 class="text-sm font-bold text-gray-900">Idoneità enterprise</h3>
 </div>
 <div class="flex flex-col gap-1">
 <span class="text-[10px] font-bold text-gray-400 uppercase tracking-wider">Harness incentrato sul codice (tradizionale)</span>

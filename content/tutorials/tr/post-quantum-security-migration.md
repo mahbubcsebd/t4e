@@ -1,8 +1,9 @@
 ---
 title: "NSA, Ulusal Güvenlik Sistemlerini Korumak için Post-Kuantum Kriptografiye Derhal Geçişi Tavsiye Ediyor"
-seoTitle: "Post-Kuantum Güvenlik Geçişi: NSA PQC Tavsiyesine Göre Hareket Edin"
+seoTitle: "Post-Kuantum Geçişi: NSA Tavsiyesine Göre Hareket Edin"
 date: "2026-12-07"
 description: "Kodunuzda bir kuantum bilgisayarın kırdığı kriptografiyi bulun, nelerin ve ne zamana kadar değişmesi gerektiğini görün ve değiştirilmiş kodu orijinalinin yanında alın."
+seoDescription: "Kodunuzda kuantum bilgisayarın kırdığı kriptografiyi bulun, neyin ne zamana kadar değişeceğini görün ve yeni kodu orijinalinin yanında alın."
 author: 'Sunil'
 category: "Güvenlik"
 readTime: "8 dk okuma"

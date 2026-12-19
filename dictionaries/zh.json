@@ -99,6 +99,8 @@
     "docs": "文档",
     "faq": "常见问题",
     "faqDesc": "常见问题解答。",
+    "compare": "比较 AI 应用构建工具",
+    "compareDesc": "将 Think4Ever 与 Lovable、Bolt、Replit 等进行对比。",
     "tutorialsBack": "返回教程",
     "recommendedTutorials": "推荐教程",
     "pricing": "定价",
@@ -147,6 +149,10 @@
         "desc": "将您的 Emergent 代码带到 Think4Ever 平台"
       },
       "title": "教程",
+      "howToUseMarketplace": {
+        "title": "如何使用 Marketplace",
+        "desc": "分步了解如何聘请自由职业者或寻找工作。"
+      },
       "designInThink": {
         "title": "在 Think 中设计，在 Claude 中编码",
         "desc": "连接 Claude Code 并构建您的项目"
@@ -196,7 +202,7 @@
     "eyebrow": "遗留代码或 AI 生成的代码，会形成无人察觉的盲区。",
     "titlePrefix": "理解系统，",
     "titleHighlight": "放心地进行变更。",
-    "subtitle": "几分钟内将代码库转化为可共享、可审阅的系统图——并让每一次变更始终与业务意图保持一致。",
+    "subtitle": "从活蓝图出发的规范驱动开发：几分钟内将代码库转化为可共享、可审阅的系统图——并让每一次变更始终与业务意图保持一致。",
     "ctaPrimary": "分析项目 →",
     "ctaSecondary": "观看演示 ↗",
     "micro": "无需信用卡 · 保留您现有的编码工具",
@@ -321,7 +327,7 @@
   },
   "howItWorks": {
     "eyebrow": "工作原理",
-    "title": "连接。审阅。",
+    "title": "规范驱动开发：连接、审阅、",
     "step1Num": "第 1 步",
     "step1Title": "连接",
     "step1Desc": "关联代码仓库或上传项目。",
@@ -412,11 +418,11 @@
     "heroEyebrow": "代码 → 设计",
     "heroTitlePrefix": "几分钟内理解并可视化",
     "heroTitleHighlight": "任何代码库。",
-    "heroSubtitle": "在任何人修改代码之前，先将文件转化为共享的系统图——包括架构、工作流、依赖关系和业务规则。",
+    "heroSubtitle": "从代码生成架构图：在任何人修改代码之前，先将文件转化为共享的系统图——包括架构、工作流、依赖关系和业务规则。",
     "heroCtaPrimary": "免费开始 →",
     "heroCtaSecondary": "观看产品演示 ↗",
     "seeSystemEyebrow": "看清系统",
-    "seeSystemTitle": "看清系统，而不只是又一份代码摘要。",
+    "seeSystemTitle": "用鲜活的架构图看清系统，而不只是又一份代码摘要。",
     "seeSystemSubtitle": "Think4Ever 将分散在代码仓库中的结构与行为，连接成一个可审阅的模型。",
     "seeSystemLinkText": "了解高效的代码库可视化应当呈现什么",
     "seeSystemList": [
@@ -454,11 +460,11 @@
     "heroEyebrow": "设计 → 代码",
     "heroTitlePrefix": "将已批准的意图转化为",
     "heroTitleHighlight": "一致的实现。",
-    "heroSubtitle": "定义必须成立的事项，与负责人一起审阅，然后基于共享上下文进行构建。",
+    "heroSubtitle": "面向团队的规范驱动开发：定义必须成立的事项，与负责人一起审阅，然后基于共享上下文进行构建。",
     "heroCtaPrimary": "免费开始 →",
     "heroCtaSecondary": "观看产品演示 ↗",
     "coherenceEyebrow": "一致性",
-    "coherenceTitle": "智能体需要的不只是一条提示词。",
+    "coherenceTitle": "规范驱动开发带给智能体的不只是一条提示词。",
     "coherenceSubtitle": "在开始实现之前，为它们提供已批准的规则、关系和验收标准。",
     "coherenceList": [
       "审阅目标和业务规则",
@@ -2197,5 +2203,10 @@
     "changeLanguage": "将语言切换为{language}",
     "closeMenu": "关闭菜单",
     "openMenu": "打开菜单"
+  },
+  "langBanner": {
+    "text": "Think4Ever 提供简体中文版。",
+    "action": "查看中文版",
+    "dismiss": "关闭"
   }
 }

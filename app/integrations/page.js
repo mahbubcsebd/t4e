@@ -5,12 +5,17 @@ import IntegrationsHero from "@/components/sections/integrations/IntegrationsHer
 import ChooseConnection from "@/components/sections/integrations/ChooseConnection";
 import ModelChoice from "@/components/sections/integrations/ModelChoice";
 import CtaSection from "@/components/sections/home/CtaSection";
+import JsonLd from "@/components/JsonLd";
+import { buildPageLd } from "@/lib/pageLd";
 
 
 
-export default function IntegrationsPage() {
+// Also rendered by the matching app/[lang] page, which passes params.lang.
+export default async function IntegrationsPage({ params }) {
+  const { lang = "en" } = (await params) ?? {};
   return (
     <div className="min-h-screen flex flex-col bg-white">
+      <JsonLd data={buildPageLd({ lang, dictKey: "integrationsPage", path: "/integrations/" })} />
       <Header />
       <main className="flex-grow">
         <IntegrationsHero />

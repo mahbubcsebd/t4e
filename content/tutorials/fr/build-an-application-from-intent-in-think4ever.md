@@ -1,5 +1,7 @@
 ---
 title: "Guide : Créer une application à partir de l'intention dans Think4Ever"
+seoTitle: "Créer une application à partir de l'intention | Think4Ever"
+date: '2026-10-10'
 description: "Apprenez à partir d'un objectif métier et laissez Think4Ever le transformer en plan vivant pour concevoir les écrans, planifier et lancer l'app."
 ---
 

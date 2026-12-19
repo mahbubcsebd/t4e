@@ -3,6 +3,7 @@ title: "Ինչպես. տեղափոխել Ձեր Anything հավելվածը Thin
 seoTitle: "Anything-ը փակվում է. ինչպես տեղափոխել հավելվածը Think4Ever"
 date: '2026-12-10'
 description: "Anything-ը (նախկինում Create) փակվում է։ Բերեք Ձեր Anything հավելվածը Think4Ever. արտահանեք, միացրեք Ձեր սեփական Neon Postgres տվյալների բազան, հրապարակեք HTTPS-ով և շարունակեք փոխել ու թեստավորել այստեղ։"
+seoDescription: "Anything-ը (նախկինում Create) փակվում է։ Արտահանեք հավելվածը, միացրեք Ձեր Neon Postgres բազան, հրապարակեք HTTPS-ով և շարունակեք Think4Ever-ում։"
 author: 'Sunil'
 category: "Միգրացիա"
 readTime: "10 րոպե ընթերցանություն"
@@ -392,4 +393,5 @@ hideThumbnail: true
 </div>
 </details>
 </div>
+<p class="mt-6"><a href="/compare/ai-app-builders/" class="text-blue-600 hover:underline">Համեմատեք Think4Ever-ը AI հավելվածների այլ կառուցիչների հետ</a></p>
 </section>

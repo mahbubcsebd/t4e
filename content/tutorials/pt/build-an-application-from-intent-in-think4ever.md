@@ -1,5 +1,6 @@
 ---
 title: "Como criar uma aplicação a partir da intenção na Think4Ever"
+date: '2026-10-10'
 description: "Saiba como partir de um resultado de negócio e transformá-lo em um Blueprint Vivo para projetar telas, planejar e executar o app."
 ---
 

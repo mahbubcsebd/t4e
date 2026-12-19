@@ -1,5 +1,6 @@
 ---
 title: "Cum să transformați codul existent într-un blueprint viu"
+date: '2026-10-10'
 description: "Aflați cum analizează Think4Ever depozitul dumneavoastră existent și creează un set complet de artefacte de design, care rămâne la zi cu codul."
 ---
 

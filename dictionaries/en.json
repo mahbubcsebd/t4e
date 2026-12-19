@@ -99,6 +99,8 @@
     "docs": "Docs",
     "faq": "FAQ",
     "faqDesc": "Frequently asked questions.",
+    "compare": "Compare AI app builders",
+    "compareDesc": "Think4Ever next to Lovable, Bolt, Replit and others.",
     "tutorialsBack": "Back to Tutorials",
     "recommendedTutorials": "Recommended Tutorials",
     "pricing": "Pricing",
@@ -147,6 +149,10 @@
         "desc": "Bring your Emergent code into the Think4Ever Platform"
       },
       "title": "Tutorials",
+      "howToUseMarketplace": {
+        "title": "How to use the Marketplace",
+        "desc": "Hire freelancers or find work, step by step."
+      },
       "designInThink": {
         "title": "Design in Think, Code in Claude",
         "desc": "Connect Claude Code and build your project"
@@ -196,7 +202,7 @@
     "eyebrow": "Legacy code or AI Generated code creates blind spots no one can see.",
     "titlePrefix": "Understand the system. ",
     "titleHighlight": "Change it with confidence.",
-    "subtitle": "Turn a codebase into a shared, reviewable system map in minutes—then keep every change aligned with business intent.",
+    "subtitle": "Spec-driven development from a living blueprint: turn a codebase into a shared, reviewable system map in minutes, then keep every change aligned with business intent.",
     "ctaPrimary": "Analyze a project →",
     "ctaSecondary": "Watch the demo ↗",
     "micro": "No credit card · Keep your existing coding tools",
@@ -321,7 +327,7 @@
   },
   "howItWorks": {
     "eyebrow": "How it works",
-    "title": "Connect. Review.",
+    "title": "Spec-driven development: connect, review,",
     "step1Num": "STEP 1",
     "step1Title": "Connect",
     "step1Desc": "Link a repository or upload a project.",
@@ -331,7 +337,7 @@
     "step3Num": "STEP 3",
     "step3Title": "Change",
     "step3Desc": "Build in Think4Ever or carry approved context into your coding agent.",
-    "titleHighlight": "Change."
+    "titleHighlight": "change."
   },
   "demo": {
     "eyebrow": "See the product",
@@ -403,20 +409,20 @@
     ],
     "ctaTitle": "Start with one real project.",
     "ctaSubtitle": "See the system behind the code before you ask an agent to change it.",
-    "metaTitle": "How Think4Ever Works — From Code or Intent to a Living Blueprint",
+    "metaTitle": "How Think4Ever Works: From Code or Intent to a Blueprint",
     "metaDesc": "See how Think4Ever bridges code and design: start from an existing codebase or business intent, create a living blueprint, and guide AI changes with precision."
   },
   "codeToDesignPage": {
-    "metaTitle": "Visualize Any Codebase: Architecture Diagrams From Code | Think4Ever",
+    "metaTitle": "Architecture Diagrams From Code: Visualize Any Codebase",
     "metaDesc": "Import a repo and get an always-current map of its architecture, dependencies, workflows and business rules. Understand any codebase in minutes.",
     "heroEyebrow": "Code → Design",
     "heroTitlePrefix": "Understand and visualize any codebase ",
     "heroTitleHighlight": "in minutes.",
-    "heroSubtitle": "Turn files into a shared system map—architecture, workflows, dependencies and business rules—before anyone changes the code.",
+    "heroSubtitle": "Generate architecture diagrams from code: turn files into a shared system map—architecture, workflows, dependencies and business rules—before anyone changes the code.",
     "heroCtaPrimary": "Start free →",
     "heroCtaSecondary": "Watch product demo ↗",
     "seeSystemEyebrow": "See the system",
-    "seeSystemTitle": "See the system—not another code summary.",
+    "seeSystemTitle": "See the system as living architecture diagrams, not another code summary.",
     "seeSystemSubtitle": "Think4Ever connects the structure and behavior scattered across the repository into one reviewable model.",
     "seeSystemLinkText": "Learn what effective codebase visualization should show",
     "seeSystemList": [
@@ -449,16 +455,16 @@
     "coherenceObjectiveTag": "Approved Objective",
     "coherenceObjective": "Refunds remain reviewable and customer-visible.",
     "coherenceBadge": "Approved blueprint",
-    "metaTitle": "Spec-Driven Development for Claude Code, Codex and Cursor | Think4Ever",
+    "metaTitle": "Spec-Driven Development for Claude Code, Codex and Cursor",
     "metaDesc": "Turn approved business intent into a living spec, then build with Think4Ever or your own coding agent through Think MCP.",
     "heroEyebrow": "Design → Code",
     "heroTitlePrefix": "Turn approved intent into ",
     "heroTitleHighlight": "coherent implementation.",
-    "heroSubtitle": "Define what must be true, review it with the people who own it, then build with shared context.",
+    "heroSubtitle": "Spec-driven development for teams: define what must be true, review it with the people who own it, then build with shared context.",
     "heroCtaPrimary": "Start free →",
     "heroCtaSecondary": "Watch product demo ↗",
     "coherenceEyebrow": "Coherence",
-    "coherenceTitle": "Agents need more than a prompt.",
+    "coherenceTitle": "Spec-driven development gives agents more than a prompt.",
     "coherenceSubtitle": "Give them approved rules, relationships and acceptance criteria before implementation begins.",
     "coherenceList": [
       "Review objectives and business rules",
@@ -481,7 +487,7 @@
     "ctaSubtitle": "Start with the objective. Review the blueprint. Then build."
   },
   "integrationsPage": {
-    "metaTitle": "Integrations — Think4Ever MCP, Coding Agents and Developer Tools",
+    "metaTitle": "Think4Ever Integrations: MCP, Coding Agents and Dev Tools",
     "metaDesc": "Carry reviewed Think4Ever system context into Claude Code, Codex, Cursor, Windsurf and other MCP-compatible tools.",
     "heroEyebrow": "Integrations",
     "heroTitlePrefix": "Give every coding agent ",
@@ -665,7 +671,7 @@
   },
   "pricingPage": {
     "metaTitle": "Think4Ever Pricing — No Subscription, Pay for What You Use",
-    "metaDesc": "Think4Ever pricing: start free, no subscription. 90 credits a month per project you keep, plus the AI you use. Think New for solo, Think Big for up to 25 people.",
+    "metaDesc": "Think4Ever pricing: start free, no subscription. Pay 90 credits a month per project you keep, plus the AI you use. Plans for solo work and teams of up to 25.",
     "heroEyebrow": "Pricing",
     "heroTitlePrefix": "Start with the project ",
     "heroTitleHighlight": "you're afraid to touch",
@@ -1063,11 +1069,11 @@
     }
   },
   "marketplacesPage": {
-    "metaTitle": "Think4Ever Marketplace: the outsourcing marketplace for the AI era",
+    "metaTitle": "Think4Ever Marketplace: Outsourcing for the AI Era",
     "metaDesc": "Where AI-enabled freelancers and enterprises get work done. Outsource a task or a whole project and get AI-scored proposals."
   },
   "faqPage": {
-    "metaTitle": "Think4Ever FAQ — Living Blueprints, Code Understanding and MCP",
+    "metaTitle": "Think4Ever FAQ: Living Blueprints, Code Understanding, MCP",
     "metaDesc": "Answers about Think4Ever living blueprints, Code to Design, Design to Code, change-impact analysis, coding agents, MCP and getting started.",
     "heroEyebrow": "Frequently asked questions",
     "heroTitlePrefix": "Answers ",
@@ -1124,7 +1130,7 @@
     "blueprintType": "Tutorial Guide",
     "blueprintDesc": "Which design artifacts matter in each phase of delivery, who should open which one, and what it saves the team.",
     "blueprintLink": "Read Guide",
-    "metaTitle": "Think4Ever Resources — Product Videos, White Papers and Guides",
+    "metaTitle": "Think4Ever Resources: Videos, White Papers and Guides",
     "metaDesc": "Product demonstrations, white papers and practical guidance for understanding software, designing systems and building with shared context.",
     "heroEyebrow": "Resources",
     "heroTitlePrefix": "Understand the system ",
@@ -1434,8 +1440,8 @@
     "okay": "Okay"
   },
   "layout": {
-    "metaTitle": "Think4Ever: Spec-Driven AI Development and Living Codebase Maps",
-    "metaDesc": "Turn your idea or existing code into a living blueprint: architecture, workflows and rules your AI coding agents follow. Works with Claude Code, Codex and Cursor. Start free.",
+    "metaTitle": "Think4Ever: Spec-Driven AI Development, Living Codebase Maps",
+    "metaDesc": "Turn an idea or existing code into a living blueprint your AI coding agents follow. Works with Claude Code, Codex and Cursor. Start free.",
     "breadcrumbHome": "Home"
   },
   "notFoundPage": {
@@ -1766,7 +1772,7 @@
     }
   },
   "showcasePage": {
-    "metaTitle": "Built with Think4Ever: Apps Made by Our Community | Think4Ever",
+    "metaTitle": "Built with Think4Ever: Apps Made by Our Community",
     "metaDesc": "Discover apps people have built on Think4Ever: health, education, business and more. Try them live, see how they were made, and submit your own."
   },
   "customersPage": {
@@ -1774,19 +1780,19 @@
     "metaDesc": "How consulting firms, founders, enterprises and security teams use Think4Ever to design before they build.",
     "stories": {
       "ey": {
-        "metaTitle": "How EY Caribbean builds coherent apps faster | Customer story",
+        "metaTitle": "How EY Caribbean Builds Coherent Apps Faster | Think4Ever",
         "metaDesc": "EY Caribbean uses Think4Ever to deliver client software, carrying business intent, policies and acceptance criteria from first conversation to released code."
       },
       "insignianHomes": {
-        "metaTitle": "How Insignian Homes replaces SaaS with its own CRM | Customer story",
-        "metaDesc": "Home textiles exporter Insignian Homes uses Think4Ever to build in-house versions of its SaaS apps, starting with CRM, to cut subscription costs and SaaS sprawl."
+        "metaTitle": "How Insignian Homes Replaces SaaS With Its Own CRM",
+        "metaDesc": "Home textiles exporter Insignian Homes uses Think4Ever to build its own versions of its SaaS apps, starting with CRM, to cut subscription costs."
       },
       "securityIncidentResponse": {
-        "metaTitle": "From zero docs to incident-ready with Think4Ever | Customer story",
+        "metaTitle": "From Zero Docs to Incident-Ready With Think4Ever",
         "metaDesc": "Developer and security analyst Jake Williams uses Think4Ever to generate architecture, user flow and data flow diagrams straight from the codebase."
       },
       "yogifi": {
-        "metaTitle": "How YogiFi built its teacher portal with Think4Ever | Customer story",
+        "metaTitle": "How YogiFi Built Its Teacher Portal With Think4Ever",
         "metaDesc": "With limited resources, YogiFi's founder used Think4Ever to design the Smart Yoga teacher portal and carry it from requirements to code, testing and deployment."
       }
     }
@@ -2197,5 +2203,10 @@
     "changeLanguage": "Change language to {language}",
     "closeMenu": "Close menu",
     "openMenu": "Open menu"
+  },
+  "langBanner": {
+    "text": "Think4Ever is available in English.",
+    "action": "View in English",
+    "dismiss": "Close"
   }
 }

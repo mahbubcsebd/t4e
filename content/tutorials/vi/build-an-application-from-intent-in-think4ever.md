@@ -1,5 +1,6 @@
 ---
 title: "Hướng dẫn: Xây dựng ứng dụng từ ý định trong Think4Ever"
+date: '2026-10-10'
 description: "Tìm hiểu cách bắt đầu từ mục tiêu nghiệp vụ để Think4Ever biến nó thành Bản Thiết Kế Sống nhằm thiết kế màn hình, lập kế hoạch xây dựng và chạy ứng dụng."
 ---
 

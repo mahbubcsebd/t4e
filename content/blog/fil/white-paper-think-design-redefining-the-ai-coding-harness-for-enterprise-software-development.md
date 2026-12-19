@@ -1,7 +1,8 @@
 ---
 title: "White Paper: Think Design - Muling Pagtukoy sa AI Coding Harness para sa Enterprise Software Development"
-seoTitle: "Ano ang Kulang sa AI Coding Harness Mo: Design Context | Think4Ever"
+seoTitle: "Ano ang Kulang sa AI Coding Harness Mo: Design Context"
 description: "Inilipat ng AI-driven na development ang bottleneck mula sa pagsulat ng syntax tungo sa pamamahala ng context at verification. Tingnan kung paano iniuugat ng Think Design ang agentic execution sa mga design contract."
+seoDescription: "Inilipat ng AI ang bottleneck mula pagsulat ng code tungo sa context at verification. Tingnan kung paano ginagabayan ng Think Design ang mga agent."
 date: "Abril 18, 2026"
 readTime: "8 min na pagbabasa"
 category: "White paper"
@@ -247,7 +248,7 @@ Prompt &mdash;&gt; [ Design Specification at mga System Contract ] &mdash;&gt; [
 <div class="grid grid-cols-1 gap-4 md:hidden">
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-sm flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">Pangunahing Substrate ng Interaksyon</h4>
+<h3 class="text-sm font-bold text-gray-900">Pangunahing Substrate ng Interaksyon</h3>
 </div>
 <div class="flex flex-col gap-1">
 <span class="text-[10px] font-bold text-gray-400 uppercase tracking-wider">Harness na Nakasentro sa Code (Tradisyonal)</span>
@@ -261,7 +262,7 @@ Prompt &mdash;&gt; [ Design Specification at mga System Contract ] &mdash;&gt; [
 
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-sm flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">Yugto ng Validation</h4>
+<h3 class="text-sm font-bold text-gray-900">Yugto ng Validation</h3>
 </div>
 <div class="flex flex-col gap-1">
 <span class="text-[10px] font-bold text-gray-400 uppercase tracking-wider">Harness na Nakasentro sa Code (Tradisyonal)</span>
@@ -275,7 +276,7 @@ Prompt &mdash;&gt; [ Design Specification at mga System Contract ] &mdash;&gt; [
 
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-sm flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">Pagkakaugnay ng Arkitektura</h4>
+<h3 class="text-sm font-bold text-gray-900">Pagkakaugnay ng Arkitektura</h3>
 </div>
 <div class="flex flex-col gap-1">
 <span class="text-[10px] font-bold text-gray-400 uppercase tracking-wider">Harness na Nakasentro sa Code (Tradisyonal)</span>
@@ -289,7 +290,7 @@ Prompt &mdash;&gt; [ Design Specification at mga System Contract ] &mdash;&gt; [
 
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-sm flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">Episyensya ng Refactoring</h4>
+<h3 class="text-sm font-bold text-gray-900">Episyensya ng Refactoring</h3>
 </div>
 <div class="flex flex-col gap-1">
 <span class="text-[10px] font-bold text-gray-400 uppercase tracking-wider">Harness na Nakasentro sa Code (Tradisyonal)</span>
@@ -303,7 +304,7 @@ Prompt &mdash;&gt; [ Design Specification at mga System Contract ] &mdash;&gt; [
 
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-sm flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">Episyensya ng Token</h4>
+<h3 class="text-sm font-bold text-gray-900">Episyensya ng Token</h3>
 </div>
 <div class="flex flex-col gap-1">
 <span class="text-[10px] font-bold text-gray-400 uppercase tracking-wider">Harness na Nakasentro sa Code (Tradisyonal)</span>
@@ -317,7 +318,7 @@ Prompt &mdash;&gt; [ Design Specification at mga System Contract ] &mdash;&gt; [
 
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-sm flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">Kahandaan para sa Enterprise</h4>
+<h3 class="text-sm font-bold text-gray-900">Kahandaan para sa Enterprise</h3>
 </div>
 <div class="flex flex-col gap-1">
 <span class="text-[10px] font-bold text-gray-400 uppercase tracking-wider">Harness na Nakasentro sa Code (Tradisyonal)</span>

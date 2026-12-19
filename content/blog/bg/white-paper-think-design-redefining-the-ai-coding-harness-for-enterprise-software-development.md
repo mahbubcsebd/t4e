@@ -247,7 +247,7 @@ image: "/images/blog/white-paper-think-design-thumbnail.jpg"
 <div class="grid grid-cols-1 gap-4 md:hidden">
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-sm flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">Основен субстрат за взаимодействие</h4>
+<h3 class="text-sm font-bold text-gray-900">Основен субстрат за взаимодействие</h3>
 </div>
 <div class="flex flex-col gap-1">
 <span class="text-[10px] font-bold text-gray-400 uppercase tracking-wider">Среда върху код (Традиционна)</span>
@@ -261,7 +261,7 @@ image: "/images/blog/white-paper-think-design-thumbnail.jpg"
 
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-sm flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">Фаза на валидация</h4>
+<h3 class="text-sm font-bold text-gray-900">Фаза на валидация</h3>
 </div>
 <div class="flex flex-col gap-1">
 <span class="text-[10px] font-bold text-gray-400 uppercase tracking-wider">Среда върху код (Традиционна)</span>
@@ -275,7 +275,7 @@ image: "/images/blog/white-paper-think-design-thumbnail.jpg"
 
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-sm flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">Архитектурна съгласуваност</h4>
+<h3 class="text-sm font-bold text-gray-900">Архитектурна съгласуваност</h3>
 </div>
 <div class="flex flex-col gap-1">
 <span class="text-[10px] font-bold text-gray-400 uppercase tracking-wider">Среда върху код (Традиционна)</span>
@@ -289,7 +289,7 @@ image: "/images/blog/white-paper-think-design-thumbnail.jpg"
 
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-sm flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">Ефективност при рефакториране</h4>
+<h3 class="text-sm font-bold text-gray-900">Ефективност при рефакториране</h3>
 </div>
 <div class="flex flex-col gap-1">
 <span class="text-[10px] font-bold text-gray-400 uppercase tracking-wider">Среда върху код (Традиционна)</span>
@@ -303,7 +303,7 @@ image: "/images/blog/white-paper-think-design-thumbnail.jpg"
 
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-sm flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">Ефективност на токените</h4>
+<h3 class="text-sm font-bold text-gray-900">Ефективност на токените</h3>
 </div>
 <div class="flex flex-col gap-1">
 <span class="text-[10px] font-bold text-gray-400 uppercase tracking-wider">Среда върху код (Традиционна)</span>
@@ -317,7 +317,7 @@ image: "/images/blog/white-paper-think-design-thumbnail.jpg"
 
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-sm flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">Готовност за бизнеса</h4>
+<h3 class="text-sm font-bold text-gray-900">Готовност за бизнеса</h3>
 </div>
 <div class="flex flex-col gap-1">
 <span class="text-[10px] font-bold text-gray-400 uppercase tracking-wider">Среда върху код (Традиционна)</span>

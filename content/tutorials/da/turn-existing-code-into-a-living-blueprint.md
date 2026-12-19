@@ -1,5 +1,6 @@
 ---
 title: "Sådan forvandler du kode til et levende blueprint"
+date: '2026-10-10'
 description: "Lær, hvordan Think4Ever analyserer dit eksisterende repository og skaber et komplet sæt designartefakter, der holder trit med koden i dit projekt."
 ---
 

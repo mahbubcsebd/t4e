@@ -1,5 +1,6 @@
 ---
 title: "Pergeseran Spesifikasi: Kegagalan Senyap dalam Koding Agentik"
+seoTitle: "Pergeseran Spesifikasi: Kegagalan Senyap Koding Agentik"
 description: "Konteks bukan kepatuhan: mengapa agen koding memerlukan desain sebagai kendalinya, dan bagaimana Gap Analysis menjaga kode tetap sesuai niat Anda."
 date: "23 November 2026"
 readTime: "6 menit baca"

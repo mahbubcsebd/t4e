@@ -3,6 +3,7 @@ title: "NSA Menyarankan Transisi Segera ke Kriptografi Pasca-Kuantum untuk Melin
 seoTitle: "Migrasi Keamanan Pasca-Kuantum: Tindak Lanjuti Saran PQC NSA"
 date: "2026-12-07"
 description: "Temukan kriptografi di kode Anda yang dapat dipecahkan komputer kuantum, lihat apa yang harus diubah dan kapan, lalu terima kode hasil ubahan berdampingan dengan aslinya."
+seoDescription: "Temukan kriptografi di kode Anda yang dapat dipecahkan komputer kuantum, lihat apa yang harus diubah dan kapan, lalu terima kode hasil ubahannya."
 author: 'Sunil'
 category: "Keamanan"
 readTime: "8 menit baca"

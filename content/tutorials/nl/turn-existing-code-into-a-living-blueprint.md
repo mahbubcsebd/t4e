@@ -1,5 +1,6 @@
 ---
 title: "Handleiding: bestaande code omzetten in een blueprint"
+date: '2026-10-10'
 description: "Leer hoe Think4Ever uw bestaande repository analyseert en een complete set ontwerpartefacten opbouwt die synchroon blijft met de code."
 ---
 

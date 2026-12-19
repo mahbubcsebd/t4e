@@ -178,27 +178,27 @@ hideThumbnail: true
 
 <div class="space-y-6">
   <div>
-    <h4 class="font-bold text-gray-900 mb-2">Trực quan hóa mã nguồn (code visualization) là gì?</h4>
+    <h3 class="font-bold text-gray-900 mb-2">Trực quan hóa mã nguồn (code visualization) là gì?</h3>
     <p>Trực quan hóa mã nguồn là việc biểu diễn cấu trúc, các phụ thuộc, hành vi hoặc kiến trúc phần mềm dưới dạng một mô hình trực quan có thể kiểm tra. Nó có thể bao gồm bản đồ tệp, đồ thị phụ thuộc, đồ thị lời gọi hàm, vết thực thi, sơ đồ trình tự và góc nhìn kiến trúc cấp cao hơn.</p>
   </div>
   <div>
-    <h4 class="font-bold text-gray-900 mb-2">Cách tốt nhất để trực quan hóa một codebase lớn là gì?</h4>
+    <h3 class="font-bold text-gray-900 mb-2">Cách tốt nhất để trực quan hóa một codebase lớn là gì?</h3>
     <p>Hãy bắt đầu với một câu hỏi cụ thể và một vùng có giới hạn của hệ thống. Dùng các góc nhìn phân tầng kèm tìm kiếm, lọc và khả năng đào sâu. Tránh tải mọi tệp và cạnh nối vào một đồ thị duy nhất; đầy đủ mà thiếu phân cấp thường chỉ tạo thêm nhiễu.</p>
   </div>
   <div>
-    <h4 class="font-bold text-gray-900 mb-2">Đồ thị mã nguồn và sơ đồ kiến trúc khác nhau thế nào?</h4>
+    <h3 class="font-bold text-gray-900 mb-2">Đồ thị mã nguồn và sơ đồ kiến trúc khác nhau thế nào?</h3>
     <p>Đồ thị mã nguồn thường suy xuất các mối quan hệ từ chi tiết triển khai như import, lời gọi hàm hoặc gói. Sơ đồ kiến trúc nhấn mạnh trách nhiệm và ranh giới ở cấp độ cao hơn. Cả hai phát huy giá trị cao nhất khi người đọc có thể chuyển đổi qua lại giữa chúng.</p>
   </div>
   <div>
-    <h4 class="font-bold text-gray-900 mb-2">Bản trực quan hóa codebase có thể tự động cập nhật không?</h4>
+    <h3 class="font-bold text-gray-900 mb-2">Bản trực quan hóa codebase có thể tự động cập nhật không?</h3>
     <p>Các góc nhìn được sinh ra có thể làm mới từ mã nguồn, cấu hình hoặc bằng chứng lúc chạy, nhưng “cập nhật” cũng đòi hỏi sự rõ ràng về phiên bản mã nguồn và lần rà soát gần nhất. Ý định kinh doanh và ranh giới hệ thống vẫn có thể cần con người xác nhận.</p>
   </div>
   <div>
-    <h4 class="font-bold text-gray-900 mb-2">Trực quan hóa mã nguồn có cải thiện kết quả lập trình AI không?</h4>
+    <h3 class="font-bold text-gray-900 mb-2">Trực quan hóa mã nguồn có cải thiện kết quả lập trình AI không?</h3>
     <p>Có, khi bản trực quan hóa là một phần của ngữ cảnh có cấu trúc, đã được rà soát mà công cụ AI truy cập được. Chỉ một bức ảnh tĩnh là chưa đủ; các agent cần các mối quan hệ truy xuất được, quy tắc liên quan và khả năng truy vấn đúng ngữ cảnh cho tác vụ.</p>
   </div>
   <div>
-    <h4 class="font-bold text-gray-900 mb-2">Công cụ trực quan hóa codebase cần hiển thị gì trước một thay đổi?</h4>
+    <h3 class="font-bold text-gray-900 mb-2">Công cụ trực quan hóa codebase cần hiển thị gì trước một thay đổi?</h3>
     <p>Tối thiểu, công cụ phải hiển thị thành phần liên quan, các phụ thuộc thượng nguồn và hạ nguồn, quy trình làm việc sắp bị sửa đổi cùng các bài kiểm thử hoặc quy tắc định nghĩa hành vi đúng. Góc nhìn chính xác còn tùy thuộc vào bản chất của thay đổi.</p>
   </div>
 </div>

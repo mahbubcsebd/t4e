@@ -1,5 +1,6 @@
 ---
 title: "Paano: Magdagdag ng mga Co-developer at Collaborator sa Proyekto Mo"
+seoTitle: "Magdagdag ng Co-developer at Collaborator sa Proyekto Mo"
 date: '2026-10-08'
 description: "Alamin kung paano magdagdag ng mga miyembro ng team sa Think4Ever account mo bilang company user na may tiyak na role at project access."
 author: 'Sunil'
@@ -21,7 +22,7 @@ hideThumbnail: true
 <li>Nakikita lang nila ang mga proyektong pag-aari nila o ibinigay mo sa kanila.</li>
 </ul>
 
-<p class="mt-4">Gamitin ang mga company user para sa sarili mong team: mga developer, designer, tester at business analyst. Para umupa ng panlabas na talento, gamitin ang <a href="/fil/marketplace/" class="text-blue-600 hover:underline">Think4Ever Marketplace</a>. Ang freelancer na tumanggap ng Marketplace contract ay awtomatikong idinadagdag sa parehong listahan ng user na ito, kasama ang role at mga proyektong itinakda sa contract.</p>
+<p class="mt-4">Gamitin ang mga company user para sa sarili mong team: mga developer, designer, tester at business analyst. Para umupa ng panlabas na talento, gamitin ang <a href="/fil/marketplaces/" class="text-blue-600 hover:underline">Think4Ever Marketplace</a>. Ang freelancer na tumanggap ng Marketplace contract ay awtomatikong idinadagdag sa parehong listahan ng user na ito, kasama ang role at mga proyektong itinakda sa contract.</p>
 </section>
 
 <section>

@@ -1,5 +1,6 @@
 ---
 title: "Como transformar código existente em um Blueprint Vivo"
+date: '2026-10-10'
 description: "Saiba como a Think4Ever analisa seu repositório existente e cria um conjunto completo de artefatos de design sempre alinhado ao código."
 ---
 

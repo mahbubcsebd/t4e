@@ -3,6 +3,8 @@ import { getCustomersCopy } from "@/lib/i18n/customers";
 import { getCustomerStoryMetadata } from "@/lib/metadata";
 import Footer from "@/components/layout/Footer";
 import EyStoryContent from "@/components/sections/customers/EyStoryContent";
+import JsonLd from "@/components/JsonLd";
+import { buildCustomerStoryLd } from "@/lib/pageLd";
 
 export const metadata = getCustomerStoryMetadata("en", "ey");
 
@@ -11,6 +13,7 @@ export default async function EyCustomerPage({ params }) {
   const { lang = "en" } = (await params) ?? {};
   return (
     <div className="min-h-screen flex flex-col bg-background">
+      <JsonLd data={buildCustomerStoryLd({ lang, slug: "ey" })} />
       <Header />
       <main className="flex-grow">
         <EyStoryContent copy={getCustomersCopy(lang)} />

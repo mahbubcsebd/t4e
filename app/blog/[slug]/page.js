@@ -22,7 +22,7 @@ export async function generateMetadata(props) {
 
   if (!post) return {};
 
-  const { title, description } = seoText(post.title, "Think4Ever Blog", post.desc || post.description, post.seoTitle);
+  const { title, description } = seoText(post, "Think4Ever Blog");
   const relativeImageUrl = post.image || `/images/opengraph-image.jpg`;
   const imageUrl = relativeImageUrl.startsWith('http') 
     ? relativeImageUrl 

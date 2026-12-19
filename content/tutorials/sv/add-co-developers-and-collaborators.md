@@ -21,7 +21,7 @@ hideThumbnail: true
 <li>De ser endast de projekt som de själva äger eller som du ger dem åtkomst till.</li>
 </ul>
 
-<p class="mt-4">Använd företagsanvändare för ditt eget team: utvecklare, designers, testare och affärsanalytiker. För att anlita extern kompetens använder du <a href="/sv/marketplace/" class="text-blue-600 hover:underline">Think4Ever Marketplace</a>. En frilansare som accepterar ett Marketplace-avtal läggs automatiskt till i samma användarlista med den roll och de projekt som anges i avtalet.</p>
+<p class="mt-4">Använd företagsanvändare för ditt eget team: utvecklare, designers, testare och affärsanalytiker. För att anlita extern kompetens använder du <a href="/sv/marketplaces/" class="text-blue-600 hover:underline">Think4Ever Marketplace</a>. En frilansare som accepterar ett Marketplace-avtal läggs automatiskt till i samma användarlista med den roll och de projekt som anges i avtalet.</p>
 </section>
 
 <section>

@@ -9,8 +9,11 @@ import { LOCALES, DEFAULT_LANG, isEnabledLang } from "../lib/i18n/config.js";
 import {
   compareMarkdown,
   compareTree,
+  markdownSeoLengthIssues,
   missingFromGroups,
   redirectLangGroups,
+  seoLengthIssues,
+  showcaseSeoLengthIssues,
 } from "./lib/i18nChecks.mjs";
 
 const ROOT = process.cwd();
@@ -80,6 +83,28 @@ function checkRedirects() {
   });
 }
 
+// Titles and descriptions search engines show. Too long = cut off in results.
+async function checkSeoLengths(lang) {
+  const [{ SHOWCASE_APPS }, { SHOWCASE_SEO_DESCRIPTIONS }] = await Promise.all(
+    ["lib/showcase/apps.js", "lib/showcase/seoDescriptions.js"].map(
+      (rel) => import(pathToFileURL(path.join(ROOT, rel)).href),
+    ),
+  );
+  const markdown = ["blog", "tutorials"].flatMap((kind) => {
+    const dir = `content/${kind}/${lang}`;
+    if (!exists(dir)) return [];
+    return fs.readdirSync(path.join(ROOT, dir)).filter((f) => f.endsWith(".md"))
+      .flatMap((file) => markdownSeoLengthIssues(read(`${dir}/${file}`)).map((i) => `${dir}/${file}: ${i}`));
+  });
+  const dictionary = `dictionaries/${lang}.json`;
+  return [
+    ...(exists(dictionary) ? seoLengthIssues(readJson(dictionary)).map((i) => `${dictionary}: ${i}`) : []),
+    ...markdown,
+    ...SHOWCASE_APPS.flatMap((app) => showcaseSeoLengthIssues(app, lang, SHOWCASE_SEO_DESCRIPTIONS))
+      .map((i) => `showcase ${lang}: ${i}`),
+  ];
+}
+
 async function checkLanguage(lang) {
   return [
     ...checkJsonFile("dictionaries", lang),
@@ -90,6 +115,7 @@ async function checkLanguage(lang) {
     ...checkMarkdown("blog", lang),
     ...checkMarkdown("tutorials", lang),
     ...checkRegistries(lang),
+    ...(await checkSeoLengths(lang)),
   ];
 }
 
@@ -109,6 +135,7 @@ async function main() {
     if (issues.length) failed = true;
   };
   report("redirects", checkRedirects());
+  report("en (search lengths)", await checkSeoLengths(DEFAULT_LANG));
   for (const lang of langs) report(lang, await checkLanguage(lang));
   process.exit(failed ? 1 : 0);
 }

@@ -1,6 +1,6 @@
 ---
 title: 'La NSA aconseja la transición inmediata a la criptografía poscuántica para proteger los sistemas de seguridad nacional'
-seoTitle: 'Migración de seguridad poscuántica: responda al aviso de la NSA'
+seoTitle: "Migración poscuántica: responde al aviso de la NSA"
 date: '2026-12-07'
 description: 'Encuentra en tu código la criptografía que un ordenador cuántico rompe, mira qué debe cambiar y para cuándo, y obtén el código cambiado junto al original.'
 author: 'Sunil'

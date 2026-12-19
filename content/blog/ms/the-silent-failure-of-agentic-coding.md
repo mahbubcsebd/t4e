@@ -1,6 +1,7 @@
 ---
 title: "Hanyutan Spesifikasi: Kegagalan Senyap Pengekodan Agentik"
 description: "Konteks bukan kepatuhan: mengapa ejen pengekodan memerlukan reka bentuk sebagai harness mereka, dan cara Gap Analysis membawa kod kembali kepada apa yang Anda maksudkan."
+seoDescription: "Konteks bukan pematuhan: mengapa ejen pengekodan memerlukan reka bentuk, dan cara Gap Analysis membawa kod kembali kepada maksud asal Anda."
 date: "23 November 2026"
 readTime: "6 min bacaan"
 category: "Produk"

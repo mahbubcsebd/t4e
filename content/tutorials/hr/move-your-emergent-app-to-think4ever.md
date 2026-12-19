@@ -581,4 +581,5 @@ hideThumbnail: true
 </div>
 
 <p class="mt-8 text-gray-600"><strong>Spremni prenijeti svoju aplikaciju?</strong> Počnite besplatno na <a href="/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">think4ever.com</a>, odaberite <strong>Analyze existing code</strong> i prenesite svoj Emergent projekt.</p>
+<p class="mt-6"><a href="/compare/ai-app-builders/" class="text-blue-600 hover:underline">Usporedite Think4Ever s drugim AI graditeljima aplikacija</a></p>
 </section>

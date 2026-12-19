@@ -63,22 +63,22 @@ image: "/images/blog/ideas-integrated-systems-thumbnail.jpg"
 <p>Το Think4Ever λειτουργεί ως πλήρως ενορχηστρωμένη ομάδα μηχανικής AI σε διάφορα τμήματα της αγοράς:</p>
 <ul class="space-y-6 mt-6">
 <li>
-<h4 class="font-bold text-gray-900">Μεμονωμένοι χρήστες («Vibe Coding»)</h4>
+<h3 class="font-bold text-gray-900">Μεμονωμένοι χρήστες («Vibe Coding»)</h3>
 <p>Δημιουργία υψηλής ταχύτητας από ιδέες σε φυσική γλώσσα σε εφαρμογές που τρέχουν.</p>
 <p class="text-sm italic text-gray-500">Παράδειγμα: Δημιουργία εφαρμογής fitness με αυτόματη παραγωγή backend.</p>
 </li>
 <li>
-<h4 class="font-bold text-gray-900">Product Managers</h4>
+<h3 class="font-bold text-gray-900">Product Managers</h3>
 <p>Λειτουργικό πρωτότυπο απευθείας από τις επιχειρησιακές απαιτήσεις για επικύρωση ροών χωρίς sprints μηχανικής.</p>
 <p class="text-sm italic text-gray-500">Παράδειγμα: Επίδειξη ενός ζωντανού χαρακτηριστικού ανταμοιβών πιστότητας με λειτουργικό μοντέλο δεδομένων.</p>
 </li>
 <li>
-<h4 class="font-bold text-gray-900">Μικρές επιχειρήσεις</h4>
+<h3 class="font-bold text-gray-900">Μικρές επιχειρήσεις</h3>
 <p>Αυτοματοποίηση βασικών διαδικασιών με ελάχιστο κόστος.</p>
 <p class="text-sm italic text-gray-500">Παράδειγμα: Αυτοματοποίηση καταγραφής leads στα ακίνητα, που συνδέει φόρμες ιστού με εσωτερικά APIs.</p>
 </li>
 <li>
-<h4 class="font-bold text-gray-900">Συμβουλευτική και πρακτορεία</h4>
+<h3 class="font-bold text-gray-900">Συμβουλευτική και πρακτορεία</h3>
 <p>Κλιμακώσιμη μηχανή για την παράδοση σύνθετων προσαρμοσμένων λύσεων με υψηλότερα περιθώρια κέρδους.</p>
 <p class="text-sm italic text-gray-500">Παράδειγμα: Ανάληψη του βαρέος αρχιτεκτονικού φορτίου για προσαρμοσμένα συστήματα αποθεμάτων λιανικής.</p>
 </li>

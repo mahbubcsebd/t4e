@@ -1,5 +1,6 @@
 ---
 title: 'Come: aggiungere co-sviluppatori e collaboratori al suo progetto'
+seoTitle: "Aggiungere co-sviluppatori e collaboratori al suo progetto"
 date: '2026-10-08'
 description: 'Scopra come aggiungere i membri del team al suo account Think4Ever come utenti aziendali, con ruoli specifici e accesso ai progetti.'
 author: 'Sunil'
@@ -21,7 +22,7 @@ hideThumbnail: true
 <li>Vedono solo i progetti di cui sono proprietari o ai quali lei concede l'accesso.</li>
 </ul>
 
-<p class="mt-4">Utilizzi gli utenti aziendali per il suo team: sviluppatori, designer, tester e analisti di business. Per ingaggiare professionisti esterni, utilizzi il <a href="/it/marketplace/" class="text-blue-600 hover:underline">Think4Ever Marketplace</a>. Un freelance che accetta un contratto del Marketplace viene aggiunto automaticamente a questo stesso elenco di utenti, con il ruolo e i progetti stabiliti nel contratto.</p>
+<p class="mt-4">Utilizzi gli utenti aziendali per il suo team: sviluppatori, designer, tester e analisti di business. Per ingaggiare professionisti esterni, utilizzi il <a href="/it/marketplaces/" class="text-blue-600 hover:underline">Think4Ever Marketplace</a>. Un freelance che accetta un contratto del Marketplace viene aggiunto automaticamente a questo stesso elenco di utenti, con il ruolo e i progetti stabiliti nel contratto.</p>
 </section>
 
 <section>

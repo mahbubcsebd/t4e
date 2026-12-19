@@ -178,27 +178,27 @@ hideThumbnail: true
 
 <div class="space-y-6">
   <div>
-    <h4 class="font-bold text-gray-900 mb-2">Što je vizualizacija koda?</h4>
+    <h3 class="font-bold text-gray-900 mb-2">Što je vizualizacija koda?</h3>
     <p>Vizualizacija koda je prikaz strukture, ovisnosti, ponašanja ili arhitekture softvera kao vizualnog modela koji se može pregledati. Može uključivati karte datoteka, grafove ovisnosti, grafove poziva, runtime tragove, sekvencijske dijagrame i arhitekturne prikaze više razine.</p>
   </div>
   <div>
-    <h4 class="font-bold text-gray-900 mb-2">Koji je najbolji način vizualizacije velike baze koda?</h4>
+    <h3 class="font-bold text-gray-900 mb-2">Koji je najbolji način vizualizacije velike baze koda?</h3>
     <p>Počnite s konkretnim pitanjem i ograničenim područjem sustava. Koristite slojevite prikaze s pretraživanjem, filtriranjem i prodiranjem u dubinu. Izbjegavajte učitavanje svake datoteke i veze u jedan graf; potpunost bez hijerarhije obično stvara šum.</p>
   </div>
   <div>
-    <h4 class="font-bold text-gray-900 mb-2">Koja je razlika između grafa koda i arhitekturnog dijagrama?</h4>
+    <h3 class="font-bold text-gray-900 mb-2">Koja je razlika između grafa koda i arhitekturnog dijagrama?</h3>
     <p>Graf koda obično izvodi odnose iz pojedinosti implementacije poput importa, poziva ili paketa. Arhitekturni dijagram naglašava odgovornosti i granice na višoj razini. Najkorisniji su kada čitatelj može prelaziti među njima.</p>
   </div>
   <div>
-    <h4 class="font-bold text-gray-900 mb-2">Mogu li vizualizacije baze koda ostati aktualne automatski?</h4>
+    <h3 class="font-bold text-gray-900 mb-2">Mogu li vizualizacije baze koda ostati aktualne automatski?</h3>
     <p>Generirani prikazi mogu se osvježavati iz koda, konfiguracije ili dokaza iz izvođenja, ali „aktualno” također zahtijeva jasnoću o izvornoj reviziji i zadnjem pregledu. Poslovna namjera i granice sustava i dalje mogu trebati ljudsku potvrdu.</p>
   </div>
   <div>
-    <h4 class="font-bold text-gray-900 mb-2">Može li vizualizacija koda poboljšati rezultate AI kodiranja?</h4>
+    <h3 class="font-bold text-gray-900 mb-2">Može li vizualizacija koda poboljšati rezultate AI kodiranja?</h3>
     <p>Može pomoći kada je vizualizacija dio strukturiranog, pregledanog konteksta kojem AI alat može pristupiti. Sama statična slika nije dovoljna; agentima trebaju sljedivi odnosi, relevantna pravila i mogućnost dohvaćanja pravog konteksta za zadatak.</p>
   </div>
   <div>
-    <h4 class="font-bold text-gray-900 mb-2">Što bi alat za vizualizaciju baze koda trebao prikazati prije promjene?</h4>
+    <h3 class="font-bold text-gray-900 mb-2">Što bi alat za vizualizaciju baze koda trebao prikazati prije promjene?</h3>
     <p>Minimalno bi trebao prikazati relevantnu komponentu, njezine ovisnosti uzvodno i nizvodno, tijek rada koji se mijenja te testove ili pravila koja definiraju ispravno ponašanje. Točan prikaz ovisi o promjeni.</p>
   </div>
 </div>

@@ -1,5 +1,6 @@
 ---
 title: 'Näin teette ”vibe-coded”-sovelluksista tuotantovalmiita'
+date: '2026-10-15'
 seoTitle: "Näin teette ”vibe-coded”-sovelluksesta tuotantovalmiin"
 description: 'Auditoikaa tekoälysovellus tietoturvan, kokoonpanon, luotettavuuden, datan ja julkaisun osalta sekä korjatkaa puutteet ennen tuotantoon vientiä.'
 category: 'Kehitys'

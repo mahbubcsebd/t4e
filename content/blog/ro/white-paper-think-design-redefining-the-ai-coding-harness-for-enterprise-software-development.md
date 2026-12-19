@@ -1,7 +1,8 @@
 ---
 title: "Carte albă: Think Design - redefinirea harness-ului de programare AI pentru dezvoltarea de software la nivel de companie"
-seoTitle: "Ce lipsește harness-ului dumneavoastră de programare AI: contextul de design | Think4Ever"
+seoTitle: "Ce lipsește harness-ului de programare AI: designul"
 description: "Dezvoltarea ghidată de AI a mutat blocajul de la scrierea sintaxei la gestionarea contextului și la verificare. Vedeți cum Think Design ancorează execuția agentică în contracte de design."
+seoDescription: "AI-ul a mutat blocajul de la scrierea codului la gestionarea contextului și verificare. Vedeți cum ghidează Think Design agenții."
 date: "18 aprilie 2026"
 readTime: "8 min de citit"
 category: "Carte albă"
@@ -247,7 +248,7 @@ Prompt &mdash;&gt; [ Specificație de design și contracte de sistem ] &mdash;&g
 <div class="grid grid-cols-1 gap-4 md:hidden">
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-sm flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">Substratul principal de interacțiune</h4>
+<h3 class="text-sm font-bold text-gray-900">Substratul principal de interacțiune</h3>
 </div>
 <div class="flex flex-col gap-1">
 <span class="text-[10px] font-bold text-gray-400 uppercase tracking-wider">Harness centrat pe cod (tradițional)</span>
@@ -261,7 +262,7 @@ Prompt &mdash;&gt; [ Specificație de design și contracte de sistem ] &mdash;&g
 
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-sm flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">Faza de validare</h4>
+<h3 class="text-sm font-bold text-gray-900">Faza de validare</h3>
 </div>
 <div class="flex flex-col gap-1">
 <span class="text-[10px] font-bold text-gray-400 uppercase tracking-wider">Harness centrat pe cod (tradițional)</span>
@@ -275,7 +276,7 @@ Prompt &mdash;&gt; [ Specificație de design și contracte de sistem ] &mdash;&g
 
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-sm flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">Coerență arhitecturală</h4>
+<h3 class="text-sm font-bold text-gray-900">Coerență arhitecturală</h3>
 </div>
 <div class="flex flex-col gap-1">
 <span class="text-[10px] font-bold text-gray-400 uppercase tracking-wider">Harness centrat pe cod (tradițional)</span>
@@ -289,7 +290,7 @@ Prompt &mdash;&gt; [ Specificație de design și contracte de sistem ] &mdash;&g
 
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-sm flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">Eficiența refactorizării</h4>
+<h3 class="text-sm font-bold text-gray-900">Eficiența refactorizării</h3>
 </div>
 <div class="flex flex-col gap-1">
 <span class="text-[10px] font-bold text-gray-400 uppercase tracking-wider">Harness centrat pe cod (tradițional)</span>
@@ -303,7 +304,7 @@ Prompt &mdash;&gt; [ Specificație de design și contracte de sistem ] &mdash;&g
 
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-sm flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">Eficiența în token-uri</h4>
+<h3 class="text-sm font-bold text-gray-900">Eficiența în token-uri</h3>
 </div>
 <div class="flex flex-col gap-1">
 <span class="text-[10px] font-bold text-gray-400 uppercase tracking-wider">Harness centrat pe cod (tradițional)</span>
@@ -317,7 +318,7 @@ Prompt &mdash;&gt; [ Specificație de design și contracte de sistem ] &mdash;&g
 
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-sm flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">Maturitate pentru companii</h4>
+<h3 class="text-sm font-bold text-gray-900">Maturitate pentru companii</h3>
 </div>
 <div class="flex flex-col gap-1">
 <span class="text-[10px] font-bold text-gray-400 uppercase tracking-wider">Harness centrat pe cod (tradițional)</span>

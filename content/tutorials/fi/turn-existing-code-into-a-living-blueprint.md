@@ -1,5 +1,6 @@
 ---
 title: "Näin muutatte koodin eläväksi blueprintiksi"
+date: '2026-10-10'
 description: "Katsokaa, miten Think4Ever analysoi olemassa olevan tietovaraston ja luo kattavat suunnitteluartefaktit, jotka pysyvät ajan tasalla koodin kanssa."
 ---
 

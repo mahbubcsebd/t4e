@@ -1,5 +1,6 @@
 ---
 title: 'Anleitung: Vibe-gecodete Anwendungen produktionsreif machen'
+date: '2026-10-15'
 seoTitle: "Vibe-gecodete App produktionsreif machen (Checkliste)"
 description: 'Prüfen Sie KI-entwickelte Apps auf Sicherheit, Konfiguration, Zuverlässigkeit, Daten und Deployment – und schließen Sie Lücken vor dem Launch.'
 category: 'Entwicklung'

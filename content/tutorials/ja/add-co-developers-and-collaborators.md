@@ -21,7 +21,7 @@ hideThumbnail: true
 <li>自身が作成したプロジェクト、またはあなたがアクセス権を付与したプロジェクトのみを閲覧できます。</li>
 </ul>
 
-<p class="mt-4">自社のチームメンバー（開発者、デザイナー、テスター、ビジネスアナリスト）には企業ユーザーをご利用ください。外部タレントを採用する場合は<a href="/ja/marketplace/" class="text-blue-600 hover:underline">Think4Ever Marketplace</a>をご活用ください。Marketplaceの契約を承諾したフリーランスは、契約で設定されたロールと対象プロジェクトが付与された状態でこの同じユーザー一覧へ自動的に追加されます。</p>
+<p class="mt-4">自社のチームメンバー（開発者、デザイナー、テスター、ビジネスアナリスト）には企業ユーザーをご利用ください。外部タレントを採用する場合は<a href="/ja/marketplaces/" class="text-blue-600 hover:underline">Think4Ever Marketplace</a>をご活用ください。Marketplaceの契約を承諾したフリーランスは、契約で設定されたロールと対象プロジェクトが付与された状態でこの同じユーザー一覧へ自動的に追加されます。</p>
 </section>
 
 <section>

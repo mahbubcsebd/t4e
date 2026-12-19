@@ -99,6 +99,8 @@
     "docs": "Dokumentacija",
     "faq": "Česta pitanja",
     "faqDesc": "Često postavljana pitanja.",
+    "compare": "Usporedite AI graditelje aplikacija",
+    "compareDesc": "Think4Ever uz Lovable, Bolt, Replit i druge.",
     "tutorialsBack": "Natrag na vodiče",
     "recommendedTutorials": "Preporučeni vodiči",
     "pricing": "Cijene",
@@ -147,6 +149,10 @@
         "desc": "Prenesite svoj Emergent kôd na platformu Think4Ever"
       },
       "title": "Vodiči",
+      "howToUseMarketplace": {
+        "title": "Kako koristiti Marketplace",
+        "desc": "Angažirajte freelancere ili pronađite posao, korak po korak."
+      },
       "designInThink": {
         "title": "Dizajn u Thinku, kod u Claudeu",
         "desc": "Povežite Claude Code i izgradite svoj projekt"
@@ -2197,5 +2203,10 @@
     "changeLanguage": "Promijeni jezik u {language}",
     "closeMenu": "Zatvori izbornik",
     "openMenu": "Otvori izbornik"
+  },
+  "langBanner": {
+    "text": "Think4Ever je dostupan na hrvatskom.",
+    "action": "Pogledajte na hrvatskom",
+    "dismiss": "Zatvori"
   }
 }

@@ -1,6 +1,6 @@
 ---
 title: "Comment : transférer votre app Rocket.new vers Think4Ever"
-seoTitle: "Rocket.new ferme : transférer votre app Rocket.new vers Think4Ever"
+seoTitle: "Rocket.new ferme : transférez votre app vers Think4Ever"
 date: "2026-12-03"
 description: "Rocket.new ferme le 31 décembre 2026. Exportez votre code Rocket.new, publiez-le sur Think4Ever en HTTPS, conservez vos données Supabase puis faites-le évoluer."
 author: "Sunil"
@@ -617,4 +617,5 @@ hideThumbnail: true
 </div>
 </details>
 </div>
+<p class="mt-6"><a href="/compare/ai-app-builders/" class="text-blue-600 hover:underline">Comparer Think4Ever aux autres créateurs d'applications IA</a></p>
 </section>

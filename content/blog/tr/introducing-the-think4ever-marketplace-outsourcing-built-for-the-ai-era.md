@@ -2,6 +2,7 @@
 title: "Think4Ever Marketplace'i Tanıtıyoruz: Yapay Zekâ Çağı İçin Tasarlanmış Dış Kaynak Kullanımı"
 seoTitle: "Think4Ever Marketplace: Yapay Zekâ Çağı İçin Dış Kaynak"
 description: "Tek bir görevi ya da tüm projeyi Think4Ever içinde dış kaynağa verin. ThinkBrain ilanı yazar, teklifleri puanlar; işe aldığınız kişi depo paylaşımı olmadan başlar."
+seoDescription: "Bir görevi ya da tüm projeyi Think4Ever içinde dış kaynağa verin. ThinkBrain ilanı yazar, teklifleri puanlar; depo paylaşmanız gerekmez."
 date: "10 Kasım 2026"
 readTime: "7 dk okuma"
 category: "Ürün"
@@ -141,7 +142,7 @@ image: "/images/blog/think4ever-marketplace-thumbnail.jpg"
 <div class="grid grid-cols-1 gap-4 md:hidden">
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-[0_2px_12px_-3px_rgba(0,0,0,0.05)] flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">İş ilanları</h4>
+<h3 class="text-sm font-bold text-gray-900">İş ilanları</h3>
 <span class="text-[9px] font-bold text-zinc-400 bg-zinc-100 px-2 py-0.5 rounded">01</span>
 </div>
 <div class="flex flex-col gap-0.5">
@@ -155,7 +156,7 @@ image: "/images/blog/think4ever-marketplace-thumbnail.jpg"
 </div>
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-[0_2px_12px_-3px_rgba(0,0,0,0.05)] flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">Serbest çalışan seçimi</h4>
+<h3 class="text-sm font-bold text-gray-900">Serbest çalışan seçimi</h3>
 <span class="text-[9px] font-bold text-zinc-400 bg-zinc-100 px-2 py-0.5 rounded">02</span>
 </div>
 <div class="flex flex-col gap-0.5">
@@ -169,7 +170,7 @@ image: "/images/blog/think4ever-marketplace-thumbnail.jpg"
 </div>
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-[0_2px_12px_-3px_rgba(0,0,0,0.05)] flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">Onboarding</h4>
+<h3 class="text-sm font-bold text-gray-900">Onboarding</h3>
 <span class="text-[9px] font-bold text-zinc-400 bg-zinc-100 px-2 py-0.5 rounded">03</span>
 </div>
 <div class="flex flex-col gap-0.5">
@@ -183,7 +184,7 @@ image: "/images/blog/think4ever-marketplace-thumbnail.jpg"
 </div>
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-[0_2px_12px_-3px_rgba(0,0,0,0.05)] flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">Kontrol</h4>
+<h3 class="text-sm font-bold text-gray-900">Kontrol</h3>
 <span class="text-[9px] font-bold text-zinc-400 bg-zinc-100 px-2 py-0.5 rounded">04</span>
 </div>
 <div class="flex flex-col gap-0.5">
@@ -197,7 +198,7 @@ image: "/images/blog/think4ever-marketplace-thumbnail.jpg"
 </div>
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-[0_2px_12px_-3px_rgba(0,0,0,0.05)] flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">İşin fiyatlandırması</h4>
+<h3 class="text-sm font-bold text-gray-900">İşin fiyatlandırması</h3>
 <span class="text-[9px] font-bold text-zinc-400 bg-zinc-100 px-2 py-0.5 rounded">05</span>
 </div>
 <div class="flex flex-col gap-0.5">
@@ -211,7 +212,7 @@ image: "/images/blog/think4ever-marketplace-thumbnail.jpg"
 </div>
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-[0_2px_12px_-3px_rgba(0,0,0,0.05)] flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">Teslimat hızı</h4>
+<h3 class="text-sm font-bold text-gray-900">Teslimat hızı</h3>
 <span class="text-[9px] font-bold text-zinc-400 bg-zinc-100 px-2 py-0.5 rounded">06</span>
 </div>
 <div class="flex flex-col gap-0.5">

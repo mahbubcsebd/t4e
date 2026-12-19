@@ -3,6 +3,7 @@ title: "Útmutató: Az Anything-alkalmazás áthelyezése a Think4Ever-be"
 seoTitle: "Az Anything leáll: alkalmazás áthelyezése a Think4Ever-be"
 date: "2026-12-10"
 description: "Az Anything (korábbi nevén Create) leáll. Exportálja az alkalmazását, csatlakoztassa saját Neon Postgres-adatbázisát, tegye közzé HTTPS-sel, és módosítsa tovább itt."
+seoDescription: "Az Anything (korábban Create) leáll. Exportálja alkalmazását, csatlakoztassa saját Neon Postgres-adatbázisát, és tegye közzé HTTPS-sel."
 author: 'Sunil'
 category: "Migráció"
 readTime: "10 perc olvasás"
@@ -392,4 +393,5 @@ hideThumbnail: true
 </div>
 </details>
 </div>
+<p class="mt-6"><a href="/compare/ai-app-builders/" class="text-blue-600 hover:underline">Hasonlítsa össze a Think4Evert más MI-alkalmazásépítőkkel</a></p>
 </section>

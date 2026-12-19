@@ -1,6 +1,6 @@
 ---
 title: "O specificație, fiecare agent: unificarea ecosistemului agentic al dezvoltatorilor prin Think4Ever și MCP"
-seoTitle: "O specificație, fiecare agent: Think4Ever și MCP pentru agenții de programare"
+seoTitle: "O specificație pentru fiecare agent: Think4Ever și MCP"
 description: "Asistenții de programare AI s-au înmulțit. Aflați cum folosește Think4Ever Model Context Protocol (MCP) ca server universal de arhitectură pentru fiecare agent."
 date: "12 aprilie 2026"
 readTime: "6 min de citit"
@@ -151,7 +151,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 <div class="bg-gray-50 border border-gray-100 rounded-xl p-5 shadow-sm">
 <div class="flex items-center gap-2 mb-3">
 <span class="text-lg">⌨️</span>
-<h4 class="font-bold text-gray-900">Mediul de dezvoltare A: interfața din terminal, prin Claude Code</h4>
+<h3 class="font-bold text-gray-900">Mediul de dezvoltare A: interfața din terminal, prin Claude Code</h3>
 </div>
 <div class="space-y-3 text-sm font-mono bg-white border border-gray-100 rounded-lg p-4 break-words overflow-x-auto">
 <p class="text-primary font-semibold"><span class="text-gray-400">$</span> claude-code "Scaffold out our room checking and reservation microservices."</p>
@@ -168,7 +168,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 <div class="bg-gray-50 border border-gray-100 rounded-xl p-5 shadow-sm">
 <div class="flex items-center gap-2 mb-3">
 <span class="text-lg">🎨</span>
-<h4 class="font-bold text-gray-900">Mediul de dezvoltare B: spațiul de lucru IDE, prin Cursor</h4>
+<h3 class="font-bold text-gray-900">Mediul de dezvoltare B: spațiul de lucru IDE, prin Cursor</h3>
 </div>
 <div class="space-y-3 text-sm font-mono bg-white border border-gray-100 rounded-lg p-4 break-words overflow-x-auto">
 <p class="text-primary font-semibold"><span class="text-gray-400">Chat AI:</span> @think4ever-mcp Generate the frontend administration screens for our operational dashboard.</p>
@@ -192,7 +192,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 <div class="grid grid-cols-1 gap-4 md:hidden">
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-[0_2px_12px_-3px_rgba(0,0,0,0.05)] flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">Longevitatea contextului</h4>
+<h3 class="text-sm font-bold text-gray-900">Longevitatea contextului</h3>
 <span class="text-[9px] font-bold text-zinc-400 bg-zinc-100 px-2 py-0.5 rounded">01</span>
 </div>
 <div class="flex flex-col gap-0.5">
@@ -207,7 +207,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-[0_2px_12px_-3px_rgba(0,0,0,0.05)] flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">Interoperabilitate între instrumente</h4>
+<h3 class="text-sm font-bold text-gray-900">Interoperabilitate între instrumente</h3>
 <span class="text-[9px] font-bold text-zinc-400 bg-zinc-100 px-2 py-0.5 rounded">02</span>
 </div>
 <div class="flex flex-col gap-0.5">
@@ -222,7 +222,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-[0_2px_12px_-3px_rgba(0,0,0,0.05)] flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">Impunerea arhitecturii</h4>
+<h3 class="text-sm font-bold text-gray-900">Impunerea arhitecturii</h3>
 <span class="text-[9px] font-bold text-zinc-400 bg-zinc-100 px-2 py-0.5 rounded">03</span>
 </div>
 <div class="flex flex-col gap-0.5">
@@ -237,7 +237,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-[0_2px_12px_-3px_rgba(0,0,0,0.05)] flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">Eficiența consumului de token-uri</h4>
+<h3 class="text-sm font-bold text-gray-900">Eficiența consumului de token-uri</h3>
 <span class="text-[9px] font-bold text-zinc-400 bg-zinc-100 px-2 py-0.5 rounded">04</span>
 </div>
 <div class="flex flex-col gap-0.5">
@@ -252,7 +252,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-[0_2px_12px_-3px_rgba(0,0,0,0.05)] flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">Autonomia dezvoltatorilor</h4>
+<h3 class="text-sm font-bold text-gray-900">Autonomia dezvoltatorilor</h3>
 <span class="text-[9px] font-bold text-zinc-400 bg-zinc-100 px-2 py-0.5 rounded">05</span>
 </div>
 <div class="flex flex-col gap-0.5">

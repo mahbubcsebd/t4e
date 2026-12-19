@@ -2,6 +2,7 @@
 title: "Presentiamo il Think4Ever Marketplace: l'outsourcing pensato per l'era dell'AI"
 seoTitle: "Think4Ever Marketplace: outsourcing per l'era dell'AI"
 description: "Affidi all'esterno un task o un intero progetto in Think4Ever. ThinkBrain scrive l'annuncio e valuta le proposte; la persona incaricata parte senza condividere repository."
+seoDescription: "Affidi un task o un intero progetto in Think4Ever. ThinkBrain scrive l'annuncio e valuta le proposte, senza condividere repository."
 date: "10 novembre 2026"
 readTime: "7 min di lettura"
 category: "Prodotto"
@@ -141,7 +142,7 @@ image: "/images/blog/think4ever-marketplace-thumbnail.jpg"
 <div class="grid grid-cols-1 gap-4 md:hidden">
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-[0_2px_12px_-3px_rgba(0,0,0,0.05)] flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">Annunci di lavoro</h4>
+<h3 class="text-sm font-bold text-gray-900">Annunci di lavoro</h3>
 <span class="text-[9px] font-bold text-zinc-400 bg-zinc-100 px-2 py-0.5 rounded">01</span>
 </div>
 <div class="flex flex-col gap-0.5">
@@ -155,7 +156,7 @@ image: "/images/blog/think4ever-marketplace-thumbnail.jpg"
 </div>
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-[0_2px_12px_-3px_rgba(0,0,0,0.05)] flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">Scelta del freelance</h4>
+<h3 class="text-sm font-bold text-gray-900">Scelta del freelance</h3>
 <span class="text-[9px] font-bold text-zinc-400 bg-zinc-100 px-2 py-0.5 rounded">02</span>
 </div>
 <div class="flex flex-col gap-0.5">
@@ -169,7 +170,7 @@ image: "/images/blog/think4ever-marketplace-thumbnail.jpg"
 </div>
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-[0_2px_12px_-3px_rgba(0,0,0,0.05)] flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">Onboarding</h4>
+<h3 class="text-sm font-bold text-gray-900">Onboarding</h3>
 <span class="text-[9px] font-bold text-zinc-400 bg-zinc-100 px-2 py-0.5 rounded">03</span>
 </div>
 <div class="flex flex-col gap-0.5">
@@ -183,7 +184,7 @@ image: "/images/blog/think4ever-marketplace-thumbnail.jpg"
 </div>
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-[0_2px_12px_-3px_rgba(0,0,0,0.05)] flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">Controllo</h4>
+<h3 class="text-sm font-bold text-gray-900">Controllo</h3>
 <span class="text-[9px] font-bold text-zinc-400 bg-zinc-100 px-2 py-0.5 rounded">04</span>
 </div>
 <div class="flex flex-col gap-0.5">
@@ -197,7 +198,7 @@ image: "/images/blog/think4ever-marketplace-thumbnail.jpg"
 </div>
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-[0_2px_12px_-3px_rgba(0,0,0,0.05)] flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">Prezzo del lavoro</h4>
+<h3 class="text-sm font-bold text-gray-900">Prezzo del lavoro</h3>
 <span class="text-[9px] font-bold text-zinc-400 bg-zinc-100 px-2 py-0.5 rounded">05</span>
 </div>
 <div class="flex flex-col gap-0.5">
@@ -211,7 +212,7 @@ image: "/images/blog/think4ever-marketplace-thumbnail.jpg"
 </div>
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-[0_2px_12px_-3px_rgba(0,0,0,0.05)] flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">Velocità di consegna</h4>
+<h3 class="text-sm font-bold text-gray-900">Velocità di consegna</h3>
 <span class="text-[9px] font-bold text-zinc-400 bg-zinc-100 px-2 py-0.5 rounded">06</span>
 </div>
 <div class="flex flex-col gap-0.5">

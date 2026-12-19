@@ -1,5 +1,6 @@
 ---
 title: 'Sådan gør du vibe-kodede apps produktionsklare'
+date: '2026-10-15'
 seoTitle: "Gør en vibe-kodet app produktionsklar (tjekliste)"
 description: 'Gennemgå en AI-bygget app for sikkerhed, konfiguration, stabilitet, data og udrulning, og ret alle mangler før lancering med Produktionshærdning.'
 category: 'Udvikling'

@@ -63,22 +63,22 @@ image: "/images/blog/ideas-integrated-systems-thumbnail.jpg"
 <p>Think4Ever fonctionne comme une équipe d'ingénierie IA entièrement orchestrée à travers différents segments :</p>
 <ul class="space-y-6 mt-6">
 <li>
-<h4 class="font-bold text-gray-900">Utilisateurs individuels (« Vibe Coding »)</h4>
+<h3 class="font-bold text-gray-900">Utilisateurs individuels (« Vibe Coding »)</h3>
 <p>Création à grande vitesse d'idées en langage naturel vers des applications actives.</p>
 <p class="text-sm italic text-gray-500">Exemple : création d'une application de fitness avec génération automatisée du backend.</p>
 </li>
 <li>
-<h4 class="font-bold text-gray-900">Chefs de produit</h4>
+<h3 class="font-bold text-gray-900">Chefs de produit</h3>
 <p>Prototypage fonctionnel directement depuis les exigences métier pour valider les flux sans sprints d'ingénierie.</p>
 <p class="text-sm italic text-gray-500">Exemple : démonstration d'une fonctionnalité de fidélité en direct avec modèle de données opérationnel.</p>
 </li>
 <li>
-<h4 class="font-bold text-gray-900">Petites entreprises</h4>
+<h3 class="font-bold text-gray-900">Petites entreprises</h3>
 <p>Automatisation des processus clés avec un minimum de charge.</p>
 <p class="text-sm italic text-gray-500">Exemple : automatisation de la collecte de prospects immobiliers reliant formulaires web et API internes.</p>
 </li>
 <li>
-<h4 class="font-bold text-gray-900">Cabinets de conseil et agences</h4>
+<h3 class="font-bold text-gray-900">Cabinets de conseil et agences</h3>
 <p>Moteur évolutif pour livrer des solutions complexes sur mesure avec de meilleures marges.</p>
 <p class="text-sm italic text-gray-500">Exemple : prise en charge du gros œuvre architectural pour des systèmes d'inventaire retail personnalisés.</p>
 </li>

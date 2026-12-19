@@ -1,5 +1,6 @@
 ---
 title: "Guide: Bygg en applikation från intention i Think4Ever"
+date: '2026-10-10'
 description: "Lär dig hur du börjar från ett affärsmål och låter Think4Ever omvandla det till en levande blueprint för att designa vyer, planera bygget och köra appen."
 ---
 

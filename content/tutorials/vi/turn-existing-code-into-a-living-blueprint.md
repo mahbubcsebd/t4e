@@ -1,5 +1,6 @@
 ---
 title: "Hướng dẫn: Biến mã nguồn hiện có thành Bản Thiết Kế Sống"
+date: '2026-10-10'
 description: "Tìm hiểu cách Think4Ever phân tích kho mã nguồn hiện có và tạo bộ tài liệu thiết kế hoàn chỉnh luôn cập nhật đồng bộ cùng mã nguồn."
 ---
 

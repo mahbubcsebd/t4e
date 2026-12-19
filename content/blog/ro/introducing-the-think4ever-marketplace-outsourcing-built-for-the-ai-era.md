@@ -1,7 +1,8 @@
 ---
 title: "Vă prezentăm Think4Ever Marketplace: externalizare construită pentru era AI"
-seoTitle: "Think4Ever Marketplace: externalizare construită pentru era AI"
+seoTitle: "Think4Ever Marketplace: externalizare pentru era AI"
 description: "Externalizați o sarcină sau un proiect întreg în Think4Ever. ThinkBrain redactează anunțul și punctează propunerile; colaboratorul angajat începe în proiectul dumneavoastră, fără partajarea depozitului."
+seoDescription: "Externalizați o sarcină sau un proiect întreg în Think4Ever. ThinkBrain scrie anunțul și punctează propunerile, fără partajarea repository-ului."
 date: "10 noiembrie 2026"
 readTime: "7 min de citit"
 category: "Produs"
@@ -141,7 +142,7 @@ image: "/images/blog/think4ever-marketplace-thumbnail.jpg"
 <div class="grid grid-cols-1 gap-4 md:hidden">
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-[0_2px_12px_-3px_rgba(0,0,0,0.05)] flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">Anunțuri de job</h4>
+<h3 class="text-sm font-bold text-gray-900">Anunțuri de job</h3>
 <span class="text-[9px] font-bold text-zinc-400 bg-zinc-100 px-2 py-0.5 rounded">01</span>
 </div>
 <div class="flex flex-col gap-0.5">
@@ -155,7 +156,7 @@ image: "/images/blog/think4ever-marketplace-thumbnail.jpg"
 </div>
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-[0_2px_12px_-3px_rgba(0,0,0,0.05)] flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">Alegerea unui freelancer</h4>
+<h3 class="text-sm font-bold text-gray-900">Alegerea unui freelancer</h3>
 <span class="text-[9px] font-bold text-zinc-400 bg-zinc-100 px-2 py-0.5 rounded">02</span>
 </div>
 <div class="flex flex-col gap-0.5">
@@ -169,7 +170,7 @@ image: "/images/blog/think4ever-marketplace-thumbnail.jpg"
 </div>
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-[0_2px_12px_-3px_rgba(0,0,0,0.05)] flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">Integrare</h4>
+<h3 class="text-sm font-bold text-gray-900">Integrare</h3>
 <span class="text-[9px] font-bold text-zinc-400 bg-zinc-100 px-2 py-0.5 rounded">03</span>
 </div>
 <div class="flex flex-col gap-0.5">
@@ -183,7 +184,7 @@ image: "/images/blog/think4ever-marketplace-thumbnail.jpg"
 </div>
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-[0_2px_12px_-3px_rgba(0,0,0,0.05)] flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">Control</h4>
+<h3 class="text-sm font-bold text-gray-900">Control</h3>
 <span class="text-[9px] font-bold text-zinc-400 bg-zinc-100 px-2 py-0.5 rounded">04</span>
 </div>
 <div class="flex flex-col gap-0.5">
@@ -197,7 +198,7 @@ image: "/images/blog/think4ever-marketplace-thumbnail.jpg"
 </div>
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-[0_2px_12px_-3px_rgba(0,0,0,0.05)] flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">Prețuirea muncii</h4>
+<h3 class="text-sm font-bold text-gray-900">Prețuirea muncii</h3>
 <span class="text-[9px] font-bold text-zinc-400 bg-zinc-100 px-2 py-0.5 rounded">05</span>
 </div>
 <div class="flex flex-col gap-0.5">
@@ -211,7 +212,7 @@ image: "/images/blog/think4ever-marketplace-thumbnail.jpg"
 </div>
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-[0_2px_12px_-3px_rgba(0,0,0,0.05)] flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">Viteza de livrare</h4>
+<h3 class="text-sm font-bold text-gray-900">Viteza de livrare</h3>
 <span class="text-[9px] font-bold text-zinc-400 bg-zinc-100 px-2 py-0.5 rounded">06</span>
 </div>
 <div class="flex flex-col gap-0.5">

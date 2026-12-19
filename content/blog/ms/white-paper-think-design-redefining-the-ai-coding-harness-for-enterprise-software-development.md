@@ -1,7 +1,8 @@
 ---
 title: "Kertas Putih: Think Design - Mentakrifkan Semula Harness Pengekodan AI untuk Pembangunan Perisian Perusahaan"
-seoTitle: "Apa yang Tiada pada Harness Pengekodan AI Anda: Konteks Reka Bentuk | Think4Ever"
+seoTitle: "Apa yang Tiada pada Harness AI Anda: Konteks Reka Bentuk"
 description: "Pembangunan dipacu AI mengalihkan kesesakan daripada menulis sintaks kepada pengurusan konteks dan pengesahan. Lihat cara Think Design mengasaskan pelaksanaan agentik pada kontrak reka bentuk."
+seoDescription: "AI mengalihkan kesesakan daripada menulis kod kepada pengurusan konteks dan pengesahan. Lihat cara Think Design memandu ejen dengan kontrak reka bentuk."
 date: "18 April 2026"
 readTime: "8 min bacaan"
 category: "Kertas putih"
@@ -247,7 +248,7 @@ Gesaan &mdash;&gt; [ Spesifikasi Reka Bentuk & Kontrak Sistem ] &mdash;&gt; [ Pe
 <div class="grid grid-cols-1 gap-4 md:hidden">
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-sm flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">Substrat Interaksi Utama</h4>
+<h3 class="text-sm font-bold text-gray-900">Substrat Interaksi Utama</h3>
 </div>
 <div class="flex flex-col gap-1">
 <span class="text-[10px] font-bold text-gray-400 uppercase tracking-wider">Harness Berpusatkan Kod (Tradisional)</span>
@@ -261,7 +262,7 @@ Gesaan &mdash;&gt; [ Spesifikasi Reka Bentuk & Kontrak Sistem ] &mdash;&gt; [ Pe
 
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-sm flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">Fasa Pengesahan</h4>
+<h3 class="text-sm font-bold text-gray-900">Fasa Pengesahan</h3>
 </div>
 <div class="flex flex-col gap-1">
 <span class="text-[10px] font-bold text-gray-400 uppercase tracking-wider">Harness Berpusatkan Kod (Tradisional)</span>
@@ -275,7 +276,7 @@ Gesaan &mdash;&gt; [ Spesifikasi Reka Bentuk & Kontrak Sistem ] &mdash;&gt; [ Pe
 
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-sm flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">Koheren Seni Bina</h4>
+<h3 class="text-sm font-bold text-gray-900">Koheren Seni Bina</h3>
 </div>
 <div class="flex flex-col gap-1">
 <span class="text-[10px] font-bold text-gray-400 uppercase tracking-wider">Harness Berpusatkan Kod (Tradisional)</span>
@@ -289,7 +290,7 @@ Gesaan &mdash;&gt; [ Spesifikasi Reka Bentuk & Kontrak Sistem ] &mdash;&gt; [ Pe
 
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-sm flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">Kecekapan Pemfaktoran Semula</h4>
+<h3 class="text-sm font-bold text-gray-900">Kecekapan Pemfaktoran Semula</h3>
 </div>
 <div class="flex flex-col gap-1">
 <span class="text-[10px] font-bold text-gray-400 uppercase tracking-wider">Harness Berpusatkan Kod (Tradisional)</span>
@@ -303,7 +304,7 @@ Gesaan &mdash;&gt; [ Spesifikasi Reka Bentuk & Kontrak Sistem ] &mdash;&gt; [ Pe
 
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-sm flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">Kecekapan Token</h4>
+<h3 class="text-sm font-bold text-gray-900">Kecekapan Token</h3>
 </div>
 <div class="flex flex-col gap-1">
 <span class="text-[10px] font-bold text-gray-400 uppercase tracking-wider">Harness Berpusatkan Kod (Tradisional)</span>
@@ -317,7 +318,7 @@ Gesaan &mdash;&gt; [ Spesifikasi Reka Bentuk & Kontrak Sistem ] &mdash;&gt; [ Pe
 
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-sm flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">Kesediaan Perusahaan</h4>
+<h3 class="text-sm font-bold text-gray-900">Kesediaan Perusahaan</h3>
 </div>
 <div class="flex flex-col gap-1">
 <span class="text-[10px] font-bold text-gray-400 uppercase tracking-wider">Harness Berpusatkan Kod (Tradisional)</span>

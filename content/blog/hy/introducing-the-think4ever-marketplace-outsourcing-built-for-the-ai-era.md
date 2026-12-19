@@ -1,7 +1,8 @@
 ---
 title: "Ներկայացնում ենք Think4Ever Marketplace-ը. աութսորսինգ, ստեղծված AI-ի դարաշրջանի համար"
-seoTitle: "Think4Ever Marketplace. աութսորսինգ, ստեղծված AI-ի դարաշրջանի համար"
+seoTitle: "Think4Ever Marketplace. աութսորսինգ AI-ի դարաշրջանում"
 description: "Աութսորսեք առաջադրանք կամ ամբողջ նախագիծ Think4Ever-ի ներսում։ ThinkBrain-ը գրում է աշխատանքի հայտարարությունը և գնահատում առաջարկները. Ձեր վարձածը սկսում է Ձեր նախագծում՝ առանց repo կիսելու։"
+seoDescription: "Պատվիրակեք առաջադրանք կամ ամբողջ նախագիծ Think4Ever-ում։ ThinkBrain-ը գրում է հայտարարությունը և գնահատում առաջարկները՝ առանց repo կիսելու։"
 date: "10 նոյեմբերի, 2026 թ."
 readTime: "7 րոպե ընթերցանություն"
 category: "Ապրանք"
@@ -141,7 +142,7 @@ image: "/images/blog/think4ever-marketplace-thumbnail.jpg"
 <div class="grid grid-cols-1 gap-4 md:hidden">
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-[0_2px_12px_-3px_rgba(0,0,0,0.05)] flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">Աշխատանքի հայտարարություններ</h4>
+<h3 class="text-sm font-bold text-gray-900">Աշխատանքի հայտարարություններ</h3>
 <span class="text-[9px] font-bold text-zinc-400 bg-zinc-100 px-2 py-0.5 rounded">01</span>
 </div>
 <div class="flex flex-col gap-0.5">
@@ -155,7 +156,7 @@ image: "/images/blog/think4ever-marketplace-thumbnail.jpg"
 </div>
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-[0_2px_12px_-3px_rgba(0,0,0,0.05)] flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">Ֆրիլանսերի ընտրություն</h4>
+<h3 class="text-sm font-bold text-gray-900">Ֆրիլանսերի ընտրություն</h3>
 <span class="text-[9px] font-bold text-zinc-400 bg-zinc-100 px-2 py-0.5 rounded">02</span>
 </div>
 <div class="flex flex-col gap-0.5">
@@ -169,7 +170,7 @@ image: "/images/blog/think4ever-marketplace-thumbnail.jpg"
 </div>
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-[0_2px_12px_-3px_rgba(0,0,0,0.05)] flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">Ինտեգրում</h4>
+<h3 class="text-sm font-bold text-gray-900">Ինտեգրում</h3>
 <span class="text-[9px] font-bold text-zinc-400 bg-zinc-100 px-2 py-0.5 rounded">03</span>
 </div>
 <div class="flex flex-col gap-0.5">
@@ -183,7 +184,7 @@ image: "/images/blog/think4ever-marketplace-thumbnail.jpg"
 </div>
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-[0_2px_12px_-3px_rgba(0,0,0,0.05)] flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">Վերահսկողություն</h4>
+<h3 class="text-sm font-bold text-gray-900">Վերահսկողություն</h3>
 <span class="text-[9px] font-bold text-zinc-400 bg-zinc-100 px-2 py-0.5 rounded">04</span>
 </div>
 <div class="flex flex-col gap-0.5">
@@ -197,7 +198,7 @@ image: "/images/blog/think4ever-marketplace-thumbnail.jpg"
 </div>
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-[0_2px_12px_-3px_rgba(0,0,0,0.05)] flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">Աշխատանքի գնագոյացում</h4>
+<h3 class="text-sm font-bold text-gray-900">Աշխատանքի գնագոյացում</h3>
 <span class="text-[9px] font-bold text-zinc-400 bg-zinc-100 px-2 py-0.5 rounded">05</span>
 </div>
 <div class="flex flex-col gap-0.5">
@@ -211,7 +212,7 @@ image: "/images/blog/think4ever-marketplace-thumbnail.jpg"
 </div>
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-[0_2px_12px_-3px_rgba(0,0,0,0.05)] flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">Մատակարարման արագություն</h4>
+<h3 class="text-sm font-bold text-gray-900">Մատակարարման արագություն</h3>
 <span class="text-[9px] font-bold text-zinc-400 bg-zinc-100 px-2 py-0.5 rounded">06</span>
 </div>
 <div class="flex flex-col gap-0.5">

@@ -4,7 +4,7 @@ import JsonLd from '@/components/JsonLd';
 import { buildHomeLd } from '@/lib/jsonLd';
 import { getDictionary } from '@/lib/i18n/dictionaries';
 import Footer from '@/components/layout/Footer';
-import LangAutoRedirect from '@/components/layout/LangAutoRedirect';
+import LangBanner from '@/components/layout/LangBanner';
 import Header from '@/components/layout/Header';
 import CoherenceSection from '@/components/sections/home/CoherenceSection';
 import ContextGapSection from '@/components/sections/home/ContextGapSection';
@@ -26,7 +26,6 @@ export default async function Home({ params }) {
   const { lang = "en" } = (await params) ?? {};
   return (
     <div className="min-h-screen flex flex-col bg-background">
-      <LangAutoRedirect />
       <JsonLd data={buildHomeLd({ description: getDictionary(lang).layout?.metaDesc })} />
       <Header />
       <main className="home-clean flex-grow">
@@ -50,6 +49,7 @@ export default async function Home({ params }) {
       </main>
       <Footer />
       <StickyStartBar />
+      <LangBanner lang={lang} />
     </div>
   );
 }

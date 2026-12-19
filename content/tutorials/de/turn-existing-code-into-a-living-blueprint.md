@@ -1,5 +1,7 @@
 ---
 title: "Anleitung: Bestehenden Code in einen lebendigen Bauplan verwandeln"
+seoTitle: "Bestehenden Code in einen lebendigen Bauplan verwandeln"
+date: '2026-10-10'
 description: "Erfahren Sie, wie Think4Ever Ihr bestehendes Repository analysiert und vollständige Design-Artefakte erzeugt, die mit dem Code synchron bleiben."
 ---
 

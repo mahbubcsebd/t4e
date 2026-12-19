@@ -1,8 +1,9 @@
 ---
 title: 'How to: Move Your Rocket.new App to Think4Ever'
-seoTitle: 'Rocket.new Is Closing: How to Move Your Rocket.new App to Think4Ever'
+seoTitle: "Rocket.new Is Closing: Move Your App to Think4Ever"
 date: '2026-12-03'
 description: 'Rocket.new closes on Dec 31, 2026. Export your Rocket.new code, publish it on Think4Ever with HTTPS, keep your Supabase data, then change, test and run your app.'
+seoDescription: "Rocket.new closes on Dec 31, 2026. Export your code, publish it on Think4Ever with HTTPS, keep your Supabase data, then change, test and run your app."
 author: 'Sunil'
 category: 'Migration'
 readTime: '10 min read'
@@ -617,4 +618,5 @@ hideThumbnail: true
 </div>
 </details>
 </div>
+<p class="mt-6"><a href="/compare/ai-app-builders/" class="text-blue-600 hover:underline">Compare Think4Ever with other AI app builders</a></p>
 </section>

@@ -1,6 +1,7 @@
 ---
 title: "Think4Ever: trasformare le idee in sistemi integrati. Subito"
 description: "Con gli agenti di codifica IA ovunque, il collo di bottiglia è l'integrità architetturale. Think4Ever la affronta con un protocollo Design-First prima del codice."
+seoDescription: "Con agenti di codifica ovunque, il collo di bottiglia è l'architettura. Think4Ever la affronta partendo dal design, prima del codice."
 date: "20 marzo 2026"
 readTime: "9 min di lettura"
 category: "Engineering"
@@ -63,22 +64,22 @@ image: "/images/blog/ideas-integrated-systems-thumbnail.jpg"
 <p>Think4Ever funziona come un team di ingegneria IA completamente orchestrato in diversi segmenti:</p>
 <ul class="space-y-6 mt-6">
 <li>
-<h4 class="font-bold text-gray-900">Utenti individuali («vibe coding»)</h4>
+<h3 class="font-bold text-gray-900">Utenti individuali («vibe coding»)</h3>
 <p>Creazione ad alta velocità, da idee in linguaggio naturale ad app in esecuzione.</p>
 <p class="text-sm italic text-gray-500">Esempio: creare un'app di fitness con generazione automatica del backend.</p>
 </li>
 <li>
-<h4 class="font-bold text-gray-900">Product manager</h4>
+<h3 class="font-bold text-gray-900">Product manager</h3>
 <p>Prototipazione funzionale direttamente dai requisiti di business per convalidare i flussi senza sprint di ingegneria.</p>
 <p class="text-sm italic text-gray-500">Esempio: mostrare dal vivo una funzione di premi fedeltà con un modello dei dati funzionante.</p>
 </li>
 <li>
-<h4 class="font-bold text-gray-900">Piccole imprese</h4>
+<h3 class="font-bold text-gray-900">Piccole imprese</h3>
 <p>Automazione dei processi principali con un impegno minimo.</p>
 <p class="text-sm italic text-gray-500">Esempio: automazione dell'acquisizione di lead immobiliari, con moduli web collegati alle API interne.</p>
 </li>
 <li>
-<h4 class="font-bold text-gray-900">Consulenza e agenzie</h4>
+<h3 class="font-bold text-gray-900">Consulenza e agenzie</h3>
 <p>Motore scalabile per realizzare soluzioni personalizzate complesse con margini più elevati.</p>
 <p class="text-sm italic text-gray-500">Esempio: svolgere il lavoro architetturale più impegnativo per sistemi di inventario retail su misura.</p>
 </li>

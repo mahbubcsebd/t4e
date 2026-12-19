@@ -247,7 +247,7 @@ Prompt &mdash;&gt; [ Designspecifikation & systemkontrakt ] &mdash;&gt; [ Arkite
 <div class="grid grid-cols-1 gap-4 md:hidden">
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-sm flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">Primärt interaktionsunderlag</h4>
+<h3 class="text-sm font-bold text-gray-900">Primärt interaktionsunderlag</h3>
 </div>
 <div class="flex flex-col gap-1">
 <span class="text-[10px] font-bold text-gray-400 uppercase tracking-wider">Kodcentrerad harness (traditionell)</span>
@@ -261,7 +261,7 @@ Prompt &mdash;&gt; [ Designspecifikation & systemkontrakt ] &mdash;&gt; [ Arkite
 
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-sm flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">Valideringsfas</h4>
+<h3 class="text-sm font-bold text-gray-900">Valideringsfas</h3>
 </div>
 <div class="flex flex-col gap-1">
 <span class="text-[10px] font-bold text-gray-400 uppercase tracking-wider">Kodcentrerad harness (traditionell)</span>
@@ -275,7 +275,7 @@ Prompt &mdash;&gt; [ Designspecifikation & systemkontrakt ] &mdash;&gt; [ Arkite
 
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-sm flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">Arkitekturell koherens</h4>
+<h3 class="text-sm font-bold text-gray-900">Arkitekturell koherens</h3>
 </div>
 <div class="flex flex-col gap-1">
 <span class="text-[10px] font-bold text-gray-400 uppercase tracking-wider">Kodcentrerad harness (traditionell)</span>
@@ -289,7 +289,7 @@ Prompt &mdash;&gt; [ Designspecifikation & systemkontrakt ] &mdash;&gt; [ Arkite
 
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-sm flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">Refaktoreringseffektivitet</h4>
+<h3 class="text-sm font-bold text-gray-900">Refaktoreringseffektivitet</h3>
 </div>
 <div class="flex flex-col gap-1">
 <span class="text-[10px] font-bold text-gray-400 uppercase tracking-wider">Kodcentrerad harness (traditionell)</span>
@@ -303,7 +303,7 @@ Prompt &mdash;&gt; [ Designspecifikation & systemkontrakt ] &mdash;&gt; [ Arkite
 
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-sm flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">Tokeneffektivitet</h4>
+<h3 class="text-sm font-bold text-gray-900">Tokeneffektivitet</h3>
 </div>
 <div class="flex flex-col gap-1">
 <span class="text-[10px] font-bold text-gray-400 uppercase tracking-wider">Kodcentrerad harness (traditionell)</span>
@@ -317,7 +317,7 @@ Prompt &mdash;&gt; [ Designspecifikation & systemkontrakt ] &mdash;&gt; [ Arkite
 
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-sm flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">Företagsmognad</h4>
+<h3 class="text-sm font-bold text-gray-900">Företagsmognad</h3>
 </div>
 <div class="flex flex-col gap-1">
 <span class="text-[10px] font-bold text-gray-400 uppercase tracking-wider">Kodcentrerad harness (traditionell)</span>

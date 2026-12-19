@@ -99,6 +99,8 @@
     "docs": "Tài liệu",
     "faq": "Câu hỏi thường gặp",
     "faqDesc": "Các câu hỏi thường gặp.",
+    "compare": "So sánh công cụ tạo ứng dụng AI",
+    "compareDesc": "Think4Ever bên cạnh Lovable, Bolt, Replit và các công cụ khác.",
     "tutorialsBack": "Quay lại Hướng dẫn",
     "recommendedTutorials": "Hướng dẫn đề xuất",
     "pricing": "Bảng giá",
@@ -147,6 +149,10 @@
         "desc": "Đưa mã Emergent của bạn vào nền tảng Think4Ever"
       },
       "title": "Hướng dẫn",
+      "howToUseMarketplace": {
+        "title": "Cách sử dụng Marketplace",
+        "desc": "Thuê freelancer hoặc tìm việc, theo từng bước."
+      },
       "designInThink": {
         "title": "Thiết kế trên Think, lập trình trên Claude",
         "desc": "Kết nối Claude Code và xây dựng dự án"
@@ -196,7 +202,7 @@
     "eyebrow": "Mã nguồn kế thừa hoặc mã nguồn do AI tạo ra sẽ để lại những điểm mù không ai nhìn thấy.",
     "titlePrefix": "Thấu hiểu hệ thống. ",
     "titleHighlight": "Thay đổi đầy tự tin.",
-    "subtitle": "Biến một codebase thành bản đồ hệ thống dùng chung có thể rà soát chỉ trong vài phút—sau đó giữ mọi thay đổi đồng nhất với ý định kinh doanh.",
+    "subtitle": "Phát triển theo đặc tả từ một bản thiết kế sống: biến một codebase thành bản đồ hệ thống dùng chung có thể rà soát chỉ trong vài phút, sau đó giữ mọi thay đổi đồng nhất với ý định kinh doanh.",
     "ctaPrimary": "Phân tích dự án →",
     "ctaSecondary": "Xem bản demo ↗",
     "micro": "Không cần thẻ tín dụng · Giữ nguyên các công cụ lập trình hiện có",
@@ -321,7 +327,7 @@
   },
   "howItWorks": {
     "eyebrow": "Cách hoạt động",
-    "title": "Kết nối. Rà soát.",
+    "title": "Phát triển theo đặc tả: kết nối, rà soát,",
     "step1Num": "BƯỚC 1",
     "step1Title": "Kết nối",
     "step1Desc": "Liên kết kho lưu trữ hoặc tải lên một dự án.",
@@ -331,7 +337,7 @@
     "step3Num": "BƯỚC 3",
     "step3Title": "Thay đổi",
     "step3Desc": "Xây dựng ngay trong Think4Ever hoặc đưa ngữ cảnh đã phê duyệt sang agent lập trình.",
-    "titleHighlight": "Thay đổi."
+    "titleHighlight": "thay đổi."
   },
   "demo": {
     "eyebrow": "Xem sản phẩm",
@@ -412,11 +418,11 @@
     "heroEyebrow": "Mã nguồn → Thiết kế",
     "heroTitlePrefix": "Thấu hiểu và trực quan hóa mọi codebase ",
     "heroTitleHighlight": "chỉ trong vài phút.",
-    "heroSubtitle": "Biến các tệp mã thành bản đồ hệ thống dùng chung—gồm kiến trúc, quy trình làm việc, phụ thuộc và quy tắc nghiệp vụ—trước khi bất kỳ ai sửa mã.",
+    "heroSubtitle": "Tạo sơ đồ kiến trúc từ mã nguồn: biến các tệp mã thành bản đồ hệ thống dùng chung—gồm kiến trúc, quy trình làm việc, phụ thuộc và quy tắc nghiệp vụ—trước khi bất kỳ ai sửa mã.",
     "heroCtaPrimary": "Bắt đầu miễn phí →",
     "heroCtaSecondary": "Xem video demo sản phẩm ↗",
     "seeSystemEyebrow": "Nhìn thấy hệ thống",
-    "seeSystemTitle": "Nhìn thấy toàn hệ thống—không chỉ thêm một bản tóm tắt mã nguồn.",
+    "seeSystemTitle": "Nhìn hệ thống qua sơ đồ kiến trúc sống, không chỉ thêm một bản tóm tắt mã nguồn.",
     "seeSystemSubtitle": "Think4Ever kết nối cấu trúc và hành vi nằm rải rác khắp kho lưu trữ thành một mô hình duy nhất có thể rà soát.",
     "seeSystemLinkText": "Tìm hiểu những gì sơ đồ trực quan hóa codebase hiệu quả cần thể hiện",
     "seeSystemList": [
@@ -449,16 +455,16 @@
     "coherenceObjectiveTag": "Mục tiêu đã duyệt",
     "coherenceObjective": "Các khoản hoàn tiền vẫn có thể được xem xét và hiển thị cho khách hàng.",
     "coherenceBadge": "Bản thiết kế đã duyệt",
-    "metaTitle": "Phát triển theo đặc tả: Claude Code, Codex, Cursor | Think4Ever",
+    "metaTitle": "Phát triển theo đặc tả với Claude Code, Codex và Cursor",
     "metaDesc": "Biến ý định kinh doanh đã phê duyệt thành đặc tả sống, rồi xây dựng bằng Think4Ever hoặc agent lập trình riêng của quý vị thông qua giao thức Think MCP.",
     "heroEyebrow": "Thiết kế → Mã nguồn",
     "heroTitlePrefix": "Biến ý định đã phê duyệt thành ",
     "heroTitleHighlight": "triển khai nhất quán.",
-    "heroSubtitle": "Định nghĩa những điều phải đúng, rà soát cùng người chịu trách nhiệm, rồi xây dựng trên ngữ cảnh dùng chung.",
+    "heroSubtitle": "Phát triển theo đặc tả cho đội ngũ: định nghĩa những điều phải đúng, rà soát cùng người chịu trách nhiệm, rồi xây dựng trên ngữ cảnh dùng chung.",
     "heroCtaPrimary": "Bắt đầu miễn phí →",
     "heroCtaSecondary": "Xem video demo sản phẩm ↗",
     "coherenceEyebrow": "Tính nhất quán",
-    "coherenceTitle": "Agent cần nhiều hơn một câu lệnh prompt.",
+    "coherenceTitle": "Phát triển theo đặc tả mang đến cho agent nhiều hơn một câu prompt.",
     "coherenceSubtitle": "Hãy cung cấp cho chúng quy tắc đã phê duyệt, các mối quan hệ và tiêu chí nghiệm thu trước khi bắt đầu triển khai.",
     "coherenceList": [
       "Rà soát mục tiêu và quy tắc nghiệp vụ",
@@ -2197,5 +2203,10 @@
     "changeLanguage": "Đổi ngôn ngữ sang {language}",
     "closeMenu": "Đóng menu",
     "openMenu": "Mở menu"
+  },
+  "langBanner": {
+    "text": "Think4Ever có phiên bản tiếng Việt.",
+    "action": "Xem bằng tiếng Việt",
+    "dismiss": "Đóng"
   }
 }

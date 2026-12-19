@@ -1,6 +1,8 @@
 ---
 title: "Cara: Bina Aplikasi daripada Hasrat dalam Think4Ever"
+date: '2026-10-10'
 description: "Ketahui cara bermula daripada hasil perniagaan dan biarkan Think4Ever menukarnya menjadi Blueprint Hidup untuk mereka bentuk skrin, merancang pembinaan dan menjalankan aplikasi."
+seoDescription: "Mulakan daripada hasil perniagaan dan biarkan Think4Ever menukarnya menjadi Blueprint Hidup: reka bentuk skrin, pelan pembinaan dan aplikasi."
 ---
 
 <section>

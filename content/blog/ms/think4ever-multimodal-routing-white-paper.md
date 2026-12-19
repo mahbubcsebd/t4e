@@ -1,6 +1,7 @@
 ---
 title: "Kertas Putih Penghalaan Multimodal Think4Ever"
 description: "Kertas putih ini membincangkan kelebihan ekonomi dan teknikal penghalaan multimodal Think4Ever: orkestrasi khusus tugas yang meningkatkan hasil kredit dan mengurangkan kos token."
+seoDescription: "Kertas putih: cara penghalaan multimodal Think4Ever menghantar setiap tugas ke model yang sesuai, meningkatkan hasil kredit dan mengurangkan kos token."
 date: "26 Ogos 2026"
 readTime: "8 min bacaan"
 category: "Kertas putih"

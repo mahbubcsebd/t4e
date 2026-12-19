@@ -1,8 +1,9 @@
 ---
 title: 'Как перенести приложение Rocket.new в Think4Ever'
-seoTitle: 'Rocket.new закрывается: как перенести приложение в Think4Ever'
+seoTitle: "Rocket.new закрывается: перенесите приложение в Think4Ever"
 date: '2026-12-03'
 description: 'Rocket.new закрывается 31 декабря 2026 года. Экспортируйте код из Rocket.new, опубликуйте его в Think4Ever с HTTPS, сохраните данные Supabase, затем меняйте, тестируйте и запускайте приложение.'
+seoDescription: "Rocket.new закрывается 31 декабря 2026 года. Экспортируйте код, опубликуйте его в Think4Ever с HTTPS и сохраните данные Supabase."
 author: 'Sunil'
 category: 'Миграция'
 readTime: '10 мин чтения'
@@ -617,4 +618,5 @@ hideThumbnail: true
 </div>
 </details>
 </div>
+<p class="mt-6"><a href="/compare/ai-app-builders/" class="text-blue-600 hover:underline">Сравните Think4Ever с другими AI-конструкторами приложений</a></p>
 </section>

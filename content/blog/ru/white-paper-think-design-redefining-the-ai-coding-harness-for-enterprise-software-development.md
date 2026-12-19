@@ -2,6 +2,7 @@
 title: "White paper: Think Design — новое определение каркаса ИИ для кода в корпоративной разработке ПО"
 seoTitle: "Чего не хватает вашему каркасу ИИ для кода: контекст дизайна"
 description: "ИИ-разработка перенесла узкое место с написания синтаксиса на управление контекстом и верификацию. Как Think Design опирает агентное выполнение на контракты дизайна."
+seoDescription: "ИИ перенёс узкое место с написания кода на управление контекстом и проверку. Как Think Design опирает агентов на контракты дизайна."
 date: "18 апреля 2026 г."
 readTime: "8 мин чтения"
 category: "White paper"
@@ -247,7 +248,7 @@ image: "/images/blog/white-paper-think-design-thumbnail.jpg"
 <div class="grid grid-cols-1 gap-4 md:hidden">
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-sm flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">Основа взаимодействия</h4>
+<h3 class="text-sm font-bold text-gray-900">Основа взаимодействия</h3>
 </div>
 <div class="flex flex-col gap-1">
 <span class="text-[10px] font-bold text-gray-400 uppercase tracking-wider">Каркас, ориентированный на код (традиционный)</span>
@@ -261,7 +262,7 @@ image: "/images/blog/white-paper-think-design-thumbnail.jpg"
 
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-sm flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">Фаза проверки</h4>
+<h3 class="text-sm font-bold text-gray-900">Фаза проверки</h3>
 </div>
 <div class="flex flex-col gap-1">
 <span class="text-[10px] font-bold text-gray-400 uppercase tracking-wider">Каркас, ориентированный на код (традиционный)</span>
@@ -275,7 +276,7 @@ image: "/images/blog/white-paper-think-design-thumbnail.jpg"
 
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-sm flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">Архитектурная согласованность</h4>
+<h3 class="text-sm font-bold text-gray-900">Архитектурная согласованность</h3>
 </div>
 <div class="flex flex-col gap-1">
 <span class="text-[10px] font-bold text-gray-400 uppercase tracking-wider">Каркас, ориентированный на код (традиционный)</span>
@@ -289,7 +290,7 @@ image: "/images/blog/white-paper-think-design-thumbnail.jpg"
 
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-sm flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">Эффективность рефакторинга</h4>
+<h3 class="text-sm font-bold text-gray-900">Эффективность рефакторинга</h3>
 </div>
 <div class="flex flex-col gap-1">
 <span class="text-[10px] font-bold text-gray-400 uppercase tracking-wider">Каркас, ориентированный на код (традиционный)</span>
@@ -303,7 +304,7 @@ image: "/images/blog/white-paper-think-design-thumbnail.jpg"
 
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-sm flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">Эффективность расхода токенов</h4>
+<h3 class="text-sm font-bold text-gray-900">Эффективность расхода токенов</h3>
 </div>
 <div class="flex flex-col gap-1">
 <span class="text-[10px] font-bold text-gray-400 uppercase tracking-wider">Каркас, ориентированный на код (традиционный)</span>
@@ -317,7 +318,7 @@ image: "/images/blog/white-paper-think-design-thumbnail.jpg"
 
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-sm flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">Готовность для предприятий</h4>
+<h3 class="text-sm font-bold text-gray-900">Готовность для предприятий</h3>
 </div>
 <div class="flex flex-col gap-1">
 <span class="text-[10px] font-bold text-gray-400 uppercase tracking-wider">Каркас, ориентированный на код (традиционный)</span>

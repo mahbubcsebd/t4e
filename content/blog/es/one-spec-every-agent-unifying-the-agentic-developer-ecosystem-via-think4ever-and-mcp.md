@@ -151,7 +151,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 <div class="bg-gray-50 border border-gray-100 rounded-xl p-5 shadow-sm">
 <div class="flex items-center gap-2 mb-3">
 <span class="text-lg">⌨️</span>
-<h4 class="font-bold text-gray-900">Developer Environment A: Terminal Interface via Claude Code</h4>
+<h3 class="font-bold text-gray-900">Developer Environment A: Terminal Interface via Claude Code</h3>
 </div>
 <div class="space-y-3 text-sm font-mono bg-white border border-gray-100 rounded-lg p-4 break-words overflow-x-auto">
 <p class="text-primary font-semibold"><span class="text-gray-400">$</span> claude-code "Scaffold out our room checking and reservation microservices."</p>
@@ -168,7 +168,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 <div class="bg-gray-50 border border-gray-100 rounded-xl p-5 shadow-sm">
 <div class="flex items-center gap-2 mb-3">
 <span class="text-lg">🎨</span>
-<h4 class="font-bold text-gray-900">Developer Environment B: IDE Workspace via Cursor</h4>
+<h3 class="font-bold text-gray-900">Developer Environment B: IDE Workspace via Cursor</h3>
 </div>
 <div class="space-y-3 text-sm font-mono bg-white border border-gray-100 rounded-lg p-4 break-words overflow-x-auto">
 <p class="text-primary font-semibold"><span class="text-gray-400">AI Chat:</span> @think4ever-mcp Generate the frontend administration screens for our operational dashboard.</p>
@@ -192,7 +192,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 <div class="grid grid-cols-1 gap-4 md:hidden">
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-[0_2px_12px_-3px_rgba(0,0,0,0.05)] flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">Longevidad del Contexto</h4>
+<h3 class="text-sm font-bold text-gray-900">Longevidad del Contexto</h3>
 <span class="text-[9px] font-bold text-zinc-400 bg-zinc-100 px-2 py-0.5 rounded">01</span>
 </div>
 <div class="flex flex-col gap-0.5">
@@ -207,7 +207,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-[0_2px_12px_-3px_rgba(0,0,0,0.05)] flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">Interoperabilidad entre Herramientas</h4>
+<h3 class="text-sm font-bold text-gray-900">Interoperabilidad entre Herramientas</h3>
 <span class="text-[9px] font-bold text-zinc-400 bg-zinc-100 px-2 py-0.5 rounded">02</span>
 </div>
 <div class="flex flex-col gap-0.5">
@@ -222,7 +222,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-[0_2px_12px_-3px_rgba(0,0,0,0.05)] flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">Cumplimiento Arquitectónico</h4>
+<h3 class="text-sm font-bold text-gray-900">Cumplimiento Arquitectónico</h3>
 <span class="text-[9px] font-bold text-zinc-400 bg-zinc-100 px-2 py-0.5 rounded">03</span>
 </div>
 <div class="flex flex-col gap-0.5">
@@ -237,7 +237,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-[0_2px_12px_-3px_rgba(0,0,0,0.05)] flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">Eficiencia en Consumo de Tokens</h4>
+<h3 class="text-sm font-bold text-gray-900">Eficiencia en Consumo de Tokens</h3>
 <span class="text-[9px] font-bold text-zinc-400 bg-zinc-100 px-2 py-0.5 rounded">04</span>
 </div>
 <div class="flex flex-col gap-0.5">
@@ -252,7 +252,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-[0_2px_12px_-3px_rgba(0,0,0,0.05)] flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">Autonomía del Desarrollador</h4>
+<h3 class="text-sm font-bold text-gray-900">Autonomía del Desarrollador</h3>
 <span class="text-[9px] font-bold text-zinc-400 bg-zinc-100 px-2 py-0.5 rounded">05</span>
 </div>
 <div class="flex flex-col gap-0.5">

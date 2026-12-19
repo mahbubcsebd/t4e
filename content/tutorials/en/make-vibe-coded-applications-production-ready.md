@@ -1,5 +1,6 @@
 ---
 title: 'How to: Make Vibe-Coded Applications Production Ready'
+date: '2026-10-15'
 seoTitle: "How to Make a Vibe-Coded App Production Ready (Checklist)"
 description: 'Audit an AI-built app for security, configuration, reliability, data and deployment, and fix what is missing before launch.'
 category: 'Development'

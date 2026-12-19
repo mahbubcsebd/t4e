@@ -1,5 +1,6 @@
 ---
 title: "Οδηγός: Σχεδιάστε στο Think, προγραμματίστε στο Codex"
+date: '2026-10-15'
 description: "Μάθετε πώς να συνδέσετε το OpenAI Codex με το Think4Ever μέσω MCP και να χτίσετε το έργο σας."
 category: "Ανάπτυξη"
 readTime: "5 λεπτά ανάγνωσης"

@@ -63,22 +63,22 @@ image: "/images/blog/ideas-integrated-systems-thumbnail.jpg"
 <p>Think4Ever 在各个细分领域中都相当于一支完整编排的 AI 工程团队：</p>
 <ul class="space-y-6 mt-6">
 <li>
-<h4 class="font-bold text-gray-900">个人用户（“Vibe Coding”）</h4>
+<h3 class="font-bold text-gray-900">个人用户（“Vibe Coding”）</h3>
 <p>从自然语言创意到运行中的应用，实现高速创作。</p>
 <p class="text-sm italic text-gray-500">示例：构建一款带有自动生成后端的健身应用。</p>
 </li>
 <li>
-<h4 class="font-bold text-gray-900">产品经理</h4>
+<h3 class="font-bold text-gray-900">产品经理</h3>
 <p>直接从业务需求出发进行功能原型设计，无需工程冲刺即可验证流程。</p>
 <p class="text-sm italic text-gray-500">示例：演示一个带有可运行数据模型的在线会员积分奖励功能。</p>
 </li>
 <li>
-<h4 class="font-bold text-gray-900">小型企业</h4>
+<h3 class="font-bold text-gray-900">小型企业</h3>
 <p>以极低的开销实现核心流程自动化。</p>
 <p class="text-sm italic text-gray-500">示例：房产销售线索录入自动化，将网页表单与内部 API 连接起来。</p>
 </li>
 <li>
-<h4 class="font-bold text-gray-900">咨询公司与代理机构</h4>
+<h3 class="font-bold text-gray-900">咨询公司与代理机构</h3>
 <p>用于交付复杂定制解决方案的可扩展引擎，并提高利润率。</p>
 <p class="text-sm italic text-gray-500">示例：承担定制零售库存系统繁重的架构工作。</p>
 </li>

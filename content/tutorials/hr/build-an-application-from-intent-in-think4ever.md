@@ -1,5 +1,6 @@
 ---
 title: "Kako izgraditi aplikaciju iz namjere u Think4Everu"
+date: '2026-10-10'
 description: "Saznajte kako krenuti od poslovnog ishoda i pustiti Think4Ever da ga pretvori u živi nacrt za dizajn zaslona, planiranje izgradnje i pokretanje aplikacije."
 ---
 

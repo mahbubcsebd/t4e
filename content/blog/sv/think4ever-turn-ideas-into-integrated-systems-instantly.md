@@ -63,22 +63,22 @@ image: "/images/blog/ideas-integrated-systems-thumbnail.jpg"
 <p>Think4Ever fungerar som ett fullt orkestrerat AI-teknikteam inom flera segment:</p>
 <ul class="space-y-6 mt-6">
 <li>
-<h4 class="font-bold text-gray-900">Enskilda användare ("vibe coding")</h4>
+<h3 class="font-bold text-gray-900">Enskilda användare ("vibe coding")</h3>
 <p>Skapande i högt tempo från idéer i naturligt språk till körbara appar.</p>
 <p class="text-sm italic text-gray-500">Exempel: Bygga en träningsapp med automatiserad backend-generering.</p>
 </li>
 <li>
-<h4 class="font-bold text-gray-900">Produktchefer</h4>
+<h3 class="font-bold text-gray-900">Produktchefer</h3>
 <p>Funktionell prototyputveckling direkt från affärskrav för att validera flöden utan utvecklingssprintar.</p>
 <p class="text-sm italic text-gray-500">Exempel: Demonstrera en live-funktion för lojalitetsbelöningar med en fungerande datamodell.</p>
 </li>
 <li>
-<h4 class="font-bold text-gray-900">Småföretag</h4>
+<h3 class="font-bold text-gray-900">Småföretag</h3>
 <p>Automatisera kärnprocesser med minimal overhead.</p>
 <p class="text-sm italic text-gray-500">Exempel: Automatisering av lead-intag inom fastighet som kopplar webbformulär till interna API:er.</p>
 </li>
 <li>
-<h4 class="font-bold text-gray-900">Konsulter & byråer</h4>
+<h3 class="font-bold text-gray-900">Konsulter & byråer</h3>
 <p>Skalbar motor för att leverera komplexa skräddarsydda lösningar med högre marginaler.</p>
 <p class="text-sm italic text-gray-500">Exempel: Hantera tungt arkitekturarbete för skräddarsydda lagersystem inom detaljhandeln.</p>
 </li>

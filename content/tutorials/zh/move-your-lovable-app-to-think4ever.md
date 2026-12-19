@@ -379,6 +379,7 @@ hideThumbnail: true
 <li><a href="https://think4ever.com/docs/production_hardening/" class="text-blue-600 hover:underline">Production Hardening 文档</a></li>
 <li><a href="/tutorials/add-co-developers-and-collaborators/" class="text-blue-600 hover:underline">如何向项目添加协同开发者和协作者</a></li>
 <li><a href="/tutorials/build-an-application-from-intent-in-think4ever/" class="text-blue-600 hover:underline">如何在 Think4Ever 中从意图构建应用</a></li>
+<li><a href="/compare/ai-app-builders/" class="text-blue-600 hover:underline">将 Think4Ever 与其他 AI 应用构建工具进行比较</a></li>
 </ul>
 
 </section>

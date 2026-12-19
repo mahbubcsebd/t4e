@@ -1,6 +1,7 @@
 ---
 title: "Libro Blanco: Enrutamiento Multimodal de Think4Ever"
 description: "Este documento técnico describe las ventajas económicas y técnicas del enrutamiento multimodal de Think4Ever: orquestación por tarea que maximiza el rendimiento del crédito."
+seoDescription: "Documento técnico: cómo el enrutamiento multimodal de Think4Ever asigna cada tarea al modelo adecuado y aprovecha mejor cada crédito."
 date: "26 de agosto de 2026"
 readTime: "8 min de lectura"
 category: "Libro blanco"

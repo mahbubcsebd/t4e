@@ -1,6 +1,7 @@
 ---
 title: "Ang Diskarte ng Think4Ever vs. Vibe Coding"
 description: "Mga point solution ang mga AI coding tool ng unang henerasyon. Tingnan kung paano sila pinapalitan ng Think4Ever ng pinag-isang engineering environment na pinapatakbo ng mga architectural guardrail."
+seoDescription: "Mga point solution ang unang AI coding tool. Tingnan kung paano sila pinapalitan ng Think4Ever ng iisang engineering environment na may guardrail."
 date: "Abril 05, 2026"
 readTime: "5 min na pagbabasa"
 category: "Perspektiba"
@@ -81,7 +82,7 @@ image: "/images/blog/think4ever-approach-vs-vibe-coding-thumbnail.jpg"
 <div class="grid grid-cols-1 gap-4 md:hidden">
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-[0_2px_12px_-3px_rgba(0,0,0,0.05)] flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">Modelo ng Operasyon</h4>
+<h3 class="text-sm font-bold text-gray-900">Modelo ng Operasyon</h3>
 <span class="text-[9px] font-bold text-zinc-400 bg-zinc-100 px-2 py-0.5 rounded">01</span>
 </div>
 <div class="flex flex-col gap-0.5">
@@ -96,7 +97,7 @@ image: "/images/blog/think4ever-approach-vs-vibe-coding-thumbnail.jpg"
 
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-[0_2px_12px_-3px_rgba(0,0,0,0.05)] flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">Visibility ng System</h4>
+<h3 class="text-sm font-bold text-gray-900">Visibility ng System</h3>
 <span class="text-[9px] font-bold text-zinc-400 bg-zinc-100 px-2 py-0.5 rounded">02</span>
 </div>
 <div class="flex flex-col gap-0.5">
@@ -111,7 +112,7 @@ image: "/images/blog/think4ever-approach-vs-vibe-coding-thumbnail.jpg"
 
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-[0_2px_12px_-3px_rgba(0,0,0,0.05)] flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">Hangganan ng Scalability</h4>
+<h3 class="text-sm font-bold text-gray-900">Hangganan ng Scalability</h3>
 <span class="text-[9px] font-bold text-zinc-400 bg-zinc-100 px-2 py-0.5 rounded">03</span>
 </div>
 <div class="flex flex-col gap-0.5">
@@ -126,7 +127,7 @@ image: "/images/blog/think4ever-approach-vs-vibe-coding-thumbnail.jpg"
 
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-[0_2px_12px_-3px_rgba(0,0,0,0.05)] flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">Episyensya ng Resource</h4>
+<h3 class="text-sm font-bold text-gray-900">Episyensya ng Resource</h3>
 <span class="text-[9px] font-bold text-zinc-400 bg-zinc-100 px-2 py-0.5 rounded">04</span>
 </div>
 <div class="flex flex-col gap-0.5">
@@ -141,7 +142,7 @@ image: "/images/blog/think4ever-approach-vs-vibe-coding-thumbnail.jpg"
 
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-[0_2px_12px_-3px_rgba(0,0,0,0.05)] flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">Seguridad at Tiwala</h4>
+<h3 class="text-sm font-bold text-gray-900">Seguridad at Tiwala</h3>
 <span class="text-[9px] font-bold text-zinc-400 bg-zinc-100 px-2 py-0.5 rounded">05</span>
 </div>
 <div class="flex flex-col gap-0.5">

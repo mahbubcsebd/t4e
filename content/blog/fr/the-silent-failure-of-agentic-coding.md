@@ -1,5 +1,6 @@
 ---
 title: "Dérive de spécification : l'échec silencieux du codage agentique"
+seoTitle: "Dérive de spécification : l'échec silencieux des agents IA"
 description: "Le contexte ne garantit pas la conformité : pourquoi les agents de codage ont besoin d'un plan comme harnais et comment Gap Analysis réaligne le code."
 date: "23 novembre 2026"
 readTime: "6 min de lecture"

@@ -1,5 +1,6 @@
 ---
 title: 'Como fazer: Projete no Think, Programe no Codex'
+date: '2026-10-15'
 description: 'Saiba como conectar o OpenAI Codex à Think4Ever via MCP, carregar o blueprint e construir todo o seu projeto diretamente do design.'
 category: 'Desenvolvimento'
 readTime: '5 min de leitura'

@@ -99,6 +99,8 @@
     "docs": "Documentazione",
     "faq": "FAQ",
     "faqDesc": "Domande frequenti.",
+    "compare": "Confrontare i builder di app IA",
+    "compareDesc": "Think4Ever accanto a Lovable, Bolt, Replit e altri.",
     "tutorialsBack": "Torna ai tutorial",
     "recommendedTutorials": "Tutorial consigliati",
     "pricing": "Prezzi",
@@ -147,6 +149,10 @@
         "desc": "Porti il suo codice Emergent sulla piattaforma Think4Ever"
       },
       "title": "Tutorial",
+      "howToUseMarketplace": {
+        "title": "Come usare il Marketplace",
+        "desc": "Assumere freelance o trovare lavoro, passo dopo passo."
+      },
       "designInThink": {
         "title": "Progettare in Think, programmare in Claude",
         "desc": "Collegare Claude Code e costruire il proprio progetto"
@@ -196,7 +202,7 @@
     "eyebrow": "Il codice legacy o generato dall'IA crea punti ciechi che nessuno riesce a vedere.",
     "titlePrefix": "Comprenda il sistema. ",
     "titleHighlight": "Lo modifichi con sicurezza.",
-    "subtitle": "Trasformi un codebase in una mappa del sistema condivisa e verificabile in pochi minuti, poi mantenga ogni modifica allineata all'intento di business.",
+    "subtitle": "Sviluppo guidato da specifiche con un blueprint vivo: trasformi un codebase in una mappa del sistema condivisa e verificabile in pochi minuti, poi mantenga ogni modifica allineata all'intento di business.",
     "ctaPrimary": "Analizzare un progetto →",
     "ctaSecondary": "Guardare la demo ↗",
     "micro": "Nessuna carta di credito · Mantenga i suoi strumenti di sviluppo",
@@ -321,7 +327,7 @@
   },
   "howItWorks": {
     "eyebrow": "Come funziona",
-    "title": "Connettere. Rivedere.",
+    "title": "Sviluppo guidato da specifiche: connettere, rivedere,",
     "step1Num": "PASSO 1",
     "step1Title": "Connettere",
     "step1Desc": "Colleghi un repository o carichi un progetto.",
@@ -331,7 +337,7 @@
     "step3Num": "PASSO 3",
     "step3Title": "Modificare",
     "step3Desc": "Costruisca in Think4Ever oppure porti il contesto approvato nel suo agente di codifica.",
-    "titleHighlight": "Modificare."
+    "titleHighlight": "modificare."
   },
   "demo": {
     "eyebrow": "Scopra il prodotto",
@@ -408,15 +414,15 @@
   },
   "codeToDesignPage": {
     "metaTitle": "Visualizzare il codebase: diagrammi dal codice | Think4Ever",
-    "metaDesc": "Importi un repository e ottenga una mappa sempre aggiornata di architettura, dipendenze, flussi di lavoro e regole di business. Comprenda qualsiasi codebase in pochi minuti.",
+    "metaDesc": "Importi un repository e ottenga una mappa sempre aggiornata di architettura, dipendenze, flussi di lavoro e regole di business, in pochi minuti.",
     "heroEyebrow": "Codice → Design",
     "heroTitlePrefix": "Comprenda e visualizzi qualsiasi codebase ",
     "heroTitleHighlight": "in pochi minuti.",
-    "heroSubtitle": "Trasformi i file in una mappa del sistema condivisa (architettura, flussi di lavoro, dipendenze e regole di business) prima che qualcuno modifichi il codice.",
+    "heroSubtitle": "Generi diagrammi di architettura dal codice: trasformi i file in una mappa del sistema condivisa (architettura, flussi di lavoro, dipendenze e regole di business) prima che qualcuno modifichi il codice.",
     "heroCtaPrimary": "Iniziare gratis →",
     "heroCtaSecondary": "Guardare la demo del prodotto ↗",
     "seeSystemEyebrow": "Veda il sistema",
-    "seeSystemTitle": "Veda il sistema, non l'ennesimo riepilogo del codice.",
+    "seeSystemTitle": "Veda il sistema in diagrammi di architettura vivi, non nell'ennesimo riepilogo del codice.",
     "seeSystemSubtitle": "Think4Ever collega struttura e comportamento sparsi nel repository in un unico modello verificabile.",
     "seeSystemLinkText": "Scopra cosa deve mostrare una buona visualizzazione del codebase",
     "seeSystemList": [
@@ -454,11 +460,11 @@
     "heroEyebrow": "Design → Codice",
     "heroTitlePrefix": "Trasformi l'intento approvato in ",
     "heroTitleHighlight": "un'implementazione coerente.",
-    "heroSubtitle": "Definisca ciò che deve essere vero, lo riveda con chi ne è responsabile, poi costruisca con un contesto condiviso.",
+    "heroSubtitle": "Sviluppo guidato da specifiche per i team: definisca ciò che deve essere vero, lo riveda con chi ne è responsabile, poi costruisca con un contesto condiviso.",
     "heroCtaPrimary": "Iniziare gratis →",
     "heroCtaSecondary": "Guardare la demo del prodotto ↗",
     "coherenceEyebrow": "Coerenza",
-    "coherenceTitle": "Gli agenti hanno bisogno di più di un prompt.",
+    "coherenceTitle": "Lo sviluppo guidato da specifiche dà agli agenti più di un prompt.",
     "coherenceSubtitle": "Fornisca loro regole approvate, relazioni e criteri di accettazione prima dell'inizio dell'implementazione.",
     "coherenceList": [
       "Rivedere obiettivi e regole di business",
@@ -665,7 +671,7 @@
   },
   "pricingPage": {
     "metaTitle": "Prezzi Think4Ever: nessun abbonamento, paga ciò che usa",
-    "metaDesc": "Prezzi Think4Ever: inizi gratis, senza abbonamento. 90 crediti al mese per progetto che mantiene, più l'IA che usa. Think New da solo o Think Big fino a 25 persone.",
+    "metaDesc": "Prezzi Think4Ever: inizi gratis, senza abbonamento. 90 crediti al mese per ogni progetto mantenuto, più l'IA usata. Da solo o fino a 25 persone.",
     "heroEyebrow": "Prezzi",
     "heroTitlePrefix": "Parta dal progetto ",
     "heroTitleHighlight": "che teme di toccare",
@@ -1179,7 +1185,7 @@
   "securityPage": {
     "evalContactBtn": "Contatta Think4Ever",
     "metaTitle": "Fiducia e sicurezza Think4Ever: contesto controllato",
-    "metaDesc": "Verifichi l'accesso ai repository, mantenga le persone nel ciclo decisionale, scelga i suoi strumenti di codifica e discuta il deploy privato per ambienti enterprise.",
+    "metaDesc": "Verifichi l'accesso ai repository, mantenga le persone al centro delle decisioni, scelga i suoi strumenti e valuti il deploy privato per l'azienda.",
     "heroEyebrow": "Fiducia e sicurezza",
     "heroTitlePrefix": "Controlli ciò che gli agenti sanno ",
     "heroTitleHighlight": "prima che modifichino il codice.",
@@ -1766,7 +1772,7 @@
     }
   },
   "showcasePage": {
-    "metaTitle": "Creato con Think4Ever: le app della nostra community | Think4Ever",
+    "metaTitle": "Creato con Think4Ever: le app della nostra community",
     "metaDesc": "Scopra le app create con Think4Ever: salute, istruzione, business e altro. Le provi dal vivo, veda come sono state realizzate e invii la sua."
   },
   "customersPage": {
@@ -1778,16 +1784,16 @@
         "metaDesc": "EY Caribbean usa Think4Ever per consegnare software ai clienti, portando intento di business, policy e criteri di accettazione fino al codice rilasciato."
       },
       "insignianHomes": {
-        "metaTitle": "Come Insignian Homes sostituisce il SaaS con un CRM proprio | Storia",
+        "metaTitle": "Come Insignian Homes sostituisce il SaaS con un CRM proprio",
         "metaDesc": "L'esportatore di tessili per la casa Insignian Homes usa Think4Ever per realizzare internamente le proprie app SaaS, a partire dal CRM, e ridurre i costi."
       },
       "securityIncidentResponse": {
-        "metaTitle": "Da zero documentazione alla prontezza agli incidenti | Storia",
+        "metaTitle": "Da zero documentazione a pronti per gli incidenti",
         "metaDesc": "Jake Williams, sviluppatore e analista di sicurezza, usa Think4Ever per generare dal codebase architettura, flussi utente e diagrammi dei dati."
       },
       "yogifi": {
-        "metaTitle": "Come YogiFi ha creato il portale insegnanti con Think4Ever | Storia",
-        "metaDesc": "Con risorse limitate, il fondatore di YogiFi ha usato Think4Ever per progettare il portale insegnanti di Smart Yoga e portarlo da requisiti a codice, test e deploy."
+        "metaTitle": "Come YogiFi ha creato il portale insegnanti con Think4Ever",
+        "metaDesc": "Con risorse limitate, il fondatore di YogiFi ha usato Think4Ever per portare il portale insegnanti dai requisiti a codice, test e deploy."
       }
     }
   },
@@ -1829,7 +1835,7 @@
   },
   "whatsNewPage": {
     "metaTitle": "Novità di think4ever | Think4Ever",
-    "metaDesc": "Tutto ciò che think4ever ha imparato da settembre 2025, mese per mese: 202 nuove funzioni per pianificare, progettare, costruire e condividere software con l'IA.",
+    "metaDesc": "Tutte le novità di Think4Ever da settembre 2025, mese per mese: 202 nuove funzioni per pianificare, progettare, costruire e condividere software con l'IA.",
     "eyebrow": "Da settembre 2025 a dicembre 2026",
     "titleLine1": "Novità",
     "titleLine2Prefix": "di ",
@@ -2197,5 +2203,10 @@
     "changeLanguage": "Cambia la lingua in {language}",
     "closeMenu": "Chiudi il menu",
     "openMenu": "Apri il menu"
+  },
+  "langBanner": {
+    "text": "Think4Ever è disponibile in italiano.",
+    "action": "Vedere in italiano",
+    "dismiss": "Chiudere"
   }
 }

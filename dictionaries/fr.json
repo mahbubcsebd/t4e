@@ -99,6 +99,8 @@
     "docs": "Docs",
     "faq": "FAQ",
     "faqDesc": "Questions fréquentes.",
+    "compare": "Comparer les créateurs d'applications IA",
+    "compareDesc": "Think4Ever face à Lovable, Bolt, Replit et d'autres.",
     "tutorialsBack": "Retour aux tutoriels",
     "recommendedTutorials": "Tutoriels recommandés",
     "pricing": "Tarifs",
@@ -147,6 +149,10 @@
         "desc": "Importez votre code Emergent dans la plateforme Think4Ever"
       },
       "title": "Tutoriels",
+      "howToUseMarketplace": {
+        "title": "Comment utiliser le Marketplace",
+        "desc": "Recrutez des freelances ou trouvez des missions, étape par étape."
+      },
       "designInThink": {
         "title": "Concevoir dans Think, coder dans Claude",
         "desc": "Connectez Claude Code et construisez votre projet"
@@ -196,7 +202,7 @@
     "eyebrow": "Le code existant ou généré par l'IA crée des angles morts que personne ne voit.",
     "titlePrefix": "Comprenez le système. ",
     "titleHighlight": "Faites-le évoluer en toute confiance.",
-    "subtitle": "Transformez une base de code en une carte système partagée et vérifiable en quelques minutes — puis gardez chaque changement aligné sur l'intention métier.",
+    "subtitle": "Développement piloté par les spécifications, à partir d'un plan vivant : transformez une base de code en une carte système partagée et vérifiable en quelques minutes, puis gardez chaque changement aligné sur l'intention métier.",
     "ctaPrimary": "Analyser un projet →",
     "ctaSecondary": "Voir la démo ↗",
     "micro": "Sans carte bancaire · Conservez vos outils de codage",
@@ -321,7 +327,7 @@
   },
   "howItWorks": {
     "eyebrow": "Comment ça marche",
-    "title": "Connecter. Vérifier.",
+    "title": "Développement piloté par les spécifications : connecter, vérifier,",
     "step1Num": "ÉTAPE 1",
     "step1Title": "Connecter",
     "step1Desc": "Reliez un dépôt ou importez un projet.",
@@ -331,7 +337,7 @@
     "step3Num": "ÉTAPE 3",
     "step3Title": "Modifier",
     "step3Desc": "Construisez dans Think4Ever ou transmettez le contexte approuvé à votre agent de codage.",
-    "titleHighlight": "Modifier."
+    "titleHighlight": "modifier."
   },
   "demo": {
     "eyebrow": "Voir le produit",
@@ -412,11 +418,11 @@
     "heroEyebrow": "Code → Conception",
     "heroTitlePrefix": "Comprenez et visualisez toute base de code ",
     "heroTitleHighlight": "en quelques minutes.",
-    "heroSubtitle": "Transformez les fichiers en une carte système partagée — architecture, flux, dépendances et règles métier — avant que quiconque ne touche au code.",
+    "heroSubtitle": "Générez des diagrammes d'architecture à partir du code : transformez les fichiers en une carte système partagée — architecture, flux, dépendances et règles métier — avant que quiconque ne touche au code.",
     "heroCtaPrimary": "Commencer gratuitement →",
     "heroCtaSecondary": "Voir la démo produit ↗",
     "seeSystemEyebrow": "Voir le système",
-    "seeSystemTitle": "Voyez le système — pas un simple résumé du code.",
+    "seeSystemTitle": "Voyez le système en diagrammes d'architecture vivants, pas un simple résumé du code.",
     "seeSystemSubtitle": "Think4Ever relie la structure et le comportement dispersés dans le dépôt en un seul modèle vérifiable.",
     "seeSystemLinkText": "Découvrir ce qu'une visualisation efficace d'une base de code doit montrer",
     "seeSystemList": [
@@ -454,11 +460,11 @@
     "heroEyebrow": "Conception → Code",
     "heroTitlePrefix": "Transformez l'intention approuvée en ",
     "heroTitleHighlight": "implémentation cohérente.",
-    "heroSubtitle": "Définissez ce qui doit être vrai, validez-le avec les responsables, puis construisez avec un contexte partagé.",
+    "heroSubtitle": "Développement piloté par les spécifications pour les équipes : définissez ce qui doit être vrai, validez-le avec les responsables, puis construisez avec un contexte partagé.",
     "heroCtaPrimary": "Commencer gratuitement →",
     "heroCtaSecondary": "Voir la démo produit ↗",
     "coherenceEyebrow": "Cohérence",
-    "coherenceTitle": "Les agents ont besoin de plus qu'un prompt.",
+    "coherenceTitle": "Le développement piloté par les spécifications donne aux agents plus qu'un prompt.",
     "coherenceSubtitle": "Fournissez-leur des règles, relations et critères d'acceptation approuvés avant le début de l'implémentation.",
     "coherenceList": [
       "Valider les objectifs et les règles métier",
@@ -665,7 +671,7 @@
   },
   "pricingPage": {
     "metaTitle": "Tarifs Think4Ever — Sans abonnement, paiement à l'usage",
-    "metaDesc": "Tarifs Think4Ever\u00A0: commencez gratuitement, sans abonnement. 90 crédits par mois par projet conservé, plus l'IA utilisée. Think New en solo, Think Big jusqu'à 25 personnes.",
+    "metaDesc": "Tarifs Think4Ever : commencez gratuitement, sans abonnement. 90 crédits par mois et par projet conservé, plus l'IA utilisée. En solo ou jusqu'à 25 personnes.",
     "heroEyebrow": "Tarifs",
     "heroTitlePrefix": "Commencez par le projet ",
     "heroTitleHighlight": "que vous redoutez de toucher",
@@ -2197,5 +2203,10 @@
     "changeLanguage": "Changer la langue pour {language}",
     "closeMenu": "Fermer le menu",
     "openMenu": "Ouvrir le menu"
+  },
+  "langBanner": {
+    "text": "Think4Ever est disponible en français.",
+    "action": "Voir en français",
+    "dismiss": "Fermer"
   }
 }

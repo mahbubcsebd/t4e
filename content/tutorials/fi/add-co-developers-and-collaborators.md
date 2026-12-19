@@ -21,7 +21,7 @@ hideThumbnail: true
 <li>He näkevät vain omistamansa projektit tai projektit, joihin myönnätte heille oikeuden.</li>
 </ul>
 
-<p class="mt-4">Käyttäkää yrityskäyttäjiä omaan tiimiinne: kehittäjille, suunnittelijoille, testaajille ja liiketoiminta-analyytikoille. Ulkopuolisen osaamisen palkkaamiseen käyttäkää <a href="/fi/marketplace/" class="text-blue-600 hover:underline">Think4Ever Marketplacea</a>. Marketplace-sopimuksen hyväksyvä freelancer lisätään tähän samaan käyttäjäluetteloon automaattisesti sopimuksessa määritellyllä roolilla ja projekteilla.</p>
+<p class="mt-4">Käyttäkää yrityskäyttäjiä omaan tiimiinne: kehittäjille, suunnittelijoille, testaajille ja liiketoiminta-analyytikoille. Ulkopuolisen osaamisen palkkaamiseen käyttäkää <a href="/fi/marketplaces/" class="text-blue-600 hover:underline">Think4Ever Marketplacea</a>. Marketplace-sopimuksen hyväksyvä freelancer lisätään tähän samaan käyttäjäluetteloon automaattisesti sopimuksessa määritellyllä roolilla ja projekteilla.</p>
 </section>
 
 <section>

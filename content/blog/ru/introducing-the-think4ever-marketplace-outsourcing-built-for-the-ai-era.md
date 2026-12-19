@@ -2,6 +2,7 @@
 title: "Представляем Think4Ever Marketplace: аутсорсинг для эпохи ИИ"
 seoTitle: "Think4Ever Marketplace: аутсорсинг для эпохи ИИ"
 description: "Передайте задачу или целый проект на аутсорсинг прямо в Think4Ever. ThinkBrain пишет объявление и оценивает предложения; исполнитель работает в вашем проекте без передачи репозитория."
+seoDescription: "Передайте на аутсорсинг задачу или целый проект в Think4Ever. ThinkBrain пишет объявление и оценивает предложения, без передачи репозитория."
 date: "10 ноября 2026 г."
 readTime: "7 мин чтения"
 category: "Продукт"
@@ -141,7 +142,7 @@ image: "/images/blog/think4ever-marketplace-thumbnail.jpg"
 <div class="grid grid-cols-1 gap-4 md:hidden">
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-[0_2px_12px_-3px_rgba(0,0,0,0.05)] flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">Объявления о вакансиях</h4>
+<h3 class="text-sm font-bold text-gray-900">Объявления о вакансиях</h3>
 <span class="text-[9px] font-bold text-zinc-400 bg-zinc-100 px-2 py-0.5 rounded">01</span>
 </div>
 <div class="flex flex-col gap-0.5">
@@ -155,7 +156,7 @@ image: "/images/blog/think4ever-marketplace-thumbnail.jpg"
 </div>
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-[0_2px_12px_-3px_rgba(0,0,0,0.05)] flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">Выбор фрилансера</h4>
+<h3 class="text-sm font-bold text-gray-900">Выбор фрилансера</h3>
 <span class="text-[9px] font-bold text-zinc-400 bg-zinc-100 px-2 py-0.5 rounded">02</span>
 </div>
 <div class="flex flex-col gap-0.5">
@@ -169,7 +170,7 @@ image: "/images/blog/think4ever-marketplace-thumbnail.jpg"
 </div>
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-[0_2px_12px_-3px_rgba(0,0,0,0.05)] flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">Подключение</h4>
+<h3 class="text-sm font-bold text-gray-900">Подключение</h3>
 <span class="text-[9px] font-bold text-zinc-400 bg-zinc-100 px-2 py-0.5 rounded">03</span>
 </div>
 <div class="flex flex-col gap-0.5">
@@ -183,7 +184,7 @@ image: "/images/blog/think4ever-marketplace-thumbnail.jpg"
 </div>
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-[0_2px_12px_-3px_rgba(0,0,0,0.05)] flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">Контроль</h4>
+<h3 class="text-sm font-bold text-gray-900">Контроль</h3>
 <span class="text-[9px] font-bold text-zinc-400 bg-zinc-100 px-2 py-0.5 rounded">04</span>
 </div>
 <div class="flex flex-col gap-0.5">
@@ -197,7 +198,7 @@ image: "/images/blog/think4ever-marketplace-thumbnail.jpg"
 </div>
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-[0_2px_12px_-3px_rgba(0,0,0,0.05)] flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">Оценка работы</h4>
+<h3 class="text-sm font-bold text-gray-900">Оценка работы</h3>
 <span class="text-[9px] font-bold text-zinc-400 bg-zinc-100 px-2 py-0.5 rounded">05</span>
 </div>
 <div class="flex flex-col gap-0.5">
@@ -211,7 +212,7 @@ image: "/images/blog/think4ever-marketplace-thumbnail.jpg"
 </div>
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-[0_2px_12px_-3px_rgba(0,0,0,0.05)] flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">Скорость поставки</h4>
+<h3 class="text-sm font-bold text-gray-900">Скорость поставки</h3>
 <span class="text-[9px] font-bold text-zinc-400 bg-zinc-100 px-2 py-0.5 rounded">06</span>
 </div>
 <div class="flex flex-col gap-0.5">

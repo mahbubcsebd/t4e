@@ -1,6 +1,7 @@
 ---
 title: "Think4Ever többmodális útválasztási tanulmány"
 description: "A tanulmány a Think4Ever többmodális útválasztásának gazdasági és műszaki előnyeit mutatja be: feladatspecifikus vezénylés, amely növeli a kreditkihozatalt és csökkenti a tokenköltséget."
+seoDescription: "Tanulmány: a Think4Ever többmodális útválasztása minden feladatot a megfelelő modellhez küld, így nő a kredithozam és csökken a tokenköltség."
 date: "2026. augusztus 26."
 readTime: "8 perc olvasás"
 category: "Tanulmány"

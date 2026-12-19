@@ -149,7 +149,7 @@ export default function SecurityStoryContent({ copy }) {
                   {/* Screenshot 1 */}
                   <div className="rounded-2xl border border-border overflow-hidden bg-card shadow-xs mt-6">
                     <Image
-                      src="/images/customers/security-concept-view.png"
+                      src="/images/customers/security-concept-view.webp"
                       alt="Think4Ever Concept View"
                       width={1200}
                       height={675}
@@ -192,7 +192,7 @@ export default function SecurityStoryContent({ copy }) {
                   {/* Screenshot 2 */}
                   <div className="rounded-2xl border border-border overflow-hidden bg-card shadow-xs mt-6">
                     <Image
-                      src="/images/customers/security-business-rules.png"
+                      src="/images/customers/security-business-rules.webp"
                       alt="Think4Ever Business Rules"
                       width={1200}
                       height={675}

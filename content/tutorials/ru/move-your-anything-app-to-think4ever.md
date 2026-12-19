@@ -3,6 +3,7 @@ title: 'Как перенести приложение Anything в Think4Ever'
 seoTitle: 'Anything закрывается: как перенести приложение в Think4Ever'
 date: '2026-12-10'
 description: 'Anything (бывший Create) закрывается. Перенесите приложение Anything в Think4Ever: экспортируйте его, подключите собственную базу Neon Postgres, опубликуйте с HTTPS и продолжайте менять и тестировать здесь.'
+seoDescription: "Anything (бывший Create) закрывается. Экспортируйте приложение, подключите свою базу Neon Postgres, опубликуйте с HTTPS и продолжайте работу."
 author: 'Sunil'
 category: 'Миграция'
 readTime: '10 мин чтения'
@@ -392,4 +393,5 @@ hideThumbnail: true
 </div>
 </details>
 </div>
+<p class="mt-6"><a href="/compare/ai-app-builders/" class="text-blue-600 hover:underline">Сравните Think4Ever с другими AI-конструкторами приложений</a></p>
 </section>

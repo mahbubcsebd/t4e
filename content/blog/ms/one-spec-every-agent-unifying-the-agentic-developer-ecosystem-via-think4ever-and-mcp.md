@@ -1,7 +1,8 @@
 ---
 title: "One Spec, Every Agent: Menyatukan Ekosistem Pembangun Agentik melalui Think4Ever dan MCP"
-seoTitle: "One Spec, Every Agent: Think4Ever dan MCP untuk Ejen Pengekodan"
+seoTitle: "One Spec, Every Agent: Think4Ever dan MCP"
 description: "Pembantu pengekodan AI telah bertambah banyak. Ketahui cara Think4Ever menggunakan Model Context Protocol (MCP) sebagai pelayan seni bina sejagat untuk setiap ejen."
+seoDescription: "Pembantu pengekodan AI semakin banyak. Ketahui cara Think4Ever menggunakan MCP sebagai pelayan seni bina sejagat untuk setiap ejen."
 date: "12 April 2026"
 readTime: "6 min bacaan"
 category: "MCP & ekosistem ejen"
@@ -151,7 +152,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 <div class="bg-gray-50 border border-gray-100 rounded-xl p-5 shadow-sm">
 <div class="flex items-center gap-2 mb-3">
 <span class="text-lg">⌨️</span>
-<h4 class="font-bold text-gray-900">Persekitaran Pembangun A: Antara Muka Terminal melalui Claude Code</h4>
+<h3 class="font-bold text-gray-900">Persekitaran Pembangun A: Antara Muka Terminal melalui Claude Code</h3>
 </div>
 <div class="space-y-3 text-sm font-mono bg-white border border-gray-100 rounded-lg p-4 break-words overflow-x-auto">
 <p class="text-primary font-semibold"><span class="text-gray-400">$</span> claude-code "Bina rangka mikroperkhidmatan semakan bilik dan tempahan kami."</p>
@@ -168,7 +169,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 <div class="bg-gray-50 border border-gray-100 rounded-xl p-5 shadow-sm">
 <div class="flex items-center gap-2 mb-3">
 <span class="text-lg">🎨</span>
-<h4 class="font-bold text-gray-900">Persekitaran Pembangun B: Ruang Kerja IDE melalui Cursor</h4>
+<h3 class="font-bold text-gray-900">Persekitaran Pembangun B: Ruang Kerja IDE melalui Cursor</h3>
 </div>
 <div class="space-y-3 text-sm font-mono bg-white border border-gray-100 rounded-lg p-4 break-words overflow-x-auto">
 <p class="text-primary font-semibold"><span class="text-gray-400">Sembang AI:</span> @think4ever-mcp Jana skrin pentadbiran bahagian depan untuk papan pemuka operasi kami.</p>
@@ -192,7 +193,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 <div class="grid grid-cols-1 gap-4 md:hidden">
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-[0_2px_12px_-3px_rgba(0,0,0,0.05)] flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">Ketahanan Konteks</h4>
+<h3 class="text-sm font-bold text-gray-900">Ketahanan Konteks</h3>
 <span class="text-[9px] font-bold text-zinc-400 bg-zinc-100 px-2 py-0.5 rounded">01</span>
 </div>
 <div class="flex flex-col gap-0.5">
@@ -207,7 +208,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-[0_2px_12px_-3px_rgba(0,0,0,0.05)] flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">Interoperabiliti Merentas Alat</h4>
+<h3 class="text-sm font-bold text-gray-900">Interoperabiliti Merentas Alat</h3>
 <span class="text-[9px] font-bold text-zinc-400 bg-zinc-100 px-2 py-0.5 rounded">02</span>
 </div>
 <div class="flex flex-col gap-0.5">
@@ -222,7 +223,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-[0_2px_12px_-3px_rgba(0,0,0,0.05)] flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">Penguatkuasaan Seni Bina</h4>
+<h3 class="text-sm font-bold text-gray-900">Penguatkuasaan Seni Bina</h3>
 <span class="text-[9px] font-bold text-zinc-400 bg-zinc-100 px-2 py-0.5 rounded">03</span>
 </div>
 <div class="flex flex-col gap-0.5">
@@ -237,7 +238,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-[0_2px_12px_-3px_rgba(0,0,0,0.05)] flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">Kecekapan Penggunaan Token</h4>
+<h3 class="text-sm font-bold text-gray-900">Kecekapan Penggunaan Token</h3>
 <span class="text-[9px] font-bold text-zinc-400 bg-zinc-100 px-2 py-0.5 rounded">04</span>
 </div>
 <div class="flex flex-col gap-0.5">
@@ -252,7 +253,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-[0_2px_12px_-3px_rgba(0,0,0,0.05)] flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">Autonomi Pembangun</h4>
+<h3 class="text-sm font-bold text-gray-900">Autonomi Pembangun</h3>
 <span class="text-[9px] font-bold text-zinc-400 bg-zinc-100 px-2 py-0.5 rounded">05</span>
 </div>
 <div class="flex flex-col gap-0.5">

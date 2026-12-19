@@ -1,5 +1,6 @@
 ---
 title: "Spec Drift: Das stille Scheitern der agentischen Programmierung"
+seoTitle: "Spec Drift: das stille Scheitern agentischer Programmierung"
 description: "Kontext ist keine Konformität: Warum Coding-Agenten Design als Leitplanke brauchen und Gap Analysis den Code an Ihre Absicht zurückbindet."
 date: "23. November 2026"
 readTime: "6 Min. Lesezeit"

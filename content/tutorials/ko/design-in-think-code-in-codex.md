@@ -1,5 +1,6 @@
 ---
 title: '방법: Think에서 설계하고 Codex에서 코딩하기'
+date: '2026-10-15'
 description: 'MCP를 통해 OpenAI Codex를 Think4Ever에 한 번 연결하고, 승인된 살아 있는 블루프린트와 프로젝트별 빌드 브리프를 전달해 로컬에서 애플리케이션을 구축·검증·관리하는 전체 절차를 단계별로 안내합니다.'
 category: '개발'
 readTime: '약 5분'

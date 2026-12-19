@@ -1,5 +1,6 @@
 ---
 title: "Útmutató: Vibe-kódolt alkalmazások éles üzemre késszé tétele"
+date: '2026-10-15'
 seoTitle: "Vibe-kódolt alkalmazás éles üzemre késszé tétele (lista)"
 description: "Auditálja az MI-vel épített alkalmazást biztonság, konfiguráció, megbízhatóság, adatok és telepítés szempontjából, és javítsa a hiányosságokat indulás előtt."
 category: "Fejlesztés"

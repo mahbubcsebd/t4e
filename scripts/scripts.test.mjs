@@ -1,6 +1,14 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
-import { duplicates, internalPath, pageIssues, parsePage } from "./lib/seoChecks.mjs";
+import {
+  duplicates,
+  internalPath,
+  orphanPaths,
+  pageIssues,
+  pageWarnings,
+  parsePage,
+  skippedHeadings,
+} from "./lib/seoChecks.mjs";
 import { REPORTS, withDays } from "./lib/statsQueries.mjs";
 import { parseDays, toTable } from "./lib/statsReport.mjs";
 
@@ -29,6 +37,28 @@ test("keeps only same-site paths", () => {
 test("groups duplicate titles", () => {
   const page = parsePage(HTML);
   assert.equal(duplicates([{ url: "x", page }, { url: "y", page }], "title")[0].urls.length, 2);
+});
+
+test("warns about long text, skipped headings and missing or broken structured data", () => {
+  const ld = '<script type="application/ld+json">{"@type":"WebPage"}</script>';
+  const ok = `<title>${"a".repeat(59)}&amp;</title><h1>A</h1><h2>B</h2>${ld}`;
+  assert.deepEqual(pageWarnings({ status: 200, page: parsePage(ok) }), []);
+  const bad = `<title>${"a".repeat(61)}</title><h1>A</h1><h3>B</h3>${ld.replace("}", "")}`;
+  assert.deepEqual(pageWarnings({ status: 200, page: parsePage(bad) }), [
+    "title is 61 characters (max 60)",
+    "no structured data",
+    "skipped heading level h1 -> h3",
+  ]);
+  assert.deepEqual(skippedHeadings([1, 2, 3, 2, 3]), []);
+});
+
+test("finds pages nothing links to; a self link does not count", () => {
+  const pages = [
+    { path: "/", links: ["/a/"] },
+    { path: "/a/", links: ["/"] },
+    { path: "/b/", links: ["/b/"] },
+  ];
+  assert.deepEqual(orphanPaths(pages), ["/b/"]);
 });
 
 test("validates the day range", () => {

@@ -1,5 +1,6 @@
 ---
 title: "Cara: Ubah Kod Sedia Ada menjadi Blueprint Hidup"
+date: '2026-10-10'
 description: "Ketahui cara Think4Ever menganalisis repositori sedia ada Anda dan mencipta set lengkap artifak reka bentuk yang sentiasa dikemas kini bersama kod."
 ---
 

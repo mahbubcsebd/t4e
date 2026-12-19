@@ -2,6 +2,7 @@
 title: "Fehér könyv: Think Design – a kódolási harness újradefiniálása a vállalati szoftverfejlesztéshez"
 seoTitle: "Mi hiányzik az MI-kódolási harnessből: tervezési kontextus"
 description: "Az MI-vezérelt fejlesztés a szűk keresztmetszetet a szintaxisírásról a kontextuskezelésre és ellenőrzésre helyezte. A Think Design az ügynököket tervezési szerződésekre alapozza."
+seoDescription: "Az MI a szűk keresztmetszetet a kódírásról a kontextus kezelésére és az ellenőrzésre helyezte. Így alapozza a Think Design az ügynököket tervekre."
 date: "2026. április 18."
 readTime: "8 perc olvasás"
 category: "Fehér könyv"
@@ -247,7 +248,7 @@ Prompt &mdash;&gt; [ Tervezési specifikáció és rendszerszerződések ] &mdas
 <div class="grid grid-cols-1 gap-4 md:hidden">
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-sm flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">Elsődleges interakciós közeg</h4>
+<h3 class="text-sm font-bold text-gray-900">Elsődleges interakciós közeg</h3>
 </div>
 <div class="flex flex-col gap-1">
 <span class="text-[10px] font-bold text-gray-400 uppercase tracking-wider">Kódközpontú harness (hagyományos)</span>
@@ -261,7 +262,7 @@ Prompt &mdash;&gt; [ Tervezési specifikáció és rendszerszerződések ] &mdas
 
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-sm flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">Validációs fázis</h4>
+<h3 class="text-sm font-bold text-gray-900">Validációs fázis</h3>
 </div>
 <div class="flex flex-col gap-1">
 <span class="text-[10px] font-bold text-gray-400 uppercase tracking-wider">Kódközpontú harness (hagyományos)</span>
@@ -275,7 +276,7 @@ Prompt &mdash;&gt; [ Tervezési specifikáció és rendszerszerződések ] &mdas
 
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-sm flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">Architekturális koherencia</h4>
+<h3 class="text-sm font-bold text-gray-900">Architekturális koherencia</h3>
 </div>
 <div class="flex flex-col gap-1">
 <span class="text-[10px] font-bold text-gray-400 uppercase tracking-wider">Kódközpontú harness (hagyományos)</span>
@@ -289,7 +290,7 @@ Prompt &mdash;&gt; [ Tervezési specifikáció és rendszerszerződések ] &mdas
 
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-sm flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">Refaktorálási hatékonyság</h4>
+<h3 class="text-sm font-bold text-gray-900">Refaktorálási hatékonyság</h3>
 </div>
 <div class="flex flex-col gap-1">
 <span class="text-[10px] font-bold text-gray-400 uppercase tracking-wider">Kódközpontú harness (hagyományos)</span>
@@ -303,7 +304,7 @@ Prompt &mdash;&gt; [ Tervezési specifikáció és rendszerszerződések ] &mdas
 
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-sm flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">Tokenhatékonyság</h4>
+<h3 class="text-sm font-bold text-gray-900">Tokenhatékonyság</h3>
 </div>
 <div class="flex flex-col gap-1">
 <span class="text-[10px] font-bold text-gray-400 uppercase tracking-wider">Kódközpontú harness (hagyományos)</span>
@@ -317,7 +318,7 @@ Prompt &mdash;&gt; [ Tervezési specifikáció és rendszerszerződések ] &mdas
 
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-sm flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">Vállalati készenlét</h4>
+<h3 class="text-sm font-bold text-gray-900">Vállalati készenlét</h3>
 </div>
 <div class="flex flex-col gap-1">
 <span class="text-[10px] font-bold text-gray-400 uppercase tracking-wider">Kódközpontú harness (hagyományos)</span>

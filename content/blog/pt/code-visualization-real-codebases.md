@@ -178,27 +178,27 @@ hideThumbnail: true
 
 <div class="space-y-6">
   <div>
-    <h4 class="font-bold text-gray-900 mb-2">O que é visualização de código?</h4>
+    <h3 class="font-bold text-gray-900 mb-2">O que é visualização de código?</h3>
     <p>Visualização de código é a representação da estrutura, das dependências, do comportamento ou da arquitetura de um software como um modelo visual inspecionável. Pode incluir mapas de arquivos, grafos de dependências, grafos de chamadas, rastros de execução, diagramas de sequência e visões arquiteturais de mais alto nível.</p>
   </div>
   <div>
-    <h4 class="font-bold text-gray-900 mb-2">Qual é a melhor forma de visualizar uma base de código grande?</h4>
+    <h3 class="font-bold text-gray-900 mb-2">Qual é a melhor forma de visualizar uma base de código grande?</h3>
     <p>Comece com uma pergunta específica e uma área delimitada do sistema. Use visões em camadas com busca, filtros e detalhamento progressivo. Evite carregar todos os arquivos e arestas em um único grafo; completude sem hierarquia geralmente cria ruído.</p>
   </div>
   <div>
-    <h4 class="font-bold text-gray-900 mb-2">Qual é a diferença entre um grafo de código e um diagrama de arquitetura?</h4>
+    <h3 class="font-bold text-gray-900 mb-2">Qual é a diferença entre um grafo de código e um diagrama de arquitetura?</h3>
     <p>Um grafo de código normalmente deriva relacionamentos de detalhes de implementação como importações, chamadas ou pacotes. Já um diagrama de arquitetura destaca responsabilidades e limites em um nível mais alto. Os dois funcionam melhor quando quem lê pode navegar entre eles.</p>
   </div>
   <div>
-    <h4 class="font-bold text-gray-900 mb-2">Visualizações de bases de código podem se manter atualizadas automaticamente?</h4>
+    <h3 class="font-bold text-gray-900 mb-2">Visualizações de bases de código podem se manter atualizadas automaticamente?</h3>
     <p>Visões geradas podem ser atualizadas a partir do código, da configuração ou de evidências de execução, mas estar “atualizado” também exige clareza sobre a revisão do código-fonte e a última validação humana. Intenção de negócio e limites de sistema ainda podem precisar de confirmação humana.</p>
   </div>
   <div>
-    <h4 class="font-bold text-gray-900 mb-2">A visualização de código melhora os resultados da codificação com IA?</h4>
+    <h3 class="font-bold text-gray-900 mb-2">A visualização de código melhora os resultados da codificação com IA?</h3>
     <p>Sim, quando a visualização faz parte de um contexto estruturado e revisado ao qual a ferramenta de IA tem acesso. Uma imagem estática por si só não basta; os agentes precisam de relacionamentos rastreáveis, regras relevantes e capacidade de recuperar o contexto certo para a tarefa.</p>
   </div>
   <div>
-    <h4 class="font-bold text-gray-900 mb-2">O que uma ferramenta de visualização de bases de código deve mostrar antes de uma mudança?</h4>
+    <h3 class="font-bold text-gray-900 mb-2">O que uma ferramenta de visualização de bases de código deve mostrar antes de uma mudança?</h3>
     <p>No mínimo, deve mostrar o componente relevante, suas dependências upstream e downstream, o fluxo sendo alterado e os testes ou regras que definem o comportamento correto. A visão exata varia conforme a mudança.</p>
   </div>
 </div>

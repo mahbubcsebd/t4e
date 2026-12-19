@@ -2,12 +2,17 @@ import { getLocalizedMetadata } from '@/lib/metadata';
 import Header from "@/components/layout/Header";
 import Footer from "@/components/layout/Footer";
 import ContactSection from "@/components/sections/contact/ContactSection";
+import JsonLd from "@/components/JsonLd";
+import { buildPageLd } from "@/lib/pageLd";
 
 
 
-export default function ContactPage() {
+// Also rendered by the matching app/[lang] page, which passes params.lang.
+export default async function ContactPage({ params }) {
+  const { lang = "en" } = (await params) ?? {};
   return (
     <div className="min-h-screen flex flex-col bg-white">
+      <JsonLd data={buildPageLd({ lang, dictKey: "contactPage", path: "/contact-us/" })} />
       <Header />
       <main className="flex-grow">
         <ContactSection />

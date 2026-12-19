@@ -1,6 +1,8 @@
 ---
 title: "Hogyan építettük fel a növekedési mérőszám-irányítópultunkat a think4everrel és a Cursorral"
+seoTitle: "Növekedési irányítópultunk a Think4Everrel és a Cursorral"
 description: "Tervezze meg a rendszert a think4everben, adjon át építési tájékoztatót a Cursornak, és ellenőrizze az eredményt a tervvel szemben. Így építettük belső irányítópultunkat két nap alatt."
+seoDescription: "Tervezés a Think4Everben, építési tájékoztató a Cursornak, majd ellenőrzés a tervvel szemben. Így készült el irányítópultunk két nap alatt."
 date: "2026. november 17."
 readTime: "8 perc olvasás"
 category: "Termék"

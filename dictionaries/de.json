@@ -99,6 +99,8 @@
     "docs": "Dokumentation",
     "faq": "FAQ",
     "faqDesc": "Häufig gestellte Fragen.",
+    "compare": "KI-App-Builder vergleichen",
+    "compareDesc": "Think4Ever neben Lovable, Bolt, Replit und anderen.",
     "tutorialsBack": "Zurück zu den Tutorials",
     "recommendedTutorials": "Empfohlene Tutorials",
     "pricing": "Preise",
@@ -147,6 +149,10 @@
         "desc": "Ihren Emergent-Code auf die Think4Ever-Plattform bringen"
       },
       "title": "Tutorials",
+      "howToUseMarketplace": {
+        "title": "So nutzen Sie den Marketplace",
+        "desc": "Freelancer beauftragen oder Aufträge finden, Schritt für Schritt."
+      },
       "designInThink": {
         "title": "Entwerfen in Think, coden in Claude",
         "desc": "Claude Code verbinden und Ihr Projekt erstellen"
@@ -196,7 +202,7 @@
     "eyebrow": "Legacy-Code oder KI-generierter Code erzeugt blinde Flecken, die niemand sieht.",
     "titlePrefix": "Verstehen Sie das System. ",
     "titleHighlight": "Ändern Sie es mit Sicherheit.",
-    "subtitle": "Verwandeln Sie eine Codebasis in Minuten in eine gemeinsame, prüfbare Systemkarte — und halten Sie jede Änderung an den Geschäftszielen ausgerichtet.",
+    "subtitle": "Spec-Driven Development mit einem lebendigen Bauplan: Verwandeln Sie eine Codebasis in Minuten in eine gemeinsame, prüfbare Systemkarte, und halten Sie jede Änderung an den Geschäftszielen ausgerichtet.",
     "ctaPrimary": "Projekt analysieren →",
     "ctaSecondary": "Demo ansehen ↗",
     "micro": "Keine Kreditkarte · Behalten Sie Ihre vorhandenen Entwicklungswerkzeuge",
@@ -321,7 +327,7 @@
   },
   "howItWorks": {
     "eyebrow": "So funktioniert es",
-    "title": "Verbinden. Prüfen.",
+    "title": "Spec-Driven Development: verbinden, prüfen,",
     "step1Num": "SCHRITT 1",
     "step1Title": "Verbinden",
     "step1Desc": "Verknüpfen Sie ein Repository oder laden Sie ein Projekt hoch.",
@@ -331,7 +337,7 @@
     "step3Num": "SCHRITT 3",
     "step3Title": "Ändern",
     "step3Desc": "Entwickeln Sie in Think4Ever oder übergeben Sie geprüften Kontext an Ihren Coding-Agenten.",
-    "titleHighlight": "Ändern."
+    "titleHighlight": "ändern."
   },
   "demo": {
     "eyebrow": "Produkt ansehen",
@@ -412,11 +418,11 @@
     "heroEyebrow": "Code → Design",
     "heroTitlePrefix": "Jede Codebasis verstehen und visualisieren ",
     "heroTitleHighlight": "in Minuten.",
-    "heroSubtitle": "Machen Sie aus Dateien eine gemeinsame Systemkarte — Architektur, Abläufe, Abhängigkeiten und Geschäftsregeln — bevor jemand Code ändert.",
+    "heroSubtitle": "Erzeugen Sie Architekturdiagramme aus Code: Machen Sie aus Dateien eine gemeinsame Systemkarte — Architektur, Abläufe, Abhängigkeiten und Geschäftsregeln — bevor jemand Code ändert.",
     "heroCtaPrimary": "Jetzt starten →",
     "heroCtaSecondary": "Produktdemo ansehen ↗",
     "seeSystemEyebrow": "Das System sehen",
-    "seeSystemTitle": "Sehen Sie das System — nicht noch eine Code-Zusammenfassung.",
+    "seeSystemTitle": "Sehen Sie das System als lebendige Architekturdiagramme, nicht als weitere Code-Zusammenfassung.",
     "seeSystemSubtitle": "Think4Ever führt Struktur und Verhalten, die über das Repository verstreut sind, zu einem prüfbaren Modell zusammen.",
     "seeSystemLinkText": "Erfahren Sie, was gute Codebasis-Visualisierung zeigen sollte",
     "seeSystemList": [
@@ -449,16 +455,16 @@
     "coherenceObjectiveTag": "Freigegebenes Ziel",
     "coherenceObjective": "Erstattungen bleiben prüfbar und für Kunden sichtbar.",
     "coherenceBadge": "Freigegebener Bauplan",
-    "metaTitle": "Spec-Driven Development für Claude Code, Codex, Cursor | Think4Ever",
+    "metaTitle": "Spec-Driven Development für Claude Code, Codex und Cursor",
     "metaDesc": "Machen Sie aus genehmigter Geschäftsintention eine lebendige Spezifikation und bauen Sie mit Think4Ever oder Ihrem Coding-Agenten via Think MCP.",
     "heroEyebrow": "Design → Code",
     "heroTitlePrefix": "Aus genehmigter Intention ",
     "heroTitleHighlight": "kohärente Umsetzung machen.",
-    "heroSubtitle": "Definieren Sie, was gelten muss, stimmen Sie es mit den Fachverantwortlichen ab und bauen Sie mit gemeinsamem Kontext.",
+    "heroSubtitle": "Spec-Driven Development für Teams: Definieren Sie, was gelten muss, stimmen Sie es mit den Fachverantwortlichen ab und bauen Sie mit gemeinsamem Kontext.",
     "heroCtaPrimary": "Jetzt starten →",
     "heroCtaSecondary": "Produktdemo ansehen ↗",
     "coherenceEyebrow": "Kohärenz",
-    "coherenceTitle": "Agenten brauchen mehr als nur einen Prompt.",
+    "coherenceTitle": "Spec-Driven Development gibt Agenten mehr als nur einen Prompt.",
     "coherenceSubtitle": "Geben Sie ihnen genehmigte Regeln, Beziehungen und Akzeptanzkriterien mit, bevor die Implementierung startet.",
     "coherenceList": [
       "Ziele und Geschäftsregeln prüfen",
@@ -2197,5 +2203,10 @@
     "changeLanguage": "Sprache auf {language} ändern",
     "closeMenu": "Menü schließen",
     "openMenu": "Menü öffnen"
+  },
+  "langBanner": {
+    "text": "Think4Ever ist auf Deutsch verfügbar.",
+    "action": "Auf Deutsch ansehen",
+    "dismiss": "Schließen"
   }
 }

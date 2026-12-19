@@ -63,22 +63,22 @@ image: "/images/blog/ideas-integrated-systems-thumbnail.jpg"
 <p>Think4Ever djeluje kao potpuno orkestriran AI inženjerski tim u različitim segmentima:</p>
 <ul class="space-y-6 mt-6">
 <li>
-<h4 class="font-bold text-gray-900">Pojedinci („vibe coding”)</h4>
+<h3 class="font-bold text-gray-900">Pojedinci („vibe coding”)</h3>
 <p>Brza izrada od ideja izraženih prirodnim jezikom do aplikacija koje rade.</p>
 <p class="text-sm italic text-gray-500">Primjer: izrada fitness aplikacije s automatiziranim generiranjem backenda.</p>
 </li>
 <li>
-<h4 class="font-bold text-gray-900">Voditelji proizvoda</h4>
+<h3 class="font-bold text-gray-900">Voditelji proizvoda</h3>
 <p>Funkcionalno prototipiranje izravno iz poslovnih zahtjeva radi provjere tokova bez inženjerskih sprintova.</p>
 <p class="text-sm italic text-gray-500">Primjer: demonstracija značajke nagrada za lojalnost uživo, s funkcionalnim podatkovnim modelom.</p>
 </li>
 <li>
-<h4 class="font-bold text-gray-900">Mala poduzeća</h4>
+<h3 class="font-bold text-gray-900">Mala poduzeća</h3>
 <p>Automatizacija ključnih procesa uz minimalne troškove.</p>
 <p class="text-sm italic text-gray-500">Primjer: automatizacija prijema upita u nekretninama koja povezuje web-obrasce s internim API-jima.</p>
 </li>
 <li>
-<h4 class="font-bold text-gray-900">Konzalting i agencije</h4>
+<h3 class="font-bold text-gray-900">Konzalting i agencije</h3>
 <p>Skalabilan motor za isporuku složenih prilagođenih rješenja uz veće marže.</p>
 <p class="text-sm italic text-gray-500">Primjer: preuzimanje teškog arhitekturnog posla za prilagođene sustave zaliha u maloprodaji.</p>
 </li>

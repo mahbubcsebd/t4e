@@ -1,5 +1,6 @@
 ---
 title: 'Guide: Gör vibe-kodade applikationer produktionsklara'
+date: '2026-10-15'
 seoTitle: "Gör en vibe-kodad app produktionsklar (checklista)"
 description: 'Granska en AI-byggd app avseende säkerhet, konfiguration, tillförlitlighet, data och driftsättning, och åtgärda det som saknas före lansering.'
 category: 'Utveckling'

@@ -178,27 +178,27 @@ hideThumbnail: true
 
 <div class="space-y-6">
   <div>
-    <h4 class="font-bold text-gray-900 mb-2">Qu'est-ce que la visualisation de code ?</h4>
+    <h3 class="font-bold text-gray-900 mb-2">Qu'est-ce que la visualisation de code ?</h3>
     <p>La visualisation de code est la représentation de la structure, des dépendances, du comportement ou de l'architecture d'un logiciel sous forme de modèle visuel inspectable. Elle peut inclure cartes de fichiers, graphes de dépendances, graphes d'appels, traces d'exécution, diagrammes de séquence et vues d'architecture plus globales.</p>
   </div>
   <div>
-    <h4 class="font-bold text-gray-900 mb-2">Quelle est la meilleure façon de visualiser une grande base de code ?</h4>
+    <h3 class="font-bold text-gray-900 mb-2">Quelle est la meilleure façon de visualiser une grande base de code ?</h3>
     <p>Partez d'une question précise et d'une zone délimitée du système. Utilisez des vues en couches avec recherche, filtrage et exploration détaillée. Évitez de charger tous les fichiers et arêtes dans un seul graphe ; l'exhaustivité sans hiérarchie crée généralement du bruit.</p>
   </div>
   <div>
-    <h4 class="font-bold text-gray-900 mb-2">Quelle est la différence entre un graphe de code et un diagramme d'architecture ?</h4>
+    <h3 class="font-bold text-gray-900 mb-2">Quelle est la différence entre un graphe de code et un diagramme d'architecture ?</h3>
     <p>Un graphe de code dérive habituellement ses relations des détails d'implémentation comme les imports, appels ou paquets. Un diagramme d'architecture met l'accent sur les responsabilités et frontières à un niveau supérieur. Les deux sont surtout utiles lorsque le lecteur peut passer de l'un à l'autre.</p>
   </div>
   <div>
-    <h4 class="font-bold text-gray-900 mb-2">Les visualisations de base de code peuvent-elles rester à jour automatiquement ?</h4>
+    <h3 class="font-bold text-gray-900 mb-2">Les visualisations de base de code peuvent-elles rester à jour automatiquement ?</h3>
     <p>Les vues générées peuvent être actualisées depuis le code, la configuration ou les preuves d'exécution, mais rester « à jour » exige aussi de savoir de quelle révision et de quelle dernière revue elles proviennent. L'intention métier et les frontières système peuvent encore exiger une confirmation humaine.</p>
   </div>
   <div>
-    <h4 class="font-bold text-gray-900 mb-2">La visualisation de code peut-elle améliorer les résultats du codage par IA ?</h4>
+    <h3 class="font-bold text-gray-900 mb-2">La visualisation de code peut-elle améliorer les résultats du codage par IA ?</h3>
     <p>Oui, lorsqu'elle fait partie d'un contexte structuré et vérifié auquel l'outil d'IA peut accéder. Une image statique seule ne suffit pas ; les agents ont besoin de relations traçables, des règles pertinentes et de la capacité de récupérer le bon contexte pour la tâche.</p>
   </div>
   <div>
-    <h4 class="font-bold text-gray-900 mb-2">Que doit montrer un outil de visualisation avant un changement ?</h4>
+    <h3 class="font-bold text-gray-900 mb-2">Que doit montrer un outil de visualisation avant un changement ?</h3>
     <p>Au minimum, il doit montrer le composant concerné, ses dépendances amont et aval, le flux modifié et les tests ou règles qui définissent le comportement attendu. La vue exacte dépend de la modification.</p>
   </div>
 </div>

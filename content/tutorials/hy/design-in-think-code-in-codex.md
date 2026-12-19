@@ -1,5 +1,6 @@
 ---
 title: "Ինչպես. նախագծել Think-ում, կոդավորել Codex-ում"
+date: '2026-10-15'
 description: "Իմացեք, թե ինչպես միացնել OpenAI Codex-ը Think4Ever-ին MCP-ով և կառուցել Ձեր նախագիծը։"
 category: "Մշակում"
 readTime: "5 րոպե ընթերցանություն"

@@ -1,5 +1,6 @@
 ---
 title: "Vejledning: Byg en applikation ud fra hensigt i Think4Ever"
+date: '2026-10-10'
 description: "Lær at starte fra et forretningsmål og lade Think4Ever omdanne det til et levende blueprint til at designe skærme, planlægge byg og køre appen."
 ---
 

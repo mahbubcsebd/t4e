@@ -1,6 +1,8 @@
 ---
 title: "Ճարտարապետությունը առաջին տեղում՝ գործակալային մշակում Think4Ever™-ով"
+seoTitle: "Գործակալային մշակում՝ սկսած ճարտարապետությունից"
 description: "AI ծրագրային մշակմանը պետք է ավելի ուժեղ համակարգային ճարտարապետություն, ոչ թե ավելի արագ կոդի գեներացիա։ Տեսեք, ինչպես է Think4Ever-ի design-first մոտեցումը արգելափակում blueprint-ը՝ նախքան կոդավորումը սկսելը։"
+seoDescription: "AI մշակմանը պետք է ավելի ուժեղ ճարտարապետություն, ոչ թե ավելի արագ կոդ։ Տեսեք, ինչպես է Think4Ever-ը ամրագրում blueprint-ը կոդավորումից առաջ։"
 date: "28 մարտի, 2026 թ."
 readTime: "7 րոպե ընթերցանություն"
 category: "Ճարտարապետություն"
@@ -84,7 +86,7 @@ image: "/images/blog/architecture-first-agentic-development-thumbnail.jpg"
 <div class="grid grid-cols-1 gap-4 md:hidden">
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-[0_2px_12px_-3px_rgba(0,0,0,0.05)] flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">Նոր հնարավորություն</h4>
+<h3 class="text-sm font-bold text-gray-900">Նոր հնարավորություն</h3>
 <span class="text-[9px] font-bold text-zinc-400 bg-zinc-100 px-2 py-0.5 rounded">01</span>
 </div>
 <div class="flex flex-col gap-0.5">
@@ -99,7 +101,7 @@ image: "/images/blog/architecture-first-agentic-development-thumbnail.jpg"
 
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-[0_2px_12px_-3px_rgba(0,0,0,0.05)] flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">Տեխնիկական պարտք</h4>
+<h3 class="text-sm font-bold text-gray-900">Տեխնիկական պարտք</h3>
 <span class="text-[9px] font-bold text-zinc-400 bg-zinc-100 px-2 py-0.5 rounded">02</span>
 </div>
 <div class="flex flex-col gap-0.5">
@@ -114,7 +116,7 @@ image: "/images/blog/architecture-first-agentic-development-thumbnail.jpg"
 
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-[0_2px_12px_-3px_rgba(0,0,0,0.05)] flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">Ինտեգրում</h4>
+<h3 class="text-sm font-bold text-gray-900">Ինտեգրում</h3>
 <span class="text-[9px] font-bold text-zinc-400 bg-zinc-100 px-2 py-0.5 rounded">03</span>
 </div>
 <div class="flex flex-col gap-0.5">
@@ -129,7 +131,7 @@ image: "/images/blog/architecture-first-agentic-development-thumbnail.jpg"
 
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-[0_2px_12px_-3px_rgba(0,0,0,0.05)] flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">Ռեֆակտորինգ</h4>
+<h3 class="text-sm font-bold text-gray-900">Ռեֆակտորինգ</h3>
 <span class="text-[9px] font-bold text-zinc-400 bg-zinc-100 px-2 py-0.5 rounded">04</span>
 </div>
 <div class="flex flex-col gap-0.5">

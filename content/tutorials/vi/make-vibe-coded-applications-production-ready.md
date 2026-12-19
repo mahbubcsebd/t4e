@@ -1,5 +1,6 @@
 ---
 title: 'Hướng dẫn: Đưa ứng dụng vibe-code lên chuẩn sẵn sàng cho production'
+date: '2026-10-15'
 seoTitle: "Cách đưa ứng dụng vibe-code lên production (Danh sách)"
 description: 'Kiểm định ứng dụng do AI tạo về bảo mật, cấu hình, độ tin cậy, dữ liệu và triển khai, đồng thời khắc phục mọi lỗ hổng trước khi ra mắt.'
 category: 'Phát triển'

@@ -99,6 +99,8 @@
     "docs": "Dokumentáció",
     "faq": "GYIK",
     "faqDesc": "Gyakran ismételt kérdések.",
+    "compare": "MI-alkalmazásépítők összehasonlítása",
+    "compareDesc": "A Think4Ever a Lovable, a Bolt, a Replit és mások mellett.",
     "tutorialsBack": "Vissza az oktatóanyagokhoz",
     "recommendedTutorials": "Ajánlott oktatóanyagok",
     "pricing": "Árak",
@@ -147,6 +149,10 @@
         "desc": "Hozza át Emergent-kódját a Think4Ever platformra"
       },
       "title": "Oktatóanyagok",
+      "howToUseMarketplace": {
+        "title": "A Marketplace használata",
+        "desc": "Szabadúszók felvétele vagy munkakeresés lépésről lépésre."
+      },
       "designInThink": {
         "title": "Tervezés a Thinkben, kódolás a Claude-ban",
         "desc": "Csatlakoztassa a Claude Code-ot, és építse meg a projektjét"
@@ -196,7 +202,7 @@
     "eyebrow": "Az örökölt vagy AI által generált kód vakfoltokat hoz létre, amelyeket senki sem lát.",
     "titlePrefix": "Értse meg a rendszert. ",
     "titleHighlight": "Változtasson magabiztosan.",
-    "subtitle": "Alakítson egy kódbázist perceken belül közös, áttekinthető rendszertérképpé – majd tartsa minden változtatást összhangban az üzleti szándékkal.",
+    "subtitle": "Specifikációvezérelt fejlesztés élő tervből: alakítson egy kódbázist perceken belül közös, áttekinthető rendszertérképpé, majd tartsa minden változtatást összhangban az üzleti szándékkal.",
     "ctaPrimary": "Projekt elemzése →",
     "ctaSecondary": "Demó megtekintése ↗",
     "micro": "Bankkártya nélkül · Megtarthatja meglévő kódolóeszközeit",
@@ -378,7 +384,7 @@
   },
   "howItWorks": {
     "eyebrow": "Hogyan működik",
-    "title": "Csatlakoztatás. Felülvizsgálat.",
+    "title": "Specifikációvezérelt fejlesztés: csatlakoztatás, felülvizsgálat,",
     "step1Num": "1. LÉPÉS",
     "step1Title": "Csatlakoztatás",
     "step1Desc": "Kapcsoljon össze egy tárolót, vagy töltsön fel egy projektet.",
@@ -388,7 +394,7 @@
     "step3Num": "3. LÉPÉS",
     "step3Title": "Változtatás",
     "step3Desc": "Építsen a Think4Everben, vagy vigye a jóváhagyott kontextust a kódolóügynökébe.",
-    "titleHighlight": "Változtatás."
+    "titleHighlight": "változtatás."
   },
   "demo": {
     "eyebrow": "Ismerje meg a terméket",
@@ -460,20 +466,20 @@
     ],
     "ctaTitle": "Kezdje egyetlen valódi projekttel.",
     "ctaSubtitle": "Lássa a kód mögötti rendszert, mielőtt egy ügynököt kér a módosítására.",
-    "metaTitle": "Hogyan működik a Think4Ever – kódból vagy szándékból élő blueprint",
-    "metaDesc": "Nézze meg, hogyan hidalja át a Think4Ever a kódot és a tervezést: induljon meglévő kódbázisból vagy üzleti szándékból, hozzon létre élő blueprintet, és irányítsa pontosan az AI-változtatásokat."
+    "metaTitle": "Így működik a Think4Ever: kódból vagy szándékból élő terv",
+    "metaDesc": "Induljon meglévő kódbázisból vagy üzleti szándékból, hozzon létre élő blueprintet, és irányítsa pontosan az AI-változtatásokat."
   },
   "codeToDesignPage": {
-    "metaTitle": "Bármely kódbázis vizualizálása: architektúradiagramok kódból | Think4Ever",
-    "metaDesc": "Importáljon egy tárolót, és kapjon mindig naprakész térképet az architektúrájáról, függőségeiről, munkafolyamatairól és üzleti szabályairól. Értsen meg bármely kódbázist percek alatt.",
+    "metaTitle": "Architektúradiagramok kódból, bármely kódbázishoz",
+    "metaDesc": "Importáljon egy tárolót, és kapjon mindig naprakész térképet az architektúráról, függőségekről, munkafolyamatokról és üzleti szabályokról.",
     "heroEyebrow": "Kód → Terv",
     "heroTitlePrefix": "Értsen meg és vizualizáljon bármely kódbázist ",
     "heroTitleHighlight": "percek alatt.",
-    "heroSubtitle": "Alakítsa a fájlokat közös rendszertérképpé – architektúra, munkafolyamatok, függőségek és üzleti szabályok –, mielőtt bárki hozzányúlna a kódhoz.",
+    "heroSubtitle": "Készítsen architektúradiagramokat kódból: alakítsa a fájlokat közös rendszertérképpé – architektúra, munkafolyamatok, függőségek és üzleti szabályok –, mielőtt bárki hozzányúlna a kódhoz.",
     "heroCtaPrimary": "Ingyenes indulás →",
     "heroCtaSecondary": "Termékdemó megtekintése ↗",
     "seeSystemEyebrow": "Lássa a rendszert",
-    "seeSystemTitle": "A rendszert lássa – ne még egy kódösszefoglalót.",
+    "seeSystemTitle": "Élő architektúradiagramokon lássa a rendszert, ne még egy kódösszefoglalóban.",
     "seeSystemSubtitle": "A Think4Ever a tárolóban szétszórt struktúrát és működést egyetlen, áttekinthető modellé kapcsolja össze.",
     "seeSystemLinkText": "Mit kell mutatnia egy hatékony kódbázis-vizualizációnak",
     "seeSystemList": [
@@ -506,16 +512,16 @@
     "coherenceObjectiveTag": "Jóváhagyott cél",
     "coherenceObjective": "A visszatérítések áttekinthetők és az ügyfél számára láthatók maradnak.",
     "coherenceBadge": "Jóváhagyott blueprint",
-    "metaTitle": "Specifikációvezérelt fejlesztés Claude Code-dal, Codexszel és Cursorral | Think4Ever",
+    "metaTitle": "Specifikációvezérelt fejlesztés Claude Code-hoz és Codexhez",
     "metaDesc": "Alakítsa a jóváhagyott üzleti szándékot élő specifikációvá, majd építsen a Think4Everrel vagy a saját kódolóügynökével a Think MCP-n keresztül.",
     "heroEyebrow": "Terv → Kód",
     "heroTitlePrefix": "Alakítsa a jóváhagyott szándékot ",
     "heroTitleHighlight": "összhangban álló megvalósítássá.",
-    "heroSubtitle": "Határozza meg, minek kell igaznak lennie, vizsgálja felül azokkal, akiké a felelősség, majd építsen közös kontextussal.",
+    "heroSubtitle": "Specifikációvezérelt fejlesztés csapatoknak: határozza meg, minek kell igaznak lennie, vizsgálja felül azokkal, akiké a felelősség, majd építsen közös kontextussal.",
     "heroCtaPrimary": "Ingyenes indulás →",
     "heroCtaSecondary": "Termékdemó megtekintése ↗",
     "coherenceEyebrow": "Összhang",
-    "coherenceTitle": "Az ügynököknek többre van szükségük egy promptnál.",
+    "coherenceTitle": "A specifikációvezérelt fejlesztés többet ad az ügynököknek egy promptnál.",
     "coherenceSubtitle": "Adjon nekik jóváhagyott szabályokat, kapcsolatokat és elfogadási feltételeket a megvalósítás megkezdése előtt.",
     "coherenceList": [
       "Célok és üzleti szabályok felülvizsgálata",
@@ -538,7 +544,7 @@
     "ctaSubtitle": "Kezdje a céllal. Vizsgálja felül a blueprintet. Aztán építsen."
   },
   "integrationsPage": {
-    "metaTitle": "Integrációk – Think4Ever MCP, kódolóügynökök és fejlesztői eszközök",
+    "metaTitle": "Think4Ever integrációk: MCP, kódolóügynökök, eszközök",
     "metaDesc": "Vigye a felülvizsgált Think4Ever-rendszerkontextust a Claude Code-ba, a Codexbe, a Cursorba, a Windsurfbe és más MCP-kompatibilis eszközökbe.",
     "heroEyebrow": "Integrációk",
     "heroTitlePrefix": "Adja minden kódolóügynöknek ",
@@ -721,8 +727,8 @@
     "close": "Bezárás"
   },
   "pricingPage": {
-    "metaTitle": "Think4Ever árak – előfizetés nélkül, csak a használatért fizet",
-    "metaDesc": "Think4Ever árak: indulás ingyen, előfizetés nélkül. Havi 90 kredit minden megtartott projektért, plusz az Ön által használt AI. Think New egyéni, Think Big legfeljebb 25 fős csapatnak.",
+    "metaTitle": "Think4Ever árak: előfizetés nélkül, használat szerint",
+    "metaDesc": "Think4Ever árak: ingyenes indulás, előfizetés nélkül. Havi 90 kredit megtartott projektenként, plusz a használt AI. Egyénileg vagy legfeljebb 25 fővel.",
     "heroEyebrow": "Árak",
     "heroTitlePrefix": "Kezdje azzal a projekttel, ",
     "heroTitleHighlight": "amelyhez félve nyúl",
@@ -1121,7 +1127,7 @@
   },
   "marketplacesPage": {
     "metaTitle": "Think4Ever Marketplace: az AI-korszak kiszervezési piactere",
-    "metaDesc": "Itt végzik el a munkát az AI-t használó szabadúszók és a vállalatok. Szervezzen ki egy feladatot vagy egy teljes projektet, és kapjon AI által pontozott ajánlatokat."
+    "metaDesc": "Szervezzen ki egy feladatot vagy egy teljes projektet AI-t használó szabadúszóknak, és kapjon AI által pontozott ajánlatokat."
   },
   "faqPage": {
     "metaTitle": "Think4Ever GYIK – élő blueprintek, kódértés és MCP",
@@ -1181,7 +1187,7 @@
     "blueprintType": "Oktatóanyag-útmutató",
     "blueprintDesc": "Mely tervezési artefaktumok számítanak a szállítás egyes fázisaiban, ki melyiket nyissa meg, és mit takarít meg a csapatnak.",
     "blueprintLink": "Útmutató olvasása",
-    "metaTitle": "Think4Ever erőforrások – termékvideók, tanulmányok és útmutatók",
+    "metaTitle": "Think4Ever erőforrások: videók, tanulmányok, útmutatók",
     "metaDesc": "Termékdemók, tanulmányok és gyakorlati útmutatók a szoftverek megértéséhez, a rendszerek tervezéséhez és a közös kontextussal való építkezéshez.",
     "heroEyebrow": "Erőforrások",
     "heroTitlePrefix": "Értse meg a rendszert ",
@@ -1235,8 +1241,8 @@
   },
   "securityPage": {
     "evalContactBtn": "Kapcsolatfelvétel a Think4Everrel",
-    "metaTitle": "Think4Ever bizalom és biztonság: ellenőrzött ügynöki kontextus",
-    "metaDesc": "Vizsgálja felül a tárolóhozzáférést, tartsa az embereket a döntési körben, válassza ki a kódolóeszközeit, és beszéljen a privát telepítésről vállalati környezetekhez.",
+    "metaTitle": "Think4Ever bizalom és biztonság: ellenőrzött kontextus",
+    "metaDesc": "Vizsgálja felül a tárolóhozzáférést, tartsa emberi kézben a döntéseket, válassza ki a kódolóeszközeit, és kérjen privát telepítést.",
     "heroEyebrow": "Bizalom és biztonság",
     "heroTitlePrefix": "Ellenőrizze, mit tudnak az ügynökök, ",
     "heroTitleHighlight": "mielőtt módosítják a kódot.",
@@ -1347,7 +1353,7 @@
     "successMsg": "Megkaptuk az üzenetét, és hamarosan válaszolunk.",
     "okay": "Rendben",
     "metaTitle": "Kapcsolat – Think4Ever",
-    "metaDesc": "Vegye fel a kapcsolatot a Think4Everrel a kódértésről, az élő blueprintekről, a változtatáshatás-elemzésről és az emberek és kódolóügynökök közös kontextusáról való egyeztetéshez."
+    "metaDesc": "Egyeztessen a Think4Everrel a kódértésről, az élő blueprintekről, a hatáselemzésről, valamint az emberek és kódolóügynökök közös kontextusáról."
   },
   "privacyPolicyPage": {
     "metaTitle": "Adatvédelmi irányelvek - Think4Ever",
@@ -1491,8 +1497,8 @@
     "okay": "Rendben"
   },
   "layout": {
-    "metaTitle": "Think4Ever: specifikációvezérelt AI-fejlesztés és élő kódbázis-térképek",
-    "metaDesc": "Alakítsa ötletét vagy meglévő kódját élő blueprintté: architektúrává, munkafolyamatokká és szabályokká, amelyeket az AI-kódolóügynökei követnek. Működik a Claude Code-dal, a Codexszel és a Cursorral. Ingyenes indulás.",
+    "metaTitle": "Think4Ever: specifikációvezérelt AI-fejlesztés",
+    "metaDesc": "Alakítsa ötletét vagy kódját élő blueprintté, amelyet AI-kódolóügynökei követnek. Claude Code, Codex és Cursor támogatás. Ingyenes indulás.",
     "breadcrumbHome": "Főoldal"
   },
   "notFoundPage": {
@@ -1823,28 +1829,28 @@
     }
   },
   "showcasePage": {
-    "metaTitle": "A Think4Everrel épült: a közösségünk alkalmazásai | Think4Ever",
-    "metaDesc": "Fedezze fel a Think4Everen épített alkalmazásokat: egészségügy, oktatás, üzlet és más területek. Próbálja ki őket élőben, nézze meg, hogyan készültek, és küldje be a sajátját."
+    "metaTitle": "A Think4Everrel épült: a közösségünk alkalmazásai",
+    "metaDesc": "Fedezze fel a Think4Everen épített alkalmazásokat: egészségügy, oktatás, üzlet és más területek. Próbálja ki őket, és küldje be a sajátját."
   },
   "customersPage": {
     "metaTitle": "Ügyfélsztorik | Think4Ever",
     "metaDesc": "Hogyan használják a tanácsadó cégek, alapítók, vállalatok és biztonsági csapatok a Think4Evert, hogy tervezzenek, mielőtt építenek.",
     "stories": {
       "ey": {
-        "metaTitle": "Hogyan épít az EY Caribbean gyorsabban összhangban álló alkalmazásokat | Ügyfélsztori",
-        "metaDesc": "Az EY Caribbean a Think4Evert használja ügyfélszoftverek szállítására, az üzleti szándékot, a szabályzatokat és az elfogadási feltételeket az első beszélgetéstől a kiadott kódig továbbvíve."
+        "metaTitle": "Így épít gyorsabban alkalmazásokat az EY Caribbean",
+        "metaDesc": "Az EY Caribbean a Think4Everrel viszi végig az üzleti szándékot, a szabályzatokat és az elfogadási feltételeket az első beszélgetéstől a kiadott kódig."
       },
       "insignianHomes": {
-        "metaTitle": "Hogyan vált le az Insignian Homes a SaaS-ról saját CRM-re | Ügyfélsztori",
-        "metaDesc": "Az Insignian Homes lakástextil-exportőr a Think4Evert használja SaaS-alkalmazásai házon belüli változatainak építésére, a CRM-mel kezdve, hogy csökkentse az előfizetési költségeket és a SaaS-burjánzást."
+        "metaTitle": "Az Insignian Homes saját CRM-re váltja a SaaS-t",
+        "metaDesc": "Az Insignian Homes lakástextil-exportőr a Think4Everrel építi meg SaaS-alkalmazásai saját változatát, a CRM-mel kezdve, hogy csökkentse a költségeket."
       },
       "securityIncidentResponse": {
-        "metaTitle": "A semmilyen dokumentációtól az incidensekre való felkészültségig a Think4Everrel | Ügyfélsztori",
-        "metaDesc": "Jake Williams fejlesztő és biztonsági elemző a Think4Evert használja architektúra-, felhasználói folyamat- és adatfolyam-diagramok közvetlenül a kódbázisból történő generálására."
+        "metaTitle": "Dokumentáció nélkülről incidensre készen a Think4Everrel",
+        "metaDesc": "Jake Williams biztonsági elemző a Think4Everrel közvetlenül a kódbázisból készít architektúra-, folyamat- és adatfolyam-diagramokat."
       },
       "yogifi": {
-        "metaTitle": "Hogyan építette a YogiFi a tanári portálját a Think4Everrel | Ügyfélsztori",
-        "metaDesc": "Korlátozott erőforrásokkal az alapító a Think4Everrel tervezte meg a Smart Yoga tanári portált, és vitte a követelményektől a kódon és tesztelésen át a telepítésig."
+        "metaTitle": "Így építette a YogiFi a tanári portálját a Think4Everrel",
+        "metaDesc": "Korlátozott erőforrásokkal a YogiFi alapítója a Think4Everrel vitte a tanári portált a követelményektől a kódon és tesztelésen át a telepítésig."
       }
     }
   },
@@ -1886,7 +1892,7 @@
   },
   "whatsNewPage": {
     "metaTitle": "Újdonságok a think4everben | Think4Ever",
-    "metaDesc": "Minden, amit a think4ever 2025 szeptembere óta megtanult, hónapról hónapra: 202 új funkció az AI-val történő szoftvertervezéshez, -fejlesztéshez, -építéshez és -megosztáshoz.",
+    "metaDesc": "A Think4Ever újdonságai 2025 szeptembere óta, hónapról hónapra: 202 új funkció szoftverek tervezéséhez, építéséhez és megosztásához AI-val.",
     "eyebrow": "2025. szeptember – 2026. december",
     "titleLine1": "Újdonságok",
     "titleLine2Prefix": "a ",
@@ -2254,5 +2260,10 @@
     "changeLanguage": "Nyelv módosítása erre: {language}",
     "closeMenu": "Menü bezárása",
     "openMenu": "Menü megnyitása"
+  },
+  "langBanner": {
+    "text": "A Think4Ever magyarul is elérhető.",
+    "action": "Megtekintés magyarul",
+    "dismiss": "Bezárás"
   }
 }

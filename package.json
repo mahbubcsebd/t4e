@@ -11,6 +11,7 @@
     "lint": "eslint",
     "stats": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON --env-file-if-exists=.env.local scripts/site-stats.mjs",
     "seo:check": "node scripts/seo-check.mjs",
+    "images": "node scripts/optimize-images.mjs",
     "i18n:check": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/i18n-check.mjs",
     "test:scripts": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON --test scripts/scripts.test.mjs scripts/i18n-check.test.mjs"
   },

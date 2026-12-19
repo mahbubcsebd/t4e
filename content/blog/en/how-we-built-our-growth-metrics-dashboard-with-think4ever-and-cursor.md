@@ -1,6 +1,8 @@
 ---
 title: "How We Built Our Growth Metrics Dashboard with think4ever and Cursor"
+seoTitle: "How We Built Our Growth Dashboard with Think4Ever and Cursor"
 description: "Design the system in think4ever, hand a build brief to Cursor and check the result against the design. Here is how we built our internal growth metrics dashboard in two days."
+seoDescription: "Design the system in Think4Ever, hand a build brief to Cursor and check the result against the design. How we built our growth dashboard in two days."
 date: "November 17, 2026"
 readTime: "8 min read"
 category: "Product"

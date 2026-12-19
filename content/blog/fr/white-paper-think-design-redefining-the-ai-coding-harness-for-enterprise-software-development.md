@@ -247,7 +247,7 @@ Prompt &mdash;&gt; [ Spécification de conception et contrats système ] &mdash;
 <div class="grid grid-cols-1 gap-4 md:hidden">
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-sm flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">Substrat d'interaction principal</h4>
+<h3 class="text-sm font-bold text-gray-900">Substrat d'interaction principal</h3>
 </div>
 <div class="flex flex-col gap-1">
 <span class="text-[10px] font-bold text-gray-400 uppercase tracking-wider">Harnais centré code (Traditionnel)</span>
@@ -261,7 +261,7 @@ Prompt &mdash;&gt; [ Spécification de conception et contrats système ] &mdash;
 
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-sm flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">Phase de validation</h4>
+<h3 class="text-sm font-bold text-gray-900">Phase de validation</h3>
 </div>
 <div class="flex flex-col gap-1">
 <span class="text-[10px] font-bold text-gray-400 uppercase tracking-wider">Harnais centré code (Traditionnel)</span>
@@ -275,7 +275,7 @@ Prompt &mdash;&gt; [ Spécification de conception et contrats système ] &mdash;
 
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-sm flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">Cohérence architecturale</h4>
+<h3 class="text-sm font-bold text-gray-900">Cohérence architecturale</h3>
 </div>
 <div class="flex flex-col gap-1">
 <span class="text-[10px] font-bold text-gray-400 uppercase tracking-wider">Harnais centré code (Traditionnel)</span>
@@ -289,7 +289,7 @@ Prompt &mdash;&gt; [ Spécification de conception et contrats système ] &mdash;
 
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-sm flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">Efficacité de refactoring</h4>
+<h3 class="text-sm font-bold text-gray-900">Efficacité de refactoring</h3>
 </div>
 <div class="flex flex-col gap-1">
 <span class="text-[10px] font-bold text-gray-400 uppercase tracking-wider">Harnais centré code (Traditionnel)</span>
@@ -303,7 +303,7 @@ Prompt &mdash;&gt; [ Spécification de conception et contrats système ] &mdash;
 
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-sm flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">Sobriété en jetons</h4>
+<h3 class="text-sm font-bold text-gray-900">Sobriété en jetons</h3>
 </div>
 <div class="flex flex-col gap-1">
 <span class="text-[10px] font-bold text-gray-400 uppercase tracking-wider">Harnais centré code (Traditionnel)</span>
@@ -317,7 +317,7 @@ Prompt &mdash;&gt; [ Spécification de conception et contrats système ] &mdash;
 
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-sm flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">Maturité entreprise</h4>
+<h3 class="text-sm font-bold text-gray-900">Maturité entreprise</h3>
 </div>
 <div class="flex flex-col gap-1">
 <span class="text-[10px] font-bold text-gray-400 uppercase tracking-wider">Harnais centré code (Traditionnel)</span>

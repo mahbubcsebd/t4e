@@ -63,22 +63,22 @@ image: "/images/blog/ideas-integrated-systems-thumbnail.jpg"
 <p>Think4Ever fungeert als een volledig georkestreerd AI-engineeringteam voor diverse segmenten:</p>
 <ul class="space-y-6 mt-6">
 <li>
-<h4 class="font-bold text-gray-900">Individuele gebruikers ("Vibe Coding")</h4>
+<h3 class="font-bold text-gray-900">Individuele gebruikers ("Vibe Coding")</h3>
 <p>Razendsnelle creatie van ideeën in gewone taal naar werkende apps.</p>
 <p class="text-sm italic text-gray-500">Voorbeeld: Een fitness-app bouwen met automatisch gegenereerde backend.</p>
 </li>
 <li>
-<h4 class="font-bold text-gray-900">Productmanagers</h4>
+<h3 class="font-bold text-gray-900">Productmanagers</h3>
 <p>Functioneel prototypen rechtstreeks vanuit bedrijfsvereisten om stromen te valideren zonder eerst engineering-sprints af te wachten.</p>
 <p class="text-sm italic text-gray-500">Voorbeeld: Een live loyaliteitsbeloningsfunctie demonstreren met een werkend datamodel.</p>
 </li>
 <li>
-<h4 class="font-bold text-gray-900">MKB-bedrijven</h4>
+<h3 class="font-bold text-gray-900">MKB-bedrijven</h3>
 <p>Kernprocessen automatiseren met minimale overhead.</p>
 <p class="text-sm italic text-gray-500">Voorbeeld: Automatisering van vastgoedleads die webformulieren rechtstreeks aan interne API's koppelt.</p>
 </li>
 <li>
-<h4 class="font-bold text-gray-900">Consultancy &amp; bureaus</h4>
+<h3 class="font-bold text-gray-900">Consultancy &amp; bureaus</h3>
 <p>Schaalbare engine voor het opleveren van complexe maatwerkoplossingen met hogere marges.</p>
 <p class="text-sm italic text-gray-500">Voorbeeld: Het zware architectuurwerk uitvoeren voor op maat gemaakte voorraadsystemen in de retail.</p>
 </li>

@@ -247,7 +247,7 @@ Prompt &mdash;&gt; [ Spesifikasi Desain &amp; Kontrak Sistem ] &mdash;&gt; [ Val
 <div class="grid grid-cols-1 gap-4 md:hidden">
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-sm flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">Substrat Interaksi Utama</h4>
+<h3 class="text-sm font-bold text-gray-900">Substrat Interaksi Utama</h3>
 </div>
 <div class="flex flex-col gap-1">
 <span class="text-[10px] font-bold text-gray-400 uppercase tracking-wider">Harness Berpusat Kode (Tradisional)</span>
@@ -261,7 +261,7 @@ Prompt &mdash;&gt; [ Spesifikasi Desain &amp; Kontrak Sistem ] &mdash;&gt; [ Val
 
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-sm flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">Fase Validasi</h4>
+<h3 class="text-sm font-bold text-gray-900">Fase Validasi</h3>
 </div>
 <div class="flex flex-col gap-1">
 <span class="text-[10px] font-bold text-gray-400 uppercase tracking-wider">Harness Berpusat Kode (Tradisional)</span>
@@ -275,7 +275,7 @@ Prompt &mdash;&gt; [ Spesifikasi Desain &amp; Kontrak Sistem ] &mdash;&gt; [ Val
 
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-sm flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">Koherensi Arsitektur</h4>
+<h3 class="text-sm font-bold text-gray-900">Koherensi Arsitektur</h3>
 </div>
 <div class="flex flex-col gap-1">
 <span class="text-[10px] font-bold text-gray-400 uppercase tracking-wider">Harness Berpusat Kode (Tradisional)</span>
@@ -289,7 +289,7 @@ Prompt &mdash;&gt; [ Spesifikasi Desain &amp; Kontrak Sistem ] &mdash;&gt; [ Val
 
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-sm flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">Efisiensi Refactoring</h4>
+<h3 class="text-sm font-bold text-gray-900">Efisiensi Refactoring</h3>
 </div>
 <div class="flex flex-col gap-1">
 <span class="text-[10px] font-bold text-gray-400 uppercase tracking-wider">Harness Berpusat Kode (Tradisional)</span>
@@ -303,7 +303,7 @@ Prompt &mdash;&gt; [ Spesifikasi Desain &amp; Kontrak Sistem ] &mdash;&gt; [ Val
 
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-sm flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">Efisiensi Token</h4>
+<h3 class="text-sm font-bold text-gray-900">Efisiensi Token</h3>
 </div>
 <div class="flex flex-col gap-1">
 <span class="text-[10px] font-bold text-gray-400 uppercase tracking-wider">Harness Berpusat Kode (Tradisional)</span>
@@ -317,7 +317,7 @@ Prompt &mdash;&gt; [ Spesifikasi Desain &amp; Kontrak Sistem ] &mdash;&gt; [ Val
 
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-sm flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">Kesiapan Perusahaan</h4>
+<h3 class="text-sm font-bold text-gray-900">Kesiapan Perusahaan</h3>
 </div>
 <div class="flex flex-col gap-1">
 <span class="text-[10px] font-bold text-gray-400 uppercase tracking-wider">Harness Berpusat Kode (Tradisional)</span>

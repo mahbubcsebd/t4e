@@ -1,5 +1,6 @@
 ---
 title: "操作指南：在 Think 中设计，在 Codex 中编码"
+date: '2026-10-15'
 description: "了解如何通过 MCP 将 OpenAI Codex 连接到 Think4Ever 并构建您的项目。"
 category: "开发"
 readTime: "5 分钟阅读"

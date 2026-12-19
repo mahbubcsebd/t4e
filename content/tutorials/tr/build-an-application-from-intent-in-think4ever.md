@@ -1,6 +1,8 @@
 ---
 title: "Nasıl Yapılır: Think4Ever'da Niyetten Uygulama Geliştirme"
+date: '2026-10-10'
 description: "Bir iş sonucundan başlamayı ve Think4Ever'ın onu ekranları tasarlamak, geliştirmeyi planlamak ve uygulamayı çalıştırmak için bir Canlı Plan'a dönüştürmesini öğrenin."
+seoDescription: "Bir iş sonucundan başlayın; Think4Ever onu ekran tasarımları, geliştirme planı ve çalışan uygulama için bir Canlı Plan'a dönüştürsün."
 ---
 
 <section>

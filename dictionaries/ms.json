@@ -99,6 +99,8 @@
     "docs": "Dokumen",
     "faq": "Soalan Lazim",
     "faqDesc": "Soalan yang kerap ditanya.",
+    "compare": "Bandingkan pembina aplikasi AI",
+    "compareDesc": "Think4Ever di sebelah Lovable, Bolt, Replit dan lain-lain.",
     "tutorialsBack": "Kembali ke Tutorial",
     "recommendedTutorials": "Tutorial Disyorkan",
     "pricing": "Harga",
@@ -147,6 +149,10 @@
         "desc": "Bawa kod Emergent anda ke Platform Think4Ever"
       },
       "title": "Tutorial",
+      "howToUseMarketplace": {
+        "title": "Cara menggunakan Marketplace",
+        "desc": "Upah pekerja bebas atau cari kerja, langkah demi langkah."
+      },
       "designInThink": {
         "title": "Reka bentuk dalam Think, Kod dalam Claude",
         "desc": "Sambung Claude Code dan bina projek Anda"
@@ -196,7 +202,7 @@
     "eyebrow": "Kod warisan atau kod janaan AI mewujudkan titik buta yang tidak dapat dilihat sesiapa pun.",
     "titlePrefix": "Fahami sistem. ",
     "titleHighlight": "Ubah dengan yakin.",
-    "subtitle": "Tukar pangkalan kod menjadi peta sistem bersama yang boleh disemak dalam beberapa minit — kemudian pastikan setiap perubahan selari dengan hasrat perniagaan.",
+    "subtitle": "Pembangunan dipacu spesifikasi daripada blueprint hidup: tukar pangkalan kod menjadi peta sistem bersama yang boleh disemak dalam beberapa minit, kemudian pastikan setiap perubahan selari dengan hasrat perniagaan.",
     "ctaPrimary": "Analisis projek →",
     "ctaSecondary": "Tonton demo ↗",
     "micro": "Tanpa kad kredit · Teruskan menggunakan alat pengekodan sedia ada",
@@ -378,7 +384,7 @@
   },
   "howItWorks": {
     "eyebrow": "Cara ia berfungsi",
-    "title": "Sambung. Semak.",
+    "title": "Pembangunan dipacu spesifikasi: sambung, semak,",
     "step1Num": "LANGKAH 1",
     "step1Title": "Sambung",
     "step1Desc": "Pautkan repositori atau muat naik projek.",
@@ -388,7 +394,7 @@
     "step3Num": "LANGKAH 3",
     "step3Title": "Ubah",
     "step3Desc": "Bina dalam Think4Ever atau bawa konteks yang diluluskan ke ejen pengekodan Anda.",
-    "titleHighlight": "Ubah."
+    "titleHighlight": "ubah."
   },
   "demo": {
     "eyebrow": "Lihat produk",
@@ -460,20 +466,20 @@
     ],
     "ctaTitle": "Mulakan dengan satu projek sebenar.",
     "ctaSubtitle": "Lihat sistem di sebalik kod sebelum Anda meminta ejen mengubahnya.",
-    "metaTitle": "Cara Think4Ever Berfungsi — Dari Kod atau Hasrat ke Living Blueprint",
-    "metaDesc": "Lihat cara Think4Ever merapatkan kod dan reka bentuk: mulakan daripada pangkalan kod sedia ada atau hasrat perniagaan, cipta blueprint hidup dan pandu perubahan AI dengan tepat."
+    "metaTitle": "Cara Think4Ever Berfungsi: Dari Kod ke Living Blueprint",
+    "metaDesc": "Mulakan daripada pangkalan kod sedia ada atau hasrat perniagaan, cipta blueprint hidup dan pandu perubahan AI dengan tepat."
   },
   "codeToDesignPage": {
-    "metaTitle": "Visualkan Mana-mana Pangkalan Kod: Gambar Rajah Seni Bina | Think4Ever",
-    "metaDesc": "Import repo dan dapatkan peta seni bina, kebergantungan, aliran kerja dan peraturan perniagaan yang sentiasa terkini. Fahami mana-mana pangkalan kod dalam beberapa minit.",
+    "metaTitle": "Gambar Rajah Seni Bina daripada Kod | Think4Ever",
+    "metaDesc": "Import repo dan dapatkan peta seni bina, kebergantungan, aliran kerja dan peraturan perniagaan yang sentiasa terkini, dalam beberapa minit.",
     "heroEyebrow": "Kod → Reka bentuk",
     "heroTitlePrefix": "Fahami dan visualkan mana-mana pangkalan kod ",
     "heroTitleHighlight": "dalam beberapa minit.",
-    "heroSubtitle": "Tukar fail menjadi peta sistem bersama—seni bina, aliran kerja, kebergantungan dan peraturan perniagaan—sebelum sesiapa mengubah kod.",
+    "heroSubtitle": "Jana gambar rajah seni bina daripada kod: tukar fail menjadi peta sistem bersama—seni bina, aliran kerja, kebergantungan dan peraturan perniagaan—sebelum sesiapa mengubah kod.",
     "heroCtaPrimary": "Mulakan percuma →",
     "heroCtaSecondary": "Tonton demo produk ↗",
     "seeSystemEyebrow": "Lihat sistem",
-    "seeSystemTitle": "Lihat sistem—bukan satu lagi ringkasan kod.",
+    "seeSystemTitle": "Lihat sistem sebagai gambar rajah seni bina yang hidup, bukan satu lagi ringkasan kod.",
     "seeSystemSubtitle": "Think4Ever menghubungkan struktur dan tingkah laku yang bertaburan di seluruh repositori menjadi satu model yang boleh disemak.",
     "seeSystemLinkText": "Ketahui apa yang perlu ditunjukkan oleh visualisasi pangkalan kod yang berkesan",
     "seeSystemList": [
@@ -506,16 +512,16 @@
     "coherenceObjectiveTag": "Objektif Diluluskan",
     "coherenceObjective": "Bayaran balik kekal boleh disemak dan kelihatan kepada pelanggan.",
     "coherenceBadge": "Blueprint diluluskan",
-    "metaTitle": "Pembangunan Dipacu Spesifikasi untuk Claude Code, Codex dan Cursor | Think4Ever",
+    "metaTitle": "Pembangunan Dipacu Spesifikasi untuk Claude Code dan Codex",
     "metaDesc": "Tukar hasrat perniagaan yang diluluskan menjadi spesifikasi hidup, kemudian bina dengan Think4Ever atau ejen pengekodan Anda sendiri melalui Think MCP.",
     "heroEyebrow": "Reka bentuk → Kod",
     "heroTitlePrefix": "Tukar hasrat yang diluluskan menjadi ",
     "heroTitleHighlight": "pelaksanaan yang koheren.",
-    "heroSubtitle": "Tentukan apa yang mesti benar, semak bersama pemiliknya, kemudian bina dengan konteks bersama.",
+    "heroSubtitle": "Pembangunan dipacu spesifikasi untuk pasukan: tentukan apa yang mesti benar, semak bersama pemiliknya, kemudian bina dengan konteks bersama.",
     "heroCtaPrimary": "Mulakan percuma →",
     "heroCtaSecondary": "Tonton demo produk ↗",
     "coherenceEyebrow": "Koheren",
-    "coherenceTitle": "Ejen memerlukan lebih daripada sekadar prompt.",
+    "coherenceTitle": "Pembangunan dipacu spesifikasi memberi ejen lebih daripada sekadar prompt.",
     "coherenceSubtitle": "Berikan mereka peraturan, hubungan dan kriteria penerimaan yang diluluskan sebelum pelaksanaan bermula.",
     "coherenceList": [
       "Semak objektif dan peraturan perniagaan",
@@ -538,7 +544,7 @@
     "ctaSubtitle": "Mulakan dengan objektif. Semak blueprint. Kemudian bina."
   },
   "integrationsPage": {
-    "metaTitle": "Integrasi — Think4Ever MCP, Ejen Pengekodan dan Alat Pembangun",
+    "metaTitle": "Integrasi Think4Ever: MCP, Ejen Pengekodan dan Alat",
     "metaDesc": "Bawa konteks sistem Think4Ever yang telah disemak ke Claude Code, Codex, Cursor, Windsurf dan alat lain yang serasi dengan MCP.",
     "heroEyebrow": "Integrasi",
     "heroTitlePrefix": "Berikan setiap ejen pengekodan ",
@@ -721,8 +727,8 @@
     "close": "Tutup"
   },
   "pricingPage": {
-    "metaTitle": "Harga Think4Ever — Tanpa Langganan, Bayar Mengikut Penggunaan",
-    "metaDesc": "Harga Think4Ever: mulakan percuma, tanpa langganan. 90 kredit sebulan bagi setiap projek yang Anda kekalkan, ditambah AI yang digunakan. Think New untuk individu, Think Big untuk sehingga 25 orang.",
+    "metaTitle": "Harga Think4Ever: Tanpa Langganan, Bayar Ikut Penggunaan",
+    "metaDesc": "Harga Think4Ever: mulakan percuma, tanpa langganan. 90 kredit sebulan bagi setiap projek yang disimpan, ditambah AI yang digunakan. Solo atau hingga 25 orang.",
     "heroEyebrow": "Harga",
     "heroTitlePrefix": "Mulakan dengan projek ",
     "heroTitleHighlight": "yang Anda takut untuk sentuh",
@@ -1124,7 +1130,7 @@
     "metaDesc": "Tempat pekerja bebas dan perusahaan berasaskan AI menyiapkan kerja. Sumber luar satu tugasan atau seluruh projek dan dapatkan cadangan yang dinilai AI."
   },
   "faqPage": {
-    "metaTitle": "Soalan Lazim Think4Ever — Living Blueprint, Pemahaman Kod dan MCP",
+    "metaTitle": "Soalan Lazim Think4Ever: Living Blueprint, Kod dan MCP",
     "metaDesc": "Jawapan tentang living blueprint Think4Ever, Code to Design, Design to Code, analisis impak perubahan, ejen pengekodan, MCP dan cara bermula.",
     "heroEyebrow": "Soalan yang kerap ditanya",
     "heroTitlePrefix": "Jawapan ",
@@ -1235,8 +1241,8 @@
   },
   "securityPage": {
     "evalContactBtn": "Hubungi Think4Ever",
-    "metaTitle": "Kepercayaan & Keselamatan Think4Ever: Konteks Agentik Terkawal",
-    "metaDesc": "Semak akses repositori, pastikan manusia dalam gelung keputusan, pilih alat pengekodan Anda dan bincangkan penempatan persendirian untuk persekitaran perusahaan.",
+    "metaTitle": "Kepercayaan & Keselamatan Think4Ever: Konteks Terkawal",
+    "metaDesc": "Semak akses repositori, kekalkan manusia dalam membuat keputusan, pilih alat pengekodan Anda dan bincangkan penempatan persendirian.",
     "heroEyebrow": "Kepercayaan & Keselamatan",
     "heroTitlePrefix": "Kawal apa yang diketahui ejen ",
     "heroTitleHighlight": "sebelum mereka mengubah kod.",
@@ -1491,8 +1497,8 @@
     "okay": "Okey"
   },
   "layout": {
-    "metaTitle": "Think4Ever: Pembangunan AI Dipacu Spesifikasi dan Peta Pangkalan Kod Hidup",
-    "metaDesc": "Tukar idea atau kod sedia ada menjadi living blueprint: seni bina, aliran kerja dan peraturan yang diikuti ejen pengekodan AI Anda. Serasi dengan Claude Code, Codex dan Cursor. Mulakan percuma.",
+    "metaTitle": "Think4Ever: Pembangunan AI Dipacu Spesifikasi",
+    "metaDesc": "Tukar idea atau kod Anda menjadi living blueprint yang diikuti ejen pengekodan AI. Serasi dengan Claude Code, Codex dan Cursor. Mulakan percuma.",
     "breadcrumbHome": "Utama"
   },
   "notFoundPage": {
@@ -1823,28 +1829,28 @@
     }
   },
   "showcasePage": {
-    "metaTitle": "Dibina dengan Think4Ever: Aplikasi Buatan Komuniti Kami | Think4Ever",
-    "metaDesc": "Temui aplikasi yang dibina orang di Think4Ever: kesihatan, pendidikan, perniagaan dan banyak lagi. Cuba secara langsung, lihat cara ia dibuat dan hantar karya Anda sendiri."
+    "metaTitle": "Dibina dengan Think4Ever: Aplikasi Komuniti Kami",
+    "metaDesc": "Temui aplikasi yang dibina di Think4Ever: kesihatan, pendidikan, perniagaan dan banyak lagi. Cuba secara langsung dan hantar karya Anda sendiri."
   },
   "customersPage": {
     "metaTitle": "Kisah pelanggan | Think4Ever",
     "metaDesc": "Cara firma perundingan, pengasas, perusahaan dan pasukan keselamatan menggunakan Think4Ever untuk mereka bentuk sebelum membina.",
     "stories": {
       "ey": {
-        "metaTitle": "Cara EY Caribbean membina aplikasi koheren dengan lebih pantas | Kisah pelanggan",
-        "metaDesc": "EY Caribbean menggunakan Think4Ever untuk menyampaikan perisian pelanggan, membawa hasrat perniagaan, dasar dan kriteria penerimaan dari perbualan pertama hingga kod yang dikeluarkan."
+        "metaTitle": "Cara EY Caribbean membina aplikasi dengan lebih pantas",
+        "metaDesc": "EY Caribbean menggunakan Think4Ever untuk membawa hasrat perniagaan, dasar dan kriteria penerimaan dari perbualan pertama hingga kod yang dikeluarkan."
       },
       "insignianHomes": {
-        "metaTitle": "Cara Insignian Homes menggantikan SaaS dengan CRM sendiri | Kisah pelanggan",
-        "metaDesc": "Pengeksport tekstil rumah Insignian Homes menggunakan Think4Ever untuk membina versi dalaman aplikasi SaaS-nya, bermula dengan CRM, bagi mengurangkan kos langganan dan lambakan SaaS."
+        "metaTitle": "Insignian Homes menggantikan SaaS dengan CRM sendiri",
+        "metaDesc": "Pengeksport tekstil rumah Insignian Homes membina versi sendiri aplikasi SaaS-nya dengan Think4Ever, bermula dengan CRM, untuk mengurangkan kos."
       },
       "securityIncidentResponse": {
-        "metaTitle": "Daripada tiada dokumen kepada sedia insiden dengan Think4Ever | Kisah pelanggan",
-        "metaDesc": "Pembangun dan penganalisis keselamatan Jake Williams menggunakan Think4Ever untuk menjana gambar rajah seni bina, aliran pengguna dan aliran data terus daripada pangkalan kod."
+        "metaTitle": "Daripada tiada dokumen kepada sedia insiden | Think4Ever",
+        "metaDesc": "Penganalisis keselamatan Jake Williams menjana gambar rajah seni bina, aliran pengguna dan aliran data terus daripada pangkalan kod dengan Think4Ever."
       },
       "yogifi": {
-        "metaTitle": "Cara YogiFi membina portal gurunya dengan Think4Ever | Kisah pelanggan",
-        "metaDesc": "Dengan sumber terhad, pengasas YogiFi menggunakan Think4Ever untuk mereka bentuk portal guru Smart Yoga dan membawanya dari keperluan ke kod, ujian dan penempatan."
+        "metaTitle": "Cara YogiFi membina portal gurunya dengan Think4Ever",
+        "metaDesc": "Dengan sumber terhad, pengasas YogiFi menggunakan Think4Ever untuk membawa portal gurunya daripada keperluan ke kod, ujian dan penempatan."
       }
     }
   },
@@ -1886,7 +1892,7 @@
   },
   "whatsNewPage": {
     "metaTitle": "Apa yang terbaharu dalam think4ever | Think4Ever",
-    "metaDesc": "Segala yang telah think4ever pelajari sejak September 2025, bulan demi bulan: 202 ciri baharu untuk merancang, mereka bentuk, membina dan berkongsi perisian dengan AI.",
+    "metaDesc": "Semua yang baharu di Think4Ever sejak September 2025, bulan demi bulan: 202 ciri untuk merancang, mereka bentuk, membina dan berkongsi perisian dengan AI.",
     "eyebrow": "September 2025 – Disember 2026",
     "titleLine1": "Terbaharu",
     "titleLine2Prefix": "dalam ",
@@ -2254,5 +2260,10 @@
     "changeLanguage": "Tukar bahasa kepada {language}",
     "closeMenu": "Tutup menu",
     "openMenu": "Buka menu"
+  },
+  "langBanner": {
+    "text": "Think4Ever tersedia dalam Bahasa Melayu.",
+    "action": "Lihat dalam Bahasa Melayu",
+    "dismiss": "Tutup"
   }
 }

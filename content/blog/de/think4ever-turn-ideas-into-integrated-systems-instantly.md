@@ -63,22 +63,22 @@ image: "/images/blog/ideas-integrated-systems-thumbnail.jpg"
 <p>Think4Ever arbeitet als vollständig orchestriertes KI-Engineering-Team über verschiedene Marktsegmente hinweg:</p>
 <ul class="space-y-6 mt-6">
 <li>
-<h4 class="font-bold text-gray-900">Einzelanwender („Vibe Coding“)</h4>
+<h3 class="font-bold text-gray-900">Einzelanwender („Vibe Coding“)</h3>
 <p>Rasante Umsetzung von Ideen in natürlicher Sprache bis zur lauffähigen Anwendung.</p>
 <p class="text-sm italic text-gray-500">Beispiel: Aufbau einer Fitness-App mit automatischer Backend-Generierung.</p>
 </li>
 <li>
-<h4 class="font-bold text-gray-900">Produktmanager</h4>
+<h3 class="font-bold text-gray-900">Produktmanager</h3>
 <p>Funktionales Prototyping direkt aus Fachanforderungen zur Validierung von Abläufen ohne Engineering-Sprints.</p>
 <p class="text-sm italic text-gray-500">Beispiel: Demonstration einer Live-Treueprämien-Funktion mit funktionierendem Datenmodell.</p>
 </li>
 <li>
-<h4 class="font-bold text-gray-900">Kleine Unternehmen</h4>
+<h3 class="font-bold text-gray-900">Kleine Unternehmen</h3>
 <p>Automatisierung von Kernprozessen mit minimalem Aufwand.</p>
 <p class="text-sm italic text-gray-500">Beispiel: Automatisierte Lead-Erfassung im Immobilienbereich mit Anbindung von Webformularen an interne APIs.</p>
 </li>
 <li>
-<h4 class="font-bold text-gray-900">Beratung &amp; Agenturen</h4>
+<h3 class="font-bold text-gray-900">Beratung &amp; Agenturen</h3>
 <p>Skalierbare Engine zur Auslieferung komplexer Individuallösungen bei höheren Margen.</p>
 <p class="text-sm italic text-gray-500">Beispiel: Übernahme der anspruchsvollen Architekturarbeit für maßgeschneiderte Warenwirtschaftssysteme im Handel.</p>
 </li>

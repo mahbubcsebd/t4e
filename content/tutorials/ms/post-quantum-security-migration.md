@@ -1,8 +1,9 @@
 ---
 title: "NSA Menasihati Peralihan Segera kepada Kriptografi Pasca-Kuantum untuk Melindungi Sistem Keselamatan Negara"
-seoTitle: "Penghijrahan Keselamatan Pasca-Kuantum: Bertindak atas Nasihat PQC NSA"
+seoTitle: "Migrasi Pasca-Kuantum: Bertindak atas Nasihat NSA"
 date: "2026-12-07"
 description: "Cari kriptografi dalam kod Anda yang dipecahkan oleh komputer kuantum, lihat apa yang perlu berubah dan menjelang bila, dan dapatkan kod yang diubah bersebelahan dengan yang asal."
+seoDescription: "Cari kriptografi dalam kod Anda yang dipecahkan komputer kuantum, lihat apa yang perlu berubah dan bila, dan dapatkan kod baharu di sebelah yang asal."
 author: 'Sunil'
 category: "Keselamatan"
 readTime: "8 min bacaan"

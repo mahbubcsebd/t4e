@@ -1,6 +1,8 @@
 ---
 title: "Büyüme Metrikleri Panomuzu think4ever ve Cursor ile Nasıl Oluşturduk"
+seoTitle: "Büyüme Panomuzu Think4Ever ve Cursor ile Nasıl Kurduk"
 description: "Sistemi think4ever'da tasarlayın, Cursor'a bir geliştirme özeti verin ve sonucu tasarımla karşılaştırın. Dahili büyüme metrikleri panomuzu iki günde bu şekilde oluşturduk."
+seoDescription: "Sistemi Think4Ever'da tasarlayın, Cursor'a geliştirme özeti verin, sonucu tasarımla karşılaştırın. Büyüme panomuzu iki günde böyle oluşturduk."
 date: "17 Kasım 2026"
 readTime: "8 dk okuma"
 category: "Ürün"

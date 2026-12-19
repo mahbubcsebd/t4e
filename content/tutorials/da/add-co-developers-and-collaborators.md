@@ -21,7 +21,7 @@ hideThumbnail: true
 <li>De ser kun de projekter, de selv ejer, eller som du tildeler dem.</li>
 </ul>
 
-<p class="mt-4">Brug virksomhedsbrugere til dit eget team: udviklere, designere, testere og forretningsanalytikere. For at ansætte eksternt talent kan du bruge <a href="/da/marketplace/" class="text-blue-600 hover:underline">Think4Ever Marketplace</a>. En freelancer, der accepterer en Marketplace-kontrakt, tilføjes automatisk til den samme brugerliste med den rolle og de projekter, der er fastsat i kontrakten.</p>
+<p class="mt-4">Brug virksomhedsbrugere til dit eget team: udviklere, designere, testere og forretningsanalytikere. For at ansætte eksternt talent kan du bruge <a href="/da/marketplaces/" class="text-blue-600 hover:underline">Think4Ever Marketplace</a>. En freelancer, der accepterer en Marketplace-kontrakt, tilføjes automatisk til den samme brugerliste med den rolle og de projekter, der er fastsat i kontrakten.</p>
 </section>
 
 <section>

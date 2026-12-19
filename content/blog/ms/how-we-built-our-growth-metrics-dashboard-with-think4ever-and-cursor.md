@@ -1,6 +1,8 @@
 ---
 title: "Cara Kami Membina Papan Pemuka Metrik Pertumbuhan dengan think4ever dan Cursor"
+seoTitle: "Papan Pemuka Pertumbuhan Kami dengan Think4Ever dan Cursor"
 description: "Reka bentuk sistem dalam think4ever, serahkan ringkasan pembinaan kepada Cursor dan semak hasilnya terhadap reka bentuk. Beginilah cara kami membina papan pemuka metrik pertumbuhan dalaman kami dalam dua hari."
+seoDescription: "Reka bentuk dalam Think4Ever, serahkan ringkasan pembinaan kepada Cursor dan semak hasilnya. Begitulah kami membina papan pemuka dalam dua hari."
 date: "17 November 2026"
 readTime: "8 min bacaan"
 category: "Produk"

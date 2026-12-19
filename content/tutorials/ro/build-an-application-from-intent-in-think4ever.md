@@ -1,6 +1,9 @@
 ---
 title: "Cum să construiți o aplicație pornind de la intenție în Think4Ever"
+seoTitle: "Cum construiți o aplicație pornind de la intenție"
+date: '2026-10-10'
 description: "Aflați cum să porniți de la un rezultat de business și să lăsați Think4Ever să îl transforme într-un blueprint viu, pentru a proiecta ecrane, a planifica construirea și a rula aplicația."
+seoDescription: "Porniți de la un rezultat de business și lăsați Think4Ever să îl transforme într-un blueprint viu: ecrane, plan de construire și aplicația care rulează."
 ---
 
 <section>

@@ -1,5 +1,6 @@
 ---
 title: 'Kako vibe-coded aplikacije učiniti spremnima za produkciju'
+date: '2026-10-15'
 seoTitle: "Vibe-coded aplikacija za produkciju (kontrolna lista)"
 description: 'Provjerite aplikaciju izgrađenu uz AI s obzirom na sigurnost, konfiguraciju, pouzdanost, podatke i implementaciju te ispravite što nedostaje prije lansiranja.'
 category: 'Razvoj'

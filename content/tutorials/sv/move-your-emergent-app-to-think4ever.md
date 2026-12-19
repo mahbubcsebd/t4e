@@ -386,6 +386,7 @@ hideThumbnail: true
 <li><a href="https://think4ever.com/docs/production_hardening/" class="text-blue-600 hover:underline">Dokumentation om Production Hardening</a></li>
 <li><a href="/tutorials/add-co-developers-and-collaborators/" class="text-blue-600 hover:underline">Så lägger du till medutvecklare och samarbetspartner i ditt projekt</a></li>
 <li><a href="/tutorials/build-an-application-from-intent-in-think4ever/" class="text-blue-600 hover:underline">Så bygger du en applikation utifrån en avsikt i Think4Ever</a></li>
+<li><a href="/compare/ai-app-builders/" class="text-blue-600 hover:underline">Jämför Think4Ever med andra AI-appbyggare</a></li>
 </ul>
 
 </section>

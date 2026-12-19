@@ -392,4 +392,5 @@ hideThumbnail: true
 </div>
 </details>
 </div>
+<p class="mt-6"><a href="/compare/ai-app-builders/" class="text-blue-600 hover:underline">Think4Ever vergelijken met andere AI-appbouwers</a></p>
 </section>

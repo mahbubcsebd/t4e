@@ -1,7 +1,9 @@
 ---
 title: "Cum să pregătiți aplicațiile create prin vibe coding pentru producție"
-seoTitle: "Cum să pregătiți o aplicație creată prin vibe coding pentru producție (listă de verificare)"
+date: '2026-10-15'
+seoTitle: "Aplicație vibe coding gata de producție: listă de verificare"
 description: "Auditați o aplicație construită cu AI din punctul de vedere al securității, configurației, fiabilității, datelor și implementării și remediați ce lipsește înainte de lansare."
+seoDescription: "Auditați o aplicație construită cu AI: securitate, configurație, fiabilitate, date și implementare. Remediați ce lipsește înainte de lansare."
 category: "Dezvoltare"
 readTime: "6 min de citit"
 hideThumbnail: true

@@ -750,4 +750,5 @@ hideThumbnail: true
 </div>
 
 <p class="mt-8 text-gray-600"><strong>Έτοιμοι να μεταφέρετε την εφαρμογή σας;</strong> Ξεκινήστε δωρεάν στο <a href="/el/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">think4ever.com</a>, επιλέξτε <strong>Analyze existing code</strong> και φέρτε το έργο σας από το Lovable.</p>
+<p class="mt-6"><a href="/compare/ai-app-builders/" class="text-blue-600 hover:underline">Συγκρίνετε το Think4Ever με άλλα εργαλεία δημιουργίας εφαρμογών με AI</a></p>
 </section>

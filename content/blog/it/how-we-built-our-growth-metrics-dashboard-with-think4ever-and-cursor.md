@@ -1,6 +1,8 @@
 ---
 title: "Come abbiamo creato la nostra dashboard con think4ever e Cursor"
+seoTitle: "La nostra dashboard di crescita con Think4Ever e Cursor"
 description: "Progettare il sistema in think4ever, dare a Cursor un brief di sviluppo e verificare il risultato rispetto al design: così abbiamo creato la dashboard in due giorni."
+seoDescription: "Progettare in Think4Ever, dare a Cursor un brief di sviluppo e verificare il risultato: così abbiamo creato la dashboard in due giorni."
 date: "17 novembre 2026"
 readTime: "8 min di lettura"
 category: "Prodotto"

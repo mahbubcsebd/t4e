@@ -1,5 +1,6 @@
 ---
 title: "Paano: Gawing Production Ready ang mga Vibe-Coded na Application"
+date: '2026-10-15'
 seoTitle: "Paano Gawing Production-Ready ang Vibe-Coded App (Checklist)"
 description: "I-audit ang AI-built na app para sa security, configuration, reliability, data at deployment, at ayusin ang kulang bago ang launch."
 category: "Development"

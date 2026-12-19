@@ -1,5 +1,6 @@
 ---
 title: "How to: Turn Existing Code into a Living Blueprint"
+date: '2026-10-10'
 description: "Learn how Think4Ever analyzes your existing repository and creates a complete set of design artifacts that stays up to date with the code."
 ---
 

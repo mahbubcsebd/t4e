@@ -1,5 +1,6 @@
 ---
 title: 'Vejledning: Design i Think, kod i Codex'
+date: '2026-10-15'
 description: 'Lær hvordan du forbinder OpenAI Codex til Think4Ever over MCP, indlæser blueprintet og bygger hele dit projekt ud fra designet.'
 category: 'Udvikling'
 readTime: '5 min læsning'

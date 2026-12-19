@@ -1,6 +1,7 @@
 ---
 title: "Code Visualization para sa Totoong Codebase"
 description: "Alamin kung paano tinutulungan ng mga structure map, dependency graph, runtime trace at architecture view ang mga team na unawain at ligtas na baguhin ang totoong codebase."
+seoDescription: "Paano tinutulungan ng mga structure map, dependency graph, runtime trace at architecture view ang mga team na ligtas na baguhin ang totoong codebase."
 date: "Agosto 26, 2026"
 readTime: "12 min na pagbabasa"
 category: "Engineering at arkitektura"
@@ -178,27 +179,27 @@ hideThumbnail: true
 
 <div class="space-y-6">
   <div>
-    <h4 class="font-bold text-gray-900 mb-2">Ano ang code visualization?</h4>
+    <h3 class="font-bold text-gray-900 mb-2">Ano ang code visualization?</h3>
     <p>Ang code visualization ay ang representasyon ng istruktura, mga dependency, gawi o arkitektura ng software bilang visual na modelong maaaring siyasatin. Maaari itong magsama ng mga file map, dependency graph, call graph, runtime trace, sequence diagram at mas mataas-na-antas na architecture view.</p>
   </div>
   <div>
-    <h4 class="font-bold text-gray-900 mb-2">Ano ang pinakamahusay na paraan para i-visualize ang malaking codebase?</h4>
+    <h3 class="font-bold text-gray-900 mb-2">Ano ang pinakamahusay na paraan para i-visualize ang malaking codebase?</h3>
     <p>Magsimula sa tiyak na tanong at may hangganang bahagi ng system. Gumamit ng mga layered na view na may search, filtering at drill-down. Iwasang i-load ang bawat file at edge sa iisang graph; ang pagiging kumpleto na walang hierarchy ay karaniwang lumilikha ng ingay.</p>
   </div>
   <div>
-    <h4 class="font-bold text-gray-900 mb-2">Ano ang pagkakaiba ng code graph at architecture diagram?</h4>
+    <h3 class="font-bold text-gray-900 mb-2">Ano ang pagkakaiba ng code graph at architecture diagram?</h3>
     <p>Karaniwang hinahango ng code graph ang mga ugnayan mula sa mga detalye ng implementasyon gaya ng mga import, tawag o package. Binibigyang-diin naman ng architecture diagram ang mga responsibilidad at hangganan sa mas mataas na antas. Pinakakapaki-pakinabang ang dalawa kapag nakakalipat ang mambabasa sa pagitan nila.</p>
   </div>
   <div>
-    <h4 class="font-bold text-gray-900 mb-2">Awtomatiko bang mananatiling napapanahon ang mga visualization ng codebase?</h4>
+    <h3 class="font-bold text-gray-900 mb-2">Awtomatiko bang mananatiling napapanahon ang mga visualization ng codebase?</h3>
     <p>Maaaring i-refresh ang mga nabuong view mula sa code, configuration o runtime evidence, pero kailangan din ng “napapanahon” ng linaw tungkol sa source revision at huling review. Maaaring kailanganin pa rin ng kumpirmasyon ng tao ang business intent at mga hangganan ng system.</p>
   </div>
   <div>
-    <h4 class="font-bold text-gray-900 mb-2">Mapapabuti ba ng code visualization ang resulta ng AI coding?</h4>
+    <h3 class="font-bold text-gray-900 mb-2">Mapapabuti ba ng code visualization ang resulta ng AI coding?</h3>
     <p>Makakatulong ito kapag bahagi ang visualization ng nakabalangkas at nasuring context na maa-access ng AI tool. Hindi sapat ang static na larawan lang; kailangan ng mga agent ng masusubaybayang ugnayan, kaugnay na patakaran at kakayahang kunin ang tamang context para sa gawain.</p>
   </div>
   <div>
-    <h4 class="font-bold text-gray-900 mb-2">Ano ang dapat ipakita ng tool sa visualization ng codebase bago ang pagbabago?</h4>
+    <h3 class="font-bold text-gray-900 mb-2">Ano ang dapat ipakita ng tool sa visualization ng codebase bago ang pagbabago?</h3>
     <p>Sa pinakamababa, dapat nitong ipakita ang kaugnay na component, ang mga upstream at downstream na dependency nito, ang workflow na binabago at ang mga test o patakarang tumutukoy sa tamang gawi. Nakadepende sa pagbabago ang eksaktong view.</p>
   </div>
 </div>

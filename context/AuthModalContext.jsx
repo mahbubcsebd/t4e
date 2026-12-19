@@ -1,8 +1,13 @@
 "use client";
 
-import React, { createContext, useContext, useState, useCallback } from "react";
-import AuthModal from "@/components/auth/AuthModal";
+import React, { createContext, useContext, useEffect, useState, useCallback } from "react";
+import dynamic from "next/dynamic";
 import { LanguageContext, LanguageRegistryContext } from "@/context/LanguageContext";
+
+// Kept out of the first load: most visitors never open it.
+const loadAuthModal = () => import("@/components/auth/AuthModal");
+const AuthModal = dynamic(loadAuthModal, { ssr: false });
+const FIRST_INPUT_EVENTS = ["pointermove", "touchstart", "keydown"];
 
 const AuthModalContext = createContext({
   isOpen: false,
@@ -17,6 +22,20 @@ export function AuthModalProvider({ children }) {
   const [modalKey, setModalKey] = useState(0);
   const [langValue, setLangValue] = useState(null);
   const outerLang = useContext(LanguageContext);
+
+  // Fetch the modal on the first sign of use, so it is ready by the time of a click.
+  useEffect(() => {
+    const controller = new AbortController();
+    const preload = () => {
+      controller.abort();
+      // A failed preload is retried by the real open, which reports its own error.
+      loadAuthModal().catch((error) => console.warn("Sign-up window preload failed:", error));
+    };
+    FIRST_INPUT_EVENTS.forEach((event) =>
+      window.addEventListener(event, preload, { passive: true, signal: controller.signal }),
+    );
+    return () => controller.abort();
+  }, []);
 
   const openAuthModal = useCallback((options = {}) => {
     if (typeof options === "string") {
@@ -48,13 +67,15 @@ export function AuthModalProvider({ children }) {
         {children}
       </LanguageRegistryContext.Provider>
       <LanguageContext.Provider value={langValue ?? outerLang}>
-        <AuthModal
-          key={modalKey}
-          isOpen={isOpen}
-          onClose={closeAuthModal}
-          initialTab={initialTab}
-          modalData={modalData}
-        />
+        {modalKey > 0 && (
+          <AuthModal
+            key={modalKey}
+            isOpen={isOpen}
+            onClose={closeAuthModal}
+            initialTab={initialTab}
+            modalData={modalData}
+          />
+        )}
       </LanguageContext.Provider>
     </AuthModalContext.Provider>
   );

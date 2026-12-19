@@ -72,7 +72,7 @@ const carouselItems = [
     title: "Functional Architecture",
     description:
       "A one-poster overview document of the whole solution, built automatically right after your concept — ready to share with your team.",
-    image: "/images/carousel/functional-architecture.png",
+    image: "/images/carousel/functional-architecture.webp",
     icon: <FileText className="w-5 h-5 text-foreground" />,
   },
   {
@@ -114,7 +114,7 @@ const carouselItems = [
     title: "UI Designs",
     description:
       "View and interact with generated UI designs for your concepts.",
-    image: "/images/carousel/ui-design.png",
+    image: "/images/carousel/ui-design.webp",
     icon: <Layout className="w-5 h-5 text-foreground" />,
   },
   {
@@ -152,7 +152,7 @@ const carouselItems = [
   {
     title: "Project Structure Map",
     description: "Holistic view of the entire Project",
-    image: "/images/carousel/structure-analysis.png",
+    image: "/images/carousel/structure-analysis.webp",
     icon: <Workflow className="w-5 h-5 text-foreground" />,
   },
 ];

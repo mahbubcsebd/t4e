@@ -1,5 +1,6 @@
 ---
 title: "Nasıl Yapılır: Vibe Coding ile Geliştirilen Uygulamaları Üretime Hazır Hale Getirme"
+date: '2026-10-15'
 seoTitle: "Vibe Coding Uygulamasını Üretime Hazırlama (Kontrol Listesi)"
 description: "Yapay zekâ ile geliştirilen bir uygulamayı güvenlik, yapılandırma, güvenilirlik, veri ve dağıtım açısından denetleyin ve eksik olanları yayından önce düzeltin."
 category: "Geliştirme"

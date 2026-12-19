@@ -1,6 +1,7 @@
 ---
 title: "Агентная разработка с приоритетом архитектуры в Think4Ever™"
 description: "Разработке ПО с ИИ нужна более прочная архитектура системы, а не более быстрая генерация кода. Как подход Think4Ever «сначала дизайн» фиксирует план до начала кодирования."
+seoDescription: "Разработке с ИИ нужна более прочная архитектура, а не более быстрая генерация кода. Как Think4Ever фиксирует план до начала кодирования."
 date: "28 марта 2026 г."
 readTime: "7 мин чтения"
 category: "Архитектура"
@@ -84,7 +85,7 @@ image: "/images/blog/architecture-first-agentic-development-thumbnail.jpg"
 <div class="grid grid-cols-1 gap-4 md:hidden">
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-[0_2px_12px_-3px_rgba(0,0,0,0.05)] flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">Новая функция</h4>
+<h3 class="text-sm font-bold text-gray-900">Новая функция</h3>
 <span class="text-[9px] font-bold text-zinc-400 bg-zinc-100 px-2 py-0.5 rounded">01</span>
 </div>
 <div class="flex flex-col gap-0.5">
@@ -99,7 +100,7 @@ image: "/images/blog/architecture-first-agentic-development-thumbnail.jpg"
 
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-[0_2px_12px_-3px_rgba(0,0,0,0.05)] flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">Технический долг</h4>
+<h3 class="text-sm font-bold text-gray-900">Технический долг</h3>
 <span class="text-[9px] font-bold text-zinc-400 bg-zinc-100 px-2 py-0.5 rounded">02</span>
 </div>
 <div class="flex flex-col gap-0.5">
@@ -114,7 +115,7 @@ image: "/images/blog/architecture-first-agentic-development-thumbnail.jpg"
 
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-[0_2px_12px_-3px_rgba(0,0,0,0.05)] flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">Адаптация</h4>
+<h3 class="text-sm font-bold text-gray-900">Адаптация</h3>
 <span class="text-[9px] font-bold text-zinc-400 bg-zinc-100 px-2 py-0.5 rounded">03</span>
 </div>
 <div class="flex flex-col gap-0.5">
@@ -129,7 +130,7 @@ image: "/images/blog/architecture-first-agentic-development-thumbnail.jpg"
 
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-[0_2px_12px_-3px_rgba(0,0,0,0.05)] flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">Рефакторинг</h4>
+<h3 class="text-sm font-bold text-gray-900">Рефакторинг</h3>
 <span class="text-[9px] font-bold text-zinc-400 bg-zinc-100 px-2 py-0.5 rounded">04</span>
 </div>
 <div class="flex flex-col gap-0.5">

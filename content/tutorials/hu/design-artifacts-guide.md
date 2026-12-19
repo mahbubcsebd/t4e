@@ -1,6 +1,7 @@
 ---
 title: "A terv munkába állítása"
 description: "Hogyan használja a Think4Ever által generált tervezési műtermékeket SDLC-fázis és szerepkör szerint: követelmények, folyamatok, szabályok, adatok, architektúra, felületek."
+seoDescription: "A Think4Ever tervezési műtermékeinek használata fázis és szerepkör szerint: követelmények, folyamatok, szabályok, adatok, architektúra, felületek."
 category: "Tervezés és építés"
 readTime: "8 perc olvasás"
 hideThumbnail: true

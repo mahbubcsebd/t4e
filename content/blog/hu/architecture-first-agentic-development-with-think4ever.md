@@ -1,6 +1,7 @@
 ---
 title: "Architektúra-első ágensalapú fejlesztés a Think4Ever™-rel"
 description: "Az AI-alapú szoftverfejlesztéshez erősebb rendszerarchitektúra kell, nem gyorsabb kódgenerálás. Így zárolja a Think4Ever terv-első megközelítése a blueprintet a kódolás előtt."
+seoDescription: "Az AI-alapú fejlesztéshez erősebb architektúra kell, nem gyorsabb kódgenerálás. Így rögzíti a Think4Ever a blueprintet a kódolás előtt."
 date: "2026. március 28."
 readTime: "7 perc olvasás"
 category: "Architektúra"
@@ -84,7 +85,7 @@ image: "/images/blog/architecture-first-agentic-development-thumbnail.jpg"
 <div class="grid grid-cols-1 gap-4 md:hidden">
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-[0_2px_12px_-3px_rgba(0,0,0,0.05)] flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">Új funkció</h4>
+<h3 class="text-sm font-bold text-gray-900">Új funkció</h3>
 <span class="text-[9px] font-bold text-zinc-400 bg-zinc-100 px-2 py-0.5 rounded">01</span>
 </div>
 <div class="flex flex-col gap-0.5">
@@ -99,7 +100,7 @@ image: "/images/blog/architecture-first-agentic-development-thumbnail.jpg"
 
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-[0_2px_12px_-3px_rgba(0,0,0,0.05)] flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">Technikai adósság</h4>
+<h3 class="text-sm font-bold text-gray-900">Technikai adósság</h3>
 <span class="text-[9px] font-bold text-zinc-400 bg-zinc-100 px-2 py-0.5 rounded">02</span>
 </div>
 <div class="flex flex-col gap-0.5">
@@ -114,7 +115,7 @@ image: "/images/blog/architecture-first-agentic-development-thumbnail.jpg"
 
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-[0_2px_12px_-3px_rgba(0,0,0,0.05)] flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">Onboarding</h4>
+<h3 class="text-sm font-bold text-gray-900">Onboarding</h3>
 <span class="text-[9px] font-bold text-zinc-400 bg-zinc-100 px-2 py-0.5 rounded">03</span>
 </div>
 <div class="flex flex-col gap-0.5">
@@ -129,7 +130,7 @@ image: "/images/blog/architecture-first-agentic-development-thumbnail.jpg"
 
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-[0_2px_12px_-3px_rgba(0,0,0,0.05)] flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">Refaktorálás</h4>
+<h3 class="text-sm font-bold text-gray-900">Refaktorálás</h3>
 <span class="text-[9px] font-bold text-zinc-400 bg-zinc-100 px-2 py-0.5 rounded">04</span>
 </div>
 <div class="flex flex-col gap-0.5">

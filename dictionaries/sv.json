@@ -99,6 +99,8 @@
     "docs": "Dokumentation",
     "faq": "Vanliga frågor",
     "faqDesc": "Vanliga frågor och svar.",
+    "compare": "Jämför AI-appbyggare",
+    "compareDesc": "Think4Ever bredvid Lovable, Bolt, Replit och andra.",
     "tutorialsBack": "Tillbaka till guider",
     "recommendedTutorials": "Rekommenderade guider",
     "pricing": "Priser",
@@ -147,6 +149,10 @@
         "desc": "Ta med din Emergent-kod till Think4Ever-plattformen"
       },
       "title": "Guider",
+      "howToUseMarketplace": {
+        "title": "Så använder du Marketplace",
+        "desc": "Anlita frilansare eller hitta uppdrag, steg för steg."
+      },
       "designInThink": {
         "title": "Designa i Think, koda i Claude",
         "desc": "Anslut Claude Code och bygg ditt projekt"
@@ -196,7 +202,7 @@
     "eyebrow": "Äldre kod eller AI-genererad kod skapar blinda fläckar som ingen ser.",
     "titlePrefix": "Förstå systemet. ",
     "titleHighlight": "Ändra det med tillförsikt.",
-    "subtitle": "Förvandla en kodbas till en gemensam, granskningsbar systemkarta på några minuter — och håll varje ändring i linje med affärsintent.",
+    "subtitle": "Specifikationsdriven utveckling från en levande blueprint: förvandla en kodbas till en gemensam, granskningsbar systemkarta på några minuter, och håll varje ändring i linje med affärsintent.",
     "ctaPrimary": "Analysera ett projekt →",
     "ctaSecondary": "Se demon ↗",
     "micro": "Inget kreditkort · Behåll dina befintliga kodningsverktyg",
@@ -321,7 +327,7 @@
   },
   "howItWorks": {
     "eyebrow": "Så fungerar det",
-    "title": "Anslut. Granska.",
+    "title": "Specifikationsdriven utveckling: anslut, granska,",
     "step1Num": "STEG 1",
     "step1Title": "Anslut",
     "step1Desc": "Koppla ett repository eller ladda upp ett projekt.",
@@ -331,7 +337,7 @@
     "step3Num": "STEG 3",
     "step3Title": "Ändra",
     "step3Desc": "Bygg i Think4Ever eller ta med godkänd kontext in i din kodningsagent.",
-    "titleHighlight": "Ändra."
+    "titleHighlight": "ändra."
   },
   "demo": {
     "eyebrow": "Se produkten",
@@ -412,11 +418,11 @@
     "heroEyebrow": "Kod → Design",
     "heroTitlePrefix": "Förstå och visualisera valfri kodbas ",
     "heroTitleHighlight": "på några minuter.",
-    "heroSubtitle": "Förvandla filer till en gemensam systemkarta — arkitektur, arbetsflöden, beroenden och affärsregler — innan någon ändrar koden.",
+    "heroSubtitle": "Skapa arkitekturdiagram från kod: förvandla filer till en gemensam systemkarta — arkitektur, arbetsflöden, beroenden och affärsregler — innan någon ändrar koden.",
     "heroCtaPrimary": "Börja gratis →",
     "heroCtaSecondary": "Se produktdemo ↗",
     "seeSystemEyebrow": "Se systemet",
-    "seeSystemTitle": "Se systemet — inte ännu en kodsammanfattning.",
+    "seeSystemTitle": "Se systemet som levande arkitekturdiagram, inte ännu en kodsammanfattning.",
     "seeSystemSubtitle": "Think4Ever binder samman strukturen och beteendet som är utspritt i hela repositoriet till en granskningsbar modell.",
     "seeSystemLinkText": "Läs vad effektiv kodbasvisualisering bör visa",
     "seeSystemList": [
@@ -454,11 +460,11 @@
     "heroEyebrow": "Design → Kod",
     "heroTitlePrefix": "Förvandla godkänd intent till ",
     "heroTitleHighlight": "sammanhängande implementering.",
-    "heroSubtitle": "Definiera vad som måste gälla, granska det med ägarna och bygg sedan med gemensam kontext.",
+    "heroSubtitle": "Specifikationsdriven utveckling för team: definiera vad som måste gälla, granska det med ägarna och bygg sedan med gemensam kontext.",
     "heroCtaPrimary": "Börja gratis →",
     "heroCtaSecondary": "Se produktdemo ↗",
     "coherenceEyebrow": "Sammanhang",
-    "coherenceTitle": "Agenter behöver mer än en prompt.",
+    "coherenceTitle": "Specifikationsdriven utveckling ger agenter mer än en prompt.",
     "coherenceSubtitle": "Ge dem godkända regler, relationer och acceptanskriterier innan implementeringen börjar.",
     "coherenceList": [
       "Granska mål och affärsregler",
@@ -2197,5 +2203,10 @@
     "changeLanguage": "Byt språk till {language}",
     "closeMenu": "Stäng menyn",
     "openMenu": "Öppna menyn"
+  },
+  "langBanner": {
+    "text": "Think4Ever finns på svenska.",
+    "action": "Visa på svenska",
+    "dismiss": "Stäng"
   }
 }

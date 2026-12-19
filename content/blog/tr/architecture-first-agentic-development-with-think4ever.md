@@ -1,6 +1,8 @@
 ---
 title: "Think4Ever™ ile önce mimari yaklaşımıyla ajan tabanlı geliştirme"
+seoTitle: "Önce mimari: ajan tabanlı geliştirme | Think4Ever"
 description: "Yapay zekâ yazılım geliştirmenin geleceği daha hızlı kod değil, daha güçlü mimaridir. Think4Ever'ın önce tasarım yaklaşımı, kodlamadan önce kilitli bir plan oluşturur."
+seoDescription: "Yapay zekâ ile geliştirmenin ihtiyacı daha hızlı kod değil, daha güçlü mimaridir. Think4Ever'ın kodlamadan önce planı nasıl kilitlediğini görün."
 date: "28 Mart 2026"
 readTime: "7 dk okuma"
 category: "Mimari"
@@ -84,7 +86,7 @@ image: "/images/blog/architecture-first-agentic-development-thumbnail.jpg"
 <div class="grid grid-cols-1 gap-4 md:hidden">
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-[0_2px_12px_-3px_rgba(0,0,0,0.05)] flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">Yeni Özellik</h4>
+<h3 class="text-sm font-bold text-gray-900">Yeni Özellik</h3>
 <span class="text-[9px] font-bold text-zinc-400 bg-zinc-100 px-2 py-0.5 rounded">01</span>
 </div>
 <div class="flex flex-col gap-0.5">
@@ -99,7 +101,7 @@ image: "/images/blog/architecture-first-agentic-development-thumbnail.jpg"
 
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-[0_2px_12px_-3px_rgba(0,0,0,0.05)] flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">Teknik Borç</h4>
+<h3 class="text-sm font-bold text-gray-900">Teknik Borç</h3>
 <span class="text-[9px] font-bold text-zinc-400 bg-zinc-100 px-2 py-0.5 rounded">02</span>
 </div>
 <div class="flex flex-col gap-0.5">
@@ -114,7 +116,7 @@ image: "/images/blog/architecture-first-agentic-development-thumbnail.jpg"
 
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-[0_2px_12px_-3px_rgba(0,0,0,0.05)] flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">Uyum Süreci</h4>
+<h3 class="text-sm font-bold text-gray-900">Uyum Süreci</h3>
 <span class="text-[9px] font-bold text-zinc-400 bg-zinc-100 px-2 py-0.5 rounded">03</span>
 </div>
 <div class="flex flex-col gap-0.5">
@@ -129,7 +131,7 @@ image: "/images/blog/architecture-first-agentic-development-thumbnail.jpg"
 
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-[0_2px_12px_-3px_rgba(0,0,0,0.05)] flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">Yeniden Düzenleme</h4>
+<h3 class="text-sm font-bold text-gray-900">Yeniden Düzenleme</h3>
 <span class="text-[9px] font-bold text-zinc-400 bg-zinc-100 px-2 py-0.5 rounded">04</span>
 </div>
 <div class="flex flex-col gap-0.5">

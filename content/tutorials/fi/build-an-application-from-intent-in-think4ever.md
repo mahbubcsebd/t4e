@@ -1,5 +1,6 @@
 ---
 title: "Näin rakennatte sovelluksen tavoitetilasta"
+date: '2026-10-10'
 description: "Opitte aloittamaan liiketoiminnallisesta tavoitteesta ja muuttamaan sen eläväksi blueprintiksi näkymien, rakennussuunnitelman ja sovelluksen luomiseksi."
 ---
 

@@ -2,6 +2,7 @@
 
 import React, { useState } from 'react';
 import {
+  BookOpen,
   Briefcase,
   UserPlus,
   FileCheck,
@@ -16,9 +17,10 @@ import SectionCard from '@/components/layout/SectionCard';
 import MarketplaceSection from '@/components/marketplace/ui/MarketplaceSection';
 import Eyebrow from "@/components/ui/Eyebrow";
 import { useLanguage } from '@/context/LanguageContext';
+import { localePath } from '@/lib/i18n/config';
 
 export default function MarketplaceHowItWorks() {
-  const { t } = useLanguage();
+  const { t, language } = useLanguage();
   const [activeTab, setActiveTab] = useState('hiring');
 
   const tabData = {
@@ -158,6 +160,14 @@ export default function MarketplaceHowItWorks() {
             </div>
           ))}
         </div>
+
+        <a
+          href={localePath(language, '/tutorials/how-to-use-the-marketplace/')}
+          className="mt-8 inline-flex items-center gap-2 text-sm font-bold text-primary hover:underline"
+        >
+          <BookOpen className="w-4 h-4" aria-hidden="true" />
+          {t('nav.tutorialsMenu.howToUseMarketplace.title')}
+        </a>
         </div>
       </SectionCard>
     </MarketplaceSection>

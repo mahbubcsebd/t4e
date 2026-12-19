@@ -59,7 +59,8 @@ Frontmatter:
 
 | field | rule |
 |---|---|
-| title, description, seoTitle | translate (seoTitle at most 60 chars, description 120-160 chars, keyword in the target language) |
+| title, description | translate (shown on pages and cards, any length) |
+| seoTitle, seoDescription | search results only. Needed when title is over 60 or description over 160 characters in that language, so keys may differ per language. i18n:check enforces both limits, also for dictionary metaTitle/metaDesc. Showcase: lib/showcase/seoDescriptions.js |
 | date | blog: the English date written in the target language's long format ("March 28, 2026" → "28 mars 2026"); the check accepts only that same day. tutorials: copy the ISO value unchanged |
 | readTime | translate the unit only ("5 min read" → "5 min de lecture") |
 | category | translate if English is a plain word; keep product names |

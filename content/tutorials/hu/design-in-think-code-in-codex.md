@@ -1,5 +1,6 @@
 ---
 title: "Útmutató: Tervezés Thinkben, kódolás Codexben"
+date: '2026-10-15'
 description: "Ismerje meg, hogyan csatlakoztathatja az OpenAI Codexet a Think4Ever-hez MCP-n keresztül, és hogyan építheti meg a projektjét."
 category: "Fejlesztés"
 readTime: "5 perc olvasás"

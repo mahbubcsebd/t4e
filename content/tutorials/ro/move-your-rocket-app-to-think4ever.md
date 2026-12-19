@@ -1,8 +1,9 @@
 ---
 title: 'Cum să vă mutați aplicația Rocket.new în Think4Ever'
-seoTitle: 'Rocket.new se închide: cum să vă mutați aplicația Rocket.new în Think4Ever'
+seoTitle: "Rocket.new se închide: mutați-vă aplicația în Think4Ever"
 date: '2026-12-03'
 description: 'Rocket.new se închide pe 31 decembrie 2026. Exportați codul din Rocket.new, publicați-l în Think4Ever cu HTTPS, păstrați datele din Supabase, apoi modificați, testați și rulați aplicația.'
+seoDescription: "Rocket.new se închide pe 31 decembrie 2026. Exportați codul, publicați-l în Think4Ever cu HTTPS, păstrați datele Supabase și dezvoltați mai departe."
 author: 'Sunil'
 category: "Migrare"
 readTime: "10 min de citit"
@@ -617,4 +618,5 @@ hideThumbnail: true
 </div>
 </details>
 </div>
+<p class="mt-6"><a href="/compare/ai-app-builders/" class="text-blue-600 hover:underline">Comparați Think4Ever cu alți constructori de aplicații AI</a></p>
 </section>

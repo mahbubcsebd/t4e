@@ -1,6 +1,7 @@
 ---
 title: "Paggamit sa Blueprint"
 description: "Paano gamitin ang mga design artifact na binubuo ng Think4Ever, ayon sa SDLC phase at role: mga requirement, flow, rule, data, architecture, UI design at readiness report."
+seoDescription: "Paano gamitin ang mga design artifact ng Think4Ever ayon sa phase at role: requirement, flow, rule, data, architecture, UI at readiness report."
 category: "Design at Build"
 readTime: "8 min na pagbabasa"
 hideThumbnail: true

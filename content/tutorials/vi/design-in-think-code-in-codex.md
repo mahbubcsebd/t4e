@@ -1,5 +1,6 @@
 ---
 title: 'Hướng dẫn: Thiết kế trong Think, lập trình trong Codex'
+date: '2026-10-15'
 description: 'Tìm hiểu cách kết nối OpenAI Codex với Think4Ever qua MCP để lấy bản thiết kế, thiết lập token và xây dựng ứng dụng hoàn chỉnh.'
 category: 'Phát triển'
 readTime: '5 phút đọc'

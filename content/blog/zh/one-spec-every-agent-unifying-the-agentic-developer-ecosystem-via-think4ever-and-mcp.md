@@ -151,7 +151,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 <div class="bg-gray-50 border border-gray-100 rounded-xl p-5 shadow-sm">
 <div class="flex items-center gap-2 mb-3">
 <span class="text-lg">⌨️</span>
-<h4 class="font-bold text-gray-900">开发环境 A：通过 Claude Code 使用终端界面</h4>
+<h3 class="font-bold text-gray-900">开发环境 A：通过 Claude Code 使用终端界面</h3>
 </div>
 <div class="space-y-3 text-sm font-mono bg-white border border-gray-100 rounded-lg p-4 break-words overflow-x-auto">
 <p class="text-primary font-semibold"><span class="text-gray-400">$</span> claude-code “搭建我们的房间查询和预订微服务框架。”</p>
@@ -168,7 +168,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 <div class="bg-gray-50 border border-gray-100 rounded-xl p-5 shadow-sm">
 <div class="flex items-center gap-2 mb-3">
 <span class="text-lg">🎨</span>
-<h4 class="font-bold text-gray-900">开发环境 B：通过 Cursor 使用 IDE 工作区</h4>
+<h3 class="font-bold text-gray-900">开发环境 B：通过 Cursor 使用 IDE 工作区</h3>
 </div>
 <div class="space-y-3 text-sm font-mono bg-white border border-gray-100 rounded-lg p-4 break-words overflow-x-auto">
 <p class="text-primary font-semibold"><span class="text-gray-400">AI 聊天：</span>@think4ever-mcp 为我们的运营仪表盘生成前端管理界面。</p>
@@ -192,7 +192,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 <div class="grid grid-cols-1 gap-4 md:hidden">
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-[0_2px_12px_-3px_rgba(0,0,0,0.05)] flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">上下文的持久性</h4>
+<h3 class="text-sm font-bold text-gray-900">上下文的持久性</h3>
 <span class="text-[9px] font-bold text-zinc-400 bg-zinc-100 px-2 py-0.5 rounded">01</span>
 </div>
 <div class="flex flex-col gap-0.5">
@@ -207,7 +207,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-[0_2px_12px_-3px_rgba(0,0,0,0.05)] flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">跨工具的互操作性</h4>
+<h3 class="text-sm font-bold text-gray-900">跨工具的互操作性</h3>
 <span class="text-[9px] font-bold text-zinc-400 bg-zinc-100 px-2 py-0.5 rounded">02</span>
 </div>
 <div class="flex flex-col gap-0.5">
@@ -222,7 +222,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-[0_2px_12px_-3px_rgba(0,0,0,0.05)] flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">架构的强制落实</h4>
+<h3 class="text-sm font-bold text-gray-900">架构的强制落实</h3>
 <span class="text-[9px] font-bold text-zinc-400 bg-zinc-100 px-2 py-0.5 rounded">03</span>
 </div>
 <div class="flex flex-col gap-0.5">
@@ -237,7 +237,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-[0_2px_12px_-3px_rgba(0,0,0,0.05)] flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">Token 消耗效率</h4>
+<h3 class="text-sm font-bold text-gray-900">Token 消耗效率</h3>
 <span class="text-[9px] font-bold text-zinc-400 bg-zinc-100 px-2 py-0.5 rounded">04</span>
 </div>
 <div class="flex flex-col gap-0.5">
@@ -252,7 +252,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-[0_2px_12px_-3px_rgba(0,0,0,0.05)] flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">开发者自主性</h4>
+<h3 class="text-sm font-bold text-gray-900">开发者自主性</h3>
 <span class="text-[9px] font-bold text-zinc-400 bg-zinc-100 px-2 py-0.5 rounded">05</span>
 </div>
 <div class="flex flex-col gap-0.5">

@@ -19,6 +19,7 @@ import {
   Play,
   Puzzle,
   Rocket,
+  Scale,
   ScanSearch,
   Settings,
   Shield,
@@ -33,6 +34,8 @@ import { usePathname, useRouter } from 'next/navigation';
 import { useEffect, useRef, useState } from 'react';
 
 const HIGHLIGHT_COLOR = '#E8541A';
+// Comparison page: English only, so it never gets a language prefix.
+const COMPARE_HREF = '/compare/ai-app-builders/';
 
 function HighlightedTitle({ title, word }) {
   const index = word ? title.indexOf(word) : -1;
@@ -120,6 +123,12 @@ export default function Header() {
       desc: t('nav.blogDesc', 'Read the latest news and articles.'),
       href: localizeHref('/blog'),
       icon: <Globe className="w-4 h-4 text-foreground" />,
+    },
+    {
+      title: t('nav.compare'),
+      desc: t('nav.compareDesc'),
+      href: COMPARE_HREF,
+      icon: <Scale className="w-4 h-4 text-foreground" />,
     },
     {
       title: t('nav.whatsNew', "What's new"),
@@ -901,6 +910,13 @@ export default function Header() {
                       >
                         {t('nav.blog')}
                       </a>
+                      <a
+                        href={COMPARE_HREF}
+                        onClick={() => setMobileMenuOpen(false)}
+                        className="text-[13px] font-medium text-muted-foreground hover:text-primary transition-colors"
+                      >
+                        {t('nav.compare')}
+                      </a>
                       <Link
                         href={localizeHref('/whats-new/')}
                         onClick={() => setMobileMenuOpen(false)}
@@ -1036,14 +1052,21 @@ export default function Header() {
                           : 'border-border font-medium text-muted-foreground hover:bg-muted'
                       }`}
                     >
-                      {lang.flag && (<Image
-                        src={`https://flagcdn.com/w20/${lang.flag}.png`}
-                        alt=""
-                        width={18}
-                        height={13}
-                        unoptimized
-                        className="w-[18px] h-[13px] rounded-sm shadow-[0_0_2px_rgba(0,0,0,0.2)] object-cover"
-                      />)}
+                      {/* Flags come from another site: fetch them only once the menu is open. */}
+                      {lang.flag && (
+                        <span className="h-[13px] w-[18px] shrink-0">
+                          {mobileMenuOpen && (
+                            <Image
+                              src={`https://flagcdn.com/w20/${lang.flag}.png`}
+                              alt=""
+                              width={18}
+                              height={13}
+                              unoptimized
+                              className="w-[18px] h-[13px] rounded-sm shadow-[0_0_2px_rgba(0,0,0,0.2)] object-cover"
+                            />
+                          )}
+                        </span>
+                      )}
                       <span translate="no" lang={lang.htmlLang}>{lang.name}</span>
                     </a>
                   ))}

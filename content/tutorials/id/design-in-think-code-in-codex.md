@@ -1,5 +1,6 @@
 ---
 title: 'Cara: Rancang di Think, Tulis Kode di Codex'
+date: '2026-10-15'
 description: 'Pelajari cara menghubungkan OpenAI Codex ke Think4Ever melalui MCP dan membangun proyek Anda langsung dari desain yang disetujui.'
 category: 'Pengembangan'
 readTime: '5 menit baca'

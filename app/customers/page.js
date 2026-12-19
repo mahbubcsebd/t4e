@@ -4,6 +4,8 @@ import Header from "@/components/layout/Header";
 import { getCustomersCopy } from "@/lib/i18n/customers";
 import Footer from "@/components/layout/Footer";
 import CustomersIndexContent from "@/components/sections/customers/CustomersIndexContent";
+import JsonLd from "@/components/JsonLd";
+import { buildPageLd } from "@/lib/pageLd";
 
 export const metadata = {
   title: "Customer stories | Think4Ever",
@@ -35,6 +37,7 @@ export default async function CustomersPage({ params }) {
   const { lang = "en" } = (await params) ?? {};
   return (
     <div className="min-h-screen flex flex-col bg-background">
+      <JsonLd data={buildPageLd({ lang, dictKey: "customersPage", path: "/customers/" })} />
       <Header />
       <main className="flex-grow">
         <CustomersIndexContent copy={getCustomersCopy(lang)} />

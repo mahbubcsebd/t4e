@@ -2,6 +2,7 @@
 import React, { useState, useEffect } from "react";
 import Image from "next/image";
 import { ZoomableImage } from "@/components/ZoomableImage";
+import { webpOf } from "@/lib/optimizedImage";
 import { Dialog, DialogContent, DialogTitle } from "@/components/ui/dialog";
 import { useLanguage } from "@/context/LanguageContext";
 
@@ -71,7 +72,7 @@ export const BlogArticle = ({ post, children }) => {
             className="animate-fade-up mb-12 relative aspect-[2/1] overflow-hidden rounded-2xl border border-border/80 shadow-md group"
           >
             <ZoomableImage
-              src={post.image}
+              src={webpOf(post.image)}
               alt={post.title}
               fill
               className="object-cover transition-transform duration-700 group-hover:scale-105"

@@ -1,5 +1,6 @@
 ---
 title: "Cara: Tambah Pembangun Bersama dan Kolaborator ke Projek Anda"
+seoTitle: "Tambah Pembangun Bersama dan Kolaborator ke Projek Anda"
 date: "2026-10-08"
 description: "Ketahui cara menambah ahli pasukan ke akaun Think4Ever Anda sebagai pengguna syarikat dengan peranan dan akses projek tertentu."
 author: 'Sunil'
@@ -21,7 +22,7 @@ hideThumbnail: true
 <li>Mereka hanya melihat projek yang mereka miliki atau yang Anda beri akses.</li>
 </ul>
 
-<p class="mt-4">Gunakan pengguna syarikat untuk pasukan Anda sendiri: pembangun, pereka, penguji dan penganalisis perniagaan. Untuk mengambil bakat luar, gunakan <a href="/ms/marketplace/" class="text-blue-600 hover:underline">Think4Ever Marketplace</a>. Pekerja bebas yang menerima kontrak Marketplace ditambah secara automatik ke senarai pengguna yang sama, dengan peranan dan projek yang ditetapkan dalam kontrak.</p>
+<p class="mt-4">Gunakan pengguna syarikat untuk pasukan Anda sendiri: pembangun, pereka, penguji dan penganalisis perniagaan. Untuk mengambil bakat luar, gunakan <a href="/ms/marketplaces/" class="text-blue-600 hover:underline">Think4Ever Marketplace</a>. Pekerja bebas yang menerima kontrak Marketplace ditambah secara automatik ke senarai pengguna yang sama, dengan peranan dan projek yang ditetapkan dalam kontrak.</p>
 </section>
 
 <section>

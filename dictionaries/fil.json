@@ -99,6 +99,8 @@
     "docs": "Docs",
     "faq": "FAQ",
     "faqDesc": "Mga madalas itanong.",
+    "compare": "Ikumpara ang mga AI app builder",
+    "compareDesc": "Think4Ever katabi ng Lovable, Bolt, Replit at iba pa.",
     "tutorialsBack": "Bumalik sa Mga Tutorial",
     "recommendedTutorials": "Mga Inirerekomendang Tutorial",
     "pricing": "Presyo",
@@ -147,6 +149,10 @@
         "desc": "Dalhin ang Emergent code mo sa Think4Ever Platform"
       },
       "title": "Mga Tutorial",
+      "howToUseMarketplace": {
+        "title": "Paano gamitin ang Marketplace",
+        "desc": "Kumuha ng freelancer o maghanap ng trabaho, hakbang-hakbang."
+      },
       "designInThink": {
         "title": "Mag-design sa Think, Mag-code sa Claude",
         "desc": "Ikonekta ang Claude Code at buuin ang proyekto mo"
@@ -196,7 +202,7 @@
     "eyebrow": "Ang legacy code o AI-generated na code ay lumilikha ng mga blind spot na walang nakakakita.",
     "titlePrefix": "Unawain ang system. ",
     "titleHighlight": "Baguhin ito nang may kumpiyansa.",
-    "subtitle": "Gawing shared at nasusuring system map ang codebase sa loob ng ilang minuto—at panatilihing nakaayon sa business intent ang bawat pagbabago.",
+    "subtitle": "Spec-driven development mula sa buhay na blueprint: gawing shared at nasusuring system map ang codebase sa loob ng ilang minuto, at panatilihing nakaayon sa business intent ang bawat pagbabago.",
     "ctaPrimary": "Suriin ang proyekto →",
     "ctaSecondary": "Panoorin ang demo ↗",
     "micro": "Walang credit card · Panatilihin ang mga coding tool mo",
@@ -378,7 +384,7 @@
   },
   "howItWorks": {
     "eyebrow": "Paano gumagana",
-    "title": "Kumonekta. Suriin.",
+    "title": "Spec-driven development: kumonekta, suriin,",
     "step1Num": "HAKBANG 1",
     "step1Title": "Kumonekta",
     "step1Desc": "Mag-link ng repository o mag-upload ng proyekto.",
@@ -388,7 +394,7 @@
     "step3Num": "HAKBANG 3",
     "step3Title": "Baguhin",
     "step3Desc": "Bumuo sa Think4Ever o dalhin ang aprubadong context sa coding agent mo.",
-    "titleHighlight": "Baguhin."
+    "titleHighlight": "baguhin."
   },
   "demo": {
     "eyebrow": "Tingnan ang produkto",
@@ -465,15 +471,15 @@
   },
   "codeToDesignPage": {
     "metaTitle": "I-visualize ang Anumang Codebase | Think4Ever",
-    "metaDesc": "Mag-import ng repo at kumuha ng laging napapanahong mapa ng arkitektura, mga dependency, workflow at patakaran sa negosyo. Unawain ang anumang codebase sa ilang minuto.",
+    "metaDesc": "Mag-import ng repo at kumuha ng laging napapanahong mapa ng arkitektura, mga dependency, workflow at patakaran sa negosyo sa ilang minuto.",
     "heroEyebrow": "Code → Design",
     "heroTitlePrefix": "Unawain at i-visualize ang anumang codebase ",
     "heroTitleHighlight": "sa ilang minuto.",
-    "heroSubtitle": "Gawing shared na system map ang mga file—arkitektura, workflow, dependency at patakaran sa negosyo—bago baguhin ng sinuman ang code.",
+    "heroSubtitle": "Gumawa ng mga architecture diagram mula sa code: gawing shared na system map ang mga file—arkitektura, workflow, dependency at patakaran sa negosyo—bago baguhin ng sinuman ang code.",
     "heroCtaPrimary": "Magsimula nang libre →",
     "heroCtaSecondary": "Panoorin ang product demo ↗",
     "seeSystemEyebrow": "Tingnan ang system",
-    "seeSystemTitle": "Tingnan ang system—hindi isa na namang buod ng code.",
+    "seeSystemTitle": "Tingnan ang system bilang mga buhay na architecture diagram, hindi isa na namang buod ng code.",
     "seeSystemSubtitle": "Ikinokonekta ng Think4Ever ang istruktura at gawi na nakakalat sa repository tungo sa iisang modelong puwedeng suriin.",
     "seeSystemLinkText": "Alamin kung ano ang dapat ipakita ng mahusay na codebase visualization",
     "seeSystemList": [
@@ -511,11 +517,11 @@
     "heroEyebrow": "Design → Code",
     "heroTitlePrefix": "Gawing ",
     "heroTitleHighlight": "magkakaugnay na implementasyon ang aprubadong intent.",
-    "heroSubtitle": "Tukuyin kung ano ang dapat totoo, suriin ito kasama ang mga may-ari nito, saka bumuo gamit ang shared na context.",
+    "heroSubtitle": "Spec-driven development para sa mga team: tukuyin kung ano ang dapat totoo, suriin ito kasama ang mga may-ari nito, saka bumuo gamit ang shared na context.",
     "heroCtaPrimary": "Magsimula nang libre →",
     "heroCtaSecondary": "Panoorin ang product demo ↗",
     "coherenceEyebrow": "Pagkakaugnay",
-    "coherenceTitle": "Mas kailangan ng mga agent kaysa sa prompt.",
+    "coherenceTitle": "Higit pa sa prompt ang ibinibigay ng spec-driven development sa mga agent.",
     "coherenceSubtitle": "Ibigay sa kanila ang mga aprubadong patakaran, ugnayan at acceptance criteria bago magsimula ang implementasyon.",
     "coherenceList": [
       "Suriin ang mga layunin at patakaran sa negosyo",
@@ -1121,7 +1127,7 @@
   },
   "marketplacesPage": {
     "metaTitle": "Think4Ever Marketplace: outsourcing para sa panahon ng AI",
-    "metaDesc": "Dito natatapos ang trabaho ng mga freelancer na gumagamit ng AI at ng mga enterprise. I-outsource ang gawain o buong proyekto at tumanggap ng mga proposal na may AI score."
+    "metaDesc": "I-outsource ang isang gawain o buong proyekto sa mga freelancer na gumagamit ng AI at tumanggap ng mga proposal na may AI score."
   },
   "faqPage": {
     "metaTitle": "FAQ ng Think4Ever — Living Blueprint, Code at MCP",
@@ -1236,7 +1242,7 @@
   "securityPage": {
     "evalContactBtn": "Makipag-ugnayan sa Think4Ever",
     "metaTitle": "Trust at Security ng Think4Ever: Kontroladong Context",
-    "metaDesc": "Suriin ang access sa repository, panatilihin ang tao sa loop ng desisyon, piliin ang mga coding tool mo at pag-usapan ang pribadong deployment para sa enterprise.",
+    "metaDesc": "Suriin ang access sa repository, panatilihin ang tao sa mga desisyon, piliin ang mga coding tool mo at pag-usapan ang pribadong deployment.",
     "heroEyebrow": "Trust at Security",
     "heroTitlePrefix": "Kontrolin kung ano ang alam ng mga agent ",
     "heroTitleHighlight": "bago nila baguhin ang code.",
@@ -1492,7 +1498,7 @@
   },
   "layout": {
     "metaTitle": "Think4Ever: Spec-Driven AI Development at Code Map",
-    "metaDesc": "Gawing living blueprint ang ideya o code mo: arkitektura, workflow at patakarang sinusunod ng mga AI coding agent. Gumagana sa Claude Code, Codex at Cursor. Libre.",
+    "metaDesc": "Gawing living blueprint ang ideya o code mo na sinusunod ng mga AI coding agent. Gumagana sa Claude Code, Codex at Cursor. Magsimula nang libre.",
     "breadcrumbHome": "Home"
   },
   "notFoundPage": {
@@ -1832,19 +1838,19 @@
     "stories": {
       "ey": {
         "metaTitle": "Paano mas mabilis bumuo ng magkakaugnay na app ang EY",
-        "metaDesc": "Ginagamit ng EY Caribbean ang Think4Ever sa software ng kliyente, dala ang business intent, patakaran at acceptance criteria mula unang usapan hanggang sa na-release na code."
+        "metaDesc": "Dala ng EY Caribbean gamit ang Think4Ever ang business intent, patakaran at acceptance criteria mula unang usapan hanggang sa na-release na code."
       },
       "insignianHomes": {
         "metaTitle": "Paano pinalitan ng Insignian Homes ng sariling CRM ang SaaS",
-        "metaDesc": "Ginagamit ng exporter ng home textile na Insignian Homes ang Think4Ever para bumuo ng sarili nitong SaaS app, simula sa CRM, para bawasan ang gastos sa subscription."
+        "metaDesc": "Gamit ang Think4Ever, bumubuo ang Insignian Homes ng sarili nitong bersyon ng mga SaaS app, simula sa CRM, para bawasan ang gastos sa subscription."
       },
       "securityIncidentResponse": {
         "metaTitle": "Mula walang docs tungong handa sa incident | Think4Ever",
-        "metaDesc": "Ginagamit ng developer at security analyst na si Jake Williams ang Think4Ever para gumawa ng mga diagram ng arkitektura, user flow at data flow mula sa codebase."
+        "metaDesc": "Ginagamit ng security analyst na si Jake Williams ang Think4Ever para gumawa ng mga diagram ng arkitektura at data flow mula sa codebase."
       },
       "yogifi": {
-        "metaTitle": "Paano binuo ng YogiFi ang teacher portal gamit ang Think4Ever",
-        "metaDesc": "Sa limitadong resources, ginamit ng founder ng YogiFi ang Think4Ever para i-design ang Smart Yoga teacher portal mula requirements hanggang code, testing at deployment."
+        "metaTitle": "Paano binuo ng YogiFi ang teacher portal sa Think4Ever",
+        "metaDesc": "Sa limitadong resources, dinala ng founder ng YogiFi ang teacher portal mula requirements hanggang code, testing at deployment gamit ang Think4Ever."
       }
     }
   },
@@ -2254,5 +2260,10 @@
     "changeLanguage": "Palitan ang wika sa {language}",
     "closeMenu": "Isara ang menu",
     "openMenu": "Buksan ang menu"
+  },
+  "langBanner": {
+    "text": "Available ang Think4Ever sa Filipino.",
+    "action": "Tingnan sa Filipino",
+    "dismiss": "Isara"
   }
 }

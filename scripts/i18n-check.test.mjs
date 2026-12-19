@@ -4,8 +4,11 @@ import {
   compareMarkdown,
   compareTree,
   dateMatches,
+  markdownSeoLengthIssues,
   missingFromGroups,
   redirectLangGroups,
+  seoLengthIssues,
+  showcaseSeoLengthIssues,
 } from "./lib/i18nChecks.mjs";
 import { localePath, resolveLang, NON_DEFAULT_LANGS } from "../lib/i18n/config.js";
 
@@ -71,4 +74,26 @@ test("config helpers: prefixes only enabled non-default languages", () => {
   assert.equal(localePath(NON_DEFAULT_LANGS[0], "/blog/"), `/${NON_DEFAULT_LANGS[0]}/blog/`);
   assert.equal(localePath("xx", "/blog/"), "/blog/");
   assert.equal(resolveLang("xx"), "en");
+});
+
+test("search lengths: dictionary titles and descriptions over the limit are reported", () => {
+  const dict = { page: { metaTitle: "t".repeat(60), metaDesc: "d".repeat(161) }, stories: { a: { metaTitle: "t".repeat(61) } } };
+  assert.deepEqual(seoLengthIssues(dict), [
+    "page.metaDesc is 161 characters (max 160)",
+    "stories.a.metaTitle is 61 characters (max 60)",
+  ]);
+});
+
+test("search lengths: seoTitle/seoDescription win over the visible text and stay optional", () => {
+  const long = EN_MD.replace('"Hello"', `"${"t".repeat(80)}"`);
+  const short = long.replace("description:", 'seoTitle: "Short"\ndescription:');
+  assert.equal(markdownSeoLengthIssues(long).length, 1);
+  assert.deepEqual(markdownSeoLengthIssues(short), []);
+  assert.deepEqual(compareMarkdown(long, short, { lang: "es", dateLocale: "es-ES" }), []);
+});
+
+test("search lengths: a showcase override replaces a long summary", () => {
+  const app = { slug: "x", text: { en: { summary: "s".repeat(170) } } };
+  assert.equal(showcaseSeoLengthIssues(app, "en", {}).length, 1);
+  assert.deepEqual(showcaseSeoLengthIssues(app, "en", { x: { en: "short" } }), []);
 });

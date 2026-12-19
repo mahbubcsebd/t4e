@@ -1,6 +1,7 @@
 ---
 title: "White paper sul routing multimodale di Think4Ever"
 description: "Questo white paper illustra i vantaggi economici e tecnici del routing multimodale di Think4Ever e come l'orchestrazione per attività ottimizza i token su larga scala."
+seoDescription: "White paper: come il routing multimodale di Think4Ever assegna ogni attività al modello giusto e riduce il costo dei token su larga scala."
 date: "26 agosto 2026"
 readTime: "8 min di lettura"
 category: "White paper"

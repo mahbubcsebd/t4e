@@ -1,8 +1,9 @@
 ---
 title: "Як перенести свій застосунок Rocket.new до Think4Ever"
-seoTitle: "Rocket.new закривається: як перенести застосунок Rocket.new до Think4Ever"
+seoTitle: "Rocket.new закривається: перенесіть застосунок у Think4Ever"
 date: '2026-12-03'
 description: "Rocket.new закривається 31 грудня 2026 року. Експортуйте код із Rocket.new, опублікуйте його в Think4Ever з HTTPS, збережіть дані в Supabase, а потім змінюйте, тестуйте та запускайте застосунок."
+seoDescription: "Rocket.new закривається 31 грудня 2026 року. Експортуйте код, опублікуйте його в Think4Ever з HTTPS і збережіть дані в Supabase."
 author: 'Sunil'
 category: "Міграція"
 readTime: "10 хв читання"
@@ -617,4 +618,5 @@ hideThumbnail: true
 </div>
 </details>
 </div>
+<p class="mt-6"><a href="/compare/ai-app-builders/" class="text-blue-600 hover:underline">Порівняйте Think4Ever з іншими AI-конструкторами застосунків</a></p>
 </section>

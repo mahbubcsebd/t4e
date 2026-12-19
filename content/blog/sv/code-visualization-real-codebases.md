@@ -178,27 +178,27 @@ hideThumbnail: true
 
 <div class="space-y-6">
   <div>
-    <h4 class="font-bold text-gray-900 mb-2">Vad är kodvisualisering?</h4>
+    <h3 class="font-bold text-gray-900 mb-2">Vad är kodvisualisering?</h3>
     <p>Kodvisualisering är återgivningen av mjukvarans struktur, beroenden, beteende eller arkitektur som en inspekterbar visuell modell. Det kan omfatta filkartor, beroendegrafer, anropsgrafer, körspår, sekvensdiagram och arkitekturvyer på högre nivå.</p>
   </div>
   <div>
-    <h4 class="font-bold text-gray-900 mb-2">Vilket är det bästa sättet att visualisera en stor kodbas?</h4>
+    <h3 class="font-bold text-gray-900 mb-2">Vilket är det bästa sättet att visualisera en stor kodbas?</h3>
     <p>Börja med en konkret fråga och ett avgränsat område i systemet. Använd skiktade vyer med sökning, filtrering och detaljnivåer. Undvik att ladda varenda fil och kant i en och samma graf; fullständighet utan hierarki skapar oftast bara brus.</p>
   </div>
   <div>
-    <h4 class="font-bold text-gray-900 mb-2">Vad är skillnaden mellan en kodgraf och ett arkitekturdiagram?</h4>
+    <h3 class="font-bold text-gray-900 mb-2">Vad är skillnaden mellan en kodgraf och ett arkitekturdiagram?</h3>
     <p>En kodgraf härleder oftast relationer från implementeringsdetaljer som importer, anrop eller paket. Ett arkitekturdiagram betonar ansvar och gränser på en högre nivå. De två är som mest användbara när läsaren kan växla mellan dem.</p>
   </div>
   <div>
-    <h4 class="font-bold text-gray-900 mb-2">Kan kodbasvisualiseringar hållas uppdaterade automatiskt?</h4>
+    <h3 class="font-bold text-gray-900 mb-2">Kan kodbasvisualiseringar hållas uppdaterade automatiskt?</h3>
     <p>Genererade vyer kan uppdateras utifrån kod, konfiguration eller körtidsevidens, men “aktuell” kräver också tydlighet kring källversion och senaste granskning. Affärsintent och systemgränser kan fortfarande kräva mänsklig bekräftelse.</p>
   </div>
   <div>
-    <h4 class="font-bold text-gray-900 mb-2">Kan kodvisualisering förbättra resultat från AI-kodning?</h4>
+    <h3 class="font-bold text-gray-900 mb-2">Kan kodvisualisering förbättra resultat från AI-kodning?</h3>
     <p>Ja, när visualiseringen är en del av strukturerad, granskad kontext som AI-verktyget kan läsa. En statisk bild räcker inte; agenter behöver spårbara relationer, relevanta regler och möjligheten att hämta rätt kontext för uppgiften.</p>
   </div>
   <div>
-    <h4 class="font-bold text-gray-900 mb-2">Vad bör ett verktyg för kodbasvisualisering visa före en ändring?</h4>
+    <h3 class="font-bold text-gray-900 mb-2">Vad bör ett verktyg för kodbasvisualisering visa före en ändring?</h3>
     <p>Som minst bör det visa den berörda komponenten, dess beroenden uppströms och nedströms, arbetsflödet som ändras samt de tester eller regler som definierar korrekt beteende. Den exakta vyn beror på ändringen.</p>
   </div>
 </div>

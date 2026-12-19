@@ -1,6 +1,7 @@
 ---
 title: "Menggunakan Blueprint dalam Praktik"
 description: "Cara menggunakan artifak reka bentuk yang dijana Think4Ever, mengikut fasa SDLC dan peranan: keperluan, aliran, peraturan, data, seni bina, reka bentuk UI dan laporan kesediaan."
+seoDescription: "Cara menggunakan artifak reka bentuk Think4Ever mengikut fasa dan peranan: keperluan, aliran, peraturan, data, seni bina, UI dan laporan kesediaan."
 category: "Reka Bentuk & Binaan"
 readTime: "8 min bacaan"
 hideThumbnail: true

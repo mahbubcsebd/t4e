@@ -1,5 +1,6 @@
 ---
 title: "Guide: Omvandla befintlig kod till en levande blueprint"
+date: '2026-10-10'
 description: "Lär dig hur Think4Ever analyserar ditt befintliga kodarkiv och skapar en komplett uppsättning designartefakter som håller jämna steg med koden."
 ---
 

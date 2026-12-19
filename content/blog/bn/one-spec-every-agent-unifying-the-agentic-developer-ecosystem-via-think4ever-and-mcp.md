@@ -151,7 +151,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 <div class="bg-gray-50 border border-gray-100 rounded-xl p-5 shadow-sm">
 <div class="flex items-center gap-2 mb-3">
 <span class="text-lg">⌨️</span>
-<h4 class="font-bold text-gray-900">ডেভেলপার এনভায়রনমেন্ট A: Claude Code-এর মাধ্যমে টার্মিনাল ইন্টারফেস</h4>
+<h3 class="font-bold text-gray-900">ডেভেলপার এনভায়রনমেন্ট A: Claude Code-এর মাধ্যমে টার্মিনাল ইন্টারফেস</h3>
 </div>
 <div class="space-y-3 text-sm font-mono bg-white border border-gray-100 rounded-lg p-4 break-words overflow-x-auto">
 <p class="text-primary font-semibold"><span class="text-gray-400">$</span> claude-code "আমাদের রুম চেকিং ও রিজার্ভেশন মাইক্রোসার্ভিস স্ক্যাফোল্ড করো।"</p>
@@ -168,7 +168,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 <div class="bg-gray-50 border border-gray-100 rounded-xl p-5 shadow-sm">
 <div class="flex items-center gap-2 mb-3">
 <span class="text-lg">🎨</span>
-<h4 class="font-bold text-gray-900">ডেভেলপার এনভায়রনমেন্ট B: Cursor-এর মাধ্যমে IDE ওয়ার্কস্পেস</h4>
+<h3 class="font-bold text-gray-900">ডেভেলপার এনভায়রনমেন্ট B: Cursor-এর মাধ্যমে IDE ওয়ার্কস্পেস</h3>
 </div>
 <div class="space-y-3 text-sm font-mono bg-white border border-gray-100 rounded-lg p-4 break-words overflow-x-auto">
 <p class="text-primary font-semibold"><span class="text-gray-400">AI চ্যাট:</span> @think4ever-mcp আমাদের অপারেশনাল ড্যাশবোর্ডের জন্য ফ্রন্টএন্ড অ্যাডমিনিস্ট্রেশন স্ক্রিন তৈরি করো।</p>
@@ -192,7 +192,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 <div class="grid grid-cols-1 gap-4 md:hidden">
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-[0_2px_12px_-3px_rgba(0,0,0,0.05)] flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">কনটেক্সটের দীর্ঘায়ু</h4>
+<h3 class="text-sm font-bold text-gray-900">কনটেক্সটের দীর্ঘায়ু</h3>
 <span class="text-[9px] font-bold text-zinc-400 bg-zinc-100 px-2 py-0.5 rounded">01</span>
 </div>
 <div class="flex flex-col gap-0.5">
@@ -207,7 +207,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-[0_2px_12px_-3px_rgba(0,0,0,0.05)] flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">ক্রস-টুল ইন্টারঅপারেবিলিটি</h4>
+<h3 class="text-sm font-bold text-gray-900">ক্রস-টুল ইন্টারঅপারেবিলিটি</h3>
 <span class="text-[9px] font-bold text-zinc-400 bg-zinc-100 px-2 py-0.5 rounded">02</span>
 </div>
 <div class="flex flex-col gap-0.5">
@@ -222,7 +222,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-[0_2px_12px_-3px_rgba(0,0,0,0.05)] flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">আর্কিটেকচারাল প্রয়োগ</h4>
+<h3 class="text-sm font-bold text-gray-900">আর্কিটেকচারাল প্রয়োগ</h3>
 <span class="text-[9px] font-bold text-zinc-400 bg-zinc-100 px-2 py-0.5 rounded">03</span>
 </div>
 <div class="flex flex-col gap-0.5">
@@ -237,7 +237,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-[0_2px_12px_-3px_rgba(0,0,0,0.05)] flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">টোকেন ব্যবহারের দক্ষতা</h4>
+<h3 class="text-sm font-bold text-gray-900">টোকেন ব্যবহারের দক্ষতা</h3>
 <span class="text-[9px] font-bold text-zinc-400 bg-zinc-100 px-2 py-0.5 rounded">04</span>
 </div>
 <div class="flex flex-col gap-0.5">
@@ -252,7 +252,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-[0_2px_12px_-3px_rgba(0,0,0,0.05)] flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">ডেভেলপারের স্বায়ত্তশাসন</h4>
+<h3 class="text-sm font-bold text-gray-900">ডেভেলপারের স্বায়ত্তশাসন</h3>
 <span class="text-[9px] font-bold text-zinc-400 bg-zinc-100 px-2 py-0.5 rounded">05</span>
 </div>
 <div class="flex flex-col gap-0.5">

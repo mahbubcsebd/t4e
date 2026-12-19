@@ -1,5 +1,6 @@
 ---
 title: "Comment : transformer du code existant en un plan vivant"
+date: '2026-10-10'
 description: "Découvrez comment Think4Ever analyse votre dépôt existant et génère un ensemble complet d'artefacts de conception synchronisés avec le code."
 ---
 

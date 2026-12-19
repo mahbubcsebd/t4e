@@ -247,7 +247,7 @@ Prompt &mdash;&gt; [ Đặc tả Thiết kế &amp; Hợp đồng Hệ thống ]
 <div class="grid grid-cols-1 gap-4 md:hidden">
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-sm flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">Nền tảng tương tác chính</h4>
+<h3 class="text-sm font-bold text-gray-900">Nền tảng tương tác chính</h3>
 </div>
 <div class="flex flex-col gap-1">
 <span class="text-[10px] font-bold text-gray-400 uppercase tracking-wider">Harness lấy mã làm trung tâm (Truyền thống)</span>
@@ -261,7 +261,7 @@ Prompt &mdash;&gt; [ Đặc tả Thiết kế &amp; Hợp đồng Hệ thống ]
 
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-sm flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">Giai đoạn xác thực</h4>
+<h3 class="text-sm font-bold text-gray-900">Giai đoạn xác thực</h3>
 </div>
 <div class="flex flex-col gap-1">
 <span class="text-[10px] font-bold text-gray-400 uppercase tracking-wider">Harness lấy mã làm trung tâm (Truyền thống)</span>
@@ -275,7 +275,7 @@ Prompt &mdash;&gt; [ Đặc tả Thiết kế &amp; Hợp đồng Hệ thống ]
 
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-sm flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">Tính nhất quán kiến trúc</h4>
+<h3 class="text-sm font-bold text-gray-900">Tính nhất quán kiến trúc</h3>
 </div>
 <div class="flex flex-col gap-1">
 <span class="text-[10px] font-bold text-gray-400 uppercase tracking-wider">Harness lấy mã làm trung tâm (Truyền thống)</span>
@@ -289,7 +289,7 @@ Prompt &mdash;&gt; [ Đặc tả Thiết kế &amp; Hợp đồng Hệ thống ]
 
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-sm flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">Hiệu quả tái cấu trúc</h4>
+<h3 class="text-sm font-bold text-gray-900">Hiệu quả tái cấu trúc</h3>
 </div>
 <div class="flex flex-col gap-1">
 <span class="text-[10px] font-bold text-gray-400 uppercase tracking-wider">Harness lấy mã làm trung tâm (Truyền thống)</span>
@@ -303,7 +303,7 @@ Prompt &mdash;&gt; [ Đặc tả Thiết kế &amp; Hợp đồng Hệ thống ]
 
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-sm flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">Hiệu quả Token</h4>
+<h3 class="text-sm font-bold text-gray-900">Hiệu quả Token</h3>
 </div>
 <div class="flex flex-col gap-1">
 <span class="text-[10px] font-bold text-gray-400 uppercase tracking-wider">Harness lấy mã làm trung tâm (Truyền thống)</span>
@@ -317,7 +317,7 @@ Prompt &mdash;&gt; [ Đặc tả Thiết kế &amp; Hợp đồng Hệ thống ]
 
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-sm flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">Mức độ sẵn sàng doanh nghiệp</h4>
+<h3 class="text-sm font-bold text-gray-900">Mức độ sẵn sàng doanh nghiệp</h3>
 </div>
 <div class="flex flex-col gap-1">
 <span class="text-[10px] font-bold text-gray-400 uppercase tracking-wider">Harness lấy mã làm trung tâm (Truyền thống)</span>

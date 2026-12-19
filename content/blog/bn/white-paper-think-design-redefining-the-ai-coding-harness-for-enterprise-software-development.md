@@ -241,7 +241,7 @@ image: "/images/blog/white-paper-think-design-thumbnail.jpg"
 <div class="grid grid-cols-1 gap-4 md:hidden">
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-sm flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">প্রাথমিক ইন্টারঅ্যাকশন ভিত্তি</h4>
+<h3 class="text-sm font-bold text-gray-900">প্রাথমিক ইন্টারঅ্যাকশন ভিত্তি</h3>
 </div>
 <div class="flex flex-col gap-1">
 <span class="text-[10px] font-bold text-gray-400 uppercase tracking-wider">কোড-কেন্দ্রিক হারনেস (প্রচলিত)</span>
@@ -255,7 +255,7 @@ image: "/images/blog/white-paper-think-design-thumbnail.jpg"
 
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-sm flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">ভ্যালিডেশন ধাপ</h4>
+<h3 class="text-sm font-bold text-gray-900">ভ্যালিডেশন ধাপ</h3>
 </div>
 <div class="flex flex-col gap-1">
 <span class="text-[10px] font-bold text-gray-400 uppercase tracking-wider">কোড-কেন্দ্রিক হারনেস (প্রচলিত)</span>
@@ -269,7 +269,7 @@ image: "/images/blog/white-paper-think-design-thumbnail.jpg"
 
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-sm flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">আর্কিটেকচারাল সামঞ্জস্য</h4>
+<h3 class="text-sm font-bold text-gray-900">আর্কিটেকচারাল সামঞ্জস্য</h3>
 </div>
 <div class="flex flex-col gap-1">
 <span class="text-[10px] font-bold text-gray-400 uppercase tracking-wider">কোড-কেন্দ্রিক হারনেস (প্রচলিত)</span>
@@ -283,7 +283,7 @@ image: "/images/blog/white-paper-think-design-thumbnail.jpg"
 
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-sm flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">রিফ্যাক্টরিংয়ের দক্ষতা</h4>
+<h3 class="text-sm font-bold text-gray-900">রিফ্যাক্টরিংয়ের দক্ষতা</h3>
 </div>
 <div class="flex flex-col gap-1">
 <span class="text-[10px] font-bold text-gray-400 uppercase tracking-wider">কোড-কেন্দ্রিক হারনেস (প্রচলিত)</span>
@@ -297,7 +297,7 @@ image: "/images/blog/white-paper-think-design-thumbnail.jpg"
 
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-sm flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">টোকেন দক্ষতা</h4>
+<h3 class="text-sm font-bold text-gray-900">টোকেন দক্ষতা</h3>
 </div>
 <div class="flex flex-col gap-1">
 <span class="text-[10px] font-bold text-gray-400 uppercase tracking-wider">কোড-কেন্দ্রিক হারনেস (প্রচলিত)</span>
@@ -311,7 +311,7 @@ image: "/images/blog/white-paper-think-design-thumbnail.jpg"
 
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-sm flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">এন্টারপ্রাইজ প্রস্তুতি</h4>
+<h3 class="text-sm font-bold text-gray-900">এন্টারপ্রাইজ প্রস্তুতি</h3>
 </div>
 <div class="flex flex-col gap-1">
 <span class="text-[10px] font-bold text-gray-400 uppercase tracking-wider">কোড-কেন্দ্রিক হারনেস (প্রচলিত)</span>

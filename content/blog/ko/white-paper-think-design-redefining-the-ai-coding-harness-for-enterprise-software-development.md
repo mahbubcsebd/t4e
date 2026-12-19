@@ -247,7 +247,7 @@ image: "/images/blog/white-paper-think-design-thumbnail.jpg"
 <div class="grid grid-cols-1 gap-4 md:hidden">
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-sm flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">1차 상호작용 대상</h4>
+<h3 class="text-sm font-bold text-gray-900">1차 상호작용 대상</h3>
 </div>
 <div class="flex flex-col gap-1">
 <span class="text-[10px] font-bold text-gray-400 uppercase tracking-wider">코드 중심 하네스(기존)</span>
@@ -261,7 +261,7 @@ image: "/images/blog/white-paper-think-design-thumbnail.jpg"
 
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-sm flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">검증 단계</h4>
+<h3 class="text-sm font-bold text-gray-900">검증 단계</h3>
 </div>
 <div class="flex flex-col gap-1">
 <span class="text-[10px] font-bold text-gray-400 uppercase tracking-wider">코드 중심 하네스(기존)</span>
@@ -275,7 +275,7 @@ image: "/images/blog/white-paper-think-design-thumbnail.jpg"
 
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-sm flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">아키텍처 일관성</h4>
+<h3 class="text-sm font-bold text-gray-900">아키텍처 일관성</h3>
 </div>
 <div class="flex flex-col gap-1">
 <span class="text-[10px] font-bold text-gray-400 uppercase tracking-wider">코드 중심 하네스(기존)</span>
@@ -289,7 +289,7 @@ image: "/images/blog/white-paper-think-design-thumbnail.jpg"
 
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-sm flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">리팩토링 효율성</h4>
+<h3 class="text-sm font-bold text-gray-900">리팩토링 효율성</h3>
 </div>
 <div class="flex flex-col gap-1">
 <span class="text-[10px] font-bold text-gray-400 uppercase tracking-wider">코드 중심 하네스(기존)</span>
@@ -303,7 +303,7 @@ image: "/images/blog/white-paper-think-design-thumbnail.jpg"
 
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-sm flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">토큰 효율성</h4>
+<h3 class="text-sm font-bold text-gray-900">토큰 효율성</h3>
 </div>
 <div class="flex flex-col gap-1">
 <span class="text-[10px] font-bold text-gray-400 uppercase tracking-wider">코드 중심 하네스(기존)</span>
@@ -317,7 +317,7 @@ image: "/images/blog/white-paper-think-design-thumbnail.jpg"
 
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-sm flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">엔터프라이즈 준비도</h4>
+<h3 class="text-sm font-bold text-gray-900">엔터프라이즈 준비도</h3>
 </div>
 <div class="flex flex-col gap-1">
 <span class="text-[10px] font-bold text-gray-400 uppercase tracking-wider">코드 중심 하네스(기존)</span>

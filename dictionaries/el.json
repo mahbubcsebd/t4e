@@ -99,6 +99,8 @@
     "docs": "Τεκμηρίωση",
     "faq": "FAQ",
     "faqDesc": "Συχνές ερωτήσεις.",
+    "compare": "Συγκρίνετε εργαλεία δημιουργίας εφαρμογών με AI",
+    "compareDesc": "Το Think4Ever δίπλα στα Lovable, Bolt, Replit και άλλα.",
     "tutorialsBack": "Πίσω στους οδηγούς",
     "recommendedTutorials": "Προτεινόμενοι οδηγοί",
     "pricing": "Τιμές",
@@ -147,6 +149,10 @@
         "desc": "Φέρτε τον κώδικά σας από το Emergent στην πλατφόρμα Think4Ever"
       },
       "title": "Οδηγοί",
+      "howToUseMarketplace": {
+        "title": "Πώς να χρησιμοποιήσετε το Marketplace",
+        "desc": "Προσλάβετε freelancers ή βρείτε εργασία, βήμα βήμα."
+      },
       "designInThink": {
         "title": "Σχεδιάστε στο Think, κωδικοποιήστε στο Claude",
         "desc": "Συνδέστε το Claude Code και χτίστε το έργο σας"
@@ -2197,5 +2203,10 @@
     "changeLanguage": "Αλλαγή γλώσσας σε {language}",
     "closeMenu": "Κλείσιμο μενού",
     "openMenu": "Άνοιγμα μενού"
+  },
+  "langBanner": {
+    "text": "Το Think4Ever είναι διαθέσιμο στα ελληνικά.",
+    "action": "Προβολή στα ελληνικά",
+    "dismiss": "Κλείσιμο"
   }
 }

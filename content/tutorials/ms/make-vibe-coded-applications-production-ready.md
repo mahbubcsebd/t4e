@@ -1,6 +1,7 @@
 ---
 title: "Cara: Menjadikan Aplikasi Vibe-Coded Sedia untuk Pengeluaran"
-seoTitle: "Cara Menjadikan Aplikasi Vibe-Coded Sedia untuk Pengeluaran (Senarai Semak)"
+date: '2026-10-15'
+seoTitle: "Aplikasi Vibe-Coded Sedia untuk Pengeluaran: Senarai Semak"
 description: "Audit aplikasi buatan AI untuk keselamatan, konfigurasi, kebolehpercayaan, data dan penempatan, dan betulkan apa yang tiada sebelum pelancaran."
 category: "Pembangunan"
 readTime: "6 min bacaan"

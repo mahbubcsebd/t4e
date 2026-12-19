@@ -1,5 +1,6 @@
 ---
 title: 'Como preparar apps vibe-coded para produção'
+date: '2026-10-15'
 seoTitle: "Como deixar apps vibe-coded prontos para produção (Lista)"
 description: 'Audite um app criado com IA quanto a segurança, configuração, confiabilidade, dados e deploy, e corrija lacunas antes de lançar.'
 category: 'Desenvolvimento'

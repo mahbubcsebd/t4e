@@ -247,7 +247,7 @@ Prompt &mdash;&gt; [ Dizajnerska specifikacija i ugovori sustava ] &mdash;&gt; [
 <div class="grid grid-cols-1 gap-4 md:hidden">
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-sm flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">Primarna podloga interakcije</h4>
+<h3 class="text-sm font-bold text-gray-900">Primarna podloga interakcije</h3>
 </div>
 <div class="flex flex-col gap-1">
 <span class="text-[10px] font-bold text-gray-400 uppercase tracking-wider">Harness usmjeren na kod (tradicionalni)</span>
@@ -261,7 +261,7 @@ Prompt &mdash;&gt; [ Dizajnerska specifikacija i ugovori sustava ] &mdash;&gt; [
 
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-sm flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">Faza validacije</h4>
+<h3 class="text-sm font-bold text-gray-900">Faza validacije</h3>
 </div>
 <div class="flex flex-col gap-1">
 <span class="text-[10px] font-bold text-gray-400 uppercase tracking-wider">Harness usmjeren na kod (tradicionalni)</span>
@@ -275,7 +275,7 @@ Prompt &mdash;&gt; [ Dizajnerska specifikacija i ugovori sustava ] &mdash;&gt; [
 
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-sm flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">Arhitekturna koherentnost</h4>
+<h3 class="text-sm font-bold text-gray-900">Arhitekturna koherentnost</h3>
 </div>
 <div class="flex flex-col gap-1">
 <span class="text-[10px] font-bold text-gray-400 uppercase tracking-wider">Harness usmjeren na kod (tradicionalni)</span>
@@ -289,7 +289,7 @@ Prompt &mdash;&gt; [ Dizajnerska specifikacija i ugovori sustava ] &mdash;&gt; [
 
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-sm flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">Učinkovitost refaktoriranja</h4>
+<h3 class="text-sm font-bold text-gray-900">Učinkovitost refaktoriranja</h3>
 </div>
 <div class="flex flex-col gap-1">
 <span class="text-[10px] font-bold text-gray-400 uppercase tracking-wider">Harness usmjeren na kod (tradicionalni)</span>
@@ -303,7 +303,7 @@ Prompt &mdash;&gt; [ Dizajnerska specifikacija i ugovori sustava ] &mdash;&gt; [
 
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-sm flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">Učinkovitost tokena</h4>
+<h3 class="text-sm font-bold text-gray-900">Učinkovitost tokena</h3>
 </div>
 <div class="flex flex-col gap-1">
 <span class="text-[10px] font-bold text-gray-400 uppercase tracking-wider">Harness usmjeren na kod (tradicionalni)</span>
@@ -317,7 +317,7 @@ Prompt &mdash;&gt; [ Dizajnerska specifikacija i ugovori sustava ] &mdash;&gt; [
 
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-sm flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">Spremnost za poduzeća</h4>
+<h3 class="text-sm font-bold text-gray-900">Spremnost za poduzeća</h3>
 </div>
 <div class="flex flex-col gap-1">
 <span class="text-[10px] font-bold text-gray-400 uppercase tracking-wider">Harness usmjeren na kod (tradicionalni)</span>

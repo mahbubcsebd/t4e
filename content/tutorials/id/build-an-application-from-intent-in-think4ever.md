@@ -1,5 +1,6 @@
 ---
 title: "Cara: Membangun Aplikasi dari Niat di Think4Ever"
+date: '2026-10-10'
 description: "Pelajari cara memulai dari hasil bisnis dan biarkan Think4Ever mengubahnya menjadi Blueprint Hidup untuk merancang layar dan membangun aplikasi."
 ---
 

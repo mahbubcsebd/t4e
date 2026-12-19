@@ -2,6 +2,7 @@
 title: "Una specifica, ogni agente: unificare l'ecosistema agentico degli sviluppatori con Think4Ever e MCP"
 seoTitle: "Una specifica, ogni agente: Think4Ever e MCP"
 description: "La diffusione degli assistenti di coding AI ha portato una velocità locale senza precedenti. Scopra come Think4Ever usa MCP come server di architettura universale."
+seoDescription: "Gli assistenti di coding AI si moltiplicano. Scopra come Think4Ever usa MCP come server di architettura universale per ogni agente."
 date: "12 aprile 2026"
 readTime: "6 min di lettura"
 category: "MCP ed ecosistemi di agenti"
@@ -151,7 +152,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 <div class="bg-gray-50 border border-gray-100 rounded-xl p-5 shadow-sm">
 <div class="flex items-center gap-2 mb-3">
 <span class="text-lg">⌨️</span>
-<h4 class="font-bold text-gray-900">Ambiente di sviluppo A: interfaccia da terminale con Claude Code</h4>
+<h3 class="font-bold text-gray-900">Ambiente di sviluppo A: interfaccia da terminale con Claude Code</h3>
 </div>
 <div class="space-y-3 text-sm font-mono bg-white border border-gray-100 rounded-lg p-4 break-words overflow-x-auto">
 <p class="text-primary font-semibold"><span class="text-gray-400">$</span> claude-code «Crea lo scheletro dei nostri microservizi di verifica camere e prenotazione.»</p>
@@ -168,7 +169,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 <div class="bg-gray-50 border border-gray-100 rounded-xl p-5 shadow-sm">
 <div class="flex items-center gap-2 mb-3">
 <span class="text-lg">🎨</span>
-<h4 class="font-bold text-gray-900">Ambiente di sviluppo B: workspace IDE con Cursor</h4>
+<h3 class="font-bold text-gray-900">Ambiente di sviluppo B: workspace IDE con Cursor</h3>
 </div>
 <div class="space-y-3 text-sm font-mono bg-white border border-gray-100 rounded-lg p-4 break-words overflow-x-auto">
 <p class="text-primary font-semibold"><span class="text-gray-400">Chat AI:</span> @think4ever-mcp Genera le schermate di amministrazione frontend per la nostra dashboard operativa.</p>
@@ -192,7 +193,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 <div class="grid grid-cols-1 gap-4 md:hidden">
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-[0_2px_12px_-3px_rgba(0,0,0,0.05)] flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">Longevità del contesto</h4>
+<h3 class="text-sm font-bold text-gray-900">Longevità del contesto</h3>
 <span class="text-[9px] font-bold text-zinc-400 bg-zinc-100 px-2 py-0.5 rounded">01</span>
 </div>
 <div class="flex flex-col gap-0.5">
@@ -207,7 +208,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-[0_2px_12px_-3px_rgba(0,0,0,0.05)] flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">Interoperabilità tra strumenti</h4>
+<h3 class="text-sm font-bold text-gray-900">Interoperabilità tra strumenti</h3>
 <span class="text-[9px] font-bold text-zinc-400 bg-zinc-100 px-2 py-0.5 rounded">02</span>
 </div>
 <div class="flex flex-col gap-0.5">
@@ -222,7 +223,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-[0_2px_12px_-3px_rgba(0,0,0,0.05)] flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">Applicazione dell'architettura</h4>
+<h3 class="text-sm font-bold text-gray-900">Applicazione dell'architettura</h3>
 <span class="text-[9px] font-bold text-zinc-400 bg-zinc-100 px-2 py-0.5 rounded">03</span>
 </div>
 <div class="flex flex-col gap-0.5">
@@ -237,7 +238,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-[0_2px_12px_-3px_rgba(0,0,0,0.05)] flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">Efficienza nel consumo di token</h4>
+<h3 class="text-sm font-bold text-gray-900">Efficienza nel consumo di token</h3>
 <span class="text-[9px] font-bold text-zinc-400 bg-zinc-100 px-2 py-0.5 rounded">04</span>
 </div>
 <div class="flex flex-col gap-0.5">
@@ -252,7 +253,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-[0_2px_12px_-3px_rgba(0,0,0,0.05)] flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">Autonomia degli sviluppatori</h4>
+<h3 class="text-sm font-bold text-gray-900">Autonomia degli sviluppatori</h3>
 <span class="text-[9px] font-bold text-zinc-400 bg-zinc-100 px-2 py-0.5 rounded">05</span>
 </div>
 <div class="flex flex-col gap-0.5">

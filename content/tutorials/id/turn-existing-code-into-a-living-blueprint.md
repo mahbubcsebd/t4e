@@ -1,5 +1,6 @@
 ---
 title: "Cara: Mengubah Kode yang Ada Menjadi Blueprint Hidup"
+date: '2026-10-10'
 description: "Pelajari cara Think4Ever menganalisis repositori Anda yang sudah ada dan membuat seperangkat lengkap artefak desain yang selalu mengikuti perubahan kode."
 ---
 

@@ -21,7 +21,7 @@ hideThumbnail: true
 <li>Visualizam apenas os projetos dos quais são donos ou que você conceder a eles.</li>
 </ul>
 
-<p class="mt-4">Use usuários da empresa para a sua própria equipe: desenvolvedores, designers, testadores e analistas de negócio. Para contratar talentos externos, use o <a href="/pt/marketplace/" class="text-blue-600 hover:underline">Think4Ever Marketplace</a>. Um freelancer que aceita um contrato no Marketplace é adicionado automaticamente a essa mesma lista de usuários, com a função e os projetos definidos no contrato.</p>
+<p class="mt-4">Use usuários da empresa para a sua própria equipe: desenvolvedores, designers, testadores e analistas de negócio. Para contratar talentos externos, use o <a href="/pt/marketplaces/" class="text-blue-600 hover:underline">Think4Ever Marketplace</a>. Um freelancer que aceita um contrato no Marketplace é adicionado automaticamente a essa mesma lista de usuários, com a função e os projetos definidos no contrato.</p>
 </section>
 
 <section>

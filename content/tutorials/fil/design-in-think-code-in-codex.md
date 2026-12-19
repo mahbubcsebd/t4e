@@ -1,5 +1,6 @@
 ---
 title: "Paano: Mag-design sa Think, Mag-code sa Codex"
+date: '2026-10-15'
 description: "Alamin kung paano ikonekta ang OpenAI Codex sa Think4Ever sa pamamagitan ng MCP at buuin ang proyekto mo."
 category: "Development"
 readTime: "5 min na pagbabasa"

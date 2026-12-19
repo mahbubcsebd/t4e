@@ -1,3 +1,9 @@
+# HSTS: browsers use https only. One day for now; raise to 31536000 (1 year) once
+# http:// redirects to https:// and the certificate renews by itself.
+<IfModule mod_headers.c>
+  Header always set Strict-Transport-Security "max-age=86400"
+</IfModule>
+
 # Friendly 404 page, sent with a real 404 status
 ErrorDocument 404 /404.html
 
@@ -34,6 +40,10 @@ ErrorDocument 404 /404.html
   # 1e. Tutorials have no index page (403) -> Resources page, which lists them
   RewriteRule ^tutorials/?$ /resources/ [R=301,L]
   RewriteRule ^(es|fr|de|it|id|tr|vi|da|sv|fi|bg|ru|hr|el|ja|zh|ko|ar|bn|pt|nl|uk|ro|hi|hu|ms|fil|hy)/tutorials/?$ /$1/resources/ [R=301,L]
+
+  # 1f. Old /marketplace/ copies left on the server -> the real page
+  RewriteRule ^marketplace/?$ /marketplaces/ [R=301,L]
+  RewriteRule ^(es|fr|de|it|id|tr|vi|da|sv|fi|bg|ru|hr|el|ja|zh|ko|ar|bn|pt|nl|uk|ro|hi|hu|ms|fil|hy)/marketplace/?$ /$1/marketplaces/ [R=301,L]
 
   # 2. Redirect directory paths missing trailing slash to include trailing slash
   # Example: /pricing -> /pricing/ (matches trailingSlash: true)
@@ -79,12 +89,11 @@ ErrorDocument 404 /404.html
   </IfModule>
 </FilesMatch>
 
-# Prevent aggressive caching of HTML & JSON routes
+# HTML & JSON: browsers may keep a copy but must recheck it on every visit.
+# no-store would also turn off instant back/forward.
 <FilesMatch "\.(html|json)$">
   <IfModule mod_headers.c>
-    Header set Cache-Control "no-cache, no-store, must-revalidate"
-    Header set Pragma "no-cache"
-    Header set Expires 0
+    Header set Cache-Control "no-cache"
   </IfModule>
 </FilesMatch>
 

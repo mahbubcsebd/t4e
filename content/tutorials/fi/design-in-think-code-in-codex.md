@@ -1,5 +1,6 @@
 ---
 title: 'Opas: Suunnittele Thinkissä, koodaa Codexissa'
+date: '2026-10-15'
 description: 'Opitte yhdistämään OpenAI Codexin Think4Everiin MCP:n kautta, antamaan toteutusohjeen ja rakentamaan projektin valmiiksi hyväksytystä blueprintistä.'
 category: 'Kehitys'
 readTime: '5 min lukuaika'

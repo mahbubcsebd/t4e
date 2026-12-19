@@ -1,6 +1,8 @@
 ---
 title: "Ինչպես կառուցեցինք մեր աճի մետրիկաների dashboard-ը think4ever-ով և Cursor-ով"
+seoTitle: "Մեր աճի dashboard-ը՝ ստեղծված Think4Ever-ով և Cursor-ով"
 description: "Նախագծեք համակարգը think4ever-ում, build brief-ը հանձնեք Cursor-ին և ստուգեք արդյունքը դիզայնի դեմ։ Ահա, թե ինչպես երկու օրում կառուցեցինք մեր ներքին աճի մետրիկաների dashboard-ը։"
+seoDescription: "Նախագծեք Think4Ever-ում, build brief-ը հանձնեք Cursor-ին և արդյունքը համեմատեք դիզայնի հետ։ Այսպես երկու օրում ստեղծեցինք մեր dashboard-ը։"
 date: "17 նոյեմբերի, 2026 թ."
 readTime: "8 րոպե ընթերցանություն"
 category: "Ապրանք"

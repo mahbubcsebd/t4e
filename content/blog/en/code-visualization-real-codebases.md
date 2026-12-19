@@ -178,27 +178,27 @@ hideThumbnail: true
 
 <div class="space-y-6">
   <div>
-    <h4 class="font-bold text-gray-900 mb-2">What is code visualization?</h4>
+    <h3 class="font-bold text-gray-900 mb-2">What is code visualization?</h3>
     <p>Code visualization is the representation of software structure, dependencies, behavior or architecture as an inspectable visual model. It can include file maps, dependency graphs, call graphs, runtime traces, sequence diagrams and higher-level architecture views.</p>
   </div>
   <div>
-    <h4 class="font-bold text-gray-900 mb-2">What is the best way to visualize a large codebase?</h4>
+    <h3 class="font-bold text-gray-900 mb-2">What is the best way to visualize a large codebase?</h3>
     <p>Start with a specific question and a bounded area of the system. Use layered views with search, filtering and drill-down. Avoid loading every file and edge into one graph; completeness without hierarchy usually creates noise.</p>
   </div>
   <div>
-    <h4 class="font-bold text-gray-900 mb-2">What is the difference between a code graph and an architecture diagram?</h4>
+    <h3 class="font-bold text-gray-900 mb-2">What is the difference between a code graph and an architecture diagram?</h3>
     <p>A code graph usually derives relationships from implementation details such as imports, calls or packages. An architecture diagram emphasizes responsibilities and boundaries at a higher level. The two are most useful when a reader can move between them.</p>
   </div>
   <div>
-    <h4 class="font-bold text-gray-900 mb-2">Can codebase visualizations stay current automatically?</h4>
+    <h3 class="font-bold text-gray-900 mb-2">Can codebase visualizations stay current automatically?</h3>
     <p>Generated views can be refreshed from code, configuration or runtime evidence, but “current” also requires clarity about the source revision and the last review. Business intent and system boundaries may still need human confirmation.</p>
   </div>
   <div>
-    <h4 class="font-bold text-gray-900 mb-2">Can code visualization improve AI coding results?</h4>
+    <h3 class="font-bold text-gray-900 mb-2">Can code visualization improve AI coding results?</h3>
     <p>It can help when the visualization is part of structured, reviewed context that the AI tool can access. A static image alone is not enough; agents need traceable relationships, relevant rules and the ability to retrieve the right context for the task.</p>
   </div>
   <div>
-    <h4 class="font-bold text-gray-900 mb-2">What should a codebase visualization tool show before a change?</h4>
+    <h3 class="font-bold text-gray-900 mb-2">What should a codebase visualization tool show before a change?</h3>
     <p>At minimum, it should show the relevant component, its upstream and downstream dependencies, the workflow being changed and the tests or rules that define correct behavior. The exact view depends on the change.</p>
   </div>
 </div>

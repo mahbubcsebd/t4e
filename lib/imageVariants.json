@@ -1,0 +1,199 @@
+{
+  "/images/apps/android-phone-1.png": {
+    "width": 540,
+    "height": 1200
+  },
+  "/images/apps/android-phone-2.png": {
+    "width": 540,
+    "height": 1200
+  },
+  "/images/apps/android-phone-3.png": {
+    "width": 540,
+    "height": 1200
+  },
+  "/images/apps/android-phone-6.png": {
+    "width": 540,
+    "height": 1200
+  },
+  "/images/apps/android-phone-7.png": {
+    "width": 540,
+    "height": 1200
+  },
+  "/images/apps/android-tablet-1.png": {
+    "width": 1600,
+    "height": 1000,
+    "phone": 800
+  },
+  "/images/apps/android-tablet-2.png": {
+    "width": 1600,
+    "height": 1000,
+    "phone": 800
+  },
+  "/images/apps/android-tablet-3.png": {
+    "width": 1600,
+    "height": 1000,
+    "phone": 800
+  },
+  "/images/blog/blog-5-img-1.png": {
+    "width": 1600,
+    "height": 808,
+    "phone": 800
+  },
+  "/images/blog/from-prototype-to-production-thumbnail.jpg": {
+    "width": 1376,
+    "height": 768,
+    "phone": 800
+  },
+  "/images/blog/think4ever-marketplace/engagement-models.png": {
+    "width": 1600,
+    "height": 988,
+    "phone": 800
+  },
+  "/images/blog/think4ever-marketplace/marketplace-jobs.png": {
+    "width": 1600,
+    "height": 785,
+    "phone": 800
+  },
+  "/images/blog/white-paper-think-design-thumbnail.jpg": {
+    "width": 1024,
+    "height": 1024,
+    "phone": 800
+  },
+  "/images/carousel/functional-architecture.png": {
+    "width": 1600,
+    "height": 1206,
+    "phone": 800
+  },
+  "/images/carousel/structure-analysis.png": {
+    "width": 1600,
+    "height": 893,
+    "phone": 800
+  },
+  "/images/carousel/ui-design.png": {
+    "width": 1600,
+    "height": 815,
+    "phone": 800
+  },
+  "/images/customers/security-business-rules.png": {
+    "width": 1456,
+    "height": 1000,
+    "phone": 800
+  },
+  "/images/customers/security-concept-view.png": {
+    "width": 1279,
+    "height": 720,
+    "phone": 800
+  },
+  "/images/showcase/humantwin.png": {
+    "width": 1280,
+    "height": 800,
+    "phone": 800
+  },
+  "/images/showcase/ruta-del-tramite.png": {
+    "width": 1280,
+    "height": 800,
+    "phone": 800
+  },
+  "/images/tutorials/anything/anything-12.jpg": {
+    "width": 1600,
+    "height": 1003,
+    "phone": 800
+  },
+  "/images/tutorials/anything/anything-14.jpg": {
+    "width": 1600,
+    "height": 1003,
+    "phone": 800
+  },
+  "/images/tutorials/design-in-think-code-in-codex/design-in-think-code-in-codex-10.jpg": {
+    "width": 1600,
+    "height": 869,
+    "phone": 800
+  },
+  "/images/tutorials/emergent/emergent-14.jpg": {
+    "width": 1600,
+    "height": 1876,
+    "phone": 800
+  },
+  "/images/tutorials/emergent/emergent-16.jpg": {
+    "width": 1600,
+    "height": 1876,
+    "phone": 800
+  },
+  "/images/tutorials/emergent/emergent-3.jpg": {
+    "width": 1600,
+    "height": 1908,
+    "phone": 800
+  },
+  "/images/tutorials/hardening/choose-fixer.png": {
+    "width": 787,
+    "height": 811
+  },
+  "/images/tutorials/hardening/confirm-and-apply.png": {
+    "width": 502,
+    "height": 811
+  },
+  "/images/tutorials/hardening/fix-this-check.png": {
+    "width": 754,
+    "height": 630
+  },
+  "/images/tutorials/hardening/hardening-import-options.png": {
+    "width": 1512,
+    "height": 684,
+    "phone": 800
+  },
+  "/images/tutorials/hardening/report-checklist.png": {
+    "width": 890,
+    "height": 758,
+    "phone": 800
+  },
+  "/images/tutorials/hardening/report-summary.png": {
+    "width": 1511,
+    "height": 636,
+    "phone": 800
+  },
+  "/images/tutorials/hardening/review-in-progress.png": {
+    "width": 1512,
+    "height": 696,
+    "phone": 800
+  },
+  "/images/tutorials/make-vibe-coded-applications-production-ready/make-vibe-coded-applications-production-ready-1.jpg": {
+    "width": 1600,
+    "height": 1501,
+    "phone": 800
+  },
+  "/images/tutorials/post-quantum/pq-12.jpg": {
+    "width": 1224,
+    "height": 1250,
+    "phone": 800
+  },
+  "/images/tutorials/post-quantum/pq-13.jpg": {
+    "width": 1600,
+    "height": 952,
+    "phone": 800
+  },
+  "/images/tutorials/post-quantum/pq-14.jpg": {
+    "width": 1600,
+    "height": 952,
+    "phone": 800
+  },
+  "/images/tutorials/post-quantum/pq-15.jpg": {
+    "width": 1600,
+    "height": 952,
+    "phone": 800
+  },
+  "/images/tutorials/post-quantum/pq-16.jpg": {
+    "width": 1600,
+    "height": 954,
+    "phone": 800
+  },
+  "/images/tutorials/post-quantum/pq-4.jpg": {
+    "width": 1600,
+    "height": 875,
+    "phone": 800
+  },
+  "/images/tutorials/post-quantum/pq-7.jpg": {
+    "width": 1600,
+    "height": 952,
+    "phone": 800
+  }
+}

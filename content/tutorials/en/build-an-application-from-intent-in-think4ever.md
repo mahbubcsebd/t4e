@@ -1,5 +1,6 @@
 ---
 title: "How to: Build an Application from Intent in Think4Ever"
+date: '2026-10-10'
 description: "Learn how to start from a business outcome and let Think4Ever turn it into a Living Blueprint to design screens, plan the build, and run the app."
 ---
 

@@ -43,9 +43,9 @@ export default function PortalModes({ modes, selectedKey, onSelect }) {
                   {m.eyebrow}
                 </p>
               </div>
-              <h3 className="mb-1 text-[15px] font-bold leading-snug text-slate-900">
+              <h2 className="mb-1 text-[15px] font-bold leading-snug text-slate-900">
                 {m.title}
-              </h3>
+              </h2>
               <p className="line-clamp-3 text-[12.5px] leading-relaxed text-slate-500">
                 {m.description}
               </p>

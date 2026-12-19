@@ -55,6 +55,7 @@ export function splitFrontmatter(text) {
   return { data, body: match[2] };
 }
 
+const SEO_ONLY_FIELDS = ["seoTitle", "seoDescription"];
 const COPY_FIELDS = ["author", "image", "hideThumbnail", "unlisted"];
 const LOCALIZED_LINK = (lang) => new RegExp(`^/${lang}(?=/)`);
 
@@ -95,8 +96,10 @@ export function compareMarkdown(enText, otherText, { lang, dateLocale }) {
   const en = splitFrontmatter(enText);
   const other = splitFrontmatter(otherText);
   const issues = [];
-  const enKeys = Object.keys(en.data).sort().join(",");
-  const otherKeys = Object.keys(other.data).sort().join(",");
+  // A language only needs these when its visible title/description is too long for search.
+  const sharedKeys = (data) => Object.keys(data).filter((k) => !SEO_ONLY_FIELDS.includes(k)).sort().join(",");
+  const enKeys = sharedKeys(en.data);
+  const otherKeys = sharedKeys(other.data);
   if (enKeys !== otherKeys) issues.push(`frontmatter keys differ: en [${enKeys}] vs [${otherKeys}]`);
   for (const field of COPY_FIELDS) {
     if (en.data[field] !== other.data[field]) issues.push(`frontmatter ${field} must match en`);
@@ -116,6 +119,45 @@ export function compareMarkdown(enText, otherText, { lang, dateLocale }) {
   if (enUrls.join(" ") !== markdownUrls(other.body, lang).join(" ")) issues.push("markdown link URLs differ");
   if (codeBlocks(en.body).join("") !== codeBlocks(other.body).join("")) issues.push("code blocks differ");
   return issues;
+}
+
+// ---- search result lengths ----
+
+export const SEO_TITLE_MAX = 60;
+export const SEO_DESCRIPTION_MAX = 160;
+
+function lengthIssue(label, text, max) {
+  const length = [...(text || "")].length;
+  return length > max ? [`${label} is ${length} characters (max ${max})`] : [];
+}
+
+// Every metaTitle/metaDesc in a dictionary, at any depth.
+export function seoLengthIssues(node, path = "") {
+  if (typeOf(node) !== "object") return [];
+  return Object.entries(node).flatMap(([key, value]) => {
+    const label = path ? `${path}.${key}` : key;
+    if (key === "metaTitle") return lengthIssue(label, value, SEO_TITLE_MAX);
+    if (key === "metaDesc") return lengthIssue(label, value, SEO_DESCRIPTION_MAX);
+    return seoLengthIssues(value, label);
+  });
+}
+
+// Same fallback as seoText() in lib/contentSeo.js.
+export function markdownSeoLengthIssues(text) {
+  const { data } = splitFrontmatter(text);
+  return [
+    ...lengthIssue("search title (seoTitle or title)", data.seoTitle || data.title, SEO_TITLE_MAX),
+    ...lengthIssue(
+      "search description (seoDescription or desc or description)",
+      data.seoDescription || data.desc || data.description,
+      SEO_DESCRIPTION_MAX,
+    ),
+  ];
+}
+
+export function showcaseSeoLengthIssues(app, lang, overrides) {
+  const description = overrides[app.slug]?.[lang] || app.text[lang]?.summary;
+  return lengthIssue(`${app.slug} search description`, description, SEO_DESCRIPTION_MAX);
 }
 
 // ---- registries ----

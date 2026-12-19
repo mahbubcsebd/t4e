@@ -1,6 +1,7 @@
 ---
 title: "Dezvoltare agentică bazată pe arhitectură cu Think4Ever™"
 description: "Dezvoltarea de software cu AI are nevoie de o arhitectură de sistem mai solidă, nu de generare mai rapidă de cod. Vedeți cum abordarea Think4Ever, care pune designul pe primul loc, fixează un blueprint înainte de începerea programării."
+seoDescription: "Dezvoltarea cu AI are nevoie de arhitectură mai solidă, nu de cod mai rapid. Vedeți cum Think4Ever fixează un blueprint înainte de programare."
 date: "28 martie 2026"
 readTime: "7 min de citit"
 category: "Arhitectură"
@@ -84,7 +85,7 @@ image: "/images/blog/architecture-first-agentic-development-thumbnail.jpg"
 <div class="grid grid-cols-1 gap-4 md:hidden">
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-[0_2px_12px_-3px_rgba(0,0,0,0.05)] flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">Funcție nouă</h4>
+<h3 class="text-sm font-bold text-gray-900">Funcție nouă</h3>
 <span class="text-[9px] font-bold text-zinc-400 bg-zinc-100 px-2 py-0.5 rounded">01</span>
 </div>
 <div class="flex flex-col gap-0.5">
@@ -99,7 +100,7 @@ image: "/images/blog/architecture-first-agentic-development-thumbnail.jpg"
 
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-[0_2px_12px_-3px_rgba(0,0,0,0.05)] flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">Datorie tehnică</h4>
+<h3 class="text-sm font-bold text-gray-900">Datorie tehnică</h3>
 <span class="text-[9px] font-bold text-zinc-400 bg-zinc-100 px-2 py-0.5 rounded">02</span>
 </div>
 <div class="flex flex-col gap-0.5">
@@ -114,7 +115,7 @@ image: "/images/blog/architecture-first-agentic-development-thumbnail.jpg"
 
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-[0_2px_12px_-3px_rgba(0,0,0,0.05)] flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">Integrare în echipă</h4>
+<h3 class="text-sm font-bold text-gray-900">Integrare în echipă</h3>
 <span class="text-[9px] font-bold text-zinc-400 bg-zinc-100 px-2 py-0.5 rounded">03</span>
 </div>
 <div class="flex flex-col gap-0.5">
@@ -129,7 +130,7 @@ image: "/images/blog/architecture-first-agentic-development-thumbnail.jpg"
 
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-[0_2px_12px_-3px_rgba(0,0,0,0.05)] flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">Refactorizare</h4>
+<h3 class="text-sm font-bold text-gray-900">Refactorizare</h3>
 <span class="text-[9px] font-bold text-zinc-400 bg-zinc-100 px-2 py-0.5 rounded">04</span>
 </div>
 <div class="flex flex-col gap-0.5">

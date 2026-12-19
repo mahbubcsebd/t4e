@@ -99,6 +99,8 @@
     "docs": "ডকুমেন্টেশন",
     "faq": "সাধারণ জিজ্ঞাসা",
     "faqDesc": "প্রায়ই জিজ্ঞাসিত প্রশ্ন।",
+    "compare": "AI অ্যাপ বিল্ডার তুলনা করুন",
+    "compareDesc": "Lovable, Bolt, Replit ও অন্যদের পাশে Think4Ever।",
     "tutorialsBack": "টিউটোরিয়ালে ফিরে যান",
     "recommendedTutorials": "প্রস্তাবিত টিউটোরিয়াল",
     "pricing": "মূল্য",
@@ -147,6 +149,10 @@
         "desc": "আপনার Emergent কোড Think4Ever প্ল্যাটফর্মে নিয়ে আসুন"
       },
       "title": "টিউটোরিয়াল",
+      "howToUseMarketplace": {
+        "title": "Marketplace কীভাবে ব্যবহার করবেন",
+        "desc": "ধাপে ধাপে ফ্রিল্যান্সার নিয়োগ করুন বা কাজ খুঁজুন।"
+      },
       "designInThink": {
         "title": "Think-এ ডিজাইন, Claude-এ কোড",
         "desc": "Claude Code সংযুক্ত করে আপনার প্রজেক্ট তৈরি করুন"
@@ -2197,5 +2203,10 @@
     "changeLanguage": "ভাষা পরিবর্তন করে {language} করুন",
     "closeMenu": "মেনু বন্ধ করুন",
     "openMenu": "মেনু খুলুন"
+  },
+  "langBanner": {
+    "text": "Think4Ever বাংলায় পাওয়া যাচ্ছে।",
+    "action": "বাংলায় দেখুন",
+    "dismiss": "বন্ধ করুন"
   }
 }

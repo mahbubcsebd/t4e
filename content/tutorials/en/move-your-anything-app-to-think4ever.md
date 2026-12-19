@@ -1,8 +1,9 @@
 ---
 title: 'How to: Move Your Anything App to Think4Ever'
-seoTitle: 'Anything Is Shutting Down: How to Move Your Anything (formerly Create) App to Think4Ever'
+seoTitle: "Anything Is Shutting Down: Move Your App to Think4Ever"
 date: '2026-12-10'
 description: 'Anything (formerly Create) is shutting down. Bring your Anything app to Think4Ever: export it, connect your own Neon Postgres database, publish with HTTPS, then keep changing and testing it here.'
+seoDescription: "Anything (formerly Create) is shutting down. Export your app, connect your own Neon Postgres database, publish with HTTPS and keep building in Think4Ever."
 author: 'Sunil'
 category: 'Migration'
 readTime: '10 min read'
@@ -392,4 +393,5 @@ hideThumbnail: true
 </div>
 </details>
 </div>
+<p class="mt-6"><a href="/compare/ai-app-builders/" class="text-blue-600 hover:underline">Compare Think4Ever with other AI app builders</a></p>
 </section>

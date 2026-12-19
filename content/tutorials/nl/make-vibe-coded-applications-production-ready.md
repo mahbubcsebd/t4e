@@ -1,5 +1,6 @@
 ---
 title: 'Handleiding: "vibe-coded" applicaties productieklaar maken'
+date: '2026-10-15'
 seoTitle: "Een vibe-coded app productieklaar maken (checklist)"
 description: 'Audit een met AI gebouwde app op beveiliging, configuratie, betrouwbaarheid, data en deployment, en herstel knelpunten vóór livegang.'
 category: 'Ontwikkeling'

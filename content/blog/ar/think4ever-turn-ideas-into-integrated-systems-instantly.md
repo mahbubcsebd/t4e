@@ -63,22 +63,22 @@ image: "/images/blog/ideas-integrated-systems-thumbnail.jpg"
 <p>يعمل Think4Ever كفريق هندسة بالذكاء الاصطناعي منسّق بالكامل عبر شرائح متنوعة:</p>
 <ul class="space-y-6 mt-6">
 <li>
-<h4 class="font-bold text-gray-900">المستخدمون الأفراد («Vibe Coding»)</h4>
+<h3 class="font-bold text-gray-900">المستخدمون الأفراد («Vibe Coding»)</h3>
 <p>إنشاء فائق السرعة من أفكار باللغة الطبيعية إلى تطبيقات عاملة.</p>
 <p class="text-sm italic text-gray-500">مثال: بناء تطبيق لياقة بدنية مع توليد تلقائي للخلفية.</p>
 </li>
 <li>
-<h4 class="font-bold text-gray-900">مديرو المنتجات</h4>
+<h3 class="font-bold text-gray-900">مديرو المنتجات</h3>
 <p>نماذج أولية وظيفية مباشرة من متطلبات الأعمال للتحقق من التدفقات دون سباقات هندسية.</p>
 <p class="text-sm italic text-gray-500">مثال: عرض ميزة مكافآت ولاء حية مع نموذج بيانات عامل.</p>
 </li>
 <li>
-<h4 class="font-bold text-gray-900">الشركات الصغيرة</h4>
+<h3 class="font-bold text-gray-900">الشركات الصغيرة</h3>
 <p>أتمتة العمليات الأساسية بأدنى حد من الأعباء الإدارية.</p>
 <p class="text-sm italic text-gray-500">مثال: أتمتة استقبال عملاء العقارات بربط نماذج الويب بواجهات API الداخلية.</p>
 </li>
 <li>
-<h4 class="font-bold text-gray-900">الاستشارات والوكالات</h4>
+<h3 class="font-bold text-gray-900">الاستشارات والوكالات</h3>
 <p>محرك قابل للتوسع لتسليم حلول مخصصة معقدة بهوامش ربح أعلى.</p>
 <p class="text-sm italic text-gray-500">مثال: تولي العبء المعماري الثقيل لأنظمة جرد التجزئة المخصصة.</p>
 </li>

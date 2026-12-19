@@ -1,5 +1,7 @@
 ---
 title: "Anleitung: Eine Anwendung aus der Produktabsicht in Think4Ever bauen"
+seoTitle: "Anwendung aus der Produktabsicht bauen | Think4Ever"
+date: '2026-10-10'
 description: "Erfahren Sie, wie Sie mit einem Geschäftsziel starten und Think4Ever daraus einen lebendigen Bauplan für UI, Build-Plan und App erstellen lassen."
 ---
 

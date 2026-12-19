@@ -6,12 +6,17 @@ import CoherencePrompt from "@/components/sections/design-to-code/CoherencePromp
 import ReviewedHandoff from "@/components/sections/design-to-code/ReviewedHandoff";
 import PersistentContextSection from "@/components/sections/home/PersistentContextSection";
 import CtaSection from "@/components/sections/home/CtaSection";
+import JsonLd from "@/components/JsonLd";
+import { buildPageLd } from "@/lib/pageLd";
 
 
 
-export default function DesignToCodePage() {
+// Also rendered by the matching app/[lang] page, which passes params.lang.
+export default async function DesignToCodePage({ params }) {
+  const { lang = "en" } = (await params) ?? {};
   return (
     <div className="min-h-screen flex flex-col bg-white">
+      <JsonLd data={buildPageLd({ lang, dictKey: "designToCodePage", path: "/design-to-code/" })} />
       <Header />
       <main className="flex-grow">
         <DesignToCodeHero />

@@ -1,4 +1,5 @@
 import { SITE_URL } from "@/lib/authors";
+import { CUSTOMER_STORIES } from "@/lib/customerStories";
 import { DOCS_ROUTES } from "@/lib/docsRoutes";
 import { toIsoDate } from "@/lib/jsonLd";
 import { getAllPosts } from "@/lib/markdown";
@@ -10,9 +11,6 @@ import { ENABLED_LANGS, localePath } from "@/lib/i18n/config";
 export const dynamic = "force-static";
 
 const LANGS = ENABLED_LANGS;
-
-// One folder per story under app/customers/.
-const CUSTOMER_SLUGS = ["ey", "insignian-homes", "security-incident-response", "yogifi"];
 
 // Public pages. register and onboarding are app flows, so they stay out.
 const STATIC_ROUTES = [
@@ -53,7 +51,9 @@ export default function sitemap() {
 
   for (const lang of LANGS) {
     for (const route of STATIC_ROUTES) entries.push(entry(lang, route));
-    for (const slug of CUSTOMER_SLUGS) entries.push({ url: localizedUrl(lang, `customers/${slug}`) });
+    for (const story of CUSTOMER_STORIES) {
+      entries.push(entry(lang, `customers/${story.slug}`, story.published));
+    }
     for (const app of SHOWCASE_APPS) {
       entries.push(entry(lang, `showcase/${app.slug}`, app.added));
     }

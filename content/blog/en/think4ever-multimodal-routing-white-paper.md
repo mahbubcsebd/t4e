@@ -1,6 +1,7 @@
 ---
 title: "Think4Ever Multimodal Routing White Paper"
 description: "This white paper covers the economic and technical advantages of Think4Ever's multimodal routing: task-specific orchestration that raises credit yield and cuts token cost."
+seoDescription: "White paper: how Think4Ever's multimodal routing sends each task to the right model, raising credit yield and cutting token cost."
 date: "August 26, 2026"
 readTime: "8 min read"
 category: "White paper"

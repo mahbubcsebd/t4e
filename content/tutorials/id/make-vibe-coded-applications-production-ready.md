@@ -1,5 +1,6 @@
 ---
 title: 'Cara: Membuat Aplikasi Vibe-Coded Siap Produksi'
+date: '2026-10-15'
 seoTitle: "Cara Membuat Aplikasi Vibe-Coded Siap Produksi (Checklist)"
 description: 'Audit aplikasi buatan AI untuk keamanan, konfigurasi, keandalan, data, dan penerapan, lalu perbaiki bagian yang kurang sebelum peluncuran.'
 category: 'Pengembangan'

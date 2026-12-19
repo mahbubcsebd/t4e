@@ -2,7 +2,7 @@
 // Usage: npm run seo:check [-- --base https://think4ever.com]
 // Exits 1 when a marketing page, redirect or internal link is broken.
 import { mkdir, writeFile } from "node:fs/promises";
-import { duplicates, internalPath, pageIssues, parsePage } from "./lib/seoChecks.mjs";
+import { duplicates, internalPath, orphanPaths, pageIssues, pageWarnings, parsePage } from "./lib/seoChecks.mjs";
 
 const SITE = "https://think4ever.com";
 const baseIndex = process.argv.indexOf("--base");
@@ -17,6 +17,9 @@ const REDIRECTS = [
   `${SITE}/en/`,
   `${SITE}/en/price/`,
   `${SITE}/pricing/`,
+  `${SITE}/marketplace/`,
+  `${SITE}/es/marketplace/`,
+  `${SITE}/nl/marketplace/`,
   `${SITE}/docs/onboarding.html`,
   `${SITE}/docs/production_hardening.html`,
 ];
@@ -62,6 +65,13 @@ const isDocs = (url) => new URL(url).pathname.startsWith("/docs/");
 const marketing = pages.filter((p) => !isDocs(p.url));
 
 const marketingIssues = marketing.flatMap((p) => pageIssues(p.url, p).map((issue) => `${p.url}: ${issue}`));
+const warnings = marketing.flatMap((p) => pageWarnings(p).map((w) => `${p.url}: ${w}`));
+const orphans = orphanPaths(
+  marketing.map((p) => ({
+    path: new URL(p.url).pathname,
+    links: (p.page?.links ?? []).map((link) => internalPath(link, p.url, SITE)),
+  })),
+);
 
 const redirectIssues = BASE !== SITE ? [] : (
   await mapLimit(REDIRECTS, async (url) => ({ url, status: (await request(url)).status }))
@@ -118,6 +128,8 @@ const report = [
   `Date: ${new Date().toISOString().slice(0, 10)}. Checked ${pages.length} pages and ${linkResults.length} internal links. Errors: ${errorCount}.\n`,
   section("Marketing page issues", marketingIssues),
   section("Redirect issues", redirectIssues),
+  section("Search result warnings", warnings),
+  section("Pages no other page links to", orphans),
   section("robots.txt and llms.txt", fileIssues),
   section("Broken internal links and images", brokenLinks),
   section("Duplicate titles", duplicateLines("title")),

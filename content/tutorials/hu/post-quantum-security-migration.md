@@ -3,6 +3,7 @@ title: "Az NSA azonnali átállást javasol a posztkvantum-kriptográfiára a ne
 seoTitle: "Posztkvantum biztonsági migráció: az NSA PQC-ajánlása"
 date: "2026-12-07"
 description: "Találja meg a kódjában azt a kriptográfiát, amelyet a kvantumszámítógép feltör, nézze meg, mit és mikorra kell módosítani, és kapja meg a módosított kódot az eredeti mellett."
+seoDescription: "Találja meg a kódjában a kvantumszámítógéppel feltörhető kriptográfiát, nézze meg, mit és mikorra kell módosítani, és kapja meg az új kódot."
 author: 'Sunil'
 category: "Biztonság"
 readTime: "8 perc olvasás"

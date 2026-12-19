@@ -88,7 +88,7 @@ export default function AppsHero() {
                 {/* Phone Screen */}
                 <div className="relative overflow-hidden rounded-[20px] sm:rounded-[24px] aspect-[9/19] bg-black border border-slate-900">
                   <Image
-                    src="/images/apps/android-phone-1.png"
+                    src="/images/apps/android-phone-1.webp"
                     alt={t('appsPage.hero.altAndroid')}
                     fill
                     sizes="180px"

@@ -3,6 +3,7 @@ title: "Pinapayuhan ng NSA ang Agarang Paglipat sa Post-Quantum Cryptography par
 seoTitle: "Post-Quantum Security Migration: Kumilos sa NSA PQC Advisory"
 date: '2026-12-07'
 description: "Hanapin ang cryptography sa code mo na sinisira ng quantum computer, tingnan kung ano ang kailangang baguhin at kailan, at kunin ang binagong code sa tabi ng orihinal."
+seoDescription: "Hanapin ang cryptography sa code mo na sinisira ng quantum computer, tingnan kung ano ang babaguhin at kailan, at kunin ang bagong code."
 author: 'Sunil'
 category: "Security"
 readTime: "8 min na pagbabasa"

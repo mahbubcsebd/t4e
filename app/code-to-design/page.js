@@ -5,12 +5,17 @@ import CodeToDesignHero from "@/components/sections/code-to-design/CodeToDesignH
 import SeeSystem from "@/components/sections/code-to-design/SeeSystem";
 import WhereItHelps from "@/components/sections/code-to-design/WhereItHelps";
 import CtaSection from "@/components/sections/home/CtaSection";
+import JsonLd from "@/components/JsonLd";
+import { buildPageLd } from "@/lib/pageLd";
 
 
 
-export default function CodeToDesignPage() {
+// Also rendered by the matching app/[lang] page, which passes params.lang.
+export default async function CodeToDesignPage({ params }) {
+  const { lang = "en" } = (await params) ?? {};
   return (
     <div className="min-h-screen flex flex-col bg-white">
+      <JsonLd data={buildPageLd({ lang, dictKey: "codeToDesignPage", path: "/code-to-design/" })} />
       <Header />
       <main className="flex-grow">
         <CodeToDesignHero />

@@ -1,5 +1,6 @@
 ---
 title: 'Kako dizajnirati u Thinku, a kodirati u Codexu'
+date: '2026-10-15'
 description: 'Saznajte kako povezati OpenAI Codex s Think4Everom putem MCP-a i izgraditi svoj projekt.'
 category: 'Razvoj'
 readTime: '5 min čitanja'

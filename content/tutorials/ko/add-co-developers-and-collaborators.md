@@ -21,7 +21,7 @@ hideThumbnail: true
 <li>직접 만든 프로젝트나 여러분이 권한을 부여한 프로젝트만 볼 수 있습니다.</li>
 </ul>
 
-<p class="mt-4">개발자, 디자이너, 테스터, 비즈니스 분석가 같은 내부 팀원에게는 회사 사용자를 활용하세요. 외부 인재를 채용하려면 <a href="/ko/marketplace/" class="text-blue-600 hover:underline">Think4Ever Marketplace</a>를 이용하세요. Marketplace 계약을 수락한 프리랜서는 계약서에 설정된 역할 및 프로젝트와 함께 이 동일한 사용자 목록에 자동으로 추가됩니다.</p>
+<p class="mt-4">개발자, 디자이너, 테스터, 비즈니스 분석가 같은 내부 팀원에게는 회사 사용자를 활용하세요. 외부 인재를 채용하려면 <a href="/ko/marketplaces/" class="text-blue-600 hover:underline">Think4Ever Marketplace</a>를 이용하세요. Marketplace 계약을 수락한 프리랜서는 계약서에 설정된 역할 및 프로젝트와 함께 이 동일한 사용자 목록에 자동으로 추가됩니다.</p>
 </section>
 
 <section>

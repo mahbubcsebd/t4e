@@ -1,5 +1,7 @@
 ---
 title: "Come: creare un'applicazione a partire dall'intento in Think4Ever"
+seoTitle: "Creare un'applicazione a partire dall'intento | Think4Ever"
+date: '2026-10-10'
 description: "Parta da un obiettivo di business e lasci che Think4Ever lo trasformi in un blueprint vivo per progettare le schermate, pianificare e avviare l'app."
 ---
 

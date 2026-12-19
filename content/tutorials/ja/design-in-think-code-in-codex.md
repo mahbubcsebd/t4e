@@ -1,5 +1,6 @@
 ---
 title: '手順ガイド：Thinkで設計し、Codexでコーディングする'
+date: '2026-10-15'
 description: 'OpenAI CodexをMCP経由でThink4Everに一度だけ接続し、承認済みのブループリント、要件定義、およびUIデザインをもとにローカル環境でプロジェクトを正確に構築・検証するための詳細なステップバイステップの導入手順を解説します。'
 category: '開発'
 readTime: '約5分'

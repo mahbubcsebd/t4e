@@ -178,27 +178,27 @@ hideThumbnail: true
 
 <div class="space-y-6">
   <div>
-    <h4 class="font-bold text-gray-900 mb-2">Mitä koodin visualisointi on?</h4>
+    <h3 class="font-bold text-gray-900 mb-2">Mitä koodin visualisointi on?</h3>
     <p>Koodin visualisointi on ohjelmiston rakenteen, riippuvuuksien, käyttäytymisen tai arkkitehtuurin esittäminen tarkasteltavana visuaalisena mallina. Se voi sisältää tiedostokarttoja, riippuvuusgraafeja, kutsugraafeja, ajonaikaisia jälkiä, sekvenssikaavioita ja ylätason arkkitehtuurinäkymiä.</p>
   </div>
   <div>
-    <h4 class="font-bold text-gray-900 mb-2">Mikä on paras tapa visualisoida suuri koodikanta?</h4>
+    <h3 class="font-bold text-gray-900 mb-2">Mikä on paras tapa visualisoida suuri koodikanta?</h3>
     <p>Aloittakaa tietystä kysymyksestä ja rajatusta järjestelmän alueesta. Käyttäkää kerrostettuja näkymiä, joissa on haku, suodatus ja porautuminen. Välttäkää jokaisen tiedoston ja kaaren lataamista yhteen graafiin; täydellisyys ilman hierarkiaa luo yleensä kohinaa.</p>
   </div>
   <div>
-    <h4 class="font-bold text-gray-900 mb-2">Mikä ero on koodigraafilla ja arkkitehtuurikaaviolla?</h4>
+    <h3 class="font-bold text-gray-900 mb-2">Mikä ero on koodigraafilla ja arkkitehtuurikaaviolla?</h3>
     <p>Koodigraafi johtaa suhteet tavallisesti toteutuksen yksityiskohdista, kuten tuonneista, kutsuista tai paketeista. Arkkitehtuurikaavio korostaa vastuita ja rajoja korkeammalla tasolla. Nämä kaksi ovat hyödyllisimmillään silloin, kun lukija voi siirtyä niiden välillä.</p>
   </div>
   <div>
-    <h4 class="font-bold text-gray-900 mb-2">Voivatko koodikannan visualisoinnit pysyä ajan tasalla automaattisesti?</h4>
+    <h3 class="font-bold text-gray-900 mb-2">Voivatko koodikannan visualisoinnit pysyä ajan tasalla automaattisesti?</h3>
     <p>Tuotettuja näkymiä voidaan päivittää koodista, määrityksistä tai ajonaikaisesta näytöstä, mutta ”ajantasaisuus” edellyttää myös selvyyttä lähdeversiosta ja viimeisestä tarkastuksesta. Liiketoimintatavoite ja järjestelmärajat saattavat silti tarvita ihmisen vahvistuksen.</p>
   </div>
   <div>
-    <h4 class="font-bold text-gray-900 mb-2">Voiko koodin visualisointi parantaa tekoälykoodauksen tuloksia?</h4>
+    <h3 class="font-bold text-gray-900 mb-2">Voiko koodin visualisointi parantaa tekoälykoodauksen tuloksia?</h3>
     <p>Se voi auttaa, kun visualisointi on osa jäsenneltyä, tarkastettua kontekstia, jota tekoälytyökalu voi käyttää. Pelkkä staattinen kuva ei riitä; agentit tarvitsevat jäljitettäviä suhteita, olennaisia sääntöjä ja kyvyn hakea tehtävään oikean kontekstin.</p>
   </div>
   <div>
-    <h4 class="font-bold text-gray-900 mb-2">Mitä koodikannan visualisointityökalun pitäisi näyttää ennen muutosta?</h4>
+    <h3 class="font-bold text-gray-900 mb-2">Mitä koodikannan visualisointityökalun pitäisi näyttää ennen muutosta?</h3>
     <p>Vähintään sen tulisi näyttää olennainen komponentti, sen ylä- ja alavirran riippuvuudet, muutettava työnkulku sekä testit tai säännöt, jotka määrittelevät oikean toiminnan. Tarkka näkymä riippuu muutoksesta.</p>
   </div>
 </div>

@@ -1,5 +1,6 @@
 ---
 title: "Come: trasformare il codice esistente in un blueprint vivo"
+date: '2026-10-10'
 description: "Scopra come Think4Ever analizza il suo repository esistente e crea un set completo di artefatti di progettazione che resta aggiornato insieme al codice."
 ---
 

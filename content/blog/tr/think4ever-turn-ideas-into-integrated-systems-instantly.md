@@ -63,22 +63,22 @@ image: "/images/blog/ideas-integrated-systems-thumbnail.jpg"
 <p>Think4Ever, çeşitli segmentlerde tamamen orkestre edilmiş bir yapay zekâ mühendislik ekibi olarak işlev görür:</p>
 <ul class="space-y-6 mt-6">
 <li>
-<h4 class="font-bold text-gray-900">Bireysel Kullanıcılar ("Vibe Coding")</h4>
+<h3 class="font-bold text-gray-900">Bireysel Kullanıcılar ("Vibe Coding")</h3>
 <p>Doğal dildeki fikirlerden çalışan uygulamalara yüksek hızlı üretim.</p>
 <p class="text-sm italic text-gray-500">Örnek: Otomatik arka uç üretimiyle bir fitness uygulaması oluşturmak.</p>
 </li>
 <li>
-<h4 class="font-bold text-gray-900">Ürün Yöneticileri</h4>
+<h3 class="font-bold text-gray-900">Ürün Yöneticileri</h3>
 <p>Mühendislik sprintlerine gerek kalmadan akışları doğrulamak için doğrudan iş gereksinimlerinden işlevsel prototip oluşturma.</p>
 <p class="text-sm italic text-gray-500">Örnek: Çalışan bir veri modeliyle canlı bir sadakat ödülleri özelliğini göstermek.</p>
 </li>
 <li>
-<h4 class="font-bold text-gray-900">Küçük İşletmeler</h4>
+<h3 class="font-bold text-gray-900">Küçük İşletmeler</h3>
 <p>Temel süreçleri minimum ek yükle otomatikleştirme.</p>
 <p class="text-sm italic text-gray-500">Örnek: Web formlarını dahili API'lere bağlayan emlak potansiyel müşteri alım otomasyonu.</p>
 </li>
 <li>
-<h4 class="font-bold text-gray-900">Danışmanlık ve Ajanslar</h4>
+<h3 class="font-bold text-gray-900">Danışmanlık ve Ajanslar</h3>
 <p>Karmaşık özel çözümleri artan marjlarla teslim etmek için ölçeklenebilir bir motor.</p>
 <p class="text-sm italic text-gray-500">Örnek: Özel perakende envanter sistemleri için ağır mimari işi üstlenmek.</p>
 </li>

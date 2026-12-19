@@ -1,6 +1,7 @@
 ---
 title: "Plan'ı İş Başında Kullanmak"
 description: "Think4Ever'ın ürettiği tasarım çıktılarını SDLC aşamasına ve role göre nasıl kullanacağınız: gereksinimler, akışlar, kurallar, veri, mimari, UI ve hazırlık raporları."
+seoDescription: "Think4Ever tasarım çıktılarını aşamaya ve role göre kullanın: gereksinimler, akışlar, kurallar, veri, mimari, UI ve hazırlık raporları."
 category: "Tasarım ve Geliştirme"
 readTime: "8 dk okuma"
 hideThumbnail: true

@@ -1,5 +1,6 @@
 ---
 title: 'Cómo hacerlo: Diseñar en Think, Programar en Codex'
+date: '2026-10-15'
 description: 'Aprende a conectar OpenAI Codex a Think4Ever a través de MCP y construir tu proyecto.'
 category: 'Development'
 readTime: '5 min de lectura'

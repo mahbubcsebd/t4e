@@ -178,27 +178,27 @@ hideThumbnail: true
 
 <div class="space-y-6">
   <div>
-    <h4 class="font-bold text-gray-900 mb-2">Hvad er kodevisualisering?</h4>
+    <h3 class="font-bold text-gray-900 mb-2">Hvad er kodevisualisering?</h3>
     <p>Kodevisualisering er repræsentationen af softwarestruktur, afhængigheder, adfærd eller arkitektur som en inspicerbar visuel model. Den kan omfatte filkort, afhængighedsgrafer, kaldegrafer, kørselsspor, sekvensdiagrammer og højere arkitekturvisninger.</p>
   </div>
   <div>
-    <h4 class="font-bold text-gray-900 mb-2">Hvad er den bedste måde at visualisere en stor kodebase på?</h4>
+    <h3 class="font-bold text-gray-900 mb-2">Hvad er den bedste måde at visualisere en stor kodebase på?</h3>
     <p>Start med et konkret spørgsmål og et afgrænset område af systemet. Brug lagdelte visninger med søgning, filtrering og drill-down. Undgå at indlæse hver eneste fil og kant i én graf; fuldstændighed uden hierarki skaber som regel støj.</p>
   </div>
   <div>
-    <h4 class="font-bold text-gray-900 mb-2">Hvad er forskellen mellem en kodegraf og et arkitekturdiagram?</h4>
+    <h3 class="font-bold text-gray-900 mb-2">Hvad er forskellen mellem en kodegraf og et arkitekturdiagram?</h3>
     <p>En kodegraf udleder som regel relationer fra implementeringsdetaljer som imports, kald eller pakker. Et arkitekturdiagram fremhæver ansvar og grænser på et højere niveau. De to er mest nyttige, når læseren kan bevæge sig mellem dem.</p>
   </div>
   <div>
-    <h4 class="font-bold text-gray-900 mb-2">Kan kodebasevisualiseringer holde sig opdaterede automatisk?</h4>
+    <h3 class="font-bold text-gray-900 mb-2">Kan kodebasevisualiseringer holde sig opdaterede automatisk?</h3>
     <p>Genererede visninger kan opfriskes ud fra kode, konfiguration eller kørselsevidens, men “opdateret” kræver også klarhed om kilderevision og seneste gennemgang. Forretningshensigt og systemgrænser kan stadig kræve menneskelig bekræftelse.</p>
   </div>
   <div>
-    <h4 class="font-bold text-gray-900 mb-2">Kan kodevisualisering forbedre AI-kodningsresultater?</h4>
+    <h3 class="font-bold text-gray-900 mb-2">Kan kodevisualisering forbedre AI-kodningsresultater?</h3>
     <p>Det kan hjælpe, når visualiseringen indgår i struktureret, gennemgået kontekst, som AI-værktøjet kan tilgå. Et statisk billede alene er ikke nok; agenter har brug for sporbare relationer, relevante regler og evnen til at hente den rigtige kontekst til opgaven.</p>
   </div>
   <div>
-    <h4 class="font-bold text-gray-900 mb-2">Hvad bør et værktøj til kodebasevisualisering vise før en ændring?</h4>
+    <h3 class="font-bold text-gray-900 mb-2">Hvad bør et værktøj til kodebasevisualisering vise før en ændring?</h3>
     <p>Som minimum bør det vise den relevante komponent, dens opstrøms og nedstrøms afhængigheder, den arbejdsgang der ændres, og de tests eller regler der definerer korrekt adfærd. Den nøjagtige visning afhænger af ændringen.</p>
   </div>
 </div>

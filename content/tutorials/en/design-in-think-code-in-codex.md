@@ -1,5 +1,6 @@
 ---
 title: 'How to: Design in Think, Code in Codex'
+date: '2026-10-15'
 description: 'Learn how to connect OpenAI Codex to Think4Ever over MCP and build your project.'
 category: 'Development'
 readTime: '5 min read'

@@ -247,7 +247,7 @@ Prompt &mdash;&gt; [ Especificação de Design e Contratos do Sistema ] &mdash;&
 <div class="grid grid-cols-1 gap-4 md:hidden">
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-sm flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">Substrato Principal de Interação</h4>
+<h3 class="text-sm font-bold text-gray-900">Substrato Principal de Interação</h3>
 </div>
 <div class="flex flex-col gap-1">
 <span class="text-[10px] font-bold text-gray-400 uppercase tracking-wider">Harness Centrado em Código (Tradicional)</span>
@@ -261,7 +261,7 @@ Prompt &mdash;&gt; [ Especificação de Design e Contratos do Sistema ] &mdash;&
 
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-sm flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">Fase de Validação</h4>
+<h3 class="text-sm font-bold text-gray-900">Fase de Validação</h3>
 </div>
 <div class="flex flex-col gap-1">
 <span class="text-[10px] font-bold text-gray-400 uppercase tracking-wider">Harness Centrado em Código (Tradicional)</span>
@@ -275,7 +275,7 @@ Prompt &mdash;&gt; [ Especificação de Design e Contratos do Sistema ] &mdash;&
 
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-sm flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">Coerência Arquitetural</h4>
+<h3 class="text-sm font-bold text-gray-900">Coerência Arquitetural</h3>
 </div>
 <div class="flex flex-col gap-1">
 <span class="text-[10px] font-bold text-gray-400 uppercase tracking-wider">Harness Centrado em Código (Tradicional)</span>
@@ -289,7 +289,7 @@ Prompt &mdash;&gt; [ Especificação de Design e Contratos do Sistema ] &mdash;&
 
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-sm flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">Eficiência na Refatoração</h4>
+<h3 class="text-sm font-bold text-gray-900">Eficiência na Refatoração</h3>
 </div>
 <div class="flex flex-col gap-1">
 <span class="text-[10px] font-bold text-gray-400 uppercase tracking-wider">Harness Centrado em Código (Tradicional)</span>
@@ -303,7 +303,7 @@ Prompt &mdash;&gt; [ Especificação de Design e Contratos do Sistema ] &mdash;&
 
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-sm flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">Eficiência de Tokens</h4>
+<h3 class="text-sm font-bold text-gray-900">Eficiência de Tokens</h3>
 </div>
 <div class="flex flex-col gap-1">
 <span class="text-[10px] font-bold text-gray-400 uppercase tracking-wider">Harness Centrado em Código (Tradicional)</span>
@@ -317,7 +317,7 @@ Prompt &mdash;&gt; [ Especificação de Design e Contratos do Sistema ] &mdash;&
 
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-sm flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">Prontidão Corporativa</h4>
+<h3 class="text-sm font-bold text-gray-900">Prontidão Corporativa</h3>
 </div>
 <div class="flex flex-col gap-1">
 <span class="text-[10px] font-bold text-gray-400 uppercase tracking-wider">Harness Centrado em Código (Tradicional)</span>

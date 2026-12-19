@@ -247,7 +247,7 @@ Prompt &mdash;&gt; [ Design Specification & System Contracts ] &mdash;&gt; [ Arc
 <div class="grid grid-cols-1 gap-4 md:hidden">
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-sm flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">ركيزة التفاعل الأساسية</h4>
+<h3 class="text-sm font-bold text-gray-900">ركيزة التفاعل الأساسية</h3>
 </div>
 <div class="flex flex-col gap-1">
 <span class="text-[10px] font-bold text-gray-400 uppercase tracking-wider">إطار التشغيل المتمحور حول الشيفرة (التقليدي)</span>
@@ -261,7 +261,7 @@ Prompt &mdash;&gt; [ Design Specification & System Contracts ] &mdash;&gt; [ Arc
 
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-sm flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">مرحلة التحقق</h4>
+<h3 class="text-sm font-bold text-gray-900">مرحلة التحقق</h3>
 </div>
 <div class="flex flex-col gap-1">
 <span class="text-[10px] font-bold text-gray-400 uppercase tracking-wider">إطار التشغيل المتمحور حول الشيفرة (التقليدي)</span>
@@ -275,7 +275,7 @@ Prompt &mdash;&gt; [ Design Specification & System Contracts ] &mdash;&gt; [ Arc
 
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-sm flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">التماسك المعماري</h4>
+<h3 class="text-sm font-bold text-gray-900">التماسك المعماري</h3>
 </div>
 <div class="flex flex-col gap-1">
 <span class="text-[10px] font-bold text-gray-400 uppercase tracking-wider">إطار التشغيل المتمحور حول الشيفرة (التقليدي)</span>
@@ -289,7 +289,7 @@ Prompt &mdash;&gt; [ Design Specification & System Contracts ] &mdash;&gt; [ Arc
 
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-sm flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">كفاءة إعادة الهيكلة</h4>
+<h3 class="text-sm font-bold text-gray-900">كفاءة إعادة الهيكلة</h3>
 </div>
 <div class="flex flex-col gap-1">
 <span class="text-[10px] font-bold text-gray-400 uppercase tracking-wider">إطار التشغيل المتمحور حول الشيفرة (التقليدي)</span>
@@ -303,7 +303,7 @@ Prompt &mdash;&gt; [ Design Specification & System Contracts ] &mdash;&gt; [ Arc
 
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-sm flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">كفاءة الرموز (Tokens)</h4>
+<h3 class="text-sm font-bold text-gray-900">كفاءة الرموز (Tokens)</h3>
 </div>
 <div class="flex flex-col gap-1">
 <span class="text-[10px] font-bold text-gray-400 uppercase tracking-wider">إطار التشغيل المتمحور حول الشيفرة (التقليدي)</span>
@@ -317,7 +317,7 @@ Prompt &mdash;&gt; [ Design Specification & System Contracts ] &mdash;&gt; [ Arc
 
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-sm flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">الجاهزية للمؤسسات</h4>
+<h3 class="text-sm font-bold text-gray-900">الجاهزية للمؤسسات</h3>
 </div>
 <div class="flex flex-col gap-1">
 <span class="text-[10px] font-bold text-gray-400 uppercase tracking-wider">إطار التشغيل المتمحور حول الشيفرة (التقليدي)</span>

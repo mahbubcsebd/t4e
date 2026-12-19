@@ -21,7 +21,7 @@ hideThumbnail: true
 <li>Họ chỉ nhìn thấy những dự án họ sở hữu hoặc được quý vị cấp quyền.</li>
 </ul>
 
-<p class="mt-4">Hãy dùng người dùng công ty cho đội ngũ nội bộ của quý vị: lập trình viên, nhà thiết kế, kiểm thử viên và chuyên viên phân tích nghiệp vụ. Để thuê nhân sự bên ngoài, hãy dùng <a href="/vi/marketplace/" class="text-blue-600 hover:underline">Think4Ever Marketplace</a>. Khi một freelancer chấp nhận hợp đồng trên Marketplace, họ sẽ tự động được thêm vào cùng danh sách người dùng này với đúng vai trò và các dự án đã thỏa thuận trong hợp đồng.</p>
+<p class="mt-4">Hãy dùng người dùng công ty cho đội ngũ nội bộ của quý vị: lập trình viên, nhà thiết kế, kiểm thử viên và chuyên viên phân tích nghiệp vụ. Để thuê nhân sự bên ngoài, hãy dùng <a href="/vi/marketplaces/" class="text-blue-600 hover:underline">Think4Ever Marketplace</a>. Khi một freelancer chấp nhận hợp đồng trên Marketplace, họ sẽ tự động được thêm vào cùng danh sách người dùng này với đúng vai trò và các dự án đã thỏa thuận trong hợp đồng.</p>
 </section>
 
 <section>

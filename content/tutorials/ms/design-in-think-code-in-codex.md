@@ -1,5 +1,6 @@
 ---
 title: "Cara: Reka bentuk dalam Think, Kod dalam Codex"
+date: '2026-10-15'
 description: "Ketahui cara menyambungkan OpenAI Codex ke Think4Ever melalui MCP dan membina projek Anda."
 category: "Pembangunan"
 readTime: "5 min bacaan"

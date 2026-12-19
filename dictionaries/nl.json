@@ -99,6 +99,8 @@
     "docs": "Docs",
     "faq": "Veelgestelde vragen",
     "faqDesc": "Antwoorden op veelgestelde vragen.",
+    "compare": "AI-appbouwers vergelijken",
+    "compareDesc": "Think4Ever naast Lovable, Bolt, Replit en andere.",
     "tutorialsBack": "Terug naar Handleidingen",
     "recommendedTutorials": "Aanbevolen handleidingen",
     "pricing": "Prijzen",
@@ -147,6 +149,10 @@
         "desc": "Breng uw Emergent-code naar het Think4Ever-platform"
       },
       "title": "Handleidingen",
+      "howToUseMarketplace": {
+        "title": "Zo gebruikt u de Marketplace",
+        "desc": "Freelancers inhuren of werk vinden, stap voor stap."
+      },
       "designInThink": {
         "title": "Ontwerpen in Think, coderen in Claude",
         "desc": "Koppel Claude Code en bouw uw project"
@@ -196,7 +202,7 @@
     "eyebrow": "Verouderde code of door AI gegenereerde code schept blinde vlekken die niemand ziet.",
     "titlePrefix": "Begrijp het systeem. ",
     "titleHighlight": "Wijzig met vertrouwen.",
-    "subtitle": "Zet een codebase in enkele minuten om in een gedeelde, beoordeelbare systeemkaart — en houd elke wijziging in lijn met het bedrijfsdoel.",
+    "subtitle": "Specificatiegedreven ontwikkeling vanuit een levende blueprint: zet een codebase in enkele minuten om in een gedeelde, beoordeelbare systeemkaart, en houd elke wijziging in lijn met het bedrijfsdoel.",
     "ctaPrimary": "Project analyseren →",
     "ctaSecondary": "Demo bekijken ↗",
     "micro": "Geen creditcard · Behoud uw huidige codeertools",
@@ -378,7 +384,7 @@
   },
   "howItWorks": {
     "eyebrow": "Hoe het werkt",
-    "title": "Koppelen. Beoordelen.",
+    "title": "Specificatiegedreven ontwikkeling: koppelen, beoordelen,",
     "step1Num": "STAP 1",
     "step1Title": "Koppelen",
     "step1Desc": "Koppel een repository of upload een project.",
@@ -388,7 +394,7 @@
     "step3Num": "STAP 3",
     "step3Title": "Wijzigen",
     "step3Desc": "Bouw in Think4Ever of neem goedgekeurde context mee naar uw coding-agent.",
-    "titleHighlight": "Wijzigen."
+    "titleHighlight": "wijzigen."
   },
   "demo": {
     "eyebrow": "Bekijk het product",
@@ -469,11 +475,11 @@
     "heroEyebrow": "Code → Design",
     "heroTitlePrefix": "Begrijp en visualiseer elke codebase ",
     "heroTitleHighlight": "in enkele minuten.",
-    "heroSubtitle": "Zet bestanden om in een gedeelde systeemkaart — architectuur, workflows, afhankelijkheden en bedrijfsregels — voordat iemand de code wijzigt.",
+    "heroSubtitle": "Genereer architectuurdiagrammen uit code: zet bestanden om in een gedeelde systeemkaart — architectuur, workflows, afhankelijkheden en bedrijfsregels — voordat iemand de code wijzigt.",
     "heroCtaPrimary": "Gratis starten →",
     "heroCtaSecondary": "Productdemo bekijken ↗",
     "seeSystemEyebrow": "Zie het systeem",
-    "seeSystemTitle": "Zie het systeem — niet weer een codesamenvatting.",
+    "seeSystemTitle": "Zie het systeem als levende architectuurdiagrammen, niet als weer een codesamenvatting.",
     "seeSystemSubtitle": "Think4Ever verbindt de structuur en het gedrag die over de repository verspreid liggen tot één beoordeelbaar model.",
     "seeSystemLinkText": "Ontdek wat effectieve codebase-visualisatie hoort te tonen",
     "seeSystemList": [
@@ -511,11 +517,11 @@
     "heroEyebrow": "Design → Code",
     "heroTitlePrefix": "Zet goedgekeurd doel om in ",
     "heroTitleHighlight": "coherente implementatie.",
-    "heroSubtitle": "Leg vast wat moet kloppen, beoordeel het met de betrokken eigenaren en bouw daarna vanuit gedeelde context.",
+    "heroSubtitle": "Specificatiegedreven ontwikkeling voor teams: leg vast wat moet kloppen, beoordeel het met de betrokken eigenaren en bouw daarna vanuit gedeelde context.",
     "heroCtaPrimary": "Gratis starten →",
     "heroCtaSecondary": "Productdemo bekijken ↗",
     "coherenceEyebrow": "Coherentie",
-    "coherenceTitle": "Agents hebben meer nodig dan een prompt.",
+    "coherenceTitle": "Specificatiegedreven ontwikkeling geeft agents meer dan een prompt.",
     "coherenceSubtitle": "Geef ze goedgekeurde regels, relaties en acceptatiecriteria voordat de implementatie start.",
     "coherenceList": [
       "Doelstellingen en bedrijfsregels beoordelen",
@@ -2254,5 +2260,10 @@
     "changeLanguage": "Taal wijzigen naar {language}",
     "closeMenu": "Menu sluiten",
     "openMenu": "Menu openen"
+  },
+  "langBanner": {
+    "text": "Think4Ever is beschikbaar in het Nederlands.",
+    "action": "In het Nederlands bekijken",
+    "dismiss": "Sluiten"
   }
 }

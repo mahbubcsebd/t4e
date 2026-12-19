@@ -63,22 +63,22 @@ image: "/images/blog/ideas-integrated-systems-thumbnail.jpg"
 <p>Think4Ever toimii täysin orkestroituna tekoälykehitystiiminä eri kohderyhmissä:</p>
 <ul class="space-y-6 mt-6">
 <li>
-<h4 class="font-bold text-gray-900">Yksittäiset käyttäjät (”vibe coding”)</h4>
+<h3 class="font-bold text-gray-900">Yksittäiset käyttäjät (”vibe coding”)</h3>
 <p>Nopea kehitys luonnollisen kielen ideoista toimiviksi sovelluksiksi.</p>
 <p class="text-sm italic text-gray-500">Esimerkki: Kuntoilusovelluksen rakentaminen automaattisella taustajärjestelmän generoinnilla.</p>
 </li>
 <li>
-<h4 class="font-bold text-gray-900">Tuotepäälliköt</h4>
+<h3 class="font-bold text-gray-900">Tuotepäälliköt</h3>
 <p>Toiminnallinen prototyyppien luonti suoraan liiketoimintavaatimuksista polkujen validoimiseksi ilman kehityssprinttejä.</p>
 <p class="text-sm italic text-gray-500">Esimerkki: Toimivan kanta-asiakaspalkintoominaisuuden esittely toimivalla tietomallilla.</p>
 </li>
 <li>
-<h4 class="font-bold text-gray-900">Pienyritykset</h4>
+<h3 class="font-bold text-gray-900">Pienyritykset</h3>
 <p>Ydinprosessien automatisointi minimaalisella yleiskustannuksella.</p>
 <p class="text-sm italic text-gray-500">Esimerkki: Kiinteistöliidien vastaanoton automatisointi yhdistäen verkkolomakkeet sisäisiin API-rajapintoihin.</p>
 </li>
 <li>
-<h4 class="font-bold text-gray-900">Konsulttiyritykset ja toimistot</h4>
+<h3 class="font-bold text-gray-900">Konsulttiyritykset ja toimistot</h3>
 <p>Skaalautuva moottori monimutkaisten räätälöityjen ratkaisujen toimittamiseen paremmalla katteella.</p>
 <p class="text-sm italic text-gray-500">Esimerkki: Raskaan arkkitehtuurityön hoitaminen räätälöidyissä vähittäiskaupan varastojärjestelmissä.</p>
 </li>

@@ -99,6 +99,8 @@
     "docs": "Dokümanlar",
     "faq": "SSS",
     "faqDesc": "Sık sorulan sorular.",
+    "compare": "Yapay zekâ uygulama oluşturucularını karşılaştırın",
+    "compareDesc": "Think4Ever; Lovable, Bolt, Replit ve diğerlerinin yanında.",
     "tutorialsBack": "Eğitimlere dön",
     "recommendedTutorials": "Önerilen eğitimler",
     "pricing": "Fiyatlandırma",
@@ -147,6 +149,10 @@
         "desc": "Emergent kodunuzu Think4Ever Platformuna getirin"
       },
       "title": "Eğitimler",
+      "howToUseMarketplace": {
+        "title": "Marketplace nasıl kullanılır",
+        "desc": "Adım adım serbest çalışan bulun veya iş alın."
+      },
       "designInThink": {
         "title": "Think'te Tasarlayın, Claude'da Kodlayın",
         "desc": "Claude Code'u bağlayın ve projenizi oluşturun"
@@ -196,7 +202,7 @@
     "eyebrow": "Eski kod veya yapay zekâ üretimi kod, kimsenin göremediği kör noktalar yaratır.",
     "titlePrefix": "Sistemi anlayın. ",
     "titleHighlight": "Güvenle değiştirin.",
-    "subtitle": "Bir kod tabanını dakikalar içinde ortak, gözden geçirilebilir bir sistem haritasına dönüştürün; ardından her değişikliği iş niyetiyle uyumlu tutun.",
+    "subtitle": "Canlı plandan spesifikasyon odaklı geliştirme: bir kod tabanını dakikalar içinde ortak, gözden geçirilebilir bir sistem haritasına dönüştürün; ardından her değişikliği iş niyetiyle uyumlu tutun.",
     "ctaPrimary": "Bir projeyi analiz edin →",
     "ctaSecondary": "Demoyu izleyin ↗",
     "micro": "Kredi kartı gerekmez · Mevcut kodlama araçlarınızı koruyun",
@@ -321,7 +327,7 @@
   },
   "howItWorks": {
     "eyebrow": "Nasıl çalışır",
-    "title": "Bağlayın. Gözden geçirin.",
+    "title": "Spesifikasyon odaklı geliştirme: bağlayın, gözden geçirin,",
     "step1Num": "ADIM 1",
     "step1Title": "Bağlayın",
     "step1Desc": "Bir depo bağlayın veya bir proje yükleyin.",
@@ -331,7 +337,7 @@
     "step3Num": "ADIM 3",
     "step3Title": "Değiştirin",
     "step3Desc": "Think4Ever'da oluşturun veya onaylanmış bağlamı kodlama ajanınıza taşıyın.",
-    "titleHighlight": "Değiştirin."
+    "titleHighlight": "değiştirin."
   },
   "demo": {
     "eyebrow": "Ürünü görün",
@@ -407,16 +413,16 @@
     "metaDesc": "Think4Ever'ın kod ile tasarım arasında nasıl köprü kurduğunu görün: kod tabanından veya iş niyetinden başlayın, canlı plan oluşturun, yapay zekâyı yönlendirin."
   },
   "codeToDesignPage": {
-    "metaTitle": "Kod Tabanını Görselleştirin: Koddan Mimari Diyagramlar | Think4Ever",
-    "metaDesc": "Bir depoyu içe aktarın ve mimarisinin, bağımlılıklarının, iş akışlarının ve iş kurallarının her zaman güncel haritasını alın. Her kod tabanını dakikalar içinde anlayın.",
+    "metaTitle": "Koddan Mimari Diyagramlar: Kod Tabanınızı Görselleştirin",
+    "metaDesc": "Bir depoyu içe aktarın; mimarisinin, bağımlılıklarının, iş akışlarının ve iş kurallarının hep güncel haritasını alın. Kodu dakikalar içinde anlayın.",
     "heroEyebrow": "Koddan tasarıma",
     "heroTitlePrefix": "Her kod tabanını ",
     "heroTitleHighlight": "dakikalar içinde anlayın ve görselleştirin.",
-    "heroSubtitle": "Biri kodu değiştirmeden önce dosyaları ortak bir sistem haritasına dönüştürün: mimari, iş akışları, bağımlılıklar ve iş kuralları.",
+    "heroSubtitle": "Koddan mimari diyagramlar oluşturun: biri kodu değiştirmeden önce dosyaları ortak bir sistem haritasına dönüştürün: mimari, iş akışları, bağımlılıklar ve iş kuralları.",
     "heroCtaPrimary": "Ücretsiz başlayın →",
     "heroCtaSecondary": "Ürün demosunu izleyin ↗",
     "seeSystemEyebrow": "Sistemi görün",
-    "seeSystemTitle": "Bir kod özeti daha değil, sistemin kendisini görün.",
+    "seeSystemTitle": "Bir kod özeti daha değil, canlı mimari diyagramlarla sistemin kendisini görün.",
     "seeSystemSubtitle": "Think4Ever, depoya dağılmış yapıyı ve davranışı gözden geçirilebilir tek bir modelde birleştirir.",
     "seeSystemLinkText": "Etkili bir kod tabanı görselleştirmesinin neleri göstermesi gerektiğini öğrenin",
     "seeSystemList": [
@@ -449,16 +455,16 @@
     "coherenceObjectiveTag": "Onaylı hedef",
     "coherenceObjective": "İadeler incelenebilir ve müşteri tarafından görülebilir kalır.",
     "coherenceBadge": "Onaylı plan",
-    "metaTitle": "Claude Code, Codex ve Cursor için Spesifikasyon Odaklı Geliştirme",
+    "metaTitle": "Claude Code, Codex ve Cursor için Spec Odaklı Geliştirme",
     "metaDesc": "Onaylanmış iş niyetini canlı bir spesifikasyona dönüştürün, ardından Think4Ever veya kendi kodlama ajanınızla Think MCP üzerinden oluşturun.",
     "heroEyebrow": "Tasarımdan koda",
     "heroTitlePrefix": "Onaylanmış niyeti ",
     "heroTitleHighlight": "tutarlı bir uygulamaya dönüştürün.",
-    "heroSubtitle": "Neyin doğru olması gerektiğini tanımlayın, sahipleriyle birlikte gözden geçirin, ardından ortak bağlamla oluşturun.",
+    "heroSubtitle": "Ekipler için spesifikasyon odaklı geliştirme: neyin doğru olması gerektiğini tanımlayın, sahipleriyle birlikte gözden geçirin, ardından ortak bağlamla oluşturun.",
     "heroCtaPrimary": "Ücretsiz başlayın →",
     "heroCtaSecondary": "Ürün demosunu izleyin ↗",
     "coherenceEyebrow": "Tutarlılık",
-    "coherenceTitle": "Ajanların bir istemden fazlasına ihtiyacı var.",
+    "coherenceTitle": "Spesifikasyon odaklı geliştirme, ajanlara bir prompttan fazlasını verir.",
     "coherenceSubtitle": "Uygulama başlamadan önce onlara onaylanmış kuralları, ilişkileri ve kabul ölçütlerini verin.",
     "coherenceList": [
       "Hedefleri ve iş kurallarını gözden geçirin",
@@ -481,7 +487,7 @@
     "ctaSubtitle": "Hedeften başlayın. Planı gözden geçirin. Sonra oluşturun."
   },
   "integrationsPage": {
-    "metaTitle": "Entegrasyonlar: Think4Ever MCP, Kodlama Ajanları, Geliştirici Araçları",
+    "metaTitle": "Think4Ever Entegrasyonları: MCP, Kodlama Ajanları, Araçlar",
     "metaDesc": "Gözden geçirilmiş Think4Ever sistem bağlamını Claude Code, Codex, Cursor, Windsurf ve diğer MCP uyumlu araçlara taşıyın.",
     "heroEyebrow": "Entegrasyonlar",
     "heroTitlePrefix": "Her kodlama ajanına ",
@@ -664,8 +670,8 @@
     "close": "Kapat"
   },
   "pricingPage": {
-    "metaTitle": "Think4Ever Fiyatlandırma: Abonelik Yok, Kullandığınız Kadar Ödeyin",
-    "metaDesc": "Think4Ever fiyatları: abonelik yok, ücretsiz başlayın. Tuttuğunuz her proje ve kullandığınız yapay zekâ için ayda 90 kredi. Think New tek kişi, Think Big 25 kişiye kadar.",
+    "metaTitle": "Think4Ever Fiyatları: Abonelik Yok, Kullandıkça Ödeyin",
+    "metaDesc": "Think4Ever fiyatları: ücretsiz başlayın, abonelik yok. Tuttuğunuz her proje için ayda 90 kredi, artı kullandığınız yapay zekâ. Tek kişi veya 25 kişiye kadar.",
     "heroEyebrow": "Fiyatlandırma",
     "heroTitlePrefix": "Dokunmaktan korktuğunuz ",
     "heroTitleHighlight": "projeyle başlayın",
@@ -1124,7 +1130,7 @@
     "blueprintType": "Eğitim rehberi",
     "blueprintDesc": "Teslimatın her aşamasında hangi tasarım çıktılarının önemli olduğu, hangisini kimin açması gerektiği ve ekibe neler kazandırdığı.",
     "blueprintLink": "Rehberi oku",
-    "metaTitle": "Think4Ever Kaynaklar: Ürün Videoları, Teknik Raporlar ve Kılavuzlar",
+    "metaTitle": "Think4Ever Kaynakları: Videolar, Raporlar ve Kılavuzlar",
     "metaDesc": "Yazılımı anlamak, sistemleri tasarlamak ve ortak bağlamla oluşturmak için ürün tanıtımları, teknik raporlar ve pratik rehberlik.",
     "heroEyebrow": "Kaynaklar",
     "heroTitlePrefix": "Kodun arkasındaki ",
@@ -1435,7 +1441,7 @@
   },
   "layout": {
     "metaTitle": "Think4Ever: Spesifikasyon Odaklı Yapay Zekâ Geliştirme",
-    "metaDesc": "Fikrinizi veya kodunuzu canlı plana dönüştürün: kodlama ajanlarınızın izlediği mimari, iş akışları ve kurallar. Claude Code, Codex ve Cursor ile çalışır. Ücretsiz başlayın.",
+    "metaDesc": "Fikrinizi veya kodunuzu kodlama ajanlarınızın izlediği canlı plana dönüştürün. Claude Code, Codex ve Cursor ile çalışır. Ücretsiz başlayın.",
     "breadcrumbHome": "Ana Sayfa"
   },
   "notFoundPage": {
@@ -1767,26 +1773,26 @@
   },
   "showcasePage": {
     "metaTitle": "Think4Ever ile Oluşturuldu: Topluluğun Uygulamaları",
-    "metaDesc": "İnsanların Think4Ever üzerinde oluşturduğu uygulamaları keşfedin: sağlık, eğitim, iş ve daha fazlası. Canlı deneyin, nasıl yapıldıklarını görün ve kendinizinkini gönderin."
+    "metaDesc": "Think4Ever ile yapılan uygulamaları keşfedin: sağlık, eğitim, iş ve daha fazlası. Canlı deneyin ve kendi uygulamanızı gönderin."
   },
   "customersPage": {
     "metaTitle": "Müşteri hikâyeleri | Think4Ever",
     "metaDesc": "Danışmanlık firmaları, kurucular, kurumlar ve güvenlik ekipleri oluşturmadan önce tasarlamak için Think4Ever'ı nasıl kullanıyor.",
     "stories": {
       "ey": {
-        "metaTitle": "EY Caribbean uygulamaları daha hızlı üretiyor | Müşteri hikâyesi",
+        "metaTitle": "EY Caribbean uygulamaları daha hızlı üretiyor | Think4Ever",
         "metaDesc": "Think4Ever'ın ilk müşterilerinden EY Caribbean, iş niyetini, politikaları ve kabul ölçütlerini yayınlanan koda kadar taşımak için Think4Ever'ı kullanıyor."
       },
       "insignianHomes": {
-        "metaTitle": "Insignian Homes SaaS yerine kendi CRM'ini kuruyor | Müşteri hikâyesi",
+        "metaTitle": "Insignian Homes SaaS yerine kendi CRM'ini kuruyor",
         "metaDesc": "Ev tekstili ihracatçısı Insignian Homes, abonelik maliyetlerini azaltmak için CRM'den başlayarak SaaS uygulamalarının kendi sürümlerini Think4Ever ile kuruyor."
       },
       "securityIncidentResponse": {
-        "metaTitle": "Sıfır belgeden olaya hazırlığa Think4Ever ile | Müşteri hikâyesi",
+        "metaTitle": "Sıfır belgeden olaya hazırlığa | Think4Ever",
         "metaDesc": "Geliştirici ve güvenlik analisti Jake Williams, mimariyi, kullanıcı akışlarını ve veri akış diyagramlarını doğrudan koddan üretmek için Think4Ever'ı kullanıyor."
       },
       "yogifi": {
-        "metaTitle": "YogiFi öğretmen portalını Think4Ever ile kurdu | Müşteri hikâyesi",
+        "metaTitle": "YogiFi öğretmen portalını Think4Ever ile kurdu",
         "metaDesc": "Sınırlı kaynaklarla YogiFi'nin kurucusu, Smart Yoga öğretmen portalını Think4Ever ile tasarladı ve gereksinimlerden koda, teste ve dağıtıma taşıdı."
       }
     }
@@ -2197,5 +2203,10 @@
     "changeLanguage": "Dili {language} olarak değiştir",
     "closeMenu": "Menüyü kapat",
     "openMenu": "Menüyü aç"
+  },
+  "langBanner": {
+    "text": "Think4Ever Türkçe olarak kullanılabilir.",
+    "action": "Türkçe görüntüleyin",
+    "dismiss": "Kapat"
   }
 }

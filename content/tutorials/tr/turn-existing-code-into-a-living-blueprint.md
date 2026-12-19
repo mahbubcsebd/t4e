@@ -1,5 +1,6 @@
 ---
 title: "Nasıl Yapılır: Mevcut Kodu Bir Canlı Plan'a Dönüştürme"
+date: '2026-10-10'
 description: "Think4Ever'ın mevcut deponuzu nasıl analiz ettiğini ve kodla güncel kalan eksiksiz bir tasarım yapıları kümesi oluşturduğunu öğrenin."
 ---
 

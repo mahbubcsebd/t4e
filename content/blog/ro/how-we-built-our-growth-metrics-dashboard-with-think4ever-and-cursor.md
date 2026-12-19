@@ -1,6 +1,8 @@
 ---
 title: "Cum am construit panoul nostru de indicatori de creștere cu think4ever și Cursor"
+seoTitle: "Panoul nostru de creștere, creat cu Think4Ever și Cursor"
 description: "Proiectați sistemul în think4ever, predați un brief de construire lui Cursor și verificați rezultatul față de design. Iată cum ne-am construit în două zile panoul intern de indicatori de creștere."
+seoDescription: "Proiectați în Think4Ever, predați un brief lui Cursor și verificați rezultatul față de design. Așa ne-am construit panoul intern în două zile."
 date: "17 noiembrie 2026"
 readTime: "8 min de citit"
 category: "Produs"

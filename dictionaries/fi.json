@@ -99,6 +99,8 @@
     "docs": "Dokumentaatio",
     "faq": "UKK",
     "faqDesc": "Usein kysytyt kysymykset.",
+    "compare": "Vertaile tekoälysovellusten rakennustyökaluja",
+    "compareDesc": "Think4Ever rinnakkain Lovablen, Boltin, Replitin ja muiden kanssa.",
     "tutorialsBack": "Takaisin oppaisiin",
     "recommendedTutorials": "Suositellut oppaat",
     "pricing": "Hinnoittelu",
@@ -147,6 +149,10 @@
         "desc": "Tuo Emergent-koodinne Think4Ever-alustalle"
       },
       "title": "Oppaat",
+      "howToUseMarketplace": {
+        "title": "Marketplacen käyttö",
+        "desc": "Palkkaa freelancereita tai löydä töitä vaihe vaiheelta."
+      },
       "designInThink": {
         "title": "Suunnittele Thinkissä, koodaa Claudessa",
         "desc": "Yhdistä Claude Code ja rakenna projektisi"
@@ -196,7 +202,7 @@
     "eyebrow": "Perinnekoodi tai tekoälyn luoma koodi luo sokeita pisteitä, joita kukaan ei näe.",
     "titlePrefix": "Ymmärrä järjestelmä. ",
     "titleHighlight": "Muuta sitä luottavaisin mielin.",
-    "subtitle": "Muunna koodikanta jaetuksi, tarkasteltavaksi järjestelmäkartaksi minuuteissa — ja pidä jokainen muutos linjassa liiketoimintatavoitteen kanssa.",
+    "subtitle": "Määrittelylähtöistä kehitystä elävästä blueprintistä: muunna koodikanta jaetuksi, tarkasteltavaksi järjestelmäkartaksi minuuteissa, ja pidä jokainen muutos linjassa liiketoimintatavoitteen kanssa.",
     "ctaPrimary": "Analysoi projekti →",
     "ctaSecondary": "Katso demo ↗",
     "micro": "Ei luottokorttia · Pidä nykyiset koodaustyökalut",
@@ -321,7 +327,7 @@
   },
   "howItWorks": {
     "eyebrow": "Miten se toimii",
-    "title": "Yhdistä. Tarkasta.",
+    "title": "Määrittelylähtöinen kehitys: yhdistä, tarkasta,",
     "step1Num": "VAIHE 1",
     "step1Title": "Yhdistä",
     "step1Desc": "Linkitä tietovarasto tai lataa projekti.",
@@ -331,7 +337,7 @@
     "step3Num": "VAIHE 3",
     "step3Title": "Muuta",
     "step3Desc": "Rakenna Think4Everissä tai tuo hyväksytty konteksti koodausagenttiisi.",
-    "titleHighlight": "Muuta."
+    "titleHighlight": "muuta."
   },
   "demo": {
     "eyebrow": "Tutustu tuotteeseen",
@@ -412,11 +418,11 @@
     "heroEyebrow": "Koodi → Suunnittelu",
     "heroTitlePrefix": "Ymmärrä ja visualisoi mikä tahansa koodikanta ",
     "heroTitleHighlight": "minuuteissa.",
-    "heroSubtitle": "Muunna tiedostot jaetuksi järjestelmäkartaksi — arkkitehtuuri, työnkulut, riippuvuudet ja liiketoimintasäännöt — ennen kuin kukaan muuttaa koodia.",
+    "heroSubtitle": "Luo arkkitehtuurikaavioita koodista: muunna tiedostot jaetuksi järjestelmäkartaksi — arkkitehtuuri, työnkulut, riippuvuudet ja liiketoimintasäännöt — ennen kuin kukaan muuttaa koodia.",
     "heroCtaPrimary": "Aloita ilmaiseksi →",
     "heroCtaSecondary": "Katso tuote-demo ↗",
     "seeSystemEyebrow": "Näe järjestelmä",
-    "seeSystemTitle": "Näe järjestelmä — älä pelkkää uutta kooditiivistelmää.",
+    "seeSystemTitle": "Näe järjestelmä elävinä arkkitehtuurikaavioina, älä pelkkänä kooditiivistelmänä.",
     "seeSystemSubtitle": "Think4Ever yhdistää eri puolille tietovarastoa hajautuneen rakenteen ja toiminnan yhdeksi tarkasteltavaksi malliksi.",
     "seeSystemLinkText": "Lue mitä tehokkaan koodikannan visualisoinnin tulee näyttää",
     "seeSystemList": [
@@ -454,11 +460,11 @@
     "heroEyebrow": "Suunnittelu → Koodi",
     "heroTitlePrefix": "Muunna hyväksytty tavoite ",
     "heroTitleHighlight": "johdonmukaiseksi toteutukseksi.",
-    "heroSubtitle": "Määrittele, minkä on pysyttävä totena, tarkasta se omistajien kanssa ja rakenna jaetussa kontekstissa.",
+    "heroSubtitle": "Määrittelylähtöistä kehitystä tiimeille: määrittele, minkä on pysyttävä totena, tarkasta se omistajien kanssa ja rakenna jaetussa kontekstissa.",
     "heroCtaPrimary": "Aloita ilmaiseksi →",
     "heroCtaSecondary": "Katso tuote-demo ↗",
     "coherenceEyebrow": "Johdonmukaisuus",
-    "coherenceTitle": "Agentit tarvitsevat enemmän kuin kehotteen.",
+    "coherenceTitle": "Määrittelylähtöinen kehitys antaa agenteille enemmän kuin kehotteen.",
     "coherenceSubtitle": "Anna niille hyväksytyt säännöt, suhteet ja hyväksymiskriteerit ennen toteutuksen alkamista.",
     "coherenceList": [
       "Tarkasta tavoitteet ja liiketoimintasäännöt",
@@ -1921,5 +1927,10 @@
     "changeLanguage": "Vaihda kieleksi {language}",
     "closeMenu": "Sulje valikko",
     "openMenu": "Avaa valikko"
+  },
+  "langBanner": {
+    "text": "Think4Ever on saatavilla suomeksi.",
+    "action": "Näytä suomeksi",
+    "dismiss": "Sulje"
   }
 }

@@ -178,27 +178,27 @@ hideThumbnail: true
 
 <div class="space-y-6">
   <div>
-    <h4 class="font-bold text-gray-900 mb-2">Wat is codevisualisatie?</h4>
+    <h3 class="font-bold text-gray-900 mb-2">Wat is codevisualisatie?</h3>
     <p>Codevisualisatie is het weergeven van softwarestructuur, afhankelijkheden, gedrag of architectuur als een inspecteerbaar visueel model. Dat omvat onder meer bestandskaarten, afhankelijkheidsgrafen, aanroepgrafen, runtime-traces, sequentiediagrammen en architectuuraanzichten op hoog niveau.</p>
   </div>
   <div>
-    <h4 class="font-bold text-gray-900 mb-2">Wat is de beste manier om een grote codebase te visualiseren?</h4>
+    <h3 class="font-bold text-gray-900 mb-2">Wat is de beste manier om een grote codebase te visualiseren?</h3>
     <p>Begin met een gerichte vraag en een afgebakend deel van het systeem. Gebruik gelaagde weergaven met zoeken, filteren en inzoomen. Vermijd het laden van alle bestanden en relaties in één graaf; volledigheid zonder hiërarchie levert vooral ruis op.</p>
   </div>
   <div>
-    <h4 class="font-bold text-gray-900 mb-2">Wat is het verschil tussen een codegraaf en een architectuurdiagram?</h4>
+    <h3 class="font-bold text-gray-900 mb-2">Wat is het verschil tussen een codegraaf en een architectuurdiagram?</h3>
     <p>Een codegraaf leidt relaties meestal af uit implementatiedetails zoals imports, aanroepen of pakketten. Een architectuurdiagram benadrukt verantwoordelijkheden en grenzen op hoger niveau. Beide zijn het waardevolst wanneer lezers ertussen kunnen schakelen.</p>
   </div>
   <div>
-    <h4 class="font-bold text-gray-900 mb-2">Kunnen codebasevisualisaties automatisch actueel blijven?</h4>
+    <h3 class="font-bold text-gray-900 mb-2">Kunnen codebasevisualisaties automatisch actueel blijven?</h3>
     <p>Gegenereerde aanzichten kunnen worden vernieuwd uit code, configuratie of runtime-bewijs, maar “actueel” vereist ook duidelijkheid over bronrevisie en laatste beoordeling. Bedrijfsdoel en systeemgrenzen vergen nog steeds menselijke bevestiging.</p>
   </div>
   <div>
-    <h4 class="font-bold text-gray-900 mb-2">Kan codevisualisatie resultaten van AI-coderen verbeteren?</h4>
+    <h3 class="font-bold text-gray-900 mb-2">Kan codevisualisatie resultaten van AI-coderen verbeteren?</h3>
     <p>Ja, wanneer de visualisatie deel uitmaakt van gestructureerde, beoordeelde context waartoe de AI-tool toegang heeft. Een losse statische afbeelding is niet genoeg; agents hebben herleidbare relaties, geldende regels en taakgerichte context nodig.</p>
   </div>
   <div>
-    <h4 class="font-bold text-gray-900 mb-2">Wat moet een tool voor codebasevisualisatie tonen vóór een wijziging?</h4>
+    <h3 class="font-bold text-gray-900 mb-2">Wat moet een tool voor codebasevisualisatie tonen vóór een wijziging?</h3>
     <p>Minimaal de betrokken component, afhankelijkheden stroomopwaarts en stroomafwaarts, de workflow die verandert en de tests of regels die correct gedrag vastleggen. Het precieze aanzicht hangt af van de wijziging.</p>
   </div>
 </div>

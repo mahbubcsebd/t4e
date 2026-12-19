@@ -1,7 +1,8 @@
 ---
 title: "White paper. Think Design. AI կոդավորման հարմարանքի վերաիմաստավորում ձեռնարկության ծրագրային ապահովման մշակման համար"
-seoTitle: "Ինչ է պակասում Ձեր AI կոդավորման հարմարանքին. դիզայնի կոնտեքստ | Think4Ever"
+seoTitle: "Ինչ է պակասում Ձեր AI harness-ին. դիզայնի կոնտեքստ"
 description: "AI-ով առաջնորդվող մշակումը նեղ կետը շարահյուսության գրելուց տեղափոխեց կոնտեքստի կառավարման և վավերացման։ Տեսեք, ինչպես է Think Design-ը գործակալային կատարումը հիմնավորում դիզայնի պայմանագրերով։"
+seoDescription: "AI-ը նեղ կետը կոդ գրելուց տեղափոխեց կոնտեքստի կառավարման և ստուգման։ Տեսեք, ինչպես է Think Design-ը գործակալներին հենում դիզայնի վրա։"
 date: "18 ապրիլի, 2026 թ."
 readTime: "8 րոպե ընթերցանություն"
 category: "White paper"
@@ -247,7 +248,7 @@ Prompt &mdash;&gt; [ Design Specification & System Contracts ] &mdash;&gt; [ Arc
 <div class="grid grid-cols-1 gap-4 md:hidden">
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-sm flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">Փոխազդեցության հիմնական ենթաշերտ</h4>
+<h3 class="text-sm font-bold text-gray-900">Փոխազդեցության հիմնական ենթաշերտ</h3>
 </div>
 <div class="flex flex-col gap-1">
 <span class="text-[10px] font-bold text-gray-400 uppercase tracking-wider">Կոդակենտրոն հարմարանք (ավանդական)</span>
@@ -261,7 +262,7 @@ Prompt &mdash;&gt; [ Design Specification & System Contracts ] &mdash;&gt; [ Arc
 
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-sm flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">Վավերացման փուլ</h4>
+<h3 class="text-sm font-bold text-gray-900">Վավերացման փուլ</h3>
 </div>
 <div class="flex flex-col gap-1">
 <span class="text-[10px] font-bold text-gray-400 uppercase tracking-wider">Կոդակենտրոն հարմարանք (ավանդական)</span>
@@ -275,7 +276,7 @@ Prompt &mdash;&gt; [ Design Specification & System Contracts ] &mdash;&gt; [ Arc
 
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-sm flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">Ճարտարապետական համահունչություն</h4>
+<h3 class="text-sm font-bold text-gray-900">Ճարտարապետական համահունչություն</h3>
 </div>
 <div class="flex flex-col gap-1">
 <span class="text-[10px] font-bold text-gray-400 uppercase tracking-wider">Կոդակենտրոն հարմարանք (ավանդական)</span>
@@ -289,7 +290,7 @@ Prompt &mdash;&gt; [ Design Specification & System Contracts ] &mdash;&gt; [ Arc
 
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-sm flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">Ռեֆակտորինգի արդյունավետություն</h4>
+<h3 class="text-sm font-bold text-gray-900">Ռեֆակտորինգի արդյունավետություն</h3>
 </div>
 <div class="flex flex-col gap-1">
 <span class="text-[10px] font-bold text-gray-400 uppercase tracking-wider">Կոդակենտրոն հարմարանք (ավանդական)</span>
@@ -303,7 +304,7 @@ Prompt &mdash;&gt; [ Design Specification & System Contracts ] &mdash;&gt; [ Arc
 
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-sm flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">Թոքենների արդյունավետություն</h4>
+<h3 class="text-sm font-bold text-gray-900">Թոքենների արդյունավետություն</h3>
 </div>
 <div class="flex flex-col gap-1">
 <span class="text-[10px] font-bold text-gray-400 uppercase tracking-wider">Կոդակենտրոն հարմարանք (ավանդական)</span>
@@ -317,7 +318,7 @@ Prompt &mdash;&gt; [ Design Specification & System Contracts ] &mdash;&gt; [ Arc
 
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-sm flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">Ձեռնարկային պատրաստություն</h4>
+<h3 class="text-sm font-bold text-gray-900">Ձեռնարկային պատրաստություն</h3>
 </div>
 <div class="flex flex-col gap-1">
 <span class="text-[10px] font-bold text-gray-400 uppercase tracking-wider">Կոդակենտրոն հարմարանք (ավանդական)</span>

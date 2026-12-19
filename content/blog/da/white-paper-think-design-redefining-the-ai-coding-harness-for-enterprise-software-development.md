@@ -247,7 +247,7 @@ Prompt &mdash;&gt; [ Designspecifikation & systemkontrakter ] &mdash;&gt; [ Arki
 <div class="grid grid-cols-1 gap-4 md:hidden">
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-sm flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">Primært interaktionsgrundlag</h4>
+<h3 class="text-sm font-bold text-gray-900">Primært interaktionsgrundlag</h3>
 </div>
 <div class="flex flex-col gap-1">
 <span class="text-[10px] font-bold text-gray-400 uppercase tracking-wider">Kodecentreret harness (Traditionelt)</span>
@@ -261,7 +261,7 @@ Prompt &mdash;&gt; [ Designspecifikation & systemkontrakter ] &mdash;&gt; [ Arki
 
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-sm flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">Valideringsfase</h4>
+<h3 class="text-sm font-bold text-gray-900">Valideringsfase</h3>
 </div>
 <div class="flex flex-col gap-1">
 <span class="text-[10px] font-bold text-gray-400 uppercase tracking-wider">Kodecentreret harness (Traditionelt)</span>
@@ -275,7 +275,7 @@ Prompt &mdash;&gt; [ Designspecifikation & systemkontrakter ] &mdash;&gt; [ Arki
 
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-sm flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">Arkitektonisk sammenhæng</h4>
+<h3 class="text-sm font-bold text-gray-900">Arkitektonisk sammenhæng</h3>
 </div>
 <div class="flex flex-col gap-1">
 <span class="text-[10px] font-bold text-gray-400 uppercase tracking-wider">Kodecentreret harness (Traditionelt)</span>
@@ -289,7 +289,7 @@ Prompt &mdash;&gt; [ Designspecifikation & systemkontrakter ] &mdash;&gt; [ Arki
 
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-sm flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">Effektivitet ved refaktorering</h4>
+<h3 class="text-sm font-bold text-gray-900">Effektivitet ved refaktorering</h3>
 </div>
 <div class="flex flex-col gap-1">
 <span class="text-[10px] font-bold text-gray-400 uppercase tracking-wider">Kodecentreret harness (Traditionelt)</span>
@@ -303,7 +303,7 @@ Prompt &mdash;&gt; [ Designspecifikation & systemkontrakter ] &mdash;&gt; [ Arki
 
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-sm flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">Tokeneffektivitet</h4>
+<h3 class="text-sm font-bold text-gray-900">Tokeneffektivitet</h3>
 </div>
 <div class="flex flex-col gap-1">
 <span class="text-[10px] font-bold text-gray-400 uppercase tracking-wider">Kodecentreret harness (Traditionelt)</span>
@@ -317,7 +317,7 @@ Prompt &mdash;&gt; [ Designspecifikation & systemkontrakter ] &mdash;&gt; [ Arki
 
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-sm flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">Enterprise-parathed</h4>
+<h3 class="text-sm font-bold text-gray-900">Enterprise-parathed</h3>
 </div>
 <div class="flex flex-col gap-1">
 <span class="text-[10px] font-bold text-gray-400 uppercase tracking-wider">Kodecentreret harness (Traditionelt)</span>

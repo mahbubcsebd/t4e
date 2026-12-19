@@ -21,7 +21,7 @@ hideThumbnail: true
 <li>Zij zien alleen de projecten waarvan zij eigenaar zijn of waartoe u hun toegang verleent.</li>
 </ul>
 
-<p class="mt-4">Gebruik bedrijfsgebruikers voor uw eigen team: ontwikkelaars, ontwerpers, testers en bedrijfsanalisten. Om extern talent in te huren, gebruikt u de <a href="/nl/marketplace/" class="text-blue-600 hover:underline">Think4Ever Marketplace</a>. Een freelancer die een Marketplace-contract accepteert, wordt automatisch aan dezezelfde gebruikerslijst toegevoegd, met de rol en de projecten uit het contract.</p>
+<p class="mt-4">Gebruik bedrijfsgebruikers voor uw eigen team: ontwikkelaars, ontwerpers, testers en bedrijfsanalisten. Om extern talent in te huren, gebruikt u de <a href="/nl/marketplaces/" class="text-blue-600 hover:underline">Think4Ever Marketplace</a>. Een freelancer die een Marketplace-contract accepteert, wordt automatisch aan dezezelfde gebruikerslijst toegevoegd, met de rol en de projecten uit het contract.</p>
 </section>
 
 <section>

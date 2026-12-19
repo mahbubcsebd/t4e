@@ -3,6 +3,7 @@ title: "Nasıl Yapılır: Anything Uygulamanızı Think4Ever'a Taşıyın"
 seoTitle: "Anything Kapanıyor: Uygulamanızı Think4Ever'a Taşıyın"
 date: "2026-12-10"
 description: "Anything (eski adıyla Create) kapanıyor. Anything uygulamanızı Think4Ever'a taşıyın: dışa aktarın, kendi Neon Postgres veritabanınızı bağlayın, HTTPS ile yayınlayın, ardından burada değiştirmeye ve test etmeye devam edin."
+seoDescription: "Anything (eski adıyla Create) kapanıyor. Uygulamanızı dışa aktarın, kendi Neon Postgres veritabanınızı bağlayın, HTTPS ile yayınlayın ve devam edin."
 author: 'Sunil'
 category: "Taşıma"
 readTime: "10 dk okuma"
@@ -392,4 +393,5 @@ hideThumbnail: true
 </div>
 </details>
 </div>
+<p class="mt-6"><a href="/compare/ai-app-builders/" class="text-blue-600 hover:underline">Think4Ever'ı diğer yapay zekâ uygulama oluşturucularıyla karşılaştırın</a></p>
 </section>

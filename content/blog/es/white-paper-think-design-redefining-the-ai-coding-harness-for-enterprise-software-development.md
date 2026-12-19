@@ -2,6 +2,7 @@
 title: "Libro Blanco: Think Design - Redefiniendo el arnés de código IA para el desarrollo de software empresarial"
 seoTitle: "Lo que falta a tu arnés de código con IA: contexto de diseño"
 description: "El desarrollo con IA desplazó el cuello de botella de escribir sintaxis a gestionar y verificar el contexto. Mira cómo Think Design ancla la ejecución en contratos de diseño."
+seoDescription: "La IA movió el cuello de botella de escribir código a gestionar y verificar el contexto. Mira cómo Think Design guía a los agentes con contratos de diseño."
 date: "18 de abril de 2026"
 readTime: "8 min de lectura"
 category: "Libro blanco"
@@ -247,7 +248,7 @@ Prompt &mdash;&gt; [ Design Specification & System Contracts ] &mdash;&gt; [ Arc
 <div class="grid grid-cols-1 gap-4 md:hidden">
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-sm flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">Primary Interaction Substrate</h4>
+<h3 class="text-sm font-bold text-gray-900">Primary Interaction Substrate</h3>
 </div>
 <div class="flex flex-col gap-1">
 <span class="text-[10px] font-bold text-gray-400 uppercase tracking-wider">Code-Centric Harness (Traditional)</span>
@@ -261,7 +262,7 @@ Prompt &mdash;&gt; [ Design Specification & System Contracts ] &mdash;&gt; [ Arc
 
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-sm flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">Validation Phase</h4>
+<h3 class="text-sm font-bold text-gray-900">Validation Phase</h3>
 </div>
 <div class="flex flex-col gap-1">
 <span class="text-[10px] font-bold text-gray-400 uppercase tracking-wider">Code-Centric Harness (Traditional)</span>
@@ -275,7 +276,7 @@ Prompt &mdash;&gt; [ Design Specification & System Contracts ] &mdash;&gt; [ Arc
 
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-sm flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">Architectural Coherence</h4>
+<h3 class="text-sm font-bold text-gray-900">Architectural Coherence</h3>
 </div>
 <div class="flex flex-col gap-1">
 <span class="text-[10px] font-bold text-gray-400 uppercase tracking-wider">Code-Centric Harness (Traditional)</span>
@@ -289,7 +290,7 @@ Prompt &mdash;&gt; [ Design Specification & System Contracts ] &mdash;&gt; [ Arc
 
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-sm flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">Refactorización Efficiency</h4>
+<h3 class="text-sm font-bold text-gray-900">Refactorización Efficiency</h3>
 </div>
 <div class="flex flex-col gap-1">
 <span class="text-[10px] font-bold text-gray-400 uppercase tracking-wider">Code-Centric Harness (Traditional)</span>
@@ -303,7 +304,7 @@ Prompt &mdash;&gt; [ Design Specification & System Contracts ] &mdash;&gt; [ Arc
 
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-sm flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">Token Efficiency</h4>
+<h3 class="text-sm font-bold text-gray-900">Token Efficiency</h3>
 </div>
 <div class="flex flex-col gap-1">
 <span class="text-[10px] font-bold text-gray-400 uppercase tracking-wider">Code-Centric Harness (Traditional)</span>
@@ -317,7 +318,7 @@ Prompt &mdash;&gt; [ Design Specification & System Contracts ] &mdash;&gt; [ Arc
 
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-sm flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">Enterprise Readiness</h4>
+<h3 class="text-sm font-bold text-gray-900">Enterprise Readiness</h3>
 </div>
 <div class="flex flex-col gap-1">
 <span class="text-[10px] font-bold text-gray-400 uppercase tracking-wider">Code-Centric Harness (Traditional)</span>

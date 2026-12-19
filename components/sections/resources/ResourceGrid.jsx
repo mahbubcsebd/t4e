@@ -244,6 +244,42 @@ export default function ResourceGrid() {
                     </a>
                   </div>
                 </div>
+
+                {/* Guide 4: How to use the Marketplace */}
+                <div className="shadow-sm relative bg-card/80 backdrop-blur-xl border border-border/60 rounded-xl overflow-hidden hover:border-primary/50 transition-all duration-500 hover:shadow-2xl hover:shadow-primary/10 flex flex-col justify-between group translate-y-0 hover:-translate-y-1">
+                  <div className="absolute inset-0 bg-gradient-to-br from-primary/5 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 pointer-events-none"></div>
+
+                  <div className="relative w-full h-44 overflow-hidden bg-muted">
+                    <Image
+                      src="/images/tutorials/think4ever-marketplace/marketplace-1.jpg"
+                      alt={t('nav.tutorialsMenu.howToUseMarketplace.title')}
+                      fill
+                      className="object-cover group-hover:scale-105 transition-transform duration-500"
+                      sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
+                    />
+                  </div>
+
+                  <div className="relative z-10 flex flex-col h-full p-6 sm:p-8">
+                    <div>
+                      <span className="text-[10px] font-extrabold text-foreground bg-muted px-3 py-1 rounded-full uppercase tracking-wider inline-block mb-4 border border-border">
+                        {t('resourcesPage.blueprintType')}
+                      </span>
+                      <h3 className="text-lg font-bold text-foreground mb-3 group-hover:text-primary transition-colors duration-300">
+                        {t('nav.tutorialsMenu.howToUseMarketplace.title')}
+                      </h3>
+                      <p className="text-sm text-muted-foreground mb-8 leading-relaxed">
+                        {t('nav.tutorialsMenu.howToUseMarketplace.desc')}
+                      </p>
+                    </div>
+                    <a
+                      href={localizeHref("/tutorials/how-to-use-the-marketplace/")}
+                      className="mt-auto inline-flex items-center gap-2 text-sm font-bold text-primary hover:text-primary/80 transition-colors w-max"
+                    >
+                      <BookOpen className="w-4 h-4" />
+                      <span>{t('resourcesPage.blueprintLink')}</span>
+                    </a>
+                  </div>
+                </div>
               </div>
             </div>
 

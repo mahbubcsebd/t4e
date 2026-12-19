@@ -247,7 +247,7 @@ Kehote &mdash;&gt; [ Suunnittelumääritys ja järjestelmäsopimukset ] &mdash;&
 <div class="grid grid-cols-1 gap-4 md:hidden">
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-sm flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">Ensisijainen vuorovaikutuspinta</h4>
+<h3 class="text-sm font-bold text-gray-900">Ensisijainen vuorovaikutuspinta</h3>
 </div>
 <div class="flex flex-col gap-1">
 <span class="text-[10px] font-bold text-gray-400 uppercase tracking-wider">Koodikeskeiset valjaat (perinteinen)</span>
@@ -261,7 +261,7 @@ Kehote &mdash;&gt; [ Suunnittelumääritys ja järjestelmäsopimukset ] &mdash;&
 
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-sm flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">Validointivaihe</h4>
+<h3 class="text-sm font-bold text-gray-900">Validointivaihe</h3>
 </div>
 <div class="flex flex-col gap-1">
 <span class="text-[10px] font-bold text-gray-400 uppercase tracking-wider">Koodikeskeiset valjaat (perinteinen)</span>
@@ -275,7 +275,7 @@ Kehote &mdash;&gt; [ Suunnittelumääritys ja järjestelmäsopimukset ] &mdash;&
 
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-sm flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">Arkkitehtoninen johdonmukaisuus</h4>
+<h3 class="text-sm font-bold text-gray-900">Arkkitehtoninen johdonmukaisuus</h3>
 </div>
 <div class="flex flex-col gap-1">
 <span class="text-[10px] font-bold text-gray-400 uppercase tracking-wider">Koodikeskeiset valjaat (perinteinen)</span>
@@ -289,7 +289,7 @@ Kehote &mdash;&gt; [ Suunnittelumääritys ja järjestelmäsopimukset ] &mdash;&
 
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-sm flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">Refaktoroinnin tehokkuus</h4>
+<h3 class="text-sm font-bold text-gray-900">Refaktoroinnin tehokkuus</h3>
 </div>
 <div class="flex flex-col gap-1">
 <span class="text-[10px] font-bold text-gray-400 uppercase tracking-wider">Koodikeskeiset valjaat (perinteinen)</span>
@@ -303,7 +303,7 @@ Kehote &mdash;&gt; [ Suunnittelumääritys ja järjestelmäsopimukset ] &mdash;&
 
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-sm flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">Token-tehokkuus</h4>
+<h3 class="text-sm font-bold text-gray-900">Token-tehokkuus</h3>
 </div>
 <div class="flex flex-col gap-1">
 <span class="text-[10px] font-bold text-gray-400 uppercase tracking-wider">Koodikeskeiset valjaat (perinteinen)</span>
@@ -317,7 +317,7 @@ Kehote &mdash;&gt; [ Suunnittelumääritys ja järjestelmäsopimukset ] &mdash;&
 
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-sm flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">Yritysvalmius</h4>
+<h3 class="text-sm font-bold text-gray-900">Yritysvalmius</h3>
 </div>
 <div class="flex flex-col gap-1">
 <span class="text-[10px] font-bold text-gray-400 uppercase tracking-wider">Koodikeskeiset valjaat (perinteinen)</span>

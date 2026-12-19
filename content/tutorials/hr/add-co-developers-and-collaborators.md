@@ -21,7 +21,7 @@ hideThumbnail: true
 <li>Vide samo projekte koje sami posjeduju ili koje im vi dodijelite.</li>
 </ul>
 
-<p class="mt-4">Korisnike tvrtke koristite za vlastiti tim: programere, dizajnere, testere i poslovne analitičare. Za angažiranje vanjskih stručnjaka koristite <a href="/hr/marketplace/" class="text-blue-600 hover:underline">Think4Ever Marketplace</a>. Freelancer koji prihvati ugovor na Marketplaceu automatski se dodaje na isti popis korisnika, s ulogom i projektima navedenima u ugovoru.</p>
+<p class="mt-4">Korisnike tvrtke koristite za vlastiti tim: programere, dizajnere, testere i poslovne analitičare. Za angažiranje vanjskih stručnjaka koristite <a href="/hr/marketplaces/" class="text-blue-600 hover:underline">Think4Ever Marketplace</a>. Freelancer koji prihvati ugovor na Marketplaceu automatski se dodaje na isti popis korisnika, s ulogom i projektima navedenima u ugovoru.</p>
 </section>
 
 <section>

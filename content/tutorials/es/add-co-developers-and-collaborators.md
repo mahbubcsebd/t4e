@@ -1,5 +1,6 @@
 ---
 title: 'Cómo: Agregar Co-desarrolladores y Colaboradores a tu Proyecto'
+seoTitle: "Cómo agregar codesarrolladores y colaboradores a tu proyecto"
 date: '2026-10-08'
 description: 'Aprende cómo agregar miembros del equipo a tu cuenta Think4Ever como usuarios de la empresa con roles específicos y acceso a proyectos.'
 author: 'Sunil'
@@ -21,7 +22,7 @@ hideThumbnail: true
 <li>Solo ven los proyectos que poseen o a los que se les otorga acceso.</li>
 </ul>
 
-<p class="mt-4">Utiliza los usuarios de la empresa para tu propio equipo: desarrolladores, diseñadores, probadores y analistas de negocios. Para contratar talento externo, utiliza el <a href="/es/marketplace/" class="text-blue-600 hover:underline">Mercado de Think4Ever</a>. Un freelancer que acepta un contrato en el Mercado se agrega automáticamente a esta misma lista de usuarios, con el rol y los proyectos establecidos en el contrato.</p>
+<p class="mt-4">Utiliza los usuarios de la empresa para tu propio equipo: desarrolladores, diseñadores, probadores y analistas de negocios. Para contratar talento externo, utiliza el <a href="/es/marketplaces/" class="text-blue-600 hover:underline">Mercado de Think4Ever</a>. Un freelancer que acepta un contrato en el Mercado se agrega automáticamente a esta misma lista de usuarios, con el rol y los proyectos establecidos en el contrato.</p>
 </section>
 
 <section>

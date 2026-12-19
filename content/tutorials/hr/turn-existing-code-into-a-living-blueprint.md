@@ -1,5 +1,6 @@
 ---
 title: "Kako pretvoriti postojeći kod u živi nacrt"
+date: '2026-10-10'
 description: "Saznajte kako Think4Ever analizira vaš postojeći repozitorij i izrađuje cjelovit skup dizajnerskih artefakata koji ostaje usklađen s kodom."
 ---
 

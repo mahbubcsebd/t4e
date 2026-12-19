@@ -99,6 +99,8 @@
     "docs": "Documentație",
     "faq": "Întrebări frecvente",
     "faqDesc": "Întrebări frecvente.",
+    "compare": "Comparați constructorii de aplicații AI",
+    "compareDesc": "Think4Ever alături de Lovable, Bolt, Replit și alții.",
     "tutorialsBack": "Înapoi la tutoriale",
     "recommendedTutorials": "Tutoriale recomandate",
     "pricing": "Prețuri",
@@ -147,6 +149,10 @@
         "desc": "Aduceți codul Emergent în platforma Think4Ever"
       },
       "title": "Tutoriale",
+      "howToUseMarketplace": {
+        "title": "Cum se folosește Marketplace",
+        "desc": "Angajați freelanceri sau găsiți proiecte, pas cu pas."
+      },
       "designInThink": {
         "title": "Proiectați în Think, programați în Claude",
         "desc": "Conectați Claude Code și construiți-vă proiectul"
@@ -196,7 +202,7 @@
     "eyebrow": "Codul vechi sau codul generat de AI creează puncte oarbe pe care nimeni nu le vede.",
     "titlePrefix": "Înțelegeți sistemul. ",
     "titleHighlight": "Modificați-l cu încredere.",
-    "subtitle": "Transformați un codebase într-o hartă a sistemului, comună și ușor de revizuit, în câteva minute — apoi păstrați fiecare modificare aliniată cu intenția business.",
+    "subtitle": "Dezvoltare bazată pe specificații, pornind de la un blueprint viu: transformați un codebase într-o hartă a sistemului, comună și ușor de revizuit, în câteva minute, apoi păstrați fiecare modificare aliniată cu intenția business.",
     "ctaPrimary": "Analizați un proiect →",
     "ctaSecondary": "Vedeți demonstrația ↗",
     "micro": "Fără card bancar · Păstrați instrumentele de programare existente",
@@ -378,7 +384,7 @@
   },
   "howItWorks": {
     "eyebrow": "Cum funcționează",
-    "title": "Conectați. Revizuiți.",
+    "title": "Dezvoltare bazată pe specificații: conectați, revizuiți,",
     "step1Num": "PASUL 1",
     "step1Title": "Conectați",
     "step1Desc": "Legați un repository sau încărcați un proiect.",
@@ -388,7 +394,7 @@
     "step3Num": "PASUL 3",
     "step3Title": "Modificați",
     "step3Desc": "Construiți în Think4Ever sau duceți contextul aprobat în agentul dumneavoastră de programare.",
-    "titleHighlight": "Modificați."
+    "titleHighlight": "modificați."
   },
   "demo": {
     "eyebrow": "Vedeți produsul",
@@ -460,20 +466,20 @@
     ],
     "ctaTitle": "Începeți cu un singur proiect real.",
     "ctaSubtitle": "Vedeți sistemul din spatele codului înainte de a cere unui agent să-l modifice.",
-    "metaTitle": "Cum funcționează Think4Ever — de la cod sau intenție la blueprint viu",
-    "metaDesc": "Vedeți cum Think4Ever leagă codul de design: porniți de la un codebase existent sau de la intenția de business, creați un blueprint viu și ghidați cu precizie modificările făcute de AI."
+    "metaTitle": "Cum funcționează Think4Ever: de la cod la blueprint viu",
+    "metaDesc": "Porniți de la cod existent sau de la intenția de business, creați un blueprint viu și ghidați cu precizie modificările făcute de AI."
   },
   "codeToDesignPage": {
-    "metaTitle": "Vizualizați orice codebase: diagrame de arhitectură din cod | Think4Ever",
-    "metaDesc": "Importați un repository și primiți o hartă mereu actualizată a arhitecturii, dependențelor, fluxurilor de lucru și regulilor de business. Înțelegeți orice codebase în câteva minute.",
+    "metaTitle": "Diagrame de arhitectură din cod pentru orice codebase",
+    "metaDesc": "Importați un repository și primiți o hartă mereu actualizată a arhitecturii, dependențelor, fluxurilor și regulilor de business, în câteva minute.",
     "heroEyebrow": "Cod → Design",
     "heroTitlePrefix": "Înțelegeți și vizualizați orice codebase ",
     "heroTitleHighlight": "în câteva minute.",
-    "heroSubtitle": "Transformați fișierele într-o hartă comună a sistemului — arhitectură, fluxuri de lucru, dependențe și reguli de business — înainte ca cineva să modifice codul.",
+    "heroSubtitle": "Generați diagrame de arhitectură din cod: transformați fișierele într-o hartă comună a sistemului — arhitectură, fluxuri de lucru, dependențe și reguli de business — înainte ca cineva să modifice codul.",
     "heroCtaPrimary": "Începeți gratuit →",
     "heroCtaSecondary": "Vedeți demonstrația produsului ↗",
     "seeSystemEyebrow": "Vedeți sistemul",
-    "seeSystemTitle": "Vedeți sistemul — nu încă un rezumat al codului.",
+    "seeSystemTitle": "Vedeți sistemul în diagrame de arhitectură vii, nu încă un rezumat al codului.",
     "seeSystemSubtitle": "Think4Ever leagă structura și comportamentul răspândite în repository într-un singur model ușor de revizuit.",
     "seeSystemLinkText": "Aflați ce ar trebui să arate o vizualizare eficientă a unui codebase",
     "seeSystemList": [
@@ -506,16 +512,16 @@
     "coherenceObjectiveTag": "Obiectiv aprobat",
     "coherenceObjective": "Rambursările rămân ușor de revizuit și vizibile pentru client.",
     "coherenceBadge": "Blueprint aprobat",
-    "metaTitle": "Dezvoltare bazată pe specificații pentru Claude Code, Codex și Cursor | Think4Ever",
+    "metaTitle": "Dezvoltare bazată pe specificații cu Claude Code și Codex",
     "metaDesc": "Transformați intenția de business aprobată într-o specificație vie, apoi construiți cu Think4Ever sau cu propriul agent de programare prin Think MCP.",
     "heroEyebrow": "Design → Cod",
     "heroTitlePrefix": "Transformați intenția aprobată în ",
     "heroTitleHighlight": "implementare coerentă.",
-    "heroSubtitle": "Definiți ce trebuie să fie adevărat, revizuiți împreună cu cei care răspund de aceasta, apoi construiți cu un context comun.",
+    "heroSubtitle": "Dezvoltare bazată pe specificații pentru echipe: definiți ce trebuie să fie adevărat, revizuiți împreună cu cei care răspund de aceasta, apoi construiți cu un context comun.",
     "heroCtaPrimary": "Începeți gratuit →",
     "heroCtaSecondary": "Vedeți demonstrația produsului ↗",
     "coherenceEyebrow": "Coerență",
-    "coherenceTitle": "Agenții au nevoie de mai mult decât un prompt.",
+    "coherenceTitle": "Dezvoltarea bazată pe specificații le oferă agenților mai mult decât un prompt.",
     "coherenceSubtitle": "Oferiți-le reguli aprobate, relații și criterii de acceptare înainte de începerea implementării.",
     "coherenceList": [
       "Revizuiți obiectivele și regulile de business",
@@ -538,7 +544,7 @@
     "ctaSubtitle": "Începeți cu obiectivul. Revizuiți blueprintul. Apoi construiți."
   },
   "integrationsPage": {
-    "metaTitle": "Integrări — Think4Ever MCP, agenți de programare și instrumente pentru dezvoltatori",
+    "metaTitle": "Integrări Think4Ever: MCP, agenți de programare, instrumente",
     "metaDesc": "Duceți contextul de sistem revizuit din Think4Ever în Claude Code, Codex, Cursor, Windsurf și alte instrumente compatibile MCP.",
     "heroEyebrow": "Integrări",
     "heroTitlePrefix": "Oferiți fiecărui agent de programare ",
@@ -721,8 +727,8 @@
     "close": "Închideți"
   },
   "pricingPage": {
-    "metaTitle": "Prețuri Think4Ever — fără abonament, plătiți pentru ce folosiți",
-    "metaDesc": "Prețuri Think4Ever: începeți gratuit, fără abonament. 90 de credite pe lună pentru fiecare proiect păstrat, plus AI-ul pe care îl folosiți. Think New pentru utilizatori singuri, Think Big pentru până la 25 de persoane.",
+    "metaTitle": "Prețuri Think4Ever: fără abonament, plătiți ce folosiți",
+    "metaDesc": "Prețuri Think4Ever: începeți gratuit, fără abonament. 90 de credite pe lună per proiect păstrat, plus AI-ul folosit. Individual sau până la 25 de persoane.",
     "heroEyebrow": "Prețuri",
     "heroTitlePrefix": "Începeți cu proiectul de care ",
     "heroTitleHighlight": "vă este teamă să vă atingeți",
@@ -1121,10 +1127,10 @@
   },
   "marketplacesPage": {
     "metaTitle": "Think4Ever Marketplace: piața de externalizare pentru era AI",
-    "metaDesc": "Locul în care freelancerii și companiile care folosesc AI își duc munca la capăt. Externalizați o sarcină sau un proiect întreg și primiți propuneri evaluate de AI."
+    "metaDesc": "Externalizați o sarcină sau un proiect întreg către freelanceri care lucrează cu AI și primiți propuneri evaluate automat."
   },
   "faqPage": {
-    "metaTitle": "FAQ Think4Ever — blueprinturi vii, înțelegerea codului și MCP",
+    "metaTitle": "Întrebări frecvente Think4Ever: blueprinturi vii și MCP",
     "metaDesc": "Răspunsuri despre blueprinturile vii Think4Ever, Cod → Design, Design → Cod, analiza impactului modificărilor, agenții de programare, MCP și primii pași.",
     "heroEyebrow": "Întrebări frecvente",
     "heroTitlePrefix": "Răspunsuri ",
@@ -1235,8 +1241,8 @@
   },
   "securityPage": {
     "evalContactBtn": "Contactați Think4Ever",
-    "metaTitle": "Încredere și securitate Think4Ever: context agentic controlat",
-    "metaDesc": "Verificați accesul la repository, păstrați oamenii în bucla deciziilor, alegeți-vă instrumentele de programare și discutați despre implementarea privată pentru medii enterprise.",
+    "metaTitle": "Încredere și securitate Think4Ever: context controlat",
+    "metaDesc": "Verificați accesul la repository, păstrați oamenii în procesul decizional, alegeți-vă instrumentele și discutați implementarea privată.",
     "heroEyebrow": "Încredere și securitate",
     "heroTitlePrefix": "Controlați ce știu agenții ",
     "heroTitleHighlight": "înainte să modifice codul.",
@@ -1347,7 +1353,7 @@
     "successMsg": "Am primit mesajul dumneavoastră și vă vom răspunde în curând.",
     "okay": "OK",
     "metaTitle": "Contact - Think4Ever",
-    "metaDesc": "Contactați Think4Ever pentru a discuta despre înțelegerea codului, blueprinturi vii, analiza impactului modificărilor și contextul comun pentru oameni și agenți de programare."
+    "metaDesc": "Discutați cu Think4Ever despre înțelegerea codului, blueprinturi vii, analiza impactului și contextul comun pentru oameni și agenți de programare."
   },
   "privacyPolicyPage": {
     "metaTitle": "Politica de confidențialitate - Think4Ever",
@@ -1491,8 +1497,8 @@
     "okay": "OK"
   },
   "layout": {
-    "metaTitle": "Think4Ever: dezvoltare AI bazată pe specificații și hărți vii ale codebase-ului",
-    "metaDesc": "Transformați ideea sau codul existent într-un blueprint viu: arhitectură, fluxuri de lucru și reguli pe care le urmează agenții dumneavoastră de programare AI. Funcționează cu Claude Code, Codex și Cursor. Începeți gratuit.",
+    "metaTitle": "Think4Ever: dezvoltare AI bazată pe specificații",
+    "metaDesc": "Transformați ideea sau codul într-un blueprint viu pe care îl urmează agenții de programare. Cu Claude Code, Codex și Cursor. Începeți gratuit.",
     "breadcrumbHome": "Acasă"
   },
   "notFoundPage": {
@@ -1823,28 +1829,28 @@
     }
   },
   "showcasePage": {
-    "metaTitle": "Construit cu Think4Ever: aplicații create de comunitatea noastră | Think4Ever",
-    "metaDesc": "Descoperiți aplicațiile construite de oameni pe Think4Ever: sănătate, educație, business și altele. Încercați-le live, vedeți cum au fost create și trimiteți-o pe a dumneavoastră."
+    "metaTitle": "Construit cu Think4Ever: aplicațiile comunității noastre",
+    "metaDesc": "Descoperiți aplicații construite pe Think4Ever: sănătate, educație, business și altele. Încercați-le live și trimiteți-o pe a dumneavoastră."
   },
   "customersPage": {
     "metaTitle": "Povești ale clienților | Think4Ever",
     "metaDesc": "Cum folosesc firmele de consultanță, fondatorii, companiile mari și echipele de securitate Think4Ever pentru a proiecta înainte de a construi.",
     "stories": {
       "ey": {
-        "metaTitle": "Cum construiește EY Caribbean aplicații coerente mai repede | Poveste de client",
-        "metaDesc": "EY Caribbean folosește Think4Ever pentru a livra software clienților, ducând intenția de business, politicile și criteriile de acceptare de la prima discuție până la codul lansat."
+        "metaTitle": "Cum construiește EY Caribbean aplicații coerente mai repede",
+        "metaDesc": "EY Caribbean folosește Think4Ever pentru a duce intenția de business, politicile și criteriile de acceptare de la prima discuție la codul lansat."
       },
       "insignianHomes": {
-        "metaTitle": "Cum își înlocuiește Insignian Homes aplicațiile SaaS cu un CRM propriu | Poveste de client",
-        "metaDesc": "Exportatorul de textile pentru casă Insignian Homes folosește Think4Ever pentru a construi intern versiuni ale aplicațiilor SaaS, începând cu CRM-ul, pentru a reduce costurile de abonament și dispersia SaaS."
+        "metaTitle": "Insignian Homes înlocuiește SaaS-ul cu un CRM propriu",
+        "metaDesc": "Exportatorul de textile Insignian Homes construiește cu Think4Ever versiuni proprii ale aplicațiilor SaaS, începând cu CRM-ul, și reduce costurile."
       },
       "securityIncidentResponse": {
-        "metaTitle": "De la zero documentație la pregătire pentru incidente cu Think4Ever | Poveste de client",
-        "metaDesc": "Dezvoltatorul și analistul de securitate Jake Williams folosește Think4Ever pentru a genera diagrame de arhitectură, de flux al utilizatorilor și de flux al datelor direct din codebase."
+        "metaTitle": "De la zero documentație la pregătire pentru incidente",
+        "metaDesc": "Analistul de securitate Jake Williams generează cu Think4Ever diagrame de arhitectură, de fluxuri și de date direct din codebase."
       },
       "yogifi": {
-        "metaTitle": "Cum și-a construit YogiFi portalul pentru instructori cu Think4Ever | Poveste de client",
-        "metaDesc": "Cu resurse limitate, fondatorul YogiFi a folosit Think4Ever pentru a proiecta portalul Smart Yoga pentru instructori și a-l duce de la cerințe la cod, testare și implementare."
+        "metaTitle": "Cum și-a construit YogiFi portalul cu Think4Ever",
+        "metaDesc": "Cu resurse limitate, fondatorul YogiFi a dus portalul pentru instructori de la cerințe la cod, testare și implementare cu Think4Ever."
       }
     }
   },
@@ -2254,5 +2260,10 @@
     "changeLanguage": "Schimbați limba în {language}",
     "closeMenu": "Închideți meniul",
     "openMenu": "Deschideți meniul"
+  },
+  "langBanner": {
+    "text": "Think4Ever este disponibil în română.",
+    "action": "Vedeți în română",
+    "dismiss": "Închideți"
   }
 }

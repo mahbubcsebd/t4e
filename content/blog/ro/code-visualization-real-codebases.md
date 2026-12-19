@@ -1,6 +1,7 @@
 ---
 title: "Vizualizarea codului pentru baze de cod reale"
 description: "Aflați cum ajută hărțile de structură, graficele de dependențe, urmele de execuție și vederile de arhitectură echipele să înțeleagă și să modifice în siguranță baze de cod reale."
+seoDescription: "Hărți de structură, grafuri de dependențe, urme de execuție și vederi de arhitectură: cum ajută echipele să modifice în siguranță cod real."
 date: "26 august 2026"
 readTime: "12 min de citit"
 category: "Inginerie și arhitectură"
@@ -178,27 +179,27 @@ hideThumbnail: true
 
 <div class="space-y-6">
   <div>
-    <h4 class="font-bold text-gray-900 mb-2">Ce este vizualizarea codului?</h4>
+    <h3 class="font-bold text-gray-900 mb-2">Ce este vizualizarea codului?</h3>
     <p>Vizualizarea codului este reprezentarea structurii, a dependențelor, a comportamentului sau a arhitecturii unui software ca model vizual care poate fi inspectat. Poate include hărți de fișiere, grafice de dependențe, grafice de apeluri, urme de execuție, diagrame de secvență și vederi de arhitectură de nivel mai înalt.</p>
   </div>
   <div>
-    <h4 class="font-bold text-gray-900 mb-2">Care este cea mai bună metodă de a vizualiza o bază de cod mare?</h4>
+    <h3 class="font-bold text-gray-900 mb-2">Care este cea mai bună metodă de a vizualiza o bază de cod mare?</h3>
     <p>Începeți cu o întrebare precisă și o zonă delimitată a sistemului. Folosiți vederi stratificate, cu căutare, filtrare și detaliere progresivă. Evitați să încărcați fiecare fișier și fiecare muchie într-un singur graf; completitudinea fără ierarhie creează, de obicei, zgomot.</p>
   </div>
   <div>
-    <h4 class="font-bold text-gray-900 mb-2">Care este diferența dintre un graf al codului și o diagramă de arhitectură?</h4>
+    <h3 class="font-bold text-gray-900 mb-2">Care este diferența dintre un graf al codului și o diagramă de arhitectură?</h3>
     <p>Un graf al codului derivă, de obicei, relațiile din detalii de implementare, precum importuri, apeluri sau pachete. O diagramă de arhitectură pune accent pe responsabilități și limite la un nivel mai înalt. Cele două sunt cel mai utile atunci când cititorul poate trece de la una la cealaltă.</p>
   </div>
   <div>
-    <h4 class="font-bold text-gray-900 mb-2">Se pot menține vizualizările bazei de cod actualizate automat?</h4>
+    <h3 class="font-bold text-gray-900 mb-2">Se pot menține vizualizările bazei de cod actualizate automat?</h3>
     <p>Vederile generate pot fi reîmprospătate din cod, configurație sau dovezi de la rulare, dar „actual” înseamnă și claritate privind revizia sursei și ultima revizuire. Intenția de business și limitele sistemului pot necesita în continuare confirmare umană.</p>
   </div>
   <div>
-    <h4 class="font-bold text-gray-900 mb-2">Poate vizualizarea codului să îmbunătățească rezultatele programării cu AI?</h4>
+    <h3 class="font-bold text-gray-900 mb-2">Poate vizualizarea codului să îmbunătățească rezultatele programării cu AI?</h3>
     <p>Poate ajuta atunci când vizualizarea face parte dintr-un context structurat și revizuit, la care are acces instrumentul AI. O imagine statică nu este suficientă; agenții au nevoie de relații trasabile, de reguli relevante și de capacitatea de a prelua contextul potrivit sarcinii.</p>
   </div>
   <div>
-    <h4 class="font-bold text-gray-900 mb-2">Ce ar trebui să arate un instrument de vizualizare a bazei de cod înainte de o modificare?</h4>
+    <h3 class="font-bold text-gray-900 mb-2">Ce ar trebui să arate un instrument de vizualizare a bazei de cod înainte de o modificare?</h3>
     <p>Cel puțin componenta relevantă, dependențele ei din amonte și din aval, fluxul de lucru modificat și testele sau regulile care definesc comportamentul corect. Vederea exactă depinde de modificare.</p>
   </div>
 </div>

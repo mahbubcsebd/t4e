@@ -1,6 +1,7 @@
 ---
 title: "Blueprintul la treabă"
 description: "Cum folosiți artefactele de design generate de Think4Ever, pe faze ale ciclului de dezvoltare și pe roluri: cerințe, fluxuri, reguli, date, arhitectură, designuri UI și rapoarte de pregătire."
+seoDescription: "Cum folosiți artefactele de design Think4Ever pe faze și roluri: cerințe, fluxuri, reguli, date, arhitectură, UI și rapoarte de pregătire."
 category: "Design și construire"
 readTime: "8 min de citit"
 hideThumbnail: true

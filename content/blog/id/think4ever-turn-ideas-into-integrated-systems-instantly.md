@@ -1,5 +1,6 @@
 ---
 title: "Think4Ever - Ubah Ide menjadi Sistem Terintegrasi. Secara Instan"
+seoTitle: "Think4Ever: Ubah Ide Menjadi Sistem Terintegrasi"
 description: "Think4Ever mengatasi masalah pergeseran arsitektur melalui protokol \"Design-First\" yang memformalkan arsitektur sistem dan kontrak data sejak awal."
 date: "20 Maret 2026"
 readTime: "9 menit baca"
@@ -63,22 +64,22 @@ image: "/images/blog/ideas-integrated-systems-thumbnail.jpg"
 <p>Think4Ever berfungsi sebagai tim rekayasa AI yang sepenuhnya terorkestrasi di berbagai segmen:</p>
 <ul class="space-y-6 mt-6">
 <li>
-<h4 class="font-bold text-gray-900">Pengguna Individu ("Vibe Coding")</h4>
+<h3 class="font-bold text-gray-900">Pengguna Individu ("Vibe Coding")</h3>
 <p>Pembuatan berkecepatan tinggi dari ide berbahasa alami hingga menjadi aplikasi berjalan.</p>
 <p class="text-sm italic text-gray-500">Contoh: Membangun aplikasi kebugaran dengan pembuatan backend otomatis.</p>
 </li>
 <li>
-<h4 class="font-bold text-gray-900">Manajer Produk</h4>
+<h3 class="font-bold text-gray-900">Manajer Produk</h3>
 <p>Pembuatan prototipe fungsional langsung dari kebutuhan bisnis untuk memvalidasi alur tanpa sprint rekayasa.</p>
 <p class="text-sm italic text-gray-500">Contoh: Mendemonstrasikan fitur hadiah loyalitas langsung lengkap dengan model data yang berfungsi.</p>
 </li>
 <li>
-<h4 class="font-bold text-gray-900">Usaha Kecil</h4>
+<h3 class="font-bold text-gray-900">Usaha Kecil</h3>
 <p>Mengotomatiskan proses inti dengan beban tambahan minimal.</p>
 <p class="text-sm italic text-gray-500">Contoh: Otomatisasi penerimaan prospek properti yang menghubungkan formulir web ke API internal.</p>
 </li>
 <li>
-<h4 class="font-bold text-gray-900">Konsultasi &amp; Agensi</h4>
+<h3 class="font-bold text-gray-900">Konsultasi &amp; Agensi</h3>
 <p>Mesin yang dapat diskalakan untuk menyerahkan solusi kustom kompleks dengan margin lebih tinggi.</p>
 <p class="text-sm italic text-gray-500">Contoh: Menangani pekerjaan arsitektur berat untuk sistem inventaris ritel kustom.</p>
 </li>

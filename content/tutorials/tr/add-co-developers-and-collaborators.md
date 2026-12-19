@@ -1,5 +1,6 @@
 ---
 title: "Nasıl Yapılır: Projenize Ortak Geliştirici ve İş Birlikçi Ekleyin"
+seoTitle: "Projenize Ortak Geliştirici ve İş Birlikçi Ekleyin"
 date: "2026-10-08"
 description: "Ekip üyelerini Think4Ever hesabınıza belirli roller ve proje erişimiyle şirket kullanıcıları olarak nasıl ekleyeceğinizi öğrenin."
 author: 'Sunil'
@@ -21,7 +22,7 @@ hideThumbnail: true
 <li>Yalnızca sahibi oldukları veya sizin onlara verdiğiniz projeleri görürler.</li>
 </ul>
 
-<p class="mt-4">Şirket kullanıcılarını kendi ekibiniz için kullanın: geliştiriciler, tasarımcılar, test uzmanları ve iş analistleri. Dışarıdan yetenek işe almak için şunu kullanın: <a href="/tr/marketplace/" class="text-blue-600 hover:underline">Think4Ever Marketplace</a>. Bir Marketplace sözleşmesini kabul eden serbest çalışan, sözleşmede belirlenen rol ve projelerle bu kullanıcı listesine otomatik olarak eklenir.</p>
+<p class="mt-4">Şirket kullanıcılarını kendi ekibiniz için kullanın: geliştiriciler, tasarımcılar, test uzmanları ve iş analistleri. Dışarıdan yetenek işe almak için şunu kullanın: <a href="/tr/marketplaces/" class="text-blue-600 hover:underline">Think4Ever Marketplace</a>. Bir Marketplace sözleşmesini kabul eden serbest çalışan, sözleşmede belirlenen rol ve projelerle bu kullanıcı listesine otomatik olarak eklenir.</p>
 </section>
 
 <section>

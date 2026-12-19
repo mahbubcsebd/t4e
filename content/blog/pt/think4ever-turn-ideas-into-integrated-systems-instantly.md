@@ -63,22 +63,22 @@ image: "/images/blog/ideas-integrated-systems-thumbnail.jpg"
 <p>A Think4Ever atua como uma equipe completa e orquestrada de engenharia de IA em diferentes segmentos:</p>
 <ul class="space-y-6 mt-6">
 <li>
-<h4 class="font-bold text-gray-900">Usuários Individuais ("Vibe Coding")</h4>
+<h3 class="font-bold text-gray-900">Usuários Individuais ("Vibe Coding")</h3>
 <p>Criação em alta velocidade de ideias em linguagem natural até aplicações em execução.</p>
 <p class="text-sm italic text-gray-500">Exemplo: construir um app de fitness com geração automatizada de backend.</p>
 </li>
 <li>
-<h4 class="font-bold text-gray-900">Gerentes de Produto</h4>
+<h3 class="font-bold text-gray-900">Gerentes de Produto</h3>
 <p>Prototipação funcional diretamente a partir de requisitos de negócio para validar fluxos sem depender de sprints de engenharia.</p>
 <p class="text-sm italic text-gray-500">Exemplo: demonstrar um recurso ativo de recompensas e fidelidade com modelo de dados funcional.</p>
 </li>
 <li>
-<h4 class="font-bold text-gray-900">Pequenas Empresas</h4>
+<h3 class="font-bold text-gray-900">Pequenas Empresas</h3>
 <p>Automação de processos centrais com mínima sobrecarga operacional.</p>
 <p class="text-sm italic text-gray-500">Exemplo: automação de entrada de leads imobiliários conectando formulários web a APIs internas.</p>
 </li>
 <li>
-<h4 class="font-bold text-gray-900">Consultorias e Agências</h4>
+<h3 class="font-bold text-gray-900">Consultorias e Agências</h3>
 <p>Motor escalável para entregar soluções personalizadas complexas com margens maiores.</p>
 <p class="text-sm italic text-gray-500">Exemplo: assumir o trabalho pesado de arquitetura para sistemas sob medida de estoque no varejo.</p>
 </li>

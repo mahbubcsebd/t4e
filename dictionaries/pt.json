@@ -99,6 +99,8 @@
     "docs": "Documentação",
     "faq": "FAQ",
     "faqDesc": "Perguntas frequentes.",
+    "compare": "Comparar criadores de apps com IA",
+    "compareDesc": "Think4Ever ao lado de Lovable, Bolt, Replit e outros.",
     "tutorialsBack": "Voltar aos Tutoriais",
     "recommendedTutorials": "Tutoriais Recomendados",
     "pricing": "Preços",
@@ -147,6 +149,10 @@
         "desc": "Traga seu código do Emergent para a plataforma Think4Ever"
       },
       "title": "Tutoriais",
+      "howToUseMarketplace": {
+        "title": "Como usar o Marketplace",
+        "desc": "Contrate freelancers ou encontre trabalho, passo a passo."
+      },
       "designInThink": {
         "title": "Projete no Think, Programe no Claude",
         "desc": "Conecte o Claude Code e construa seu projeto"
@@ -196,7 +202,7 @@
     "eyebrow": "Código legado ou gerado por IA cria pontos cegos que ninguém consegue enxergar.",
     "titlePrefix": "Entenda o sistema. ",
     "titleHighlight": "Altere com confiança.",
-    "subtitle": "Transforme uma base de código em um mapa de sistema compartilhado e revisável em minutos — e mantenha cada alteração alinhada à intenção de negócio.",
+    "subtitle": "Desenvolvimento orientado a especificações a partir de um blueprint vivo: transforme uma base de código em um mapa de sistema compartilhado e revisável em minutos, e mantenha cada alteração alinhada à intenção de negócio.",
     "ctaPrimary": "Analisar um projeto →",
     "ctaSecondary": "Assistir à demo ↗",
     "micro": "Sem cartão de crédito · Mantenha suas ferramentas de código atuais",
@@ -321,7 +327,7 @@
   },
   "howItWorks": {
     "eyebrow": "Como funciona",
-    "title": "Conectar. Revisar.",
+    "title": "Desenvolvimento orientado a especificações: conectar, revisar,",
     "step1Num": "ETAPA 1",
     "step1Title": "Conectar",
     "step1Desc": "Vincule um repositório ou envie um projeto.",
@@ -331,7 +337,7 @@
     "step3Num": "ETAPA 3",
     "step3Title": "Alterar",
     "step3Desc": "Construa na Think4Ever ou leve o contexto aprovado para seu agente de código.",
-    "titleHighlight": "Alterar."
+    "titleHighlight": "alterar."
   },
   "demo": {
     "eyebrow": "Veja o produto",
@@ -412,11 +418,11 @@
     "heroEyebrow": "Código → Design",
     "heroTitlePrefix": "Entenda e visualize qualquer base de código ",
     "heroTitleHighlight": "em minutos.",
-    "heroSubtitle": "Transforme arquivos em um mapa compartilhado do sistema — arquitetura, fluxos de trabalho, dependências e regras de negócio — antes que alguém altere o código.",
+    "heroSubtitle": "Gere diagramas de arquitetura a partir do código: transforme arquivos em um mapa compartilhado do sistema — arquitetura, fluxos de trabalho, dependências e regras de negócio — antes que alguém altere o código.",
     "heroCtaPrimary": "Começar grátis →",
     "heroCtaSecondary": "Assistir à demo do produto ↗",
     "seeSystemEyebrow": "Veja o sistema",
-    "seeSystemTitle": "Veja o sistema — não mais um resumo de código.",
+    "seeSystemTitle": "Veja o sistema em diagramas de arquitetura vivos, não em mais um resumo de código.",
     "seeSystemSubtitle": "A Think4Ever conecta a estrutura e o comportamento espalhados pelo repositório em um único modelo revisável.",
     "seeSystemLinkText": "Saiba o que uma visualização eficaz da base de código deve mostrar",
     "seeSystemList": [
@@ -454,11 +460,11 @@
     "heroEyebrow": "Design → Código",
     "heroTitlePrefix": "Transforme intenção aprovada em ",
     "heroTitleHighlight": "implementação coerente.",
-    "heroSubtitle": "Defina o que precisa ser verdadeiro, revise com quem responde pelo negócio e depois construa com contexto compartilhado.",
+    "heroSubtitle": "Desenvolvimento orientado a especificações para equipes: defina o que precisa ser verdadeiro, revise com quem responde pelo negócio e depois construa com contexto compartilhado.",
     "heroCtaPrimary": "Começar grátis →",
     "heroCtaSecondary": "Assistir à demo do produto ↗",
     "coherenceEyebrow": "Coerência",
-    "coherenceTitle": "Agentes precisam de mais do que um prompt.",
+    "coherenceTitle": "O desenvolvimento orientado a especificações dá aos agentes mais do que um prompt.",
     "coherenceSubtitle": "Entregue a eles regras aprovadas, relacionamentos e critérios de aceitação antes de iniciar a implementação.",
     "coherenceList": [
       "Revisar objetivos e regras de negócio",
@@ -2197,5 +2203,10 @@
     "changeLanguage": "Alterar o idioma para {language}",
     "closeMenu": "Fechar menu",
     "openMenu": "Abrir menu"
+  },
+  "langBanner": {
+    "text": "O Think4Ever está disponível em português.",
+    "action": "Ver em português",
+    "dismiss": "Fechar"
   }
 }

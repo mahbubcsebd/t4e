@@ -1,5 +1,6 @@
 import Image from "next/image";
 import { gradientBackground } from "@/lib/showcase/helpers";
+import { webpOf } from "@/lib/optimizedImage";
 
 // App screenshot on the app's own colour, cropped from the top (1280 x 800 source).
 export default function AppShot({
@@ -15,7 +16,7 @@ export default function AppShot({
       style={{ background: gradientBackground(app.gradient) }}
     >
       <Image
-        src={app.image}
+        src={webpOf(app.image)}
         alt={alt}
         width={1280}
         height={800}

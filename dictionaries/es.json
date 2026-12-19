@@ -97,6 +97,8 @@
     "docs": "Docs",
     "faq": "FAQ",
     "faqDesc": "Preguntas frecuentes.",
+    "compare": "Comparar creadores de apps con IA",
+    "compareDesc": "Think4Ever frente a Lovable, Bolt, Replit y otros.",
     "tutorialsBack": "Volver a Tutoriales",
     "recommendedTutorials": "Tutoriales Recomendados",
     "pricing": "Precios",
@@ -145,6 +147,10 @@
         "desc": "Trae tu código de Emergent a la plataforma Think4Ever"
       },
       "title": "Tutoriales",
+      "howToUseMarketplace": {
+        "title": "Cómo usar el Marketplace",
+        "desc": "Contrata freelancers o encuentra trabajo, paso a paso."
+      },
       "designInThink": {
         "title": "Diseñar en Think, Codificar en Claude",
         "desc": "Conecta Claude Code y construye tu proyecto"
@@ -196,7 +202,7 @@
     "eyebrow": "El código heredado o el código generado por IA crea puntos ciegos que nadie puede ver.",
     "titlePrefix": "Entiende el sistema. ",
     "titleHighlight": "Cámbialo con confianza.",
-    "subtitle": "Transforma una base de código en un mapa de sistema compartido y revisable en minutos—luego mantén cada cambio alineado con la intención del negocio.",
+    "subtitle": "Desarrollo guiado por especificaciones con un plano vivo: transforma una base de código en un mapa de sistema compartido y revisable en minutos, luego mantén cada cambio alineado con la intención del negocio.",
     "ctaPrimary": "Analizar un proyecto →",
     "ctaSecondary": "Ver la demostración ↗",
     "micro": "Sin tarjeta de crédito · Conserva tus herramientas de código actuales",
@@ -321,7 +327,7 @@
   },
   "howItWorks": {
     "eyebrow": "Cómo funciona",
-    "title": "Conectar. Revisar. Cambiar.",
+    "title": "Desarrollo guiado por especificaciones: conectar, revisar,",
     "step1Num": "PASO 1",
     "step1Title": "Conectar",
     "step1Desc": "Vincular un repositorio o subir un proyecto.",
@@ -331,7 +337,7 @@
     "step3Num": "PASO 3",
     "step3Title": "Cambiar",
     "step3Desc": "Construir en Think4Ever o llevar el contexto aprobado a tu agente de código.",
-    "titleHighlight": "Cambio."
+    "titleHighlight": "cambiar."
   },
   "demo": {
     "eyebrow": "Ver el producto",
@@ -356,8 +362,8 @@
     "copyright": "© 2026 Think4Ever™"
   },
   "howItWorksPage": {
-    "metaTitle": "Cómo funciona Think4Ever — Del código o intención a un plano vivo",
-    "metaDesc": "Comienza con código existente o un objetivo de negocio. Revisa un plano vivo, luego desarrolla con contexto de sistema compartido en Think4Ever o tu agente de código.",
+    "metaTitle": "Cómo funciona Think4Ever: del código o la intención al plano",
+    "metaDesc": "Empieza con código existente o un objetivo de negocio. Revisa un plano vivo y desarrolla con contexto compartido en Think4Ever o con tu agente de código.",
     "heroEyebrow": "Cómo funciona",
     "heroTitlePrefix": "Del código a la comprensión compartida ",
     "heroTitleHighlight": "al cambio coherente.",
@@ -407,16 +413,16 @@
     "ctaSubtitle": "Mira el sistema detrás del código antes de pedirle a un agente que lo cambie."
   },
   "codeToDesignPage": {
-    "metaTitle": "Visualiza cualquier código: diagramas de arquitectura | Think4Ever",
-    "metaDesc": "Importa un repositorio y obtén un mapa siempre actualizado de tu arquitectura, dependencias, flujos de trabajo y reglas de negocio. Comprende cualquier código en minutos.",
+    "metaTitle": "Diagramas de arquitectura desde el código | Think4Ever",
+    "metaDesc": "Importa un repositorio y obtén un mapa siempre actualizado de su arquitectura, dependencias, flujos de trabajo y reglas de negocio. Entiéndelo en minutos.",
     "heroEyebrow": "Código → Diseño",
     "heroTitlePrefix": "Comprende y visualiza cualquier base de código ",
     "heroTitleHighlight": "en minutos.",
-    "heroSubtitle": "Convierte los archivos en un mapa del sistema compartido: arquitectura, flujos de trabajo, dependencias y reglas de negocio, antes de que alguien cambie el código.",
+    "heroSubtitle": "Genera diagramas de arquitectura desde el código. Convierte los archivos en un mapa del sistema compartido: arquitectura, flujos de trabajo, dependencias y reglas de negocio, antes de que alguien cambie el código.",
     "heroCtaPrimary": "Comenzar gratis →",
     "heroCtaSecondary": "Ver demostración de producto ↗",
     "seeSystemEyebrow": "Mira el sistema",
-    "seeSystemTitle": "Mira el sistema, no otro resumen de código.",
+    "seeSystemTitle": "Mira el sistema en diagramas de arquitectura vivos, no en otro resumen de código.",
     "seeSystemSubtitle": "Think4Ever conecta la estructura y el comportamiento dispersos en el repositorio en un modelo revisable.",
     "seeSystemLinkText": "Aprende lo que debe mostrar una visualización efectiva de bases de código",
     "seeSystemList": [
@@ -454,11 +460,11 @@
     "heroEyebrow": "Diseño → Código",
     "heroTitlePrefix": "Convierte la intención aprobada en ",
     "heroTitleHighlight": "una implementación coherente.",
-    "heroSubtitle": "Define lo que debe ser verdadero, revísalo con las personas responsables y luego construye con contexto compartido.",
+    "heroSubtitle": "Desarrollo guiado por especificaciones para equipos: define lo que debe ser verdadero, revísalo con las personas responsables y luego construye con contexto compartido.",
     "heroCtaPrimary": "Comenzar gratis →",
     "heroCtaSecondary": "Ver demostración de producto ↗",
     "coherenceEyebrow": "Coherencia",
-    "coherenceTitle": "Los agentes necesitan más que una instrucción.",
+    "coherenceTitle": "El desarrollo guiado por especificaciones da a los agentes más que una instrucción.",
     "coherenceSubtitle": "Entrégales reglas aprobadas, relaciones y criterios de aceptación antes de comenzar la implementación.",
     "coherenceList": [
       "Revisar objetivos y reglas de negocio",
@@ -481,7 +487,7 @@
     "ctaSubtitle": "Empieza con el objetivo. Revisa el plano. Luego construye."
   },
   "integrationsPage": {
-    "metaTitle": "Integraciones: Think4Ever MCP, agentes de código y herramientas",
+    "metaTitle": "Integraciones de Think4Ever: MCP, agentes de código y más",
     "metaDesc": "Lleva el contexto del sistema de Think4Ever revisado a Claude Code, Codex, Cursor, Windsurf y otras herramientas compatibles con MCP.",
     "heroEyebrow": "Integraciones",
     "heroTitlePrefix": "Ofrece a cada agente de código ",
@@ -664,8 +670,8 @@
     "close": "Cerrar"
   },
   "pricingPage": {
-    "metaTitle": "Precios de Think4Ever — Sin suscripción, paga por lo que uses",
-    "metaDesc": "Precios de Think4Ever: comienza gratis, sin suscripción. 90 créditos al mes por proyecto que conserves, más la IA que uses. Think New en solitario o Think Big hasta 25 personas.",
+    "metaTitle": "Precios de Think4Ever: sin suscripción, paga por lo que usas",
+    "metaDesc": "Precios de Think4Ever: empieza gratis, sin suscripción. 90 créditos al mes por proyecto que conserves, más la IA que uses. En solitario o hasta 25 personas.",
     "heroEyebrow": "Precios",
     "heroTitlePrefix": "Comienza con el proyecto ",
     "heroTitleHighlight": "que teme tocar",
@@ -1067,8 +1073,8 @@
     "metaDesc": "Donde freelancers y empresas con IA hacen el trabajo. Subcontrata una tarea o un proyecto completo y recibe propuestas puntuadas por IA."
   },
   "faqPage": {
-    "metaTitle": "Preguntas frecuentes de Think4Ever: planos vivos, código y MCP",
-    "metaDesc": "Respuestas sobre planos vivos de Think4Ever, de Código a Diseño, de Diseño a Código, análisis de impacto de cambios, agentes de codificación, MCP y cómo empezar.",
+    "metaTitle": "Preguntas frecuentes de Think4Ever: planos vivos y MCP",
+    "metaDesc": "Respuestas sobre los planos vivos de Think4Ever, de código a diseño, de diseño a código, análisis de impacto, agentes de código, MCP y cómo empezar.",
     "heroEyebrow": "Preguntas frecuentes",
     "heroTitlePrefix": "Respuestas ",
     "heroTitleHighlight": "antes de conectar un proyecto.",
@@ -1124,7 +1130,7 @@
     "blueprintType": "Guía tutorial",
     "blueprintDesc": "Qué artefactos de diseño importan en cada fase de la entrega, quién debería abrir cada uno y qué le ahorra al equipo.",
     "blueprintLink": "Leer guía",
-    "metaTitle": "Recursos Think4Ever — Videos de Productos, Libros Blancos y Guías",
+    "metaTitle": "Recursos de Think4Ever: videos, libros blancos y guías",
     "metaDesc": "Demostraciones de productos, libros blancos y orientación práctica para comprender el software, diseñar sistemas y desarrollar con contexto compartido.",
     "heroEyebrow": "Recursos",
     "heroTitlePrefix": "Comprende el sistema ",
@@ -1290,7 +1296,7 @@
     "successMsg": "Hemos recibido tu mensaje y nos pondremos en contacto contigo en breve.",
     "okay": "Aceptar",
     "metaTitle": "Contáctanos - Think4Ever",
-    "metaDesc": "Habla con Think4Ever sobre comprensión del código, planos vivos, análisis del impacto de los cambios y contexto compartido para personas y agentes de codificación."
+    "metaDesc": "Habla con Think4Ever sobre comprensión del código, planos vivos, análisis de impacto y contexto compartido para personas y agentes de código."
   },
   "privacyPolicyPage": {
     "metaTitle": "Política de Privacidad - Think4Ever",
@@ -1435,7 +1441,7 @@
   },
   "layout": {
     "metaTitle": "Convierte tu idea o código en un plano vivo | Think4Ever",
-    "metaDesc": "Convierte tu idea o código en un plano vivo: arquitectura, flujos y reglas que siguen tus agentes de código con IA. Con Claude Code, Codex y Cursor. Comienza gratis.",
+    "metaDesc": "Convierte tu idea o tu código en un plano vivo que siguen tus agentes de código. Funciona con Claude Code, Codex y Cursor. Empieza gratis.",
     "breadcrumbHome": "Inicio"
   },
   "notFoundPage": {
@@ -1967,7 +1973,7 @@
     }
   },
   "showcasePage": {
-    "metaTitle": "Hecho con Think4Ever: apps creadas por nuestra comunidad | Think4Ever",
+    "metaTitle": "Hecho con Think4Ever: apps creadas por nuestra comunidad",
     "metaDesc": "Descubre apps creadas en Think4Ever: salud, educación, negocios y más. Pruébalas en vivo, mira cómo se hicieron y envía la tuya."
   },
   "customersPage": {
@@ -1979,16 +1985,16 @@
         "metaDesc": "EY Caribbean usa Think4Ever para entregar software a sus clientes, llevando intención comercial, políticas y criterios de aceptación hasta el código publicado."
       },
       "insignianHomes": {
-        "metaTitle": "Insignian Homes reemplaza SaaS con su propio CRM | Historia de cliente",
+        "metaTitle": "Insignian Homes reemplaza el SaaS con su propio CRM",
         "metaDesc": "Un exportador global de textiles para el hogar reemplaza herramientas SaaS costosas con aplicaciones que diseña y posee, comenzando con el CRM."
       },
       "securityIncidentResponse": {
-        "metaTitle": "Un analista de seguridad usa Think4Ever ante incidentes | Historia",
+        "metaTitle": "Un analista de seguridad, listo para incidentes | Think4Ever",
         "metaDesc": "El experto en riesgos Jake Williams explica cómo Think4Ever reconstruye arquitectura, flujos de usuario y diagramas de datos a partir de código sin documentar."
       },
       "yogifi": {
-        "metaTitle": "Cómo YogiFi creó su portal para profesores con Think4Ever | Historia",
-        "metaDesc": "Un fundador con recursos limitados utiliza Think4Ever para diseñar la arquitectura, los flujos de usuario, el esquema de base de datos y la interfaz antes de escribir código."
+        "metaTitle": "Cómo YogiFi creó su portal para profesores con Think4Ever",
+        "metaDesc": "Con recursos limitados, el fundador de YogiFi usa Think4Ever para diseñar arquitectura, flujos, base de datos e interfaz antes de escribir código."
       }
     }
   },
@@ -2197,5 +2203,10 @@
     "changeLanguage": "Cambiar el idioma a {language}",
     "closeMenu": "Cerrar menú",
     "openMenu": "Abrir menú"
+  },
+  "langBanner": {
+    "text": "Think4Ever está disponible en español.",
+    "action": "Ver en español",
+    "dismiss": "Cerrar"
   }
 }

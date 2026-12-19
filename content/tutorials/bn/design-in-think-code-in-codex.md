@@ -1,5 +1,6 @@
 ---
 title: "কীভাবে: Think-এ ডিজাইন, Codex-এ কোড"
+date: '2026-10-15'
 description: "MCP-র মাধ্যমে OpenAI Codex-কে Think4Ever-এর সঙ্গে যুক্ত করে আপনার প্রজেক্ট তৈরি করা শিখুন।"
 category: "ডেভেলপমেন্ট"
 readTime: "5 মিনিটের পড়া"

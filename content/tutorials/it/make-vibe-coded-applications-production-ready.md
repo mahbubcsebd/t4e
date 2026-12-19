@@ -1,5 +1,6 @@
 ---
 title: 'Come: rendere pronte per la produzione le applicazioni «vibe-coded»'
+date: '2026-10-15'
 seoTitle: "Come rendere pronta per la produzione un'app vibe-coded"
 description: 'Verifichi un''app creata con l''IA per sicurezza, configurazione, affidabilità, dati e distribuzione, e corregga ciò che manca prima del lancio.'
 category: 'Sviluppo'

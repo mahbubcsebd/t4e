@@ -1,5 +1,6 @@
 ---
 title: "Nasıl Yapılır: Think'te Tasarlayın, Codex'te Kodlayın"
+date: '2026-10-15'
 description: "OpenAI Codex'i MCP üzerinden Think4Ever'a bağlamayı ve projenizi geliştirmeyi öğrenin."
 category: "Geliştirme"
 readTime: "5 dk okuma"

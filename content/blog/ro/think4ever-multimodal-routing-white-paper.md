@@ -1,6 +1,7 @@
 ---
 title: "Carte albă Think4Ever despre rutarea multimodală"
 description: "Această carte albă prezintă avantajele economice și tehnice ale rutării multimodale Think4Ever: orchestrare specifică fiecărei sarcini, care crește randamentul creditelor și reduce costul token-urilor."
+seoDescription: "White paper: cum trimite rutarea multimodală Think4Ever fiecare sarcină la modelul potrivit, cu credite mai eficiente și costuri mai mici."
 date: "26 august 2026"
 readTime: "8 min de citit"
 category: "Carte albă"

@@ -1,5 +1,6 @@
 ---
 title: 'Cara: Menambahkan Co-Developer dan Kolaborator ke Proyek Anda'
+seoTitle: "Menambahkan Co-Developer dan Kolaborator ke Proyek Anda"
 date: '2026-10-08'
 description: 'Pelajari cara menambahkan anggota tim ke akun Think4Ever Anda sebagai pengguna perusahaan dengan peran dan akses proyek tertentu.'
 author: 'Sunil'
@@ -21,7 +22,7 @@ hideThumbnail: true
 <li>Mereka hanya melihat proyek yang mereka miliki atau yang Anda berikan.</li>
 </ul>
 
-<p class="mt-4">Gunakan pengguna perusahaan untuk tim Anda sendiri: pengembang, desainer, penguji, dan analis bisnis. Untuk merekrut talenta eksternal, gunakan <a href="/id/marketplace/" class="text-blue-600 hover:underline">Think4Ever Marketplace</a>. Pekerja lepas yang menerima kontrak Marketplace otomatis ditambahkan ke daftar pengguna yang sama ini, dengan peran dan proyek sesuai kontrak.</p>
+<p class="mt-4">Gunakan pengguna perusahaan untuk tim Anda sendiri: pengembang, desainer, penguji, dan analis bisnis. Untuk merekrut talenta eksternal, gunakan <a href="/id/marketplaces/" class="text-blue-600 hover:underline">Think4Ever Marketplace</a>. Pekerja lepas yang menerima kontrak Marketplace otomatis ditambahkan ke daftar pengguna yang sama ini, dengan peran dan proyek sesuai kontrak.</p>
 </section>
 
 <section>

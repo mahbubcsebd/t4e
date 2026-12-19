@@ -1,8 +1,9 @@
 ---
 title: "Cum să vă mutați aplicația Anything în Think4Ever"
-seoTitle: "Anything se închide: cum să vă mutați aplicația Anything (fost Create) în Think4Ever"
+seoTitle: "Anything se închide: mutați-vă aplicația în Think4Ever"
 date: '2026-12-10'
 description: "Anything (fost Create) se închide. Aduceți-vă aplicația Anything în Think4Ever: exportați-o, conectați propria bază de date Neon Postgres, publicați cu HTTPS, apoi continuați să o modificați și să o testați aici."
+seoDescription: "Anything (fost Create) se închide. Exportați aplicația, conectați propria bază de date Neon Postgres, publicați cu HTTPS și continuați în Think4Ever."
 author: 'Sunil'
 category: "Migrare"
 readTime: "10 min de citit"
@@ -392,4 +393,5 @@ hideThumbnail: true
 </div>
 </details>
 </div>
+<p class="mt-6"><a href="/compare/ai-app-builders/" class="text-blue-600 hover:underline">Comparați Think4Ever cu alți constructori de aplicații AI</a></p>
 </section>

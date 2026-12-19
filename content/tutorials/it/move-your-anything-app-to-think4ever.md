@@ -1,8 +1,9 @@
 ---
 title: 'Come: spostare la propria app Anything su Think4Ever'
-seoTitle: 'Anything chiude: come spostare la sua app Anything (ex Create) su Think4Ever'
+seoTitle: "Anything chiude: sposti la sua app su Think4Ever"
 date: '2026-12-10'
 description: 'Anything (ex Create) chiude. Porti su Think4Ever la sua app Anything: la esporti, colleghi il suo database Neon Postgres, la pubblichi con HTTPS e continui a modificarla.'
+seoDescription: "Anything (ex Create) chiude. Esporti la sua app, colleghi il suo database Neon Postgres, la pubblichi con HTTPS e continui su Think4Ever."
 author: 'Sunil'
 category: 'Migrazione'
 readTime: '10 min di lettura'
@@ -392,4 +393,5 @@ hideThumbnail: true
 </div>
 </details>
 </div>
+<p class="mt-6"><a href="/compare/ai-app-builders/" class="text-blue-600 hover:underline">Confrontare Think4Ever con altri builder di app IA</a></p>
 </section>

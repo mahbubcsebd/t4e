@@ -178,27 +178,27 @@ hideThumbnail: true
 
 <div class="space-y-6">
   <div>
-    <h4 class="font-bold text-gray-900 mb-2">Apa itu visualisasi kode?</h4>
+    <h3 class="font-bold text-gray-900 mb-2">Apa itu visualisasi kode?</h3>
     <p>Visualisasi kode adalah representasi struktur, dependensi, perilaku, atau arsitektur perangkat lunak sebagai model visual yang dapat diperiksa. Bentuknya mencakup peta berkas, graf dependensi, graf pemanggilan, jejak runtime, diagram sekuens, dan tampilan arsitektur tingkat tinggi.</p>
   </div>
   <div>
-    <h4 class="font-bold text-gray-900 mb-2">Apa cara terbaik memvisualisasikan basis kode yang besar?</h4>
+    <h3 class="font-bold text-gray-900 mb-2">Apa cara terbaik memvisualisasikan basis kode yang besar?</h3>
     <p>Mulailah dengan pertanyaan spesifik dan area sistem yang dibatasi. Gunakan tampilan berlapis dengan pencarian, penyaringan, dan penelusuran mendalam. Hindari memuat setiap berkas dan sisi ke satu graf; kelengkapan tanpa hierarki biasanya menciptakan kebisingan.</p>
   </div>
   <div>
-    <h4 class="font-bold text-gray-900 mb-2">Apa perbedaan antara graf kode dan diagram arsitektur?</h4>
+    <h3 class="font-bold text-gray-900 mb-2">Apa perbedaan antara graf kode dan diagram arsitektur?</h3>
     <p>Graf kode biasanya menurunkan hubungan dari detail implementasi seperti impor, pemanggilan, atau paket. Diagram arsitektur menekankan tanggung jawab dan batasan pada tingkat yang lebih tinggi. Keduanya paling berguna ketika pembaca dapat berpindah di antara keduanya.</p>
   </div>
   <div>
-    <h4 class="font-bold text-gray-900 mb-2">Bisakah visualisasi basis kode tetap mutakhir secara otomatis?</h4>
+    <h3 class="font-bold text-gray-900 mb-2">Bisakah visualisasi basis kode tetap mutakhir secara otomatis?</h3>
     <p>Tampilan yang dihasilkan dapat diperbarui dari kode, konfigurasi, atau bukti runtime, tetapi kata “mutakhir” juga menuntut kejelasan mengenai revisi sumber dan tinjauan terakhir. Niat bisnis dan batasan sistem mungkin tetap memerlukan konfirmasi manusia.</p>
   </div>
   <div>
-    <h4 class="font-bold text-gray-900 mb-2">Bisakah visualisasi kode meningkatkan hasil koding AI?</h4>
+    <h3 class="font-bold text-gray-900 mb-2">Bisakah visualisasi kode meningkatkan hasil koding AI?</h3>
     <p>Ya, ketika visualisasi menjadi bagian dari konteks terstruktur yang telah ditinjau dan dapat diakses oleh alat AI. Gambar statis saja tidak cukup; agen membutuhkan hubungan yang dapat dilacak, aturan yang relevan, dan kemampuan mengambil konteks yang tepat untuk tugas tersebut.</p>
   </div>
   <div>
-    <h4 class="font-bold text-gray-900 mb-2">Apa yang harus ditampilkan alat visualisasi basis kode sebelum perubahan dilakukan?</h4>
+    <h3 class="font-bold text-gray-900 mb-2">Apa yang harus ditampilkan alat visualisasi basis kode sebelum perubahan dilakukan?</h3>
     <p>Minimal, alat harus menampilkan komponen terkait, dependensi hulu dan hilirnya, alur kerja yang diubah, serta pengujian atau aturan yang mendefinisikan perilaku yang benar. Tampilan pastinya bergantung pada perubahannya.</p>
   </div>
 </div>

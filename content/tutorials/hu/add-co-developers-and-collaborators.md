@@ -1,5 +1,6 @@
 ---
 title: "Útmutató: Társfejlesztők és munkatársak hozzáadása a projekthez"
+seoTitle: "Társfejlesztők és munkatársak hozzáadása a projekthez"
 date: "2026-10-08"
 description: "Ismerje meg, hogyan adhat csapattagokat a Think4Ever-fiókjához céges felhasználóként, meghatározott szerepkörökkel és projekthozzáféréssel."
 author: 'Sunil'
@@ -21,7 +22,7 @@ hideThumbnail: true
 <li>Csak azokat a projekteket látják, amelyeket ők hoztak létre, vagy amelyekhez Ön hozzáférést adott.</li>
 </ul>
 
-<p class="mt-4">A céges felhasználókat a saját csapatához használja: fejlesztőkhöz, tervezőkhöz, tesztelőkhöz és üzleti elemzőkhöz. Külső szakemberek felvételéhez használja a <a href="/hu/marketplace/" class="text-blue-600 hover:underline">Think4Ever Marketplace</a> oldalt. A szabadúszó, aki elfogad egy Marketplace-szerződést, automatikusan bekerül ugyanebbe a felhasználói listába, a szerződésben megadott szerepkörrel és projektekkel.</p>
+<p class="mt-4">A céges felhasználókat a saját csapatához használja: fejlesztőkhöz, tervezőkhöz, tesztelőkhöz és üzleti elemzőkhöz. Külső szakemberek felvételéhez használja a <a href="/hu/marketplaces/" class="text-blue-600 hover:underline">Think4Ever Marketplace</a> oldalt. A szabadúszó, aki elfogad egy Marketplace-szerződést, automatikusan bekerül ugyanebbe a felhasználói listába, a szerződésben megadott szerepkörrel és projektekkel.</p>
 </section>
 
 <section>

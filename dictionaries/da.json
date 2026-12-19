@@ -99,6 +99,8 @@
     "docs": "Dokumentation",
     "faq": "Ofte stillede spørgsmål",
     "faqDesc": "Svar på de mest almindelige spørgsmål.",
+    "compare": "Sammenlign AI-appbyggere",
+    "compareDesc": "Think4Ever ved siden af Lovable, Bolt, Replit og andre.",
     "tutorialsBack": "Tilbage til vejledninger",
     "recommendedTutorials": "Anbefalede vejledninger",
     "pricing": "Priser",
@@ -147,6 +149,10 @@
         "desc": "Tag din Emergent-kode med til Think4Ever-platformen"
       },
       "title": "Vejledninger",
+      "howToUseMarketplace": {
+        "title": "Sådan bruger du Marketplace",
+        "desc": "Find freelancere eller opgaver, trin for trin."
+      },
       "designInThink": {
         "title": "Design i Think, kod i Claude",
         "desc": "Forbind Claude Code og byg dit projekt"
@@ -196,7 +202,7 @@
     "eyebrow": "Legacy-kode eller AI-genereret kode skaber blinde vinkler, ingen kan se.",
     "titlePrefix": "Forstå systemet. ",
     "titleHighlight": "Ændr det med tryghed.",
-    "subtitle": "Omdan en kodebase til et fælles, gennemgåeligt systemkort på få minutter — og hold hver ændring på linje med forretningshensigten.",
+    "subtitle": "Specifikationsdrevet udvikling fra en levende blueprint: omdan en kodebase til et fælles, gennemgåeligt systemkort på få minutter, og hold hver ændring på linje med forretningshensigten.",
     "ctaPrimary": "Analyser et projekt →",
     "ctaSecondary": "Se demoen ↗",
     "micro": "Intet kreditkort · Behold dine eksisterende kodningsværktøjer",
@@ -321,7 +327,7 @@
   },
   "howItWorks": {
     "eyebrow": "Sådan fungerer det",
-    "title": "Forbind. Gennemgå.",
+    "title": "Specifikationsdrevet udvikling: forbind, gennemgå,",
     "step1Num": "TRIN 1",
     "step1Title": "Forbind",
     "step1Desc": "Tilknyt et repository eller upload et projekt.",
@@ -331,7 +337,7 @@
     "step3Num": "TRIN 3",
     "step3Title": "Ændr",
     "step3Desc": "Byg i Think4Ever eller før godkendt kontekst over i din kodningsagent.",
-    "titleHighlight": "Ændr."
+    "titleHighlight": "ændr."
   },
   "demo": {
     "eyebrow": "Se produktet",
@@ -412,11 +418,11 @@
     "heroEyebrow": "Kode → Design",
     "heroTitlePrefix": "Forstå og visualiser enhver kodebase ",
     "heroTitleHighlight": "på få minutter.",
-    "heroSubtitle": "Omdan filer til et fælles systemkort — arkitektur, arbejdsgange, afhængigheder og forretningsregler — før nogen ændrer koden.",
+    "heroSubtitle": "Generer arkitekturdiagrammer fra kode: omdan filer til et fælles systemkort — arkitektur, arbejdsgange, afhængigheder og forretningsregler — før nogen ændrer koden.",
     "heroCtaPrimary": "Start gratis →",
     "heroCtaSecondary": "Se produktdemo ↗",
     "seeSystemEyebrow": "Se systemet",
-    "seeSystemTitle": "Se systemet — ikke endnu en kodeopsummering.",
+    "seeSystemTitle": "Se systemet som levende arkitekturdiagrammer, ikke endnu en kodeopsummering.",
     "seeSystemSubtitle": "Think4Ever forbinder struktur og adfærd spredt ud over repositoryet i én gennemgåelig model.",
     "seeSystemLinkText": "Lær hvad effektiv visualisering af kodebaser bør vise",
     "seeSystemList": [
@@ -454,11 +460,11 @@
     "heroEyebrow": "Design → Kode",
     "heroTitlePrefix": "Omdan godkendt hensigt til ",
     "heroTitleHighlight": "sammenhængende implementering.",
-    "heroSubtitle": "Definer, hvad der skal være sandt, gennemgå det med dem, der ejer det, og byg med fælles kontekst.",
+    "heroSubtitle": "Specifikationsdrevet udvikling for teams: definer, hvad der skal være sandt, gennemgå det med dem, der ejer det, og byg med fælles kontekst.",
     "heroCtaPrimary": "Start gratis →",
     "heroCtaSecondary": "Se produktdemo ↗",
     "coherenceEyebrow": "Sammenhæng",
-    "coherenceTitle": "Agenter har brug for mere end en prompt.",
+    "coherenceTitle": "Specifikationsdrevet udvikling giver agenter mere end en prompt.",
     "coherenceSubtitle": "Giv dem godkendte regler, relationer og acceptkriterier, før implementeringen begynder.",
     "coherenceList": [
       "Gennemgå mål og forretningsregler",
@@ -2197,5 +2203,10 @@
     "changeLanguage": "Skift sprog til {language}",
     "closeMenu": "Luk menu",
     "openMenu": "Åbn menu"
+  },
+  "langBanner": {
+    "text": "Think4Ever findes på dansk.",
+    "action": "Vis på dansk",
+    "dismiss": "Luk"
   }
 }

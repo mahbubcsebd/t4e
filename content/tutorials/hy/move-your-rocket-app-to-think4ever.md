@@ -3,6 +3,7 @@ title: "Ինչպես. տեղափոխել Ձեր Rocket.new հավելվածը Th
 seoTitle: "Rocket.new-ը փակվում է. տեղափոխեք հավելվածը Think4Ever"
 date: '2026-12-03'
 description: "Rocket.new-ը փակվում է 2026 թ. դեկտեմբերի 31-ին։ Արտահանեք Ձեր Rocket.new կոդը, հրապարակեք այն Think4Ever-ում HTTPS-ով, պահեք Ձեր Supabase տվյալները, ապա փոխեք, թեստավորեք և աշխատեցրեք հավելվածը։"
+seoDescription: "Rocket.new-ը փակվում է 2026 թ. դեկտեմբերի 31-ին։ Արտահանեք կոդը, հրապարակեք Think4Ever-ում HTTPS-ով և պահեք Ձեր Supabase տվյալները։"
 author: 'Sunil'
 category: "Միգրացիա"
 readTime: "10 րոպե ընթերցանություն"
@@ -617,4 +618,5 @@ hideThumbnail: true
 </div>
 </details>
 </div>
+<p class="mt-6"><a href="/compare/ai-app-builders/" class="text-blue-600 hover:underline">Համեմատեք Think4Ever-ը AI հավելվածների այլ կառուցիչների հետ</a></p>
 </section>

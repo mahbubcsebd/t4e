@@ -1,8 +1,9 @@
 ---
 title: "NSA recomandă tranziția imediată la criptografia post-cuantică pentru protejarea sistemelor de securitate națională"
-seoTitle: "Migrarea securității post-cuantice: acționați conform recomandării NSA privind PQC"
+seoTitle: "Migrarea post-cuantică: răspundeți recomandării NSA"
 date: '2026-12-07'
 description: "Găsiți în codul dumneavoastră criptografia pe care o sparge un calculator cuantic, vedeți ce trebuie schimbat și până când și primiți codul modificat alături de original."
+seoDescription: "Găsiți în cod criptografia pe care o sparge un calculator cuantic, vedeți ce trebuie schimbat și până când și primiți codul modificat alături de original."
 author: 'Sunil'
 category: "Securitate"
 readTime: "8 min de citit"

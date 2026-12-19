@@ -1,6 +1,9 @@
 ---
 title: "Cómo: Construir una Aplicación a Partir de la Intención en Think4Ever"
+seoTitle: "Cómo crear una aplicación desde la intención en Think4Ever"
+date: '2026-10-10'
 description: "Empieza por un resultado de negocio y deja que Think4Ever lo convierta en un Living Blueprint para diseñar pantallas, planificar la compilación y ejecutar la app."
+seoDescription: "Empieza por un resultado de negocio y deja que Think4Ever lo convierta en un Living Blueprint para diseñar pantallas, planificar y ejecutar la app."
 ---
 
 <section>

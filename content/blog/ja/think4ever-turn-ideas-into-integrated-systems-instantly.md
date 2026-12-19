@@ -63,22 +63,22 @@ image: "/images/blog/ideas-integrated-systems-thumbnail.jpg"
 <p>Think4Everは、さまざまな領域において完全に統率されたAIエンジニアリングチームとして機能します。</p>
 <ul class="space-y-6 mt-6">
 <li>
-<h4 class="font-bold text-gray-900">個人ユーザー（「バイブコーディング」）</h4>
+<h3 class="font-bold text-gray-900">個人ユーザー（「バイブコーディング」）</h3>
 <p>自然言語のアイデアから動作するアプリまでを圧倒的なスピードで構築します。</p>
 <p class="text-sm italic text-gray-500">例：自動バックエンド生成を備えたフィットネスアプリの構築。</p>
 </li>
 <li>
-<h4 class="font-bold text-gray-900">プロダクトマネージャー</h4>
+<h3 class="font-bold text-gray-900">プロダクトマネージャー</h3>
 <p>エンジニアリングスプリントを待たずに、ビジネス要件から直接機能するプロトタイプを作成してフローを検証できます。</p>
 <p class="text-sm italic text-gray-500">例：動作するデータモデルを備えたロイヤルティ特典機能のライブデモ構築。</p>
 </li>
 <li>
-<h4 class="font-bold text-gray-900">中小企業</h4>
+<h3 class="font-bold text-gray-900">中小企業</h3>
 <p>最小限のオーバーヘッドで中核業務プロセスを自動化します。</p>
 <p class="text-sm italic text-gray-500">例：Webフォームと社内APIを接続する不動産リード受付の自動化。</p>
 </li>
 <li>
-<h4 class="font-bold text-gray-900">コンサルティング・開発会社</h4>
+<h3 class="font-bold text-gray-900">コンサルティング・開発会社</h3>
 <p>複雑なカスタムソリューションを高い利益率で納品するためのスケーラブルな開発エンジン。</p>
 <p class="text-sm italic text-gray-500">例：カスタム小売在庫管理システムにおける高難度なアーキテクチャ構築の自動化。</p>
 </li>

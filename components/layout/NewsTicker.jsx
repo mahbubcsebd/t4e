@@ -24,7 +24,7 @@ function renderText(text) {
     .split(/\*\*(.+?)\*\*/g)
     .map((part, i) =>
       i % 2 === 1 ? (
-        <b key={i} className="font-bold text-[#e8541a]">
+        <b key={i} className="font-bold text-[#c2410c]">
           {part}
         </b>
       ) : (

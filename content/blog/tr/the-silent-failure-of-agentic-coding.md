@@ -1,5 +1,6 @@
 ---
 title: "Spesifikasyon Sapması: Ajan Tabanlı Kodlamanın Sessiz Başarısızlığı"
+seoTitle: "Spesifikasyon Sapması: Ajanların Sessiz Başarısızlığı"
 description: "Bağlam, uyum değildir: kodlama ajanlarının neden altyapı olarak tasarıma ihtiyaç duyduğu ve Boşluk Analizi'nin kodu amaçladığınıza nasıl geri getirdiği."
 date: "23 Kasım 2026"
 readTime: "6 dk okuma"

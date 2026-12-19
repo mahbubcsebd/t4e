@@ -1,6 +1,8 @@
 ---
 title: "Útmutató: Alkalmazás építése szándékból a Think4Ever-ben"
+date: '2026-10-10'
 description: "Ismerje meg, hogyan indulhat üzleti eredményből, és hogyan alakítja a Think4Ever Living Blueprintté a képernyők megtervezéséhez, az építés tervezéséhez és az alkalmazás futtatásához."
+seoDescription: "Induljon üzleti eredményből, és a Think4Ever Living Blueprintté alakítja: képernyőtervek, építési terv és futó alkalmazás."
 ---
 
 <section>

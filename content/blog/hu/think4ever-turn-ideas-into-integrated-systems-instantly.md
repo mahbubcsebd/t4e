@@ -1,6 +1,8 @@
 ---
 title: "Think4Ever – Alakítsa az ötleteket integrált rendszerekké. Azonnal"
+seoTitle: "Think4Ever: ötletekből integrált rendszerek, azonnal"
 description: "Az AI-kódolóügynökök terjedésével az architekturális integritás a szűk keresztmetszet. A Think4Ever terv-első protokollja a kódolás előtt rögzíti az architektúrát és az adatszerződéseket."
+seoDescription: "A kódolóügynökök terjedésével az architektúra a szűk keresztmetszet. A Think4Ever a kódolás előtt rögzíti a tervet és az adatszerződéseket."
 date: "2026. március 20."
 readTime: "9 perc olvasás"
 category: "Mérnöki munka"
@@ -63,22 +65,22 @@ image: "/images/blog/ideas-integrated-systems-thumbnail.jpg"
 <p>A Think4Ever teljesen vezényelt AI-mérnökcsapatként működik a különböző szegmensekben:</p>
 <ul class="space-y-6 mt-6">
 <li>
-<h4 class="font-bold text-gray-900">Egyéni felhasználók („vibe coding”)</h4>
+<h3 class="font-bold text-gray-900">Egyéni felhasználók („vibe coding”)</h3>
 <p>Nagy sebességű létrehozás természetes nyelvű ötletektől a futó alkalmazásokig.</p>
 <p class="text-sm italic text-gray-500">Példa: fitneszalkalmazás építése automatizált backend-generálással.</p>
 </li>
 <li>
-<h4 class="font-bold text-gray-900">Termékmenedzserek</h4>
+<h3 class="font-bold text-gray-900">Termékmenedzserek</h3>
 <p>Funkcionális prototípus-készítés közvetlenül az üzleti követelményekből, a folyamatok validálására mérnöki sprintek nélkül.</p>
 <p class="text-sm italic text-gray-500">Példa: élő hűségprogram-funkció bemutatása működő adatmodellel.</p>
 </li>
 <li>
-<h4 class="font-bold text-gray-900">Kisvállalkozások</h4>
+<h3 class="font-bold text-gray-900">Kisvállalkozások</h3>
 <p>Alapfolyamatok automatizálása minimális többletráfordítással.</p>
 <p class="text-sm italic text-gray-500">Példa: ingatlanos érdeklődők felvételének automatizálása, amely webes űrlapokat köt össze belső API-kkal.</p>
 </li>
 <li>
-<h4 class="font-bold text-gray-900">Tanácsadás és ügynökségek</h4>
+<h3 class="font-bold text-gray-900">Tanácsadás és ügynökségek</h3>
 <p>Skálázható motor összetett egyedi megoldások szállításához, növelt árrés mellett.</p>
 <p class="text-sm italic text-gray-500">Példa: a nehéz architekturális munka kezelése egyedi kiskereskedelmi készletkezelő rendszerekhez.</p>
 </li>

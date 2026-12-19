@@ -1,8 +1,9 @@
 ---
 title: 'كيفية نقل تطبيق Anything الخاص بك إلى Think4Ever'
-seoTitle: 'إغلاق Anything: انقل تطبيق Anything (Create سابقًا) إلى Think4Ever'
+seoTitle: "إغلاق Anything: انقل تطبيقك إلى Think4Ever"
 date: '2026-12-10'
 description: 'تطبيق Anything (Create سابقًا) سيتوقف. انقل تطبيقك إلى Think4Ever: صدّره، واربطه بقاعدة بيانات Neon Postgres خاصة بك، وانشره عبر HTTPS، ثم واصل تعديله واختباره هنا.'
+seoDescription: "سيتوقف Anything (Create سابقًا). صدّر تطبيقك، واربطه بقاعدة بيانات Neon Postgres خاصة بك، وانشره عبر HTTPS، ثم واصل تطويره في Think4Ever."
 author: 'Sunil'
 category: 'الترحيل'
 readTime: '10 دقائق قراءة'
@@ -392,4 +393,5 @@ hideThumbnail: true
 </div>
 </details>
 </div>
+<p class="mt-6"><a href="/compare/ai-app-builders/" class="text-blue-600 hover:underline">قارن Think4Ever بمنشئي التطبيقات الآخرين بالذكاء الاصطناعي</a></p>
 </section>

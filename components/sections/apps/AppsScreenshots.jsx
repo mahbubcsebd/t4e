@@ -3,6 +3,7 @@
 import React, { useState, useRef } from "react";
 import Image from "next/image";
 import { useLanguage } from "@/context/LanguageContext";
+import { webpOf } from "@/lib/optimizedImage";
 import SectionCard from "@/components/layout/SectionCard";
 import Container from "@/components/layout/Container";
 import SectionHeading from "@/components/layout/SectionHeading";
@@ -190,7 +191,7 @@ export default function AppsScreenshots() {
                     }`}
                   >
                     <Image
-                      src={shot.src}
+                      src={webpOf(shot.src)}
                       alt={shot.title}
                       fill
                       sizes={isTall ? "240px" : isTablet ? "330px" : "(max-width: 768px) 460px, 540px"}
@@ -246,7 +247,7 @@ export default function AppsScreenshots() {
             {/* Image Preview */}
             <div className="relative w-full h-[65vh] sm:h-[75vh] rounded-xl overflow-hidden bg-black/5 flex items-center justify-center">
               <Image
-                src={zoomImage.src}
+                src={webpOf(zoomImage.src)}
                 alt={zoomImage.title}
                 fill
                 sizes="1200px"

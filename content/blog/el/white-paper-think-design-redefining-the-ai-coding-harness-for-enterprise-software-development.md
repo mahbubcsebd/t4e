@@ -247,7 +247,7 @@ Prompt &mdash;&gt; [ Προδιαγραφή σχεδίασης και συμβό
 <div class="grid grid-cols-1 gap-4 md:hidden">
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-sm flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">Κύριο υπόστρωμα αλληλεπίδρασης</h4>
+<h3 class="text-sm font-bold text-gray-900">Κύριο υπόστρωμα αλληλεπίδρασης</h3>
 </div>
 <div class="flex flex-col gap-1">
 <span class="text-[10px] font-bold text-gray-400 uppercase tracking-wider">Harness επικεντρωμένο στον κώδικα (παραδοσιακό)</span>
@@ -261,7 +261,7 @@ Prompt &mdash;&gt; [ Προδιαγραφή σχεδίασης και συμβό
 
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-sm flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">Φάση επικύρωσης</h4>
+<h3 class="text-sm font-bold text-gray-900">Φάση επικύρωσης</h3>
 </div>
 <div class="flex flex-col gap-1">
 <span class="text-[10px] font-bold text-gray-400 uppercase tracking-wider">Harness επικεντρωμένο στον κώδικα (παραδοσιακό)</span>
@@ -275,7 +275,7 @@ Prompt &mdash;&gt; [ Προδιαγραφή σχεδίασης και συμβό
 
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-sm flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">Αρχιτεκτονική συνοχή</h4>
+<h3 class="text-sm font-bold text-gray-900">Αρχιτεκτονική συνοχή</h3>
 </div>
 <div class="flex flex-col gap-1">
 <span class="text-[10px] font-bold text-gray-400 uppercase tracking-wider">Harness επικεντρωμένο στον κώδικα (παραδοσιακό)</span>
@@ -289,7 +289,7 @@ Prompt &mdash;&gt; [ Προδιαγραφή σχεδίασης και συμβό
 
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-sm flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">Αποδοτικότητα αναδόμησης</h4>
+<h3 class="text-sm font-bold text-gray-900">Αποδοτικότητα αναδόμησης</h3>
 </div>
 <div class="flex flex-col gap-1">
 <span class="text-[10px] font-bold text-gray-400 uppercase tracking-wider">Harness επικεντρωμένο στον κώδικα (παραδοσιακό)</span>
@@ -303,7 +303,7 @@ Prompt &mdash;&gt; [ Προδιαγραφή σχεδίασης και συμβό
 
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-sm flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">Αποδοτικότητα tokens</h4>
+<h3 class="text-sm font-bold text-gray-900">Αποδοτικότητα tokens</h3>
 </div>
 <div class="flex flex-col gap-1">
 <span class="text-[10px] font-bold text-gray-400 uppercase tracking-wider">Harness επικεντρωμένο στον κώδικα (παραδοσιακό)</span>
@@ -317,7 +317,7 @@ Prompt &mdash;&gt; [ Προδιαγραφή σχεδίασης και συμβό
 
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-sm flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">Ετοιμότητα για επιχειρήσεις</h4>
+<h3 class="text-sm font-bold text-gray-900">Ετοιμότητα για επιχειρήσεις</h3>
 </div>
 <div class="flex flex-col gap-1">
 <span class="text-[10px] font-bold text-gray-400 uppercase tracking-wider">Harness επικεντρωμένο στον κώδικα (παραδοσιακό)</span>

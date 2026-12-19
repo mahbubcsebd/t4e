@@ -1,4 +1,4 @@
-# think4ever.com: analytics and search ranking handover (1 December 2026)
+# think4ever.com: analytics and search ranking handover (updated 19 December 2026)
 
 Send each message below to the named team.
 
@@ -17,7 +17,19 @@ Send each message below to the named team.
 >
 >    Command: `curl -sI <address>`
 > 5. If the two `/docs/*.html` addresses still return 200, the docs folder has its own rewrite rules. Please add the same two redirects there.
-> 6. `https://think4ever.com/marketplace/` serves a page that is not part of the website build, with its own canonical, alongside `/marketplaces/`. Please tell us where it comes from. If it is a leftover, redirect it (and `/es/marketplace/`) to `/marketplaces/` with a 301.
+> 6. `https://think4ever.com/marketplace/`, `/es/marketplace/` and `/nl/marketplace/` are old pages that are not part of the website build. Delete the leftover `marketplace` folders from the server. The new `.htaccess` redirects these addresses to `/marketplaces/`; check that all three return 301.
+> 7. Make the https redirect in the Sucuri panel, not in `.htaccess`: behind the firewall an `.htaccess` rule can loop.
+> 8. In Sucuri, allow verified Google, Bing and AI search crawlers.
+> 9. Confirm that the certificate renews before 5 February 2027.
+> 10. After steps 3 and 9 are confirmed, tell the website team. The site then raises its HSTS time from one day to one year.
+
+### Domain and other hosts
+
+> Subject: think4ever.ai, old docs host and portal search settings
+>
+> 1. DNS: `think4ever.ai` points to two servers and its certificate does not match. Keep one server and redirect every path to think4ever.com.
+> 2. Vercel owner: take down `docs.think4ever.com`, or redirect it to `https://think4ever.com/docs/`.
+> 3. Portal team: `/robots.txt` on the portal returns a web page. Serve a real robots.txt, and add a `noindex` header on the portal and `cell-ssm` hosts, except the showcase demos. Restrict access to the DEV sign-in page.
 
 ## 2. PostHog admin (project 347860, US Cloud)
 
@@ -42,7 +54,8 @@ Send each message below to the named team.
 > 3. The pages share only 2 meta descriptions. Write one per page (about 150 characters).
 > 4. No page has a canonical tag. Add one pointing to the trailing-slash address, for example `https://think4ever.com/docs/gap_analysis/`.
 > 5. Remove the old `.html` copies (`onboarding.html`, `production_hardening.html`).
-> 6. Tell the website team when pages are added or removed, so the sitemap stays complete.
+> 6. From the report of 18 December 2026: compress the large images, show check marks as text, add structured data, use trailing slashes in menu links, and fix skipped heading levels.
+> 7. Tell the website team when pages are added or removed, so the sitemap stays complete.
 
 ## 4. Client or owner (decisions)
 
@@ -55,7 +68,15 @@ Send each message below to the named team.
 
 ## Search ranking plan
 
-Done in the website code, live after upload:
+Done in the website code, live after upload (18 December 2026 report):
+
+- Titles and descriptions fit search results in all 26 languages.
+- Structured data on every main page, customer story and article.
+- Links to the comparison page and the marketplace tutorial; broken and redirecting links fixed.
+- Search phrases in the home, design-to-code and code-to-design subtitles.
+- Smaller images, less code on first load, and a language banner in place of the automatic redirect.
+
+Done earlier:
 
 - Docs pages added to the sitemap (76 to 157 addresses).
 - Broken documentation links fixed; menu links now go straight to the final address.

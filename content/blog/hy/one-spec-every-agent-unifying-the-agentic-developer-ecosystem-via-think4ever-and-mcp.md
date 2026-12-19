@@ -1,7 +1,8 @@
 ---
 title: "Մեկ սպեցիֆիկացիա, յուրաքանչյուր գործակալ. գործակալային ծրագրավորողների էկոհամակարգի միավորում Think4Ever-ի և MCP-ի միջոցով"
-seoTitle: "One Spec, Every Agent. Think4Ever և MCP կոդավորման գործակալների համար"
+seoTitle: "One Spec, Every Agent. Think4Ever և MCP"
 description: "AI կոդավորման օգնականները բազմապատկվել են։ Իմացեք, ինչպես է Think4Ever-ը օգտագործում Model Context Protocol-ը (MCP)՝ որպես ճարտարապետական համընդհանուր սերվեր յուրաքանչյուր գործակալի համար։"
+seoDescription: "AI կոդավորման օգնականները շատացել են։ Իմացեք, ինչպես է Think4Ever-ը օգտագործում MCP-ն՝ որպես ճարտարապետության սերվեր յուրաքանչյուր գործակալի համար։"
 date: "12 ապրիլի, 2026 թ."
 readTime: "6 րոպե ընթերցանություն"
 category: "MCP և գործակալների էկոհամակարգեր"
@@ -151,7 +152,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 <div class="bg-gray-50 border border-gray-100 rounded-xl p-5 shadow-sm">
 <div class="flex items-center gap-2 mb-3">
 <span class="text-lg">⌨️</span>
-<h4 class="font-bold text-gray-900">Ծրագրավորողի միջավայր A. տերմինալի ինտերֆեյս՝ Claude Code-ի միջոցով</h4>
+<h3 class="font-bold text-gray-900">Ծրագրավորողի միջավայր A. տերմինալի ինտերֆեյս՝ Claude Code-ի միջոցով</h3>
 </div>
 <div class="space-y-3 text-sm font-mono bg-white border border-gray-100 rounded-lg p-4 break-words overflow-x-auto">
 <p class="text-primary font-semibold"><span class="text-gray-400">$</span> claude-code "Scaffold out our room checking and reservation microservices."</p>
@@ -168,7 +169,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 <div class="bg-gray-50 border border-gray-100 rounded-xl p-5 shadow-sm">
 <div class="flex items-center gap-2 mb-3">
 <span class="text-lg">🎨</span>
-<h4 class="font-bold text-gray-900">Ծրագրավորողի միջավայր B. IDE աշխատանքային տարածք՝ Cursor-ի միջոցով</h4>
+<h3 class="font-bold text-gray-900">Ծրագրավորողի միջավայր B. IDE աշխատանքային տարածք՝ Cursor-ի միջոցով</h3>
 </div>
 <div class="space-y-3 text-sm font-mono bg-white border border-gray-100 rounded-lg p-4 break-words overflow-x-auto">
 <p class="text-primary font-semibold"><span class="text-gray-400">AI Chat:</span> @think4ever-mcp Generate the frontend administration screens for our operational dashboard.</p>
@@ -192,7 +193,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 <div class="grid grid-cols-1 gap-4 md:hidden">
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-[0_2px_12px_-3px_rgba(0,0,0,0.05)] flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">Կոնտեքստի երկարակեցություն</h4>
+<h3 class="text-sm font-bold text-gray-900">Կոնտեքստի երկարակեցություն</h3>
 <span class="text-[9px] font-bold text-zinc-400 bg-zinc-100 px-2 py-0.5 rounded">01</span>
 </div>
 <div class="flex flex-col gap-0.5">
@@ -207,7 +208,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-[0_2px_12px_-3px_rgba(0,0,0,0.05)] flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">Գործիքների միջև փոխգործունակություն</h4>
+<h3 class="text-sm font-bold text-gray-900">Գործիքների միջև փոխգործունակություն</h3>
 <span class="text-[9px] font-bold text-zinc-400 bg-zinc-100 px-2 py-0.5 rounded">02</span>
 </div>
 <div class="flex flex-col gap-0.5">
@@ -222,7 +223,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-[0_2px_12px_-3px_rgba(0,0,0,0.05)] flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">Ճարտարապետական կիրառում</h4>
+<h3 class="text-sm font-bold text-gray-900">Ճարտարապետական կիրառում</h3>
 <span class="text-[9px] font-bold text-zinc-400 bg-zinc-100 px-2 py-0.5 rounded">03</span>
 </div>
 <div class="flex flex-col gap-0.5">
@@ -237,7 +238,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-[0_2px_12px_-3px_rgba(0,0,0,0.05)] flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">Թոքենների սպառման արդյունավետություն</h4>
+<h3 class="text-sm font-bold text-gray-900">Թոքենների սպառման արդյունավետություն</h3>
 <span class="text-[9px] font-bold text-zinc-400 bg-zinc-100 px-2 py-0.5 rounded">04</span>
 </div>
 <div class="flex flex-col gap-0.5">
@@ -252,7 +253,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-[0_2px_12px_-3px_rgba(0,0,0,0.05)] flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">Ծրագրավորողի ինքնավարություն</h4>
+<h3 class="text-sm font-bold text-gray-900">Ծրագրավորողի ինքնավարություն</h3>
 <span class="text-[9px] font-bold text-zinc-400 bg-zinc-100 px-2 py-0.5 rounded">05</span>
 </div>
 <div class="flex flex-col gap-0.5">

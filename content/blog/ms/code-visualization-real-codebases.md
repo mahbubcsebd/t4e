@@ -1,6 +1,7 @@
 ---
 title: "Visualisasi Kod untuk Pangkalan Kod Sebenar"
 description: "Ketahui cara peta struktur, graf kebergantungan, jejak masa jalan dan paparan seni bina membantu pasukan memahami dan mengubah pangkalan kod sebenar dengan selamat."
+seoDescription: "Cara peta struktur, graf kebergantungan, jejak masa jalan dan paparan seni bina membantu pasukan memahami dan mengubah kod sebenar dengan selamat."
 date: "26 Ogos 2026"
 readTime: "12 min bacaan"
 category: "Kejuruteraan & seni bina"
@@ -178,27 +179,27 @@ hideThumbnail: true
 
 <div class="space-y-6">
   <div>
-    <h4 class="font-bold text-gray-900 mb-2">Apakah visualisasi kod?</h4>
+    <h3 class="font-bold text-gray-900 mb-2">Apakah visualisasi kod?</h3>
     <p>Visualisasi kod ialah perwakilan struktur, kebergantungan, tingkah laku atau seni bina perisian sebagai model visual yang boleh diperiksa. Ia boleh merangkumi peta fail, graf kebergantungan, graf panggilan, jejak masa jalan, gambar rajah jujukan dan paparan seni bina peringkat lebih tinggi.</p>
   </div>
   <div>
-    <h4 class="font-bold text-gray-900 mb-2">Apakah cara terbaik untuk memvisualkan pangkalan kod yang besar?</h4>
+    <h3 class="font-bold text-gray-900 mb-2">Apakah cara terbaik untuk memvisualkan pangkalan kod yang besar?</h3>
     <p>Mulakan dengan soalan khusus dan kawasan sistem yang terhad. Gunakan paparan berlapis dengan carian, penapisan dan penggalian. Elakkan memuatkan setiap fail dan tepi ke dalam satu graf; kelengkapan tanpa hierarki biasanya mencipta hingar.</p>
   </div>
   <div>
-    <h4 class="font-bold text-gray-900 mb-2">Apakah perbezaan antara graf kod dan gambar rajah seni bina?</h4>
+    <h3 class="font-bold text-gray-900 mb-2">Apakah perbezaan antara graf kod dan gambar rajah seni bina?</h3>
     <p>Graf kod biasanya memperoleh hubungan daripada butiran pelaksanaan seperti import, panggilan atau pakej. Gambar rajah seni bina menekankan tanggungjawab dan sempadan pada peringkat lebih tinggi. Kedua-duanya paling berguna apabila pembaca boleh bergerak antara keduanya.</p>
   </div>
   <div>
-    <h4 class="font-bold text-gray-900 mb-2">Bolehkah visualisasi pangkalan kod kekal terkini secara automatik?</h4>
+    <h3 class="font-bold text-gray-900 mb-2">Bolehkah visualisasi pangkalan kod kekal terkini secara automatik?</h3>
     <p>Paparan yang dijana boleh disegarkan daripada kod, konfigurasi atau bukti masa jalan, tetapi “terkini” juga memerlukan kejelasan tentang semakan sumber dan semakan terakhir. Hasrat perniagaan dan sempadan sistem mungkin masih memerlukan pengesahan manusia.</p>
   </div>
   <div>
-    <h4 class="font-bold text-gray-900 mb-2">Bolehkah visualisasi kod meningkatkan hasil pengekodan AI?</h4>
+    <h3 class="font-bold text-gray-900 mb-2">Bolehkah visualisasi kod meningkatkan hasil pengekodan AI?</h3>
     <p>Ia boleh membantu apabila visualisasi itu sebahagian daripada konteks berstruktur yang telah disemak yang boleh diakses oleh alat AI. Imej statik sahaja tidak mencukupi; ejen memerlukan hubungan yang boleh dijejaki, peraturan yang relevan dan keupayaan untuk mendapatkan konteks yang betul bagi tugasan.</p>
   </div>
   <div>
-    <h4 class="font-bold text-gray-900 mb-2">Apakah yang patut ditunjukkan oleh alat visualisasi pangkalan kod sebelum perubahan?</h4>
+    <h3 class="font-bold text-gray-900 mb-2">Apakah yang patut ditunjukkan oleh alat visualisasi pangkalan kod sebelum perubahan?</h3>
     <p>Sekurang-kurangnya, ia harus menunjukkan komponen yang relevan, kebergantungan huluan dan hilirnya, aliran kerja yang diubah serta ujian atau peraturan yang menentukan tingkah laku yang betul. Paparan yang tepat bergantung pada perubahan itu.</p>
   </div>
 </div>

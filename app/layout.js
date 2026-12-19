@@ -13,19 +13,22 @@ const dmSans = DM_Sans({
   variable: "--font-dm-sans",
   subsets: ["latin"],
   weight: ["300", "400", "500", "700", "900"],
+  // No late font swap: on a very slow first visit the size-matched fallback stays for that page.
+  // The font is preloaded by scripts/set-html-lang.mjs, so it is normally there for first paint.
+  display: "optional",
 });
 
 export const metadata = {
   // Fixed on purpose: preview deploys must never leak their address into canonicals.
   metadataBase: new URL("https://think4ever.com"),
-  title: "Think4Ever: Spec-Driven AI Development and Living Codebase Maps",
-  description: "Turn your idea or existing code into a living blueprint: architecture, workflows and rules your AI coding agents follow. Works with Claude Code, Codex and Cursor. Start free.",
+  title: "Think4Ever: Spec-Driven AI Development, Living Codebase Maps",
+  description: "Turn an idea or existing code into a living blueprint your AI coding agents follow. Works with Claude Code, Codex and Cursor. Start free.",
   icons: {
     icon: "/images/favicon.ico",
   },
   openGraph: {
-    title: "Think4Ever: Spec-Driven AI Development and Living Codebase Maps",
-    description: "Turn your idea or existing code into a living blueprint: architecture, workflows and rules your AI coding agents follow. Works with Claude Code, Codex and Cursor. Start free.",
+    title: "Think4Ever: Spec-Driven AI Development, Living Codebase Maps",
+    description: "Turn an idea or existing code into a living blueprint your AI coding agents follow. Works with Claude Code, Codex and Cursor. Start free.",
     type: "website",
     url: "https://think4ever.com",
     siteName: "Think4Ever",
@@ -40,8 +43,8 @@ export const metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Think4Ever: Spec-Driven AI Development and Living Codebase Maps",
-    description: "Turn your idea or existing code into a living blueprint: architecture, workflows and rules your AI coding agents follow. Works with Claude Code, Codex and Cursor. Start free.",
+    title: "Think4Ever: Spec-Driven AI Development, Living Codebase Maps",
+    description: "Turn an idea or existing code into a living blueprint your AI coding agents follow. Works with Claude Code, Codex and Cursor. Start free.",
     images: ["https://think4ever.com/images/opengraph-image.jpg"],
   },
 };

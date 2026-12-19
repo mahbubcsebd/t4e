@@ -1,5 +1,6 @@
 ---
 title: "Útmutató: Meglévő kód átalakítása Living Blueprinttá"
+date: '2026-10-10'
 description: "Ismerje meg, hogyan elemzi a Think4Ever a meglévő tárházát, és hoz létre tervezési műtermékek teljes készletét, amely a kóddal együtt naprakész marad."
 ---
 

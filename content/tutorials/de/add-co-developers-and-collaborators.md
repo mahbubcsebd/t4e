@@ -1,5 +1,6 @@
 ---
 title: "Anleitung: Co-Entwickler und Mitglieder zu Ihrem Projekt hinzufügen"
+seoTitle: "Co-Entwickler und Mitglieder zum Projekt hinzufügen"
 date: '2026-10-08'
 description: 'Erfahren Sie, wie Sie Teammitglieder als Company Users mit gezielten Rollen und Projektzugriffen zu Ihrem Think4Ever-Konto hinzufügen.'
 author: 'Sunil'
@@ -21,7 +22,7 @@ hideThumbnail: true
 <li>Sie sehen nur Projekte, die ihnen gehören oder die Sie für sie freigeben.</li>
 </ul>
 
-<p class="mt-4">Nutzen Sie Company Users für Ihr eigenes Team: Entwickler, Designer, Tester und Business-Analysten. Um externe Fachkräfte zu beauftragen, nutzen Sie den <a href="/de/marketplace/" class="text-blue-600 hover:underline">Think4Ever Marketplace</a>. Ein Freelancer, der einen Marketplace-Vertrag annimmt, wird automatisch mit der im Vertrag festgelegten Rolle und den dort definierten Projekten in derselben Benutzerliste eingetragen.</p>
+<p class="mt-4">Nutzen Sie Company Users für Ihr eigenes Team: Entwickler, Designer, Tester und Business-Analysten. Um externe Fachkräfte zu beauftragen, nutzen Sie den <a href="/de/marketplaces/" class="text-blue-600 hover:underline">Think4Ever Marketplace</a>. Ein Freelancer, der einen Marketplace-Vertrag annimmt, wird automatisch mit der im Vertrag festgelegten Rolle und den dort definierten Projekten in derselben Benutzerliste eingetragen.</p>
 </section>
 
 <section>

@@ -99,6 +99,8 @@
     "docs": "Dokumentasi",
     "faq": "FAQ",
     "faqDesc": "Pertanyaan yang sering diajukan.",
+    "compare": "Bandingkan pembuat aplikasi AI",
+    "compareDesc": "Think4Ever di samping Lovable, Bolt, Replit, dan lainnya.",
     "tutorialsBack": "Kembali ke Tutorial",
     "recommendedTutorials": "Tutorial Rekomendasi",
     "pricing": "Harga",
@@ -147,6 +149,10 @@
         "desc": "Bawa kode Emergent Anda ke Platform Think4Ever"
       },
       "title": "Tutorial",
+      "howToUseMarketplace": {
+        "title": "Cara menggunakan Marketplace",
+        "desc": "Rekrut freelancer atau temukan pekerjaan, langkah demi langkah."
+      },
       "designInThink": {
         "title": "Merancang di Think, Mengkode di Claude",
         "desc": "Hubungkan Claude Code dan bangun proyek Anda"
@@ -196,7 +202,7 @@
     "eyebrow": "Kode warisan atau kode buatan AI menciptakan titik buta yang tidak terlihat siapa pun.",
     "titlePrefix": "Pahami sistemnya. ",
     "titleHighlight": "Ubah dengan penuh keyakinan.",
-    "subtitle": "Ubah basis kode menjadi peta sistem bersama yang dapat ditinjau dalam hitungan menit—lalu jaga setiap perubahan tetap selaras dengan niat bisnis.",
+    "subtitle": "Pengembangan berbasis spesifikasi dari blueprint hidup: ubah basis kode menjadi peta sistem bersama yang dapat ditinjau dalam hitungan menit, lalu jaga setiap perubahan tetap selaras dengan niat bisnis.",
     "ctaPrimary": "Analisis proyek →",
     "ctaSecondary": "Tonton demo ↗",
     "micro": "Tanpa kartu kredit · Tetap gunakan alat koding Anda",
@@ -321,7 +327,7 @@
   },
   "howItWorks": {
     "eyebrow": "Cara kerja",
-    "title": "Hubungkan. Tinjau.",
+    "title": "Pengembangan berbasis spesifikasi: hubungkan, tinjau,",
     "step1Num": "LANGKAH 1",
     "step1Title": "Hubungkan",
     "step1Desc": "Tautkan repositori atau unggah proyek.",
@@ -331,7 +337,7 @@
     "step3Num": "LANGKAH 3",
     "step3Title": "Ubah",
     "step3Desc": "Bangun di Think4Ever atau bawa konteks yang disetujui ke agen koding Anda.",
-    "titleHighlight": "Ubah."
+    "titleHighlight": "ubah."
   },
   "demo": {
     "eyebrow": "Lihat produknya",
@@ -412,11 +418,11 @@
     "heroEyebrow": "Kode → Desain",
     "heroTitlePrefix": "Pahami dan visualisasikan basis kode mana pun ",
     "heroTitleHighlight": "dalam hitungan menit.",
-    "heroSubtitle": "Ubah file menjadi peta sistem bersama—arsitektur, alur kerja, dependensi, dan aturan bisnis—sebelum siapa pun mengubah kode.",
+    "heroSubtitle": "Buat diagram arsitektur dari kode: ubah file menjadi peta sistem bersama—arsitektur, alur kerja, dependensi, dan aturan bisnis—sebelum siapa pun mengubah kode.",
     "heroCtaPrimary": "Mulai gratis →",
     "heroCtaSecondary": "Tonton demo produk ↗",
     "seeSystemEyebrow": "Lihat sistemnya",
-    "seeSystemTitle": "Lihat sistemnya—bukan sekadar ringkasan kode lagi.",
+    "seeSystemTitle": "Lihat sistem sebagai diagram arsitektur yang hidup, bukan sekadar ringkasan kode lagi.",
     "seeSystemSubtitle": "Think4Ever menghubungkan struktur dan perilaku yang tersebar di seluruh repositori menjadi satu model yang dapat ditinjau.",
     "seeSystemLinkText": "Pelajari apa yang seharusnya ditampilkan visualisasi basis kode yang efektif",
     "seeSystemList": [
@@ -454,11 +460,11 @@
     "heroEyebrow": "Desain → Kode",
     "heroTitlePrefix": "Ubah niat yang disetujui menjadi ",
     "heroTitleHighlight": "implementasi yang koheren.",
-    "heroSubtitle": "Tentukan apa yang harus selalu benar, tinjau bersama pihak yang bertanggung jawab, lalu bangun dengan konteks bersama.",
+    "heroSubtitle": "Pengembangan berbasis spesifikasi untuk tim: tentukan apa yang harus selalu benar, tinjau bersama pihak yang bertanggung jawab, lalu bangun dengan konteks bersama.",
     "heroCtaPrimary": "Mulai gratis →",
     "heroCtaSecondary": "Tonton demo produk ↗",
     "coherenceEyebrow": "Koherensi",
-    "coherenceTitle": "Agen butuh lebih dari sekadar prompt.",
+    "coherenceTitle": "Pengembangan berbasis spesifikasi memberi agen lebih dari sekadar prompt.",
     "coherenceSubtitle": "Berikan aturan, relasi, dan kriteria penerimaan yang disetujui sebelum implementasi dimulai.",
     "coherenceList": [
       "Tinjau tujuan dan aturan bisnis",
@@ -665,7 +671,7 @@
   },
   "pricingPage": {
     "metaTitle": "Harga Think4Ever — Tanpa Langganan, Bayar Sesuai Pemakaian",
-    "metaDesc": "Harga Think4Ever: mulai gratis tanpa langganan. 90 kredit per bulan untuk tiap proyek, plus AI yang Anda pakai. Think New untuk sendiri, Think Big hingga 25 orang.",
+    "metaDesc": "Harga Think4Ever: mulai gratis, tanpa langganan. 90 kredit per bulan untuk tiap proyek, plus AI yang Anda pakai. Sendiri atau tim hingga 25 orang.",
     "heroEyebrow": "Harga",
     "heroTitlePrefix": "Mulai dengan proyek ",
     "heroTitleHighlight": "yang paling Anda khawatirkan",
@@ -1435,7 +1441,7 @@
   },
   "layout": {
     "metaTitle": "Think4Ever: Pengembangan AI Spec-Driven & Peta Basis Kode",
-    "metaDesc": "Ubah ide atau kode Anda menjadi blueprint hidup: arsitektur, alur kerja, dan aturan yang diikuti agen koding Anda. Mendukung Claude Code, Codex, dan Cursor. Mulai gratis.",
+    "metaDesc": "Ubah ide atau kode Anda menjadi blueprint hidup yang diikuti agen koding Anda. Mendukung Claude Code, Codex, dan Cursor. Mulai gratis.",
     "breadcrumbHome": "Beranda"
   },
   "notFoundPage": {
@@ -2197,5 +2203,10 @@
     "changeLanguage": "Ubah bahasa ke {language}",
     "closeMenu": "Tutup menu",
     "openMenu": "Buka menu"
+  },
+  "langBanner": {
+    "text": "Think4Ever tersedia dalam Bahasa Indonesia.",
+    "action": "Lihat dalam Bahasa Indonesia",
+    "dismiss": "Tutup"
   }
 }

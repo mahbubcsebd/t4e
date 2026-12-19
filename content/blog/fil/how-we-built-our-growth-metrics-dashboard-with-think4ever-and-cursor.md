@@ -1,6 +1,8 @@
 ---
 title: "Paano Namin Binuo ang Growth Metrics Dashboard Gamit ang think4ever at Cursor"
+seoTitle: "Ang Growth Dashboard Namin, Gawa sa Think4Ever at Cursor"
 description: "I-design ang system sa think4ever, ibigay ang build brief sa Cursor at suriin ang resulta laban sa design. Ganito namin binuo ang internal na growth metrics dashboard namin sa loob ng dalawang araw."
+seoDescription: "Mag-design sa Think4Ever, ibigay ang build brief sa Cursor at suriin ang resulta. Ganito namin binuo ang growth dashboard namin sa dalawang araw."
 date: "Nobyembre 17, 2026"
 readTime: "8 min na pagbabasa"
 category: "Produkto"

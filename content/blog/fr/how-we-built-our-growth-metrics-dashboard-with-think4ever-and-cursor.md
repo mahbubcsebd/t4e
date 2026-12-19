@@ -1,5 +1,6 @@
 ---
 title: "Notre tableau de bord de croissance, créé avec think4ever et Cursor"
+seoTitle: "Notre tableau de bord créé avec Think4Ever et Cursor"
 description: "Concevez le système dans think4ever, confiez le brief à Cursor et vérifiez le résultat. Comment nous avons bâti notre tableau de bord interne en deux jours."
 date: "17 novembre 2026"
 readTime: "8 min de lecture"

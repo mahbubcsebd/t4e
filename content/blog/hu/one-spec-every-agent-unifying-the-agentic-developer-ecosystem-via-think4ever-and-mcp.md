@@ -2,6 +2,7 @@
 title: "Egy specifikáció, minden ügynök: az ügynökalapú fejlesztői ökoszisztéma egyesítése a Think4Ever és az MCP segítségével"
 seoTitle: "Egy specifikáció, minden ügynök: Think4Ever és MCP"
 description: "Megszaporodtak az AI-kódolóasszisztensek. Nézze meg, hogyan használja a Think4Ever a Model Context Protocolt univerzális architektúraszerverként minden ügynökhöz."
+seoDescription: "Egyre több az AI-kódolóasszisztens. Nézze meg, hogyan használja a Think4Ever az MCP-t univerzális architektúraszerverként minden ügynökhöz."
 date: "2026. április 12."
 readTime: "6 perc olvasás"
 category: "MCP és ügynök-ökoszisztémák"
@@ -151,7 +152,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 <div class="bg-gray-50 border border-gray-100 rounded-xl p-5 shadow-sm">
 <div class="flex items-center gap-2 mb-3">
 <span class="text-lg">⌨️</span>
-<h4 class="font-bold text-gray-900">A fejlesztői környezet: terminálfelület a Claude Code-on keresztül</h4>
+<h3 class="font-bold text-gray-900">A fejlesztői környezet: terminálfelület a Claude Code-on keresztül</h3>
 </div>
 <div class="space-y-3 text-sm font-mono bg-white border border-gray-100 rounded-lg p-4 break-words overflow-x-auto">
 <p class="text-primary font-semibold"><span class="text-gray-400">$</span> claude-code "Vázold fel a szobaellenőrző és -foglaló mikroszolgáltatásainkat."</p>
@@ -168,7 +169,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 <div class="bg-gray-50 border border-gray-100 rounded-xl p-5 shadow-sm">
 <div class="flex items-center gap-2 mb-3">
 <span class="text-lg">🎨</span>
-<h4 class="font-bold text-gray-900">B fejlesztői környezet: IDE-munkaterület a Cursoron keresztül</h4>
+<h3 class="font-bold text-gray-900">B fejlesztői környezet: IDE-munkaterület a Cursoron keresztül</h3>
 </div>
 <div class="space-y-3 text-sm font-mono bg-white border border-gray-100 rounded-lg p-4 break-words overflow-x-auto">
 <p class="text-primary font-semibold"><span class="text-gray-400">AI-csevegés:</span> @think4ever-mcp Generáld le a frontend adminisztrációs képernyőket az üzemeltetési irányítópultunkhoz.</p>
@@ -192,7 +193,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 <div class="grid grid-cols-1 gap-4 md:hidden">
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-[0_2px_12px_-3px_rgba(0,0,0,0.05)] flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">Kontextus élettartama</h4>
+<h3 class="text-sm font-bold text-gray-900">Kontextus élettartama</h3>
 <span class="text-[9px] font-bold text-zinc-400 bg-zinc-100 px-2 py-0.5 rounded">01</span>
 </div>
 <div class="flex flex-col gap-0.5">
@@ -207,7 +208,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-[0_2px_12px_-3px_rgba(0,0,0,0.05)] flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">Eszközök közötti együttműködés</h4>
+<h3 class="text-sm font-bold text-gray-900">Eszközök közötti együttműködés</h3>
 <span class="text-[9px] font-bold text-zinc-400 bg-zinc-100 px-2 py-0.5 rounded">02</span>
 </div>
 <div class="flex flex-col gap-0.5">
@@ -222,7 +223,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-[0_2px_12px_-3px_rgba(0,0,0,0.05)] flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">Architekturális érvényesítés</h4>
+<h3 class="text-sm font-bold text-gray-900">Architekturális érvényesítés</h3>
 <span class="text-[9px] font-bold text-zinc-400 bg-zinc-100 px-2 py-0.5 rounded">03</span>
 </div>
 <div class="flex flex-col gap-0.5">
@@ -237,7 +238,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-[0_2px_12px_-3px_rgba(0,0,0,0.05)] flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">Tokenfogyasztási hatékonyság</h4>
+<h3 class="text-sm font-bold text-gray-900">Tokenfogyasztási hatékonyság</h3>
 <span class="text-[9px] font-bold text-zinc-400 bg-zinc-100 px-2 py-0.5 rounded">04</span>
 </div>
 <div class="flex flex-col gap-0.5">
@@ -252,7 +253,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 
 <div class="bg-white rounded-xl border border-gray-200 p-5 shadow-[0_2px_12px_-3px_rgba(0,0,0,0.05)] flex flex-col gap-3">
 <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-<h4 class="text-sm font-bold text-gray-900">Fejlesztői autonómia</h4>
+<h3 class="text-sm font-bold text-gray-900">Fejlesztői autonómia</h3>
 <span class="text-[9px] font-bold text-zinc-400 bg-zinc-100 px-2 py-0.5 rounded">05</span>
 </div>
 <div class="flex flex-col gap-0.5">

@@ -1,6 +1,8 @@
 ---
 title: "Paano: Bumuo ng Application mula sa Intent sa Think4Ever"
+date: '2026-10-10'
 description: "Alamin kung paano magsimula sa business outcome at hayaan ang Think4Ever na gawin itong Living Blueprint para mag-design ng mga screen, magplano ng build at patakbuhin ang app."
+seoDescription: "Magsimula sa business outcome at hayaan ang Think4Ever na gawin itong Living Blueprint: mga screen design, build plan at tumatakbong app."
 ---
 
 <section>

@@ -1,8 +1,9 @@
 ---
 title: "Cara: Pindahkan Aplikasi Anything Anda ke Think4Ever"
-seoTitle: "Anything Ditutup: Cara Memindahkan Aplikasi Anything (dahulunya Create) Anda ke Think4Ever"
+seoTitle: "Anything Ditutup: Pindahkan Aplikasi Anda ke Think4Ever"
 date: "2026-12-10"
 description: "Anything (dahulunya Create) akan ditutup. Bawa aplikasi Anything Anda ke Think4Ever: eksportnya, sambungkan pangkalan data Neon Postgres milik Anda, terbitkan dengan HTTPS, kemudian terus ubah dan ujinya di sini."
+seoDescription: "Anything (dahulunya Create) akan ditutup. Eksport aplikasi Anda, sambungkan pangkalan data Neon Postgres sendiri, terbitkan dengan HTTPS dan teruskan."
 author: 'Sunil'
 category: "Migrasi"
 readTime: "10 min bacaan"
@@ -392,4 +393,5 @@ hideThumbnail: true
 </div>
 </details>
 </div>
+<p class="mt-6"><a href="/compare/ai-app-builders/" class="text-blue-600 hover:underline">Bandingkan Think4Ever dengan pembina aplikasi AI lain</a></p>
 </section>
