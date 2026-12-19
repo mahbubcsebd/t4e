@@ -188,7 +188,7 @@ description: "Erfahren Sie, wie Sie mit einem Geschäftsziel starten und Think4E
 </thead>
 <tbody class="divide-y divide-gray-200">
 <tr>
-<td class="py-3 px-4 text-gray-800 border-r border-gray-200">think4ever Agents</td>
+<td class="py-3 px-4 text-gray-800 border-r border-gray-200">Think4Ever Agents</td>
 <td class="py-3 px-4 text-gray-800 border-r border-gray-200">Think4Ever-Agenten bauen die gesamte App auf der Plattform (Datenbank, Services und UI), starten und testen sie für Sie</td>
 <td class="py-3 px-4 text-gray-800">Think4Ever-Credits</td>
 </tr>
@@ -221,7 +221,7 @@ description: "Erfahren Sie, wie Sie mit einem Geschäftsziel starten und Think4E
 </div>
 </figure>
 
-<p class="mt-4">Der Rest dieses Schritts verwendet <strong>think4ever Agents</strong>.</p>
+<p class="mt-4">Der Rest dieses Schritts verwendet <strong>Think4Ever Agents</strong>.</p>
 
 <h3 class="text-xl font-bold text-gray-900 mb-3 mt-8">Build planen</h3>
 <ol class="list-decimal pl-6 space-y-4">

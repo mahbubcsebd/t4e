@@ -13,7 +13,7 @@ hideThumbnail: true
 <div class="space-y-8 text-gray-600">
 <section>
 <p>Einem Coding-Agenten detaillierten Kontext – selbst ein vollständiges Design – zu geben, bedeutet nicht automatisch, dass er die gewünschte Anwendung baut. Er wird etwas Lauffähiges bauen und sich dabei unmerklich von der Spezifikation entfernen. Wir nennen das Spec Drift, und der Agent selbst wird Sie nicht darauf hinweisen.</p>
-<p class="mt-4">Um genau das aufzudecken, haben wir unsere neueste Funktion entwickelt: think4ever Gap Analysis. Das hat sie in einem realen Projekt gefunden.</p>
+<p class="mt-4">Um genau das aufzudecken, haben wir unsere neueste Funktion entwickelt: Think4Ever Gap Analysis. Das hat sie in einem realen Projekt gefunden.</p>
 </section>
 
 <section>
@@ -43,11 +43,11 @@ hideThumbnail: true
 <section>
 <h2 class="text-2xl font-bold text-gray-900 mb-4">Design ist die Leitplanke</h2>
 <p>Das ist das stärkste Argument dafür, zuerst zu entwerfen. Ohne Design ist agentisches Programmieren Ad-hoc-Arbeit: Der Agent erfindet Ansichten, Daten und Abläufe unterwegs, und niemand kann sagen, was fehlt, weil nichts definiert, was eigentlich da sein müsste.</p>
-<p class="mt-4">Mit einem Design in think4ever hat „fertig“ eine klare Definition. Doch das Design an den Agenten zu übergeben liefert ihm nur Kontext. Eine belastbare Architektur braucht zusätzlich eine Feedbackschleife, die den Code gegen das Design misst und die Lücken zurückmeldet. Genau das fügt Gap Analysis hinzu.</p>
+<p class="mt-4">Mit einem Design in Think4Ever hat „fertig“ eine klare Definition. Doch das Design an den Agenten zu übergeben liefert ihm nur Kontext. Eine belastbare Architektur braucht zusätzlich eine Feedbackschleife, die den Code gegen das Design misst und die Lücken zurückmeldet. Genau das fügt Gap Analysis hinzu.</p>
 </section>
 
 <section>
-<h2 class="text-2xl font-bold text-gray-900 mb-4">think4ever Gap Analysis im Überblick</h2>
+<h2 class="text-2xl font-bold text-gray-900 mb-4">Think4Ever Gap Analysis im Überblick</h2>
 <p>Gap Analysis ist unsere neueste think4ever-Funktion. Sie zeigt, was gebaut ist und was noch fehlt: Sie vergleicht Ihr think4ever-Design mit dem Code in Ihrem Projekt und versieht jeden einzelnen Teil mit einer Prozentangabe.</p>
 <ul class="list-disc pl-6 mt-4 space-y-2">
 <li><strong>Jeder Teil des Designs wird bewertet:</strong> Ansichten bis hin zu jedem Feld und Button, Geschäftsabläufe Schritt für Schritt, Datenobjekte, Geschäftsregeln, API-Endpunkte, Rollen und mehr. Rot heißt überwiegend fehlend, Orange teilweise gebaut, Grün fertig gebaut.</li>
@@ -61,9 +61,9 @@ hideThumbnail: true
 <h2 class="text-2xl font-bold text-gray-900 mb-4">Der geschlossene Regelkreis</h2>
 <p class="rounded-xl bg-[#eaf1ff] px-5 py-4 text-center text-sm font-bold text-[#1b30a7] md:text-base">Entwerfen &rarr; Bauen &rarr; Code zurückholen &rarr; Gap Analysis &rarr; Aufgaben &rarr; Beheben &rarr; Erneut prüfen</p>
 <ol class="list-decimal pl-6 mt-6 space-y-3">
-<li><strong>In think4ever entwerfen:</strong> Konzept, Abläufe, Daten, Regeln und UI-Ansichten.</li>
+<li><strong>In Think4Ever entwerfen:</strong> Konzept, Abläufe, Daten, Regeln und UI-Ansichten.</li>
 <li><strong>Bauen</strong> – mit Claude Code über MCP, mit Cursor, Codex oder den think4ever-Agenten.</li>
-<li><strong>Den Code zurückholen</strong> in think4ever und Gap Analysis gegen das Design ausführen.</li>
+<li><strong>Den Code zurückholen</strong> in Think4Ever und Gap Analysis gegen das Design ausführen.</li>
 <li><strong>Die Aufgabenliste erstellen</strong> direkt aus den Befunden.</li>
 <li><strong>Die Aufgaben an Claude Code übergeben</strong>, beheben lassen und den korrigierten Code zurückspielen.</li>
 <li><strong>Erneut prüfen</strong> und wiederholen, bis die entscheidenden Bereiche grün sind.</li>
@@ -73,7 +73,7 @@ hideThumbnail: true
 
 <section>
 <h2 class="text-2xl font-bold text-gray-900 mb-4">In der Praxis: Ein reales Projekt durch den Zyklus</h2>
-<p>Die folgenden Ansichten stammen aus einem realen Kundenprojekt, einem Fertigungs-ERP, das in think4ever entworfen und von Claude Code über MCP durch genau diesen Zyklus programmiert wurde. Identifizierende Details sind unkenntlich gemacht.</p>
+<p>Die folgenden Ansichten stammen aus einem realen Kundenprojekt, einem Fertigungs-ERP, das in Think4Ever entworfen und von Claude Code über MCP durch genau diesen Zyklus programmiert wurde. Identifizierende Details sind unkenntlich gemacht.</p>
 <div class="overflow-x-auto my-8">
 <table class="w-full text-sm text-left border border-gray-200 rounded-lg shadow-sm">
 <thead class="bg-[#eaf1ff] text-[#1b30a7]"><tr><th class="py-3 px-4 font-bold border-b border-gray-200">Phase</th><th class="py-3 px-4 font-bold border-b border-gray-200">Erste Analyse</th><th class="py-3 px-4 font-bold border-b border-gray-200">Nach Schließen der Lücken</th></tr></thead>
@@ -109,7 +109,7 @@ hideThumbnail: true
 <h2 class="text-2xl font-bold text-gray-900 mb-4">Das Fazit</h2>
 <p>Bitten Sie keinen Coding-Agenten um ein Urteil darüber, ob er genau das gebaut hat, was Sie beabsichtigt haben. Geben Sie ihm ein Design vor und messen Sie den Code anschließend jedes Mal gegen genau dieses Design.</p>
 <p class="mt-4">Coding-Agenten sind schnell und leistungsfähig, und ein Design über MCP macht sie deutlich besser. Doch selbst mit vollständigem Kontext liefern sie nicht zuverlässig die beabsichtigte Anwendung. Das Design definiert, was „fertig“ bedeutet. Gap Analysis misst es, verwandelt Lücken in Aufgaben und schließt den Kreislauf, bis der Code dem Design entspricht.</p>
-<p class="mt-4">Testen Sie think4ever Gap Analysis in Ihrem eigenen Projekt: <a href="https://think4ever.com/docs/gap_analysis/" target="_blank" rel="noopener noreferrer" class="text-[#1b30a7] hover:underline font-medium">think4ever.com/docs/gap_analysis/</a></p>
+<p class="mt-4">Testen Sie Think4Ever Gap Analysis in Ihrem eigenen Projekt: <a href="https://think4ever.com/docs/gap_analysis/" target="_blank" rel="noopener noreferrer" class="text-[#1b30a7] hover:underline font-medium">think4ever.com/docs/gap_analysis/</a></p>
 </section>
 
 <section>
@@ -119,8 +119,8 @@ hideThumbnail: true
 <li><a href="/de/tutorials/how-to-design-in-think/" class="text-[#1b30a7] hover:underline font-medium">Tutorial: In Think entwerfen, in Claude programmieren</a>: Claude Code über MCP mit Ihrem think4ever-Design verbinden</li>
 <li><a href="https://think4ever.com/docs/mcp_claude_code/" target="_blank" rel="noopener noreferrer" class="text-[#1b30a7] hover:underline font-medium">Think MCP mit Claude Code</a>: Einrichtung und Werkzeuge</li>
 <li><a href="/de/blog/white-paper-think-design-redefining-the-ai-coding-harness-for-enterprise-software-development/" class="text-[#1b30a7] hover:underline font-medium">Whitepaper: Think Design, den KI-Coding-Harness neu denken</a>: Warum Design das Fundament bildet</li>
-<li><a href="/de/blog/architecture-first-agentic-development-with-think4ever/" class="text-[#1b30a7] hover:underline font-medium">Architekturgeführte agentische Entwicklung mit think4ever</a></li>
-<li><a href="/de/tutorials/design-artifacts-guide/" class="text-[#1b30a7] hover:underline font-medium">Den Bauplan in der Praxis nutzen</a>: Design-Artefakte von think4ever über den gesamten SDLC einsetzen</li>
+<li><a href="/de/blog/architecture-first-agentic-development-with-think4ever/" class="text-[#1b30a7] hover:underline font-medium">Architekturgeführte agentische Entwicklung mit Think4Ever</a></li>
+<li><a href="/de/tutorials/design-artifacts-guide/" class="text-[#1b30a7] hover:underline font-medium">Den Bauplan in der Praxis nutzen</a>: Design-Artefakte von Think4Ever über den gesamten SDLC einsetzen</li>
 </ul>
 </section>
 </div>

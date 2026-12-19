@@ -65,7 +65,7 @@ hideThumbnail: true
 </tr>
 <tr>
 <td class="p-3 font-medium text-gray-900 border border-gray-200">Khả năng quan sát (Observability)</td>
-<td class="p-3 border border-gray-200">5</td>
+<td class="p-3 border border-gray-200">3</td>
 <td class="p-3 border border-gray-200">Không có nhật ký có cấu trúc, ID tương quan, theo dõi lỗi hoặc chỉ số đo lường</td>
 </tr>
 <tr>
@@ -124,8 +124,7 @@ hideThumbnail: true
 <p class="mt-6"><strong>Điểm sẵn sàng cho production (Production Readiness Score)</strong> là tỷ lệ các mục kiểm tra áp dụng đạt chuẩn, trong đó các cảnh báo tính nửa điểm, xếp hạng từ A đến E:</p>
 
 <div class="my-6 p-4 bg-gray-50 rounded-xl border border-gray-200 font-mono text-sm text-gray-800 overflow-x-auto whitespace-pre-wrap">
-\text{score} = 100 \times \frac{\text{passed} + 0.5 \times
-\text{warnings}}{\text{passed} + \text{warnings} + \text{failed}}
+score = 100 × (passed + 0.5 × warnings) ÷ (passed + warnings + failed)
 </div>
 
 <p class="mt-4">Mức độ nghiêm trọng không làm thay đổi điểm số. Nó xác định thứ tự ưu tiên cần sửa.</p>

@@ -12,7 +12,7 @@ hideThumbnail: true
 <div class="space-y-8 text-gray-600">
 <section>
 <p>Если дать агенту для кода подробный контекст, даже полный дизайн, это не значит, что он построит то приложение, которое вы задумали. Он построит что-то, что работает, но незаметно отклонится от спецификации. Мы называем это дрейфом спецификации, и сам агент вам о нём не расскажет.</p>
-<p class="mt-4">Чтобы его ловить, мы создали анализ пробелов think4ever — нашу новейшую функцию. Вот что она обнаружила в реальном проекте.</p>
+<p class="mt-4">Чтобы его ловить, мы создали анализ пробелов Think4Ever — нашу новейшую функцию. Вот что она обнаружила в реальном проекте.</p>
 </section>
 
 <section>
@@ -42,12 +42,12 @@ hideThumbnail: true
 <section>
 <h2 class="text-2xl font-bold text-gray-900 mb-4">Дизайн — это рамка управления</h2>
 <p>Это самый сильный аргумент в пользу того, чтобы сначала проектировать. Без дизайна агентное программирование превращается в импровизацию: агент придумывает экраны, данные и потоки по ходу дела, и никто не может сказать, чего не хватает, потому что ничто не определяет, что должно быть.</p>
-<p class="mt-4">С дизайном в think4ever у «готово» есть определение. Но передача дизайна агенту даёт ему лишь контекст. Рамке управления нужен ещё и контур обратной связи, который измеряет код относительно дизайна и возвращает пробелы. Именно это добавляет анализ пробелов.</p>
+<p class="mt-4">С дизайном в Think4Ever у «готово» есть определение. Но передача дизайна агенту даёт ему лишь контекст. Рамке управления нужен ещё и контур обратной связи, который измеряет код относительно дизайна и возвращает пробелы. Именно это добавляет анализ пробелов.</p>
 </section>
 
 <section>
-<h2 class="text-2xl font-bold text-gray-900 mb-4">Знакомьтесь: анализ пробелов think4ever</h2>
-<p>Анализ пробелов — наша новейшая функция think4ever. Она показывает, что построено и чего ещё не хватает: сравнивает ваш дизайн think4ever с кодом проекта и присваивает процент каждой его части.</p>
+<h2 class="text-2xl font-bold text-gray-900 mb-4">Знакомьтесь: анализ пробелов Think4Ever</h2>
+<p>Анализ пробелов — наша новейшая функция Think4Ever. Она показывает, что построено и чего ещё не хватает: сравнивает ваш дизайн Think4Ever с кодом проекта и присваивает процент каждой его части.</p>
 <ul class="list-disc pl-6 mt-4 space-y-2">
 <li><strong>Оценивается каждая часть дизайна:</strong> экраны вплоть до каждого поля и кнопки, бизнес-потоки шаг за шагом, объекты данных, бизнес-правила, конечные точки API, роли и многое другое. Красный — в основном отсутствует, оранжевый — частично построено, зелёный — построено.</li>
 <li><strong>У каждой оценки есть причина:</strong> что найдено, чего не хватает и сам код с отмеченным пробелом.</li>
@@ -60,9 +60,9 @@ hideThumbnail: true
 <h2 class="text-2xl font-bold text-gray-900 mb-4">Замкнутый контур</h2>
 <p class="rounded-xl bg-[#eaf1ff] px-5 py-4 text-center text-sm font-bold text-[#1b30a7] md:text-base">Дизайн &rarr; Сборка &rarr; Возврат кода &rarr; Анализ пробелов &rarr; Задачи &rarr; Исправление &rarr; Повторная проверка</p>
 <ol class="list-decimal pl-6 mt-6 space-y-3">
-<li><strong>Проектирование в think4ever:</strong> концепция, потоки, данные, правила и экраны интерфейса.</li>
-<li><strong>Сборка</strong> в Claude Code через MCP либо в Cursor, Codex или агентами think4ever.</li>
-<li><strong>Верните код</strong> в think4ever и запустите анализ пробелов относительно дизайна.</li>
+<li><strong>Проектирование в Think4Ever:</strong> концепция, потоки, данные, правила и экраны интерфейса.</li>
+<li><strong>Сборка</strong> в Claude Code через MCP либо в Cursor, Codex или агентами Think4Ever.</li>
+<li><strong>Верните код</strong> в Think4Ever и запустите анализ пробелов относительно дизайна.</li>
 <li><strong>Создайте список задач</strong> по находкам.</li>
 <li><strong>Передайте задачи Claude Code</strong> на исправление, затем верните исправленный код.</li>
 <li><strong>Проверьте снова</strong> и повторяйте, пока важные части не станут зелёными.</li>
@@ -72,7 +72,7 @@ hideThumbnail: true
 
 <section>
 <h2 class="text-2xl font-bold text-gray-900 mb-4">На практике: реальный проект проходит цикл</h2>
-<p>Приведённые ниже экраны взяты из реального проекта клиента — ERP для производства, спроектированной в think4ever и написанной Claude Code через MCP, — проходящего этот цикл. Идентифицирующие детали размыты.</p>
+<p>Приведённые ниже экраны взяты из реального проекта клиента — ERP для производства, спроектированной в Think4Ever и написанной Claude Code через MCP, — проходящего этот цикл. Идентифицирующие детали размыты.</p>
 <div class="overflow-x-auto my-8">
 <table class="w-full text-sm text-left border border-gray-200 rounded-lg shadow-sm">
 <thead class="bg-[#eaf1ff] text-[#1b30a7]"><tr><th class="py-3 px-4 font-bold border-b border-gray-200">Этап</th><th class="py-3 px-4 font-bold border-b border-gray-200">Первый анализ</th><th class="py-3 px-4 font-bold border-b border-gray-200">После закрытия пробелов</th></tr></thead>
@@ -108,18 +108,18 @@ hideThumbnail: true
 <h2 class="text-2xl font-bold text-gray-900 mb-4">Главный вывод</h2>
 <p>Не просите агента для кода судить, построил ли он то, что вы задумали. Дайте ему дизайн, а затем каждый раз измеряйте код относительно этого дизайна.</p>
 <p class="mt-4">Агенты для кода быстры и способны, а дизайн через MCP делает их намного лучше. Но даже при полном контексте они ненадёжно создают задуманное приложение. Дизайн определяет, что значит «готово». Анализ пробелов измеряет это, превращает пробелы в задачи и замыкает контур, пока код не будет соответствовать дизайну.</p>
-<p class="mt-4">Попробуйте анализ пробелов think4ever на собственном проекте: <a href="https://think4ever.com/docs/gap_analysis/" target="_blank" rel="noopener noreferrer" class="text-[#1b30a7] hover:underline font-medium">think4ever.com/docs/gap_analysis/</a></p>
+<p class="mt-4">Попробуйте анализ пробелов Think4Ever на собственном проекте: <a href="https://think4ever.com/docs/gap_analysis/" target="_blank" rel="noopener noreferrer" class="text-[#1b30a7] hover:underline font-medium">think4ever.com/docs/gap_analysis/</a></p>
 </section>
 
 <section>
 <h2 class="text-2xl font-bold text-gray-900 mb-4">Узнать больше</h2>
 <ul class="list-disc pl-6 space-y-2">
 <li><a href="https://think4ever.com/docs/gap_analysis/" target="_blank" rel="noopener noreferrer" class="text-[#1b30a7] hover:underline font-medium">Документация по анализу пробелов</a>: как запустить анализ, прочитать результаты и закрыть пробелы</li>
-<li><a href="/ru/tutorials/how-to-design-in-think/" class="text-[#1b30a7] hover:underline font-medium">Руководство: проектируйте в Think, пишите код в Claude</a>: подключите Claude Code к дизайну think4ever через MCP</li>
+<li><a href="/ru/tutorials/how-to-design-in-think/" class="text-[#1b30a7] hover:underline font-medium">Руководство: проектируйте в Think, пишите код в Claude</a>: подключите Claude Code к дизайну Think4Ever через MCP</li>
 <li><a href="https://think4ever.com/docs/mcp_claude_code/" target="_blank" rel="noopener noreferrer" class="text-[#1b30a7] hover:underline font-medium">Think MCP с Claude Code</a>: настройка и инструменты</li>
 <li><a href="/ru/blog/white-paper-think-design-redefining-the-ai-coding-harness-for-enterprise-software-development/" class="text-[#1b30a7] hover:underline font-medium">White paper: Think Design, новое определение среды управления ИИ-кодированием</a>: почему дизайн — это рамка управления</li>
-<li><a href="/ru/blog/architecture-first-agentic-development-with-think4ever/" class="text-[#1b30a7] hover:underline font-medium">Агентная разработка с приоритетом архитектуры в think4ever</a></li>
-<li><a href="/ru/tutorials/design-artifacts-guide/" class="text-[#1b30a7] hover:underline font-medium">Запустите план в работу</a>: использование артефактов проектирования think4ever на всех этапах SDLC</li>
+<li><a href="/ru/blog/architecture-first-agentic-development-with-think4ever/" class="text-[#1b30a7] hover:underline font-medium">Агентная разработка с приоритетом архитектуры в Think4Ever</a></li>
+<li><a href="/ru/tutorials/design-artifacts-guide/" class="text-[#1b30a7] hover:underline font-medium">Запустите план в работу</a>: использование артефактов проектирования Think4Ever на всех этапах SDLC</li>
 </ul>
 </section>
 </div>

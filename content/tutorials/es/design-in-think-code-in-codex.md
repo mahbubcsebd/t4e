@@ -155,8 +155,8 @@ args = [
 </div>
 
 <ol class="list-decimal pl-6 mt-4 space-y-4" start="4">
-<li>Guarda el archivo y reinicia Codex. Las herramientas de think4ever se cargan en la nueva sesión.</li>
-<li>Verifica la conexión: pídele a Codex que liste sus herramientas de think4ever, o que nombre tu proyecto activo.</li>
+<li>Guarda el archivo y reinicia Codex. Las herramientas de Think4Ever se cargan en la nueva sesión.</li>
+<li>Verifica la conexión: pídele a Codex que liste sus herramientas de Think4Ever, o que nombre tu proyecto activo.</li>
 </ol>
 
 <figure class="my-10">
@@ -243,7 +243,7 @@ args = [
 <section>
 <h2 class="text-2xl font-bold text-gray-900 mb-4">Solución de problemas</h2>
 
-<p class="mt-4"><strong>Codex no ve las herramientas de think4ever.</strong> Reinicia Codex después de modificar <code>config.toml</code>. Si el puente no se inicia, verifica que Node.js y npx estén instalados.</p>
+<p class="mt-4"><strong>Codex no ve las herramientas de Think4Ever.</strong> Reinicia Codex después de modificar <code>config.toml</code>. Si el puente no se inicia, verifica que Node.js y npx estén instalados.</p>
 
 <p class="mt-4"><strong>Errores de autenticación.</strong> Crea un nuevo token en Think4Ever, reemplaza el anterior en <code>config.toml</code> y reinicia Codex. Revoca cualquier token que haya sido expuesto.</p>
 

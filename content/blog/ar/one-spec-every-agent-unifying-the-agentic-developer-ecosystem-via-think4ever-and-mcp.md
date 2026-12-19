@@ -78,7 +78,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 <p>وكلاء البرمجة مقيّدون تمامًا بنافذة السياق الخاصة بهم. ويخزّن Think4Ever مخطط المنتج كبنية دائمة قابلة للقراءة آليًا تشمل المفاهيم وعقود التصميم وتدفقات المستخدم وقواعد الأعمال المسمّاة ومخططات ERD وعقود API وتصاميم واجهة المستخدم ومصفوفات الأدوار والوصول. ولأن كل أداة في البيئة تتصل بتلك المواصفات نفسها عبر MCP، يُكسر التقييد بأداة واحدة.</p>
 <div class="bg-blue-50/50 border-l-4 border-primary p-4 rounded-r-xl my-4">
 <span class="block text-[10px] font-bold text-primary uppercase tracking-wider mb-1">نمط موجّه التوافق القياسي للعميل</span>
-<p class="text-sm italic text-gray-700">"Read the active think4ever concept before doing anything else, and treat it as the source of truth for this session."</p>
+<p class="text-sm italic text-gray-700">"Read the active Think4Ever concept before doing anything else, and treat it as the source of truth for this session."</p>
 </div>
 </div>
 
@@ -87,7 +87,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 <p>لم يعد المطورون يحرقون أول 20 دقيقة من كل جلسة برمجة في إعادة وصف نماذج البيانات ونقاط النهاية وقواعد التصميم لمساعدات الدردشة؛ إذ يجلب العميل هذه المعلمات برمجيًا عند بدء التشغيل.</p>
 <div class="bg-blue-50/50 border-l-4 border-primary p-4 rounded-r-xl my-4">
 <span class="block text-[10px] font-bold text-primary uppercase tracking-wider mb-1">نمط موجّه التوافق القياسي للعميل</span>
-<p class="text-sm italic text-gray-700">"Load my project context from think4ever — concept, data objects, api contracts, and design rules — instead of asking me to describe it."</p>
+<p class="text-sm italic text-gray-700">"Load my project context from Think4Ever — concept, data objects, api contracts, and design rules — instead of asking me to describe it."</p>
 </div>
 </div>
 
@@ -96,7 +96,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 <p>تتوحد دورة حياة المهام بالكامل عبر الأدوات. يستطيع الوكلاء الفرعيون سرد مهام المشروع والتقاطها وتحديثها وإغلاقها أصليًا من داخل أي واجهة متصلة، ما يبقي حالة الفريق متزامنة بدقة سواء كان المطور يعمل في طرفية أو داخل بيئة IDE بصرية.</p>
 <div class="bg-blue-50/50 border-l-4 border-primary p-4 rounded-r-xl my-4">
 <span class="block text-[10px] font-bold text-primary uppercase tracking-wider mb-1">نمط موجّه التوافق القياسي للعميل</span>
-<p class="text-sm italic text-gray-700">"List my open think4ever tasks and start the highest-priority one."</p>
+<p class="text-sm italic text-gray-700">"List my open Think4Ever tasks and start the highest-priority one."</p>
 </div>
 </div>
 
@@ -105,7 +105,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 <p>عندما تفشل حزم الاختبار المحلية أو تظهر أخطاء وقت التشغيل في منتصف الجلسة، يتصل الوكيل المنفّذ مباشرة ببوابة MCP لتسجيل بطاقة مشكلة مزوّدة بسياق معماري كامل، مانعًا تبخّر سجلات التصحيح عند انتهاء الدردشة.</p>
 <div class="bg-blue-50/50 border-l-4 border-primary p-4 rounded-r-xl my-4">
 <span class="block text-[10px] font-bold text-primary uppercase tracking-wider mb-1">نمط موجّه التوافق القياسي للعميل</span>
-<p class="text-sm italic text-gray-700">"Create a think4ever issue for this failing test with the stack trace and your root-cause analysis."</p>
+<p class="text-sm italic text-gray-700">"Create a Think4Ever issue for this failing test with the stack trace and your root-cause analysis."</p>
 </div>
 </div>
 
@@ -114,7 +114,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 <p>عندما ينفذ المهندس إعادة هيكلة بنيوية، لا يكتفي الوكيل بتحديث الملفات المحلية، بل يحدّث المخططات الأساسية داخل Think4Ever أيضًا، ما يضمن ملاحقة التوثيق لتغييرات الشيفرة تلقائيًا.</p>
 <div class="bg-blue-50/50 border-l-4 border-primary p-4 rounded-r-xl my-4">
 <span class="block text-[10px] font-bold text-primary uppercase tracking-wider mb-1">نمط موجّه التوافق القياسي للعميل</span>
-<p class="text-sm italic text-gray-700">"I split the billing module in two — update the think4ever concept and requirements to match."</p>
+<p class="text-sm italic text-gray-700">"I split the billing module in two — update the Think4Ever concept and requirements to match."</p>
 </div>
 </div>
 
@@ -123,7 +123,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 <p>تبقى معرفة المنتج متمركزة داخل Think4Ever بدل أن تتبعثر عبر سجلات دردشة منفصلة لدى مزودين مختلفين. وتستطيع الفرق الهندسية تبديل حزمة الوكلاء في منتصف المشروع دون فقدان زخم السياق.</p>
 <div class="bg-blue-50/50 border-l-4 border-primary p-4 rounded-r-xl my-4">
 <span class="block text-[10px] font-bold text-primary uppercase tracking-wider mb-1">نمط موجّه التوافق القياسي للعميل</span>
-<p class="text-sm italic text-gray-700">"You're new to this project — read everything in think4ever and continue where the previous agent stopped."</p>
+<p class="text-sm italic text-gray-700">"You're new to this project — read everything in Think4Ever and continue where the previous agent stopped."</p>
 </div>
 </div>
 </div>
@@ -321,7 +321,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 <h2 class="text-2xl font-bold text-gray-900 mb-4">اعرف المزيد</h2>
 <p>لاستكشاف المنصة بمزيد من التفصيل، توفّر موارد Think4Ever التالية نقطة انطلاق مفيدة للحصول على معلومات المنتج والوثائق والتواصل المباشر مع الفريق.</p>
 <ul class="list-disc pl-5 space-y-3 mt-4">
-<li><strong><a href="https://portal.think4ever.com" class="text-primary hover:underline">احصل على وصول مبكر</a></strong> – تجربة مجانية واشتراك شهري.</li>
+<li><strong><a href="https://portal.think4ever.com" class="text-primary hover:underline">احصل على وصول مبكر</a></strong> – ابدأ مجانًا، دون اشتراك.</li>
 <li><strong><a href="/ar/" class="text-primary hover:underline">الصفحة الرئيسية لـ Think4Ever</a></strong> – نظرة عامة على الشركة وتقديم للمنصة.</li>
 <li><strong><a href="https://think4ever.com/docs/" class="text-primary hover:underline">الوثائق</a></strong> – وثائق المنتج وموارد التنفيذ.</li>
 <li><strong><a href="/ar/faq" class="text-primary hover:underline">الأسئلة الشائعة</a></strong> – إجابات عن الأسئلة الشائعة حول المنتج والمنصة.</li>

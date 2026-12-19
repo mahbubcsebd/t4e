@@ -86,7 +86,7 @@ hideThumbnail: true
 </figure>
 
 <ol class="list-decimal pl-6 mt-4 space-y-4" start="5">
-<li>Cole o comando no seu terminal, ou no Claude Code e deixe que ele o execute. O Claude Code confirma que o servidor MCP think4ever foi adicionado e conectado.</li>
+<li>Cole o comando no seu terminal, ou no Claude Code e deixe que ele o execute. O Claude Code confirma que o servidor MCP Think4Ever foi adicionado e conectado.</li>
 </ol>
 
 <figure class="my-10">
@@ -174,7 +174,7 @@ hideThumbnail: true
 </table>
 </div>
 
-<p class="mt-4">O Claude Code pode usar nomes próprios para essas opções. Na demonstração, ele as chamou de "Develop inside think4ever" (cenário 1), "Develop locally with me" (cenário 2) e "Hybrid" (cenário 3).</p>
+<p class="mt-4">O Claude Code pode usar nomes próprios para essas opções. Na demonstração, ele as chamou de "Develop inside Think4Ever" (cenário 1), "Develop locally with me" (cenário 2) e "Hybrid" (cenário 3).</p>
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
@@ -184,7 +184,7 @@ hideThumbnail: true
 
 <p class="mt-4"><strong>Recomendado: cenário 3.</strong> O Claude Code realiza a codificação no seu próprio plano, enquanto a Think4Ever mantém o design, o aplicativo hospedado e seu banco de dados em um único espaço compartilhado pela equipe.</p>
 
-<p class="mt-4">Para o cenário 3, o Claude Code pergunta em seguida <strong>como o código deve ser construído dentro da Think4Ever</strong>. Escolha <strong>I write it into think4ever</strong>. O Claude Code grava então cada arquivo diretamente no seu espaço de trabalho Think4Ever. As outras escolhas passam a codificação aos agentes Think4Ever, o que corresponde ao cenário 1 e consome créditos de IA da Think4Ever.</p>
+<p class="mt-4">Para o cenário 3, o Claude Code pergunta em seguida <strong>como o código deve ser construído dentro da Think4Ever</strong>. Escolha <strong>I write it into Think4Ever</strong>. O Claude Code grava então cada arquivo diretamente no seu espaço de trabalho Think4Ever. As outras escolhas passam a codificação aos agentes Think4Ever, o que corresponde ao cenário 1 e consome créditos de IA da Think4Ever.</p>
 
 <p class="mt-4">Se o Claude Code começar a gravar arquivos localmente mesmo assim, diga <em>"not locally"</em>. Ele pergunta se deve remover os arquivos iniciais locais e passa a gravar na Think4Ever.</p>
 

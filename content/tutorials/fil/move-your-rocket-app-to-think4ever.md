@@ -272,7 +272,7 @@ hideThumbnail: true
 
 <ol class="list-decimal pl-6 mt-4 space-y-4">
 <li>Pindutin ang button na <strong>Dev Mode</strong>.</li>
-<li>Sa window na <strong>What's next?</strong>, pindutin ang <strong>Develop the app</strong> at piliin ang <strong>think4ever Agents</strong>. Maaari mo ring ibigay ang design sa Claude Code, Cursor o Codex sa pamamagitan ng Think MCP Server.</li>
+<li>Sa window na <strong>What's next?</strong>, pindutin ang <strong>Develop the app</strong> at piliin ang <strong>Think4Ever Agents</strong>. Maaari mo ring ibigay ang design sa Claude Code, Cursor o Codex sa pamamagitan ng Think MCP Server.</li>
 </ol>
 
 <figure class="my-10">
@@ -549,7 +549,7 @@ hideThumbnail: true
 </span>
 </summary>
 <div class="p-4 text-gray-600 border-t border-gray-100">
-<p>Walang platform fee. Ang Think Free ay $0 at may kasamang 500 credit, isang proyekto, at dadalhin mo ang sarili mong AI key. Kung higit sa isang app ang ililipat mo, nagsisimula sa $25 para sa 500 credit ang mga Think New credit pack, na may walang limitasyong proyekto, at babayaran mo lang ang nagamit mo.</p>
+<p>Walang platform fee. Ang Think Free ay $0 at may kasamang 500 credit, isang proyekto, at dadalhin mo ang sarili mong AI key. Kung higit sa isang app ang ililipat mo, nagsisimula sa $25 para sa 500 credit ang mga Think New credit pack, na may hanggang 10 proyekto, at babayaran mo lang ang nagamit mo.</p>
 </div>
 </details>
 

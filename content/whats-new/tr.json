@@ -321,12 +321,12 @@
       "year": 2026,
       "count": 13,
       "title": "Araçlarınıza açık",
-      "summary": "Yapay zekâ kodlama aracınız bir uygulamayı think4ever bulutunda oluşturup çalıştırabilir, uygulama web'in yaptığı hemen her şeyi kapsar ve raporlar hazırlanmış iş belgeleri gibi okunur.",
+      "summary": "Yapay zekâ kodlama aracınız bir uygulamayı Think4Ever bulutunda oluşturup çalıştırabilir, uygulama web'in yaptığı hemen her şeyi kapsar ve raporlar hazırlanmış iş belgeleri gibi okunur.",
       "features": [
         {
           "category": "Connect",
           "title": "Kodlama aracınızdan oluşturun ve çalıştırın",
-          "description": "Claude Code, Cursor veya Codex; dosya yazabilir, paket kurabilir, uygulamayı başlatabilir, günlüklerini okuyabilir ve think4ever bulutunda yayınlayabilir.",
+          "description": "Claude Code, Cursor veya Codex; dosya yazabilir, paket kurabilir, uygulamayı başlatabilir, günlüklerini okuyabilir ve Think4Ever bulutunda yayınlayabilir.",
           "links": [
             "mcp",
             "tClaude",
@@ -447,7 +447,7 @@
         {
           "category": "Build",
           "title": "Bulguları tek tıkla düzeltin",
-          "description": "Bulguları think4ever ajanlarına devredin veya Claude Code, Cursor ya da Codex için hazır bir düzeltme isteği kopyalayın. İncelemeyi PDF olarak indirin.",
+          "description": "Bulguları Think4Ever ajanlarına devredin veya Claude Code, Cursor ya da Codex için hazır bir düzeltme isteği kopyalayın. İncelemeyi PDF olarak indirin.",
           "links": [
             "hard"
           ]
@@ -639,7 +639,7 @@
         {
           "category": "Build",
           "title": "Bizimle veya kendi aracınızla oluşturun",
-          "description": "Build'e basın ve seçin: think4ever ajanları veya tasarımınızı doğrudan okuyan Claude Code, Cursor, Codex ve altı araç daha.",
+          "description": "Build'e basın ve seçin: Think4Ever ajanları veya tasarımınızı doğrudan okuyan Claude Code, Cursor, Codex ve altı araç daha.",
           "links": [
             "mcp",
             "bOneSpec"
@@ -756,7 +756,7 @@
         },
         {
           "category": "App",
-          "title": "Windows ve Android için think4ever uygulaması",
+          "title": "Windows ve Android için Think4Ever uygulaması",
           "description": "Projeler, kavram tuvali, gereksinimler, arayüz önizlemeleri, Sidekick ve bir geliştirici çalışma alanı, yerel bir uygulamada.",
           "links": [
             "apps"

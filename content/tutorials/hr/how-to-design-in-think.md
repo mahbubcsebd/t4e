@@ -86,7 +86,7 @@ hideThumbnail: true
 </figure>
 
 <ol class="list-decimal pl-6 mt-4 space-y-4" start="5">
-<li>Zalijepite naredbu u terminal ili u Claude Code i pustite ga da je izvrši. Claude Code potvrđuje da je think4ever MCP poslužitelj dodan i povezan.</li>
+<li>Zalijepite naredbu u terminal ili u Claude Code i pustite ga da je izvrši. Claude Code potvrđuje da je Think4Ever MCP poslužitelj dodan i povezan.</li>
 </ol>
 
 <figure class="my-10">
@@ -174,7 +174,7 @@ hideThumbnail: true
 </table>
 </div>
 
-<p class="mt-4">Claude Code može koristiti vlastite nazive za ovo. U demu ih je nazvao „Develop inside think4ever” (scenarij 1), „Develop locally with me” (scenarij 2) i „Hybrid” (scenarij 3).</p>
+<p class="mt-4">Claude Code može koristiti vlastite nazive za ovo. U demu ih je nazvao „Develop inside Think4Ever” (scenarij 1), „Develop locally with me” (scenarij 2) i „Hybrid” (scenarij 3).</p>
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
@@ -184,7 +184,7 @@ hideThumbnail: true
 
 <p class="mt-4"><strong>Preporučeno: scenarij 3.</strong> Claude Code obavlja kodiranje na vašem planu, a Think4Ever čuva dizajn, hostanu aplikaciju i njezinu bazu podataka na jednom mjestu koje dijeli vaš tim.</p>
 
-<p class="mt-4">Za scenarij 3 Claude Code zatim pita <strong>kako se kod treba izgraditi unutar Think4Evera</strong>. Odaberite <strong>I write it into think4ever</strong>. Claude Code tada piše svaku datoteku izravno u vaš Think4Ever radni prostor. Ostali izbori prepuštaju kodiranje Think4Ever agentima, što je scenarij 1 i troši Think4Ever AI kredite.</p>
+<p class="mt-4">Za scenarij 3 Claude Code zatim pita <strong>kako se kod treba izgraditi unutar Think4Evera</strong>. Odaberite <strong>I write it into Think4Ever</strong>. Claude Code tada piše svaku datoteku izravno u vaš Think4Ever radni prostor. Ostali izbori prepuštaju kodiranje Think4Ever agentima, što je scenarij 1 i troši Think4Ever AI kredite.</p>
 
 <p class="mt-4">Ako Claude Code ipak počne pisati datoteke lokalno, recite mu <em>„ne lokalno”</em>. Pita želite li obrisati lokalni kostur i prelazi na pisanje u Think4Ever.</p>
 

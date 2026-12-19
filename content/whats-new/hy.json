@@ -447,7 +447,7 @@
         {
           "category": "Կառուցում",
           "title": "Ուղղեք գտածոները մեկ կտտոցով",
-          "description": "Գտածոները հանձնեք think4ever գործակալներին կամ պատճենեք պատրաստի ուղղման հարցում Claude Code-ի, Cursor-ի կամ Codex-ի համար։ Ներբեռնեք վերանայումը որպես PDF։",
+          "description": "Գտածոները հանձնեք Think4Ever գործակալներին կամ պատճենեք պատրաստի ուղղման հարցում Claude Code-ի, Cursor-ի կամ Codex-ի համար։ Ներբեռնեք վերանայումը որպես PDF։",
           "links": [
             "hard"
           ]
@@ -639,7 +639,7 @@
         {
           "category": "Կառուցում",
           "title": "Կառուցեք մեզ հետ կամ Ձեր սեփական գործիքով",
-          "description": "Սեղմեք Build և ընտրեք. think4ever գործակալներ, կամ Claude Code, Cursor, Codex և վեց այլ գործիք, որոնք ուղիղ կարդում են Ձեր դիզայնը։",
+          "description": "Սեղմեք Build և ընտրեք. Think4Ever գործակալներ, կամ Claude Code, Cursor, Codex և վեց այլ գործիք, որոնք ուղիղ կարդում են Ձեր դիզայնը։",
           "links": [
             "mcp",
             "bOneSpec"
@@ -756,7 +756,7 @@
         },
         {
           "category": "Հավելված",
-          "title": "think4ever հավելված Windows-ի և Android-ի համար",
+          "title": "Think4Ever հավելված Windows-ի և Android-ի համար",
           "description": "Նախագծեր, concept կտավ, պահանջներ, UI նախադիտումներ, Sidekick և ծրագրավորողի աշխատանքային տարածք՝ բնիկ հավելվածում։",
           "links": [
             "apps"

@@ -79,7 +79,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 <p>कोडिंग एजेंट पूरी तरह अपनी कॉन्टेक्स्ट विंडो से सीमित हैं। Think4Ever प्रोडक्ट ब्लूप्रिंट को एक स्थायी, मशीन-पठनीय संरचना के रूप में रखता है, जिसमें कॉन्सेप्ट, डिज़ाइन कॉन्ट्रैक्ट, यूज़र फ़्लो, नामित बिज़नेस रूल, ERD, API कॉन्ट्रैक्ट, UI डिज़ाइन और रोल/एक्सेस मैट्रिक्स शामिल हैं। चूँकि वातावरण का हर टूल MCP पर उसी एक स्पेक से जुड़ता है, इसलिए टूल लॉक-इन टूट जाता है।</p>
 <div class="bg-blue-50/50 border-l-4 border-primary p-4 rounded-r-xl my-4">
 <span class="block text-[10px] font-bold text-primary uppercase tracking-wider mb-1">मानक क्लाइंट इंटरऑपरेशन प्रॉम्प्ट पैटर्न</span>
-<p class="text-sm italic text-gray-700">"Read the active think4ever concept before doing anything else, and treat it as the source of truth for this session."</p>
+<p class="text-sm italic text-gray-700">"Read the active Think4Ever concept before doing anything else, and treat it as the source of truth for this session."</p>
 </div>
 </div>
 
@@ -88,7 +88,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 <p>अब डेवलपर्स हर कोडिंग सेशन के शुरुआती 20 मिनट अपने चैट असिस्टेंट्स को डेटा मॉडल, एंडपॉइंट या डिज़ाइन रूल दोबारा समझाने में नहीं गँवाते। क्लाइंट स्टार्टअप पर ये पैरामीटर प्रोग्रामेटिक रूप से खुद ले आता है।</p>
 <div class="bg-blue-50/50 border-l-4 border-primary p-4 rounded-r-xl my-4">
 <span class="block text-[10px] font-bold text-primary uppercase tracking-wider mb-1">मानक क्लाइंट इंटरऑपरेशन प्रॉम्प्ट पैटर्न</span>
-<p class="text-sm italic text-gray-700">"Load my project context from think4ever — concept, data objects, api contracts, and design rules — instead of asking me to describe it."</p>
+<p class="text-sm italic text-gray-700">"Load my project context from Think4Ever — concept, data objects, api contracts, and design rules — instead of asking me to describe it."</p>
 </div>
 </div>
 
@@ -97,7 +97,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 <p>टास्क लाइफ़साइकिल सभी टूल्स में पूरी तरह साझा हो जाता है। सब-एजेंट किसी भी जुड़े इंटरफ़ेस के भीतर से प्रोजेक्ट टास्क की सूची देख सकते हैं, उठा सकते हैं, अपडेट कर सकते हैं और बंद कर सकते हैं। डेवलपर चाहे टर्मिनल में काम कर रहा हो या विज़ुअल IDE वर्कस्पेस में, टीम की स्थिति पूरी तरह सिंक रहती है।</p>
 <div class="bg-blue-50/50 border-l-4 border-primary p-4 rounded-r-xl my-4">
 <span class="block text-[10px] font-bold text-primary uppercase tracking-wider mb-1">मानक क्लाइंट इंटरऑपरेशन प्रॉम्प्ट पैटर्न</span>
-<p class="text-sm italic text-gray-700">"List my open think4ever tasks and start the highest-priority one."</p>
+<p class="text-sm italic text-gray-700">"List my open Think4Ever tasks and start the highest-priority one."</p>
 </div>
 </div>
 
@@ -106,7 +106,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 <p>जब स्थानीय टेस्ट सूट फ़ेल होते हैं या सेशन के बीच रनटाइम बग सामने आते हैं, तो निष्पादित करने वाला एजेंट सीधे MCP गेटवे को पिंग करके पूरे आर्किटेक्चरल संदर्भ के साथ एक इश्यू दर्ज करता है। इससे चैट खत्म होते ही डिबगिंग लॉग गायब नहीं होते।</p>
 <div class="bg-blue-50/50 border-l-4 border-primary p-4 rounded-r-xl my-4">
 <span class="block text-[10px] font-bold text-primary uppercase tracking-wider mb-1">मानक क्लाइंट इंटरऑपरेशन प्रॉम्प्ट पैटर्न</span>
-<p class="text-sm italic text-gray-700">"Create a think4ever issue for this failing test with the stack trace and your root-cause analysis."</p>
+<p class="text-sm italic text-gray-700">"Create a Think4Ever issue for this failing test with the stack trace and your root-cause analysis."</p>
 </div>
 </div>
 
@@ -115,7 +115,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 <p>जब कोई इंजीनियर संरचनात्मक रिफ़ैक्टर करता है, तो एजेंट केवल स्थानीय फ़ाइलें अपडेट नहीं करता; वह Think4Ever के भीतर के ब्लूप्रिंट भी अपडेट करता है, जिससे डॉक्यूमेंटेशन स्वाभाविक रूप से कोड बदलावों के साथ डायनामिक रूप से चलता रहता है।</p>
 <div class="bg-blue-50/50 border-l-4 border-primary p-4 rounded-r-xl my-4">
 <span class="block text-[10px] font-bold text-primary uppercase tracking-wider mb-1">मानक क्लाइंट इंटरऑपरेशन प्रॉम्प्ट पैटर्न</span>
-<p class="text-sm italic text-gray-700">"I split the billing module in two — update the think4ever concept and requirements to match."</p>
+<p class="text-sm italic text-gray-700">"I split the billing module in two — update the Think4Ever concept and requirements to match."</p>
 </div>
 </div>
 
@@ -124,7 +124,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 <p>प्रोडक्ट का ज्ञान अलग-अलग वेंडर के चैट हिस्ट्री लॉग में बिखरने के बजाय Think4Ever के भीतर ही रहता है। इंजीनियरिंग टीमें प्रोजेक्ट के बीच में अपना एजेंट स्टैक बदल सकती हैं और संदर्भ की गति नहीं खोतीं।</p>
 <div class="bg-blue-50/50 border-l-4 border-primary p-4 rounded-r-xl my-4">
 <span class="block text-[10px] font-bold text-primary uppercase tracking-wider mb-1">मानक क्लाइंट इंटरऑपरेशन प्रॉम्प्ट पैटर्न</span>
-<p class="text-sm italic text-gray-700">"You're new to this project — read everything in think4ever and continue where the previous agent stopped."</p>
+<p class="text-sm italic text-gray-700">"You're new to this project — read everything in Think4Ever and continue where the previous agent stopped."</p>
 </div>
 </div>
 </div>
@@ -322,7 +322,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 <h2 class="text-2xl font-bold text-gray-900 mb-4">और जानें</h2>
 <p>प्लैटफ़ॉर्म को विस्तार से समझने के लिए, नीचे दिए Think4Ever संसाधन प्रोडक्ट जानकारी, डॉक्यूमेंटेशन और टीम से सीधे संपर्क के लिए एक उपयोगी शुरुआती बिंदु हैं।</p>
 <ul class="list-disc pl-5 space-y-3 mt-4">
-<li><strong><a href="https://portal.think4ever.com" class="text-primary hover:underline">अर्ली एक्सेस पाएँ</a></strong> – मुफ़्त ट्रायल और मासिक सब्सक्रिप्शन।</li>
+<li><strong><a href="https://portal.think4ever.com" class="text-primary hover:underline">अर्ली एक्सेस पाएँ</a></strong> – मुफ़्त में शुरू करें, कोई सब्सक्रिप्शन नहीं।</li>
 <li><strong><a href="/hi/" class="text-primary hover:underline">Think4Ever होमपेज</a></strong> – कंपनी का परिचय और प्लैटफ़ॉर्म की शुरुआती जानकारी।</li>
 <li><strong><a href="https://think4ever.com/docs/" class="text-primary hover:underline">डॉक्यूमेंटेशन</a></strong> – प्रोडक्ट डॉक्यूमेंटेशन और इम्प्लीमेंटेशन संसाधन।</li>
 <li><strong><a href="/hi/faq" class="text-primary hover:underline">अक्सर पूछे जाने वाले प्रश्न</a></strong> – प्रोडक्ट और प्लैटफ़ॉर्म के आम सवालों के जवाब।</li>

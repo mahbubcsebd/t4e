@@ -174,7 +174,7 @@ hideThumbnail: true
 </table>
 </div>
 
-<p class="mt-4">Claude Code verwendet dafür mitunter eigene Bezeichnungen. In der Demo nannte es diese „Develop inside think4ever“ (Szenario 1), „Develop locally with me“ (Szenario 2) und „Hybrid“ (Szenario 3).</p>
+<p class="mt-4">Claude Code verwendet dafür mitunter eigene Bezeichnungen. In der Demo nannte es diese „Develop inside Think4Ever“ (Szenario 1), „Develop locally with me“ (Szenario 2) und „Hybrid“ (Szenario 3).</p>
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
@@ -184,7 +184,7 @@ hideThumbnail: true
 
 <p class="mt-4"><strong>Empfohlen: Szenario 3.</strong> Claude Code übernimmt das Programmieren über Ihren eigenen Tarif, und Think4Ever hält Design, gehostete App und Datenbank zentral an einem Ort für Ihr Team.</p>
 
-<p class="mt-4">Bei Szenario 3 fragt Claude Code anschließend, <strong>wie der Code innerhalb von Think4Ever gebaut werden soll</strong>. Wählen Sie <strong>I write it into think4ever</strong>. Claude Code schreibt dann jede Datei direkt in Ihren Think4Ever-Workspace. Die anderen Optionen übergeben das Programmieren an Think4Ever-Agenten – das entspricht Szenario 1 und verbraucht Think4Ever-KI-Credits.</p>
+<p class="mt-4">Bei Szenario 3 fragt Claude Code anschließend, <strong>wie der Code innerhalb von Think4Ever gebaut werden soll</strong>. Wählen Sie <strong>I write it into Think4Ever</strong>. Claude Code schreibt dann jede Datei direkt in Ihren Think4Ever-Workspace. Die anderen Optionen übergeben das Programmieren an Think4Ever-Agenten – das entspricht Szenario 1 und verbraucht Think4Ever-KI-Credits.</p>
 
 <p class="mt-4">Falls Claude Code dennoch beginnt, Dateien lokal anzulegen, sagen Sie ihm <em>„not locally“</em>. Es fragt dann, ob das lokale Grundgerüst gelöscht werden soll, und wechselt zum Schreiben direkt in Think4Ever.</p>
 

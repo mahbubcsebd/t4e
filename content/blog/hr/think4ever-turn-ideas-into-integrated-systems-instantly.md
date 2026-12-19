@@ -102,7 +102,7 @@ image: "/images/blog/ideas-integrated-systems-thumbnail.jpg"
 <div class="h-px bg-gray-100 my-8"></div>
 
 <section>
-<h2 class="text-2xl font-bold text-gray-900 mb-4">6. Studija slučaja: digitalno bankarstvo i platne mreže</h2>
+<h2 class="text-2xl font-bold text-gray-900 mb-4">6. Studija slučaja: platforma za police i odštetne zahtjeve osiguranja</h2>
 <p><strong>Izazov:</strong> Globalna osiguravajuća kuća gradila je sveobuhvatnu aplikaciju za izradu polica i obradu odšteta, okrenutu klijentima, kao potporu osiguravateljskom poslovanju u više zemalja.</p>
 
 <h3 class="text-xl font-bold text-gray-900 mt-8 mb-4">Think4Ever pristup:</h3>

@@ -51,7 +51,7 @@ export default function HeroSection() {
 
               {/* Subtitle */}
               <p className="max-w-[600px] text-base sm:text-lg text-foreground/80 font-normal leading-relaxed mb-6">
-                {t("hero.subtitle")}
+                {t("hero.intro")}
               </p>
 
               {/* Hero CTAs */}

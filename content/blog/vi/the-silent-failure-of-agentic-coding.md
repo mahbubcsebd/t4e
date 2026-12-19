@@ -12,7 +12,7 @@ hideThumbnail: true
 <div class="space-y-8 text-gray-600">
 <section>
 <p>Việc cung cấp cho một agent lập trình ngữ cảnh chi tiết — thậm chí là cả một bản thiết kế hoàn chỉnh — không đồng nghĩa với việc nó sẽ xây dựng đúng ứng dụng mà quý vị mong muốn. Nó sẽ xây dựng một thứ chạy được, trong khi âm thầm trượt khỏi đặc tả. Chúng tôi gọi hiện tượng này là “trôi đặc tả” (spec drift), và agent sẽ không phải là bên chủ động báo cho quý vị biết điều đó.</p>
-<p class="mt-4">Chúng tôi xây dựng think4ever Gap Analysis (Phân tích khoảng cách) — tính năng mới nhất của nền tảng — để phát hiện vấn đề này. Dưới đây là những gì công cụ đã tìm thấy trên một dự án thực tế.</p>
+<p class="mt-4">Chúng tôi xây dựng Think4Ever Gap Analysis (Phân tích khoảng cách) — tính năng mới nhất của nền tảng — để phát hiện vấn đề này. Dưới đây là những gì công cụ đã tìm thấy trên một dự án thực tế.</p>
 </section>
 
 <section>
@@ -42,12 +42,12 @@ hideThumbnail: true
 <section>
 <h2 class="text-2xl font-bold text-gray-900 mb-4">Thiết kế chính là khung ràng buộc (harness)</h2>
 <p>Đây là lý lẽ thuyết phục nhất cho việc thiết kế trước. Khi không có bản thiết kế, lập trình agentic mang tính chắp vá: agent tự bịa màn hình, dữ liệu và luồng nghiệp vụ khi làm tới đâu, và không ai nói được thiếu gì vì không có gì định nghĩa những gì cần phải có.</p>
-<p class="mt-4">Với một bản thiết kế trong think4ever, khái niệm “hoàn thành” có định nghĩa rõ ràng. Nhưng việc trao bản thiết kế cho agent mới chỉ cung cấp ngữ cảnh. Một khung ràng buộc thực thụ còn cần vòng phản hồi đo lường mã nguồn so với bản thiết kế rồi trả các khoảng trống về lại. Đó là phần Gap Analysis bổ sung.</p>
+<p class="mt-4">Với một bản thiết kế trong Think4Ever, khái niệm “hoàn thành” có định nghĩa rõ ràng. Nhưng việc trao bản thiết kế cho agent mới chỉ cung cấp ngữ cảnh. Một khung ràng buộc thực thụ còn cần vòng phản hồi đo lường mã nguồn so với bản thiết kế rồi trả các khoảng trống về lại. Đó là phần Gap Analysis bổ sung.</p>
 </section>
 
 <section>
-<h2 class="text-2xl font-bold text-gray-900 mb-4">Giới thiệu think4ever Gap Analysis</h2>
-<p>Gap Analysis là tính năng mới nhất của think4ever. Công cụ này cho thấy phần nào đã xây dựng và phần nào còn thiếu: nó đối chiếu bản thiết kế think4ever với mã nguồn trong dự án và gán tỷ lệ phần trăm hoàn thiện cho từng hạng mục.</p>
+<h2 class="text-2xl font-bold text-gray-900 mb-4">Giới thiệu Think4Ever Gap Analysis</h2>
+<p>Gap Analysis là tính năng mới nhất của Think4Ever. Công cụ này cho thấy phần nào đã xây dựng và phần nào còn thiếu: nó đối chiếu bản thiết kế Think4Ever với mã nguồn trong dự án và gán tỷ lệ phần trăm hoàn thiện cho từng hạng mục.</p>
 <ul class="list-disc pl-6 mt-4 space-y-2">
 <li><strong>Mọi thành phần của thiết kế đều được chấm điểm:</strong> từ màn hình xuống tới từng trường và nút bấm, luồng nghiệp vụ theo từng bước, đối tượng dữ liệu, quy tắc nghiệp vụ, API endpoint, vai trò và nhiều hạng mục khác. Màu đỏ là phần lớn còn thiếu, màu cam là mới làm một phần, màu xanh lá là đã hoàn thiện.</li>
 <li><strong>Mọi điểm số đều đi kèm lý do:</strong> những gì đã tìm thấy, những gì còn thiếu và chính đoạn mã nguồn kèm đánh dấu khoảng trống.</li>
@@ -60,9 +60,9 @@ hideThumbnail: true
 <h2 class="text-2xl font-bold text-gray-900 mb-4">Vòng lặp khép kín</h2>
 <p class="rounded-xl bg-[#eaf1ff] px-5 py-4 text-center text-sm font-bold text-[#1b30a7] md:text-base">Thiết kế &rarr; Xây dựng &rarr; Đưa mã nguồn về &rarr; Gap Analysis &rarr; Tác vụ &rarr; Khắc phục &rarr; Kiểm tra lại</p>
 <ol class="list-decimal pl-6 mt-6 space-y-3">
-<li><strong>Thiết kế trong think4ever:</strong> khái niệm, luồng nghiệp vụ, dữ liệu, quy tắc và màn hình UI.</li>
-<li><strong>Xây dựng</strong> bằng Claude Code qua MCP, hoặc Cursor, Codex hay các agent think4ever.</li>
-<li><strong>Đưa mã nguồn quay lại</strong> think4ever và chạy Gap Analysis đối chiếu với thiết kế.</li>
+<li><strong>Thiết kế trong Think4Ever:</strong> khái niệm, luồng nghiệp vụ, dữ liệu, quy tắc và màn hình UI.</li>
+<li><strong>Xây dựng</strong> bằng Claude Code qua MCP, hoặc Cursor, Codex hay các agent Think4Ever.</li>
+<li><strong>Đưa mã nguồn quay lại</strong> Think4Ever và chạy Gap Analysis đối chiếu với thiết kế.</li>
 <li><strong>Tạo danh sách tác vụ</strong> từ các phát hiện.</li>
 <li><strong>Giao các tác vụ cho Claude Code</strong> để sửa, sau đó đưa mã đã sửa quay lại nền tảng.</li>
 <li><strong>Kiểm tra lại</strong> và lặp tiếp cho đến khi mọi phần quan trọng chuyển sang màu xanh.</li>
@@ -72,7 +72,7 @@ hideThumbnail: true
 
 <section>
 <h2 class="text-2xl font-bold text-gray-900 mb-4">Trong thực tế: một dự án thật đi qua trọn chu trình</h2>
-<p>Các ảnh chụp màn hình bên dưới đến từ một dự án khách hàng thực tế — một hệ thống ERP sản xuất được thiết kế trong think4ever và lập trình bởi Claude Code qua MCP — đi qua đúng chu trình này. Các thông tin nhận diện đã được làm mờ.</p>
+<p>Các ảnh chụp màn hình bên dưới đến từ một dự án khách hàng thực tế — một hệ thống ERP sản xuất được thiết kế trong Think4Ever và lập trình bởi Claude Code qua MCP — đi qua đúng chu trình này. Các thông tin nhận diện đã được làm mờ.</p>
 <div class="overflow-x-auto my-8">
 <table class="w-full text-sm text-left border border-gray-200 rounded-lg shadow-sm">
 <thead class="bg-[#eaf1ff] text-[#1b30a7]"><tr><th class="py-3 px-4 font-bold border-b border-gray-200">Giai đoạn</th><th class="py-3 px-4 font-bold border-b border-gray-200">Phân tích lần đầu</th><th class="py-3 px-4 font-bold border-b border-gray-200">Sau khi khép kín khoảng trống</th></tr></thead>
@@ -108,18 +108,18 @@ hideThumbnail: true
 <h2 class="text-2xl font-bold text-gray-900 mb-4">Điểm cốt lõi cần nhớ</h2>
 <p>Đừng yêu cầu agent lập trình tự phán xét xem nó đã xây đúng thứ quý vị dự định hay chưa. Hãy trao cho nó một bản thiết kế, rồi luôn đo lường mã nguồn đối chiếu với chính bản thiết kế đó.</p>
 <p class="mt-4">Agent lập trình rất nhanh và mạnh, và bản thiết kế truyền qua MCP giúp chúng làm việc tốt hơn nhiều. Nhưng ngay cả khi có đủ ngữ cảnh, chúng không tự bảo đảm tạo ra đúng ứng dụng mong muốn. Thiết kế định nghĩa thế nào là “hoàn thành”. Gap Analysis đo lường mức độ đó, biến các khoảng trống thành tác vụ và khép kín vòng lặp cho đến khi mã nguồn tuân thủ hoàn toàn bản thiết kế.</p>
-<p class="mt-4">Dùng thử think4ever Gap Analysis ngay trên dự án của quý vị: <a href="https://think4ever.com/docs/gap_analysis/" target="_blank" rel="noopener noreferrer" class="text-[#1b30a7] hover:underline font-medium">think4ever.com/docs/gap_analysis/</a></p>
+<p class="mt-4">Dùng thử Think4Ever Gap Analysis ngay trên dự án của quý vị: <a href="https://think4ever.com/docs/gap_analysis/" target="_blank" rel="noopener noreferrer" class="text-[#1b30a7] hover:underline font-medium">think4ever.com/docs/gap_analysis/</a></p>
 </section>
 
 <section>
 <h2 class="text-2xl font-bold text-gray-900 mb-4">Tìm hiểu thêm</h2>
 <ul class="list-disc pl-6 space-y-2">
 <li><a href="https://think4ever.com/docs/gap_analysis/" target="_blank" rel="noopener noreferrer" class="text-[#1b30a7] hover:underline font-medium">Tài liệu Gap Analysis</a>: cách chạy phân tích, đọc kết quả và khép kín các khoảng trống</li>
-<li><a href="/vi/tutorials/how-to-design-in-think/" class="text-[#1b30a7] hover:underline font-medium">Hướng dẫn: Thiết kế trên Think, lập trình trên Claude</a>: kết nối Claude Code với bản thiết kế think4ever qua MCP</li>
+<li><a href="/vi/tutorials/how-to-design-in-think/" class="text-[#1b30a7] hover:underline font-medium">Hướng dẫn: Thiết kế trên Think, lập trình trên Claude</a>: kết nối Claude Code với bản thiết kế Think4Ever qua MCP</li>
 <li><a href="https://think4ever.com/docs/mcp_claude_code/" target="_blank" rel="noopener noreferrer" class="text-[#1b30a7] hover:underline font-medium">Think MCP với Claude Code</a>: cài đặt và công cụ</li>
 <li><a href="/vi/blog/white-paper-think-design-redefining-the-ai-coding-harness-for-enterprise-software-development/" class="text-[#1b30a7] hover:underline font-medium">Sách trắng: Think Design, Định nghĩa lại Harness lập trình AI</a>: vì sao thiết kế chính là khung ràng buộc</li>
-<li><a href="/vi/blog/architecture-first-agentic-development-with-think4ever/" class="text-[#1b30a7] hover:underline font-medium">Phát triển agentic ưu tiên kiến trúc với think4ever</a></li>
-<li><a href="/vi/tutorials/design-artifacts-guide/" class="text-[#1b30a7] hover:underline font-medium">Đưa bản thiết kế vào vận hành</a>: sử dụng tài liệu thiết kế think4ever xuyên suốt SDLC</li>
+<li><a href="/vi/blog/architecture-first-agentic-development-with-think4ever/" class="text-[#1b30a7] hover:underline font-medium">Phát triển agentic ưu tiên kiến trúc với Think4Ever</a></li>
+<li><a href="/vi/tutorials/design-artifacts-guide/" class="text-[#1b30a7] hover:underline font-medium">Đưa bản thiết kế vào vận hành</a>: sử dụng tài liệu thiết kế Think4Ever xuyên suốt SDLC</li>
 </ul>
 </section>
 </div>

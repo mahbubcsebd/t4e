@@ -73,8 +73,12 @@ export default function AppsFaq() {
                     </div>
                   </button>
 
-                  {isOpen && (
-                    <div className="px-5 sm:px-6 pb-5 sm:pb-6 text-sm sm:text-base text-muted-foreground leading-relaxed border-t border-border/40 pt-3">
+                  {/* Always in the HTML (hidden when closed) so crawlers read the answers. */}
+                  {(
+                    <div
+                      hidden={!isOpen}
+                      className="px-5 sm:px-6 pb-5 sm:pb-6 text-sm sm:text-base text-muted-foreground leading-relaxed border-t border-border/40 pt-3"
+                    >
                       {item.type === "table" && Array.isArray(item.rows) ? (
                         <div className="overflow-x-auto rounded-xl border border-border/60 bg-muted/20 my-2">
                           <table className="w-full text-start text-xs sm:text-sm">

@@ -22,6 +22,8 @@ hideThumbnail: true
 </ul>
 
 <p class="mt-4">استخدم مستخدمي الشركة لفريقك الداخلي: المطوّرين والمصمّمين والمختبرين ومحللي الأعمال. ولتوظيف كفاءات خارجية، استخدم <a href="/ar/marketplaces/" class="text-blue-600 hover:underline">Think4Ever Marketplace</a>. وعندما يقبل مستقل عقدًا عبر Marketplace، يُضاف تلقائيًا إلى قائمة المستخدمين نفسها بالدور والمشاريع المحددة في العقد.</p>
+
+<p class="mt-4"><strong>حدّ الخطة.</strong> تتضمن خطة Think New مستخدمًا واحدًا. لإضافة مستخدمي الشركة تحتاج إلى Think Big.</p>
 </section>
 
 <section>
@@ -148,7 +150,7 @@ hideThumbnail: true
   <li><strong>Username</strong> (مطلوب)</li>
   <li><strong>Email</strong> (مطلوب)</li>
   <li><strong>First Name</strong> و<strong>Last Name</strong></li>
-  <li><strong>Password</strong> (مطلوب للمستخدمين الجدد). شاركها مع الشخص بطريقة آمنة، إذ لا يمكنه تغييرها بنفسه.</li>
+  <li><strong>Password</strong>: لا حاجة إلى تعيينها. يتلقى العضو الجديد رسالة ترحيب بالبريد الإلكتروني ويختار كلمة المرور بنفسه عند أول تسجيل دخول.</li>
   <li><strong>Active</strong>: اتركها محددة ليتمكن من تسجيل الدخول</li>
   </ul>
 </li>
@@ -191,7 +193,7 @@ hideThumbnail: true
 </div>
 </figure>
 
-<p class="mt-4">يمكنك من المربع نفسه تغيير أدواره أو تعيين كلمة مرور جديدة. اترك حقل كلمة المرور فارغًا للإبقاء على كلمة المرور الحالية.</p>
+<p class="mt-4">في مربع الحوار نفسه يمكنك أيضًا تغيير أدوارهم.</p>
 
 <p class="mt-4">يرى المستخدم الآن هذه المشاريع، إضافةً إلى أي مشاريع ينشئها بنفسه، ويمكنه العمل فيها وفق أذونات أدواره.</p>
 
@@ -208,7 +210,7 @@ hideThumbnail: true
 <section>
 <h2 class="text-2xl font-bold text-gray-900 mb-4">ما يراه المستخدم الجديد</h2>
 <ul class="list-disc pl-6 mt-4 space-y-2">
-<li><strong>تسجيل دخول خاص به.</strong> يسجّل الدخول عبر <a href="https://portal.think4ever.com" class="text-blue-600 hover:underline">portal.think4ever.com</a>، وهو الموقع نفسه لجميع مستخدمي Think4Ever، باستخدام اسم المستخدم وكلمة المرور اللذين حددتهما. لا يمكنه تغيير كلمة مروره بنفسه؛ ولمنحه كلمة جديدة، عدّل المستخدم وأدخل كلمة مرور جديدة. حسابه منفصل عن حسابك، لكنه يتبع حساب شركتك.</li>
+<li><strong>تسجيل دخول خاص به.</strong> يتلقى رسالة ترحيب بالبريد الإلكتروني، ثم يسجّل الدخول من <a href="https://portal.think4ever.com" class="text-blue-600 hover:underline">portal.think4ever.com</a>، وهو المكان نفسه لكل مستخدمي Think4Ever، باسم المستخدم وكلمة المرور التي اختارها عند أول تسجيل دخول. حسابه منفصل عن حسابك لكنه يتبع حساب شركتك.</li>
 <li><strong>مشاريعه فقط.</strong> تعرض قائمة مشاريعه المشاريع التي منحته إياها فقط وأي مشاريع ينشئها بنفسه.</li>
 <li><strong>أذوناته فقط.</strong> لا تتاح له الميزات الخارجة عن نطاق أدواره.</li>
 <li><strong>رصيدك.</strong> يستهلك العمل الذي ينجزه باستخدام الذكاء الاصطناعي في Think4Ever من رصيد حسابك.</li>
@@ -286,7 +288,7 @@ hideThumbnail: true
 </span>
 </summary>
 <div class="p-4 text-gray-600 border-t border-gray-100">
-<p>لا. مالك الحساب فقط هو من يحددها. ولتغييرها، عدّل المستخدم في صفحة <strong>Company Users</strong> وأدخل كلمة مرور جديدة.</p>
+<p>نعم. يختار العضو الجديد كلمة المرور بنفسه عند أول تسجيل دخول. وإذا نسيها لاحقًا فيمكنه إعادة تعيينها برمز يُرسل بالبريد الإلكتروني.</p>
 </div>
 </details>
 </div>

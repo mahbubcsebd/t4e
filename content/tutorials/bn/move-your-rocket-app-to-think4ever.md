@@ -271,7 +271,7 @@ hideThumbnail: true
 
 <ol class="list-decimal pl-6 mt-4 space-y-4">
 <li><strong>Dev Mode</strong> বোতাম চাপুন।</li>
-<li><strong>What's next?</strong> উইন্ডোতে <strong>Develop the app</strong> চেপে <strong>think4ever Agents</strong> বেছে নিন। Think MCP Server-এর মাধ্যমে ডিজাইন Claude Code, Cursor বা Codex-কেও দিতে পারেন।</li>
+<li><strong>What's next?</strong> উইন্ডোতে <strong>Develop the app</strong> চেপে <strong>Think4Ever Agents</strong> বেছে নিন। Think MCP Server-এর মাধ্যমে ডিজাইন Claude Code, Cursor বা Codex-কেও দিতে পারেন।</li>
 </ol>
 
 <figure class="my-10">
@@ -548,7 +548,7 @@ hideThumbnail: true
 </span>
 </summary>
 <div class="p-4 text-gray-600 border-t border-gray-100">
-<p>কোনো প্ল্যাটফর্ম ফি নেই। Think Free $0 এবং এতে আছে 500 ক্রেডিট, একটি প্রজেক্ট, আর আপনি নিজের AI কী আনেন। একাধিক অ্যাপ সরালে Think New ক্রেডিট প্যাক শুরু $25-এ 500 ক্রেডিটের জন্য, সীমাহীন প্রজেক্টসহ, এবং আপনি শুধু যা ব্যবহার করেন তার জন্য দেন।</p>
+<p>কোনো প্ল্যাটফর্ম ফি নেই। Think Free $0 এবং এতে আছে 500 ক্রেডিট, একটি প্রজেক্ট, আর আপনি নিজের AI কী আনেন। একাধিক অ্যাপ সরালে Think New ক্রেডিট প্যাক শুরু $25-এ 500 ক্রেডিটের জন্য, সর্বোচ্চ ১০টি প্রজেক্টসহ, এবং আপনি শুধু যা ব্যবহার করেন তার জন্য দেন।</p>
 </div>
 </details>
 

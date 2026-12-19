@@ -111,12 +111,12 @@
     "startFree": "Începeți gratuit",
     "docsMenu": {
       "onboardingTitle": "Integrarea clienților",
-      "onboardingDesc": "1 - Primii pași cu Think4ever.",
-      "designerTitle": "Think4ever Designer",
+      "onboardingDesc": "1 - Primii pași cu Think4Ever.",
+      "designerTitle": "Think4Ever Designer",
       "designerDesc": "7 - Învățați să cartografiați sisteme.",
       "workspaceTitle": "Spațiul de lucru al clientului",
       "workspaceDesc": "2 - Gestionarea spațiului de lucru",
-      "developerTitle": "Think4ever Developer",
+      "developerTitle": "Think4Ever Developer",
       "developerDesc": "8 - Ghid tehnic pentru dezvoltatori.",
       "createProjectTitle": "Construiți un proiect nou",
       "createProjectDesc": "3 - Creați-vă noul proiect.",
@@ -128,7 +128,7 @@
       "apiDesc": "11 - Gestionați token-urile prin program.",
       "productionHardeningTitle": "Securizare pentru producție",
       "productionHardeningDesc": "5 - Evaluați cât de pregătit pentru producție este proiectul.",
-      "portalTitle": "Portalul Think4ever",
+      "portalTitle": "Portalul Think4Ever",
       "portalDesc": "12 - Gestionați panoul echipei",
       "marketplaceTitle": "Marketplace",
       "marketplaceDesc": "6 - Găsiți freelanceri, angajați sau fiți angajat.",
@@ -183,11 +183,11 @@
       },
       "moveRocketApp": {
         "title": "Mutați aplicația Rocket în Think4Ever",
-        "desc": "Aduceți codul din Rocket și publicați-l înainte de 31 dec."
+        "desc": "Aduceți codul din Rocket și publicați-l înainte de 2026-12-31"
       },
       "moveAnythingApp": {
         "title": "Mutați aplicația Anything în Think4Ever",
-        "desc": "Aduceți aplicația Anything și înregistrările ei Postgres"
+        "desc": "Aduceți aplicația Anything și înregistrările ei Postgres înainte de 2027-01-04"
       },
       "postQuantumMigration": {
         "title": "Migrarea securității post-cuantice",
@@ -203,6 +203,7 @@
     "titlePrefix": "Înțelegeți sistemul. ",
     "titleHighlight": "Modificați-l cu încredere.",
     "subtitle": "Dezvoltare bazată pe specificații, pornind de la un blueprint viu: transformați un codebase într-o hartă a sistemului, comună și ușor de revizuit, în câteva minute, apoi păstrați fiecare modificare aliniată cu intenția business.",
+    "intro": "Un blueprint viu este diagrama de arhitectură și specificația software-ului dumneavoastră într-un singur loc. Echipa îl revizuiește, iar agenții de programare construiesc pornind de la el. Aceasta este dezvoltarea bazată pe specificații: stabiliți ce trebuie să facă sistemul, apoi scrieți codul.",
     "ctaPrimary": "Analizați un proiect →",
     "ctaSecondary": "Vedeți demonstrația ↗",
     "micro": "Fără card bancar · Păstrați instrumentele de programare existente",
@@ -213,7 +214,7 @@
     "cardOneBlueprintTag": "BLUEPRINT VIU",
     "cardOneBlueprintName": "Sistemul conectat",
     "cardTwoBadge": "DESIGN → COD",
-    "cardTwoTitle": "Construiți sisteme fidele intenției business.",
+    "cardTwoTitle": "Dezvoltare bazată pe specificații, fidelă intenției de business.",
     "cardTwoIntentTag": "OBIECTIV APROBAT",
     "cardTwoIntentName": "Rambursările rămân ușor de revizuit și vizibile pentru client.",
     "cardTwoImplTag": "IMPLEMENTARE",
@@ -428,7 +429,7 @@
     "heroMicro": "Fără card bancar · Păstrați editorul, stack-ul și instrumentele de programare",
     "twoWaysEyebrow": "Două moduri de a începe",
     "twoWaysTitle": "Porniți de la cod sau de la intenție.",
-    "twoWaysSubtitle": "Ambele trasee duc la un singur blueprint viu: context comun pentru oameni și agenți de programare.",
+    "twoWaysSubtitle": "Ambele trasee duc la un blueprint viu: diagrama de arhitectură și specificația sistemului într-un singur loc, partajate de oameni și agenți de programare.",
     "explorePath1": "Explorați Cod → Design",
     "explorePath2": "Explorați Design → Cod",
     "path1Tag": "Cod → Design",
@@ -473,13 +474,13 @@
     "metaTitle": "Diagrame de arhitectură din cod pentru orice codebase",
     "metaDesc": "Importați un repository și primiți o hartă mereu actualizată a arhitecturii, dependențelor, fluxurilor și regulilor de business, în câteva minute.",
     "heroEyebrow": "Cod → Design",
-    "heroTitlePrefix": "Înțelegeți și vizualizați orice codebase ",
+    "heroTitlePrefix": "Vizualizați orice bază de cod cu diagrame de arhitectură, ",
     "heroTitleHighlight": "în câteva minute.",
-    "heroSubtitle": "Generați diagrame de arhitectură din cod: transformați fișierele într-o hartă comună a sistemului — arhitectură, fluxuri de lucru, dependențe și reguli de business — înainte ca cineva să modifice codul.",
+    "heroSubtitle": "Transformați codul în diagrame de arhitectură, împreună cu o hartă a fluxurilor de lucru, dependențelor și regulilor de business. Echipa poate revizui întregul sistem înainte ca cineva să modifice codul.",
     "heroCtaPrimary": "Începeți gratuit →",
     "heroCtaSecondary": "Vedeți demonstrația produsului ↗",
     "seeSystemEyebrow": "Vedeți sistemul",
-    "seeSystemTitle": "Vedeți sistemul în diagrame de arhitectură vii, nu încă un rezumat al codului.",
+    "seeSystemTitle": "Diagrame de arhitectură ale întregului sistem, nu încă un rezumat al codului.",
     "seeSystemSubtitle": "Think4Ever leagă structura și comportamentul răspândite în repository într-un singur model ușor de revizuit.",
     "seeSystemLinkText": "Aflați ce ar trebui să arate o vizualizare eficientă a unui codebase",
     "seeSystemList": [
@@ -515,9 +516,9 @@
     "metaTitle": "Dezvoltare bazată pe specificații cu Claude Code și Codex",
     "metaDesc": "Transformați intenția de business aprobată într-o specificație vie, apoi construiți cu Think4Ever sau cu propriul agent de programare prin Think MCP.",
     "heroEyebrow": "Design → Cod",
-    "heroTitlePrefix": "Transformați intenția aprobată în ",
+    "heroTitlePrefix": "Dezvoltare bazată pe specificații: transformați intenția aprobată în ",
     "heroTitleHighlight": "implementare coerentă.",
-    "heroSubtitle": "Dezvoltare bazată pe specificații pentru echipe: definiți ce trebuie să fie adevărat, revizuiți împreună cu cei care răspund de aceasta, apoi construiți cu un context comun.",
+    "heroSubtitle": "Dezvoltarea bazată pe specificații înseamnă să stabiliți ce trebuie să facă software-ul înainte de a scrie codul. În Think4Ever definiți regulile și le revizuiți împreună cu cei care răspund de ele. Apoi construiți cu Claude Code, Codex, Cursor sau alt agent de programare compatibil MCP.",
     "heroCtaPrimary": "Începeți gratuit →",
     "heroCtaSecondary": "Vedeți demonstrația produsului ↗",
     "coherenceEyebrow": "Coerență",
@@ -554,6 +555,7 @@
     "heroCtaSecondary": "Vedeți ghidurile de integrare ↗",
     "chooseEyebrow": "Alegeți conexiunea",
     "chooseTitle": "Contextul ar trebui să dureze mai mult decât sesiunea agentului.",
+    "guidesTitle": "Ghiduri de configurare",
     "card1Tag": "Think MCP",
     "card1Title": "Context de sistem prin MCP",
     "card1Desc": "Expuneți blueprintul revizuit clienților MCP compatibili înainte ca aceștia să planifice sau să modifice cod.",
@@ -1178,6 +1180,18 @@
       {
         "q": "Cum evaluez cerințele de securitate și de implementare?",
         "a": "Accesul la repository, fluxurile de date către furnizorii de modele și cerințele de implementare diferă în funcție de mediu. Consultați prezentarea Încredere și securitate pentru detalii enterprise."
+      },
+      {
+        "q": "Cât costă Think4Ever?",
+        "a": "Nu există abonament. Începeți gratuit și cumpărați credite în pachete doar când aveți nevoie: pachetele Think New costă între 25 $ și 100 $, iar cele Think Big între 180 $ și 960 $. Fiecare proiect păstrat folosește 90 de credite pe lună, iar munca de AI consumă credite pe parcurs. Think Blue are un preț stabilit pentru fiecare organizație.",
+        "href": "/price/",
+        "linkText": "Vedeți prețurile și planurile"
+      },
+      {
+        "q": "Ce include planul gratuit?",
+        "a": "Think Free costă 0 $. Include 500 de credite, acordate o singură dată, și un proiect, iar cheia AI o aduceți dumneavoastră. Când aveți nevoie de mai mult, treceți la Think New (1 utilizator, până la 10 proiecte) sau la Think Big (până la 25 de utilizatori și 25 de proiecte).",
+        "href": "/price/",
+        "linkText": "Vedeți prețurile și planurile"
       }
     ],
     "ctaTitle": "Începeți cu un singur proiect real.",
@@ -1891,12 +1905,12 @@
     "note": "Plan gratuit cu 500 de credite. Fără card bancar."
   },
   "whatsNewPage": {
-    "metaTitle": "Noutăți în think4ever | Think4Ever",
-    "metaDesc": "Tot ce a învățat think4ever din septembrie 2025, lună de lună: 202 funcții noi pentru planificarea, proiectarea, construirea și partajarea software-ului cu AI.",
+    "metaTitle": "Noutăți în Think4Ever | Think4Ever",
+    "metaDesc": "Tot ce a învățat Think4Ever din septembrie 2025, lună de lună: 202 funcții noi pentru planificarea, proiectarea, construirea și partajarea software-ului cu AI.",
     "eyebrow": "Septembrie 2025 – decembrie 2026",
     "titleLine1": "Noutăți",
     "titleLine2Prefix": "în ",
-    "lead": "Ați mai încercat think4ever? Iată tot ce a învățat de atunci, lună de lună, în cuvinte simple.",
+    "lead": "Ați mai încercat Think4Ever? Iată tot ce a învățat de atunci, lună de lună, în cuvinte simple.",
     "seeLatest": "Vedeți ultimele noutăți",
     "downloadPdf": "Descărcați ca PDF",
     "chartAria": "Funcții noi pe lună",

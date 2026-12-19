@@ -188,7 +188,7 @@ seoDescription: "Induljon üzleti eredményből, és a Think4Ever Living Bluepri
 </thead>
 <tbody class="divide-y divide-gray-200">
 <tr>
-<td class="py-3 px-4 text-gray-800 border-r border-gray-200">think4ever Agents</td>
+<td class="py-3 px-4 text-gray-800 border-r border-gray-200">Think4Ever Agents</td>
 <td class="py-3 px-4 text-gray-800 border-r border-gray-200">A Think4Ever-ügynökök a platformon építik fel a teljes alkalmazást (adatbázis, szolgáltatások és felület), majd lefuttatják és tesztelik Önnek</td>
 <td class="py-3 px-4 text-gray-800">Think4Ever-kreditek</td>
 </tr>
@@ -221,7 +221,7 @@ seoDescription: "Induljon üzleti eredményből, és a Think4Ever Living Bluepri
 </div>
 </figure>
 
-<p class="mt-4">A lépés hátralévő része a <strong>think4ever Agents</strong> használatát mutatja be.</p>
+<p class="mt-4">A lépés hátralévő része a <strong>Think4Ever Agents</strong> használatát mutatja be.</p>
 
 <h3 class="text-xl font-bold text-gray-900 mb-3 mt-8">Tervezze meg az építést</h3>
 <ol class="list-decimal pl-6 space-y-4">

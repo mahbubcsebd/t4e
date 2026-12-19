@@ -321,12 +321,12 @@
       "year": 2026,
       "count": 13,
       "title": "Deschis către instrumentele dumneavoastră",
-      "summary": "Instrumentul de programare AI poate construi și rula o aplicație în cloudul think4ever, aplicația acoperă aproape tot ce face web-ul, iar rapoartele arată ca documente de business pregătite.",
+      "summary": "Instrumentul de programare AI poate construi și rula o aplicație în cloudul Think4Ever, aplicația acoperă aproape tot ce face web-ul, iar rapoartele arată ca documente de business pregătite.",
       "features": [
         {
           "category": "Conectare",
           "title": "Construiți și rulați din instrumentul de programare",
-          "description": "Claude Code, Cursor sau Codex pot scrie fișiere, instala pachete, porni aplicația, citi jurnalele ei și o pot publica în cloudul think4ever.",
+          "description": "Claude Code, Cursor sau Codex pot scrie fișiere, instala pachete, porni aplicația, citi jurnalele ei și o pot publica în cloudul Think4Ever.",
           "links": [
             "mcp",
             "tClaude",
@@ -447,7 +447,7 @@
         {
           "category": "Construire",
           "title": "Corectați constatările dintr-un singur clic",
-          "description": "Predați constatările agenților think4ever sau copiați o cerere de corecție gata făcută pentru Claude Code, Cursor sau Codex. Descărcați revizuirea ca PDF.",
+          "description": "Predați constatările agenților Think4Ever sau copiați o cerere de corecție gata făcută pentru Claude Code, Cursor sau Codex. Descărcați revizuirea ca PDF.",
           "links": [
             "hard"
           ]
@@ -639,7 +639,7 @@
         {
           "category": "Construire",
           "title": "Construiți cu noi sau cu propriul instrument",
-          "description": "Apăsați Build și alegeți: agenții think4ever sau Claude Code, Cursor, Codex și alte șase instrumente care citesc direct designul dumneavoastră.",
+          "description": "Apăsați Build și alegeți: agenții Think4Ever sau Claude Code, Cursor, Codex și alte șase instrumente care citesc direct designul dumneavoastră.",
           "links": [
             "mcp",
             "bOneSpec"
@@ -756,7 +756,7 @@
         },
         {
           "category": "Aplicație",
-          "title": "Aplicația think4ever pentru Windows și Android",
+          "title": "Aplicația Think4Ever pentru Windows și Android",
           "description": "Proiecte, canvasul conceptului, cerințe, previzualizări UI, Sidekick și un spațiu de lucru pentru dezvoltatori, într-o aplicație nativă.",
           "links": [
             "apps"

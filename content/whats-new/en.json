@@ -321,12 +321,12 @@
       "year": 2026,
       "count": 13,
       "title": "Open to your tools",
-      "summary": "Your AI coding tool can build and run an app in the think4ever cloud, the app covers nearly everything the web does, and reports read like prepared business documents.",
+      "summary": "Your AI coding tool can build and run an app in the Think4Ever cloud, the app covers nearly everything the web does, and reports read like prepared business documents.",
       "features": [
         {
           "category": "Connect",
           "title": "Build and run from your coding tool",
-          "description": "Claude Code, Cursor or Codex can write files, install packages, start the app, read its logs and publish it in the think4ever cloud.",
+          "description": "Claude Code, Cursor or Codex can write files, install packages, start the app, read its logs and publish it in the Think4Ever cloud.",
           "links": [
             "mcp",
             "tClaude",
@@ -447,7 +447,7 @@
         {
           "category": "Build",
           "title": "Fix the findings in one click",
-          "description": "Hand the findings to think4ever agents, or copy a ready fix request for Claude Code, Cursor or Codex. Download the review as PDF.",
+          "description": "Hand the findings to Think4Ever agents, or copy a ready fix request for Claude Code, Cursor or Codex. Download the review as PDF.",
           "links": [
             "hard"
           ]
@@ -639,7 +639,7 @@
         {
           "category": "Build",
           "title": "Build with us or with your own tool",
-          "description": "Press Build and choose: think4ever agents, or Claude Code, Cursor, Codex and six other tools that read your design directly.",
+          "description": "Press Build and choose: Think4Ever agents, or Claude Code, Cursor, Codex and six other tools that read your design directly.",
           "links": [
             "mcp",
             "bOneSpec"
@@ -756,7 +756,7 @@
         },
         {
           "category": "App",
-          "title": "think4ever app for Windows and Android",
+          "title": "Think4Ever app for Windows and Android",
           "description": "Projects, the concept canvas, requirements, UI previews, Sidekick and a developer workspace in a native app.",
           "links": [
             "apps"

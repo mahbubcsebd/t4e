@@ -155,8 +155,8 @@ args = [
 </div>
 
 <ol class="list-decimal pl-6 mt-4 space-y-4" start="4">
-<li>Spremite datoteku i ponovno pokrenite Codex. Alati think4ever učitavaju se u novoj sesiji.</li>
-<li>Provjerite vezu: zatražite od Codexa da izlista svoje alate think4ever ili da imenuje vaš aktivni projekt.</li>
+<li>Spremite datoteku i ponovno pokrenite Codex. Alati Think4Ever učitavaju se u novoj sesiji.</li>
+<li>Provjerite vezu: zatražite od Codexa da izlista svoje alate Think4Ever ili da imenuje vaš aktivni projekt.</li>
 </ol>
 
 <figure class="my-10">
@@ -243,7 +243,7 @@ args = [
 <section>
 <h2 class="text-2xl font-bold text-gray-900 mb-4">Rješavanje problema</h2>
 
-<p class="mt-4"><strong>Codex ne vidi alate think4ever.</strong> Ponovno pokrenite Codex nakon izmjene datoteke <code>config.toml</code>. Ako se most ne pokreće, provjerite jesu li instalirani Node.js i npx.</p>
+<p class="mt-4"><strong>Codex ne vidi alate Think4Ever.</strong> Ponovno pokrenite Codex nakon izmjene datoteke <code>config.toml</code>. Ako se most ne pokreće, provjerite jesu li instalirani Node.js i npx.</p>
 
 <p class="mt-4"><strong>Pogreške autentifikacije.</strong> Izradite novi token u Think4Everu, zamijenite stari u datoteci <code>config.toml</code> i ponovno pokrenite Codex. Opozovite svaki token koji je bio izložen.</p>
 

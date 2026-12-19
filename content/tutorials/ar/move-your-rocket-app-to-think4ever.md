@@ -271,7 +271,7 @@ hideThumbnail: true
 
 <ol class="list-decimal pl-6 mt-4 space-y-4">
 <li>اضغط زر <strong>Dev Mode</strong>.</li>
-<li>في نافذة <strong>What's next?</strong> اضغط <strong>Develop the app</strong> واختر <strong>think4ever Agents</strong>. ويمكنك أيضًا تسليم التصميم إلى Claude Code أو Cursor أو Codex عبر خادم Think MCP Server.</li>
+<li>في نافذة <strong>What's next?</strong> اضغط <strong>Develop the app</strong> واختر <strong>Think4Ever Agents</strong>. ويمكنك أيضًا تسليم التصميم إلى Claude Code أو Cursor أو Codex عبر خادم Think MCP Server.</li>
 </ol>
 
 <figure class="my-10">
@@ -548,7 +548,7 @@ hideThumbnail: true
 </span>
 </summary>
 <div class="p-4 text-gray-600 border-t border-gray-100">
-<p>لا توجد رسوم منصة. خطة Think Free بسعر 0 دولار وتتضمن 500 رصيد ومشروعًا واحدًا، وتستخدم فيها مفتاح الذكاء الاصطناعي الخاص بك. وإذا نقلت أكثر من تطبيق، فتبدأ حزم أرصدة Think New من 25 دولارًا مقابل 500 رصيد، مع مشاريع غير محدودة، وتدفع فقط مقابل ما تستخدمه.</p>
+<p>لا توجد رسوم منصة. خطة Think Free بسعر 0 دولار وتتضمن 500 رصيد ومشروعًا واحدًا، وتستخدم فيها مفتاح الذكاء الاصطناعي الخاص بك. وإذا نقلت أكثر من تطبيق، فتبدأ حزم أرصدة Think New من 25 دولارًا مقابل 500 رصيد، مع ما يصل إلى 10 مشاريع، وتدفع فقط مقابل ما تستخدمه.</p>
 </div>
 </details>
 

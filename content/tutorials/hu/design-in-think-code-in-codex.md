@@ -155,8 +155,8 @@ args = [
 </div>
 
 <ol class="list-decimal pl-6 mt-4 space-y-4" start="4">
-<li>Mentse a fájlt, és indítsa újra a Codexet. A think4ever eszközök az új munkamenetben töltődnek be.</li>
-<li>Ellenőrizze a kapcsolatot: kérje meg a Codexet, hogy sorolja fel a think4ever eszközeit, vagy nevezze meg az aktív projektjét.</li>
+<li>Mentse a fájlt, és indítsa újra a Codexet. A Think4Ever eszközök az új munkamenetben töltődnek be.</li>
+<li>Ellenőrizze a kapcsolatot: kérje meg a Codexet, hogy sorolja fel a Think4Ever eszközeit, vagy nevezze meg az aktív projektjét.</li>
 </ol>
 
 <figure class="my-10">
@@ -243,7 +243,7 @@ args = [
 <section>
 <h2 class="text-2xl font-bold text-gray-900 mb-4">Hibaelhárítás</h2>
 
-<p class="mt-4"><strong>A Codex nem látja a think4ever eszközöket.</strong> A <code>config.toml</code> módosítása után indítsa újra a Codexet. Ha a híd nem indul el, ellenőrizze, hogy a Node.js és az npx telepítve van-e.</p>
+<p class="mt-4"><strong>A Codex nem látja a Think4Ever eszközöket.</strong> A <code>config.toml</code> módosítása után indítsa újra a Codexet. Ha a híd nem indul el, ellenőrizze, hogy a Node.js és az npx telepítve van-e.</p>
 
 <p class="mt-4"><strong>Hitelesítési hibák.</strong> Hozzon létre új tokent a Think4Ever-ben, cserélje le a régit a <code>config.toml</code> fájlban, és indítsa újra a Codexet. Vonjon vissza minden kiszivárgott tokent.</p>
 

@@ -78,7 +78,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 <p>Agent lập trình hoàn toàn bị giới hạn bởi cửa sổ ngữ cảnh của chúng. Think4Ever lưu giữ bản thiết kế sản phẩm dưới dạng cấu trúc bền vững mà máy đọc được, bao gồm khái niệm, hợp đồng thiết kế, luồng người dùng, quy tắc nghiệp vụ đặt tên, ERD, hợp đồng API, thiết kế UI và ma trận vai trò/quyền truy cập. Nhờ mọi công cụ trong môi trường làm việc đều kết nối tới đúng bản đặc tả đó qua MCP, rào cản khóa chặt theo công cụ bị phá bỏ.</p>
 <div class="bg-blue-50/50 border-l-4 border-primary p-4 rounded-r-xl my-4">
 <span class="block text-[10px] font-bold text-primary uppercase tracking-wider mb-1">Mẫu câu lệnh tương tác chuẩn cho công cụ lập trình</span>
-<p class="text-sm italic text-gray-700">"Read the active think4ever concept before doing anything else, and treat it as the source of truth for this session."</p>
+<p class="text-sm italic text-gray-700">"Read the active Think4Ever concept before doing anything else, and treat it as the source of truth for this session."</p>
 </div>
 </div>
 
@@ -87,7 +87,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 <p>Lập trình viên không còn phải đốt 20 phút đầu của mỗi phiên lập trình để mô tả lại mô hình dữ liệu, endpoint hay quy tắc thiết kế cho trợ lý trò chuyện. Công cụ lập trình sẽ tự động nạp các tham số này ngay khi khởi động.</p>
 <div class="bg-blue-50/50 border-l-4 border-primary p-4 rounded-r-xl my-4">
 <span class="block text-[10px] font-bold text-primary uppercase tracking-wider mb-1">Mẫu câu lệnh tương tác chuẩn cho công cụ lập trình</span>
-<p class="text-sm italic text-gray-700">"Load my project context from think4ever — concept, data objects, api contracts, and design rules — instead of asking me to describe it."</p>
+<p class="text-sm italic text-gray-700">"Load my project context from Think4Ever — concept, data objects, api contracts, and design rules — instead of asking me to describe it."</p>
 </div>
 </div>
 
@@ -96,7 +96,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 <p>Vòng đời tác vụ được đồng bộ hoàn toàn qua mọi công cụ. Các agent con có thể liệt kê, nhận việc, cập nhật và đóng tác vụ dự án trực tiếp từ bất kỳ giao diện nào đã kết nối, giữ trạng thái cả đội luôn đồng bộ bất kể lập trình viên đang làm việc trong terminal hay trong một IDE trực quan.</p>
 <div class="bg-blue-50/50 border-l-4 border-primary p-4 rounded-r-xl my-4">
 <span class="block text-[10px] font-bold text-primary uppercase tracking-wider mb-1">Mẫu câu lệnh tương tác chuẩn cho công cụ lập trình</span>
-<p class="text-sm italic text-gray-700">"List my open think4ever tasks and start the highest-priority one."</p>
+<p class="text-sm italic text-gray-700">"List my open Think4Ever tasks and start the highest-priority one."</p>
 </div>
 </div>
 
@@ -105,7 +105,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 <p>Khi bộ kiểm thử cục bộ thất bại hoặc phát sinh lỗi runtime giữa phiên làm việc, agent thực thi gọi thẳng qua cổng MCP để tạo một mục vấn đề kèm đầy đủ ngữ cảnh kiến trúc, ngăn nhật ký gỡ lỗi biến mất ngay khi cuộc trò chuyện hiện tại kết thúc.</p>
 <div class="bg-blue-50/50 border-l-4 border-primary p-4 rounded-r-xl my-4">
 <span class="block text-[10px] font-bold text-primary uppercase tracking-wider mb-1">Mẫu câu lệnh tương tác chuẩn cho công cụ lập trình</span>
-<p class="text-sm italic text-gray-700">"Create a think4ever issue for this failing test with the stack trace and your root-cause analysis."</p>
+<p class="text-sm italic text-gray-700">"Create a Think4Ever issue for this failing test with the stack trace and your root-cause analysis."</p>
 </div>
 </div>
 
@@ -114,7 +114,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 <p>Khi kỹ sư thực hiện một đợt tái cấu trúc cấu trúc hệ thống, agent không chỉ cập nhật tệp cục bộ—mà còn cập nhật bản thiết kế gốc bên trong Think4Ever, bảo đảm tài liệu luôn bám sát tự nhiên theo thay đổi của mã nguồn.</p>
 <div class="bg-blue-50/50 border-l-4 border-primary p-4 rounded-r-xl my-4">
 <span class="block text-[10px] font-bold text-primary uppercase tracking-wider mb-1">Mẫu câu lệnh tương tác chuẩn cho công cụ lập trình</span>
-<p class="text-sm italic text-gray-700">"I split the billing module in two — update the think4ever concept and requirements to match."</p>
+<p class="text-sm italic text-gray-700">"I split the billing module in two — update the Think4Ever concept and requirements to match."</p>
 </div>
 </div>
 
@@ -123,7 +123,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 <p>Tri thức sản phẩm nằm tập trung trong Think4Ever thay vì phân mảnh qua lịch sử chat của từng nhà cung cấp riêng lẻ. Đội ngũ kỹ sư có thể hoán đổi công cụ agent ngay giữa dự án mà không đánh mất nhịp độ ngữ cảnh.</p>
 <div class="bg-blue-50/50 border-l-4 border-primary p-4 rounded-r-xl my-4">
 <span class="block text-[10px] font-bold text-primary uppercase tracking-wider mb-1">Mẫu câu lệnh tương tác chuẩn cho công cụ lập trình</span>
-<p class="text-sm italic text-gray-700">"You're new to this project — read everything in think4ever and continue where the previous agent stopped."</p>
+<p class="text-sm italic text-gray-700">"You're new to this project — read everything in Think4Ever and continue where the previous agent stopped."</p>
 </div>
 </div>
 </div>
@@ -321,7 +321,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 <h2 class="text-2xl font-bold text-gray-900 mb-4">Tìm hiểu thêm</h2>
 <p>Để khám phá nền tảng chi tiết hơn, các tài nguyên Think4Ever sau là điểm khởi đầu hữu ích cho thông tin sản phẩm, tài liệu hướng dẫn và liên hệ trực tiếp với đội ngũ.</p>
 <ul class="list-disc pl-5 space-y-3 mt-4">
-<li><strong><a href="https://portal.think4ever.com" class="text-primary hover:underline">Nhận quyền truy cập sớm</a></strong> – Dùng thử miễn phí và gói sử dụng hằng tháng.</li>
+<li><strong><a href="https://portal.think4ever.com" class="text-primary hover:underline">Nhận quyền truy cập sớm</a></strong> – Bắt đầu miễn phí, không cần đăng ký gói.</li>
 <li><strong><a href="/vi/" class="text-primary hover:underline">Trang chủ Think4Ever</a></strong> – Tổng quan công ty và giới thiệu nền tảng.</li>
 <li><strong><a href="https://think4ever.com/docs/" class="text-primary hover:underline">Tài liệu hướng dẫn</a></strong> – Tài liệu sản phẩm và nguồn hỗ trợ triển khai.</li>
 <li><strong><a href="/vi/faq" class="text-primary hover:underline">Câu hỏi thường gặp (FAQ)</a></strong> – Giải đáp các câu hỏi phổ biến về sản phẩm và nền tảng.</li>

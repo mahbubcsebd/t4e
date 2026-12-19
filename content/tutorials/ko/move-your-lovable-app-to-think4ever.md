@@ -239,7 +239,7 @@ hideThumbnail: true
 <div class="overflow-x-auto mt-6 mb-8 border border-gray-200 rounded-lg">
 <table class="w-full text-left border-collapse">
 <thead>
-<tr class="bg-gray-50 border-b border-gray-200"><th class="py-3 px-4 font-semibold text-gray-900"></th><th class="py-3 px-4 font-semibold text-gray-900">think4ever 에이전트(DEV 모드)</th><th class="py-3 px-4 font-semibold text-gray-900">MCP로 연결한 본인의 코딩 도구</th></tr>
+<tr class="bg-gray-50 border-b border-gray-200"><th class="py-3 px-4 font-semibold text-gray-900"></th><th class="py-3 px-4 font-semibold text-gray-900">Think4Ever 에이전트(DEV 모드)</th><th class="py-3 px-4 font-semibold text-gray-900">MCP로 연결한 본인의 코딩 도구</th></tr>
 </thead>
 <tbody class="divide-y divide-gray-200">
 <tr>
@@ -270,7 +270,7 @@ hideThumbnail: true
 <div class="w-full md:max-w-[560px] mx-auto overflow-hidden rounded-xl border border-gray-100 shadow-sm">
 <img src="/images/tutorials/hardening/choose-fixer.png" width="787" height="811" alt="수정 방법 선택: Claude Code, Cursor, Codex 또는 DEV 모드의 think4ever 에이전트" class="w-full h-auto" />
 </div>
-<figcaption class="mt-3 text-sm text-center text-gray-500">본인의 도구나 think4ever 에이전트를 선택하세요.</figcaption>
+<figcaption class="mt-3 text-sm text-center text-gray-500">본인의 도구나 Think4Ever 에이전트를 선택하세요.</figcaption>
 </figure>
 
 <figure class="my-10">

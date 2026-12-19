@@ -104,7 +104,7 @@ image: "/images/blog/ideas-integrated-systems-thumbnail.jpg"
 <div class="h-px bg-gray-100 my-8"></div>
 
 <section>
-<h2 class="text-2xl font-bold text-gray-900 mb-4">6. Studiu de caz: banking digital și rețele de plăți</h2>
+<h2 class="text-2xl font-bold text-gray-900 mb-4">6. Studiu de caz: platformă pentru polițe și daune de asigurări</h2>
 <p><strong>Provocarea:</strong> o companie globală de asigurări construiește o aplicație completă, orientată către client, pentru emiterea de polițe și procesarea daunelor, care să susțină activitatea de asigurări în mai multe țări.</p>
 
 <h3 class="text-xl font-bold text-gray-900 mt-8 mb-4">Abordarea Think4Ever:</h3>

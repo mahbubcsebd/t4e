@@ -111,12 +111,12 @@
     "startFree": "Bắt đầu miễn phí",
     "docsMenu": {
       "onboardingTitle": "Hướng dẫn khách hàng mới",
-      "onboardingDesc": "1 - Bắt đầu với Think4ever.",
-      "designerTitle": "Think4ever Designer",
+      "onboardingDesc": "1 - Bắt đầu với Think4Ever.",
+      "designerTitle": "Think4Ever Designer",
       "designerDesc": "7 - Tìm hiểu cách lập bản đồ hệ thống.",
       "workspaceTitle": "Không gian làm việc khách hàng",
       "workspaceDesc": "2 - Quản lý Không gian làm việc",
-      "developerTitle": "Think4ever Developer",
+      "developerTitle": "Think4Ever Developer",
       "developerDesc": "8 - Tài liệu kỹ thuật cho lập trình viên.",
       "createProjectTitle": "Xây dựng dự án mới",
       "createProjectDesc": "3 - Tạo dự án mới.",
@@ -128,7 +128,7 @@
       "apiDesc": "11 - Quản lý token bằng lập trình.",
       "productionHardeningTitle": "Tăng cường bảo mật (hardening) cho production",
       "productionHardeningDesc": "5 - Đánh giá mức độ sẵn sàng cho production của dự án.",
-      "portalTitle": "Think4ever Portal",
+      "portalTitle": "Think4Ever Portal",
       "portalDesc": "12 - Quản lý bảng điều khiển đội ngũ",
       "marketplaceTitle": "Marketplace",
       "marketplaceDesc": "6 - Tìm freelancer, thuê nhân sự hoặc nhận dự án.",
@@ -183,11 +183,11 @@
       },
       "moveRocketApp": {
         "title": "Chuyển ứng dụng Rocket sang Think4Ever",
-        "desc": "Đưa mã nguồn Rocket sang và phát hành trước 31/12"
+        "desc": "Đưa mã nguồn Rocket sang và phát hành trước 2026-12-31"
       },
       "moveAnythingApp": {
         "title": "Chuyển ứng dụng Anything sang Think4Ever",
-        "desc": "Đưa ứng dụng Anything và dữ liệu Postgres sang Think4Ever"
+        "desc": "Đưa ứng dụng Anything và dữ liệu Postgres sang Think4Ever trước 2027-01-04"
       },
       "postQuantumMigration": {
         "title": "Chuyển đổi bảo mật hậu lượng tử",
@@ -203,6 +203,7 @@
     "titlePrefix": "Thấu hiểu hệ thống. ",
     "titleHighlight": "Thay đổi đầy tự tin.",
     "subtitle": "Phát triển theo đặc tả từ một bản thiết kế sống: biến một codebase thành bản đồ hệ thống dùng chung có thể rà soát chỉ trong vài phút, sau đó giữ mọi thay đổi đồng nhất với ý định kinh doanh.",
+    "intro": "Bản thiết kế sống là sơ đồ kiến trúc và đặc tả phần mềm của quý vị ở cùng một nơi. Nhóm của quý vị xem xét nó, và các agent lập trình xây dựng dựa trên nó. Đó là phát triển theo đặc tả: thống nhất hệ thống phải làm gì, rồi mới viết mã.",
     "ctaPrimary": "Phân tích dự án →",
     "ctaSecondary": "Xem bản demo ↗",
     "micro": "Không cần thẻ tín dụng · Giữ nguyên các công cụ lập trình hiện có",
@@ -213,7 +214,7 @@
     "cardOneBlueprintTag": "BẢN THIẾT KẾ SỐNG",
     "cardOneBlueprintName": "Hệ thống được kết nối",
     "cardTwoBadge": "THIẾT KẾ → MÃ NGUỒN",
-    "cardTwoTitle": "Xây dựng hệ thống trung thành với ý định kinh doanh.",
+    "cardTwoTitle": "Phát triển theo đặc tả, trung thành với ý định kinh doanh.",
     "cardTwoIntentTag": "MỤC TIÊU ĐÃ PHÊ DUYỆT",
     "cardTwoIntentName": "Quy trình hoàn tiền luôn có thể rà soát và minh bạch với khách hàng.",
     "cardTwoImplTag": "TRIỂN KHAI",
@@ -260,7 +261,8 @@
     "persp4Title": "Dịch vụ, API và luồng thông tin",
     "centerTag": "BẢN THIẾT KẾ SỐNG",
     "centerTitle": "Ngữ cảnh dùng chung luôn gắn liền với hệ thống.",
-    "titleHighlight": "Mọi góc nhìn.",
+    "titleHighlight": "Mọi góc nhìn."
+,
     "carousel": [
       { "title": "Màn hình & điều hướng", "description": "Mọi màn hình của ứng dụng trên một bản đồ trực quan, kèm các đường điều hướng giữa chúng. Sau này nhấp vào bất kỳ màn hình nào để tinh chỉnh hoặc thiết kế giao diện." },
       { "title": "Luồng nghiệp vụ", "description": "Các luồng từng bước cho thấy công việc di chuyển trong ứng dụng như thế nào (đặt chỗ, phê duyệt, chuyển cấp xử lý), để mọi người thống nhất quy trình trước khi xây dựng." },
@@ -371,7 +373,7 @@
     "heroMicro": "Không cần thẻ tín dụng · Giữ nguyên trình soạn thảo, công nghệ và công cụ lập trình",
     "twoWaysEyebrow": "Hai lối tiếp cận",
     "twoWaysTitle": "Bắt đầu từ mã nguồn hoặc ý định.",
-    "twoWaysSubtitle": "Cả hai lộ trình đều hội tụ về một bản thiết kế sống: ngữ cảnh dùng chung cho con người và các agent lập trình.",
+    "twoWaysSubtitle": "Cả hai lộ trình đều dẫn đến một bản thiết kế sống: sơ đồ kiến trúc và đặc tả hệ thống ở cùng một nơi, được con người và các agent lập trình dùng chung.",
     "explorePath1": "Khám phá Mã nguồn sang Thiết kế",
     "explorePath2": "Khám phá Thiết kế sang Mã nguồn",
     "path1Tag": "Mã nguồn → Thiết kế",
@@ -416,13 +418,13 @@
     "metaTitle": "Trực quan hóa mọi Codebase: Sơ đồ kiến trúc | Think4Ever",
     "metaDesc": "Nhập kho lưu trữ và nhận bản đồ cập nhật liên tục về kiến trúc, phụ thuộc, quy trình và quy tắc nghiệp vụ. Thấu hiểu mọi codebase chỉ trong vài phút.",
     "heroEyebrow": "Mã nguồn → Thiết kế",
-    "heroTitlePrefix": "Thấu hiểu và trực quan hóa mọi codebase ",
+    "heroTitlePrefix": "Trực quan hóa mọi codebase bằng sơ đồ kiến trúc, ",
     "heroTitleHighlight": "chỉ trong vài phút.",
-    "heroSubtitle": "Tạo sơ đồ kiến trúc từ mã nguồn: biến các tệp mã thành bản đồ hệ thống dùng chung—gồm kiến trúc, quy trình làm việc, phụ thuộc và quy tắc nghiệp vụ—trước khi bất kỳ ai sửa mã.",
+    "heroSubtitle": "Biến mã của quý vị thành sơ đồ kiến trúc, kèm bản đồ về quy trình, phụ thuộc và quy tắc nghiệp vụ. Nhóm của quý vị có thể xem xét toàn bộ hệ thống trước khi ai đó thay đổi mã.",
     "heroCtaPrimary": "Bắt đầu miễn phí →",
     "heroCtaSecondary": "Xem video demo sản phẩm ↗",
     "seeSystemEyebrow": "Nhìn thấy hệ thống",
-    "seeSystemTitle": "Nhìn hệ thống qua sơ đồ kiến trúc sống, không chỉ thêm một bản tóm tắt mã nguồn.",
+    "seeSystemTitle": "Sơ đồ kiến trúc của toàn bộ hệ thống, không phải một bản tóm tắt mã khác.",
     "seeSystemSubtitle": "Think4Ever kết nối cấu trúc và hành vi nằm rải rác khắp kho lưu trữ thành một mô hình duy nhất có thể rà soát.",
     "seeSystemLinkText": "Tìm hiểu những gì sơ đồ trực quan hóa codebase hiệu quả cần thể hiện",
     "seeSystemList": [
@@ -458,9 +460,9 @@
     "metaTitle": "Phát triển theo đặc tả với Claude Code, Codex và Cursor",
     "metaDesc": "Biến ý định kinh doanh đã phê duyệt thành đặc tả sống, rồi xây dựng bằng Think4Ever hoặc agent lập trình riêng của quý vị thông qua giao thức Think MCP.",
     "heroEyebrow": "Thiết kế → Mã nguồn",
-    "heroTitlePrefix": "Biến ý định đã phê duyệt thành ",
+    "heroTitlePrefix": "Phát triển theo đặc tả: biến ý định đã phê duyệt thành ",
     "heroTitleHighlight": "triển khai nhất quán.",
-    "heroSubtitle": "Phát triển theo đặc tả cho đội ngũ: định nghĩa những điều phải đúng, rà soát cùng người chịu trách nhiệm, rồi xây dựng trên ngữ cảnh dùng chung.",
+    "heroSubtitle": "Phát triển theo đặc tả nghĩa là thống nhất phần mềm phải làm gì trước khi viết mã. Trong Think4Ever, quý vị xác định các quy tắc và xem xét chúng cùng những người chịu trách nhiệm. Sau đó quý vị xây dựng bằng Claude Code, Codex, Cursor hoặc agent lập trình khác tương thích MCP.",
     "heroCtaPrimary": "Bắt đầu miễn phí →",
     "heroCtaSecondary": "Xem video demo sản phẩm ↗",
     "coherenceEyebrow": "Tính nhất quán",
@@ -497,6 +499,7 @@
     "heroCtaSecondary": "Xem hướng dẫn tích hợp ↗",
     "chooseEyebrow": "Chọn phương thức kết nối",
     "chooseTitle": "Ngữ cảnh phải bền vững hơn một phiên agent.",
+    "guidesTitle": "Hướng dẫn thiết lập",
     "card1Tag": "Think MCP",
     "card1Title": "Ngữ cảnh hệ thống qua MCP",
     "card1Desc": "Cung cấp bản thiết kế đã rà soát cho các máy khách MCP được hỗ trợ trước khi chúng lập kế hoạch hoặc sửa mã.",
@@ -1121,6 +1124,18 @@
       {
         "q": "Làm sao để đánh giá yêu cầu bảo mật và triển khai?",
         "a": "Quyền truy cập kho lưu trữ, luồng dữ liệu với nhà cung cấp mô hình và yêu cầu triển khai tùy thuộc vào từng môi trường. Hãy xem phần tổng quan Tin cậy & Bảo mật để biết chi tiết cho doanh nghiệp."
+      },
+      {
+        "q": "Think4Ever có giá bao nhiêu?",
+        "a": "Không có gói đăng ký định kỳ. Quý vị bắt đầu miễn phí và chỉ mua credit theo gói khi cần: gói Think New có giá từ $25 đến $100, gói Think Big từ $180 đến $960. Mỗi dự án quý vị giữ dùng 90 credit mỗi tháng, và công việc AI dùng credit theo mức sử dụng. Think Blue được định giá riêng cho từng tổ chức.",
+        "href": "/price/",
+        "linkText": "Xem giá và các gói"
+      },
+      {
+        "q": "Gói miễn phí gồm những gì?",
+        "a": "Think Free có giá $0. Gói gồm 500 credit cấp một lần và một dự án, quý vị tự mang khóa AI của mình. Khi cần nhiều hơn, hãy chuyển sang Think New (1 người dùng, tối đa 10 dự án) hoặc Think Big (tối đa 25 người dùng và 25 dự án).",
+        "href": "/price/",
+        "linkText": "Xem giá và các gói"
       }
     ],
     "ctaTitle": "Bắt đầu với một dự án thực tế.",
@@ -1834,12 +1849,12 @@
     "note": "Gói miễn phí với 500 credit. Không cần thẻ tín dụng."
   },
   "whatsNewPage": {
-    "metaTitle": "Có gì mới trong think4ever | Think4Ever",
-    "metaDesc": "Mọi tính năng think4ever đã ra mắt từ tháng 9/2025 theo từng tháng: 202 tính năng mới hỗ trợ lập kế hoạch, thiết kế, xây dựng và chia sẻ phần mềm cùng AI.",
+    "metaTitle": "Có gì mới trong Think4Ever | Think4Ever",
+    "metaDesc": "Mọi tính năng Think4Ever đã ra mắt từ tháng 9/2025 theo từng tháng: 202 tính năng mới hỗ trợ lập kế hoạch, thiết kế, xây dựng và chia sẻ phần mềm cùng AI.",
     "eyebrow": "Tháng 9, 2025 – Tháng 12, 2026",
     "titleLine1": "Có gì mới",
     "titleLine2Prefix": "trong ",
-    "lead": "Quý vị đã từng dùng thử think4ever trước đây? Dưới đây là mọi khả năng nền tảng đã bổ sung kể từ đó, theo từng tháng, bằng ngôn ngữ dễ hiểu.",
+    "lead": "Quý vị đã từng dùng thử Think4Ever trước đây? Dưới đây là mọi khả năng nền tảng đã bổ sung kể từ đó, theo từng tháng, bằng ngôn ngữ dễ hiểu.",
     "seeLatest": "Xem cập nhật mới nhất",
     "downloadPdf": "Tải xuống bản PDF",
     "chartAria": "Số tính năng mới mỗi tháng",

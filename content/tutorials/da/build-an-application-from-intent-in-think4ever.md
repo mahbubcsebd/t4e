@@ -187,7 +187,7 @@ description: "Lær at starte fra et forretningsmål og lade Think4Ever omdanne d
 </thead>
 <tbody class="divide-y divide-gray-200">
 <tr>
-<td class="py-3 px-4 text-gray-800 border-r border-gray-200">think4ever Agents</td>
+<td class="py-3 px-4 text-gray-800 border-r border-gray-200">Think4Ever Agents</td>
 <td class="py-3 px-4 text-gray-800 border-r border-gray-200">Think4Ever-agenter bygger hele appen på platformen (database, tjenester og UI) og kører og tester den derefter for dig</td>
 <td class="py-3 px-4 text-gray-800">Think4Ever-credits</td>
 </tr>
@@ -220,7 +220,7 @@ description: "Lær at starte fra et forretningsmål og lade Think4Ever omdanne d
 </div>
 </figure>
 
-<p class="mt-4">Resten af dette trin bruger <strong>think4ever Agents</strong>.</p>
+<p class="mt-4">Resten af dette trin bruger <strong>Think4Ever Agents</strong>.</p>
 
 <h3 class="text-xl font-bold text-gray-900 mb-3 mt-8">Planlæg byggeriet</h3>
 <ol class="list-decimal pl-6 space-y-4">

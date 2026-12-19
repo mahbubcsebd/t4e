@@ -124,10 +124,6 @@ hideThumbnail: true
 </ol>
 
 <p class="mt-4">충실한 프로필은 ThinkBrain이 클라이언트를 위해 제안서를 채점할 때 도움이 됩니다. 점수는 여러분의 프로필과 답변을 공고의 요구사항과 비교해 산정됩니다.</p>
-
-<blockquote class="border-l-4 border-[#314865] bg-[#314865]/5 py-2 px-6 rounded-r-lg text-gray-900 font-medium not-italic my-6">
-게시 전 확인 사항: My Profile 탭의 정확한 필드 구성. 데모 녹화에는 프로필 설정 화면이 포함되어 있지 않습니다.
-</blockquote>
 </section>
 
 <div class="h-px bg-gray-100 my-8"></div>

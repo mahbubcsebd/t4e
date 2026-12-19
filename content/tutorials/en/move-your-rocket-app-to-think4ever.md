@@ -272,7 +272,7 @@ hideThumbnail: true
 
 <ol class="list-decimal pl-6 mt-4 space-y-4">
 <li>Press the <strong>Dev Mode</strong> button.</li>
-<li>In the <strong>What's next?</strong> window press <strong>Develop the app</strong> and choose <strong>think4ever Agents</strong>. You can also hand the design to Claude Code, Cursor or Codex through the Think MCP Server.</li>
+<li>In the <strong>What's next?</strong> window press <strong>Develop the app</strong> and choose <strong>Think4Ever Agents</strong>. You can also hand the design to Claude Code, Cursor or Codex through the Think MCP Server.</li>
 </ol>
 
 <figure class="my-10">
@@ -549,7 +549,7 @@ hideThumbnail: true
 </span>
 </summary>
 <div class="p-4 text-gray-600 border-t border-gray-100">
-<p>There is no platform fee. Think Free is $0 and includes 500 credits, one project, and you bring your own AI key. If you move more than one app, Think New credit packs start at $25 for 500 credits, with unlimited projects, and you pay only for what you use.</p>
+<p>There is no platform fee. Think Free is $0 and includes 500 credits, one project, and you bring your own AI key. If you move more than one app, Think New credit packs start at $25 for 500 credits, with up to 10 projects, and you pay only for what you use.</p>
 </div>
 </details>
 

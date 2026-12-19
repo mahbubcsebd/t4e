@@ -111,12 +111,12 @@
     "startFree": "Ücretsiz başlayın",
     "docsMenu": {
       "onboardingTitle": "Müşteri Karşılama",
-      "onboardingDesc": "1 - Think4ever ile başlayın.",
-      "designerTitle": "Think4ever Designer",
+      "onboardingDesc": "1 - Think4Ever ile başlayın.",
+      "designerTitle": "Think4Ever Designer",
       "designerDesc": "7 - Sistemleri nasıl haritalayacağınızı öğrenin.",
       "workspaceTitle": "Müşteri Çalışma Alanı",
       "workspaceDesc": "2 - Çalışma alanınızı yönetin",
-      "developerTitle": "Think4ever Developer",
+      "developerTitle": "Think4Ever Developer",
       "developerDesc": "8 - Geliştiriciler için teknik kılavuz.",
       "createProjectTitle": "Yeni Proje Oluşturun",
       "createProjectDesc": "3 - Yeni projenizi oluşturun.",
@@ -128,7 +128,7 @@
       "apiDesc": "11 - Token'ları programatik olarak yönetin.",
       "productionHardeningTitle": "Üretim Sağlamlaştırma",
       "productionHardeningDesc": "5 - Projenizin üretim hazırlığını değerlendirin.",
-      "portalTitle": "Think4ever Portal",
+      "portalTitle": "Think4Ever Portal",
       "portalDesc": "12 - Ekip panonuzu yönetin",
       "marketplaceTitle": "Marketplace",
       "marketplaceDesc": "6 - Serbest çalışanları bulun, işe alın veya işe alının.",
@@ -183,11 +183,11 @@
       },
       "moveRocketApp": {
         "title": "Rocket Uygulamanızı Think4Ever'a Taşıyın",
-        "desc": "Rocket kodunuzu getirin ve 31 Aralık'tan önce yayınlayın"
+        "desc": "Rocket kodunuzu getirin ve 2026-12-31 tarihinden önce yayınlayın"
       },
       "moveAnythingApp": {
         "title": "Anything Uygulamanızı Think4Ever'a Taşıyın",
-        "desc": "Anything uygulamanızı ve Postgres kayıtlarını taşıyın"
+        "desc": "Anything uygulamanızı ve Postgres kayıtlarını 2027-01-04 tarihinden önce taşıyın"
       },
       "postQuantumMigration": {
         "title": "Kuantum Sonrası Güvenlik Geçişi",
@@ -203,6 +203,7 @@
     "titlePrefix": "Sistemi anlayın. ",
     "titleHighlight": "Güvenle değiştirin.",
     "subtitle": "Canlı plandan spesifikasyon odaklı geliştirme: bir kod tabanını dakikalar içinde ortak, gözden geçirilebilir bir sistem haritasına dönüştürün; ardından her değişikliği iş niyetiyle uyumlu tutun.",
+    "intro": "Canlı plan, yazılımınızın mimari diyagramı ve spesifikasyonunun tek bir yerde toplanmış halidir. Ekibiniz onu gözden geçirir, kodlama ajanlarınız onun üzerine inşa eder. Spesifikasyon odaklı geliştirme budur: önce sistemin ne yapması gerektiği üzerinde anlaşın, sonra kodu yazın.",
     "ctaPrimary": "Bir projeyi analiz edin →",
     "ctaSecondary": "Demoyu izleyin ↗",
     "micro": "Kredi kartı gerekmez · Mevcut kodlama araçlarınızı koruyun",
@@ -213,7 +214,7 @@
     "cardOneBlueprintTag": "CANLI PLAN",
     "cardOneBlueprintName": "Bağlantılı sistem",
     "cardTwoBadge": "TASARIMDAN KODA",
-    "cardTwoTitle": "İş niyetine sadık sistemler oluşturun.",
+    "cardTwoTitle": "Spesifikasyon odaklı geliştirme, iş niyetine sadık.",
     "cardTwoIntentTag": "ONAYLANMIŞ HEDEF",
     "cardTwoIntentName": "İadeler gözden geçirilebilir ve müşteri tarafından görülebilir kalır.",
     "cardTwoImplTag": "UYGULAMA",
@@ -260,7 +261,8 @@
     "persp4Title": "Servisler, API'ler ve bilgi akışları",
     "centerTag": "CANLI PLAN",
     "centerTitle": "Sistemle birlikte duran ortak bağlam.",
-    "titleHighlight": "Her bakış açısı.",
+    "titleHighlight": "Her bakış açısı."
+,
     "carousel": [
       { "title": "Ekranlar ve gezinme", "description": "Uygulamanızın tüm ekranları, aralarındaki gezinme yollarıyla birlikte tek bir görsel haritada. Daha sonra herhangi bir ekrana tıklayarak onu geliştirebilir veya arayüzünü tasarlayabilirsiniz." },
       { "title": "İş akışları", "description": "İşin uygulamanızda nasıl ilerlediğini adım adım gösteren akışlar (rezervasyonlar, onaylar, yükseltmeler); böylece süreç oluşturulmadan önce herkes üzerinde anlaşır." },
@@ -371,7 +373,7 @@
     "heroMicro": "Kredi kartı gerekmez · Editörünüzü, teknoloji yığınınızı ve kodlama araçlarınızı koruyun",
     "twoWaysEyebrow": "İki giriş yolu",
     "twoWaysTitle": "Koddan veya niyetten başlayın.",
-    "twoWaysSubtitle": "İki yol da tek bir canlı planda buluşur: insanlar ve kodlama ajanları için ortak bağlam.",
+    "twoWaysSubtitle": "İki yol da tek bir canlı plana çıkar: sisteminizin mimari diyagramı ve spesifikasyonu tek bir yerde, insanlar ve kodlama ajanları tarafından paylaşılır.",
     "explorePath1": "Koddan tasarıma yolunu keşfedin",
     "explorePath2": "Tasarımdan koda yolunu keşfedin",
     "path1Tag": "Koddan tasarıma",
@@ -416,13 +418,13 @@
     "metaTitle": "Koddan Mimari Diyagramlar: Kod Tabanınızı Görselleştirin",
     "metaDesc": "Bir depoyu içe aktarın; mimarisinin, bağımlılıklarının, iş akışlarının ve iş kurallarının hep güncel haritasını alın. Kodu dakikalar içinde anlayın.",
     "heroEyebrow": "Koddan tasarıma",
-    "heroTitlePrefix": "Her kod tabanını ",
-    "heroTitleHighlight": "dakikalar içinde anlayın ve görselleştirin.",
-    "heroSubtitle": "Koddan mimari diyagramlar oluşturun: biri kodu değiştirmeden önce dosyaları ortak bir sistem haritasına dönüştürün: mimari, iş akışları, bağımlılıklar ve iş kuralları.",
+    "heroTitlePrefix": "Herhangi bir kod tabanını mimari diyagramlarla görselleştirin, ",
+    "heroTitleHighlight": "dakikalar içinde.",
+    "heroSubtitle": "Kodunuzu mimari diyagramlara, iş akışlarının, bağımlılıkların ve iş kurallarının haritasıyla birlikte dönüştürün. Ekibiniz, kimse kodu değiştirmeden önce tüm sistemi gözden geçirebilir.",
     "heroCtaPrimary": "Ücretsiz başlayın →",
     "heroCtaSecondary": "Ürün demosunu izleyin ↗",
     "seeSystemEyebrow": "Sistemi görün",
-    "seeSystemTitle": "Bir kod özeti daha değil, canlı mimari diyagramlarla sistemin kendisini görün.",
+    "seeSystemTitle": "Tüm sistemin mimari diyagramları, bir kod özeti daha değil.",
     "seeSystemSubtitle": "Think4Ever, depoya dağılmış yapıyı ve davranışı gözden geçirilebilir tek bir modelde birleştirir.",
     "seeSystemLinkText": "Etkili bir kod tabanı görselleştirmesinin neleri göstermesi gerektiğini öğrenin",
     "seeSystemList": [
@@ -458,9 +460,9 @@
     "metaTitle": "Claude Code, Codex ve Cursor için Spec Odaklı Geliştirme",
     "metaDesc": "Onaylanmış iş niyetini canlı bir spesifikasyona dönüştürün, ardından Think4Ever veya kendi kodlama ajanınızla Think MCP üzerinden oluşturun.",
     "heroEyebrow": "Tasarımdan koda",
-    "heroTitlePrefix": "Onaylanmış niyeti ",
+    "heroTitlePrefix": "Spesifikasyon odaklı geliştirme: onaylanmış niyeti ",
     "heroTitleHighlight": "tutarlı bir uygulamaya dönüştürün.",
-    "heroSubtitle": "Ekipler için spesifikasyon odaklı geliştirme: neyin doğru olması gerektiğini tanımlayın, sahipleriyle birlikte gözden geçirin, ardından ortak bağlamla oluşturun.",
+    "heroSubtitle": "Spesifikasyon odaklı geliştirme, kodu yazmadan önce yazılımın ne yapması gerektiği üzerinde anlaşmak demektir. Think4Ever'da kuralları siz tanımlar ve sahipleriyle birlikte gözden geçirirsiniz. Ardından Claude Code, Codex, Cursor veya MCP uyumlu başka bir kodlama ajanıyla inşa edersiniz.",
     "heroCtaPrimary": "Ücretsiz başlayın →",
     "heroCtaSecondary": "Ürün demosunu izleyin ↗",
     "coherenceEyebrow": "Tutarlılık",
@@ -497,6 +499,7 @@
     "heroCtaSecondary": "Entegrasyon kılavuzlarını görün ↗",
     "chooseEyebrow": "Bağlantıyı seçin",
     "chooseTitle": "Bağlam, ajan oturumundan uzun yaşamalı.",
+    "guidesTitle": "Kurulum kılavuzları",
     "card1Tag": "Think MCP",
     "card1Title": "MCP ile sistem bağlamı",
     "card1Desc": "Gözden geçirilmiş planı, desteklenen MCP istemcilerine kod planlamadan veya değiştirmeden önce sunun.",
@@ -1121,6 +1124,18 @@
       {
         "q": "Güvenlik ve dağıtım gereksinimlerini nasıl değerlendiririm?",
         "a": "Depo erişimi, model sağlayıcı veri akışları ve dağıtım gereksinimleri ortama göre değişir. Kurumsal ayrıntılar için Güven ve Güvenlik genel bakışını inceleyin."
+      },
+      {
+        "q": "Think4Ever'ın maliyeti nedir?",
+        "a": "Abonelik yoktur. Ücretsiz başlar, kredileri yalnızca ihtiyaç duyduğunuzda paket olarak satın alırsınız: Think New paketleri $25 ile $100, Think Big paketleri $180 ile $960 arasındadır. Tuttuğunuz her proje ayda 90 kredi kullanır, yapay zekâ işleri ise kullandıkça kredi harcar. Think Blue her kuruma göre fiyatlandırılır.",
+        "href": "/price/",
+        "linkText": "Fiyatları ve planları görün"
+      },
+      {
+        "q": "Ücretsiz plana neler dahildir?",
+        "a": "Think Free $0'dır. Bir kereye mahsus verilen 500 kredi ve bir proje içerir; yapay zekâ anahtarını siz getirirsiniz. Daha fazlasına ihtiyaç duyduğunuzda Think New (1 kullanıcı, en fazla 10 proje) veya Think Big (en fazla 25 kullanıcı ve 25 proje) planına geçebilirsiniz.",
+        "href": "/price/",
+        "linkText": "Fiyatları ve planları görün"
       }
     ],
     "ctaTitle": "Gerçek bir projeyle başlayın.",
@@ -1834,12 +1849,12 @@
     "note": "500 kredilik ücretsiz plan. Kredi kartı gerekmez."
   },
   "whatsNewPage": {
-    "metaTitle": "think4ever'daki yenilikler | Think4Ever",
-    "metaDesc": "think4ever'ın Eylül 2025'ten bu yana öğrendiği her şey, ay ay: yazılımı yapay zekâ ile planlamak, tasarlamak, oluşturmak ve paylaşmak için 202 yeni özellik.",
+    "metaTitle": "Think4Ever'daki yenilikler | Think4Ever",
+    "metaDesc": "Think4Ever'ın Eylül 2025'ten bu yana öğrendiği her şey, ay ay: yazılımı yapay zekâ ile planlamak, tasarlamak, oluşturmak ve paylaşmak için 202 yeni özellik.",
     "eyebrow": "Eylül 2025 – Aralık 2026",
     "titleLine1": "Yenilikler",
     "titleLine2Prefix": ": ",
-    "lead": "think4ever'ı daha önce denediniz mi? O günden bu yana öğrendiği her şey burada, ay ay, sade bir dille.",
+    "lead": "Think4Ever'ı daha önce denediniz mi? O günden bu yana öğrendiği her şey burada, ay ay, sade bir dille.",
     "seeLatest": "En sonuncuyu görün",
     "downloadPdf": "PDF olarak indirin",
     "chartAria": "Aylık yeni özellikler",

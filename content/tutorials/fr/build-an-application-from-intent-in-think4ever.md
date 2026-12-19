@@ -188,7 +188,7 @@ description: "Apprenez à partir d'un objectif métier et laissez Think4Ever le 
 </thead>
 <tbody class="divide-y divide-gray-200">
 <tr>
-<td class="py-3 px-4 text-gray-800 border-r border-gray-200">Agents think4ever</td>
+<td class="py-3 px-4 text-gray-800 border-r border-gray-200">Agents Think4Ever</td>
 <td class="py-3 px-4 text-gray-800 border-r border-gray-200">Les agents Think4Ever construisent l'application complète sur la plateforme (base de données, services et UI), puis l'exécutent et la testent pour vous</td>
 <td class="py-3 px-4 text-gray-800">Crédits Think4Ever</td>
 </tr>
@@ -221,7 +221,7 @@ description: "Apprenez à partir d'un objectif métier et laissez Think4Ever le 
 </div>
 </figure>
 
-<p class="mt-4">La suite de cette étape utilise les <strong>Agents think4ever</strong>.</p>
+<p class="mt-4">La suite de cette étape utilise les <strong>Agents Think4Ever</strong>.</p>
 
 <h3 class="text-xl font-bold text-gray-900 mb-3 mt-8">Planifier la construction</h3>
 <ol class="list-decimal pl-6 space-y-4">

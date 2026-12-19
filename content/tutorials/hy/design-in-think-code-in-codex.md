@@ -155,8 +155,8 @@ args = [
 </div>
 
 <ol class="list-decimal pl-6 mt-4 space-y-4" start="4">
-<li>Պահպանեք ֆայլը և վերագործարկեք Codex-ը։ think4ever գործիքները բեռնվում են նոր սեսիայում։</li>
-<li>Ստուգեք միացումը՝ խնդրեք Codex-ին թվարկել իր think4ever գործիքները կամ նշել Ձեր ակտիվ նախագիծը։</li>
+<li>Պահպանեք ֆայլը և վերագործարկեք Codex-ը։ Think4Ever գործիքները բեռնվում են նոր սեսիայում։</li>
+<li>Ստուգեք միացումը՝ խնդրեք Codex-ին թվարկել իր Think4Ever գործիքները կամ նշել Ձեր ակտիվ նախագիծը։</li>
 </ol>
 
 <figure class="my-10">
@@ -243,7 +243,7 @@ args = [
 <section>
 <h2 class="text-2xl font-bold text-gray-900 mb-4">Խնդիրների լուծում</h2>
 
-<p class="mt-4"><strong>Codex-ը չի տեսնում think4ever գործիքները։</strong> Վերագործարկեք Codex-ը <code>config.toml</code>-ը փոխելուց հետո։ Եթե կամուրջը չի գործարկվում, ստուգեք, որ Node.js-ը և npx-ը տեղադրված են։</p>
+<p class="mt-4"><strong>Codex-ը չի տեսնում Think4Ever գործիքները։</strong> Վերագործարկեք Codex-ը <code>config.toml</code>-ը փոխելուց հետո։ Եթե կամուրջը չի գործարկվում, ստուգեք, որ Node.js-ը և npx-ը տեղադրված են։</p>
 
 <p class="mt-4"><strong>Նույնականացման սխալներ։</strong> Think4Ever-ում ստեղծեք նոր token, փոխարինեք հինը <code>config.toml</code>-ում և վերագործարկեք Codex-ը։ Չեղարկեք ցանկացած token, որը բացահայտվել է։</p>
 

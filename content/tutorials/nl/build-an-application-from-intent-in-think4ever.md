@@ -187,7 +187,7 @@ description: "Leer hoe u start vanuit een bedrijfsdoel en Think4Ever dit laat om
 </thead>
 <tbody class="divide-y divide-gray-200">
 <tr>
-<td class="py-3 px-4 text-gray-800 border-r border-gray-200">think4ever Agents</td>
+<td class="py-3 px-4 text-gray-800 border-r border-gray-200">Think4Ever Agents</td>
 <td class="py-3 px-4 text-gray-800 border-r border-gray-200">Think4Ever-agents bouwen de volledige app op het platform (database, services en UI), en draaien en testen deze voor u</td>
 <td class="py-3 px-4 text-gray-800">Think4Ever-credits</td>
 </tr>
@@ -220,7 +220,7 @@ description: "Leer hoe u start vanuit een bedrijfsdoel en Think4Ever dit laat om
 </div>
 </figure>
 
-<p class="mt-4">De rest van deze stap gebruikt <strong>think4ever Agents</strong>.</p>
+<p class="mt-4">De rest van deze stap gebruikt <strong>Think4Ever Agents</strong>.</p>
 
 <h3 class="text-xl font-bold text-gray-900 mb-3 mt-8">Plan de bouw</h3>
 <ol class="list-decimal pl-6 space-y-4">

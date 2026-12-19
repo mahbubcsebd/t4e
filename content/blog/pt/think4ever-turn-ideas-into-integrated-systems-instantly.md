@@ -102,7 +102,7 @@ image: "/images/blog/ideas-integrated-systems-thumbnail.jpg"
 <div class="h-px bg-gray-100 my-8"></div>
 
 <section>
-<h2 class="text-2xl font-bold text-gray-900 mb-4">6. Estudo de Caso: Banco Digital e Redes de Pagamento</h2>
+<h2 class="text-2xl font-bold text-gray-900 mb-4">6. Estudo de Caso: Plataforma de Apólices e Sinistros de Seguros</h2>
 <p><strong>O Desafio:</strong> uma seguradora global construindo uma aplicação abrangente voltada ao cliente para emissão de apólices e processamento de sinistros para apoiar operações de seguros em vários países.</p>
 
 <h3 class="text-xl font-bold text-gray-900 mt-8 mb-4">A Abordagem da Think4Ever:</h3>

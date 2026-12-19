@@ -187,7 +187,7 @@ description: "Μάθετε πώς να ξεκινάτε από ένα επιχε
 </thead>
 <tbody class="divide-y divide-gray-200">
 <tr>
-<td class="py-3 px-4 text-gray-800 border-r border-gray-200">think4ever Agents</td>
+<td class="py-3 px-4 text-gray-800 border-r border-gray-200">Think4Ever Agents</td>
 <td class="py-3 px-4 text-gray-800 border-r border-gray-200">Οι πράκτορες του Think4Ever χτίζουν ολόκληρη την εφαρμογή στην πλατφόρμα (βάση δεδομένων, υπηρεσίες και UI) και μετά την εκτελούν και τη δοκιμάζουν για εσάς</td>
 <td class="py-3 px-4 text-gray-800">Credits του Think4Ever</td>
 </tr>
@@ -220,7 +220,7 @@ description: "Μάθετε πώς να ξεκινάτε από ένα επιχε
 </div>
 </figure>
 
-<p class="mt-4">Το υπόλοιπο αυτού του βήματος χρησιμοποιεί τους <strong>think4ever Agents</strong>.</p>
+<p class="mt-4">Το υπόλοιπο αυτού του βήματος χρησιμοποιεί τους <strong>Think4Ever Agents</strong>.</p>
 
 <h3 class="text-xl font-bold text-gray-900 mb-3 mt-8">Σχεδιάστε την κατασκευή</h3>
 <ol class="list-decimal pl-6 space-y-4">

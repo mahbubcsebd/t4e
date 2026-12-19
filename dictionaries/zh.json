@@ -111,12 +111,12 @@
     "startFree": "免费开始",
     "docsMenu": {
       "onboardingTitle": "客户上手指南",
-      "onboardingDesc": "1 - 开始使用 Think4ever。",
-      "designerTitle": "Think4ever Designer",
+      "onboardingDesc": "1 - 开始使用 Think4Ever。",
+      "designerTitle": "Think4Ever Designer",
       "designerDesc": "7 - 了解如何梳理系统。",
       "workspaceTitle": "客户工作区",
       "workspaceDesc": "2 - 管理您的工作区",
-      "developerTitle": "Think4ever Developer",
+      "developerTitle": "Think4Ever Developer",
       "developerDesc": "8 - 面向开发者的技术指南。",
       "createProjectTitle": "构建新项目",
       "createProjectDesc": "3 - 创建您的新项目。",
@@ -128,7 +128,7 @@
       "apiDesc": "11 - 以编程方式管理令牌。",
       "productionHardeningTitle": "生产环境加固",
       "productionHardeningDesc": "5 - 评估项目的生产就绪度。",
-      "portalTitle": "Think4ever Portal",
+      "portalTitle": "Think4Ever Portal",
       "portalDesc": "12 - 管理您的团队仪表盘",
       "marketplaceTitle": "Marketplace",
       "marketplaceDesc": "6 - 寻找自由职业者、雇用或接单。",
@@ -183,11 +183,11 @@
       },
       "moveRocketApp": {
         "title": "将您的 Rocket 应用迁移到 Think4Ever",
-        "desc": "导入您的 Rocket 代码，并在 12 月 31 日前发布"
+        "desc": "导入您的 Rocket 代码，并在 2026-12-31 前发布"
       },
       "moveAnythingApp": {
         "title": "将您的 Anything 应用迁移到 Think4Ever",
-        "desc": "迁入您的 Anything 应用及其 Postgres 数据记录"
+        "desc": "在 2027-01-04 前迁入您的 Anything 应用及其 Postgres 数据记录"
       },
       "postQuantumMigration": {
         "title": "后量子安全迁移",
@@ -203,6 +203,7 @@
     "titlePrefix": "理解系统，",
     "titleHighlight": "放心地进行变更。",
     "subtitle": "从活蓝图出发的规范驱动开发：几分钟内将代码库转化为可共享、可审阅的系统图——并让每一次变更始终与业务意图保持一致。",
+    "intro": "活蓝图就是把您软件的架构图和规范放在同一个地方。团队对其进行评审，编码智能体据此构建。这就是规范驱动开发：先约定系统必须做什么，再编写代码。",
     "ctaPrimary": "分析项目 →",
     "ctaSecondary": "观看演示 ↗",
     "micro": "无需信用卡 · 保留您现有的编码工具",
@@ -213,7 +214,7 @@
     "cardOneBlueprintTag": "活蓝图",
     "cardOneBlueprintName": "互联的系统",
     "cardTwoBadge": "设计 → 代码",
-    "cardTwoTitle": "构建忠于业务意图的系统。",
+    "cardTwoTitle": "规范驱动开发，忠于业务意图。",
     "cardTwoIntentTag": "已批准的目标",
     "cardTwoIntentName": "退款保持可审阅，且对客户可见。",
     "cardTwoImplTag": "实现",
@@ -260,7 +261,8 @@
     "persp4Title": "服务、API 与信息流",
     "centerTag": "活蓝图",
     "centerTitle": "与系统同在的共享上下文。",
-    "titleHighlight": "每一种视角。",
+    "titleHighlight": "每一种视角。"
+,
     "carousel": [
       { "title": "界面与导航", "description": "应用的所有界面集中在一张可视化地图上，并标出界面之间的导航路径。之后可点击任意界面进行优化或设计其 UI。" },
       { "title": "业务流程", "description": "分步骤展示工作如何在您的应用中流转（预订、审批、升级），让所有人在构建之前就流程达成一致。" },
@@ -371,7 +373,7 @@
     "heroMicro": "无需信用卡 · 保留您的编辑器、技术栈和编码工具",
     "twoWaysEyebrow": "两种入口",
     "twoWaysTitle": "从代码或意图开始。",
-    "twoWaysSubtitle": "两条路径汇聚到同一份活蓝图：为人和编码智能体提供的共享上下文。",
+    "twoWaysSubtitle": "两条路径汇聚到同一份活蓝图：您系统的架构图和规范集于一处，由人和编码智能体共享。",
     "explorePath1": "探索代码到设计",
     "explorePath2": "探索设计到代码",
     "path1Tag": "代码 → 设计",
@@ -416,13 +418,13 @@
     "metaTitle": "可视化任何代码库：从代码生成架构图 | Think4Ever",
     "metaDesc": "导入代码仓库，即可获得始终保持最新的架构、依赖关系、工作流和业务规则图。几分钟内理解任何代码库。",
     "heroEyebrow": "代码 → 设计",
-    "heroTitlePrefix": "几分钟内理解并可视化",
-    "heroTitleHighlight": "任何代码库。",
-    "heroSubtitle": "从代码生成架构图：在任何人修改代码之前，先将文件转化为共享的系统图——包括架构、工作流、依赖关系和业务规则。",
+    "heroTitlePrefix": "用架构图",
+    "heroTitleHighlight": "几分钟内可视化任何代码库。",
+    "heroSubtitle": "把您的代码变成架构图，并附带其工作流、依赖关系和业务规则的地图。在任何人修改代码之前，您的团队就能评审整个系统。",
     "heroCtaPrimary": "免费开始 →",
     "heroCtaSecondary": "观看产品演示 ↗",
     "seeSystemEyebrow": "看清系统",
-    "seeSystemTitle": "用鲜活的架构图看清系统，而不只是又一份代码摘要。",
+    "seeSystemTitle": "整个系统的架构图，而不是又一份代码摘要。",
     "seeSystemSubtitle": "Think4Ever 将分散在代码仓库中的结构与行为，连接成一个可审阅的模型。",
     "seeSystemLinkText": "了解高效的代码库可视化应当呈现什么",
     "seeSystemList": [
@@ -458,9 +460,9 @@
     "metaTitle": "面向 Claude Code、Codex 和 Cursor 的规范驱动开发 | Think4Ever",
     "metaDesc": "将已批准的业务意图转化为活规范，然后通过 Think MCP，使用 Think4Ever 或您自己的编码智能体进行构建。",
     "heroEyebrow": "设计 → 代码",
-    "heroTitlePrefix": "将已批准的意图转化为",
+    "heroTitlePrefix": "规范驱动开发：将已批准的意图转化为",
     "heroTitleHighlight": "一致的实现。",
-    "heroSubtitle": "面向团队的规范驱动开发：定义必须成立的事项，与负责人一起审阅，然后基于共享上下文进行构建。",
+    "heroSubtitle": "规范驱动开发是指在编写代码之前，先约定软件必须做什么。在 Think4Ever 中，您定义规则，并与负责这些规则的人一起评审。然后使用 Claude Code、Codex、Cursor 或其他兼容 MCP 的编码智能体进行构建。",
     "heroCtaPrimary": "免费开始 →",
     "heroCtaSecondary": "观看产品演示 ↗",
     "coherenceEyebrow": "一致性",
@@ -497,6 +499,7 @@
     "heroCtaSecondary": "查看集成指南 ↗",
     "chooseEyebrow": "选择连接方式",
     "chooseTitle": "上下文应当比智能体会话更持久。",
+    "guidesTitle": "设置指南",
     "card1Tag": "Think MCP",
     "card1Title": "通过 MCP 获取系统上下文",
     "card1Desc": "在受支持的 MCP 客户端规划或修改代码之前，向其开放经过审阅的蓝图。",
@@ -1121,6 +1124,18 @@
       {
         "q": "如何评估安全和部署要求？",
         "a": "代码仓库访问权限、模型供应商的数据流以及部署要求因环境而异。有关企业级详情，请查看“信任与安全”概览。"
+      },
+      {
+        "q": "Think4Ever 费用是多少？",
+        "a": "没有订阅。您可以免费开始，仅在需要时按包购买积分：Think New 积分包为 25 至 100 美元，Think Big 积分包为 180 至 960 美元。您保留的每个项目每月使用 90 积分，AI 工作按使用量消耗积分。Think Blue 按组织单独定价。",
+        "href": "/price/",
+        "linkText": "查看价格和方案"
+      },
+      {
+        "q": "免费方案包含什么？",
+        "a": "Think Free 为 0 美元，包含一次性发放的 500 积分和一个项目，您需自带 AI 密钥。需要更多时，可升级到 Think New（1 名用户，最多 10 个项目）或 Think Big（最多 25 名用户和 25 个项目）。",
+        "href": "/price/",
+        "linkText": "查看价格和方案"
       }
     ],
     "ctaTitle": "从一个真实项目开始。",
@@ -1834,12 +1849,12 @@
     "note": "免费方案含 500 积分。无需信用卡。"
   },
   "whatsNewPage": {
-    "metaTitle": "think4ever 最新动态 | Think4Ever",
-    "metaDesc": "自 2025 年 9 月以来 think4ever 的全部进展，按月呈现：202 项新功能，助您借助 AI 规划、设计、构建和分享软件。",
+    "metaTitle": "Think4Ever 最新动态 | Think4Ever",
+    "metaDesc": "自 2025 年 9 月以来 Think4Ever 的全部进展，按月呈现：202 项新功能，助您借助 AI 规划、设计、构建和分享软件。",
     "eyebrow": "2025年9月 – 2026年12月",
     "titleLine1": "最新动态",
     "titleLine2Prefix": "尽在 ",
-    "lead": "以前试用过 think4ever？这里用通俗的语言，按月列出它此后新增的一切。",
+    "lead": "以前试用过 Think4Ever？这里用通俗的语言，按月列出它此后新增的一切。",
     "seeLatest": "查看最新内容",
     "downloadPdf": "下载 PDF",
     "chartAria": "每月新增功能",

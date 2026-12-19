@@ -188,7 +188,7 @@ seoDescription: "Bir iş sonucundan başlayın; Think4Ever onu ekran tasarımlar
 </thead>
 <tbody class="divide-y divide-gray-200">
 <tr>
-<td class="py-3 px-4 text-gray-800 border-r border-gray-200">think4ever Agents</td>
+<td class="py-3 px-4 text-gray-800 border-r border-gray-200">Think4Ever Agents</td>
 <td class="py-3 px-4 text-gray-800 border-r border-gray-200">Think4Ever ajanları uygulamanın tamamını platformda (veritabanı, servisler ve arayüz) geliştirir, ardından sizin için çalıştırır ve test eder</td>
 <td class="py-3 px-4 text-gray-800">Think4Ever kredileri</td>
 </tr>
@@ -221,7 +221,7 @@ seoDescription: "Bir iş sonucundan başlayın; Think4Ever onu ekran tasarımlar
 </div>
 </figure>
 
-<p class="mt-4">Bu adımın geri kalanı şunu kullanır: <strong>think4ever Agents</strong>.</p>
+<p class="mt-4">Bu adımın geri kalanı şunu kullanır: <strong>Think4Ever Agents</strong>.</p>
 
 <h3 class="text-xl font-bold text-gray-900 mb-3 mt-8">Geliştirmeyi planlayın</h3>
 <ol class="list-decimal pl-6 space-y-4">

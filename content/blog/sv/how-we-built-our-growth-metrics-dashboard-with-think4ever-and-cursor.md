@@ -1,6 +1,6 @@
 ---
-title: "Hur vi byggde vår tillväxtöversikt med think4ever & Cursor"
-description: "Designa systemet i think4ever, ge ett byggunderlag till Cursor och kontrollera mot designen. Så byggde vi vår interna tillväxtöversikt på bara två dagar."
+title: "Hur vi byggde vår tillväxtöversikt med Think4Ever & Cursor"
+description: "Designa systemet i Think4Ever, ge ett byggunderlag till Cursor och kontrollera mot designen. Så byggde vi vår interna tillväxtöversikt på bara två dagar."
 date: "17 november 2026"
 readTime: "8 min läsning"
 category: "Produkt"
@@ -11,8 +11,8 @@ hideThumbnail: true
 
 <div class="space-y-8 text-gray-600">
 <section>
-<p>Varje internt verktyg hos think4ever börjar som en design i think4ever och slutar som kod skriven av en AI-kodningsagent. Vi designar systemet i think4ever och lämnar sedan ett byggunderlag till den agent som passar jobbet bäst: Codex, Claude eller, i detta inlägg, Cursor.</p>
-<p class="mt-4">Här är ett verkligt exempel: översikten som vår ledningsgrupp använder för att följa hur think4ever växer. Den följer samma mönster som vår guide <a href="/sv/tutorials/design-in-think-code-in-codex/" class="text-[#1b30a7] hover:underline font-medium">Designa i Think, koda i Codex</a>, fast med Cursor som skriver koden.</p>
+<p>Varje internt verktyg hos Think4Ever börjar som en design i Think4Ever och slutar som kod skriven av en AI-kodningsagent. Vi designar systemet i Think4Ever och lämnar sedan ett byggunderlag till den agent som passar jobbet bäst: Codex, Claude eller, i detta inlägg, Cursor.</p>
+<p class="mt-4">Här är ett verkligt exempel: översikten som vår ledningsgrupp använder för att följa hur Think4Ever växer. Den följer samma mönster som vår guide <a href="/sv/tutorials/design-in-think-code-in-codex/" class="text-[#1b30a7] hover:underline font-medium">Designa i Think, koda i Codex</a>, fast med Cursor som skriver koden.</p>
 <figure class="my-8">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
 <img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-1.jpg" alt="Den färdiga översikten: varje datakälla på ett ställe." class="w-full h-auto" />
@@ -45,14 +45,14 @@ hideThumbnail: true
 </section>
 
 <section>
-<h2 class="text-2xl font-bold text-gray-900 mb-4">Steg 1: Designa den i think4ever</h2>
-<p>Vi började inte i en kodeditor. Vi började i think4ever med Design from intent.</p>
+<h2 class="text-2xl font-bold text-gray-900 mb-4">Steg 1: Designa den i Think4Ever</h2>
+<p>Vi började inte i en kodeditor. Vi började i Think4Ever med Design from intent.</p>
 <ol class="list-decimal pl-6 mt-4 space-y-3">
 <li><strong>Beskriv målet.</strong> Vi skrev ner vilka mätvärden vi ville ha, hur de skulle delas upp i sektioner, vilka som skulle använda översikten och hur "färdig" ser ut.</li>
-<li><strong>Avgör de stora besluten först.</strong> think4ever lyfte upp de öppna frågorna direkt: hur ofta data uppdateras, vilken databas som ska användas, hur en aktiv användare definieras och hur varje datakälla ska anslutas.</li>
+<li><strong>Avgör de stora besluten först.</strong> Think4Ever lyfte upp de öppna frågorna direkt: hur ofta data uppdateras, vilken databas som ska användas, hur en aktiv användare definieras och hur varje datakälla ska anslutas.</li>
 <li><strong>Besvara kravfrågorna.</strong> Under tre omgångar spikade vi definitioner av mätvärden, datumintervall och åtkomstregler. Vi lät AI bestämma enbart där ett val inte spelade någon roll.</li>
 <li><strong>Godkänn blueprinten.</strong> Vi granskade mål, roller, regler, arbetsflöden och tekniska beslut och klickade sedan på Approve &amp; Build.</li>
-<li><strong>Granska skärmarna.</strong> think4ever genererade alla nio skärmar, från inloggning till tidslinjeanteckningar. Vi kontrollerade dem i Preview Designs och åtgärdade luckor innan någon kod existerade.</li>
+<li><strong>Granska skärmarna.</strong> Think4Ever genererade alla nio skärmar, från inloggning till tidslinjeanteckningar. Vi kontrollerade dem i Preview Designs och åtgärdade luckor innan någon kod existerade.</li>
 </ol>
 <figure class="my-8">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
@@ -64,7 +64,7 @@ hideThumbnail: true
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
 <img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-3.jpg" alt="Blueprinten i think4ever: varje skärm och block i översikten." class="w-full h-auto" />
 </div>
-<figcaption class="mt-4 text-center text-sm italic text-gray-500">Blueprinten i think4ever: varje skärm och block i översikten.</figcaption>
+<figcaption class="mt-4 text-center text-sm italic text-gray-500">Blueprinten i Think4Ever: varje skärm och block i översikten.</figcaption>
 </figure>
 <figure class="my-8">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
@@ -76,26 +76,26 @@ hideThumbnail: true
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
 <img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-5.jpg" alt="Skärmen Data Sources så som den designades i think4ever." class="w-full h-auto" />
 </div>
-<figcaption class="mt-4 text-center text-sm italic text-gray-500">Skärmen Data Sources så som den designades i think4ever.</figcaption>
+<figcaption class="mt-4 text-center text-sm italic text-gray-500">Skärmen Data Sources så som den designades i Think4Ever.</figcaption>
 </figure>
 <p class="mt-4">Resultatet blev en enda sanningskälla: varje mätvärde definierat och varje skärm godkänd. Det var det som gjorde nästa steg snabbt.</p>
 </section>
 
 <section>
 <h2 class="text-2xl font-bold text-gray-900 mb-4">Steg 2: Lämna över designen till Cursor</h2>
-<p>Med designen godkänd lät vi Cursor skriva koden. Cursor läser designen rakt från think4ever via MCP så att inget går förlorat i en inklistrad specifikation. Vår <a href="https://think4ever.com/docs/think_mcp/" target="_blank" rel="noopener noreferrer" class="text-[#1b30a7] hover:underline font-medium">Think MCP-dokumentation</a> förklarar hur du ansluter Claude, Codex och Cursor.</p>
+<p>Med designen godkänd lät vi Cursor skriva koden. Cursor läser designen rakt från Think4Ever via MCP så att inget går förlorat i en inklistrad specifikation. Vår <a href="https://think4ever.com/docs/think_mcp/" target="_blank" rel="noopener noreferrer" class="text-[#1b30a7] hover:underline font-medium">Think MCP-dokumentation</a> förklarar hur du ansluter Claude, Codex och Cursor.</p>
 <p class="mt-4"><strong>Anslut Cursor en gång.</strong> I projektet öppnar du MCP &amp; Tools och skapar en åtkomsttoken. Lägg till think4ever-servern i Cursors MCP-inställningar, starta om Cursor och kontrollera att think4ever-verktygen läses in. Stegen är desamma som i vår guide <a href="/sv/tutorials/design-in-think-code-in-codex/" class="text-[#1b30a7] hover:underline font-medium">Designa i Think, koda i Codex</a>.</p>
 <figure class="my-8">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
 <img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-6.jpg" alt="think4ever ger dig konfigurationssnutten för Cursor. Din token visas bara en gång." class="w-full h-auto" />
 </div>
-<figcaption class="mt-4 text-center text-sm italic text-gray-500">think4ever ger dig konfigurationssnutten för Cursor. Din token visas bara en gång.</figcaption>
+<figcaption class="mt-4 text-center text-sm italic text-gray-500">Think4Ever ger dig konfigurationssnutten för Cursor. Din token visas bara en gång.</figcaption>
 </figure>
 <figure class="my-8">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
 <img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-7.jpg" alt="think4ever ansluten i Cursor." class="w-full h-auto" />
 </div>
-<figcaption class="mt-4 text-center text-sm italic text-gray-500">think4ever ansluten i Cursor.</figcaption>
+<figcaption class="mt-4 text-center text-sm italic text-gray-500">Think4Ever ansluten i Cursor.</figcaption>
 </figure>
 <p class="mt-4"><strong>Kopiera byggunderlaget.</strong> Under UI Designs klickar du på Build UI och kopierar underlaget. Det säger åt agenten att läsa in koncept, tekniska krav och skärmdesigner innan den skriver någon kod.</p>
 <p class="mt-4"><strong>Börja i en tom mapp.</strong> Vi öppnade en ny mapp i Cursor, klistrade in underlaget och lät Cursor hämta designen.</p>
@@ -107,7 +107,7 @@ hideThumbnail: true
 <figcaption class="mt-4 text-center text-sm italic text-gray-500">Cursor bygger översikten utifrån think4ever-designen.</figcaption>
 </figure>
 <h3 class="text-xl font-bold text-gray-900 mb-3 mt-6">Ta tillbaka koden</h3>
-<p>För att hålla design och kod i takt kopplade vi projektet till GitHub via think4evers versionshantering. En push från Cursor och en pull i think4ever, så läste think4ever in koden och kartlade vad Cursor hade byggt.</p>
+<p>För att hålla design och kod i takt kopplade vi projektet till GitHub via think4evers versionshantering. En push från Cursor och en pull i Think4Ever, så läste Think4Ever in koden och kartlade vad Cursor hade byggt.</p>
 <figure class="my-8">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
 <img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-9.jpg" alt="Översiktens kod på GitHub." class="w-full h-auto" />
@@ -118,7 +118,7 @@ hideThumbnail: true
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
 <img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-10.jpg" alt="think4ever läser tillbaka koden och kartlägger den mot designen." class="w-full h-auto" />
 </div>
-<figcaption class="mt-4 text-center text-sm italic text-gray-500">think4ever läser tillbaka koden och kartlägger den mot designen.</figcaption>
+<figcaption class="mt-4 text-center text-sm italic text-gray-500">Think4Ever läser tillbaka koden och kartlägger den mot designen.</figcaption>
 </figure>
 <figure class="my-8">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
@@ -126,12 +126,12 @@ hideThumbnail: true
 </div>
 <figcaption class="mt-4 text-center text-sm italic text-gray-500">Så hänger delarna ihop: varje källa hamnar i en gemensam databas innan översikten läser den.</figcaption>
 </figure>
-<p class="mt-4">think4ever kontrollerade även koden mot våra egna byggregler. Den flaggade att alla API-rutter ligger i en enda serverfil i stället för separata mappar. Det fungerar för ett internt verktyg tills vidare, och vår produktionshärdningsgranskning visar om vi bör dela upp den innan den växer.</p>
+<p class="mt-4">Think4Ever kontrollerade även koden mot våra egna byggregler. Den flaggade att alla API-rutter ligger i en enda serverfil i stället för separata mappar. Det fungerar för ett internt verktyg tills vidare, och vår produktionshärdningsgranskning visar om vi bör dela upp den innan den växer.</p>
 </section>
 
 <section>
 <h2 class="text-2xl font-bold text-gray-900 mb-4">Steg 3: Kontrollera mot designen</h2>
-<p>Eftersom designen finns i think4ever har "är det klart?" ett tydligt svar. Vi bad Cursor kontrollera sitt arbete mot blueprinten:</p>
+<p>Eftersom designen finns i Think4Ever har "är det klart?" ett tydligt svar. Vi bad Cursor kontrollera sitt arbete mot blueprinten:</p>
 <ul class="list-disc pl-6 mt-4 space-y-2">
 <li>Varje skärm i designerna har en sida</li>
 <li>Definitionerna av mätvärden i koden stämmer med dem vi kom överens om</li>
@@ -139,19 +139,19 @@ hideThumbnail: true
 <li>Varje diagram har lägen för tomt innehåll, laddning och fel</li>
 <li>Tester och bygge passerar från en ren utcheckning</li>
 </ul>
-<p class="mt-4">När koden gled iväg argumenterade vi inte med agenten. Vi bad den läsa in de aktuella skärmarna och reglerna från think4ever igen och stänga gapet. När vi ville göra en ändring gjorde vi den först i designen och lät sedan Cursor bygga om utifrån det uppdaterade underlaget.</p>
+<p class="mt-4">När koden gled iväg argumenterade vi inte med agenten. Vi bad den läsa in de aktuella skärmarna och reglerna från Think4Ever igen och stänga gapet. När vi ville göra en ändring gjorde vi den först i designen och lät sedan Cursor bygga om utifrån det uppdaterade underlaget.</p>
 <p class="mt-4">Från första prompt till en översikt som teamet använder varje dag tog det två dagar, inklusive ändringar som teammedlemmar gjorde parallellt.</p>
 </section>
 
 <section>
 <h2 class="text-2xl font-bold text-gray-900 mb-4">En design, många kodningsagenter</h2>
-<p>Översikten är ingen engångsföreteelse. Varje internt verktyg vi bygger följer samma loop: designa i think4ever, bygg med den AI-kodningsagent som passar uppgiften bäst och kontrollera resultatet mot designen.</p>
+<p>Översikten är ingen engångsföreteelse. Varje internt verktyg vi bygger följer samma loop: designa i Think4Ever, bygg med den AI-kodningsagent som passar uppgiften bäst och kontrollera resultatet mot designen.</p>
 <p class="mt-4">Det låter oss välja agent per projekt utan att ändra vårt arbetssätt: Cursor när vi vill stanna i editorn, Codex för långa autonoma körningar och Claude för att granska ett verktyg och hitta luckor i logiken. För att använda Claude Code som byggare i stället, se vår guide <a href="/sv/tutorials/how-to-design-in-think/" class="text-[#1b30a7] hover:underline font-medium">Designa i Think, koda i Claude</a>. Designen, reglerna och checklistan förblir desamma.</p>
 <figure class="my-8">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
 <img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-12.jpg" alt="En design i think4ever matar varje kodningsagent." class="w-full h-auto" />
 </div>
-<figcaption class="mt-4 text-center text-sm italic text-gray-500">En design i think4ever matar varje kodningsagent.</figcaption>
+<figcaption class="mt-4 text-center text-sm italic text-gray-500">En design i Think4Ever matar varje kodningsagent.</figcaption>
 </figure>
 <p class="mt-4">Andra verktyg vi byggt på det här sättet inkluderar ett verktyg för vårt early builders-program och Research Hub, som spårar vad vi har gjort och vad som fortfarande saknas.</p>
 </section>
@@ -159,15 +159,15 @@ hideThumbnail: true
 <section>
 <h2 class="text-2xl font-bold text-gray-900 mb-4">Vad vi lärde oss</h2>
 <p><strong>Definiera mätvärden före kod.</strong> De flesta buggar i översikter är definitionsbuggar. Att bestämma vad som räknas som aktiv användare under kravarbetet sparade omarbete åt oss.</p>
-<p class="mt-4"><strong>Ändra designen, inte prompten.</strong> När något behöver ändras, uppdatera det i think4ever och bygg om. Designen förblir sanningens källa.</p>
+<p class="mt-4"><strong>Ändra designen, inte prompten.</strong> När något behöver ändras, uppdatera det i Think4Ever och bygg om. Designen förblir sanningens källa.</p>
 <p class="mt-4"><strong>Håll underlaget färskt.</strong> Kopiera det igen när du ändrar designen eller byter projekt, annars arbetar agenten utifrån en gammal version.</p>
 <p class="mt-4"><strong>Behandla tokens som lösenord.</strong> Håll dem borta från kod och skärmdumpar och återkalla alla som läcker.</p>
-<p class="mt-4"><strong>Använd varje verktyg till det som det gör bäst.</strong> Det finns fler AI-agenter än någonsin. Arbetet handlar om att veta vilken som passar varje uppgift och koppla ihop dem. think4ever gör den kopplingen enkel och ser till att kontexten inte går förlorad.</p>
+<p class="mt-4"><strong>Använd varje verktyg till det som det gör bäst.</strong> Det finns fler AI-agenter än någonsin. Arbetet handlar om att veta vilken som passar varje uppgift och koppla ihop dem. Think4Ever gör den kopplingen enkel och ser till att kontexten inte går förlorad.</p>
 </section>
 
 <section>
 <h2 class="text-2xl font-bold text-gray-900 mb-4">Testa själv</h2>
-<p>Välj ett internt verktyg du har skjutit upp. Designa det i think4ever, anslut din favoritkodningsagent och låt den bygga utifrån underlaget. Du kan <a href="https://portal.think4ever.com/" target="_blank" rel="noopener noreferrer" class="text-[#1b30a7] hover:underline font-medium">börja gratis</a>, med 500 credits.</p>
+<p>Välj ett internt verktyg du har skjutit upp. Designa det i Think4Ever, anslut din favoritkodningsagent och låt den bygga utifrån underlaget. Du kan <a href="https://portal.think4ever.com/" target="_blank" rel="noopener noreferrer" class="text-[#1b30a7] hover:underline font-medium">börja gratis</a>, med 500 credits.</p>
 <p class="mt-4">Vill du ha steg-för-steg-inställningen? Se vår guide <a href="/sv/tutorials/design-in-think-code-in-codex/" class="text-[#1b30a7] hover:underline font-medium">Designa i Think, koda i Codex</a>. Samma steg fungerar för Cursor.</p>
 </section>
 </div>

@@ -183,11 +183,11 @@
       },
       "moveRocketApp": {
         "title": "Uw Rocket-app verhuizen naar Think4Ever",
-        "desc": "Breng uw Rocket-code over en publiceer voor 31 dec"
+        "desc": "Breng uw Rocket-code over en publiceer vóór 2026-12-31"
       },
       "moveAnythingApp": {
         "title": "Uw Anything-app verhuizen naar Think4Ever",
-        "desc": "Breng uw Anything-app en Postgres-gegevens over"
+        "desc": "Breng uw Anything-app en Postgres-gegevens over vóór 2027-01-04"
       },
       "postQuantumMigration": {
         "title": "Post-Quantum Security Migration",
@@ -203,6 +203,7 @@
     "titlePrefix": "Begrijp het systeem. ",
     "titleHighlight": "Wijzig met vertrouwen.",
     "subtitle": "Specificatiegedreven ontwikkeling vanuit een levende blueprint: zet een codebase in enkele minuten om in een gedeelde, beoordeelbare systeemkaart, en houd elke wijziging in lijn met het bedrijfsdoel.",
+    "intro": "Een levende blueprint is het architectuurdiagram en de specificatie van uw software op één plek. Uw team beoordeelt hem en uw coding-agents bouwen erop voort. Dat is specificatiegedreven ontwikkeling: eerst afspreken wat het systeem moet doen en dan pas de code schrijven.",
     "ctaPrimary": "Project analyseren →",
     "ctaSecondary": "Demo bekijken ↗",
     "micro": "Geen creditcard · Behoud uw huidige codeertools",
@@ -213,7 +214,7 @@
     "cardOneBlueprintTag": "LEVENDE BLUEPRINT",
     "cardOneBlueprintName": "Het verbonden systeem",
     "cardTwoBadge": "DESIGN → CODE",
-    "cardTwoTitle": "Bouw systemen trouw aan het bedrijfsdoel.",
+    "cardTwoTitle": "Specificatiegedreven ontwikkeling, trouw aan de bedrijfsintentie.",
     "cardTwoIntentTag": "GOEDGEKEURD DOEL",
     "cardTwoIntentName": "Terugbetalingen blijven controleerbaar en zichtbaar voor de klant.",
     "cardTwoImplTag": "IMPLEMENTATIE",
@@ -428,7 +429,7 @@
     "heroMicro": "Geen creditcard · Behoud uw editor, stack en codeertools",
     "twoWaysEyebrow": "Twee ingangen",
     "twoWaysTitle": "Start vanuit code of vanuit doel.",
-    "twoWaysSubtitle": "Beide paden komen samen in één levende blueprint: gedeelde context voor mensen en coding-agents.",
+    "twoWaysSubtitle": "Beide paden leiden naar één levende blueprint: het architectuurdiagram en de specificatie van uw systeem op één plek, gedeeld door mensen en coding-agents.",
     "explorePath1": "Verken Code naar Design",
     "explorePath2": "Verken Design naar Code",
     "path1Tag": "Code → Design",
@@ -473,13 +474,13 @@
     "metaTitle": "Visualiseer elke codebase: architectuur | Think4Ever",
     "metaDesc": "Importeer een repository en krijg een actuele kaart van architectuur, afhankelijkheden, workflows en bedrijfsregels. Doorgrond elke codebase in minuten.",
     "heroEyebrow": "Code → Design",
-    "heroTitlePrefix": "Begrijp en visualiseer elke codebase ",
+    "heroTitlePrefix": "Visualiseer elke codebase met architectuurdiagrammen, ",
     "heroTitleHighlight": "in enkele minuten.",
-    "heroSubtitle": "Genereer architectuurdiagrammen uit code: zet bestanden om in een gedeelde systeemkaart — architectuur, workflows, afhankelijkheden en bedrijfsregels — voordat iemand de code wijzigt.",
+    "heroSubtitle": "Zet uw code om in architectuurdiagrammen, samen met een kaart van de workflows, afhankelijkheden en bedrijfsregels. Uw team kan het hele systeem beoordelen voordat iemand de code wijzigt.",
     "heroCtaPrimary": "Gratis starten →",
     "heroCtaSecondary": "Productdemo bekijken ↗",
     "seeSystemEyebrow": "Zie het systeem",
-    "seeSystemTitle": "Zie het systeem als levende architectuurdiagrammen, niet als weer een codesamenvatting.",
+    "seeSystemTitle": "Architectuurdiagrammen van het hele systeem, geen zoveelste samenvatting van code.",
     "seeSystemSubtitle": "Think4Ever verbindt de structuur en het gedrag die over de repository verspreid liggen tot één beoordeelbaar model.",
     "seeSystemLinkText": "Ontdek wat effectieve codebase-visualisatie hoort te tonen",
     "seeSystemList": [
@@ -515,9 +516,9 @@
     "metaTitle": "Spec-Driven Dev voor Claude Code & Codex | Think4Ever",
     "metaDesc": "Zet goedgekeurd bedrijfsdoel om in een levende specificatie en bouw met Think4Ever of uw eigen coding-agent rechtstreeks via Think MCP.",
     "heroEyebrow": "Design → Code",
-    "heroTitlePrefix": "Zet goedgekeurd doel om in ",
+    "heroTitlePrefix": "Specificatiegedreven ontwikkeling: zet goedgekeurd doel om in ",
     "heroTitleHighlight": "coherente implementatie.",
-    "heroSubtitle": "Specificatiegedreven ontwikkeling voor teams: leg vast wat moet kloppen, beoordeel het met de betrokken eigenaren en bouw daarna vanuit gedeelde context.",
+    "heroSubtitle": "Specificatiegedreven ontwikkeling betekent afspreken wat de software moet doen voordat u de code schrijft. In Think4Ever legt u de regels vast en beoordeelt u ze met de mensen die erover gaan. Daarna bouwt u met Claude Code, Codex, Cursor of een andere MCP-compatibele coding-agent.",
     "heroCtaPrimary": "Gratis starten →",
     "heroCtaSecondary": "Productdemo bekijken ↗",
     "coherenceEyebrow": "Coherentie",
@@ -554,6 +555,7 @@
     "heroCtaSecondary": "Integratiehandleidingen bekijken ↗",
     "chooseEyebrow": "Kies de koppeling",
     "chooseTitle": "Context moet langer leven dan de agentsessie.",
+    "guidesTitle": "Installatiehandleidingen",
     "card1Tag": "Think MCP",
     "card1Title": "Systeemcontext via MCP",
     "card1Desc": "Stel de beoordeelde blueprint open voor ondersteunde MCP-clients voordat ze code plannen of wijzigen.",
@@ -1178,6 +1180,18 @@
       {
         "q": "Hoe beoordeel ik beveiligings- en uitrolvereisten?",
         "a": "Toegang tot repositories, gegevensstromen van modelaanbieders en uitroleisen verschillen per omgeving. Bekijk het overzicht Vertrouwen & beveiliging voor enterprise-details."
+      },
+      {
+        "q": "Wat kost Think4Ever?",
+        "a": "Er is geen abonnement. U begint gratis en koopt alleen credits in pakketten wanneer u ze nodig hebt: Think New-pakketten kosten $25 tot $100 en Think Big-pakketten $180 tot $960. Elk project dat u bewaart gebruikt 90 credits per maand en AI-werk verbruikt credits naarmate u het gebruikt. Think Blue wordt per organisatie geprijsd.",
+        "href": "/price/",
+        "linkText": "Bekijk prijzen en plannen"
+      },
+      {
+        "q": "Wat zit er in het gratis plan?",
+        "a": "Think Free kost $0. Het bevat eenmalig 500 credits en één project, en u brengt uw eigen AI-sleutel mee. Hebt u meer nodig, stap dan over op Think New (1 gebruiker, tot 10 projecten) of Think Big (tot 25 gebruikers en 25 projecten).",
+        "href": "/price/",
+        "linkText": "Bekijk prijzen en plannen"
       }
     ],
     "ctaTitle": "Begin met één echt project.",

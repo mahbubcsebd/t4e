@@ -321,12 +321,12 @@
       "year": 2026,
       "count": 13,
       "title": "Mở rộng kết nối tới công cụ của quý vị",
-      "summary": "Công cụ lập trình AI của quý vị có thể xây dựng và chạy ứng dụng trên đám mây think4ever, ứng dụng cài đặt bao phủ gần như mọi tính năng bản web, và báo cáo được trình bày chuẩn mực như tài liệu doanh nghiệp.",
+      "summary": "Công cụ lập trình AI của quý vị có thể xây dựng và chạy ứng dụng trên đám mây Think4Ever, ứng dụng cài đặt bao phủ gần như mọi tính năng bản web, và báo cáo được trình bày chuẩn mực như tài liệu doanh nghiệp.",
       "features": [
         {
           "category": "Connect",
           "title": "Xây dựng và chạy từ công cụ lập trình",
-          "description": "Claude Code, Cursor hoặc Codex có thể ghi tệp, cài gói thư viện, khởi chạy ứng dụng, đọc nhật ký và xuất bản lên đám mây think4ever.",
+          "description": "Claude Code, Cursor hoặc Codex có thể ghi tệp, cài gói thư viện, khởi chạy ứng dụng, đọc nhật ký và xuất bản lên đám mây Think4Ever.",
           "links": [
             "mcp",
             "tClaude",
@@ -447,7 +447,7 @@
         {
           "category": "Build",
           "title": "Khắc phục phát hiện chỉ với một cú nhấp",
-          "description": "Giao các phát hiện cho agent think4ever hoặc sao chép yêu cầu sửa lỗi sẵn sàng cho Claude Code, Cursor hay Codex. Tải báo cáo rà soát dạng PDF.",
+          "description": "Giao các phát hiện cho agent Think4Ever hoặc sao chép yêu cầu sửa lỗi sẵn sàng cho Claude Code, Cursor hay Codex. Tải báo cáo rà soát dạng PDF.",
           "links": [
             "hard"
           ]
@@ -639,7 +639,7 @@
         {
           "category": "Build",
           "title": "Xây dựng cùng chúng tôi hoặc bằng công cụ riêng",
-          "description": "Nhấn Build (Xây dựng) và lựa chọn: dùng các agent think4ever, hoặc dùng Claude Code, Cursor, Codex cùng sáu công cụ khác đọc trực tiếp bản thiết kế.",
+          "description": "Nhấn Build (Xây dựng) và lựa chọn: dùng các agent Think4Ever, hoặc dùng Claude Code, Cursor, Codex cùng sáu công cụ khác đọc trực tiếp bản thiết kế.",
           "links": [
             "mcp",
             "bOneSpec"
@@ -756,7 +756,7 @@
         },
         {
           "category": "App",
-          "title": "Ứng dụng think4ever cho Windows và Android",
+          "title": "Ứng dụng Think4Ever cho Windows và Android",
           "description": "Dự án, canvas khái niệm, yêu cầu, xem trước UI, Sidekick và không gian làm việc lập trình viên gói gọn trong một ứng dụng gốc.",
           "links": [
             "apps"

@@ -102,7 +102,7 @@ image: "/images/blog/ideas-integrated-systems-thumbnail.jpg"
 <div class="h-px bg-gray-100 my-8"></div>
 
 <section>
-<h2 class="text-2xl font-bold text-gray-900 mb-4">6. Nghiên cứu tình huống: Ngân hàng số &amp; Mạng lưới thanh toán</h2>
+<h2 class="text-2xl font-bold text-gray-900 mb-4">6. Nghiên cứu tình huống: Nền tảng hợp đồng và bồi thường bảo hiểm</h2>
 <p><strong>Thách thức:</strong> Một công ty bảo hiểm toàn cầu cần xây dựng ứng dụng toàn diện phục vụ khách hàng để phát hành hợp đồng bảo hiểm và xử lý bồi thường nhằm hỗ trợ hoạt động kinh doanh tại nhiều quốc gia.</p>
 
 <h3 class="text-xl font-bold text-gray-900 mt-8 mb-4">Cách tiếp cận Think4Ever:</h3>

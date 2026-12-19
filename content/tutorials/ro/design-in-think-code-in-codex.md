@@ -155,8 +155,8 @@ args = [
 </div>
 
 <ol class="list-decimal pl-6 mt-4 space-y-4" start="4">
-<li>Salvați fișierul și reporniți Codex. Instrumentele think4ever se încarcă în noua sesiune.</li>
-<li>Verificați conexiunea: cereți-i lui Codex să listeze instrumentele think4ever sau să numească proiectul dumneavoastră activ.</li>
+<li>Salvați fișierul și reporniți Codex. Instrumentele Think4Ever se încarcă în noua sesiune.</li>
+<li>Verificați conexiunea: cereți-i lui Codex să listeze instrumentele Think4Ever sau să numească proiectul dumneavoastră activ.</li>
 </ol>
 
 <figure class="my-10">
@@ -243,7 +243,7 @@ args = [
 <section>
 <h2 class="text-2xl font-bold text-gray-900 mb-4">Depanare</h2>
 
-<p class="mt-4"><strong>Codex nu vede instrumentele think4ever.</strong> Reporniți Codex după ce modificați <code>config.toml</code>. Dacă bridge-ul nu pornește, verificați dacă Node.js și npx sunt instalate.</p>
+<p class="mt-4"><strong>Codex nu vede instrumentele Think4Ever.</strong> Reporniți Codex după ce modificați <code>config.toml</code>. Dacă bridge-ul nu pornește, verificați dacă Node.js și npx sunt instalate.</p>
 
 <p class="mt-4"><strong>Erori de autentificare.</strong> Creați un token nou în Think4Ever, înlocuiți-l pe cel vechi în <code>config.toml</code> și reporniți Codex. Revocați orice token care a fost expus.</p>
 

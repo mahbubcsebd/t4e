@@ -86,7 +86,7 @@ hideThumbnail: true
 </figure>
 
 <ol class="list-decimal pl-6 mt-4 space-y-4" start="5">
-<li>Поставете командата в терминала или в Claude Code и го оставете да я изпълни. Claude Code потвърждава, че think4ever MCP сървърът е добавен и свързан.</li>
+<li>Поставете командата в терминала или в Claude Code и го оставете да я изпълни. Claude Code потвърждава, че Think4Ever MCP сървърът е добавен и свързан.</li>
 </ol>
 
 <figure class="my-10">
@@ -174,7 +174,7 @@ hideThumbnail: true
 </table>
 </div>
 
-<p class="mt-4">Claude Code може да използва свои имена за тях. В демото ги нарече „Develop inside think4ever“ (сценарий 1), „Develop locally with me“ (сценарий 2) и „Hybrid“ (сценарий 3).</p>
+<p class="mt-4">Claude Code може да използва свои имена за тях. В демото ги нарече „Develop inside Think4Ever“ (сценарий 1), „Develop locally with me“ (сценарий 2) и „Hybrid“ (сценарий 3).</p>
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
@@ -184,7 +184,7 @@ hideThumbnail: true
 
 <p class="mt-4"><strong>Препоръчано: сценарий 3.</strong> Claude Code пише кода по Вашия план, а Think4Ever пази дизайна, хостваното приложение и базата данни на едно място за целия екип.</p>
 
-<p class="mt-4">При сценарий 3 Claude Code пита <strong>как да се изгражда кодът в Think4Ever</strong>. Изберете <strong>I write it into think4ever</strong>. Така Claude Code записва всеки файл направо в Think4Ever пространството Ви. Другите опции предават кода на агентите на Think4Ever (сценарий 1) и харчат кредити на Think4Ever.</p>
+<p class="mt-4">При сценарий 3 Claude Code пита <strong>как да се изгражда кодът в Think4Ever</strong>. Изберете <strong>I write it into Think4Ever</strong>. Така Claude Code записва всеки файл направо в Think4Ever пространството Ви. Другите опции предават кода на агентите на Think4Ever (сценарий 1) и харчат кредити на Think4Ever.</p>
 
 <p class="mt-4">Ако Claude Code въпреки това започне да пише файлове локално, кажете му <em>„not locally“</em>. Ще попита дали да изтрие локалния скелет и ще премине към писане в Think4Ever.</p>
 

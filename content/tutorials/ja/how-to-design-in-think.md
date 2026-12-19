@@ -174,7 +174,7 @@ hideThumbnail: true
 </table>
 </div>
 
-<p class="mt-4">Claude Codeは独自の名称でこれらを提示する場合があります。デモでは「Develop inside think4ever」（シナリオ1）、「Develop locally with me」（シナリオ2）、「Hybrid」（シナリオ3）と呼ばれていました。</p>
+<p class="mt-4">Claude Codeは独自の名称でこれらを提示する場合があります。デモでは「Develop inside Think4Ever」（シナリオ1）、「Develop locally with me」（シナリオ2）、「Hybrid」（シナリオ3）と呼ばれていました。</p>
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
@@ -184,7 +184,7 @@ hideThumbnail: true
 
 <p class="mt-4"><strong>推奨はシナリオ3です。</strong> Claude Codeがあなた自身のプラン上でコーディングを担い、Think4Everが設計、ホストされたアプリ、データベースをチームで共有できる1つの場所に保持します。</p>
 
-<p class="mt-4">シナリオ3を選ぶと、続いてClaude Codeは<strong>Think4Ever内部でどのようにコードを構築するか</strong>を尋ねてきます。ここでは<strong>I write it into think4ever</strong>を選んでください。するとClaude Codeは全ファイルをThink4Everワークスペースへ直接書き込みます。他の選択肢を選ぶとThink4Everエージェントへ実装を引き継ぐ形（シナリオ1）となり、Think4EverのAIクレジットが消費されます。</p>
+<p class="mt-4">シナリオ3を選ぶと、続いてClaude Codeは<strong>Think4Ever内部でどのようにコードを構築するか</strong>を尋ねてきます。ここでは<strong>I write it into Think4Ever</strong>を選んでください。するとClaude Codeは全ファイルをThink4Everワークスペースへ直接書き込みます。他の選択肢を選ぶとThink4Everエージェントへ実装を引き継ぐ形（シナリオ1）となり、Think4EverのAIクレジットが消費されます。</p>
 
 <p class="mt-4">もしClaude Codeがローカルにファイルを書き始めてしまった場合は、<em>「ローカルではない（not locally）」</em>と伝えてください。ローカルの雛形を削除するか確認したうえで、Think4Everへの書き込みに切り替えてくれます。</p>
 

@@ -234,7 +234,7 @@ hideThumbnail: true
 <div class="overflow-x-auto mt-6 mb-8 border border-gray-200 rounded-lg">
 <table class="w-full text-left border-collapse">
 <thead>
-<tr class="bg-gray-50 border-b border-gray-200"><th class="py-3 px-4 font-semibold text-gray-900"></th><th class="py-3 px-4 font-semibold text-gray-900">Agentes think4ever (modo DEV)</th><th class="py-3 px-4 font-semibold text-gray-900">Sua própria ferramenta de código via MCP</th></tr>
+<tr class="bg-gray-50 border-b border-gray-200"><th class="py-3 px-4 font-semibold text-gray-900"></th><th class="py-3 px-4 font-semibold text-gray-900">Agentes Think4Ever (modo DEV)</th><th class="py-3 px-4 font-semibold text-gray-900">Sua própria ferramenta de código via MCP</th></tr>
 </thead>
 <tbody class="divide-y divide-gray-200">
 <tr>
@@ -265,7 +265,7 @@ hideThumbnail: true
 <div class="w-full md:max-w-[560px] mx-auto overflow-hidden rounded-xl border border-gray-100 shadow-sm">
 <img src="/images/tutorials/hardening/choose-fixer.png" width="787" height="811" alt="Como você quer corrigir: Claude Code, Cursor, Codex ou os agentes think4ever no modo DEV" class="w-full h-auto" />
 </div>
-<figcaption class="mt-3 text-sm text-center text-gray-500">Escolha sua ferramenta ou os agentes think4ever.</figcaption>
+<figcaption class="mt-3 text-sm text-center text-gray-500">Escolha sua ferramenta ou os agentes Think4Ever.</figcaption>
 </figure>
 
 <figure class="my-10">

@@ -22,6 +22,8 @@ hideThumbnail: true
 </ul>
 
 <p class="mt-4">Use company users for your own team: developers, designers, testers and business analysts. To hire outside talent, use the <a href="/marketplaces/" class="text-blue-600 hover:underline">Think4Ever Marketplace</a>. A freelancer who accepts a Marketplace contract is added to this same user list automatically, with the role and projects set in the contract.</p>
+
+<p class="mt-4"><strong>Plan limit.</strong> Think New includes one user. To add company users you need Think Big.</p>
 </section>
 
 <section>
@@ -148,7 +150,7 @@ hideThumbnail: true
   <li><strong>Username</strong> (required)</li>
   <li><strong>Email</strong> (required)</li>
   <li><strong>First Name</strong> and <strong>Last Name</strong></li>
-  <li><strong>Password</strong> (required for new users). Share it with the person securely. They can't change it themselves.</li>
+  <li><strong>Password</strong>: you don't need to set one. The new member gets a welcome email and chooses their own password at first sign-in.</li>
   <li><strong>Active</strong>: leave ticked so they can sign in</li>
   </ul>
 </li>
@@ -191,7 +193,7 @@ hideThumbnail: true
 </div>
 </figure>
 
-<p class="mt-4">In the same dialog you can also change their roles or set a new password. Leave the password blank to keep the current one.</p>
+<p class="mt-4">In the same dialog you can also change their roles.</p>
 
 <p class="mt-4">The user now sees those projects, plus any they create themselves, and can work in them with the permissions of their roles.</p>
 
@@ -208,7 +210,7 @@ hideThumbnail: true
 <section>
 <h2 class="text-2xl font-bold text-gray-900 mb-4">What the new user sees</h2>
 <ul class="list-disc pl-6 mt-4 space-y-2">
-<li><strong>Their own login.</strong> They sign in at <a href="https://portal.think4ever.com" class="text-blue-600 hover:underline">portal.think4ever.com</a>, the same place as every Think4Ever user, with the username and password you set. They can't change their password themselves. To give them a new one, edit the user and enter a new password. Their account is separate from yours, but it sits under your company account.</li>
+<li><strong>Their own login.</strong> They get a welcome email, then sign in at <a href="https://portal.think4ever.com" class="text-blue-600 hover:underline">portal.think4ever.com</a>, the same place as every Think4Ever user, with their username and the password they chose at first sign-in. Their account is separate from yours, but it sits under your company account.</li>
 <li><strong>Only their projects.</strong> Their project list shows only the projects you granted and any they create themselves.</li>
 <li><strong>Only their permissions.</strong> Features outside their roles aren't available to them.</li>
 <li><strong>Your credits.</strong> Work they do with Think4Ever AI uses your account's credits.</li>
@@ -286,7 +288,7 @@ hideThumbnail: true
 </span>
 </summary>
 <div class="p-4 text-gray-600 border-t border-gray-100">
-<p>No. Only the account owner can set it. To change it, edit the user on <strong>Company Users</strong> and enter a new password.</p>
+<p>Yes. A new member chooses their own password at first sign-in. If they forget it later, they can reset it with a code sent by email.</p>
 </div>
 </details>
 </div>

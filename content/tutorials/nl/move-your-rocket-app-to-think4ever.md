@@ -271,7 +271,7 @@ hideThumbnail: true
 
 <ol class="list-decimal pl-6 mt-4 space-y-4">
 <li>Klik op de knop <strong>Dev Mode</strong>.</li>
-<li>Klik in het venster <strong>What's next?</strong> op <strong>Develop the app</strong> en kies <strong>think4ever Agents</strong>. U kunt het ontwerp ook via de Think MCP Server overdragen aan Claude Code, Cursor of Codex.</li>
+<li>Klik in het venster <strong>What's next?</strong> op <strong>Develop the app</strong> en kies <strong>Think4Ever Agents</strong>. U kunt het ontwerp ook via de Think MCP Server overdragen aan Claude Code, Cursor of Codex.</li>
 </ol>
 
 <figure class="my-10">
@@ -548,7 +548,7 @@ hideThumbnail: true
 </span>
 </summary>
 <div class="p-4 text-gray-600 border-t border-gray-100">
-<p>Er zijn geen platformkosten. Think Free kost $0 en bevat 500 credits, één project en de mogelijkheid uw eigen AI-sleutel mee te brengen. Verhuist u meerdere apps, dan beginnen Think New-creditpakketten bij $25 voor 500 credits, met onbeperkte projecten en betaling uitsluitend voor wat u verbruikt.</p>
+<p>Er zijn geen platformkosten. Think Free kost $0 en bevat 500 credits, één project en de mogelijkheid uw eigen AI-sleutel mee te brengen. Verhuist u meerdere apps, dan beginnen Think New-creditpakketten bij $25 voor 500 credits, met maximaal 10 projecten en betaling uitsluitend voor wat u verbruikt.</p>
 </div>
 </details>
 

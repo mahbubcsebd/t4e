@@ -272,7 +272,7 @@ hideThumbnail: true
 
 <ol class="list-decimal pl-6 mt-4 space-y-4">
 <li> <strong>Dev Mode</strong> düğmesine basın.</li>
-<li> <strong>What's next?</strong> penceresinde şuna basın: <strong>Develop the app</strong> ve şunu seçin: <strong>think4ever Agents</strong>. Tasarımı ayrıca Think MCP Server üzerinden Claude Code'a, Cursor'a veya Codex'e verebilirsiniz.</li>
+<li> <strong>What's next?</strong> penceresinde şuna basın: <strong>Develop the app</strong> ve şunu seçin: <strong>Think4Ever Agents</strong>. Tasarımı ayrıca Think MCP Server üzerinden Claude Code'a, Cursor'a veya Codex'e verebilirsiniz.</li>
 </ol>
 
 <figure class="my-10">
@@ -549,7 +549,7 @@ hideThumbnail: true
 </span>
 </summary>
 <div class="p-4 text-gray-600 border-t border-gray-100">
-<p>Platform ücreti yoktur. Think Free $0'dır ve 500 kredi, bir proje içerir ve kendi yapay zekâ anahtarınızı getirirsiniz. Birden fazla uygulama taşırsanız Think New kredi paketleri 500 kredi için $25'dan başlar, sınırsız proje içerir ve yalnızca kullandığınız kadar ödersiniz.</p>
+<p>Platform ücreti yoktur. Think Free $0'dır ve 500 kredi, bir proje içerir ve kendi yapay zekâ anahtarınızı getirirsiniz. Birden fazla uygulama taşırsanız Think New kredi paketleri 500 kredi için $25'dan başlar, en fazla 10 proje içerir ve yalnızca kullandığınız kadar ödersiniz.</p>
 </div>
 </details>
 

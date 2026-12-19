@@ -111,12 +111,12 @@
     "startFree": "Magsimula nang libre",
     "docsMenu": {
       "onboardingTitle": "Customer Onboarding",
-      "onboardingDesc": "1 - Magsimula sa Think4ever.",
-      "designerTitle": "Think4ever Designer",
+      "onboardingDesc": "1 - Magsimula sa Think4Ever.",
+      "designerTitle": "Think4Ever Designer",
       "designerDesc": "7 - Alamin kung paano mag-map ng mga system.",
       "workspaceTitle": "Customer Workspace",
       "workspaceDesc": "2 - Pamamahala ng Workspace mo",
-      "developerTitle": "Think4ever Developer",
+      "developerTitle": "Think4Ever Developer",
       "developerDesc": "8 - Teknikal na gabay para sa mga developer.",
       "createProjectTitle": "Bumuo ng Bagong Proyekto",
       "createProjectDesc": "3 - Gawin ang bago mong proyekto.",
@@ -128,7 +128,7 @@
       "apiDesc": "11 - Pamahalaan ang mga token sa pamamagitan ng code.",
       "productionHardeningTitle": "Production Hardening",
       "productionHardeningDesc": "5 - Tasahin ang kahandaan ng proyekto mo sa production.",
-      "portalTitle": "Think4ever Portal",
+      "portalTitle": "Think4Ever Portal",
       "portalDesc": "12 - Pamahalaan ang dashboard ng team mo",
       "marketplaceTitle": "Marketplace",
       "marketplaceDesc": "6 - Maghanap ng mga freelancer, mag-hire, o ma-hire.",
@@ -183,11 +183,11 @@
       },
       "moveRocketApp": {
         "title": "Ilipat ang Rocket App Mo sa Think4Ever",
-        "desc": "Dalhin ang Rocket code mo at i-publish bago mag-Dis 31"
+        "desc": "Dalhin ang Rocket code mo at i-publish bago ang 2026-12-31"
       },
       "moveAnythingApp": {
         "title": "Ilipat ang Anything App Mo sa Think4Ever",
-        "desc": "Dalhin ang Anything app mo at ang mga Postgres record nito"
+        "desc": "Dalhin ang Anything app mo at ang mga Postgres record nito bago ang 2027-01-04"
       },
       "postQuantumMigration": {
         "title": "Post-Quantum Security Migration",
@@ -203,6 +203,7 @@
     "titlePrefix": "Unawain ang system. ",
     "titleHighlight": "Baguhin ito nang may kumpiyansa.",
     "subtitle": "Spec-driven development mula sa buhay na blueprint: gawing shared at nasusuring system map ang codebase sa loob ng ilang minuto, at panatilihing nakaayon sa business intent ang bawat pagbabago.",
+    "intro": "Ang living blueprint ay ang architecture diagram at specification ng software mo sa iisang lugar. Nire-review ito ng team mo, at doon bumubuo ang mga coding agent mo. Iyan ang spec-driven development: pagkasunduan muna kung ano ang dapat gawin ng system, saka isulat ang code.",
     "ctaPrimary": "Suriin ang proyekto →",
     "ctaSecondary": "Panoorin ang demo ↗",
     "micro": "Walang credit card · Panatilihin ang mga coding tool mo",
@@ -213,7 +214,7 @@
     "cardOneBlueprintTag": "LIVING BLUEPRINT",
     "cardOneBlueprintName": "Ang konektadong system",
     "cardTwoBadge": "DESIGN → CODE",
-    "cardTwoTitle": "Bumuo ng mga system na tapat sa business intent.",
+    "cardTwoTitle": "Spec-driven development, tapat sa layunin ng negosyo.",
     "cardTwoIntentTag": "APRUBADONG LAYUNIN",
     "cardTwoIntentName": "Nananatiling nasusuri at nakikita ng customer ang mga refund.",
     "cardTwoImplTag": "IMPLEMENTASYON",
@@ -428,7 +429,7 @@
     "heroMicro": "Walang credit card · Panatilihin ang editor, stack at mga coding tool mo",
     "twoWaysEyebrow": "Dalawang paraan",
     "twoWaysTitle": "Magsimula sa code o sa intent.",
-    "twoWaysSubtitle": "Nagtatagpo ang dalawang landas sa iisang living blueprint: shared na context para sa mga tao at coding agent.",
+    "twoWaysSubtitle": "Parehong humahantong ang dalawang landas sa iisang living blueprint: ang architecture diagram at specification ng system mo sa iisang lugar, na ibinabahagi ng mga tao at coding agent.",
     "explorePath1": "Tuklasin ang Code to Design",
     "explorePath2": "Tuklasin ang Design to Code",
     "path1Tag": "Code → Design",
@@ -473,13 +474,13 @@
     "metaTitle": "I-visualize ang Anumang Codebase | Think4Ever",
     "metaDesc": "Mag-import ng repo at kumuha ng laging napapanahong mapa ng arkitektura, mga dependency, workflow at patakaran sa negosyo sa ilang minuto.",
     "heroEyebrow": "Code → Design",
-    "heroTitlePrefix": "Unawain at i-visualize ang anumang codebase ",
+    "heroTitlePrefix": "I-visualize ang anumang codebase gamit ang mga architecture diagram, ",
     "heroTitleHighlight": "sa ilang minuto.",
-    "heroSubtitle": "Gumawa ng mga architecture diagram mula sa code: gawing shared na system map ang mga file—arkitektura, workflow, dependency at patakaran sa negosyo—bago baguhin ng sinuman ang code.",
+    "heroSubtitle": "Gawing mga architecture diagram ang code mo, kasama ang mapa ng mga workflow, dependency at business rule nito. Magagawang i-review ng team mo ang buong system bago may magbago ng code.",
     "heroCtaPrimary": "Magsimula nang libre →",
     "heroCtaSecondary": "Panoorin ang product demo ↗",
     "seeSystemEyebrow": "Tingnan ang system",
-    "seeSystemTitle": "Tingnan ang system bilang mga buhay na architecture diagram, hindi isa na namang buod ng code.",
+    "seeSystemTitle": "Mga architecture diagram ng buong system, hindi isa pang buod ng code.",
     "seeSystemSubtitle": "Ikinokonekta ng Think4Ever ang istruktura at gawi na nakakalat sa repository tungo sa iisang modelong puwedeng suriin.",
     "seeSystemLinkText": "Alamin kung ano ang dapat ipakita ng mahusay na codebase visualization",
     "seeSystemList": [
@@ -515,9 +516,9 @@
     "metaTitle": "Spec-Driven Development para sa Claude Code at Cursor",
     "metaDesc": "Gawing living spec ang aprubadong business intent, saka bumuo gamit ang Think4Ever o ang sarili mong coding agent sa pamamagitan ng Think MCP.",
     "heroEyebrow": "Design → Code",
-    "heroTitlePrefix": "Gawing ",
+    "heroTitlePrefix": "Spec-driven development: gawing ",
     "heroTitleHighlight": "magkakaugnay na implementasyon ang aprubadong intent.",
-    "heroSubtitle": "Spec-driven development para sa mga team: tukuyin kung ano ang dapat totoo, suriin ito kasama ang mga may-ari nito, saka bumuo gamit ang shared na context.",
+    "heroSubtitle": "Ang spec-driven development ay ang pagkakasundo kung ano ang dapat gawin ng software bago isulat ang code. Sa Think4Ever, ikaw ang magtatakda ng mga patakaran at irere-review mo ang mga ito kasama ang mga may-ari nito. Pagkatapos, bumuo gamit ang Claude Code, Codex, Cursor o iba pang coding agent na compatible sa MCP.",
     "heroCtaPrimary": "Magsimula nang libre →",
     "heroCtaSecondary": "Panoorin ang product demo ↗",
     "coherenceEyebrow": "Pagkakaugnay",
@@ -554,6 +555,7 @@
     "heroCtaSecondary": "Tingnan ang mga gabay sa integration ↗",
     "chooseEyebrow": "Piliin ang koneksyon",
     "chooseTitle": "Dapat mas tumagal ang context kaysa sa session ng agent.",
+    "guidesTitle": "Mga gabay sa setup",
     "card1Tag": "Think MCP",
     "card1Title": "Context ng system sa pamamagitan ng MCP",
     "card1Desc": "Ilantad ang nasuring blueprint sa mga sinusuportahang MCP client bago sila magplano o magbago ng code.",
@@ -1178,6 +1180,18 @@
       {
         "q": "Paano ko susuriin ang mga kinakailangan sa seguridad at deployment?",
         "a": "Nag-iiba ayon sa environment ang access sa repository, mga daloy ng data ng model provider at mga kinakailangan sa deployment. Tingnan ang overview ng Trust & Security para sa mga detalye ng enterprise."
+      },
+      {
+        "q": "Magkano ang Think4Ever?",
+        "a": "Walang subscription. Nagsisimula kang libre at bibili ng credits sa mga pack kapag kailangan mo lang: ang Think New pack ay $25 hanggang $100, at ang Think Big pack ay $180 hanggang $960. Bawat project na pinapanatili mo ay gumagamit ng 90 credits kada buwan, at ang AI work ay gumagamit ng credits habang ginagamit. May presyo ang Think Blue para sa bawat organisasyon.",
+        "href": "/price/",
+        "linkText": "Tingnan ang presyo at mga plan"
+      },
+      {
+        "q": "Ano ang kasama sa libreng plan?",
+        "a": "Ang Think Free ay $0. May kasama itong 500 credits na ibinibigay nang isang beses at isang project, at ikaw ang magdadala ng sarili mong AI key. Kapag kailangan mo pa, lumipat sa Think New (1 user, hanggang 10 project) o Think Big (hanggang 25 user at 25 project).",
+        "href": "/price/",
+        "linkText": "Tingnan ang presyo at mga plan"
       }
     ],
     "ctaTitle": "Magsimula sa isang totoong proyekto.",
@@ -1891,12 +1905,12 @@
     "note": "Libreng plan na may 500 credit. Walang credit card."
   },
   "whatsNewPage": {
-    "metaTitle": "Mga bago sa think4ever | Think4Ever",
-    "metaDesc": "Lahat ng natutunan ng think4ever mula Setyembre 2025, buwan-buwan: 202 bagong feature para magplano, mag-design, bumuo at magbahagi ng software gamit ang AI.",
+    "metaTitle": "Mga bago sa Think4Ever | Think4Ever",
+    "metaDesc": "Lahat ng natutunan ng Think4Ever mula Setyembre 2025, buwan-buwan: 202 bagong feature para magplano, mag-design, bumuo at magbahagi ng software gamit ang AI.",
     "eyebrow": "Setyembre 2025 – Disyembre 2026",
     "titleLine1": "Mga bago",
     "titleLine2Prefix": "sa ",
-    "lead": "Nasubukan mo na ba ang think4ever noon? Narito ang lahat ng natutunan nito mula noon, buwan-buwan, sa payak na salita.",
+    "lead": "Nasubukan mo na ba ang Think4Ever noon? Narito ang lahat ng natutunan nito mula noon, buwan-buwan, sa payak na salita.",
     "seeLatest": "Tingnan ang pinakabago",
     "downloadPdf": "I-download bilang PDF",
     "chartAria": "Mga bagong feature kada buwan",

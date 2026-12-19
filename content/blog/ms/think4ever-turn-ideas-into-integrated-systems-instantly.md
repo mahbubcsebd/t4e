@@ -103,7 +103,7 @@ image: "/images/blog/ideas-integrated-systems-thumbnail.jpg"
 <div class="h-px bg-gray-100 my-8"></div>
 
 <section>
-<h2 class="text-2xl font-bold text-gray-900 mb-4">6. Kajian Kes: Perbankan Digital & Rangkaian Pembayaran</h2>
+<h2 class="text-2xl font-bold text-gray-900 mb-4">6. Kajian Kes: Platform Polisi dan Tuntutan Insurans</h2>
 <p><strong>Cabaran:</strong> Sebuah syarikat insurans global membina aplikasi penjanaan polisi dan pemprosesan tuntutan yang menghadap pelanggan secara menyeluruh untuk menyokong perniagaan insurans di pelbagai negara.</p>
 
 <h3 class="text-xl font-bold text-gray-900 mt-8 mb-4">Pendekatan Think4Ever:</h3>

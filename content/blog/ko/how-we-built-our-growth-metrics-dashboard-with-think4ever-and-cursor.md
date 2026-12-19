@@ -84,7 +84,7 @@ hideThumbnail: true
 <section>
 <h2 class="text-2xl font-bold text-gray-900 mb-4">2단계: Cursor에 설계 전달하기</h2>
 <p>설계가 승인된 후 Cursor가 코드를 작성하도록 했습니다. Cursor는 MCP를 통해 Think4Ever에서 설계를 직접 읽어 오므로, 명세를 복사해 붙여넣다가 내용이 유실될 일이 없습니다. Claude, Codex 및 Cursor 연결 방법은 <a href="https://think4ever.com/docs/think_mcp/" target="_blank" rel="noopener noreferrer" class="text-[#1b30a7] hover:underline font-medium">Think MCP 문서</a>에서 확인하실 수 있습니다.</p>
-<p class="mt-4"><strong>Cursor를 한 번만 연결하세요.</strong> 프로젝트에서 MCP &amp; Tools를 열어 액세스 토큰을 생성합니다. Cursor의 MCP 설정에 think4ever 서버를 추가한 뒤 Cursor를 재시작해 Think4Ever 도구가 정상 로드되는지 확인합니다. 절차는 <a href="/ko/tutorials/design-in-think-code-in-codex/" class="text-[#1b30a7] hover:underline font-medium">Think에서 설계하고 Codex에서 코딩하기</a> 튜토리얼과 동일합니다.</p>
+<p class="mt-4"><strong>Cursor를 한 번만 연결하세요.</strong> 프로젝트에서 MCP &amp; Tools를 열어 액세스 토큰을 생성합니다. Cursor의 MCP 설정에 Think4Ever 서버를 추가한 뒤 Cursor를 재시작해 Think4Ever 도구가 정상 로드되는지 확인합니다. 절차는 <a href="/ko/tutorials/design-in-think-code-in-codex/" class="text-[#1b30a7] hover:underline font-medium">Think에서 설계하고 Codex에서 코딩하기</a> 튜토리얼과 동일합니다.</p>
 <figure class="my-8">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
 <img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-6.jpg" alt="Think4Ever가 제공하는 Cursor 설정 스니펫. 토큰은 단 한 번만 표시됩니다." class="w-full h-auto" />

@@ -12,7 +12,7 @@ hideThumbnail: true
 <div class="space-y-8 text-gray-600">
 <section>
 <p>Το να δώσετε σε έναν πράκτορα κώδικα λεπτομερές πλαίσιο, ακόμη και ένα πλήρες σχέδιο, δεν σημαίνει ότι θα χτίσει την εφαρμογή που είχατε στο μυαλό σας. Θα χτίσει κάτι που τρέχει, αποκλίνοντας αθόρυβα από την προδιαγραφή. Το ονομάζουμε spec drift και ο πράκτορας δεν είναι αυτός που θα σας το πει.</p>
-<p class="mt-4">Χτίσαμε το Gap Analysis του think4ever, το νεότερο χαρακτηριστικό μας, για να το εντοπίζει. Δείτε τι βρήκε σε ένα πραγματικό έργο.</p>
+<p class="mt-4">Χτίσαμε το Gap Analysis του Think4Ever, το νεότερο χαρακτηριστικό μας, για να το εντοπίζει. Δείτε τι βρήκε σε ένα πραγματικό έργο.</p>
 </section>
 
 <section>
@@ -42,12 +42,12 @@ hideThumbnail: true
 <section>
 <h2 class="text-2xl font-bold text-gray-900 mb-4">Ο σχεδιασμός είναι το harness</h2>
 <p>Αυτό είναι το ισχυρότερο επιχείρημα για να σχεδιάζουμε πρώτα. Χωρίς σχέδιο, το agentic coding είναι ad hoc: ο πράκτορας επινοεί οθόνες, δεδομένα και ροές στην πορεία και κανείς δεν μπορεί να πει τι λείπει, επειδή τίποτα δεν ορίζει τι θα έπρεπε να υπάρχει.</p>
-<p class="mt-4">Με ένα σχέδιο στο think4ever, το «ολοκληρώθηκε» έχει ορισμό. Όμως η παράδοση του σχεδίου στον πράκτορα του δίνει μόνο πλαίσιο. Ένα harness χρειάζεται και βρόχο ανατροφοδότησης που μετρά τον κώδικα με βάση το σχέδιο και στέλνει πίσω τα κενά. Αυτό προσθέτει το Gap Analysis.</p>
+<p class="mt-4">Με ένα σχέδιο στο Think4Ever, το «ολοκληρώθηκε» έχει ορισμό. Όμως η παράδοση του σχεδίου στον πράκτορα του δίνει μόνο πλαίσιο. Ένα harness χρειάζεται και βρόχο ανατροφοδότησης που μετρά τον κώδικα με βάση το σχέδιο και στέλνει πίσω τα κενά. Αυτό προσθέτει το Gap Analysis.</p>
 </section>
 
 <section>
-<h2 class="text-2xl font-bold text-gray-900 mb-4">Παρουσιάζουμε το Gap Analysis του think4ever</h2>
-<p>Το Gap Analysis είναι το νεότερο χαρακτηριστικό του think4ever. Δείχνει τι έχει χτιστεί και τι λείπει ακόμη: συγκρίνει το σχέδιό σας στο think4ever με τον κώδικα του έργου σας και βάζει ποσοστό σε κάθε μέρος του.</p>
+<h2 class="text-2xl font-bold text-gray-900 mb-4">Παρουσιάζουμε το Gap Analysis του Think4Ever</h2>
+<p>Το Gap Analysis είναι το νεότερο χαρακτηριστικό του Think4Ever. Δείχνει τι έχει χτιστεί και τι λείπει ακόμη: συγκρίνει το σχέδιό σας στο Think4Ever με τον κώδικα του έργου σας και βάζει ποσοστό σε κάθε μέρος του.</p>
 <ul class="list-disc pl-6 mt-4 space-y-2">
 <li><strong>Κάθε μέρος του σχεδίου βαθμολογείται:</strong> οθόνες έως και κάθε πεδίο και κουμπί, επιχειρησιακές ροές βήμα προς βήμα, αντικείμενα δεδομένων, επιχειρησιακοί κανόνες, endpoints API, ρόλοι και άλλα. Το κόκκινο σημαίνει ότι λείπει ως επί το πλείστον, το πορτοκαλί ότι έχει χτιστεί εν μέρει, το πράσινο ότι έχει χτιστεί.</li>
 <li><strong>Κάθε βαθμολογία έχει αιτιολόγηση:</strong> τι βρέθηκε, τι λείπει και ο ίδιος ο κώδικας, με το κενό επισημασμένο.</li>
@@ -60,9 +60,9 @@ hideThumbnail: true
 <h2 class="text-2xl font-bold text-gray-900 mb-4">Ο κλειστός βρόχος</h2>
 <p class="rounded-xl bg-[#eaf1ff] px-5 py-4 text-center text-sm font-bold text-[#1b30a7] md:text-base">Σχεδιασμός &rarr; Κατασκευή &rarr; Επαναφορά του κώδικα &rarr; Gap Analysis &rarr; Εργασίες &rarr; Διόρθωση &rarr; Νέος έλεγχος</p>
 <ol class="list-decimal pl-6 mt-6 space-y-3">
-<li><strong>Σχεδιάστε στο think4ever:</strong> έννοια, ροές, δεδομένα, κανόνες και οθόνες UI.</li>
-<li><strong>Χτίστε</strong> με το Claude Code μέσω MCP ή με Cursor, Codex ή τους πράκτορες του think4ever.</li>
-<li><strong>Επαναφέρετε τον κώδικα</strong> στο think4ever και εκτελέστε Gap Analysis με βάση το σχέδιο.</li>
+<li><strong>Σχεδιάστε στο Think4Ever:</strong> έννοια, ροές, δεδομένα, κανόνες και οθόνες UI.</li>
+<li><strong>Χτίστε</strong> με το Claude Code μέσω MCP ή με Cursor, Codex ή τους πράκτορες του Think4Ever.</li>
+<li><strong>Επαναφέρετε τον κώδικα</strong> στο Think4Ever και εκτελέστε Gap Analysis με βάση το σχέδιο.</li>
 <li><strong>Δημιουργήστε τη λίστα εργασιών</strong> από τα ευρήματα.</li>
 <li><strong>Δώστε τις εργασίες στο Claude Code</strong> για διόρθωση και μετά επαναφέρετε τον διορθωμένο κώδικα.</li>
 <li><strong>Ελέγξτε ξανά</strong> και επαναλάβετε μέχρι να γίνουν πράσινα τα σημεία που μετράνε.</li>
@@ -72,7 +72,7 @@ hideThumbnail: true
 
 <section>
 <h2 class="text-2xl font-bold text-gray-900 mb-4">Στην πράξη: ένα πραγματικό έργο μέσα από τον κύκλο</h2>
-<p>Οι παρακάτω οθόνες προέρχονται από ένα πραγματικό έργο πελάτη, ένα ERP παραγωγής που σχεδιάστηκε στο think4ever και κωδικοποιήθηκε από το Claude Code μέσω MCP, καθώς περνά από αυτόν τον κύκλο. Τα στοιχεία αναγνώρισης έχουν θολωθεί.</p>
+<p>Οι παρακάτω οθόνες προέρχονται από ένα πραγματικό έργο πελάτη, ένα ERP παραγωγής που σχεδιάστηκε στο Think4Ever και κωδικοποιήθηκε από το Claude Code μέσω MCP, καθώς περνά από αυτόν τον κύκλο. Τα στοιχεία αναγνώρισης έχουν θολωθεί.</p>
 <div class="overflow-x-auto my-8">
 <table class="w-full text-sm text-left border border-gray-200 rounded-lg shadow-sm">
 <thead class="bg-[#eaf1ff] text-[#1b30a7]"><tr><th class="py-3 px-4 font-bold border-b border-gray-200">Φάση</th><th class="py-3 px-4 font-bold border-b border-gray-200">Πρώτη ανάλυση</th><th class="py-3 px-4 font-bold border-b border-gray-200">Μετά το κλείσιμο των κενών</th></tr></thead>
@@ -108,18 +108,18 @@ hideThumbnail: true
 <h2 class="text-2xl font-bold text-gray-900 mb-4">Το συμπέρασμα</h2>
 <p>Μη ζητάτε από έναν πράκτορα κώδικα να κρίνει αν έχτισε αυτό που σκοπεύατε. Δώστε του ένα σχέδιο και μετά μετρήστε τον κώδικα με βάση αυτό το σχέδιο, κάθε φορά.</p>
 <p class="mt-4">Οι πράκτορες κώδικα είναι γρήγοροι και ικανοί και ένα σχέδιο μέσω MCP τους κάνει πολύ καλύτερους. Όμως ακόμη και με πλήρες πλαίσιο, δεν παράγουν αξιόπιστα την προβλεπόμενη εφαρμογή. Ο σχεδιασμός ορίζει τι σημαίνει «ολοκληρώθηκε». Το Gap Analysis το μετρά, μετατρέπει τα κενά σε εργασίες και κλείνει τον βρόχο μέχρι ο κώδικας να συμμορφωθεί με το σχέδιο.</p>
-<p class="mt-4">Δοκιμάστε το Gap Analysis του think4ever στο δικό σας έργο: <a href="https://think4ever.com/docs/gap_analysis/" target="_blank" rel="noopener noreferrer" class="text-[#1b30a7] hover:underline font-medium">think4ever.com/docs/gap_analysis/</a></p>
+<p class="mt-4">Δοκιμάστε το Gap Analysis του Think4Ever στο δικό σας έργο: <a href="https://think4ever.com/docs/gap_analysis/" target="_blank" rel="noopener noreferrer" class="text-[#1b30a7] hover:underline font-medium">think4ever.com/docs/gap_analysis/</a></p>
 </section>
 
 <section>
 <h2 class="text-2xl font-bold text-gray-900 mb-4">Μάθετε περισσότερα</h2>
 <ul class="list-disc pl-6 space-y-2">
 <li><a href="https://think4ever.com/docs/gap_analysis/" target="_blank" rel="noopener noreferrer" class="text-[#1b30a7] hover:underline font-medium">Τεκμηρίωση Gap Analysis</a>: πώς να εκτελέσετε μια ανάλυση, να διαβάσετε τα αποτελέσματα και να κλείσετε τα κενά</li>
-<li><a href="/el/tutorials/how-to-design-in-think/" class="text-[#1b30a7] hover:underline font-medium">Οδηγός: Σχεδιάστε στο Think, κωδικοποιήστε στο Claude</a>: συνδέστε το Claude Code με τον σχεδιασμό σας στο think4ever μέσω MCP</li>
+<li><a href="/el/tutorials/how-to-design-in-think/" class="text-[#1b30a7] hover:underline font-medium">Οδηγός: Σχεδιάστε στο Think, κωδικοποιήστε στο Claude</a>: συνδέστε το Claude Code με τον σχεδιασμό σας στο Think4Ever μέσω MCP</li>
 <li><a href="https://think4ever.com/docs/mcp_claude_code/" target="_blank" rel="noopener noreferrer" class="text-[#1b30a7] hover:underline font-medium">Think MCP με Claude Code</a>: ρύθμιση και εργαλεία</li>
 <li><a href="/el/blog/white-paper-think-design-redefining-the-ai-coding-harness-for-enterprise-software-development/" class="text-[#1b30a7] hover:underline font-medium">White paper: Think Design, επανασχεδιάζοντας το AI coding harness</a>: γιατί ο σχεδιασμός είναι το harness</li>
-<li><a href="/el/blog/architecture-first-agentic-development-with-think4ever/" class="text-[#1b30a7] hover:underline font-medium">Ανάπτυξη με πράκτορες και προτεραιότητα στην αρχιτεκτονική με το think4ever</a></li>
-<li><a href="/el/tutorials/design-artifacts-guide/" class="text-[#1b30a7] hover:underline font-medium">Αξιοποιήστε το σχέδιο στην πράξη</a>: χρήση των artifacts σχεδιασμού του think4ever σε όλο τον SDLC</li>
+<li><a href="/el/blog/architecture-first-agentic-development-with-think4ever/" class="text-[#1b30a7] hover:underline font-medium">Ανάπτυξη με πράκτορες και προτεραιότητα στην αρχιτεκτονική με το Think4Ever</a></li>
+<li><a href="/el/tutorials/design-artifacts-guide/" class="text-[#1b30a7] hover:underline font-medium">Αξιοποιήστε το σχέδιο στην πράξη</a>: χρήση των artifacts σχεδιασμού του Think4Ever σε όλο τον SDLC</li>
 </ul>
 </section>
 </div>

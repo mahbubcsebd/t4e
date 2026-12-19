@@ -187,7 +187,7 @@ description: "了解如何从业务成果出发，让 Think4Ever 将其转化为
 </thead>
 <tbody class="divide-y divide-gray-200">
 <tr>
-<td class="py-3 px-4 text-gray-800 border-r border-gray-200">think4ever Agents</td>
+<td class="py-3 px-4 text-gray-800 border-r border-gray-200">Think4Ever Agents</td>
 <td class="py-3 px-4 text-gray-800 border-r border-gray-200">Think4Ever 智能体在平台上构建完整的应用（数据库、服务和 UI），并为您运行和测试</td>
 <td class="py-3 px-4 text-gray-800">Think4Ever 积分</td>
 </tr>
@@ -220,7 +220,7 @@ description: "了解如何从业务成果出发，让 Think4Ever 将其转化为
 </div>
 </figure>
 
-<p class="mt-4">本步骤的其余部分使用 <strong>think4ever Agents</strong>。</p>
+<p class="mt-4">本步骤的其余部分使用 <strong>Think4Ever Agents</strong>。</p>
 
 <h3 class="text-xl font-bold text-gray-900 mb-3 mt-8">规划构建</h3>
 <ol class="list-decimal pl-6 space-y-4">

@@ -65,7 +65,7 @@ hideThumbnail: true
 </tr>
 <tr>
 <td class="p-3 font-medium text-gray-900 border border-gray-200">Gözlemlenebilirlik</td>
-<td class="p-3 border border-gray-200">5</td>
+<td class="p-3 border border-gray-200">3</td>
 <td class="p-3 border border-gray-200">Yapılandırılmış günlük kaydı, korelasyon kimlikleri, hata izleme veya metriklerin olmaması</td>
 </tr>
 <tr>
@@ -124,8 +124,7 @@ hideThumbnail: true
 <p class="mt-6"> <strong>Üretim Hazırlık Puanı</strong> uygulanabilir kontrollerden geçenlerin oranıdır; uyarılar yarım sayılır ve puan A'dan E'ye derecelendirilir:</p>
 
 <div class="my-6 p-4 bg-gray-50 rounded-xl border border-gray-200 font-mono text-sm text-gray-800 overflow-x-auto whitespace-pre-wrap">
-\text{score} = 100 \times \frac{\text{passed} + 0.5 \times
-\text{warnings}}{\text{passed} + \text{warnings} + \text{failed}}
+score = 100 × (passed + 0.5 × warnings) ÷ (passed + warnings + failed)
 </div>
 
 <p class="mt-4">Önem derecesi puanı değiştirmez. Nelerin hangi sırayla düzeltileceğini belirler.</p>

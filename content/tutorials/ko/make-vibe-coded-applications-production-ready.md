@@ -65,7 +65,7 @@ hideThumbnail: true
 </tr>
 <tr>
 <td class="p-3 font-medium text-gray-900 border border-gray-200">가관측성</td>
-<td class="p-3 border border-gray-200">5</td>
+<td class="p-3 border border-gray-200">3</td>
 <td class="p-3 border border-gray-200">구조화된 로깅, 상관관계 ID, 오류 추적 또는 메트릭 부재</td>
 </tr>
 <tr>
@@ -124,8 +124,7 @@ hideThumbnail: true
 <p class="mt-6"><strong>프로덕션 준비 점수(Production Readiness Score)</strong>는 해당 점검 항목 중 통과한 비율(경고는 절반으로 계산)이며 A부터 E까지 등급이 매겨집니다:</p>
 
 <div class="my-6 p-4 bg-gray-50 rounded-xl border border-gray-200 font-mono text-sm text-gray-800 overflow-x-auto whitespace-pre-wrap">
-\text{score} = 100 \times \frac{\text{passed} + 0.5 \times
-\text{warnings}}{\text{passed} + \text{warnings} + \text{failed}}
+score = 100 × (passed + 0.5 × warnings) ÷ (passed + warnings + failed)
 </div>
 
 <p class="mt-4">심각도는 점수를 바꾸지 않으며, 무엇부터 수정해야 하는지 우선순위를 정합니다.</p>

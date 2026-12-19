@@ -111,12 +111,12 @@
     "startFree": "Commencer gratuitement",
     "docsMenu": {
       "onboardingTitle": "Intégration client",
-      "onboardingDesc": "1 - Bien démarrer avec Think4ever.",
-      "designerTitle": "Think4ever Designer",
+      "onboardingDesc": "1 - Bien démarrer avec Think4Ever.",
+      "designerTitle": "Think4Ever Designer",
       "designerDesc": "7 - Apprendre à cartographier les systèmes.",
       "workspaceTitle": "Espace de travail client",
       "workspaceDesc": "2 - Gérer votre espace de travail",
-      "developerTitle": "Think4ever Developer",
+      "developerTitle": "Think4Ever Developer",
       "developerDesc": "8 - Guide technique pour les développeurs.",
       "createProjectTitle": "Créer un nouveau projet",
       "createProjectDesc": "3 - Créer votre nouveau projet.",
@@ -128,7 +128,7 @@
       "apiDesc": "11 - Gérer vos jetons par programmation.",
       "productionHardeningTitle": "Durcissement en production",
       "productionHardeningDesc": "5 - Évaluer la maturité de votre projet.",
-      "portalTitle": "Think4ever Portal",
+      "portalTitle": "Think4Ever Portal",
       "portalDesc": "12 - Gérer le tableau de bord de votre équipe",
       "marketplaceTitle": "Marketplace",
       "marketplaceDesc": "6 - Trouver des freelances ou recruter.",
@@ -183,11 +183,11 @@
       },
       "moveRocketApp": {
         "title": "Transférer votre app Rocket vers Think4Ever",
-        "desc": "Importez votre code Rocket et publiez avant le 31 déc."
+        "desc": "Importez votre code Rocket et publiez avant le 2026-12-31"
       },
       "moveAnythingApp": {
         "title": "Transférer votre app Anything vers Think4Ever",
-        "desc": "Importez votre app Anything et ses données Postgres"
+        "desc": "Importez votre app Anything et ses données Postgres avant le 2027-01-04"
       },
       "postQuantumMigration": {
         "title": "Migration vers la sécurité post-quantique",
@@ -203,6 +203,7 @@
     "titlePrefix": "Comprenez le système. ",
     "titleHighlight": "Faites-le évoluer en toute confiance.",
     "subtitle": "Développement piloté par les spécifications, à partir d'un plan vivant : transformez une base de code en une carte système partagée et vérifiable en quelques minutes, puis gardez chaque changement aligné sur l'intention métier.",
+    "intro": "Un plan vivant, c'est le diagramme d'architecture et la spécification de votre logiciel au même endroit. Votre équipe le valide et vos agents de codage construisent à partir de lui. C'est le développement piloté par les spécifications : s'accorder sur ce que le système doit faire, puis écrire le code.",
     "ctaPrimary": "Analyser un projet →",
     "ctaSecondary": "Voir la démo ↗",
     "micro": "Sans carte bancaire · Conservez vos outils de codage",
@@ -213,7 +214,7 @@
     "cardOneBlueprintTag": "PLAN VIVANT",
     "cardOneBlueprintName": "Le système connecté",
     "cardTwoBadge": "CONCEPTION → CODE",
-    "cardTwoTitle": "Construisez des systèmes fidèles à l'intention métier.",
+    "cardTwoTitle": "Un développement piloté par les spécifications, fidèle à l'intention métier.",
     "cardTwoIntentTag": "OBJECTIF APPROUVÉ",
     "cardTwoIntentName": "Les remboursements restent vérifiables et visibles par le client.",
     "cardTwoImplTag": "IMPLÉMENTATION",
@@ -260,7 +261,8 @@
     "persp4Title": "Services, API et flux d'information",
     "centerTag": "PLAN VIVANT",
     "centerTitle": "Un contexte partagé qui reste attaché au système.",
-    "titleHighlight": "Chaque perspective.",
+    "titleHighlight": "Chaque perspective."
+,
     "carousel": [
       { "title": "Écrans et navigation", "description": "Tous les écrans de votre application sur une seule carte visuelle, avec les parcours de navigation entre eux. Cliquez plus tard sur un écran pour l'affiner ou concevoir son interface." },
       { "title": "Flux métier", "description": "Des flux pas à pas qui montrent comment le travail circule dans votre application (réservations, validations, escalades), pour que tout le monde s'accorde sur le processus avant sa construction." },
@@ -371,7 +373,7 @@
     "heroMicro": "Sans carte bancaire · Conservez votre éditeur, votre pile et vos outils de codage",
     "twoWaysEyebrow": "Deux points d'entrée",
     "twoWaysTitle": "Partez du code ou de l'intention.",
-    "twoWaysSubtitle": "Les deux voies convergent vers un seul plan vivant\u00A0: un contexte partagé pour les équipes et les agents de codage.",
+    "twoWaysSubtitle": "Les deux voies mènent à un plan vivant : le diagramme d'architecture et la spécification de votre système au même endroit, partagés par les équipes et les agents de codage.",
     "explorePath1": "Explorer Code vers Conception",
     "explorePath2": "Explorer Conception vers Code",
     "path1Tag": "Code → Conception",
@@ -416,13 +418,13 @@
     "metaTitle": "Visualiser toute base de code\u00A0: diagrammes | Think4Ever",
     "metaDesc": "Importez un dépôt et obtenez une carte à jour de son architecture, ses dépendances, flux et règles métier. Comprenez toute base de code en minutes.",
     "heroEyebrow": "Code → Conception",
-    "heroTitlePrefix": "Comprenez et visualisez toute base de code ",
+    "heroTitlePrefix": "Visualisez toute base de code avec des diagrammes d'architecture, ",
     "heroTitleHighlight": "en quelques minutes.",
-    "heroSubtitle": "Générez des diagrammes d'architecture à partir du code : transformez les fichiers en une carte système partagée — architecture, flux, dépendances et règles métier — avant que quiconque ne touche au code.",
+    "heroSubtitle": "Transformez votre code en diagrammes d'architecture, accompagnés d'une carte de ses flux, dépendances et règles métier. Votre équipe peut examiner tout le système avant que quiconque ne modifie le code.",
     "heroCtaPrimary": "Commencer gratuitement →",
     "heroCtaSecondary": "Voir la démo produit ↗",
     "seeSystemEyebrow": "Voir le système",
-    "seeSystemTitle": "Voyez le système en diagrammes d'architecture vivants, pas un simple résumé du code.",
+    "seeSystemTitle": "Des diagrammes d'architecture de tout le système, pas un simple résumé du code.",
     "seeSystemSubtitle": "Think4Ever relie la structure et le comportement dispersés dans le dépôt en un seul modèle vérifiable.",
     "seeSystemLinkText": "Découvrir ce qu'une visualisation efficace d'une base de code doit montrer",
     "seeSystemList": [
@@ -458,9 +460,9 @@
     "metaTitle": "Développement piloté par spec : Claude Code, Codex, Cursor",
     "metaDesc": "Transformez l'intention métier approuvée en spécification vivante, puis construisez avec Think4Ever ou votre agent de codage via Think MCP.",
     "heroEyebrow": "Conception → Code",
-    "heroTitlePrefix": "Transformez l'intention approuvée en ",
+    "heroTitlePrefix": "Développement piloté par les spécifications: transformez l'intention approuvée en ",
     "heroTitleHighlight": "implémentation cohérente.",
-    "heroSubtitle": "Développement piloté par les spécifications pour les équipes : définissez ce qui doit être vrai, validez-le avec les responsables, puis construisez avec un contexte partagé.",
+    "heroSubtitle": "Le développement piloté par les spécifications consiste à s'accorder sur ce que le logiciel doit faire avant d'écrire le code. Dans Think4Ever, vous définissez les règles et les validez avec les personnes qui en sont responsables. Vous construisez ensuite avec Claude Code, Codex, Cursor ou un autre agent de codage compatible MCP.",
     "heroCtaPrimary": "Commencer gratuitement →",
     "heroCtaSecondary": "Voir la démo produit ↗",
     "coherenceEyebrow": "Cohérence",
@@ -497,6 +499,7 @@
     "heroCtaSecondary": "Voir les guides d'intégration ↗",
     "chooseEyebrow": "Choisissez la connexion",
     "chooseTitle": "Le contexte doit survivre à la session de l'agent.",
+    "guidesTitle": "Guides de configuration",
     "card1Tag": "Think MCP",
     "card1Title": "Contexte système via MCP",
     "card1Desc": "Exposez le plan vérifié aux clients MCP compatibles avant qu'ils ne planifient ou ne modifient le code.",
@@ -1121,6 +1124,18 @@
       {
         "q": "Comment évaluer les exigences de sécurité et de déploiement\u00A0?",
         "a": "L'accès aux dépôts, les flux de données des fournisseurs de modèles et les exigences de déploiement varient selon l'environnement. Consultez la page Confiance et sécurité pour les détails entreprise."
+      },
+      {
+        "q": "Combien coûte Think4Ever ?",
+        "a": "Il n'y a pas d'abonnement. Vous commencez gratuitement et n'achetez des crédits, par packs, qu'au moment où vous en avez besoin : les packs Think New coûtent de 25 $ à 100 $, et les packs Think Big de 180 $ à 960 $. Chaque projet conservé consomme 90 crédits par mois, et le travail d'IA consomme des crédits au fur et à mesure. Think Blue est tarifé pour chaque organisation.",
+        "href": "/price/",
+        "linkText": "Voir les tarifs et les offres"
+      },
+      {
+        "q": "Que comprend l'offre gratuite ?",
+        "a": "Think Free coûte 0 $. Il comprend 500 crédits, accordés une seule fois, et un projet, et vous apportez votre propre clé d'IA. Quand vous avez besoin de plus, passez à Think New (1 utilisateur, jusqu'à 10 projets) ou à Think Big (jusqu'à 25 utilisateurs et 25 projets).",
+        "href": "/price/",
+        "linkText": "Voir les tarifs et les offres"
       }
     ],
     "ctaTitle": "Commencez avec un projet réel.",
@@ -1834,12 +1849,12 @@
     "note": "Offre gratuite avec 500 crédits. Sans carte bancaire."
   },
   "whatsNewPage": {
-    "metaTitle": "Nouveautés de think4ever | Think4Ever",
-    "metaDesc": "Tout ce que think4ever a appris depuis septembre 2025, mois par mois\u00A0: 202 nouvelles fonctions pour planifier, concevoir, bâtir et partager avec l'IA.",
+    "metaTitle": "Nouveautés de Think4Ever | Think4Ever",
+    "metaDesc": "Tout ce que Think4Ever a appris depuis septembre 2025, mois par mois\u00A0: 202 nouvelles fonctions pour planifier, concevoir, bâtir et partager avec l'IA.",
     "eyebrow": "Septembre 2025 – Décembre 2026",
     "titleLine1": "Nouveautés",
     "titleLine2Prefix": "dans ",
-    "lead": "Vous avez déjà essayé think4ever\u00A0? Voici tout ce que la plateforme a appris depuis, mois par mois, en termes simples.",
+    "lead": "Vous avez déjà essayé Think4Ever\u00A0? Voici tout ce que la plateforme a appris depuis, mois par mois, en termes simples.",
     "seeLatest": "Voir les dernières",
     "downloadPdf": "Télécharger en PDF",
     "chartAria": "Nouvelles fonctionnalités par mois",

@@ -22,6 +22,8 @@ hideThumbnail: true
 </ul>
 
 <p class="mt-4">自社のチームメンバー（開発者、デザイナー、テスター、ビジネスアナリスト）には企業ユーザーをご利用ください。外部タレントを採用する場合は<a href="/ja/marketplaces/" class="text-blue-600 hover:underline">Think4Ever Marketplace</a>をご活用ください。Marketplaceの契約を承諾したフリーランスは、契約で設定されたロールと対象プロジェクトが付与された状態でこの同じユーザー一覧へ自動的に追加されます。</p>
+
+<p class="mt-4"><strong>プランの上限。</strong> Think New に含まれるユーザーは1人です。会社ユーザーを追加するには Think Big が必要です。</p>
 </section>
 
 <section>
@@ -148,7 +150,7 @@ hideThumbnail: true
   <li><strong>Username</strong>（必須）</li>
   <li><strong>Email</strong>（必須）</li>
   <li><strong>First Name</strong>および<strong>Last Name</strong></li>
-  <li><strong>Password</strong>（新規ユーザーは必須）。設定したパスワードは安全な方法で本人へ共有してください。ユーザー自身では変更できません。</li>
+  <li><strong>Password</strong>：設定は不要です。新しいメンバーにはウェルカムメールが届き、初回サインイン時に自分でパスワードを選びます。</li>
   <li><strong>Active</strong>：サインインを許可するためチェックを入れたままにします</li>
   </ul>
 </li>
@@ -191,7 +193,7 @@ hideThumbnail: true
 </div>
 </figure>
 
-<p class="mt-4">同じダイアログ内で、ロールの変更や新しいパスワードの設定も行えます。現在のパスワードを維持したい場合はパスワード欄を空のままにしてください。</p>
+<p class="mt-4">同じダイアログで、ロールも変更できます。</p>
 
 <p class="mt-4">これにより、ユーザーは許可されたプロジェクト（および本人が新規作成したプロジェクト）を閲覧し、付与されたロールの権限内で作業できるようになります。</p>
 
@@ -208,7 +210,7 @@ hideThumbnail: true
 <section>
 <h2 class="text-2xl font-bold text-gray-900 mb-4">新しいユーザーに見える画面</h2>
 <ul class="list-disc pl-6 mt-4 space-y-2">
-<li><strong>専用のログイン環境。</strong> 他のすべてのThink4Everユーザーと同様に<a href="https://portal.think4ever.com" class="text-blue-600 hover:underline">portal.think4ever.com</a>から、あなたが設定したユーザー名とパスワードでサインインします。ユーザー自身ではパスワードを変更できません。変更する場合はユーザー編集画面から新しいパスワードを設定してください。アカウント自体はあなたと別ですが、あなたの企業アカウントの配下に紐付きます。</li>
+<li><strong>専用のログイン環境。</strong> ウェルカムメールが届き、その後は他のすべての Think4Ever ユーザーと同じ <a href="https://portal.think4ever.com" class="text-blue-600 hover:underline">portal.think4ever.com</a> から、ユーザー名と初回サインイン時に選んだパスワードでサインインします。アカウントはあなたのものとは別ですが、会社アカウントの配下になります。</li>
 <li><strong>許可されたプロジェクトのみ表示。</strong> プロジェクト一覧には、あなたが付与したプロジェクトと本人が自分で作成したプロジェクトのみが表示されます。</li>
 <li><strong>割り当てられた権限のみ利用可能。</strong> 担当ロールに含まれない機能は利用できません。</li>
 <li><strong>アカウントのクレジットを共有。</strong> Think4EverのAIを使って行う作業では、あなたのアカウントのクレジットが消費されます。</li>
@@ -286,7 +288,7 @@ hideThumbnail: true
 </span>
 </summary>
 <div class="p-4 text-gray-600 border-t border-gray-100">
-<p>いいえ。設定できるのはアカウントオーナーのみです。変更する場合は<strong>Company Users</strong>から対象ユーザーを編集し、新しいパスワードを入力してください。</p>
+<p>はい。新しいメンバーは初回サインイン時に自分でパスワードを選びます。後で忘れた場合は、メールで届くコードでリセットできます。</p>
 </div>
 </details>
 </div>

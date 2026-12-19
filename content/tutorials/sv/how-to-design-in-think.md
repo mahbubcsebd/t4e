@@ -86,7 +86,7 @@ hideThumbnail: true
 </figure>
 
 <ol class="list-decimal pl-6 mt-4 space-y-4" start="5">
-<li>Klistra in kommandot i din terminal, eller i Claude Code och låt den köra det. Claude Code bekräftar att MCP-servern think4ever har lagts till och anslutits.</li>
+<li>Klistra in kommandot i din terminal, eller i Claude Code och låt den köra det. Claude Code bekräftar att MCP-servern Think4Ever har lagts till och anslutits.</li>
 </ol>
 
 <figure class="my-10">
@@ -174,7 +174,7 @@ hideThumbnail: true
 </table>
 </div>
 
-<p class="mt-4">Claude Code kan använda egna namn på dessa. I demon kallades de "Develop inside think4ever" (scenario 1), "Develop locally with me" (scenario 2) och "Hybrid" (scenario 3).</p>
+<p class="mt-4">Claude Code kan använda egna namn på dessa. I demon kallades de "Develop inside Think4Ever" (scenario 1), "Develop locally with me" (scenario 2) och "Hybrid" (scenario 3).</p>
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
@@ -184,7 +184,7 @@ hideThumbnail: true
 
 <p class="mt-4"><strong>Rekommenderas: scenario 3.</strong> Claude Code sköter kodningen på din egen plan, och Think4Ever håller designen, den driftade appen och dess databas på ett ställe som teamet delar.</p>
 
-<p class="mt-4">För scenario 3 frågar Claude Code därefter <strong>hur koden ska byggas inne i Think4Ever</strong>. Välj <strong>I write it into think4ever</strong>. Claude Code skriver då varje fil rakt in i din Think4Ever-arbetsyta. De andra valen lämnar över kodningen till Think4Ever-agenter, vilket motsvarar scenario 1 och förbrukar Think4Ever AI-krediter.</p>
+<p class="mt-4">För scenario 3 frågar Claude Code därefter <strong>hur koden ska byggas inne i Think4Ever</strong>. Välj <strong>I write it into Think4Ever</strong>. Claude Code skriver då varje fil rakt in i din Think4Ever-arbetsyta. De andra valen lämnar över kodningen till Think4Ever-agenter, vilket motsvarar scenario 1 och förbrukar Think4Ever AI-krediter.</p>
 
 <p class="mt-4">Om Claude Code ändå börjar skriva filer lokalt säger du åt den <em>"not locally"</em>. Den frågar då om den lokala strukturen ska raderas och växlar till att skriva i Think4Ever.</p>
 

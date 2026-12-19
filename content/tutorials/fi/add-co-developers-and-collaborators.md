@@ -22,6 +22,8 @@ hideThumbnail: true
 </ul>
 
 <p class="mt-4">Käyttäkää yrityskäyttäjiä omaan tiimiinne: kehittäjille, suunnittelijoille, testaajille ja liiketoiminta-analyytikoille. Ulkopuolisen osaamisen palkkaamiseen käyttäkää <a href="/fi/marketplaces/" class="text-blue-600 hover:underline">Think4Ever Marketplacea</a>. Marketplace-sopimuksen hyväksyvä freelancer lisätään tähän samaan käyttäjäluetteloon automaattisesti sopimuksessa määritellyllä roolilla ja projekteilla.</p>
+
+<p class="mt-4"><strong>Paketin raja.</strong> Think New sisältää yhden käyttäjän. Yrityskäyttäjien lisäämiseen tarvitaan Think Big.</p>
 </section>
 
 <section>
@@ -148,7 +150,7 @@ hideThumbnail: true
   <li><strong>Username</strong> (pakollinen)</li>
   <li><strong>Email</strong> (pakollinen)</li>
   <li><strong>First Name</strong> ja <strong>Last Name</strong></li>
-  <li><strong>Password</strong> (pakollinen uusille käyttäjille). Jakakaa se henkilölle turvallisesti. He eivät voi vaihtaa sitä itse.</li>
+  <li><strong>Password</strong>: sitä ei tarvitse asettaa. Uusi jäsen saa tervetuloviestin sähköpostiin ja valitsee oman salasanansa ensimmäisen kirjautumisen yhteydessä.</li>
   <li><strong>Active</strong>: jättäkää valituksi, jotta hän voi kirjautua sisään</li>
   </ul>
 </li>
@@ -191,7 +193,7 @@ hideThumbnail: true
 </div>
 </figure>
 
-<p class="mt-4">Samassa valintaikkunassa voitte myös muuttaa hänen roolejaan tai asettaa uuden salasanan. Jättäkää salasanakenttä tyhjäksi säilyttääksenne nykyisen salasanan.</p>
+<p class="mt-4">Samassa ikkunassa voi myös muuttaa käyttäjän rooleja.</p>
 
 <p class="mt-4">Käyttäjä näkee nyt kyseiset projektit sekä mahdolliset itse luomansa projektit ja voi työskennellä niissä rooliensa oikeuksilla.</p>
 
@@ -208,7 +210,7 @@ hideThumbnail: true
 <section>
 <h2 class="text-2xl font-bold text-gray-900 mb-4">Mitä uusi käyttäjä näkee</h2>
 <ul class="list-disc pl-6 mt-4 space-y-2">
-<li><strong>Oman kirjautumisen.</strong> Hän kirjautuu osoitteessa <a href="https://portal.think4ever.com" class="text-blue-600 hover:underline">portal.think4ever.com</a>, samassa paikassa kuin jokainen Think4Ever-käyttäjä, asettamallanne käyttäjätunnuksella ja salasanalla. Hän ei voi vaihtaa salasanaa itse. Antaaksenne hänelle uuden salasanan muokatkaa käyttäjää ja syöttäkää uusi salasana. Hänen tilinsä on erillinen teidän tilistänne, mutta se toimii yritystilinne alla.</li>
+<li><strong>Oman kirjautumisen.</strong> Käyttäjä saa tervetuloviestin sähköpostiin ja kirjautuu sitten osoitteessa <a href="https://portal.think4ever.com" class="text-blue-600 hover:underline">portal.think4ever.com</a>, samassa paikassa kuin kaikki Think4Ever-käyttäjät, omalla käyttäjänimellään ja ensimmäisellä kirjautumiskerralla valitsemallaan salasanalla. Hänen tilinsä on erillinen omastasi, mutta kuuluu yritystilisi alle.</li>
 <li><strong>Vain omat projektinsa.</strong> Hänen projektilistansa näyttää vain myöntämänne projektit sekä hänen itse luomansa projektit.</li>
 <li><strong>Vain omat oikeutensa.</strong> Hänen rooliensa ulkopuoliset toiminnot eivät ole hänen käytettävissään.</li>
 <li><strong>Teidän krediittinne.</strong> Työ, jonka hän tekee Think4Everin tekoälyllä, käyttää tilinne krediittejä.</li>
@@ -286,7 +288,7 @@ hideThumbnail: true
 </span>
 </summary>
 <div class="p-4 text-gray-600 border-t border-gray-100">
-<p>Ei. Vain tilin omistaja voi asettaa sen. Vaihtaaksenne sen muokatkaa käyttäjää kohdassa <strong>Company Users</strong> ja syöttäkää uusi salasana.</p>
+<p>Kyllä. Uusi jäsen valitsee oman salasanansa ensimmäisen kirjautumisen yhteydessä. Jos hän unohtaa sen myöhemmin, sen voi nollata sähköpostitse lähetettävällä koodilla.</p>
 </div>
 </details>
 </div>

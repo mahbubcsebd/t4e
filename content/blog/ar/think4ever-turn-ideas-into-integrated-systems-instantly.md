@@ -102,7 +102,7 @@ image: "/images/blog/ideas-integrated-systems-thumbnail.jpg"
 <div class="h-px bg-gray-100 my-8"></div>
 
 <section>
-<h2 class="text-2xl font-bold text-gray-900 mb-4">6. دراسة حالة: المصرفية الرقمية وشبكات الدفع</h2>
+<h2 class="text-2xl font-bold text-gray-900 mb-4">6. دراسة حالة: منصة وثائق التأمين والمطالبات</h2>
 <p><strong>التحدي:</strong> شركة تأمين عالمية تبني تطبيقًا شاملًا موجهًا للعملاء لإصدار الوثائق ومعالجة المطالبات لدعم أعمال التأمين عبر عدة دول.</p>
 
 <h3 class="text-xl font-bold text-gray-900 mt-8 mb-4">نهج Think4Ever:</h3>

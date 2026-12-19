@@ -271,7 +271,7 @@ hideThumbnail: true
 
 <ol class="list-decimal pl-6 mt-4 space-y-4">
 <li>Nhấn nút <strong>Dev Mode</strong>.</li>
-<li>Trong cửa sổ <strong>What's next?</strong>, nhấn <strong>Develop the app</strong> và chọn <strong>think4ever Agents</strong>. Quý vị cũng có thể giao bản thiết kế cho Claude Code, Cursor hoặc Codex thông qua Think MCP Server.</li>
+<li>Trong cửa sổ <strong>What's next?</strong>, nhấn <strong>Develop the app</strong> và chọn <strong>Think4Ever Agents</strong>. Quý vị cũng có thể giao bản thiết kế cho Claude Code, Cursor hoặc Codex thông qua Think MCP Server.</li>
 </ol>
 
 <figure class="my-10">
@@ -548,7 +548,7 @@ hideThumbnail: true
 </span>
 </summary>
 <div class="p-4 text-gray-600 border-t border-gray-100">
-<p>Không có phí nền tảng. Gói Think Free có giá $0, bao gồm 500 credit, một dự án và quý vị tự dùng khóa AI của riêng mình. Nếu chuyển nhiều hơn một ứng dụng, các gói credit Think New bắt đầu từ $25 cho 500 credit với số lượng dự án không giới hạn, và quý vị chỉ trả cho lượng mình sử dụng.</p>
+<p>Không có phí nền tảng. Gói Think Free có giá $0, bao gồm 500 credit, một dự án và quý vị tự dùng khóa AI của riêng mình. Nếu chuyển nhiều hơn một ứng dụng, các gói credit Think New bắt đầu từ $25 cho 500 credit với tối đa 10 dự án, và quý vị chỉ trả cho lượng mình sử dụng.</p>
 </div>
 </details>
 

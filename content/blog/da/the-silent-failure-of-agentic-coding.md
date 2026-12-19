@@ -12,7 +12,7 @@ hideThumbnail: true
 <div class="space-y-8 text-gray-600">
 <section>
 <p>At give en kodningsagent detaljeret kontekst — selv et komplet design — betyder ikke, at den bygger den applikation, du havde til hensigt. Den vil bygge noget, der kører, mens den lydløst driver væk fra specifikationen. Vi kalder dette spec-drift, og agenten er ikke den, der fortæller dig om det.</p>
-<p class="mt-4">Vi byggede think4ever Gap Analysis, vores nyeste funktion, til at fange det. Her er, hvad den fandt på et rigtigt projekt.</p>
+<p class="mt-4">Vi byggede Think4Ever Gap Analysis, vores nyeste funktion, til at fange det. Her er, hvad den fandt på et rigtigt projekt.</p>
 </section>
 
 <section>
@@ -42,11 +42,11 @@ hideThumbnail: true
 <section>
 <h2 class="text-2xl font-bold text-gray-900 mb-4">Designet er harnesset</h2>
 <p>Det er det stærkeste argument for at designe først. Uden et design er agentisk kodning ad hoc: agenten opfinder skærme, data og flows undervejs, og ingen kan sige, hvad der mangler, fordi intet definerer, hvad der burde være der.</p>
-<p class="mt-4">Med et design i think4ever har "færdig" en definition. Men at udlevere designet til agenten giver den kun kontekst. Et harness har også brug for et feedback-loop, der måler koden mod designet og sender hullerne tilbage. Det er det, Gap Analysis tilføjer.</p>
+<p class="mt-4">Med et design i Think4Ever har "færdig" en definition. Men at udlevere designet til agenten giver den kun kontekst. Et harness har også brug for et feedback-loop, der måler koden mod designet og sender hullerne tilbage. Det er det, Gap Analysis tilføjer.</p>
 </section>
 
 <section>
-<h2 class="text-2xl font-bold text-gray-900 mb-4">Introduktion til think4ever Gap Analysis</h2>
+<h2 class="text-2xl font-bold text-gray-900 mb-4">Introduktion til Think4Ever Gap Analysis</h2>
 <p>Gap Analysis er vores nyeste think4ever-funktion. Den viser, hvad der er bygget, og hvad der stadig mangler: den sammenligner dit think4ever-design med koden i dit projekt og sætter en procentdel på hver eneste del.</p>
 <ul class="list-disc pl-6 mt-4 space-y-2">
 <li><strong>Hver del af designet bliver scoret:</strong> skærme helt ned til hvert felt og hver knap, forretningsflows trin for trin, dataobjekter, forretningsregler, API-endpoints, roller og mere. Rød betyder stort set manglende, orange betyder delvist bygget, grøn betyder bygget.</li>
@@ -60,9 +60,9 @@ hideThumbnail: true
 <h2 class="text-2xl font-bold text-gray-900 mb-4">Det lukkede kredsløb</h2>
 <p class="rounded-xl bg-[#eaf1ff] px-5 py-4 text-center text-sm font-bold text-[#1b30a7] md:text-base">Design &rarr; Byg &rarr; Bring koden tilbage &rarr; Gap Analysis &rarr; Opgaver &rarr; Ret &rarr; Tjek igen</p>
 <ol class="list-decimal pl-6 mt-6 space-y-3">
-<li><strong>Design i think4ever:</strong> koncept, flows, data, regler og UI-skærme.</li>
+<li><strong>Design i Think4Ever:</strong> koncept, flows, data, regler og UI-skærme.</li>
 <li><strong>Byg</strong> med Claude Code over MCP, eller Cursor, Codex eller think4ever-agenterne.</li>
-<li><strong>Bring koden tilbage</strong> i think4ever og kør Gap Analysis mod designet.</li>
+<li><strong>Bring koden tilbage</strong> i Think4Ever og kør Gap Analysis mod designet.</li>
 <li><strong>Opret opgavelisten</strong> ud fra fundene.</li>
 <li><strong>Giv opgaverne til Claude Code</strong> til udbedring, og bring derefter den rettede kode tilbage.</li>
 <li><strong>Tjek igen</strong> og gentag, indtil de dele, der betyder noget, er grønne.</li>
@@ -72,7 +72,7 @@ hideThumbnail: true
 
 <section>
 <h2 class="text-2xl font-bold text-gray-900 mb-4">I praksis: et rigtigt projekt gennem cyklussen</h2>
-<p>Skærmbillederne nedenfor stammer fra et virkeligt kundeprojekt — et produktions-ERP designet i think4ever og kodet af Claude Code over MCP — der går gennem denne cyklus. Identificerende detaljer er sløret.</p>
+<p>Skærmbillederne nedenfor stammer fra et virkeligt kundeprojekt — et produktions-ERP designet i Think4Ever og kodet af Claude Code over MCP — der går gennem denne cyklus. Identificerende detaljer er sløret.</p>
 <div class="overflow-x-auto my-8">
 <table class="w-full text-sm text-left border border-gray-200 rounded-lg shadow-sm">
 <thead class="bg-[#eaf1ff] text-[#1b30a7]"><tr><th class="py-3 px-4 font-bold border-b border-gray-200">Fase</th><th class="py-3 px-4 font-bold border-b border-gray-200">Første analyse</th><th class="py-3 px-4 font-bold border-b border-gray-200">Efter lukning af huller</th></tr></thead>
@@ -108,7 +108,7 @@ hideThumbnail: true
 <h2 class="text-2xl font-bold text-gray-900 mb-4">Hovedpointen</h2>
 <p>Bed ikke en kodningsagent om at vurdere, om den byggede det, du havde til hensigt. Giv den et design, og mål derefter koden op imod det design — hver gang.</p>
 <p class="mt-4">Kodningsagenter er hurtige og dygtige, og et design over MCP gør dem langt bedre. Men selv med fuld kontekst leverer de ikke pålideligt den tilsigtede applikation. Design definerer, hvad "færdig" betyder. Gap Analysis måler det, gør hullerne til opgaver og lukker kredsløbet, indtil koden stemmer overens med designet.</p>
-<p class="mt-4">Prøv think4ever Gap Analysis på dit eget projekt: <a href="https://think4ever.com/docs/gap_analysis/" target="_blank" rel="noopener noreferrer" class="text-[#1b30a7] hover:underline font-medium">think4ever.com/docs/gap_analysis/</a></p>
+<p class="mt-4">Prøv Think4Ever Gap Analysis på dit eget projekt: <a href="https://think4ever.com/docs/gap_analysis/" target="_blank" rel="noopener noreferrer" class="text-[#1b30a7] hover:underline font-medium">think4ever.com/docs/gap_analysis/</a></p>
 </section>
 
 <section>
@@ -118,7 +118,7 @@ hideThumbnail: true
 <li><a href="/da/tutorials/how-to-design-in-think/" class="text-[#1b30a7] hover:underline font-medium">Vejledning: Design i Think, kod i Claude</a>: forbind Claude Code til dit think4ever-design over MCP</li>
 <li><a href="https://think4ever.com/docs/mcp_claude_code/" target="_blank" rel="noopener noreferrer" class="text-[#1b30a7] hover:underline font-medium">Think MCP med Claude Code</a>: opsætning og værktøjer</li>
 <li><a href="/da/blog/white-paper-think-design-redefining-the-ai-coding-harness-for-enterprise-software-development/" class="text-[#1b30a7] hover:underline font-medium">Whitepaper: Think Design, Redefinering af AI-kodningsharnesset</a>: hvorfor design er harnesset</li>
-<li><a href="/da/blog/architecture-first-agentic-development-with-think4ever/" class="text-[#1b30a7] hover:underline font-medium">Arkitektur-først agentisk udvikling med think4ever</a></li>
+<li><a href="/da/blog/architecture-first-agentic-development-with-think4ever/" class="text-[#1b30a7] hover:underline font-medium">Arkitektur-først agentisk udvikling med Think4Ever</a></li>
 <li><a href="/da/tutorials/design-artifacts-guide/" class="text-[#1b30a7] hover:underline font-medium">Sæt blueprintet i arbejde</a>: brug af think4ever-designartefakter i hele SDLC</li>
 </ul>
 </section>

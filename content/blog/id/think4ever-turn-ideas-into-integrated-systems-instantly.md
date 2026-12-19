@@ -103,7 +103,7 @@ image: "/images/blog/ideas-integrated-systems-thumbnail.jpg"
 <div class="h-px bg-gray-100 my-8"></div>
 
 <section>
-<h2 class="text-2xl font-bold text-gray-900 mb-4">6. Studi Kasus: Perbankan Digital &amp; Jaringan Pembayaran</h2>
+<h2 class="text-2xl font-bold text-gray-900 mb-4">6. Studi Kasus: Platform Polis dan Klaim Asuransi</h2>
 <p><strong>Tantangan:</strong> Sebuah perusahaan asuransi global membangun aplikasi pemrosesan klaim dan pembuatan polis komprehensif untuk klien guna mendukung bisnis asuransi di berbagai negara.</p>
 
 <h3 class="text-xl font-bold text-gray-900 mt-8 mb-4">Pendekatan Think4Ever:</h3>

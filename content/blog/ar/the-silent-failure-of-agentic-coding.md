@@ -12,7 +12,7 @@ hideThumbnail: true
 <div class="space-y-8 text-gray-600">
 <section>
 <p>إن تزويد وكيل البرمجة بسياق مفصّل — بل وحتى بتصميم كامل — لا يعني أنه سيبني التطبيق الذي قصدته. سيبني شيئًا يعمل، بينما ينحرف بهدوء عن المواصفات. نسمي هذا الظاهرة انحراف المواصفات (spec drift)، ولن يكون الوكيل هو من يخبرك بحدوثه.</p>
-<p class="mt-4">وقد بنينا ميزة تحليل الفجوات (Gap Analysis)، أحدث مزايا think4ever، لاكتشافه. وإليك ما كشفت عنه في مشروع حقيقي.</p>
+<p class="mt-4">وقد بنينا ميزة تحليل الفجوات (Gap Analysis)، أحدث مزايا Think4Ever، لاكتشافه. وإليك ما كشفت عنه في مشروع حقيقي.</p>
 </section>
 
 <section>
@@ -42,12 +42,12 @@ hideThumbnail: true
 <section>
 <h2 class="text-2xl font-bold text-gray-900 mb-4">التصميم هو إطار الضبط</h2>
 <p>هذه أقوى حجة للتصميم أولًا. فمن دون تصميم، تكون البرمجة بالوكلاء ارتجالية: يخترع الوكيل الشاشات والبيانات والتدفقات أثناء العمل، ولا يستطيع أحد تحديد ما هو مفقود لأنه لا يوجد ما يحدّد ما ينبغي أن يكون موجودًا.</p>
-<p class="mt-4">ومع وجود تصميم في think4ever، يصبح لكلمة «تم الإنجاز» تعريف واضح. غير أن تسليم التصميم إلى الوكيل لا يمنحه سوى السياق؛ إذ يحتاج إطار الضبط أيضًا إلى حلقة تغذية راجعة تقيس الشيفرة مقابل التصميم وتعيد إرسال الفجوات. وهذا ما يضيفه تحليل الفجوات (Gap Analysis).</p>
+<p class="mt-4">ومع وجود تصميم في Think4Ever، يصبح لكلمة «تم الإنجاز» تعريف واضح. غير أن تسليم التصميم إلى الوكيل لا يمنحه سوى السياق؛ إذ يحتاج إطار الضبط أيضًا إلى حلقة تغذية راجعة تقيس الشيفرة مقابل التصميم وتعيد إرسال الفجوات. وهذا ما يضيفه تحليل الفجوات (Gap Analysis).</p>
 </section>
 
 <section>
-<h2 class="text-2xl font-bold text-gray-900 mb-4">تقديم تحليل الفجوات في think4ever</h2>
-<p>تحليل الفجوات هو أحدث ميزة في think4ever. وهو يعرض ما بُني وما لا يزال مفقودًا: يقارن تصميمك في think4ever بالشيفرة الموجودة في مشروعك ويضع نسبة مئوية على كل جزء منه.</p>
+<h2 class="text-2xl font-bold text-gray-900 mb-4">تقديم تحليل الفجوات في Think4Ever</h2>
+<p>تحليل الفجوات هو أحدث ميزة في Think4Ever. وهو يعرض ما بُني وما لا يزال مفقودًا: يقارن تصميمك في Think4Ever بالشيفرة الموجودة في مشروعك ويضع نسبة مئوية على كل جزء منه.</p>
 <ul class="list-disc pl-6 mt-4 space-y-2">
 <li><strong>كل جزء من التصميم يُقيّم:</strong> الشاشات وصولًا إلى كل حقل وزر، وتدفقات الأعمال خطوة بخطوة، وكائنات البيانات، وقواعد الأعمال، ونقاط نهاية API، والأدوار والمزيد. اللون الأحمر يعني مفقودًا في معظمه، والبرتقالي مبني جزئيًا، والأخضر مبني.</li>
 <li><strong>كل درجة لها سبب:</strong> ما عُثر عليه، وما هو مفقود، والشيفرة نفسها مع تحديد موضع الفجوة.</li>
@@ -60,9 +60,9 @@ hideThumbnail: true
 <h2 class="text-2xl font-bold text-gray-900 mb-4">الحلقة المغلقة</h2>
 <p class="rounded-xl bg-[#eaf1ff] px-5 py-4 text-center text-sm font-bold text-[#1b30a7] md:text-base">التصميم &larr; البناء &larr; إعادة الشيفرة &larr; تحليل الفجوات &larr; المهام &larr; الإصلاح &larr; الفحص مجددًا</p>
 <ol class="list-decimal pl-6 mt-6 space-y-3">
-<li><strong>صمّم في think4ever:</strong> المفهوم والتدفقات والبيانات والقواعد وشاشات واجهة المستخدم.</li>
-<li><strong>ابنِ</strong> باستخدام Claude Code عبر MCP، أو Cursor أو Codex أو وكلاء think4ever.</li>
-<li><strong>أعِد الشيفرة</strong> إلى think4ever وشغّل تحليل الفجوات مقابل التصميم.</li>
+<li><strong>صمّم في Think4Ever:</strong> المفهوم والتدفقات والبيانات والقواعد وشاشات واجهة المستخدم.</li>
+<li><strong>ابنِ</strong> باستخدام Claude Code عبر MCP، أو Cursor أو Codex أو وكلاء Think4Ever.</li>
+<li><strong>أعِد الشيفرة</strong> إلى Think4Ever وشغّل تحليل الفجوات مقابل التصميم.</li>
 <li><strong>أنشئ قائمة المهام</strong> انطلاقًا من النتائج.</li>
 <li><strong>سلّم المهام إلى Claude Code</strong> لإصلاحها، ثم أعِد الشيفرة المصلَحة.</li>
 <li><strong>افحص مجددًا</strong> وكرّر حتى تصبح الأجزاء المهمة خضراء.</li>
@@ -72,7 +72,7 @@ hideThumbnail: true
 
 <section>
 <h2 class="text-2xl font-bold text-gray-900 mb-4">في الممارسة: مشروع حقيقي عبر الدورة</h2>
-<p>تأتي الشاشات أدناه من مشروع عميل فعلي، وهو نظام ERP للتصنيع صُمّم في think4ever وبرمجه Claude Code عبر MCP أثناء مروره بهذه الدورة، مع تمويه التفاصيل المعرّفة بالعميل.</p>
+<p>تأتي الشاشات أدناه من مشروع عميل فعلي، وهو نظام ERP للتصنيع صُمّم في Think4Ever وبرمجه Claude Code عبر MCP أثناء مروره بهذه الدورة، مع تمويه التفاصيل المعرّفة بالعميل.</p>
 <div class="overflow-x-auto my-8">
 <table class="w-full text-sm text-left border border-gray-200 rounded-lg shadow-sm">
 <thead class="bg-[#eaf1ff] text-[#1b30a7]"><tr><th class="py-3 px-4 font-bold border-b border-gray-200">المرحلة</th><th class="py-3 px-4 font-bold border-b border-gray-200">التحليل الأول</th><th class="py-3 px-4 font-bold border-b border-gray-200">بعد إغلاق الفجوات</th></tr></thead>
@@ -108,18 +108,18 @@ hideThumbnail: true
 <h2 class="text-2xl font-bold text-gray-900 mb-4">الخلاصة العملية</h2>
 <p>لا تطلب من وكيل البرمجة أن يحكم عمّا إذا كان قد بنى ما قصدته. امنحه تصميمًا، ثم قِس الشيفرة مقابل ذلك التصميم في كل مرة.</p>
 <p class="mt-4">وكلاء البرمجة سريعون وقادرون، والتصميم عبر MCP يجعلهم أفضل بكثير. لكن حتى مع السياق الكامل، لا ينتجون التطبيق المقصود على نحو موثوق تلقائيًا. يحدّد التصميم معنى «تم الإنجاز»، ويقيس تحليل الفجوات ذلك، ويحوّل الفجوات إلى مهام، ويغلق الحلقة حتى تطابق الشيفرة التصميم.</p>
-<p class="mt-4">جرّب تحليل الفجوات في think4ever على مشروعك الخاص: <a href="https://think4ever.com/docs/gap_analysis/" target="_blank" rel="noopener noreferrer" class="text-[#1b30a7] hover:underline font-medium">think4ever.com/docs/gap_analysis/</a></p>
+<p class="mt-4">جرّب تحليل الفجوات في Think4Ever على مشروعك الخاص: <a href="https://think4ever.com/docs/gap_analysis/" target="_blank" rel="noopener noreferrer" class="text-[#1b30a7] hover:underline font-medium">think4ever.com/docs/gap_analysis/</a></p>
 </section>
 
 <section>
 <h2 class="text-2xl font-bold text-gray-900 mb-4">اعرف المزيد</h2>
 <ul class="list-disc pl-6 space-y-2">
 <li><a href="https://think4ever.com/docs/gap_analysis/" target="_blank" rel="noopener noreferrer" class="text-[#1b30a7] hover:underline font-medium">وثائق تحليل الفجوات</a>: كيفية تشغيل التحليل وقراءة النتائج وإغلاق الفجوات</li>
-<li><a href="/ar/tutorials/how-to-design-in-think/" class="text-[#1b30a7] hover:underline font-medium">دليل تعليمي: التصميم في Think والبرمجة في Claude</a>: ربط Claude Code بتصميمك في think4ever عبر MCP</li>
+<li><a href="/ar/tutorials/how-to-design-in-think/" class="text-[#1b30a7] hover:underline font-medium">دليل تعليمي: التصميم في Think والبرمجة في Claude</a>: ربط Claude Code بتصميمك في Think4Ever عبر MCP</li>
 <li><a href="https://think4ever.com/docs/mcp_claude_code/" target="_blank" rel="noopener noreferrer" class="text-[#1b30a7] hover:underline font-medium">Think MCP مع Claude Code</a>: الإعداد والأدوات</li>
 <li><a href="/ar/blog/white-paper-think-design-redefining-the-ai-coding-harness-for-enterprise-software-development/" class="text-[#1b30a7] hover:underline font-medium">ورقة بيضاء: Think Design، إعادة تعريف إطار ضبط البرمجة بالذكاء الاصطناعي</a>: لماذا التصميم هو إطار الضبط</li>
-<li><a href="/ar/blog/architecture-first-agentic-development-with-think4ever/" class="text-[#1b30a7] hover:underline font-medium">التطوير بالوكلاء القائم على المعمارية أولًا مع think4ever</a></li>
-<li><a href="/ar/tutorials/design-artifacts-guide/" class="text-[#1b30a7] hover:underline font-medium">توظيف المخطط في العمل الفعلي</a>: استخدام مخرجات تصميم think4ever عبر مراحل SDLC</li>
+<li><a href="/ar/blog/architecture-first-agentic-development-with-think4ever/" class="text-[#1b30a7] hover:underline font-medium">التطوير بالوكلاء القائم على المعمارية أولًا مع Think4Ever</a></li>
+<li><a href="/ar/tutorials/design-artifacts-guide/" class="text-[#1b30a7] hover:underline font-medium">توظيف المخطط في العمل الفعلي</a>: استخدام مخرجات تصميم Think4Ever عبر مراحل SDLC</li>
 </ul>
 </section>
 </div>

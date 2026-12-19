@@ -103,7 +103,7 @@ image: "/images/blog/ideas-integrated-systems-thumbnail.jpg"
 <div class="h-px bg-gray-100 my-8"></div>
 
 <section>
-<h2 class="text-2xl font-bold text-gray-900 mb-4">6. केस स्टडी: डिजिटल बैंकिंग और पेमेंट नेटवर्क</h2>
+<h2 class="text-2xl font-bold text-gray-900 mb-4">6. केस स्टडी: बीमा पॉलिसी और क्लेम प्लेटफ़ॉर्म</h2>
 <p><strong>चुनौती:</strong> एक वैश्विक बीमा कंपनी कई देशों में बीमा व्यवसाय को सपोर्ट करने के लिए ग्राहक-सामने वाला व्यापक पॉलिसी जनरेशन और क्लेम प्रोसेसिंग एप्लिकेशन बना रही थी।</p>
 
 <h3 class="text-xl font-bold text-gray-900 mt-8 mb-4">Think4Ever का तरीका:</h3>

@@ -183,11 +183,11 @@
       },
       "moveRocketApp": {
         "title": "Siirrä Rocket-sovellus Think4Everiin",
-        "desc": "Tuo Rocket-koodi ja julkaise se ennen 31.12."
+        "desc": "Tuo Rocket-koodi ja julkaise se viimeistään 2026-12-31"
       },
       "moveAnythingApp": {
         "title": "Siirrä Anything-sovellus Think4Everiin",
-        "desc": "Tuo Anything-sovellus ja sen Postgres-tietueet"
+        "desc": "Tuo Anything-sovellus ja sen Postgres-tietueet viimeistään 2027-01-04"
       },
       "postQuantumMigration": {
         "title": "Kvanttiturvallinen tietoturvamigraatio",
@@ -203,6 +203,7 @@
     "titlePrefix": "Ymmärrä järjestelmä. ",
     "titleHighlight": "Muuta sitä luottavaisin mielin.",
     "subtitle": "Määrittelylähtöistä kehitystä elävästä blueprintistä: muunna koodikanta jaetuksi, tarkasteltavaksi järjestelmäkartaksi minuuteissa, ja pidä jokainen muutos linjassa liiketoimintatavoitteen kanssa.",
+    "intro": "Elävä blueprint on ohjelmistosi arkkitehtuurikaavio ja määrittely yhdessä paikassa. Tiimisi tarkastaa sen, ja koodausagenttisi rakentavat sen pohjalta. Se on määrittelylähtöistä kehitystä: sovitaan ensin, mitä järjestelmän pitää tehdä, ja kirjoitetaan koodi vasta sitten.",
     "ctaPrimary": "Analysoi projekti →",
     "ctaSecondary": "Katso demo ↗",
     "micro": "Ei luottokorttia · Pidä nykyiset koodaustyökalut",
@@ -213,7 +214,7 @@
     "cardOneBlueprintTag": "ELÄVÄ BLUEPRINT",
     "cardOneBlueprintName": "Yhdistetty järjestelmä",
     "cardTwoBadge": "SUUNNITTELU → KOODI",
-    "cardTwoTitle": "Rakenna järjestelmiä, jotka pysyvät uskollisina liiketoimintatavoitteelle.",
+    "cardTwoTitle": "Määrittelylähtöinen kehitys, uskollinen liiketoiminnan tavoitteelle.",
     "cardTwoIntentTag": "HYVÄKSYTTY TAVOITE",
     "cardTwoIntentName": "Hyvitykset pysyvät tarkasteltavina ja asiakkaalle näkyvinä.",
     "cardTwoImplTag": "TOTEUTUS",
@@ -260,7 +261,8 @@
     "persp4Title": "Palvelut, API:t ja tietovirrat",
     "centerTag": "ELÄVÄ BLUEPRINT",
     "centerTitle": "Jaettu konteksti, joka pysyy järjestelmän mukana.",
-    "titleHighlight": "Kaikki näkökulmat.",
+    "titleHighlight": "Kaikki näkökulmat."
+,
     "carousel": [
       { "title": "Näkymät ja navigointi", "description": "Sovelluksen kaikki näkymät yhdellä visuaalisella kartalla, niiden väliset navigointipolut mukaan lukien. Voit myöhemmin napsauttaa mitä tahansa näkymää hioaksesi sitä tai suunnitellaksesi sen käyttöliittymän." },
       { "title": "Liiketoimintavirrat", "description": "Vaihe vaiheelta etenevät virrat, jotka näyttävät, miten työ kulkee sovelluksessa (varaukset, hyväksynnät, eskaloinnit), jotta kaikki ovat yhtä mieltä prosessista ennen rakentamista." },
@@ -371,7 +373,7 @@
     "heroMicro": "Ei luottokorttia · Pidä oma editori, teknologiapino ja koodaustyökalut",
     "twoWaysEyebrow": "Kaksi reittiä sisään",
     "twoWaysTitle": "Aloita koodista tai tavoitteesta.",
-    "twoWaysSubtitle": "Molemmat polut yhdistyvät yhteen elävään blueprintiin: jaettuun kontekstiin ihmisille ja koodausagenteille.",
+    "twoWaysSubtitle": "Molemmat polut johtavat yhteen elävään blueprintiin: järjestelmäsi arkkitehtuurikaavio ja määrittely yhdessä paikassa, ihmisten ja koodausagenttien jaettavana.",
     "explorePath1": "Tutustu Koodi → Suunnittelu -polkuun",
     "explorePath2": "Tutustu Suunnittelu → Koodi -polkuun",
     "path1Tag": "Koodi → Suunnittelu",
@@ -416,13 +418,13 @@
     "metaTitle": "Visualisoi mikä tahansa koodikanta | Think4Ever",
     "metaDesc": "Tuo tietovarasto ja saat aina ajantasaisen kartan arkkitehtuurista, riippuvuuksista, työnkuluista ja säännöistä. Ymmärrä mikä tahansa koodikanta minuuteissa.",
     "heroEyebrow": "Koodi → Suunnittelu",
-    "heroTitlePrefix": "Ymmärrä ja visualisoi mikä tahansa koodikanta ",
+    "heroTitlePrefix": "Visualisoi mikä tahansa koodikanta arkkitehtuurikaavioiksi ",
     "heroTitleHighlight": "minuuteissa.",
-    "heroSubtitle": "Luo arkkitehtuurikaavioita koodista: muunna tiedostot jaetuksi järjestelmäkartaksi — arkkitehtuuri, työnkulut, riippuvuudet ja liiketoimintasäännöt — ennen kuin kukaan muuttaa koodia.",
+    "heroSubtitle": "Muuta koodisi arkkitehtuurikaavioiksi sekä kartaksi sen työnkuluista, riippuvuuksista ja liiketoimintasäännöistä. Tiimisi voi tarkastaa koko järjestelmän ennen kuin kukaan muuttaa koodia.",
     "heroCtaPrimary": "Aloita ilmaiseksi →",
     "heroCtaSecondary": "Katso tuote-demo ↗",
     "seeSystemEyebrow": "Näe järjestelmä",
-    "seeSystemTitle": "Näe järjestelmä elävinä arkkitehtuurikaavioina, älä pelkkänä kooditiivistelmänä.",
+    "seeSystemTitle": "Arkkitehtuurikaaviot koko järjestelmästä, ei taas yksi koodiyhteenveto.",
     "seeSystemSubtitle": "Think4Ever yhdistää eri puolille tietovarastoa hajautuneen rakenteen ja toiminnan yhdeksi tarkasteltavaksi malliksi.",
     "seeSystemLinkText": "Lue mitä tehokkaan koodikannan visualisoinnin tulee näyttää",
     "seeSystemList": [
@@ -458,9 +460,9 @@
     "metaTitle": "Suunnitelmalähtöinen kehitys Claude Codelle | Think4Ever",
     "metaDesc": "Muunna hyväksytty liiketoimintatavoite eläväksi määrittelyksi ja rakenna Think4Everillä tai omalla koodausagentillasi Think MCP:n kautta.",
     "heroEyebrow": "Suunnittelu → Koodi",
-    "heroTitlePrefix": "Muunna hyväksytty tavoite ",
+    "heroTitlePrefix": "Määrittelylähtöinen kehitys: muunna hyväksytty tavoite ",
     "heroTitleHighlight": "johdonmukaiseksi toteutukseksi.",
-    "heroSubtitle": "Määrittelylähtöistä kehitystä tiimeille: määrittele, minkä on pysyttävä totena, tarkasta se omistajien kanssa ja rakenna jaetussa kontekstissa.",
+    "heroSubtitle": "Määrittelylähtöinen kehitys tarkoittaa, että sovitaan ensin, mitä ohjelmiston pitää tehdä, ja kirjoitetaan koodi vasta sitten. Think4Everissa määrittelet säännöt ja tarkastat ne niiden omistajien kanssa. Sen jälkeen rakennat Claude Codella, Codexilla, Cursorilla tai muulla MCP-yhteensopivalla koodausagentilla.",
     "heroCtaPrimary": "Aloita ilmaiseksi →",
     "heroCtaSecondary": "Katso tuote-demo ↗",
     "coherenceEyebrow": "Johdonmukaisuus",
@@ -497,6 +499,7 @@
     "heroCtaSecondary": "Näytä integraatio-oppaat ↗",
     "chooseEyebrow": "Valitse yhteys",
     "chooseTitle": "Kontekstin tulee säilyä pidempään kuin yhden agentti-istunnon.",
+    "guidesTitle": "Käyttöönotto-oppaat",
     "card1Tag": "Think MCP",
     "card1Title": "Järjestelmäkonteksti MCP:n kautta",
     "card1Desc": "Avaa tarkastettu blueprint tuetuille MCP-asiakkaille ennen kuin ne suunnittelevat tai muuttavat koodia.",
@@ -979,6 +982,18 @@
       {
         "q": "Miten tietoturva- ja käyttöönottovaatimuksia arvioidaan?",
         "a": "Tietovaraston pääsy, mallitoimittajien tietovirrat ja käyttöönottovaatimukset vaihtelevat ympäristöittäin. Tutustu Luottamus ja tietoturva -yhteenvetoon saadaksesi yritystason tiedot."
+      },
+      {
+        "q": "Paljonko Think4Ever maksaa?",
+        "a": "Tilausta ei ole. Aloitat ilmaiseksi ja ostat krediittejä paketteina vasta tarvittaessa: Think New -paketit maksavat $25–$100 ja Think Big -paketit $180–$960. Jokainen säilyttämäsi projekti käyttää 90 krediittiä kuukaudessa, ja tekoälytyö kuluttaa krediittejä käytön mukaan. Think Blue hinnoitellaan organisaatiokohtaisesti.",
+        "href": "/price/",
+        "linkText": "Katso hinnat ja paketit"
+      },
+      {
+        "q": "Mitä ilmainen paketti sisältää?",
+        "a": "Think Free maksaa $0. Se sisältää 500 krediittiä kertaluonteisesti ja yhden projektin, ja tuot oman tekoälyavaimesi. Kun tarvitset lisää, siirry Think New -pakettiin (1 käyttäjä, enintään 10 projektia) tai Think Big -pakettiin (enintään 25 käyttäjää ja 25 projektia).",
+        "href": "/price/",
+        "linkText": "Katso hinnat ja paketit"
       }
     ],
     "ctaTitle": "Aloita yhdestä oikeasta projektista.",

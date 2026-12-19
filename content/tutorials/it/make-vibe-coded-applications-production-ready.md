@@ -65,7 +65,7 @@ hideThumbnail: true
 </tr>
 <tr>
 <td class="p-3 font-medium text-gray-900 border border-gray-200">Osservabilità</td>
-<td class="p-3 border border-gray-200">5</td>
+<td class="p-3 border border-gray-200">3</td>
 <td class="p-3 border border-gray-200">Nessun log strutturato, ID di correlazione, tracciamento degli errori o metriche</td>
 </tr>
 <tr>
@@ -124,8 +124,7 @@ hideThumbnail: true
 <p class="mt-6">Il <strong>Production Readiness Score</strong> è la quota di controlli applicabili superati, con gli avvisi che valgono la metà, classificata da A a E:</p>
 
 <div class="my-6 p-4 bg-gray-50 rounded-xl border border-gray-200 font-mono text-sm text-gray-800 overflow-x-auto whitespace-pre-wrap">
-\text{score} = 100 \times \frac{\text{passed} + 0.5 \times
-\text{warnings}}{\text{passed} + \text{warnings} + \text{failed}}
+score = 100 × (passed + 0.5 × warnings) ÷ (passed + warnings + failed)
 </div>
 
 <p class="mt-4">La gravità non modifica il punteggio. Stabilisce l'ordine in cui correggere i problemi.</p>

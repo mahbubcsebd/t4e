@@ -271,7 +271,7 @@ hideThumbnail: true
 
 <ol class="list-decimal pl-6 mt-4 space-y-4">
 <li>Nyomja meg a <strong>Dev Mode</strong> gombot.</li>
-<li>A <strong>What's next?</strong> ablakban nyomja meg a <strong>Develop the app</strong> gombot, és válassza a <strong>think4ever Agents</strong> lehetőséget. A tervet átadhatja a Claude Code-nak, a Cursornak vagy a Codexnek is a Think MCP Serveren keresztül.</li>
+<li>A <strong>What's next?</strong> ablakban nyomja meg a <strong>Develop the app</strong> gombot, és válassza a <strong>Think4Ever Agents</strong> lehetőséget. A tervet átadhatja a Claude Code-nak, a Cursornak vagy a Codexnek is a Think MCP Serveren keresztül.</li>
 </ol>
 
 <figure class="my-10">
@@ -548,7 +548,7 @@ hideThumbnail: true
 </span>
 </summary>
 <div class="p-4 text-gray-600 border-t border-gray-100">
-<p>Nincs platformdíj. A Think Free 0 dollár, 500 kreditet és egy projektet tartalmaz, és saját MI-kulcsot hoz. Ha egynél több alkalmazást költöztet, a Think New kreditcsomagok 25 dollártól indulnak 500 kreditért, korlátlan projekttel, és csak azért fizet, amit használ.</p>
+<p>Nincs platformdíj. A Think Free 0 dollár, 500 kreditet és egy projektet tartalmaz, és saját MI-kulcsot hoz. Ha egynél több alkalmazást költöztet, a Think New kreditcsomagok 25 dollártól indulnak 500 kreditért, legfeljebb 10 projekttel, és csak azért fizet, amit használ.</p>
 </div>
 </details>
 

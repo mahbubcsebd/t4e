@@ -271,7 +271,7 @@ hideThumbnail: true
 
 <ol class="list-decimal pl-6 mt-4 space-y-4">
 <li><strong>Dev Mode</strong> 버튼을 누릅니다.</li>
-<li><strong>What's next?</strong> 창에서 <strong>Develop the app</strong>을 누르고 <strong>think4ever Agents</strong>를 선택합니다. Think MCP Server를 통해 Claude Code, Cursor 또는 Codex에 설계를 전달할 수도 있습니다.</li>
+<li><strong>What's next?</strong> 창에서 <strong>Develop the app</strong>을 누르고 <strong>Think4Ever Agents</strong>를 선택합니다. Think MCP Server를 통해 Claude Code, Cursor 또는 Codex에 설계를 전달할 수도 있습니다.</li>
 </ol>
 
 <figure class="my-10">
@@ -548,7 +548,7 @@ hideThumbnail: true
 </span>
 </summary>
 <div class="p-4 text-gray-600 border-t border-gray-100">
-<p>플랫폼 이용료는 없습니다. Think Free는 $0이며 500크레딧과 프로젝트 1개가 포함되고 본인의 AI 키를 연결해 사용합니다. 여러 앱을 이전한다면 Think New 크레딧 팩(500크레딧당 $25부터, 프로젝트 무제한)을 이용해 사용한 만큼만 지불하면 됩니다.</p>
+<p>플랫폼 이용료는 없습니다. Think Free는 $0이며 500크레딧과 프로젝트 1개가 포함되고 본인의 AI 키를 연결해 사용합니다. 여러 앱을 이전한다면 Think New 크레딧 팩(500크레딧당 $25부터, 프로젝트 최대 10개)을 이용해 사용한 만큼만 지불하면 됩니다.</p>
 </div>
 </details>
 

@@ -271,7 +271,7 @@ hideThumbnail: true
 
 <ol class="list-decimal pl-6 mt-4 space-y-4">
 <li>Tryk på knappen <strong>Dev Mode</strong>.</li>
-<li>I vinduet <strong>What's next?</strong> trykker du på <strong>Develop the app</strong> og vælger <strong>think4ever Agents</strong>. Du kan også overdrage designet til Claude Code, Cursor eller Codex via Think MCP Server.</li>
+<li>I vinduet <strong>What's next?</strong> trykker du på <strong>Develop the app</strong> og vælger <strong>Think4Ever Agents</strong>. Du kan også overdrage designet til Claude Code, Cursor eller Codex via Think MCP Server.</li>
 </ol>
 
 <figure class="my-10">
@@ -548,7 +548,7 @@ hideThumbnail: true
 </span>
 </summary>
 <div class="p-4 text-gray-600 border-t border-gray-100">
-<p>Der er intet platformsgebyr. Think Free koster $0 og inkluderer 500 credits og ét projekt, og du medbringer din egen AI-nøgle. Hvis du flytter mere end én app, starter Think New-creditpakker ved $25 for 500 credits med ubegrænsede projekter, og du betaler kun for det, du bruger.</p>
+<p>Der er intet platformsgebyr. Think Free koster $0 og inkluderer 500 credits og ét projekt, og du medbringer din egen AI-nøgle. Hvis du flytter mere end én app, starter Think New-creditpakker ved $25 for 500 credits med op til 10 projekter, og du betaler kun for det, du bruger.</p>
 </div>
 </details>
 

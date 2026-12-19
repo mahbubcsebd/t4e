@@ -86,7 +86,7 @@ hideThumbnail: true
 </figure>
 
 <ol class="list-decimal pl-6 mt-4 space-y-4" start="5">
-<li>Tempelkan perintah ke terminal Anda, atau ke Claude Code dan biarkan Claude menjalankannya. Claude Code mengonfirmasi bahwa server MCP think4ever telah ditambahkan dan terhubung.</li>
+<li>Tempelkan perintah ke terminal Anda, atau ke Claude Code dan biarkan Claude menjalankannya. Claude Code mengonfirmasi bahwa server MCP Think4Ever telah ditambahkan dan terhubung.</li>
 </ol>
 
 <figure class="my-10">
@@ -174,7 +174,7 @@ hideThumbnail: true
 </table>
 </div>
 
-<p class="mt-4">Claude Code mungkin memakai namanya sendiri untuk opsi ini. Pada demo, Claude menyebutnya "Develop inside think4ever" (skenario 1), "Develop locally with me" (skenario 2), dan "Hybrid" (skenario 3).</p>
+<p class="mt-4">Claude Code mungkin memakai namanya sendiri untuk opsi ini. Pada demo, Claude menyebutnya "Develop inside Think4Ever" (skenario 1), "Develop locally with me" (skenario 2), dan "Hybrid" (skenario 3).</p>
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
@@ -184,7 +184,7 @@ hideThumbnail: true
 
 <p class="mt-4"><strong>Disarankan: skenario 3.</strong> Claude Code melakukan penulisan kode di paket Anda sendiri, dan Think4Ever menjaga desain, aplikasi ter-host, dan database-nya berada di satu tempat yang digunakan bersama oleh tim Anda.</p>
 
-<p class="mt-4">Untuk skenario 3, Claude Code lalu menanyakan <strong>bagaimana kode seharusnya dibangun di dalam Think4Ever</strong>. Pilih <strong>I write it into think4ever</strong>. Claude Code kemudian menulis setiap berkas langsung ke workspace Think4Ever Anda. Pilihan lain menyerahkan penulisan kode ke agen Think4Ever, yaitu skenario 1 yang memakai kredit AI Think4Ever.</p>
+<p class="mt-4">Untuk skenario 3, Claude Code lalu menanyakan <strong>bagaimana kode seharusnya dibangun di dalam Think4Ever</strong>. Pilih <strong>I write it into Think4Ever</strong>. Claude Code kemudian menulis setiap berkas langsung ke workspace Think4Ever Anda. Pilihan lain menyerahkan penulisan kode ke agen Think4Ever, yaitu skenario 1 yang memakai kredit AI Think4Ever.</p>
 
 <p class="mt-4">Jika Claude Code tetap mulai menulis berkas secara lokal, katakan <em>"not locally"</em>. Claude akan menanyakan apakah perancah lokal perlu dihapus lalu beralih menulis ke Think4Ever.</p>
 

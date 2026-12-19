@@ -79,7 +79,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 <p>A kódolóügynököket teljesen korlátozza a kontextusablakuk. A Think4Ever a termék-blueprintet állandó, géppel olvasható szerkezetként tárolja, amely koncepciókat, tervezési szerződéseket, felhasználói folyamatokat, elnevezett üzleti szabályokat, ER-diagramokat, API-szerződéseket, UI-terveket és szerep-/hozzáférési mátrixokat foglal magában. Mivel a környezet minden eszköze pontosan ahhoz a specifikációhoz csatlakozik MCP-n keresztül, megszűnik az eszközökhöz kötöttség.</p>
 <div class="bg-blue-50/50 border-l-4 border-primary p-4 rounded-r-xl my-4">
 <span class="block text-[10px] font-bold text-primary uppercase tracking-wider mb-1">Szokásos kliens-együttműködési promptminta</span>
-<p class="text-sm italic text-gray-700">„Mielőtt bármi mást tennél, olvasd el az aktív think4ever koncepciót, és kezeld ezt a munkamenet igazságforrásaként.”</p>
+<p class="text-sm italic text-gray-700">„Mielőtt bármi mást tennél, olvasd el az aktív Think4Ever koncepciót, és kezeld ezt a munkamenet igazságforrásaként.”</p>
 </div>
 </div>
 
@@ -97,7 +97,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 <p>A feladatéletciklus az eszközök között teljesen demokratizált. Az alügynökök natívan listázhatják, felvehetik, frissíthetik és lezárhatják a projektfeladatokat bármely csatlakoztatott felületről, tökéletes szinkronban tartva a csapat állapotát, akár terminálban, akár vizuális IDE-munkaterületen dolgozik a fejlesztő.</p>
 <div class="bg-blue-50/50 border-l-4 border-primary p-4 rounded-r-xl my-4">
 <span class="block text-[10px] font-bold text-primary uppercase tracking-wider mb-1">Szokásos kliens-együttműködési promptminta</span>
-<p class="text-sm italic text-gray-700">„Listázd a nyitott think4ever feladataimat, és kezdd el a legmagasabb prioritásút.”</p>
+<p class="text-sm italic text-gray-700">„Listázd a nyitott Think4Ever feladataimat, és kezdd el a legmagasabb prioritásút.”</p>
 </div>
 </div>
 
@@ -106,7 +106,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 <p>Amikor a helyi tesztkészletek meghibásodnak, vagy futásidejű hibák jelennek meg a munkamenet közben, a végrehajtó ügynök közvetlenül az MCP-átjárót szólítja meg, hogy teljes architekturális kontextussal ellátott hibajegyet nyisson, megakadályozva, hogy a hibakeresési naplók elpárologjanak, amikor az aktuális csevegés véget ér.</p>
 <div class="bg-blue-50/50 border-l-4 border-primary p-4 rounded-r-xl my-4">
 <span class="block text-[10px] font-bold text-primary uppercase tracking-wider mb-1">Szokásos kliens-együttműködési promptminta</span>
-<p class="text-sm italic text-gray-700">„Hozz létre think4ever hibajegyet ehhez a hibás teszthez a veremnyomkövetéssel és a gyökérok-elemzéseddel.”</p>
+<p class="text-sm italic text-gray-700">„Hozz létre Think4Ever hibajegyet ehhez a hibás teszthez a veremnyomkövetéssel és a gyökérok-elemzéseddel.”</p>
 </div>
 </div>
 
@@ -115,7 +115,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 <p>Amikor egy mérnök szerkezeti refaktorálást hajt végre, az ügynök nem csupán a helyi fájlokat frissíti – frissíti a Think4Everen belüli mögöttes blueprinteket is, biztosítva, hogy a dokumentáció natívan, dinamikusan kövesse a kódváltozásokat.</p>
 <div class="bg-blue-50/50 border-l-4 border-primary p-4 rounded-r-xl my-4">
 <span class="block text-[10px] font-bold text-primary uppercase tracking-wider mb-1">Szokásos kliens-együttműködési promptminta</span>
-<p class="text-sm italic text-gray-700">„Kettéosztottam a számlázási modult – frissítsd a think4ever koncepciót és követelményeket, hogy megfeleljenek.”</p>
+<p class="text-sm italic text-gray-700">„Kettéosztottam a számlázási modult – frissítsd a Think4Ever koncepciót és követelményeket, hogy megfeleljenek.”</p>
 </div>
 </div>
 
@@ -322,7 +322,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 <h2 class="text-2xl font-bold text-gray-900 mb-4">További információ</h2>
 <p>A platform részletesebb megismeréséhez a következő Think4Ever-erőforrások hasznos kiindulópontot nyújtanak a termékinformációkhoz, a dokumentációhoz és a csapattal való közvetlen kapcsolatfelvételhez.</p>
 <ul class="list-disc pl-5 space-y-3 mt-4">
-<li><strong><a href="https://portal.think4ever.com" class="text-primary hover:underline">Korai hozzáférés kérése</a></strong> – Ingyenes próba és havi előfizetés.</li>
+<li><strong><a href="https://portal.think4ever.com" class="text-primary hover:underline">Korai hozzáférés kérése</a></strong> – Kezdje ingyenesen, előfizetés nélkül.</li>
 <li><strong><a href="/hu/" class="text-primary hover:underline">Think4Ever főoldal</a></strong> – Cégbemutató és platformismertető.</li>
 <li><strong><a href="https://think4ever.com/docs/" class="text-primary hover:underline">Dokumentáció</a></strong> – Termékdokumentáció és megvalósítási erőforrások.</li>
 <li><strong><a href="/hu/faq" class="text-primary hover:underline">GYIK</a></strong> – Válaszok a gyakori termék- és platformkérdésekre.</li>

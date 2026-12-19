@@ -78,7 +78,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 <p>Koodausagentit ovat täysin konteksti-ikkunansa rajoittamia. Think4Ever tallentaa tuoteblueprintin pysyvänä, koneluettavana rakenteena, joka kattaa konseptit, suunnittelusopimukset, käyttäjäpolut, nimetyt liiketoimintasäännöt, ER-kaaviot, API-sopimukset, käyttöliittymäsuunnitelmat sekä rooli- ja pääsymatriisit. Koska jokainen ympäristön työkalu yhdistää täsmälleen tuohon määritykseen MCP:n kautta, työkalulukko rikkoutuu.</p>
 <div class="bg-blue-50/50 border-l-4 border-primary p-4 rounded-r-xl my-4">
 <span class="block text-[10px] font-bold text-primary uppercase tracking-wider mb-1">Vakiomallinen asiakasohjelmien yhteiskäytön kehotekuvio</span>
-<p class="text-sm italic text-gray-700">"Read the active think4ever concept before doing anything else, and treat it as the source of truth for this session."</p>
+<p class="text-sm italic text-gray-700">"Read the active Think4Ever concept before doing anything else, and treat it as the source of truth for this session."</p>
 </div>
 </div>
 
@@ -87,7 +87,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 <p>Kehittäjät eivät enää polta jokaisen koodausistunnon ensimmäistä 20 minuuttia selittämällä uudelleen tietomalleja, rajapintapisteitä tai suunnittelusääntöjä chat-avustajilleen. Asiakasohjelma noutaa nämä parametrit ohjelmallisesti käynnistyessään.</p>
 <div class="bg-blue-50/50 border-l-4 border-primary p-4 rounded-r-xl my-4">
 <span class="block text-[10px] font-bold text-primary uppercase tracking-wider mb-1">Vakiomallinen asiakasohjelmien yhteiskäytön kehotekuvio</span>
-<p class="text-sm italic text-gray-700">"Load my project context from think4ever — concept, data objects, api contracts, and design rules — instead of asking me to describe it."</p>
+<p class="text-sm italic text-gray-700">"Load my project context from Think4Ever — concept, data objects, api contracts, and design rules — instead of asking me to describe it."</p>
 </div>
 </div>
 
@@ -96,7 +96,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 <p>Tehtävien elinkaari on täysin demokratisoitu työkalujen kesken. Aliagentit voivat listata, ottaa työn alle, päivittää ja sulkea projektitehtäviä natiivisti mistä tahansa yhdistetystä käyttöliittymästä pitäen tiimin tilan täysin synkronoituna riippumatta siitä, työskenteleekö kehittäjä päätteessä vai visuaalisessa IDE-työtilassa.</p>
 <div class="bg-blue-50/50 border-l-4 border-primary p-4 rounded-r-xl my-4">
 <span class="block text-[10px] font-bold text-primary uppercase tracking-wider mb-1">Vakiomallinen asiakasohjelmien yhteiskäytön kehotekuvio</span>
-<p class="text-sm italic text-gray-700">"List my open think4ever tasks and start the highest-priority one."</p>
+<p class="text-sm italic text-gray-700">"List my open Think4Ever tasks and start the highest-priority one."</p>
 </div>
 </div>
 
@@ -105,7 +105,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 <p>Kun paikalliset testisarjat epäonnistuvat tai istunnon aikana ilmenee ajonaikaisia bugeja, suorittava agentti kutsuu suoraan MCP-yhdyskäytävää kirjatakseen tiketin täydellisellä arkkitehtuurikontekstilla, estäen virheenjäljityslokeja haihtumasta välittömän keskustelun päättyessä.</p>
 <div class="bg-blue-50/50 border-l-4 border-primary p-4 rounded-r-xl my-4">
 <span class="block text-[10px] font-bold text-primary uppercase tracking-wider mb-1">Vakiomallinen asiakasohjelmien yhteiskäytön kehotekuvio</span>
-<p class="text-sm italic text-gray-700">"Create a think4ever issue for this failing test with the stack trace and your root-cause analysis."</p>
+<p class="text-sm italic text-gray-700">"Create a Think4Ever issue for this failing test with the stack trace and your root-cause analysis."</p>
 </div>
 </div>
 
@@ -114,7 +114,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 <p>Kun kehittäjä tekee rakenteellisen refaktoroinnin, agentti ei päivitä pelkästään paikallisia tiedostoja – se päivittää Think4Everin sisällä olevat blueprintit varmistaen, että dokumentaatio seuraa koodimuutoksia dynaamisesti.</p>
 <div class="bg-blue-50/50 border-l-4 border-primary p-4 rounded-r-xl my-4">
 <span class="block text-[10px] font-bold text-primary uppercase tracking-wider mb-1">Vakiomallinen asiakasohjelmien yhteiskäytön kehotekuvio</span>
-<p class="text-sm italic text-gray-700">"I split the billing module in two — update the think4ever concept and requirements to match."</p>
+<p class="text-sm italic text-gray-700">"I split the billing module in two — update the Think4Ever concept and requirements to match."</p>
 </div>
 </div>
 
@@ -123,7 +123,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 <p>Tuotetietämys pysyy Think4Everin sisällä hajautumatta irrallisten toimittajien chat-lokien joukkoon. Kehitystiimit voivat vaihtaa agenttipinoaan kesken projektin menettämättä kontekstin vauhtia.</p>
 <div class="bg-blue-50/50 border-l-4 border-primary p-4 rounded-r-xl my-4">
 <span class="block text-[10px] font-bold text-primary uppercase tracking-wider mb-1">Vakiomallinen asiakasohjelmien yhteiskäytön kehotekuvio</span>
-<p class="text-sm italic text-gray-700">"You're new to this project — read everything in think4ever and continue where the previous agent stopped."</p>
+<p class="text-sm italic text-gray-700">"You're new to this project — read everything in Think4Ever and continue where the previous agent stopped."</p>
 </div>
 </div>
 </div>
@@ -321,7 +321,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 <h2 class="text-2xl font-bold text-gray-900 mb-4">Lue lisää</h2>
 <p>Jos haluatte tutustua alustaan tarkemmin, seuraavat Think4Ever-resurssit tarjoavat hyödyllisen lähtökohdan tuotetietoihin, dokumentaatioon ja suoraan yhteydenpitoon tiimin kanssa.</p>
 <ul class="list-disc pl-5 space-y-3 mt-4">
-<li><strong><a href="https://portal.think4ever.com" class="text-primary hover:underline">Hanki ennakkokäyttö</a></strong> – Ilmainen kokeilu ja kuukausitilaus.</li>
+<li><strong><a href="https://portal.think4ever.com" class="text-primary hover:underline">Hanki ennakkokäyttö</a></strong> – Aloita ilmaiseksi, ilman tilausta.</li>
 <li><strong><a href="/fi/" class="text-primary hover:underline">Think4Everin etusivu</a></strong> – Yritysesittely ja alustan esittely.</li>
 <li><strong><a href="https://think4ever.com/docs/" class="text-primary hover:underline">Dokumentaatio</a></strong> – Tuotedokumentaatio ja toteutusresurssit.</li>
 <li><strong><a href="/fi/faq" class="text-primary hover:underline">UKK</a></strong> – Vastaukset yleisiin tuote- ja alustakysymyksiin.</li>

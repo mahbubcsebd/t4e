@@ -78,7 +78,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 <p>Coding-agents zijn gebonden aan hun contextvenster. Think4Ever slaat de productblueprint op als permanente, machineleesbare structuur van concepten, ontwerpcontracten, stromen, bedrijfsregels, ERD's, API-contracten, UI-ontwerpen en toegangsmatrices. Doordat elke tool via MCP op diezelfde specificatie aansluit, vervalt tool lock-in.</p>
 <div class="bg-blue-50/50 border-l-4 border-primary p-4 rounded-r-xl my-4">
 <span class="block text-[10px] font-bold text-primary uppercase tracking-wider mb-1">Standaard promptpatroon voor client-interoperabiliteit</span>
-<p class="text-sm italic text-gray-700">"Read the active think4ever concept before doing anything else, and treat it as the source of truth for this session."</p>
+<p class="text-sm italic text-gray-700">"Read the active Think4Ever concept before doing anything else, and treat it as the source of truth for this session."</p>
 </div>
 </div>
 
@@ -87,7 +87,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 <p>Ontwikkelaars verliezen niet langer de eerste 20 minuten van elke sessie aan het opnieuw uitleggen van datamodellen, endpoints en ontwerpregels. De client haalt deze gegevens programmatisch op bij het starten.</p>
 <div class="bg-blue-50/50 border-l-4 border-primary p-4 rounded-r-xl my-4">
 <span class="block text-[10px] font-bold text-primary uppercase tracking-wider mb-1">Standaard promptpatroon voor client-interoperabiliteit</span>
-<p class="text-sm italic text-gray-700">"Load my project context from think4ever — concept, data objects, api contracts, and design rules — instead of asking me to describe it."</p>
+<p class="text-sm italic text-gray-700">"Load my project context from Think4Ever — concept, data objects, api contracts, and design rules — instead of asking me to describe it."</p>
 </div>
 </div>
 
@@ -96,7 +96,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 <p>De volledige taaklevenscyclus werkt over tools heen. Sub-agents kunnen rechtstreeks vanuit elke verbonden interface projecttaken ophalen, oppakken, bijwerken en sluiten, ongeacht of iemand in de terminal of in een IDE werkt.</p>
 <div class="bg-blue-50/50 border-l-4 border-primary p-4 rounded-r-xl my-4">
 <span class="block text-[10px] font-bold text-primary uppercase tracking-wider mb-1">Standaard promptpatroon voor client-interoperabiliteit</span>
-<p class="text-sm italic text-gray-700">"List my open think4ever tasks and start the highest-priority one."</p>
+<p class="text-sm italic text-gray-700">"List my open Think4Ever tasks and start the highest-priority one."</p>
 </div>
 </div>
 
@@ -105,7 +105,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 <p>Wanneer lokale tests falen of tijdens een sessie runtime-fouten opduiken, roept de agent de MCP-gateway aan om een issue met volledige architectuurcontext aan te maken, zodat foutanalyse niet verdwijnt zodra de chat sluit.</p>
 <div class="bg-blue-50/50 border-l-4 border-primary p-4 rounded-r-xl my-4">
 <span class="block text-[10px] font-bold text-primary uppercase tracking-wider mb-1">Standaard promptpatroon voor client-interoperabiliteit</span>
-<p class="text-sm italic text-gray-700">"Create a think4ever issue for this failing test with the stack trace and your root-cause analysis."</p>
+<p class="text-sm italic text-gray-700">"Create a Think4Ever issue for this failing test with the stack trace and your root-cause analysis."</p>
 </div>
 </div>
 
@@ -114,7 +114,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 <p>Bij een structurele refactoring werkt de agent niet alleen lokale bestanden bij — hij actualiseert ook de onderliggende blueprints in Think4Ever, zodat documentatie dynamisch meeloopt met codewijzigingen.</p>
 <div class="bg-blue-50/50 border-l-4 border-primary p-4 rounded-r-xl my-4">
 <span class="block text-[10px] font-bold text-primary uppercase tracking-wider mb-1">Standaard promptpatroon voor client-interoperabiliteit</span>
-<p class="text-sm italic text-gray-700">"I split the billing module in two — update the think4ever concept and requirements to match."</p>
+<p class="text-sm italic text-gray-700">"I split the billing module in two — update the Think4Ever concept and requirements to match."</p>
 </div>
 </div>
 
@@ -123,7 +123,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 <p>Productkennis blijft bewaard in Think4Ever in plaats van versnipperd in chatlogboeken van losse leveranciers. Teams kunnen halverwege een project van agent wisselen zonder contextverlies.</p>
 <div class="bg-blue-50/50 border-l-4 border-primary p-4 rounded-r-xl my-4">
 <span class="block text-[10px] font-bold text-primary uppercase tracking-wider mb-1">Standaard promptpatroon voor client-interoperabiliteit</span>
-<p class="text-sm italic text-gray-700">"You're new to this project — read everything in think4ever and continue where the previous agent stopped."</p>
+<p class="text-sm italic text-gray-700">"You're new to this project — read everything in Think4Ever and continue where the previous agent stopped."</p>
 </div>
 </div>
 </div>
@@ -321,7 +321,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 <h2 class="text-2xl font-bold text-gray-900 mb-4">Meer informatie</h2>
 <p>Wilt u het platform verder verkennen, dan bieden de volgende Think4Ever-bronnen een direct startpunt voor productinformatie, documentatie en persoonlijk contact:</p>
 <ul class="list-disc pl-5 space-y-3 mt-4">
-<li><strong><a href="https://portal.think4ever.com" class="text-primary hover:underline">Vroege toegang aanvragen</a></strong> – Gratis proefperiode en maandelijkse plannen.</li>
+<li><strong><a href="https://portal.think4ever.com" class="text-primary hover:underline">Vroege toegang aanvragen</a></strong> – Gratis starten, zonder abonnement.</li>
 <li><strong><a href="/nl/" class="text-primary hover:underline">Startpagina Think4Ever</a></strong> – Bedrijfsoverzicht en platformintroductie.</li>
 <li><strong><a href="https://think4ever.com/docs/" class="text-primary hover:underline">Documentatie</a></strong> – Productdocumentatie en implementatiegidsen.</li>
 <li><strong><a href="/nl/faq" class="text-primary hover:underline">Veelgestelde vragen</a></strong> – Antwoorden op veelgestelde product- en platformvragen.</li>

@@ -22,6 +22,8 @@ hideThumbnail: true
 </ul>
 
 <p class="mt-4">Brug virksomhedsbrugere til dit eget team: udviklere, designere, testere og forretningsanalytikere. For at ansætte eksternt talent kan du bruge <a href="/da/marketplaces/" class="text-blue-600 hover:underline">Think4Ever Marketplace</a>. En freelancer, der accepterer en Marketplace-kontrakt, tilføjes automatisk til den samme brugerliste med den rolle og de projekter, der er fastsat i kontrakten.</p>
+
+<p class="mt-4"><strong>Plangrænse.</strong> Think New omfatter én bruger. For at tilføje virksomhedsbrugere skal du have Think Big.</p>
 </section>
 
 <section>
@@ -148,7 +150,7 @@ hideThumbnail: true
   <li><strong>Username</strong> (påkrævet)</li>
   <li><strong>Email</strong> (påkrævet)</li>
   <li><strong>First Name</strong> og <strong>Last Name</strong></li>
-  <li><strong>Password</strong> (påkrævet for nye brugere). Del den sikkert med personen. De kan ikke selv ændre den.</li>
+  <li><strong>Password</strong>: du behøver ikke angive en. Det nye medlem får en velkomstmail og vælger selv sin adgangskode ved første login.</li>
   <li><strong>Active</strong>: lad feltet være afkrydset, så de kan logge ind</li>
   </ul>
 </li>
@@ -191,7 +193,7 @@ hideThumbnail: true
 </div>
 </figure>
 
-<p class="mt-4">I den samme dialog kan du også ændre deres roller eller vælge en ny adgangskode. Lad adgangskodefeltet stå tomt for at beholde den nuværende.</p>
+<p class="mt-4">I samme dialog kan du også ændre deres roller.</p>
 
 <p class="mt-4">Brugeren ser nu disse projekter — plus eventuelle projekter, vedkommende selv opretter — og kan arbejde i dem med rettighederne fra sine roller.</p>
 
@@ -208,7 +210,7 @@ hideThumbnail: true
 <section>
 <h2 class="text-2xl font-bold text-gray-900 mb-4">Hvad den nye bruger ser</h2>
 <ul class="list-disc pl-6 mt-4 space-y-2">
-<li><strong>Deres eget login.</strong> De logger ind på <a href="https://portal.think4ever.com" class="text-blue-600 hover:underline">portal.think4ever.com</a>, det samme sted som alle andre Think4Ever-brugere, med det brugernavn og den adgangskode, du har angivet. De kan ikke selv ændre deres adgangskode. For at give dem en ny skal du redigere brugeren og indtaste en ny adgangskode. Deres konto er adskilt fra din, men ligger under din virksomhedskonto.</li>
+<li><strong>Deres eget login.</strong> De får en velkomstmail og logger derefter ind på <a href="https://portal.think4ever.com" class="text-blue-600 hover:underline">portal.think4ever.com</a>, samme sted som alle andre Think4Ever-brugere, med deres brugernavn og den adgangskode, de valgte ved første login. Deres konto er adskilt fra din, men hører under din virksomhedskonto.</li>
 <li><strong>Kun deres projekter.</strong> Deres projektliste viser kun de projekter, du har givet adgang til, og dem, de selv opretter.</li>
 <li><strong>Kun deres rettigheder.</strong> Funktioner uden for deres roller er ikke tilgængelige for dem.</li>
 <li><strong>Dine credits.</strong> Arbejde, de udfører med Think4Ever AI, bruger af din kontos credits.</li>
@@ -286,7 +288,7 @@ hideThumbnail: true
 </span>
 </summary>
 <div class="p-4 text-gray-600 border-t border-gray-100">
-<p>Nej. Kun kontoejeren kan sætte den. For at ændre den skal du redigere brugeren under <strong>Company Users</strong> og indtaste en ny adgangskode.</p>
+<p>Ja. Et nyt medlem vælger selv sin adgangskode ved første login. Glemmer de den senere, kan den nulstilles med en kode sendt på mail.</p>
 </div>
 </details>
 </div>

@@ -22,6 +22,8 @@ hideThumbnail: true
 </ul>
 
 <p class="mt-4">公司用户适用于您自己的团队：开发人员、设计师、测试人员和业务分析师。如需聘请外部人才，请使用 <a href="/zh/marketplaces/" class="text-blue-600 hover:underline">Think4Ever Marketplace</a>。接受 Marketplace 合同的自由职业者会自动加入同一用户列表，其角色和项目均按合同设定。</p>
+
+<p class="mt-4"><strong>套餐限制。</strong> Think New 包含一名用户。要添加公司用户，需要 Think Big。</p>
 </section>
 
 <section>
@@ -148,7 +150,7 @@ hideThumbnail: true
   <li><strong>Username</strong>（必填）</li>
   <li><strong>Email</strong>（必填）</li>
   <li><strong>First Name</strong> 和 <strong>Last Name</strong></li>
-  <li><strong>Password</strong>（新用户必填）。请通过安全的方式将其告知对方。对方无法自行修改密码。</li>
+  <li><strong>Password</strong>：无需设置。新成员会收到欢迎邮件，并在首次登录时自行选择密码。</li>
   <li><strong>Active</strong>：保持勾选，对方才能登录</li>
   </ul>
 </li>
@@ -191,7 +193,7 @@ hideThumbnail: true
 </div>
 </figure>
 
-<p class="mt-4">在同一对话框中，您还可以更改他们的角色或设置新密码。将密码留空即可保留当前密码。</p>
+<p class="mt-4">在同一个对话框中，您还可以更改其角色。</p>
 
 <p class="mt-4">该用户现在可以看到这些项目，以及他们自己创建的任何项目，并可按其角色的权限在其中工作。</p>
 
@@ -208,7 +210,7 @@ hideThumbnail: true
 <section>
 <h2 class="text-2xl font-bold text-gray-900 mb-4">新用户看到什么</h2>
 <ul class="list-disc pl-6 mt-4 space-y-2">
-<li><strong>他们自己的登录账号。</strong>他们使用您设置的用户名和密码，在 <a href="https://portal.think4ever.com" class="text-blue-600 hover:underline">portal.think4ever.com</a> 登录，与所有 Think4Ever 用户的登录入口相同。他们无法自行修改密码。如需为其设置新密码，请编辑该用户并输入新密码。他们的账户与您的账户相互独立，但隶属于您的公司账户。</li>
+<li><strong>他们自己的登录账号。</strong>他们会收到欢迎邮件，然后在 <a href="https://portal.think4ever.com" class="text-blue-600 hover:underline">portal.think4ever.com</a> 登录，与所有 Think4Ever 用户的登录入口相同，使用用户名和首次登录时选择的密码。他们的账户与您的账户相互独立，但隶属于您的公司账户。</li>
 <li><strong>只有他们的项目。</strong>他们的项目列表只显示您授权的项目，以及他们自己创建的任何项目。</li>
 <li><strong>只有他们的权限。</strong>超出其角色范围的功能对他们不可用。</li>
 <li><strong>使用您的积分。</strong>他们使用 Think4Ever AI 所做的工作会消耗您账户的积分。</li>
@@ -286,7 +288,7 @@ hideThumbnail: true
 </span>
 </summary>
 <div class="p-4 text-gray-600 border-t border-gray-100">
-<p>不可以。只有账户所有者可以设置。如需修改，请在 <strong>Company Users</strong> 上编辑该用户并输入新密码。</p>
+<p>可以。新成员在首次登录时自行选择密码。如果之后忘记，可以通过邮件发送的验证码重置。</p>
 </div>
 </details>
 </div>

@@ -104,7 +104,7 @@ image: "/images/blog/ideas-integrated-systems-thumbnail.jpg"
 <div class="h-px bg-gray-100 my-8"></div>
 
 <section>
-<h2 class="text-2xl font-bold text-gray-900 mb-4">6. Esettanulmány: digitális banki és fizetési hálózatok</h2>
+<h2 class="text-2xl font-bold text-gray-900 mb-4">6. Esettanulmány: biztosítási kötvény- és kárkezelő platform</h2>
 <p><strong>A kihívás:</strong> Egy globális biztosítótársaság átfogó, ügyfelek felé forduló kötvénykiállítási és kárkezelési alkalmazást épít, amely több országban támogatja a biztosítási üzletet.</p>
 
 <h3 class="text-xl font-bold text-gray-900 mt-8 mb-4">A Think4Ever megközelítése:</h3>

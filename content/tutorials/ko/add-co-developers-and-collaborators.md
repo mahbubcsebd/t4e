@@ -22,6 +22,8 @@ hideThumbnail: true
 </ul>
 
 <p class="mt-4">개발자, 디자이너, 테스터, 비즈니스 분석가 같은 내부 팀원에게는 회사 사용자를 활용하세요. 외부 인재를 채용하려면 <a href="/ko/marketplaces/" class="text-blue-600 hover:underline">Think4Ever Marketplace</a>를 이용하세요. Marketplace 계약을 수락한 프리랜서는 계약서에 설정된 역할 및 프로젝트와 함께 이 동일한 사용자 목록에 자동으로 추가됩니다.</p>
+
+<p class="mt-4"><strong>요금제 한도.</strong> Think New에는 사용자 1명이 포함됩니다. 회사 사용자를 추가하려면 Think Big이 필요합니다.</p>
 </section>
 
 <section>
@@ -148,7 +150,7 @@ hideThumbnail: true
   <li><strong>Username</strong> (필수)</li>
   <li><strong>Email</strong> (필수)</li>
   <li><strong>First Name</strong> 및 <strong>Last Name</strong></li>
-  <li><strong>Password</strong> (신규 사용자 필수). 당사자에게 안전한 방법으로 전달하세요. 사용자가 직접 변경할 수는 없습니다.</li>
+  <li><strong>Password</strong>: 설정할 필요가 없습니다. 새 멤버는 환영 이메일을 받고 첫 로그인 때 직접 비밀번호를 선택합니다.</li>
   <li><strong>Active</strong>: 로그인할 수 있도록 체크 상태 유지</li>
   </ul>
 </li>
@@ -191,7 +193,7 @@ hideThumbnail: true
 </div>
 </figure>
 
-<p class="mt-4">같은 대화상자에서 역할을 바꾸거나 새 비밀번호를 설정할 수도 있습니다. 기존 비밀번호를 유지하려면 비밀번호 입력란을 비워 두세요.</p>
+<p class="mt-4">같은 대화 상자에서 역할도 변경할 수 있습니다.</p>
 
 <p class="mt-4">이제 사용자는 해당 프로젝트들과 자신이 새로 생성하는 프로젝트를 볼 수 있으며, 부여된 역할 권한 범위 내에서 작업할 수 있습니다.</p>
 
@@ -208,7 +210,7 @@ hideThumbnail: true
 <section>
 <h2 class="text-2xl font-bold text-gray-900 mb-4">새 사용자에게 보이는 화면</h2>
 <ul class="list-disc pl-6 mt-4 space-y-2">
-<li><strong>고유 로그인.</strong> 모든 Think4Ever 사용자와 똑같이 <a href="https://portal.think4ever.com" class="text-blue-600 hover:underline">portal.think4ever.com</a>에서 여러분이 지정한 사용자명과 비밀번호로 로그인합니다. 사용자가 비밀번호를 직접 바꿀 수는 없으므로 새 비밀번호를 주려면 사용자를 편집해 새 비밀번호를 입력해 주세요. 계정은 여러분의 계정과 분리되어 있지만 여러분의 회사 계정 아래에 소속됩니다.</li>
+<li><strong>고유 로그인.</strong> 환영 이메일을 받은 뒤 다른 모든 Think4Ever 사용자와 같은 <a href="https://portal.think4ever.com" class="text-blue-600 hover:underline">portal.think4ever.com</a>에서 사용자 이름과 첫 로그인 때 선택한 비밀번호로 로그인합니다. 계정은 귀하의 계정과 별개이지만 회사 계정 아래에 속합니다.</li>
 <li><strong>허용된 프로젝트만 표시.</strong> 프로젝트 목록에는 여러분이 허용한 프로젝트와 본인이 직접 만든 프로젝트만 나타납니다.</li>
 <li><strong>부여된 권한만 사용 가능.</strong> 역할 범위를 벗어난 기능은 표시되거나 사용할 수 없습니다.</li>
 <li><strong>회사 크레딧 사용.</strong> Think4Ever AI로 수행하는 작업은 여러분 계정의 크레딧을 사용합니다.</li>
@@ -286,7 +288,7 @@ hideThumbnail: true
 </span>
 </summary>
 <div class="p-4 text-gray-600 border-t border-gray-100">
-<p>아니요. 계정 소유자만 비밀번호를 설정할 수 있습니다. 변경하려면 <strong>Company Users</strong>에서 해당 사용자를 편집하고 새 비밀번호를 입력하세요.</p>
+<p>예. 새 멤버는 첫 로그인 때 직접 비밀번호를 선택합니다. 나중에 잊어버리면 이메일로 받은 코드로 재설정할 수 있습니다.</p>
 </div>
 </details>
 </div>

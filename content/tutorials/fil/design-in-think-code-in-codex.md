@@ -155,8 +155,8 @@ args = [
 </div>
 
 <ol class="list-decimal pl-6 mt-4 space-y-4" start="4">
-<li>I-save ang file at i-restart ang Codex. Mag-lo-load ang mga think4ever tool sa bagong session.</li>
-<li>Suriin ang koneksyon: hilingin sa Codex na ilista ang mga think4ever tool nito, o pangalanan ang aktibo mong proyekto.</li>
+<li>I-save ang file at i-restart ang Codex. Mag-lo-load ang mga Think4Ever tool sa bagong session.</li>
+<li>Suriin ang koneksyon: hilingin sa Codex na ilista ang mga Think4Ever tool nito, o pangalanan ang aktibo mong proyekto.</li>
 </ol>
 
 <figure class="my-10">
@@ -243,7 +243,7 @@ args = [
 <section>
 <h2 class="text-2xl font-bold text-gray-900 mb-4">Pag-troubleshoot</h2>
 
-<p class="mt-4"><strong>Hindi nakikita ng Codex ang mga think4ever tool.</strong> I-restart ang Codex pagkatapos baguhin ang <code>config.toml</code>. Kung hindi magsimula ang bridge, tiyaking naka-install ang Node.js at npx.</p>
+<p class="mt-4"><strong>Hindi nakikita ng Codex ang mga Think4Ever tool.</strong> I-restart ang Codex pagkatapos baguhin ang <code>config.toml</code>. Kung hindi magsimula ang bridge, tiyaking naka-install ang Node.js at npx.</p>
 
 <p class="mt-4"><strong>Mga authentication error.</strong> Gumawa ng bagong token sa Think4Ever, palitan ang luma sa <code>config.toml</code>, at i-restart ang Codex. Bawiin ang anumang token na nailantad.</p>
 

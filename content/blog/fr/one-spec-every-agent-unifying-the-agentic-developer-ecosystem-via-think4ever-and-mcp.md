@@ -78,7 +78,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 <p>Les agents de codage sont entièrement limités par leur fenêtre de contexte. Think4Ever stocke le plan produit comme une structure permanente lisible par machine englobant concepts, contrats de conception, flux utilisateur, règles métier nommées, ERD, contrats d'API, maquettes UI et matrices de rôles et d'accès. Comme chaque outil de l'environnement se connecte à cette même spécification via MCP, la dépendance à un outil unique disparaît.</p>
 <div class="bg-blue-50/50 border-l-4 border-primary p-4 rounded-r-xl my-4">
 <span class="block text-[10px] font-bold text-primary uppercase tracking-wider mb-1">Modèle de prompt standard d'interopérabilité client</span>
-<p class="text-sm italic text-gray-700">« Lis le concept think4ever actif avant toute autre action, et considère-le comme la source de vérité pour cette session. »</p>
+<p class="text-sm italic text-gray-700">« Lis le concept Think4Ever actif avant toute autre action, et considère-le comme la source de vérité pour cette session. »</p>
 </div>
 </div>
 
@@ -87,7 +87,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 <p>Les développeurs ne perdent plus les 20 premières minutes de chaque session à redécrire modèles de données, points de terminaison ou règles de conception à leurs assistants. Le client récupère ces paramètres par programmation au démarrage.</p>
 <div class="bg-blue-50/50 border-l-4 border-primary p-4 rounded-r-xl my-4">
 <span class="block text-[10px] font-bold text-primary uppercase tracking-wider mb-1">Modèle de prompt standard d'interopérabilité client</span>
-<p class="text-sm italic text-gray-700">« Charge le contexte de mon projet depuis think4ever — concept, objets de données, contrats d'API et règles de conception — au lieu de me demander de le décrire. »</p>
+<p class="text-sm italic text-gray-700">« Charge le contexte de mon projet depuis Think4Ever — concept, objets de données, contrats d'API et règles de conception — au lieu de me demander de le décrire. »</p>
 </div>
 </div>
 
@@ -96,7 +96,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 <p>Le cycle de vie des tâches est unifié entre tous les outils. Les sous-agents peuvent lister, prendre en charge, mettre à jour et clôturer les tâches du projet nativement depuis n'importe quelle interface connectée, gardant l'avancement de l'équipe parfaitement synchronisé que le développeur travaille dans un terminal ou un IDE visuel.</p>
 <div class="bg-blue-50/50 border-l-4 border-primary p-4 rounded-r-xl my-4">
 <span class="block text-[10px] font-bold text-primary uppercase tracking-wider mb-1">Modèle de prompt standard d'interopérabilité client</span>
-<p class="text-sm italic text-gray-700">« Liste mes tâches think4ever ouvertes et commence par la plus prioritaire. »</p>
+<p class="text-sm italic text-gray-700">« Liste mes tâches Think4Ever ouvertes et commence par la plus prioritaire. »</p>
 </div>
 </div>
 
@@ -105,7 +105,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 <p>Lorsque des tests locaux échouent ou que des bugs surviennent en cours de session, l'agent exécutant sollicite directement la passerelle MCP pour enregistrer un ticket doté du contexte architectural complet, évitant que les journaux de débogage ne s'évaporent à la fermeture du chat.</p>
 <div class="bg-blue-50/50 border-l-4 border-primary p-4 rounded-r-xl my-4">
 <span class="block text-[10px] font-bold text-primary uppercase tracking-wider mb-1">Modèle de prompt standard d'interopérabilité client</span>
-<p class="text-sm italic text-gray-700">« Crée un ticket think4ever pour ce test en échec avec la trace d'appels et ton analyse de cause racine. »</p>
+<p class="text-sm italic text-gray-700">« Crée un ticket Think4Ever pour ce test en échec avec la trace d'appels et ton analyse de cause racine. »</p>
 </div>
 </div>
 
@@ -114,7 +114,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 <p>Lorsqu'un ingénieur réalise une refonte structurelle, l'agent ne met pas seulement à jour les fichiers locaux — il actualise aussi les plans sous-jacents dans Think4Ever, garantissant que la documentation suit dynamiquement l'évolution du code.</p>
 <div class="bg-blue-50/50 border-l-4 border-primary p-4 rounded-r-xl my-4">
 <span class="block text-[10px] font-bold text-primary uppercase tracking-wider mb-1">Modèle de prompt standard d'interopérabilité client</span>
-<p class="text-sm italic text-gray-700">« J'ai scindé le module de facturation en deux — mets à jour le concept et les exigences think4ever en conséquence. »</p>
+<p class="text-sm italic text-gray-700">« J'ai scindé le module de facturation en deux — mets à jour le concept et les exigences Think4Ever en conséquence. »</p>
 </div>
 </div>
 
@@ -123,7 +123,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 <p>La connaissance produit demeure dans Think4Ever au lieu d'être dispersée dans des historiques de discussion propres à chaque fournisseur. Les équipes d'ingénierie peuvent changer de pile d'agents en plein projet sans perdre leur élan contextuel.</p>
 <div class="bg-blue-50/50 border-l-4 border-primary p-4 rounded-r-xl my-4">
 <span class="block text-[10px] font-bold text-primary uppercase tracking-wider mb-1">Modèle de prompt standard d'interopérabilité client</span>
-<p class="text-sm italic text-gray-700">« Tu découvres ce projet — lis tout dans think4ever et poursuis là où l'agent précédent s'est arrêté. »</p>
+<p class="text-sm italic text-gray-700">« Tu découvres ce projet — lis tout dans Think4Ever et poursuis là où l'agent précédent s'est arrêté. »</p>
 </div>
 </div>
 </div>

@@ -271,7 +271,7 @@ hideThumbnail: true
 
 <ol class="list-decimal pl-6 mt-4 space-y-4">
 <li>Натиснете бутона <strong>Dev Mode</strong>.</li>
-<li>В прозореца <strong>What's next?</strong> натиснете <strong>Develop the app</strong> и изберете <strong>think4ever Agents</strong>. Можете също да предадете дизайна към Claude Code, Cursor или Codex чрез Think MCP Server.</li>
+<li>В прозореца <strong>What's next?</strong> натиснете <strong>Develop the app</strong> и изберете <strong>Think4Ever Agents</strong>. Можете също да предадете дизайна към Claude Code, Cursor или Codex чрез Think MCP Server.</li>
 </ol>
 
 <figure class="my-10">
@@ -548,7 +548,7 @@ hideThumbnail: true
 </span>
 </summary>
 <div class="p-4 text-gray-600 border-t border-gray-100">
-<p>Няма такса за платформата. Think Free е $0 и включва 500 кредита, един проект, като използвате собствен ИИ ключ. Ако премествате повече от едно приложение, пакетите с кредити Think New започват от $25 за 500 кредита, с неограничен брой проекти, и плащате само за това, което използвате.</p>
+<p>Няма такса за платформата. Think Free е $0 и включва 500 кредита, един проект, като използвате собствен ИИ ключ. Ако премествате повече от едно приложение, пакетите с кредити Think New започват от $25 за 500 кредита, с до 10 проекта, и плащате само за това, което използвате.</p>
 </div>
 </details>
 

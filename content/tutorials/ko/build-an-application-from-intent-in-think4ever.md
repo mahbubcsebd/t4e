@@ -187,7 +187,7 @@ description: "비즈니스 성과와 의도에서 출발해 Think4Ever가 이를
 </thead>
 <tbody class="divide-y divide-gray-200">
 <tr>
-<td class="py-3 px-4 text-gray-800 border-r border-gray-200">think4ever Agents</td>
+<td class="py-3 px-4 text-gray-800 border-r border-gray-200">Think4Ever Agents</td>
 <td class="py-3 px-4 text-gray-800 border-r border-gray-200">Think4Ever 에이전트가 플랫폼에서 전체 앱(데이터베이스, 서비스 및 UI)을 구축한 뒤 실행하고 테스트합니다</td>
 <td class="py-3 px-4 text-gray-800">Think4Ever 크레딧</td>
 </tr>
@@ -220,7 +220,7 @@ description: "비즈니스 성과와 의도에서 출발해 Think4Ever가 이를
 </div>
 </figure>
 
-<p class="mt-4">이 단계의 나머지 부분에서는 <strong>think4ever Agents</strong>를 사용합니다.</p>
+<p class="mt-4">이 단계의 나머지 부분에서는 <strong>Think4Ever Agents</strong>를 사용합니다.</p>
 
 <h3 class="text-xl font-bold text-gray-900 mb-3 mt-8">빌드 계획 세우기</h3>
 <ol class="list-decimal pl-6 space-y-4">

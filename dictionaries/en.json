@@ -111,12 +111,12 @@
     "startFree": "Start free",
     "docsMenu": {
       "onboardingTitle": "Customer Onboarding",
-      "onboardingDesc": "1 - Get Started with Think4ever.",
-      "designerTitle": "Think4ever Designer",
+      "onboardingDesc": "1 - Get Started with Think4Ever.",
+      "designerTitle": "Think4Ever Designer",
       "designerDesc": "7 - Learn how to map systems.",
       "workspaceTitle": "Customer Workspace",
       "workspaceDesc": "2 - Managing your Workspace",
-      "developerTitle": "Think4ever Developer",
+      "developerTitle": "Think4Ever Developer",
       "developerDesc": "8 - Technical guide for developers.",
       "createProjectTitle": "Build a New Project",
       "createProjectDesc": "3 - Create your new project.",
@@ -128,7 +128,7 @@
       "apiDesc": "11 - Programmatically manage tokens.",
       "productionHardeningTitle": "Production Hardening",
       "productionHardeningDesc": "5 - Assess your project's production readiness.",
-      "portalTitle": "Think4ever Portal",
+      "portalTitle": "Think4Ever Portal",
       "portalDesc": "12 - Manage your team dashboard",
       "marketplaceTitle": "Marketplace",
       "marketplaceDesc": "6 - Find freelancers, hire, or get hired.",
@@ -183,11 +183,11 @@
       },
       "moveRocketApp": {
         "title": "Move Your Rocket App to Think4Ever",
-        "desc": "Bring your Rocket code and publish it before Dec 31"
+        "desc": "Bring your Rocket code and publish it by 2026-12-31"
       },
       "moveAnythingApp": {
         "title": "Move Your Anything App to Think4Ever",
-        "desc": "Bring your Anything app and its Postgres records over"
+        "desc": "Bring your Anything app and its Postgres records over by 2027-01-04"
       },
       "postQuantumMigration": {
         "title": "Post-Quantum Security Migration",
@@ -203,6 +203,7 @@
     "titlePrefix": "Understand the system. ",
     "titleHighlight": "Change it with confidence.",
     "subtitle": "Spec-driven development from a living blueprint: turn a codebase into a shared, reviewable system map in minutes, then keep every change aligned with business intent.",
+    "intro": "A living blueprint is your software's architecture diagram and specification in one place. Your team reviews it, and your coding agents build from it. That is spec-driven development: agree on what the system must do, then write the code.",
     "ctaPrimary": "Analyze a project →",
     "ctaSecondary": "Watch the demo ↗",
     "micro": "No credit card · Keep your existing coding tools",
@@ -213,7 +214,7 @@
     "cardOneBlueprintTag": "LIVING BLUEPRINT",
     "cardOneBlueprintName": "The connected system",
     "cardTwoBadge": "DESIGN → CODE",
-    "cardTwoTitle": "Build systems faithful to business intent.",
+    "cardTwoTitle": "Spec-driven development, faithful to business intent.",
     "cardTwoIntentTag": "APPROVED OBJECTIVE",
     "cardTwoIntentName": "Refunds remain reviewable and customer-visible.",
     "cardTwoImplTag": "IMPLEMENTATION",
@@ -260,7 +261,8 @@
     "persp4Title": "Services, APIs and information flows",
     "centerTag": "LIVING BLUEPRINT",
     "centerTitle": "Shared context that stays with the system.",
-    "titleHighlight": "Every perspective.",
+    "titleHighlight": "Every perspective."
+,
     "carousel": [
       { "title": "Screens & Navigation", "description": "Every screen of your application on one visual map, with the navigation paths between them. Click any screen later to refine it or design its UI." },
       { "title": "Business Flows", "description": "Step-by-step flows showing how work moves through your app — bookings, approvals, escalations — so everyone agrees on the process before it is built." },
@@ -371,7 +373,7 @@
     "heroMicro": "No credit card · Keep your editor, stack and coding tools",
     "twoWaysEyebrow": "Two ways in",
     "twoWaysTitle": "Start from code or intent.",
-    "twoWaysSubtitle": "Both paths converge on one living blueprint: shared context for people and coding agents.",
+    "twoWaysSubtitle": "Both paths lead to one living blueprint: your system's architecture diagram and specification in one place, shared by people and coding agents.",
     "explorePath1": "Explore Code to Design",
     "explorePath2": "Explore Design to Code",
     "path1Tag": "Code → Design",
@@ -416,13 +418,13 @@
     "metaTitle": "Architecture Diagrams From Code: Visualize Any Codebase",
     "metaDesc": "Import a repo and get an always-current map of its architecture, dependencies, workflows and business rules. Understand any codebase in minutes.",
     "heroEyebrow": "Code → Design",
-    "heroTitlePrefix": "Understand and visualize any codebase ",
+    "heroTitlePrefix": "Visualize any codebase with architecture diagrams, ",
     "heroTitleHighlight": "in minutes.",
-    "heroSubtitle": "Generate architecture diagrams from code: turn files into a shared system map—architecture, workflows, dependencies and business rules—before anyone changes the code.",
+    "heroSubtitle": "Turn your code into architecture diagrams, along with a map of its workflows, dependencies and business rules. Your team can review the whole system before anyone changes the code.",
     "heroCtaPrimary": "Start free →",
     "heroCtaSecondary": "Watch product demo ↗",
     "seeSystemEyebrow": "See the system",
-    "seeSystemTitle": "See the system as living architecture diagrams, not another code summary.",
+    "seeSystemTitle": "Architecture diagrams of the whole system, not another code summary.",
     "seeSystemSubtitle": "Think4Ever connects the structure and behavior scattered across the repository into one reviewable model.",
     "seeSystemLinkText": "Learn what effective codebase visualization should show",
     "seeSystemList": [
@@ -458,9 +460,9 @@
     "metaTitle": "Spec-Driven Development for Claude Code, Codex and Cursor",
     "metaDesc": "Turn approved business intent into a living spec, then build with Think4Ever or your own coding agent through Think MCP.",
     "heroEyebrow": "Design → Code",
-    "heroTitlePrefix": "Turn approved intent into ",
+    "heroTitlePrefix": "Spec-driven development: turn approved intent into ",
     "heroTitleHighlight": "coherent implementation.",
-    "heroSubtitle": "Spec-driven development for teams: define what must be true, review it with the people who own it, then build with shared context.",
+    "heroSubtitle": "Spec-driven development means agreeing on what the software must do before writing the code. In Think4Ever, you define the rules and review them with the people who own them. Then you build with Claude Code, Codex, Cursor or another MCP-compatible coding agent.",
     "heroCtaPrimary": "Start free →",
     "heroCtaSecondary": "Watch product demo ↗",
     "coherenceEyebrow": "Coherence",
@@ -497,6 +499,7 @@
     "heroCtaSecondary": "View integration guides ↗",
     "chooseEyebrow": "Choose the connection",
     "chooseTitle": "Context should outlive the agent session.",
+    "guidesTitle": "Setup guides",
     "card1Tag": "Think MCP",
     "card1Title": "System context through MCP",
     "card1Desc": "Expose the reviewed blueprint to supported MCP clients before they plan or change code.",
@@ -1121,6 +1124,18 @@
       {
         "q": "How do I evaluate security and deployment requirements?",
         "a": "Repository access, model-provider data flows and deployment requirements vary by environment. Review the Trust & Security overview for enterprise details."
+      },
+      {
+        "q": "What does Think4Ever cost?",
+        "a": "There is no subscription. You start free and buy credits in packs only when you need them: Think New packs cost $25 to $100, and Think Big packs cost $180 to $960. Each project you keep uses 90 credits a month, and AI work uses credits as you go. Think Blue is priced for each organization.",
+        "href": "/price/",
+        "linkText": "See pricing and plans"
+      },
+      {
+        "q": "What does the free plan include?",
+        "a": "Think Free costs $0. It includes 500 credits, granted once, and one project, and you bring your own AI key. When you need more, move to Think New (1 user, up to 10 projects) or Think Big (up to 25 users and 25 projects).",
+        "href": "/price/",
+        "linkText": "See pricing and plans"
       }
     ],
     "ctaTitle": "Start with one real project.",
@@ -1834,12 +1849,12 @@
     "note": "Free plan with 500 credits. No credit card."
   },
   "whatsNewPage": {
-    "metaTitle": "What's new in think4ever | Think4Ever",
-    "metaDesc": "Everything think4ever has learned since September 2025, month by month: 202 new features for planning, designing, building and sharing software with AI.",
+    "metaTitle": "What's new in Think4Ever | Think4Ever",
+    "metaDesc": "Everything Think4Ever has learned since September 2025, month by month: 202 new features for planning, designing, building and sharing software with AI.",
     "eyebrow": "September 2025 – December 2026",
     "titleLine1": "What's new",
     "titleLine2Prefix": "in ",
-    "lead": "Tried think4ever before? Here is everything it has learned since, month by month, in plain words.",
+    "lead": "Tried Think4Ever before? Here is everything it has learned since, month by month, in plain words.",
     "seeLatest": "See the latest",
     "downloadPdf": "Download as PDF",
     "chartAria": "New features per month",

@@ -22,6 +22,8 @@ hideThumbnail: true
 </ul>
 
 <p class="mt-4">Hãy dùng người dùng công ty cho đội ngũ nội bộ của quý vị: lập trình viên, nhà thiết kế, kiểm thử viên và chuyên viên phân tích nghiệp vụ. Để thuê nhân sự bên ngoài, hãy dùng <a href="/vi/marketplaces/" class="text-blue-600 hover:underline">Think4Ever Marketplace</a>. Khi một freelancer chấp nhận hợp đồng trên Marketplace, họ sẽ tự động được thêm vào cùng danh sách người dùng này với đúng vai trò và các dự án đã thỏa thuận trong hợp đồng.</p>
+
+<p class="mt-4"><strong>Giới hạn gói.</strong> Think New gồm một người dùng. Để thêm người dùng công ty, quý vị cần Think Big.</p>
 </section>
 
 <section>
@@ -148,7 +150,7 @@ hideThumbnail: true
   <li><strong>Username</strong> (bắt buộc)</li>
   <li><strong>Email</strong> (bắt buộc)</li>
   <li><strong>First Name</strong> và <strong>Last Name</strong></li>
-  <li><strong>Password</strong> (bắt buộc đối với người dùng mới). Hãy chia sẻ mật khẩu này với họ qua kênh bảo mật. Họ không thể tự đổi mật khẩu.</li>
+  <li><strong>Password</strong>: quý vị không cần đặt mật khẩu. Thành viên mới nhận email chào mừng và tự chọn mật khẩu ở lần đăng nhập đầu tiên.</li>
   <li><strong>Active</strong>: giữ đánh dấu để họ có thể đăng nhập</li>
   </ul>
 </li>
@@ -191,7 +193,7 @@ hideThumbnail: true
 </div>
 </figure>
 
-<p class="mt-4">Trong cùng hộp thoại này, quý vị cũng có thể thay đổi vai trò hoặc đặt mật khẩu mới cho họ. Để trống ô mật khẩu nếu muốn giữ nguyên mật khẩu hiện tại.</p>
+<p class="mt-4">Trong cùng hộp thoại, quý vị cũng có thể thay đổi vai trò của họ.</p>
 
 <p class="mt-4">Lúc này người dùng sẽ thấy các dự án đó cùng mọi dự án do chính họ tạo, và có thể làm việc bên trong theo đúng quyền hạn từ các vai trò của họ.</p>
 
@@ -208,7 +210,7 @@ hideThumbnail: true
 <section>
 <h2 class="text-2xl font-bold text-gray-900 mb-4">Những gì người dùng mới nhìn thấy</h2>
 <ul class="list-disc pl-6 mt-4 space-y-2">
-<li><strong>Đăng nhập riêng.</strong> Họ đăng nhập tại <a href="https://portal.think4ever.com" class="text-blue-600 hover:underline">portal.think4ever.com</a>, cùng địa chỉ với mọi người dùng Think4Ever khác, bằng tên đăng nhập và mật khẩu quý vị đã đặt. Họ không thể tự đổi mật khẩu. Để cấp mật khẩu mới cho họ, hãy chỉnh sửa người dùng và nhập mật khẩu mới. Tài khoản của họ tách biệt với tài khoản của quý vị, nhưng trực thuộc tài khoản công ty của quý vị.</li>
+<li><strong>Đăng nhập riêng.</strong> Họ nhận email chào mừng, sau đó đăng nhập tại <a href="https://portal.think4ever.com" class="text-blue-600 hover:underline">portal.think4ever.com</a>, cùng nơi với mọi người dùng Think4Ever, bằng tên người dùng và mật khẩu đã chọn ở lần đăng nhập đầu tiên. Tài khoản của họ tách biệt với tài khoản của quý vị, nhưng nằm dưới tài khoản công ty của quý vị.</li>
 <li><strong>Chỉ thấy dự án của họ.</strong> Danh sách dự án của họ chỉ hiển thị những dự án quý vị đã cấp quyền và những dự án do chính họ tạo.</li>
 <li><strong>Chỉ có quyền hạn của họ.</strong> Các tính năng nằm ngoài vai trò của họ sẽ không khả dụng đối với họ.</li>
 <li><strong>Dùng credit của quý vị.</strong> Công việc họ thực hiện với Think4Ever AI sẽ sử dụng credit của tài khoản quý vị.</li>
@@ -286,7 +288,7 @@ hideThumbnail: true
 </span>
 </summary>
 <div class="p-4 text-gray-600 border-t border-gray-100">
-<p>Không. Chỉ chủ tài khoản mới có thể đặt mật khẩu. Để thay đổi, hãy chỉnh sửa người dùng trong mục <strong>Company Users</strong> và nhập mật khẩu mới.</p>
+<p>Có. Thành viên mới tự chọn mật khẩu ở lần đăng nhập đầu tiên. Nếu sau này quên, họ có thể đặt lại bằng mã gửi qua email.</p>
 </div>
 </details>
 </div>

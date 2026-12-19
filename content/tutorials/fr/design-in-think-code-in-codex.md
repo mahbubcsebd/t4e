@@ -155,8 +155,8 @@ args = [
 </div>
 
 <ol class="list-decimal pl-6 mt-4 space-y-4" start="4">
-<li>Enregistrez le fichier et redémarrez Codex. Les outils think4ever se chargent dans la nouvelle session.</li>
-<li>Vérifiez la connexion : demandez à Codex de lister ses outils think4ever ou de nommer votre projet actif.</li>
+<li>Enregistrez le fichier et redémarrez Codex. Les outils Think4Ever se chargent dans la nouvelle session.</li>
+<li>Vérifiez la connexion : demandez à Codex de lister ses outils Think4Ever ou de nommer votre projet actif.</li>
 </ol>
 
 <figure class="my-10">
@@ -243,7 +243,7 @@ args = [
 <section>
 <h2 class="text-2xl font-bold text-gray-900 mb-4">Dépannage</h2>
 
-<p class="mt-4"><strong>Codex ne voit pas les outils think4ever.</strong> Redémarrez Codex après avoir modifié <code>config.toml</code>. Si le pont ne démarre pas, vérifiez que Node.js et npx sont installés.</p>
+<p class="mt-4"><strong>Codex ne voit pas les outils Think4Ever.</strong> Redémarrez Codex après avoir modifié <code>config.toml</code>. Si le pont ne démarre pas, vérifiez que Node.js et npx sont installés.</p>
 
 <p class="mt-4"><strong>Erreurs d'authentification.</strong> Créez un nouveau jeton dans Think4Ever, remplacez l'ancien dans <code>config.toml</code> et redémarrez Codex. Révoquez tout jeton exposé.</p>
 

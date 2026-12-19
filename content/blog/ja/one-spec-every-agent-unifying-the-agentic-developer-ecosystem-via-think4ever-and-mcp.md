@@ -321,7 +321,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 <h2 class="text-2xl font-bold text-gray-900 mb-4">さらに詳しく</h2>
 <p>プラットフォームの詳細を知りたい方は、製品情報、ドキュメント、チームへの直接のお問い合わせ窓口として、以下のThink4Everリソースをご活用ください。</p>
 <ul class="list-disc pl-5 space-y-3 mt-4">
-<li><strong><a href="https://portal.think4ever.com" class="text-primary hover:underline">早期アクセスを取得</a></strong> – 無料トライアルと月額サブスクリプション。</li>
+<li><strong><a href="https://portal.think4ever.com" class="text-primary hover:underline">早期アクセスを取得</a></strong> – 無料で開始、サブスクリプション不要。</li>
 <li><strong><a href="/ja/" class="text-primary hover:underline">Think4Ever ホームページ</a></strong> – 会社概要とプラットフォーム紹介。</li>
 <li><strong><a href="https://think4ever.com/docs/" class="text-primary hover:underline">ドキュメント</a></strong> – 製品ドキュメントと実装リソース。</li>
 <li><strong><a href="/ja/faq" class="text-primary hover:underline">よくある質問（FAQ）</a></strong> – 製品およびプラットフォームに関する一般的な質問と回答。</li>

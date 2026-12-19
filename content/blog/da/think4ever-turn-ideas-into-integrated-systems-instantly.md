@@ -102,7 +102,7 @@ image: "/images/blog/ideas-integrated-systems-thumbnail.jpg"
 <div class="h-px bg-gray-100 my-8"></div>
 
 <section>
-<h2 class="text-2xl font-bold text-gray-900 mb-4">6. Casestudie: Digital bankdrift & betalingsnetværk</h2>
+<h2 class="text-2xl font-bold text-gray-900 mb-4">6. Casestudie: Forsikrings- og skadeplatform</h2>
 <p><strong>Udfordringen:</strong> Et globalt forsikringsselskab skulle bygge en omfattende kundevendt applikation til policeoprettelse og skadebehandling på tværs af flere lande.</p>
 
 <h3 class="text-xl font-bold text-gray-900 mt-8 mb-4">Think4Ever-tilgangen:</h3>

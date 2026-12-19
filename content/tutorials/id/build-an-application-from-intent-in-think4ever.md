@@ -187,7 +187,7 @@ description: "Pelajari cara memulai dari hasil bisnis dan biarkan Think4Ever men
 </thead>
 <tbody class="divide-y divide-gray-200">
 <tr>
-<td class="py-3 px-4 text-gray-800 border-r border-gray-200">Agen think4ever</td>
+<td class="py-3 px-4 text-gray-800 border-r border-gray-200">Agen Think4Ever</td>
 <td class="py-3 px-4 text-gray-800 border-r border-gray-200">Agen Think4Ever membangun seluruh aplikasi di platform (database, layanan, dan UI), lalu menjalankan dan mengujinya untuk Anda</td>
 <td class="py-3 px-4 text-gray-800">Kredit Think4Ever</td>
 </tr>
@@ -220,7 +220,7 @@ description: "Pelajari cara memulai dari hasil bisnis dan biarkan Think4Ever men
 </div>
 </figure>
 
-<p class="mt-4">Sisa langkah ini menggunakan <strong>agen think4ever</strong>.</p>
+<p class="mt-4">Sisa langkah ini menggunakan <strong>agen Think4Ever</strong>.</p>
 
 <h3 class="text-xl font-bold text-gray-900 mb-3 mt-8">Rencanakan build</h3>
 <ol class="list-decimal pl-6 space-y-4">

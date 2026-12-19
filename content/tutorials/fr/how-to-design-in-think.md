@@ -86,7 +86,7 @@ hideThumbnail: true
 </figure>
 
 <ol class="list-decimal pl-6 mt-4 space-y-4" start="5">
-<li>Collez la commande dans votre terminal, ou directement dans Claude Code et laissez-le l'exécuter. Claude Code confirme que le serveur MCP think4ever est ajouté et connecté.</li>
+<li>Collez la commande dans votre terminal, ou directement dans Claude Code et laissez-le l'exécuter. Claude Code confirme que le serveur MCP Think4Ever est ajouté et connecté.</li>
 </ol>
 
 <figure class="my-10">
@@ -174,7 +174,7 @@ hideThumbnail: true
 </table>
 </div>
 
-<p class="mt-4">Claude Code peut utiliser ses propres noms pour ces options. Dans la démonstration, il les a appelées « Develop inside think4ever » (scénario 1), « Develop locally with me » (scénario 2) et « Hybrid » (scénario 3).</p>
+<p class="mt-4">Claude Code peut utiliser ses propres noms pour ces options. Dans la démonstration, il les a appelées « Develop inside Think4Ever » (scénario 1), « Develop locally with me » (scénario 2) et « Hybrid » (scénario 3).</p>
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
@@ -184,7 +184,7 @@ hideThumbnail: true
 
 <p class="mt-4"><strong>Recommandé : scénario 3.</strong> Claude Code réalise le développement sur votre propre abonnement, et Think4Ever conserve la conception, l'application hébergée et sa base de données au même endroit partagé par votre équipe.</p>
 
-<p class="mt-4">Pour le scénario 3, Claude Code vous demande ensuite <strong>comment le code doit être construit dans Think4Ever</strong>. Choisissez <strong>I write it into think4ever</strong>. Claude Code écrit alors chaque fichier directement dans votre espace de travail Think4Ever. Les autres options confient le codage aux agents Think4Ever, ce qui correspond au scénario 1 et consomme des crédits IA Think4Ever.</p>
+<p class="mt-4">Pour le scénario 3, Claude Code vous demande ensuite <strong>comment le code doit être construit dans Think4Ever</strong>. Choisissez <strong>I write it into Think4Ever</strong>. Claude Code écrit alors chaque fichier directement dans votre espace de travail Think4Ever. Les autres options confient le codage aux agents Think4Ever, ce qui correspond au scénario 1 et consomme des crédits IA Think4Ever.</p>
 
 <p class="mt-4">Si Claude Code commence malgré tout à écrire des fichiers localement, dites-lui <em>« pas localement »</em>. Il vous demande s'il doit supprimer le squelette local et passe à l'écriture dans Think4Ever.</p>
 

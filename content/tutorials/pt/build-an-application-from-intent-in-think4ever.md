@@ -187,7 +187,7 @@ description: "Saiba como partir de um resultado de negócio e transformá-lo em 
 </thead>
 <tbody class="divide-y divide-gray-200">
 <tr>
-<td class="py-3 px-4 text-gray-800 border-r border-gray-200">Agentes think4ever</td>
+<td class="py-3 px-4 text-gray-800 border-r border-gray-200">Agentes Think4Ever</td>
 <td class="py-3 px-4 text-gray-800 border-r border-gray-200">Os agentes da Think4Ever constroem o app completo na plataforma (banco de dados, serviços e UI), executam e testam para você</td>
 <td class="py-3 px-4 text-gray-800">Créditos Think4Ever</td>
 </tr>
@@ -220,7 +220,7 @@ description: "Saiba como partir de um resultado de negócio e transformá-lo em 
 </div>
 </figure>
 
-<p class="mt-4">O restante desta etapa utiliza os <strong>Agentes think4ever</strong>.</p>
+<p class="mt-4">O restante desta etapa utiliza os <strong>Agentes Think4Ever</strong>.</p>
 
 <h3 class="text-xl font-bold text-gray-900 mb-3 mt-8">Planeje a construção</h3>
 <ol class="list-decimal pl-6 space-y-4">

@@ -13,7 +13,7 @@ hideThumbnail: true
 <div class="space-y-8 text-gray-600">
 <section>
 <p>Կոդավորման գործակալին մանրամասն կոնտեքստ տալը, նույնիսկ լրիվ դիզայն, չի նշանակում, որ այն կկառուցի Ձեր նախատեսած հավելվածը։ Այն կկառուցի մի բան, որն աշխատում է, բայց լուռ շեղվում է սպեցիֆիկացիայից։ Մենք սա անվանում ենք spec drift, և գործակալը այն չէ, որ դրա մասին կասի Ձեզ։</p>
-<p class="mt-4">Մենք կառուցեցինք think4ever Gap Analysis-ը՝ մեր ամենանոր հնարավորությունը, դա բռնելու համար։ Ահա, թե ինչ գտավ այն իրական նախագծում։</p>
+<p class="mt-4">Մենք կառուցեցինք Think4Ever Gap Analysis-ը՝ մեր ամենանոր հնարավորությունը, դա բռնելու համար։ Ահա, թե ինչ գտավ այն իրական նախագծում։</p>
 </section>
 
 <section>
@@ -47,8 +47,8 @@ hideThumbnail: true
 </section>
 
 <section>
-<h2 class="text-2xl font-bold text-gray-900 mb-4">Ներկայացնում ենք think4ever Gap Analysis-ը</h2>
-<p>Gap Analysis-ը մեր ամենանոր think4ever հնարավորությունն է։ Այն ցույց է տալիս, թե ինչ է կառուցված և ինչ է դեռ պակասում. համեմատում է Ձեր think4ever դիզայնը Ձեր նախագծի կոդի հետ և տոկոս դնում դրա յուրաքանչյուր մասի վրա։</p>
+<h2 class="text-2xl font-bold text-gray-900 mb-4">Ներկայացնում ենք Think4Ever Gap Analysis-ը</h2>
+<p>Gap Analysis-ը մեր ամենանոր Think4Ever հնարավորությունն է։ Այն ցույց է տալիս, թե ինչ է կառուցված և ինչ է դեռ պակասում. համեմատում է Ձեր Think4Ever դիզայնը Ձեր նախագծի կոդի հետ և տոկոս դնում դրա յուրաքանչյուր մասի վրա։</p>
 <ul class="list-disc pl-6 mt-4 space-y-2">
 <li><strong>Դիզայնի յուրաքանչյուր մաս գնահատվում է.</strong> էկրանները՝ մինչև յուրաքանչյուր դաշտ և կոճակ, բիզնես հոսքերը՝ քայլ առ քայլ, տվյալների օբյեկտները, բիզնես կանոնները, API endpoint-ները, դերերը և այլն։ Կարմիրը՝ հիմնականում բացակայում է, նարնջագույնը՝ մասամբ կառուցված է, կանաչը՝ կառուցված է։</li>
 <li><strong>Յուրաքանչյուր գնահատական ունի պատճառ.</strong> ինչ է գտնվել, ինչ է պակասում, և հենց կոդը՝ նշված բացով։</li>
@@ -62,8 +62,8 @@ hideThumbnail: true
 <p class="rounded-xl bg-[#eaf1ff] px-5 py-4 text-center text-sm font-bold text-[#1b30a7] md:text-base">Դիզայն &rarr; Կառուցում &rarr; Կոդը հետ բերել &rarr; Gap Analysis &rarr; Առաջադրանքներ &rarr; Ուղղում &rarr; Նորից ստուգել</p>
 <ol class="list-decimal pl-6 mt-6 space-y-3">
 <li><strong>Նախագծեք think4ever-ում.</strong> concept, հոսքեր, տվյալներ, կանոններ և UI էկրաններ։</li>
-<li><strong>Կառուցեք</strong> Claude Code-ով՝ MCP-ի վրա, կամ Cursor-ով, Codex-ով կամ think4ever գործակալներով։</li>
-<li><strong>Կոդը հետ բերեք</strong> think4ever և գործարկեք Gap Analysis-ը դիզայնի դեմ։</li>
+<li><strong>Կառուցեք</strong> Claude Code-ով՝ MCP-ի վրա, կամ Cursor-ով, Codex-ով կամ Think4Ever գործակալներով։</li>
+<li><strong>Կոդը հետ բերեք</strong> Think4Ever և գործարկեք Gap Analysis-ը դիզայնի դեմ։</li>
 <li><strong>Ստեղծեք առաջադրանքների ցանկը</strong> գտածոներից։</li>
 <li><strong>Առաջադրանքները հանձնեք Claude Code-ին</strong> ուղղելու համար, ապա ուղղված կոդը հետ բերեք։</li>
 <li><strong>Նորից ստուգեք</strong> և կրկնեք, մինչև կարևոր մասերը կանաչ դառնան։</li>
@@ -109,18 +109,18 @@ hideThumbnail: true
 <h2 class="text-2xl font-bold text-gray-900 mb-4">Եզրակացությունը</h2>
 <p>Մի խնդրեք կոդավորման գործակալին դատել՝ կառուցե՞լ է այն, ինչ նախատեսել եք։ Տվեք նրան դիզայն, ապա չափեք կոդը այդ դիզայնի դեմ՝ ամեն անգամ։</p>
 <p class="mt-4">Կոդավորման գործակալները արագ են և ընդունակ, և MCP-ի վրա դիզայնը նրանց դարձնում է շատ ավելի լավը։ Բայց նույնիսկ լրիվ կոնտեքստով նրանք հուսալիորեն չեն ստեղծում նախատեսված հավելվածը։ Դիզայնը սահմանում է, թե ինչ է նշանակում «ավարտված»։ Gap Analysis-ը չափում է այն, բացերը դարձնում է առաջադրանքներ և փակում է օղակը, մինչև կոդը համապատասխանի դիզայնին։</p>
-<p class="mt-4">Փորձեք think4ever Gap Analysis-ը Ձեր սեփական նախագծի վրա՝ <a href="https://think4ever.com/docs/gap_analysis/" target="_blank" rel="noopener noreferrer" class="text-[#1b30a7] hover:underline font-medium">think4ever.com/docs/gap_analysis/</a></p>
+<p class="mt-4">Փորձեք Think4Ever Gap Analysis-ը Ձեր սեփական նախագծի վրա՝ <a href="https://think4ever.com/docs/gap_analysis/" target="_blank" rel="noopener noreferrer" class="text-[#1b30a7] hover:underline font-medium">think4ever.com/docs/gap_analysis/</a></p>
 </section>
 
 <section>
 <h2 class="text-2xl font-bold text-gray-900 mb-4">Իմանալ ավելին</h2>
 <ul class="list-disc pl-6 space-y-2">
 <li><a href="https://think4ever.com/docs/gap_analysis/" target="_blank" rel="noopener noreferrer" class="text-[#1b30a7] hover:underline font-medium">Gap Analysis-ի փաստաթղթեր</a>. ինչպես գործարկել վերլուծություն, կարդալ արդյունքները և փակել բացերը</li>
-<li><a href="/hy/tutorials/how-to-design-in-think/" class="text-[#1b30a7] hover:underline font-medium">Ուսումնական նյութ. նախագծեք Think-ում, կոդավորեք Claude-ով</a>. միացրեք Claude Code-ը Ձեր think4ever դիզայնին MCP-ով</li>
+<li><a href="/hy/tutorials/how-to-design-in-think/" class="text-[#1b30a7] hover:underline font-medium">Ուսումնական նյութ. նախագծեք Think-ում, կոդավորեք Claude-ով</a>. միացրեք Claude Code-ը Ձեր Think4Ever դիզայնին MCP-ով</li>
 <li><a href="https://think4ever.com/docs/mcp_claude_code/" target="_blank" rel="noopener noreferrer" class="text-[#1b30a7] hover:underline font-medium">Think MCP Claude Code-ի հետ</a>. կարգավորում և գործիքներ</li>
 <li><a href="/hy/blog/white-paper-think-design-redefining-the-ai-coding-harness-for-enterprise-software-development/" class="text-[#1b30a7] hover:underline font-medium">White paper. Think Design, AI կոդավորման հարմարանքի վերաիմաստավորում</a>. ինչու է դիզայնը հարմարանքը</li>
 <li><a href="/hy/blog/architecture-first-agentic-development-with-think4ever/" class="text-[#1b30a7] hover:underline font-medium">Ճարտարապետությունը առաջին տեղում՝ գործակալային մշակում think4ever-ով</a></li>
-<li><a href="/hy/tutorials/design-artifacts-guide/" class="text-[#1b30a7] hover:underline font-medium">Blueprint-ը գործի դրեք</a>. think4ever դիզայնի արտեֆակտների օգտագործումը SDLC-ի ողջ ընթացքում</li>
+<li><a href="/hy/tutorials/design-artifacts-guide/" class="text-[#1b30a7] hover:underline font-medium">Blueprint-ը գործի դրեք</a>. Think4Ever դիզայնի արտեֆակտների օգտագործումը SDLC-ի ողջ ընթացքում</li>
 </ul>
 </section>
 </div>

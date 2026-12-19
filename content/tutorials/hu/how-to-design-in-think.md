@@ -86,7 +86,7 @@ hideThumbnail: true
 </figure>
 
 <ol class="list-decimal pl-6 mt-4 space-y-4" start="5">
-<li>Illessze be a parancsot a terminálba, vagy a Claude Code-ba, és hagyja, hogy lefuttassa. A Claude Code megerősíti, hogy a think4ever MCP-szerver hozzáadva és csatlakoztatva.</li>
+<li>Illessze be a parancsot a terminálba, vagy a Claude Code-ba, és hagyja, hogy lefuttassa. A Claude Code megerősíti, hogy a Think4Ever MCP-szerver hozzáadva és csatlakoztatva.</li>
 </ol>
 
 <figure class="my-10">
@@ -174,7 +174,7 @@ hideThumbnail: true
 </table>
 </div>
 
-<p class="mt-4">A Claude Code saját neveket is használhat ezekre. A demóban „Develop inside think4ever” (1. forgatókönyv), „Develop locally with me” (2. forgatókönyv) és „Hybrid” (3. forgatókönyv) néven nevezte őket.</p>
+<p class="mt-4">A Claude Code saját neveket is használhat ezekre. A demóban „Develop inside Think4Ever” (1. forgatókönyv), „Develop locally with me” (2. forgatókönyv) és „Hybrid” (3. forgatókönyv) néven nevezte őket.</p>
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
@@ -184,7 +184,7 @@ hideThumbnail: true
 
 <p class="mt-4"><strong>Ajánlott: a 3. forgatókönyv.</strong> A Claude Code a saját csomagjából végzi a kódolást, a Think4Ever pedig egy közös helyen tartja a tervet, a hosztolt alkalmazást és az adatbázisát, amelyet a csapata megoszt.</p>
 
-<p class="mt-4">A 3. forgatókönyvnél a Claude Code ezután megkérdezi, <strong>hogyan épüljön a kód a Think4Ever-en belül</strong>. Válassza az <strong>I write it into think4ever</strong> lehetőséget. A Claude Code ekkor minden fájlt közvetlenül a Think4Ever-munkaterületére ír. A többi választás a kódolást a Think4Ever-ügynökökre bízza, ami az 1. forgatókönyv, és Think4Ever MI-krediteket használ.</p>
+<p class="mt-4">A 3. forgatókönyvnél a Claude Code ezután megkérdezi, <strong>hogyan épüljön a kód a Think4Ever-en belül</strong>. Válassza az <strong>I write it into Think4Ever</strong> lehetőséget. A Claude Code ekkor minden fájlt közvetlenül a Think4Ever-munkaterületére ír. A többi választás a kódolást a Think4Ever-ügynökökre bízza, ami az 1. forgatókönyv, és Think4Ever MI-krediteket használ.</p>
 
 <p class="mt-4">Ha a Claude Code ennek ellenére helyben kezd fájlokat írni, mondja neki: <em>„not locally”</em>. Megkérdezi, hogy törölje-e a helyi vázat, és átvált a Think4Ever-be írásra.</p>
 

@@ -79,7 +79,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 <p>Агенти програмування повністю обмежені своїм контекстним вікном. Think4Ever зберігає план продукту як постійну машинозчитувану структуру, що охоплює концепції, контракти дизайну, користувацькі сценарії, іменовані бізнес-правила, ERD, контракти API, дизайн UI та матриці ролей і доступу. Оскільки кожен інструмент у середовищі підключається до цієї самої специфікації через MCP, прив'язка до одного інструмента зникає.</p>
 <div class="bg-blue-50/50 border-l-4 border-primary p-4 rounded-r-xl my-4">
 <span class="block text-[10px] font-bold text-primary uppercase tracking-wider mb-1">Стандартний шаблон запиту для взаємодії клієнтів</span>
-<p class="text-sm italic text-gray-700">«Прочитай активну концепцію think4ever, перш ніж робити будь-що інше, і вважай її джерелом істини для цієї сесії».</p>
+<p class="text-sm italic text-gray-700">«Прочитай активну концепцію Think4Ever, перш ніж робити будь-що інше, і вважай її джерелом істини для цієї сесії».</p>
 </div>
 </div>
 
@@ -88,7 +88,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 <p>Розробникам більше не доводиться витрачати перші 20 хвилин кожної сесії кодування на повторний опис моделей даних, кінцевих точок чи правил дизайну своїм чат-асистентам. Клієнт отримує ці параметри програмно під час запуску.</p>
 <div class="bg-blue-50/50 border-l-4 border-primary p-4 rounded-r-xl my-4">
 <span class="block text-[10px] font-bold text-primary uppercase tracking-wider mb-1">Стандартний шаблон запиту для взаємодії клієнтів</span>
-<p class="text-sm italic text-gray-700">«Завантаж контекст мого проєкту з think4ever — концепцію, об'єкти даних, контракти api та правила дизайну — замість того, щоб просити мене їх описувати».</p>
+<p class="text-sm italic text-gray-700">«Завантаж контекст мого проєкту з Think4Ever — концепцію, об'єкти даних, контракти api та правила дизайну — замість того, щоб просити мене їх описувати».</p>
 </div>
 </div>
 
@@ -97,7 +97,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 <p>Життєвий цикл завдань повністю демократизований між інструментами. Субагенти можуть переглядати, брати в роботу, оновлювати й закривати завдання проєкту нативно з будь-якого підключеного інтерфейсу, тож статус команди залишається ідеально синхронізованим незалежно від того, чи розробник працює в терміналі, чи у візуальному середовищі IDE.</p>
 <div class="bg-blue-50/50 border-l-4 border-primary p-4 rounded-r-xl my-4">
 <span class="block text-[10px] font-bold text-primary uppercase tracking-wider mb-1">Стандартний шаблон запиту для взаємодії клієнтів</span>
-<p class="text-sm italic text-gray-700">«Покажи мої відкриті завдання think4ever і візьми в роботу те, що має найвищий пріоритет».</p>
+<p class="text-sm italic text-gray-700">«Покажи мої відкриті завдання Think4Ever і візьми в роботу те, що має найвищий пріоритет».</p>
 </div>
 </div>
 
@@ -106,7 +106,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 <p>Коли локальні набори тестів падають або посеред сесії з'являються помилки виконання, агент напряму звертається до MCP-шлюзу й створює запис про проблему з повним архітектурним контекстом, щоб журнали налагодження не випаровувалися після завершення поточного чату.</p>
 <div class="bg-blue-50/50 border-l-4 border-primary p-4 rounded-r-xl my-4">
 <span class="block text-[10px] font-bold text-primary uppercase tracking-wider mb-1">Стандартний шаблон запиту для взаємодії клієнтів</span>
-<p class="text-sm italic text-gray-700">«Створи issue у think4ever для цього тесту, що падає, зі стеком викликів і твоїм аналізом першопричини».</p>
+<p class="text-sm italic text-gray-700">«Створи issue у Think4Ever для цього тесту, що падає, зі стеком викликів і твоїм аналізом першопричини».</p>
 </div>
 </div>
 
@@ -115,7 +115,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 <p>Коли інженер виконує структурний рефакторинг, агент не просто оновлює локальні файли — він оновлює базові плани всередині Think4Ever, тож документація природно й динамічно відстежує зміни коду.</p>
 <div class="bg-blue-50/50 border-l-4 border-primary p-4 rounded-r-xl my-4">
 <span class="block text-[10px] font-bold text-primary uppercase tracking-wider mb-1">Стандартний шаблон запиту для взаємодії клієнтів</span>
-<p class="text-sm italic text-gray-700">«Я розділив модуль білінгу на два — онови концепцію та вимоги в think4ever відповідно».</p>
+<p class="text-sm italic text-gray-700">«Я розділив модуль білінгу на два — онови концепцію та вимоги в Think4Ever відповідно».</p>
 </div>
 </div>
 
@@ -124,7 +124,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 <p>Знання про продукт залишаються в Think4Ever, а не розпорошуються розрізненими журналами чатів різних постачальників. Інженерні команди можуть замінити свій стек агентів посеред проєкту, не втрачаючи інерції контексту.</p>
 <div class="bg-blue-50/50 border-l-4 border-primary p-4 rounded-r-xl my-4">
 <span class="block text-[10px] font-bold text-primary uppercase tracking-wider mb-1">Стандартний шаблон запиту для взаємодії клієнтів</span>
-<p class="text-sm italic text-gray-700">«Ти новий у цьому проєкті — прочитай усе в think4ever і продовж із того місця, де зупинився попередній агент».</p>
+<p class="text-sm italic text-gray-700">«Ти новий у цьому проєкті — прочитай усе в Think4Ever і продовж із того місця, де зупинився попередній агент».</p>
 </div>
 </div>
 </div>
@@ -322,7 +322,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 <h2 class="text-2xl font-bold text-gray-900 mb-4">Дізнатися більше</h2>
 <p>Щоб детальніше вивчити платформу, наведені нижче ресурси Think4Ever стануть хорошою відправною точкою для інформації про продукт, документації та прямого контакту з командою.</p>
 <ul class="list-disc pl-5 space-y-3 mt-4">
-<li><strong><a href="https://portal.think4ever.com" class="text-primary hover:underline">Отримати ранній доступ</a></strong> – безкоштовна пробна версія та щомісячна підписка.</li>
+<li><strong><a href="https://portal.think4ever.com" class="text-primary hover:underline">Отримати ранній доступ</a></strong> – почніть безкоштовно, без підписки.</li>
 <li><strong><a href="/uk/" class="text-primary hover:underline">Головна сторінка Think4Ever</a></strong> – огляд компанії та вступ до платформи.</li>
 <li><strong><a href="https://think4ever.com/docs/" class="text-primary hover:underline">Документація</a></strong> – документація продукту та ресурси для впровадження.</li>
 <li><strong><a href="/uk/faq" class="text-primary hover:underline">Поширені запитання</a></strong> – відповіді на типові запитання про продукт і платформу.</li>

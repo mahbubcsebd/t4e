@@ -124,10 +124,6 @@ hideThumbnail: true
 </ol>
 
 <p class="mt-4">Ein aussagekräftiges Profil hilft, wenn ThinkBrain Angebote für einen Auftraggeber bewertet. Die Bewertung gewichtet Ihr Profil und Ihre Antworten gegen die Anforderungen der Ausschreibung.</p>
-
-<blockquote class="border-l-4 border-[#314865] bg-[#314865]/5 py-2 px-6 rounded-r-lg text-gray-900 font-medium not-italic my-6">
-Vor der Veröffentlichung noch zu bestätigen: die genauen Felder auf dem Tab My Profile. Die Demo-Aufzeichnung zeigt die Profileinrichtung nicht.
-</blockquote>
 </section>
 
 <div class="h-px bg-gray-100 my-8"></div>

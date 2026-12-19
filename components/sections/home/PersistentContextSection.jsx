@@ -1,16 +1,14 @@
-"use client";
-
 import SectionHeading from "@/components/layout/SectionHeading";
 import SectionCard from "@/components/layout/SectionCard";
 
-import { useLanguage } from "@/context/LanguageContext";
+import { getServerT } from "@/lib/i18n/serverT";
 import { ArrowRight, Database, Network } from "lucide-react";
 import React from "react";
 import { SiClaude, SiCursor, SiWindsurf } from "react-icons/si";
 import { TbBrandOpenai } from "react-icons/tb";
 
-export default function PersistentContextSection() {
-  const { t } = useLanguage();
+export default function PersistentContextSection({ lang = "en" }) {
+  const t = getServerT(lang);
 
   return (
     <section className="py-6 md:py-8 lg:py-12 ">

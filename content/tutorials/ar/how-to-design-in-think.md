@@ -86,7 +86,7 @@ hideThumbnail: true
 </figure>
 
 <ol class="list-decimal pl-6 mt-4 space-y-4" start="5">
-<li>الصق الأمر في طرفيتك، أو داخل Claude Code ودعه يشغّله. يؤكد Claude Code أن خادم think4ever MCP قد أُضيف واتصل.</li>
+<li>الصق الأمر في طرفيتك، أو داخل Claude Code ودعه يشغّله. يؤكد Claude Code أن خادم Think4Ever MCP قد أُضيف واتصل.</li>
 </ol>
 
 <figure class="my-10">
@@ -174,7 +174,7 @@ hideThumbnail: true
 </table>
 </div>
 
-<p class="mt-4">قد يستخدم Claude Code أسماءه الخاصة لهذه الخيارات. في العرض التجريبي سماها "Develop inside think4ever" (السيناريو 1)، و"Develop locally with me" (السيناريو 2)، و"Hybrid" (السيناريو 3).</p>
+<p class="mt-4">قد يستخدم Claude Code أسماءه الخاصة لهذه الخيارات. في العرض التجريبي سماها "Develop inside Think4Ever" (السيناريو 1)، و"Develop locally with me" (السيناريو 2)، و"Hybrid" (السيناريو 3).</p>
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
@@ -184,7 +184,7 @@ hideThumbnail: true
 
 <p class="mt-4"><strong>موصى به: السيناريو 3.</strong> يتولى Claude Code البرمجة على خطتك الخاصة، وتحتفظ Think4Ever بالتصميم والتطبيق المستضاف وقاعدة بياناته في مكان واحد يتشاركه فريقك.</p>
 
-<p class="mt-4">وبالنسبة للسيناريو 3، يسأل Claude Code بعد ذلك <strong>كيف ينبغي بناء الشيفرة داخل Think4Ever</strong>. اختر <strong>I write it into think4ever</strong>. عندها يكتب Claude Code كل ملف مباشرة في مساحة عملك على Think4Ever. أما الخيارات الأخرى فتسلم البرمجة إلى وكلاء Think4Ever، وهو السيناريو 1 ويستهلك رصيد Think4Ever AI.</p>
+<p class="mt-4">وبالنسبة للسيناريو 3، يسأل Claude Code بعد ذلك <strong>كيف ينبغي بناء الشيفرة داخل Think4Ever</strong>. اختر <strong>I write it into Think4Ever</strong>. عندها يكتب Claude Code كل ملف مباشرة في مساحة عملك على Think4Ever. أما الخيارات الأخرى فتسلم البرمجة إلى وكلاء Think4Ever، وهو السيناريو 1 ويستهلك رصيد Think4Ever AI.</p>
 
 <p class="mt-4">وإذا بدأ Claude Code كتابة الملفات محليًا على أي حال، فأخبره بـ <em>"not locally"</em>. سيسأل عما إذا كان عليه حذف الهيكل المحلي وينتقل إلى الكتابة داخل Think4Ever.</p>
 

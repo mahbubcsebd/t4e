@@ -86,7 +86,7 @@ hideThumbnail: true
 </figure>
 
 <ol class="list-decimal pl-6 mt-4 space-y-4" start="5">
-<li>কমান্ডটি আপনার টার্মিনালে পেস্ট করুন, বা Claude Code-এ পেস্ট করে তাকে চালাতে দিন। Claude Code নিশ্চিত করে যে think4ever MCP সার্ভার যোগ ও যুক্ত হয়েছে।</li>
+<li>কমান্ডটি আপনার টার্মিনালে পেস্ট করুন, বা Claude Code-এ পেস্ট করে তাকে চালাতে দিন। Claude Code নিশ্চিত করে যে Think4Ever MCP সার্ভার যোগ ও যুক্ত হয়েছে।</li>
 </ol>
 
 <figure class="my-10">
@@ -174,7 +174,7 @@ hideThumbnail: true
 </table>
 </div>
 
-<p class="mt-4">Claude Code এগুলোর জন্য নিজস্ব নাম ব্যবহার করতে পারে। ডেমোতে সে এগুলোকে বলেছে "Develop inside think4ever" (পরিস্থিতি 1), "Develop locally with me" (পরিস্থিতি 2) এবং "Hybrid" (পরিস্থিতি 3)।</p>
+<p class="mt-4">Claude Code এগুলোর জন্য নিজস্ব নাম ব্যবহার করতে পারে। ডেমোতে সে এগুলোকে বলেছে "Develop inside Think4Ever" (পরিস্থিতি 1), "Develop locally with me" (পরিস্থিতি 2) এবং "Hybrid" (পরিস্থিতি 3)।</p>
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
@@ -184,7 +184,7 @@ hideThumbnail: true
 
 <p class="mt-4"><strong>প্রস্তাবিত: পরিস্থিতি 3।</strong> Claude Code আপনার নিজের প্ল্যানে কোডিং করে, আর Think4Ever ডিজাইন, হোস্ট করা অ্যাপ ও তার ডাটাবেস এমন এক জায়গায় রাখে যা আপনার টিম শেয়ার করে।</p>
 
-<p class="mt-4">পরিস্থিতি 3-এর জন্য Claude Code এরপর জিজ্ঞেস করে <strong>Think4Ever-এর ভেতরে কোড কীভাবে তৈরি হবে</strong>। <strong>I write it into think4ever</strong> বেছে নিন। তখন Claude Code প্রতিটি ফাইল সরাসরি আপনার Think4Ever ওয়ার্কস্পেসে লেখে। অন্য বিকল্পগুলো কোডিং Think4Ever এজেন্টদের হাতে দেয়, যা পরিস্থিতি 1 এবং Think4Ever AI ক্রেডিট ব্যবহার করে।</p>
+<p class="mt-4">পরিস্থিতি 3-এর জন্য Claude Code এরপর জিজ্ঞেস করে <strong>Think4Ever-এর ভেতরে কোড কীভাবে তৈরি হবে</strong>। <strong>I write it into Think4Ever</strong> বেছে নিন। তখন Claude Code প্রতিটি ফাইল সরাসরি আপনার Think4Ever ওয়ার্কস্পেসে লেখে। অন্য বিকল্পগুলো কোডিং Think4Ever এজেন্টদের হাতে দেয়, যা পরিস্থিতি 1 এবং Think4Ever AI ক্রেডিট ব্যবহার করে।</p>
 
 <p class="mt-4">Claude Code তবু লোকালি ফাইল লেখা শুরু করলে তাকে বলুন <em>"লোকালি নয়"</em>। সে জিজ্ঞেস করে লোকাল স্ক্যাফোল্ড মুছবে কি না এবং Think4Ever-এ লেখায় ফেরে।</p>
 

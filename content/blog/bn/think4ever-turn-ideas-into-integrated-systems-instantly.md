@@ -102,7 +102,7 @@ image: "/images/blog/ideas-integrated-systems-thumbnail.jpg"
 <div class="h-px bg-gray-100 my-8"></div>
 
 <section>
-<h2 class="text-2xl font-bold text-gray-900 mb-4">6. কেস স্টাডি: ডিজিটাল ব্যাংকিং ও পেমেন্ট নেটওয়ার্ক</h2>
+<h2 class="text-2xl font-bold text-gray-900 mb-4">6. কেস স্টাডি: বিমা পলিসি ও ক্লেইম প্ল্যাটফর্ম</h2>
 <p><strong>চ্যালেঞ্জ:</strong> একটি বৈশ্বিক বিমা কোম্পানি একাধিক দেশে বিমা ব্যবসা সমর্থন করতে ক্লায়েন্ট-মুখী পলিসি জেনারেশন ও ক্লেইম প্রসেসিংয়ের একটি সমন্বিত অ্যাপ্লিকেশন তৈরি করছিল।</p>
 
 <h3 class="text-xl font-bold text-gray-900 mt-8 mb-4">Think4Ever-এর পদ্ধতি:</h3>

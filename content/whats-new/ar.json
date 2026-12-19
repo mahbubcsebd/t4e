@@ -326,7 +326,7 @@
         {
           "category": "Connect",
           "title": "البناء والتشغيل من أداة البرمجة الخاصة بك",
-          "description": "يستطيع Claude Code أو Cursor أو Codex كتابة الملفات وتثبيت الحزم وتشغيل التطبيق وقراءة سجلاته ونشره في سحابة think4ever.",
+          "description": "يستطيع Claude Code أو Cursor أو Codex كتابة الملفات وتثبيت الحزم وتشغيل التطبيق وقراءة سجلاته ونشره في سحابة Think4Ever.",
           "links": [
             "mcp",
             "tClaude",
@@ -447,7 +447,7 @@
         {
           "category": "Build",
           "title": "إصلاح النتائج بنقرة واحدة",
-          "description": "سلّم النتائج إلى وكلاء think4ever، أو انسخ طلب إصلاح جاهزًا لـ Claude Code أو Cursor أو Codex، أو نزّل المراجعة بصيغة PDF.",
+          "description": "سلّم النتائج إلى وكلاء Think4Ever، أو انسخ طلب إصلاح جاهزًا لـ Claude Code أو Cursor أو Codex، أو نزّل المراجعة بصيغة PDF.",
           "links": [
             "hard"
           ]
@@ -639,7 +639,7 @@
         {
           "category": "Build",
           "title": "ابنِ معنا أو بأداتك الخاصة",
-          "description": "اضغط Build واختر: وكلاء think4ever، أو Claude Code وCursor وCodex وست أدوات أخرى تقرأ تصميمك مباشرة.",
+          "description": "اضغط Build واختر: وكلاء Think4Ever، أو Claude Code وCursor وCodex وست أدوات أخرى تقرأ تصميمك مباشرة.",
           "links": [
             "mcp",
             "bOneSpec"
@@ -756,7 +756,7 @@
         },
         {
           "category": "App",
-          "title": "تطبيق think4ever لأنظمة Windows وAndroid",
+          "title": "تطبيق Think4Ever لأنظمة Windows وAndroid",
           "description": "المشاريع ولوحة المفهوم والمتطلبات ومعاينات واجهة المستخدم وSidekick ومساحة عمل المطور في تطبيق أصلي.",
           "links": [
             "apps"

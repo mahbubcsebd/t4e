@@ -272,7 +272,7 @@ hideThumbnail: true
 
 <ol class="list-decimal pl-6 mt-4 space-y-4">
 <li>Սեղմեք <strong>Dev Mode</strong> կոճակը։</li>
-<li><strong>What's next?</strong> պատուհանում սեղմեք <strong>Develop the app</strong> և ընտրեք <strong>think4ever Agents</strong>։ Կարող եք նաև դիզայնը հանձնել Claude Code-ին, Cursor-ին կամ Codex-ին Think MCP Server-ի միջոցով։</li>
+<li><strong>What's next?</strong> պատուհանում սեղմեք <strong>Develop the app</strong> և ընտրեք <strong>Think4Ever Agents</strong>։ Կարող եք նաև դիզայնը հանձնել Claude Code-ին, Cursor-ին կամ Codex-ին Think MCP Server-ի միջոցով։</li>
 </ol>
 
 <figure class="my-10">
@@ -549,7 +549,7 @@ hideThumbnail: true
 </span>
 </summary>
 <div class="p-4 text-gray-600 border-t border-gray-100">
-<p>Հարթակի վճար չկա։ Think Free-ն $0 է և ներառում է 500 կրեդիտ, մեկ նախագիծ, և Դուք բերում եք Ձեր սեփական AI բանալին։ Եթե մեկից ավելի հավելված եք տեղափոխում, Think New կրեդիտների փաթեթները սկսվում են $25-ից՝ 500 կրեդիտի համար, անսահմանափակ նախագծերով, և Դուք վճարում եք միայն օգտագործածի համար։</p>
+<p>Հարթակի վճար չկա։ Think Free-ն $0 է և ներառում է 500 կրեդիտ, մեկ նախագիծ, և Դուք բերում եք Ձեր սեփական AI բանալին։ Եթե մեկից ավելի հավելված եք տեղափոխում, Think New կրեդիտների փաթեթները սկսվում են $25-ից՝ 500 կրեդիտի համար, մինչև 10 նախագծով, և Դուք վճարում եք միայն օգտագործածի համար։</p>
 </div>
 </details>
 

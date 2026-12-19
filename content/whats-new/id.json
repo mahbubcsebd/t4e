@@ -321,12 +321,12 @@
       "year": 2026,
       "count": 13,
       "title": "Terbuka untuk alat Anda",
-      "summary": "Alat koding AI Anda dapat membangun dan menjalankan aplikasi di cloud think4ever, aplikasinya mencakup hampir semua fitur web, dan laporan terbaca seperti dokumen bisnis siap pakai.",
+      "summary": "Alat koding AI Anda dapat membangun dan menjalankan aplikasi di cloud Think4Ever, aplikasinya mencakup hampir semua fitur web, dan laporan terbaca seperti dokumen bisnis siap pakai.",
       "features": [
         {
           "category": "Connect",
           "title": "Bangun dan jalankan dari alat koding Anda",
-          "description": "Claude Code, Cursor, atau Codex dapat menulis berkas, memasang paket, menjalankan aplikasi, membaca log-nya, dan mempublikasikannya di cloud think4ever.",
+          "description": "Claude Code, Cursor, atau Codex dapat menulis berkas, memasang paket, menjalankan aplikasi, membaca log-nya, dan mempublikasikannya di cloud Think4Ever.",
           "links": [
             "mcp",
             "tClaude",
@@ -447,7 +447,7 @@
         {
           "category": "Build",
           "title": "Perbaiki temuan dalam satu klik",
-          "description": "Serahkan temuan ke agen think4ever, atau salin permintaan perbaikan siap pakai untuk Claude Code, Cursor, atau Codex. Unduh tinjauan sebagai PDF.",
+          "description": "Serahkan temuan ke agen Think4Ever, atau salin permintaan perbaikan siap pakai untuk Claude Code, Cursor, atau Codex. Unduh tinjauan sebagai PDF.",
           "links": [
             "hard"
           ]
@@ -639,7 +639,7 @@
         {
           "category": "Build",
           "title": "Bangun bersama kami atau dengan alat Anda sendiri",
-          "description": "Tekan Build lalu pilih: agen think4ever, atau Claude Code, Cursor, Codex, dan enam alat lain yang membaca desain Anda secara langsung.",
+          "description": "Tekan Build lalu pilih: agen Think4Ever, atau Claude Code, Cursor, Codex, dan enam alat lain yang membaca desain Anda secara langsung.",
           "links": [
             "mcp",
             "bOneSpec"
@@ -756,7 +756,7 @@
         },
         {
           "category": "App",
-          "title": "Aplikasi think4ever untuk Windows dan Android",
+          "title": "Aplikasi Think4Ever untuk Windows dan Android",
           "description": "Proyek, kanvas konsep, kebutuhan, pratinjau UI, Sidekick, dan workspace pengembang dalam satu aplikasi native.",
           "links": [
             "apps"

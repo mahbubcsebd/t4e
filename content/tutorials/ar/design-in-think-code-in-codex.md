@@ -155,8 +155,8 @@ args = [
 </div>
 
 <ol class="list-decimal pl-6 mt-4 space-y-4" start="4">
-<li>احفظ الملف وأعد تشغيل Codex. تُحمّل أدوات think4ever في الجلسة الجديدة.</li>
-<li>تحقّق من الاتصال: اطلب من Codex سرد أدوات think4ever المتاحة لديه، أو ذكر اسم مشروعك النشط.</li>
+<li>احفظ الملف وأعد تشغيل Codex. تُحمّل أدوات Think4Ever في الجلسة الجديدة.</li>
+<li>تحقّق من الاتصال: اطلب من Codex سرد أدوات Think4Ever المتاحة لديه، أو ذكر اسم مشروعك النشط.</li>
 </ol>
 
 <figure class="my-10">
@@ -243,7 +243,7 @@ args = [
 <section>
 <h2 class="text-2xl font-bold text-gray-900 mb-4">استكشاف الأخطاء وإصلاحها</h2>
 
-<p class="mt-4"><strong>لا يرى Codex أدوات think4ever.</strong> أعد تشغيل Codex بعد تعديل <code>config.toml</code>. وإذا لم يبدأ الجسر بالعمل، فتأكد من تثبيت Node.js وnpx.</p>
+<p class="mt-4"><strong>لا يرى Codex أدوات Think4Ever.</strong> أعد تشغيل Codex بعد تعديل <code>config.toml</code>. وإذا لم يبدأ الجسر بالعمل، فتأكد من تثبيت Node.js وnpx.</p>
 
 <p class="mt-4"><strong>أخطاء المصادقة.</strong> أنشئ رمزًا جديدًا في Think4Ever، واستبدل القديم في <code>config.toml</code>، ثم أعد تشغيل Codex. وألغِ أي رمز تعرّض للكشف.</p>
 

@@ -78,7 +78,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 <p>코딩 에이전트는 컨텍스트 창 크기에 전적으로 제약을 받습니다. Think4Ever는 제품 블루프린트를 콘셉트, 설계 계약, 사용자 흐름, 명명된 비즈니스 규칙, ERD, API 계약, UI 디자인 및 역할/접근 매트릭스를 포괄하는 영구적이고 기계 판독 가능한 구조로 저장합니다. 환경 내 모든 도구가 MCP를 통해 그 정확한 명세에 연결되므로 특정 도구로의 종속이 깨집니다.</p>
 <div class="bg-blue-50/50 border-l-4 border-primary p-4 rounded-r-xl my-4">
 <span class="block text-[10px] font-bold text-primary uppercase tracking-wider mb-1">표준 클라이언트 상호운용 프롬프트 패턴</span>
-<p class="text-sm italic text-gray-700">"Read the active think4ever concept before doing anything else, and treat it as the source of truth for this session."</p>
+<p class="text-sm italic text-gray-700">"Read the active Think4Ever concept before doing anything else, and treat it as the source of truth for this session."</p>
 </div>
 </div>
 
@@ -87,7 +87,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 <p>개발자는 더 이상 모든 코딩 세션의 첫 20분을 채팅 어시스턴트에게 데이터 모델, 엔드포인트 또는 설계 규칙을 다시 설명하는 데 낭비하지 않습니다. 클라이언트가 시작 시 이 매개변수들을 프로그래밍 방식으로 가져옵니다.</p>
 <div class="bg-blue-50/50 border-l-4 border-primary p-4 rounded-r-xl my-4">
 <span class="block text-[10px] font-bold text-primary uppercase tracking-wider mb-1">표준 클라이언트 상호운용 프롬프트 패턴</span>
-<p class="text-sm italic text-gray-700">"Load my project context from think4ever — concept, data objects, api contracts, and design rules — instead of asking me to describe it."</p>
+<p class="text-sm italic text-gray-700">"Load my project context from Think4Ever — concept, data objects, api contracts, and design rules — instead of asking me to describe it."</p>
 </div>
 </div>
 
@@ -96,7 +96,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 <p>작업 수명 주기가 도구 전반에 걸쳐 완전히 개방됩니다. 하위 에이전트는 연결된 모든 인터페이스 내부에서 프로젝트 작업을 직접 조회, 착수, 업데이트 및 종료할 수 있으므로, 개발자가 터미널에 있든 시각적 IDE 워크스페이스에 있든 팀 상태가 완벽히 동기화됩니다.</p>
 <div class="bg-blue-50/50 border-l-4 border-primary p-4 rounded-r-xl my-4">
 <span class="block text-[10px] font-bold text-primary uppercase tracking-wider mb-1">표준 클라이언트 상호운용 프롬프트 패턴</span>
-<p class="text-sm italic text-gray-700">"List my open think4ever tasks and start the highest-priority one."</p>
+<p class="text-sm italic text-gray-700">"List my open Think4Ever tasks and start the highest-priority one."</p>
 </div>
 </div>
 
@@ -105,7 +105,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 <p>로컬 테스트 스위트가 실패하거나 세션 도중 런타임 버그가 나타나면 실행 중인 에이전트가 MCP 게이트웨이에 직접 요청해 완전한 아키텍처 컨텍스트가 담긴 이슈 블록을 등록합니다. 따라서 눈앞의 채팅이 끝나더라도 디버깅 로그가 증발하지 않습니다.</p>
 <div class="bg-blue-50/50 border-l-4 border-primary p-4 rounded-r-xl my-4">
 <span class="block text-[10px] font-bold text-primary uppercase tracking-wider mb-1">표준 클라이언트 상호운용 프롬프트 패턴</span>
-<p class="text-sm italic text-gray-700">"Create a think4ever issue for this failing test with the stack trace and your root-cause analysis."</p>
+<p class="text-sm italic text-gray-700">"Create a Think4Ever issue for this failing test with the stack trace and your root-cause analysis."</p>
 </div>
 </div>
 
@@ -114,7 +114,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 <p>엔지니어가 구조적 리팩토링을 실행할 때 에이전트는 로컬 파일만 바꾸는 데 그치지 않고 Think4Ever 내부의 기반 블루프린트까지 함께 업데이트하여, 문서가 코드 변경을 동적으로 추적하도록 유지합니다.</p>
 <div class="bg-blue-50/50 border-l-4 border-primary p-4 rounded-r-xl my-4">
 <span class="block text-[10px] font-bold text-primary uppercase tracking-wider mb-1">표준 클라이언트 상호운용 프롬프트 패턴</span>
-<p class="text-sm italic text-gray-700">"I split the billing module in two — update the think4ever concept and requirements to match."</p>
+<p class="text-sm italic text-gray-700">"I split the billing module in two — update the Think4Ever concept and requirements to match."</p>
 </div>
 </div>
 
@@ -123,7 +123,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 <p>제품 지식이 제각각 흩어진 공급자별 채팅 기록 로그가 아니라 Think4Ever 내부에 집중 관리됩니다. 엔지니어링 팀은 컨텍스트 흐름을 잃지 않고 프로젝트 도중에도 에이전트 스택을 자유롭게 교체할 수 있습니다.</p>
 <div class="bg-blue-50/50 border-l-4 border-primary p-4 rounded-r-xl my-4">
 <span class="block text-[10px] font-bold text-primary uppercase tracking-wider mb-1">표준 클라이언트 상호운용 프롬프트 패턴</span>
-<p class="text-sm italic text-gray-700">"You're new to this project — read everything in think4ever and continue where the previous agent stopped."</p>
+<p class="text-sm italic text-gray-700">"You're new to this project — read everything in Think4Ever and continue where the previous agent stopped."</p>
 </div>
 </div>
 </div>
@@ -321,7 +321,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 <h2 class="text-2xl font-bold text-gray-900 mb-4">더 알아보기</h2>
 <p>플랫폼을 더 자세히 살펴보시려면 다음 Think4Ever 리소스에서 제품 정보, 문서 및 팀과의 직접 상담 경로를 확인하실 수 있습니다.</p>
 <ul class="list-disc pl-5 space-y-3 mt-4">
-<li><strong><a href="https://portal.think4ever.com" class="text-primary hover:underline">얼리 액세스 받기</a></strong> – 무료 체험 및 월간 구독.</li>
+<li><strong><a href="https://portal.think4ever.com" class="text-primary hover:underline">얼리 액세스 받기</a></strong> – 무료로 시작하세요. 구독은 필요 없습니다.</li>
 <li><strong><a href="/ko/" class="text-primary hover:underline">Think4Ever 홈페이지</a></strong> – 회사 개요 및 플랫폼 소개.</li>
 <li><strong><a href="https://think4ever.com/docs/" class="text-primary hover:underline">문서</a></strong> – 제품 문서 및 구현 리소스.</li>
 <li><strong><a href="/ko/faq" class="text-primary hover:underline">자주 묻는 질문</a></strong> – 제품과 플랫폼에 관해 자주 묻는 질문과 답변.</li>

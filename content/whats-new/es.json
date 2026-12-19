@@ -321,12 +321,12 @@
       "year": 2026,
       "count": 13,
       "title": "Abierto a tus herramientas",
-      "summary": "Tu herramienta de programación con IA puede crear y ejecutar una app en la nube de think4ever, la app cubre casi todo lo que hace la web y los informes se leen como documentos de negocio preparados.",
+      "summary": "Tu herramienta de programación con IA puede crear y ejecutar una app en la nube de Think4Ever, la app cubre casi todo lo que hace la web y los informes se leen como documentos de negocio preparados.",
       "features": [
         {
           "category": "Connect",
           "title": "Crea y ejecuta desde tu herramienta de programación",
-          "description": "Claude Code, Cursor o Codex pueden escribir archivos, instalar paquetes, iniciar la app, leer sus registros y publicarla en la nube de think4ever.",
+          "description": "Claude Code, Cursor o Codex pueden escribir archivos, instalar paquetes, iniciar la app, leer sus registros y publicarla en la nube de Think4Ever.",
           "links": [
             "mcp",
             "tClaude",
@@ -447,7 +447,7 @@
         {
           "category": "Build",
           "title": "Corrige los hallazgos con un clic",
-          "description": "Entrega los hallazgos a los agentes de think4ever o copia una solicitud de corrección lista para Claude Code, Cursor o Codex. Descarga la revisión en PDF.",
+          "description": "Entrega los hallazgos a los agentes de Think4Ever o copia una solicitud de corrección lista para Claude Code, Cursor o Codex. Descarga la revisión en PDF.",
           "links": [
             "hard"
           ]
@@ -639,7 +639,7 @@
         {
           "category": "Build",
           "title": "Construye con nosotros o con tu propia herramienta",
-          "description": "Pulsa Build y elige: los agentes de think4ever, o Claude Code, Cursor, Codex y otras seis herramientas que leen tu diseño directamente.",
+          "description": "Pulsa Build y elige: los agentes de Think4Ever, o Claude Code, Cursor, Codex y otras seis herramientas que leen tu diseño directamente.",
           "links": [
             "mcp",
             "bOneSpec"
@@ -756,7 +756,7 @@
         },
         {
           "category": "App",
-          "title": "App de think4ever para Windows y Android",
+          "title": "App de Think4Ever para Windows y Android",
           "description": "Proyectos, el lienzo del concepto, requisitos, vistas previas de interfaz, Sidekick y un espacio de trabajo para desarrolladores en una app nativa.",
           "links": [
             "apps"

@@ -272,7 +272,7 @@ hideThumbnail: true
 
 <ol class="list-decimal pl-6 mt-4 space-y-4">
 <li>Tekan butang <strong>Dev Mode</strong>.</li>
-<li>Dalam tetingkap <strong>What's next?</strong> tekan <strong>Develop the app</strong> dan pilih <strong>think4ever Agents</strong>. Anda juga boleh menyerahkan reka bentuk kepada Claude Code, Cursor atau Codex melalui Think MCP Server.</li>
+<li>Dalam tetingkap <strong>What's next?</strong> tekan <strong>Develop the app</strong> dan pilih <strong>Think4Ever Agents</strong>. Anda juga boleh menyerahkan reka bentuk kepada Claude Code, Cursor atau Codex melalui Think MCP Server.</li>
 </ol>
 
 <figure class="my-10">
@@ -549,7 +549,7 @@ hideThumbnail: true
 </span>
 </summary>
 <div class="p-4 text-gray-600 border-t border-gray-100">
-<p>Tiada yuran platform. Think Free ialah $0 dan termasuk 500 kredit, satu projek, dan Anda membawa kunci AI sendiri. Jika Anda memindahkan lebih daripada satu aplikasi, pakej kredit Think New bermula pada $25 untuk 500 kredit, dengan projek tanpa had, dan Anda hanya membayar untuk apa yang digunakan.</p>
+<p>Tiada yuran platform. Think Free ialah $0 dan termasuk 500 kredit, satu projek, dan Anda membawa kunci AI sendiri. Jika Anda memindahkan lebih daripada satu aplikasi, pakej kredit Think New bermula pada $25 untuk 500 kredit, dengan sehingga 10 projek, dan Anda hanya membayar untuk apa yang digunakan.</p>
 </div>
 </details>
 

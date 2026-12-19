@@ -102,7 +102,7 @@ image: "/images/blog/ideas-integrated-systems-thumbnail.jpg"
 <div class="h-px bg-gray-100 my-8"></div>
 
 <section>
-<h2 class="text-2xl font-bold text-gray-900 mb-4">6. Case Study: Digital Banking & Payment Networks</h2>
+<h2 class="text-2xl font-bold text-gray-900 mb-4">6. Case Study: Insurance Policy & Claims Platform</h2>
 <p><strong>The Challenge:</strong> A global insurance company building a comprehensive client facing policy generation and claims processing application to support insurance business across multiple countries.</p>
 
 <h3 class="text-xl font-bold text-gray-900 mt-8 mb-4">The Think4Ever Approach:</h3>

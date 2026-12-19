@@ -22,6 +22,8 @@ hideThumbnail: true
 </ul>
 
 <p class="mt-4">Använd företagsanvändare för ditt eget team: utvecklare, designers, testare och affärsanalytiker. För att anlita extern kompetens använder du <a href="/sv/marketplaces/" class="text-blue-600 hover:underline">Think4Ever Marketplace</a>. En frilansare som accepterar ett Marketplace-avtal läggs automatiskt till i samma användarlista med den roll och de projekt som anges i avtalet.</p>
+
+<p class="mt-4"><strong>Plangräns.</strong> Think New omfattar en användare. För att lägga till företagsanvändare behöver du Think Big.</p>
 </section>
 
 <section>
@@ -148,7 +150,7 @@ hideThumbnail: true
   <li><strong>Username</strong> (obligatoriskt)</li>
   <li><strong>Email</strong> (obligatoriskt)</li>
   <li><strong>First Name</strong> och <strong>Last Name</strong></li>
-  <li><strong>Password</strong> (obligatoriskt för nya användare). Dela det säkert med personen. De kan inte byta lösenord själva.</li>
+  <li><strong>Password</strong>: du behöver inte ange något. Den nya medlemmen får ett välkomstmejl och väljer själv sitt lösenord vid första inloggningen.</li>
   <li><strong>Active</strong>: låt rutan vara ikryssad så att de kan logga in</li>
   </ul>
 </li>
@@ -191,7 +193,7 @@ hideThumbnail: true
 </div>
 </figure>
 
-<p class="mt-4">I samma dialogruta kan du också ändra deras roller eller ange ett nytt lösenord. Lämna lösenordsfältet tomt för att behålla det nuvarande.</p>
+<p class="mt-4">I samma dialogruta kan du också ändra deras roller.</p>
 
 <p class="mt-4">Användaren ser nu de valda projekten, plus eventuella projekt som de skapar själva, och kan arbeta i dem med behörigheterna för sina roller.</p>
 
@@ -208,7 +210,7 @@ hideThumbnail: true
 <section>
 <h2 class="text-2xl font-bold text-gray-900 mb-4">Vad den nya användaren ser</h2>
 <ul class="list-disc pl-6 mt-4 space-y-2">
-<li><strong>Egen inloggning.</strong> De loggar in på <a href="https://portal.think4ever.com" class="text-blue-600 hover:underline">portal.think4ever.com</a>, samma plats som alla Think4Ever-användare, med det användarnamn och lösenord du angav. De kan inte byta lösenord själva. För att ge dem ett nytt redigerar du användaren och anger ett nytt lösenord. Deras konto är separat från ditt, men ligger under ditt företagskonto.</li>
+<li><strong>Egen inloggning.</strong> De får ett välkomstmejl och loggar sedan in på <a href="https://portal.think4ever.com" class="text-blue-600 hover:underline">portal.think4ever.com</a>, samma ställe som alla andra Think4Ever-användare, med sitt användarnamn och det lösenord de valde vid första inloggningen. Deras konto är separat från ditt men ligger under ditt företagskonto.</li>
 <li><strong>Endast sina projekt.</strong> Deras projektlista visar bara de projekt du beviljat och de projekt de själva skapar.</li>
 <li><strong>Endast sina behörigheter.</strong> Funktioner utanför deras roller är inte tillgängliga för dem.</li>
 <li><strong>Dina krediter.</strong> Arbete de utför med Think4Ever AI förbrukar ditt kontos krediter.</li>
@@ -286,7 +288,7 @@ hideThumbnail: true
 </span>
 </summary>
 <div class="p-4 text-gray-600 border-t border-gray-100">
-<p>Nej. Endast kontoägaren kan ange lösenord. För att ändra det redigerar du användaren under <strong>Company Users</strong> och anger ett nytt lösenord.</p>
+<p>Ja. En ny medlem väljer själv sitt lösenord vid första inloggningen. Om de glömmer det senare kan det återställas med en kod som skickas via e-post.</p>
 </div>
 </details>
 </div>

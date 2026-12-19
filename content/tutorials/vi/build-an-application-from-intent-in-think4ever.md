@@ -187,7 +187,7 @@ description: "Tìm hiểu cách bắt đầu từ mục tiêu nghiệp vụ đ�
 </thead>
 <tbody class="divide-y divide-gray-200">
 <tr>
-<td class="py-3 px-4 text-gray-800 border-r border-gray-200">think4ever Agents</td>
+<td class="py-3 px-4 text-gray-800 border-r border-gray-200">Think4Ever Agents</td>
 <td class="py-3 px-4 text-gray-800 border-r border-gray-200">Các agent của Think4Ever xây dựng toàn bộ ứng dụng trên nền tảng (cơ sở dữ liệu, dịch vụ và giao diện UI), sau đó chạy và kiểm thử cho quý vị</td>
 <td class="py-3 px-4 text-gray-800">Credit của Think4Ever</td>
 </tr>
@@ -220,7 +220,7 @@ description: "Tìm hiểu cách bắt đầu từ mục tiêu nghiệp vụ đ�
 </div>
 </figure>
 
-<p class="mt-4">Phần còn lại của bước này sử dụng <strong>think4ever Agents</strong>.</p>
+<p class="mt-4">Phần còn lại của bước này sử dụng <strong>Think4Ever Agents</strong>.</p>
 
 <h3 class="text-xl font-bold text-gray-900 mb-3 mt-8">Lập kế hoạch xây dựng</h3>
 <ol class="list-decimal pl-6 space-y-4">

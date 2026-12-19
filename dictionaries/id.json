@@ -111,12 +111,12 @@
     "startFree": "Mulai gratis",
     "docsMenu": {
       "onboardingTitle": "Onboarding Pelanggan",
-      "onboardingDesc": "1 - Mulai Menggunakan Think4ever.",
-      "designerTitle": "Think4ever Designer",
+      "onboardingDesc": "1 - Mulai Menggunakan Think4Ever.",
+      "designerTitle": "Think4Ever Designer",
       "designerDesc": "7 - Pelajari cara memetakan sistem.",
       "workspaceTitle": "Workspace Pelanggan",
       "workspaceDesc": "2 - Mengelola Workspace Anda",
-      "developerTitle": "Think4ever Developer",
+      "developerTitle": "Think4Ever Developer",
       "developerDesc": "8 - Panduan teknis untuk pengembang.",
       "createProjectTitle": "Bangun Proyek Baru",
       "createProjectDesc": "3 - Buat proyek baru Anda.",
@@ -128,7 +128,7 @@
       "apiDesc": "11 - Kelola token secara terprogram.",
       "productionHardeningTitle": "Penguatan (hardening) Produksi",
       "productionHardeningDesc": "5 - Nilai kesiapan produksi proyek Anda.",
-      "portalTitle": "Portal Think4ever",
+      "portalTitle": "Portal Think4Ever",
       "portalDesc": "12 - Kelola dasbor tim Anda",
       "marketplaceTitle": "Marketplace",
       "marketplaceDesc": "6 - Temukan freelancer, rekrut, atau dapatkan proyek.",
@@ -183,11 +183,11 @@
       },
       "moveRocketApp": {
         "title": "Pindahkan Aplikasi Rocket Anda ke Think4Ever",
-        "desc": "Bawa kode Rocket Anda dan publikasikan sebelum 31 Des"
+        "desc": "Bawa kode Rocket Anda dan publikasikan sebelum 2026-12-31"
       },
       "moveAnythingApp": {
         "title": "Pindahkan Aplikasi Anything Anda ke Think4Ever",
-        "desc": "Pindahkan aplikasi Anything dan catatan Postgres Anda"
+        "desc": "Pindahkan aplikasi Anything dan catatan Postgres Anda sebelum 2027-01-04"
       },
       "postQuantumMigration": {
         "title": "Migrasi Keamanan Pasca-Kuantum",
@@ -203,6 +203,7 @@
     "titlePrefix": "Pahami sistemnya. ",
     "titleHighlight": "Ubah dengan penuh keyakinan.",
     "subtitle": "Pengembangan berbasis spesifikasi dari blueprint hidup: ubah basis kode menjadi peta sistem bersama yang dapat ditinjau dalam hitungan menit, lalu jaga setiap perubahan tetap selaras dengan niat bisnis.",
+    "intro": "Blueprint hidup adalah diagram arsitektur dan spesifikasi perangkat lunak Anda di satu tempat. Tim Anda meninjaunya, dan agen koding Anda membangun darinya. Itulah pengembangan berbasis spesifikasi: sepakati apa yang harus dilakukan sistem, lalu tulis kodenya.",
     "ctaPrimary": "Analisis proyek →",
     "ctaSecondary": "Tonton demo ↗",
     "micro": "Tanpa kartu kredit · Tetap gunakan alat koding Anda",
@@ -213,7 +214,7 @@
     "cardOneBlueprintTag": "BLUEPRINT HIDUP",
     "cardOneBlueprintName": "Sistem yang terhubung",
     "cardTwoBadge": "DESAIN → KODE",
-    "cardTwoTitle": "Bangun sistem yang setia pada niat bisnis.",
+    "cardTwoTitle": "Pengembangan berbasis spesifikasi, setia pada maksud bisnis.",
     "cardTwoIntentTag": "TUJUAN YANG DISETUJUI",
     "cardTwoIntentName": "Pengembalian dana tetap dapat ditinjau dan terlihat oleh pelanggan.",
     "cardTwoImplTag": "IMPLEMENTASI",
@@ -260,7 +261,8 @@
     "persp4Title": "Layanan, API, dan aliran informasi",
     "centerTag": "BLUEPRINT HIDUP",
     "centerTitle": "Konteks bersama yang terus melekat pada sistem.",
-    "titleHighlight": "Setiap perspektif.",
+    "titleHighlight": "Setiap perspektif."
+,
     "carousel": [
       { "title": "Layar & navigasi", "description": "Setiap layar aplikasi Anda dalam satu peta visual, lengkap dengan jalur navigasi di antaranya. Klik layar mana pun nanti untuk menyempurnakannya atau merancang UI-nya." },
       { "title": "Alur bisnis", "description": "Alur langkah demi langkah yang menunjukkan bagaimana pekerjaan bergerak di aplikasi Anda (pemesanan, persetujuan, eskalasi), sehingga semua orang sepakat soal prosesnya sebelum dibangun." },
@@ -371,7 +373,7 @@
     "heroMicro": "Tanpa kartu kredit · Tetap gunakan editor, stack, dan alat koding Anda",
     "twoWaysEyebrow": "Dua jalur masuk",
     "twoWaysTitle": "Mulai dari kode atau niat.",
-    "twoWaysSubtitle": "Kedua jalur bertemu di satu blueprint hidup: konteks bersama untuk manusia dan agen koding.",
+    "twoWaysSubtitle": "Kedua jalur mengarah ke satu blueprint hidup: diagram arsitektur dan spesifikasi sistem Anda di satu tempat, dibagikan oleh manusia dan agen koding.",
     "explorePath1": "Jelajahi Kode ke Desain",
     "explorePath2": "Jelajahi Desain ke Kode",
     "path1Tag": "Kode → Desain",
@@ -416,13 +418,13 @@
     "metaTitle": "Visualisasikan Basis Kode: Diagram Arsitektur | Think4Ever",
     "metaDesc": "Impor repositori dan dapatkan peta arsitektur, dependensi, alur kerja, serta aturan bisnis yang selalu mutakhir dalam hitungan menit.",
     "heroEyebrow": "Kode → Desain",
-    "heroTitlePrefix": "Pahami dan visualisasikan basis kode mana pun ",
+    "heroTitlePrefix": "Visualisasikan basis kode apa pun dengan diagram arsitektur, ",
     "heroTitleHighlight": "dalam hitungan menit.",
-    "heroSubtitle": "Buat diagram arsitektur dari kode: ubah file menjadi peta sistem bersama—arsitektur, alur kerja, dependensi, dan aturan bisnis—sebelum siapa pun mengubah kode.",
+    "heroSubtitle": "Ubah kode Anda menjadi diagram arsitektur, lengkap dengan peta alur kerja, dependensi, dan aturan bisnisnya. Tim Anda dapat meninjau seluruh sistem sebelum ada yang mengubah kode.",
     "heroCtaPrimary": "Mulai gratis →",
     "heroCtaSecondary": "Tonton demo produk ↗",
     "seeSystemEyebrow": "Lihat sistemnya",
-    "seeSystemTitle": "Lihat sistem sebagai diagram arsitektur yang hidup, bukan sekadar ringkasan kode lagi.",
+    "seeSystemTitle": "Diagram arsitektur seluruh sistem, bukan ringkasan kode lainnya.",
     "seeSystemSubtitle": "Think4Ever menghubungkan struktur dan perilaku yang tersebar di seluruh repositori menjadi satu model yang dapat ditinjau.",
     "seeSystemLinkText": "Pelajari apa yang seharusnya ditampilkan visualisasi basis kode yang efektif",
     "seeSystemList": [
@@ -458,9 +460,9 @@
     "metaTitle": "Pengembangan Berbasis Spec: Claude Code, Codex, Cursor",
     "metaDesc": "Ubah niat bisnis yang disetujui menjadi spesifikasi hidup, lalu bangun bersama Think4Ever atau agen koding Anda lewat Think MCP.",
     "heroEyebrow": "Desain → Kode",
-    "heroTitlePrefix": "Ubah niat yang disetujui menjadi ",
+    "heroTitlePrefix": "Pengembangan berbasis spesifikasi: ubah niat yang disetujui menjadi ",
     "heroTitleHighlight": "implementasi yang koheren.",
-    "heroSubtitle": "Pengembangan berbasis spesifikasi untuk tim: tentukan apa yang harus selalu benar, tinjau bersama pihak yang bertanggung jawab, lalu bangun dengan konteks bersama.",
+    "heroSubtitle": "Pengembangan berbasis spesifikasi berarti menyepakati apa yang harus dilakukan perangkat lunak sebelum menulis kode. Di Think4Ever, Anda menetapkan aturan dan meninjaunya bersama pemiliknya. Setelah itu Anda membangun dengan Claude Code, Codex, Cursor, atau agen koding lain yang kompatibel dengan MCP.",
     "heroCtaPrimary": "Mulai gratis →",
     "heroCtaSecondary": "Tonton demo produk ↗",
     "coherenceEyebrow": "Koherensi",
@@ -497,6 +499,7 @@
     "heroCtaSecondary": "Lihat panduan integrasi ↗",
     "chooseEyebrow": "Pilih koneksinya",
     "chooseTitle": "Konteks harus bertahan melampaui sesi agen.",
+    "guidesTitle": "Panduan penyiapan",
     "card1Tag": "Think MCP",
     "card1Title": "Konteks sistem lewat MCP",
     "card1Desc": "Sajikan blueprint yang telah ditinjau ke klien MCP yang didukung sebelum mereka merencanakan atau mengubah kode.",
@@ -1121,6 +1124,18 @@
       {
         "q": "Bagaimana saya mengevaluasi kebutuhan keamanan dan deployment?",
         "a": "Akses repositori, aliran data penyedia model, dan kebutuhan deployment berbeda di tiap lingkungan. Tinjau ringkasan Kepercayaan & Keamanan untuk detail enterprise."
+      },
+      {
+        "q": "Berapa biaya Think4Ever?",
+        "a": "Tidak ada langganan. Anda mulai gratis dan membeli kredit dalam paket hanya saat membutuhkannya: paket Think New berharga $25 hingga $100, dan paket Think Big $180 hingga $960. Setiap proyek yang Anda pertahankan memakai 90 kredit per bulan, dan pekerjaan AI memakai kredit sesuai penggunaan. Think Blue dihargai untuk setiap organisasi.",
+        "href": "/price/",
+        "linkText": "Lihat harga dan paket"
+      },
+      {
+        "q": "Apa saja yang termasuk dalam paket gratis?",
+        "a": "Think Free berharga $0. Paket ini mencakup 500 kredit yang diberikan sekali dan satu proyek, dan Anda membawa kunci AI sendiri. Jika membutuhkan lebih, beralihlah ke Think New (1 pengguna, hingga 10 proyek) atau Think Big (hingga 25 pengguna dan 25 proyek).",
+        "href": "/price/",
+        "linkText": "Lihat harga dan paket"
       }
     ],
     "ctaTitle": "Mulai dengan satu proyek nyata.",
@@ -1834,12 +1849,12 @@
     "note": "Paket gratis dengan 500 kredit. Tanpa kartu kredit."
   },
   "whatsNewPage": {
-    "metaTitle": "Yang Baru di think4ever | Think4Ever",
-    "metaDesc": "Semua yang dipelajari think4ever sejak September 2025, bulan ke bulan: 202 fitur baru untuk merancang, membangun, dan berbagi aplikasi AI.",
+    "metaTitle": "Yang Baru di Think4Ever | Think4Ever",
+    "metaDesc": "Semua yang dipelajari Think4Ever sejak September 2025, bulan ke bulan: 202 fitur baru untuk merancang, membangun, dan berbagi aplikasi AI.",
     "eyebrow": "September 2025 – Desember 2026",
     "titleLine1": "Yang Baru",
     "titleLine2Prefix": "di ",
-    "lead": "Pernah mencoba think4ever sebelumnya? Inilah semua yang telah dipelajari sejak saat itu, bulan demi bulan, dalam bahasa yang sederhana.",
+    "lead": "Pernah mencoba Think4Ever sebelumnya? Inilah semua yang telah dipelajari sejak saat itu, bulan demi bulan, dalam bahasa yang sederhana.",
     "seeLatest": "Lihat yang terbaru",
     "downloadPdf": "Unduh sebagai PDF",
     "chartAria": "Fitur baru per bulan",

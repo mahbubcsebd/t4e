@@ -86,7 +86,7 @@ hideThumbnail: true
 </figure>
 
 <ol class="list-decimal pl-6 mt-4 space-y-4" start="5">
-<li>Paste the command into your terminal, or into Claude Code and let it run it. Claude Code confirms that the think4ever MCP server is added and connected.</li>
+<li>Paste the command into your terminal, or into Claude Code and let it run it. Claude Code confirms that the Think4Ever MCP server is added and connected.</li>
 </ol>
 
 <figure class="my-10">
@@ -174,7 +174,7 @@ hideThumbnail: true
 </table>
 </div>
 
-<p class="mt-4">Claude Code may use its own names for these. In the demo it called them "Develop inside think4ever" (scenario 1), "Develop locally with me" (scenario 2) and "Hybrid" (scenario 3).</p>
+<p class="mt-4">Claude Code may use its own names for these. In the demo it called them "Develop inside Think4Ever" (scenario 1), "Develop locally with me" (scenario 2) and "Hybrid" (scenario 3).</p>
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
@@ -184,7 +184,7 @@ hideThumbnail: true
 
 <p class="mt-4"><strong>Recommended: scenario 3.</strong> Claude Code does the coding on your own plan, and Think4Ever keeps the design, the hosted app and its database in one place your team shares.</p>
 
-<p class="mt-4">For scenario 3, Claude Code then asks <strong>how the code should get built inside Think4Ever</strong>. Choose <strong>I write it into think4ever</strong>. Claude Code then writes every file straight into your Think4Ever workspace. The other choices hand the coding to Think4Ever agents, which is scenario 1 and uses Think4Ever AI credits.</p>
+<p class="mt-4">For scenario 3, Claude Code then asks <strong>how the code should get built inside Think4Ever</strong>. Choose <strong>I write it into Think4Ever</strong>. Claude Code then writes every file straight into your Think4Ever workspace. The other choices hand the coding to Think4Ever agents, which is scenario 1 and uses Think4Ever AI credits.</p>
 
 <p class="mt-4">If Claude Code starts writing files locally anyway, tell it <em>"not locally"</em>. It asks whether to delete the local scaffold and switches to writing into Think4Ever.</p>
 

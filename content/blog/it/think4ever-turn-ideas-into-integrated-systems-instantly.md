@@ -103,7 +103,7 @@ image: "/images/blog/ideas-integrated-systems-thumbnail.jpg"
 <div class="h-px bg-gray-100 my-8"></div>
 
 <section>
-<h2 class="text-2xl font-bold text-gray-900 mb-4">6. Caso di studio: banche digitali e reti di pagamento</h2>
+<h2 class="text-2xl font-bold text-gray-900 mb-4">6. Caso di studio: piattaforma per polizze e sinistri assicurativi</h2>
 <p><strong>La sfida:</strong> una compagnia assicurativa globale che realizza un'applicazione completa, rivolta ai clienti, per la generazione di polizze e la gestione dei sinistri, a supporto dell'attività assicurativa in più paesi.</p>
 
 <h3 class="text-xl font-bold text-gray-900 mt-8 mb-4">L'approccio di Think4Ever:</h3>

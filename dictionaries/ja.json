@@ -183,11 +183,11 @@
       },
       "moveRocketApp": {
         "title": "RocketアプリをThink4Everへ移行",
-        "desc": "12月31日までにRocketのコードを取り込み公開"
+        "desc": "2026-12-31までにRocketのコードを取り込み公開"
       },
       "moveAnythingApp": {
         "title": "AnythingアプリをThink4Everへ移行",
-        "desc": "AnythingアプリとPostgresデータを移行"
+        "desc": "2027-01-04までにAnythingアプリとPostgresデータを移行"
       },
       "postQuantumMigration": {
         "title": "耐量子セキュリティ移行",
@@ -203,6 +203,7 @@
     "titlePrefix": "システムを理解する。",
     "titleHighlight": "自信を持って変更する。",
     "subtitle": "生きたブループリントから始める仕様駆動開発：数分でコードベースを共有・レビュー可能なシステムマップに変換し、あらゆる変更をビジネス上の意図と一致させ続けます。",
+    "intro": "生きたブループリントとは、ソフトウェアのアーキテクチャ図と仕様を1か所にまとめたものです。チームがレビューし、コーディングエージェントがそれをもとに構築します。これが仕様駆動開発です。システムが何をすべきかを先に合意し、それからコードを書きます。",
     "ctaPrimary": "プロジェクトを分析 →",
     "ctaSecondary": "デモを見る ↗",
     "micro": "クレジットカード不要 · 既存のコーディングツールをそのまま利用",
@@ -213,7 +214,7 @@
     "cardOneBlueprintTag": "生きたブループリント",
     "cardOneBlueprintName": "連携されたシステム全体像",
     "cardTwoBadge": "DESIGN → CODE",
-    "cardTwoTitle": "ビジネス意図に忠実なシステムを構築。",
+    "cardTwoTitle": "仕様駆動開発で、ビジネス意図に忠実に。",
     "cardTwoIntentTag": "承認済みの目的",
     "cardTwoIntentName": "返金処理はレビュー可能で、顧客にも状況が見える状態を保つ。",
     "cardTwoImplTag": "実装",
@@ -260,7 +261,8 @@
     "persp4Title": "サービス、API、情報の流れ",
     "centerTag": "生きたブループリント",
     "centerTitle": "システムとともに維持される共有コンテキスト。",
-    "titleHighlight": "あらゆる視点。",
+    "titleHighlight": "あらゆる視点。"
+,
     "carousel": [
       { "title": "画面とナビゲーション", "description": "アプリのすべての画面を、画面間のナビゲーション経路とともに1枚のビジュアルマップで確認できます。後から任意の画面をクリックして、改良したりUIを設計したりできます。" },
       { "title": "ビジネスフロー", "description": "予約、承認、エスカレーションなど、アプリ内で業務がどう流れるかをステップごとに示すフロー。構築前に、誰もがプロセスに合意できます。" },
@@ -371,7 +373,7 @@
     "heroMicro": "クレジットカード不要 · お使いのエディタ、技術スタック、ツールをそのまま活用",
     "twoWaysEyebrow": "2つの入口",
     "twoWaysTitle": "コードまたは意図から始める。",
-    "twoWaysSubtitle": "どちらの道もひとつの生きたブループリントに収束し、人とコーディングエージェントの共有コンテキストになります。",
+    "twoWaysSubtitle": "どちらの道も、ひとつの生きたブループリントにつながります。システムのアーキテクチャ図と仕様を1か所にまとめ、人とコーディングエージェントが共有します。",
     "explorePath1": "Code to Designを詳しく見る",
     "explorePath2": "Design to Codeを詳しく見る",
     "path1Tag": "Code → Design",
@@ -416,13 +418,13 @@
     "metaTitle": "あらゆるコードベースを可視化：コードから構成図を生成 | Think4Ever",
     "metaDesc": "リポジトリを取り込むだけでアーキテクチャ、依存関係、ワークフロー、ビジネスルールの最新マップを自動生成します。複雑なあらゆるコードベースの全体像や変更による影響範囲を数分で正確に把握でき、日々の設計開発や保守、オンボーディングを劇的に効率化します。",
     "heroEyebrow": "Code → Design",
-    "heroTitlePrefix": "あらゆるコードベースを数分で",
-    "heroTitleHighlight": "理解・可視化する。",
-    "heroSubtitle": "コードからアーキテクチャ図を生成：誰もコードを変更する前に、ファイル群をアーキテクチャ、ワークフロー、依存関係、ビジネスルールを備えた共有システムマップに変えます。",
+    "heroTitlePrefix": "アーキテクチャ図で、あらゆるコードベースを",
+    "heroTitleHighlight": "数分で可視化。",
+    "heroSubtitle": "コードをアーキテクチャ図に変え、ワークフロー、依存関係、ビジネスルールのマップも得られます。誰かがコードを変更する前に、チームがシステム全体をレビューできます。",
     "heroCtaPrimary": "無料で始める →",
     "heroCtaSecondary": "製品デモを見る ↗",
     "seeSystemEyebrow": "システムを見る",
-    "seeSystemTitle": "単なるコード要約ではなく、生きたアーキテクチャ図でシステムを見る。",
+    "seeSystemTitle": "コード要約ではなく、システム全体のアーキテクチャ図。",
     "seeSystemSubtitle": "Think4Everは、リポジトリに散らばった構造と振る舞いをひとつのレビュー可能なモデルへ統合します。",
     "seeSystemLinkText": "効果的なコードベース可視化が示すべき要素を学ぶ",
     "seeSystemList": [
@@ -458,9 +460,9 @@
     "metaTitle": "Claude Code・Codex・Cursor向け仕様駆動開発 | Think4Ever",
     "metaDesc": "承認済みのビジネス意図を生きた仕様へ変換し、Think MCPを通じてThink4EverまたはClaude CodeやCodex、Cursorなど使い慣れたコーディングエージェントで一貫性のある実装を進められます。手戻りを防ぐ開発フローを実現します。",
     "heroEyebrow": "Design → Code",
-    "heroTitlePrefix": "承認された意図を",
+    "heroTitlePrefix": "仕様駆動開発：承認された意図を",
     "heroTitleHighlight": "一貫性のある実装へ。",
-    "heroSubtitle": "チームのための仕様駆動開発：満たすべき要件を定義し、責任者とレビューした上で、共有コンテキストをもとに構築を進めます。",
+    "heroSubtitle": "仕様駆動開発とは、コードを書く前に、ソフトウェアが何をすべきかを合意することです。Think4Ever では、ルールを定義し、その責任者とレビューします。そのうえで、Claude Code、Codex、Cursor、またはその他の MCP 対応コーディングエージェントで構築します。",
     "heroCtaPrimary": "無料で始める →",
     "heroCtaSecondary": "製品デモを見る ↗",
     "coherenceEyebrow": "一貫性",
@@ -497,6 +499,7 @@
     "heroCtaSecondary": "連携ガイドを見る ↗",
     "chooseEyebrow": "連携方法を選ぶ",
     "chooseTitle": "コンテキストはエージェントのセッションを超えて残るべきです。",
+    "guidesTitle": "セットアップガイド",
     "card1Tag": "Think MCP",
     "card1Title": "MCP経由のシステムコンテキスト",
     "card1Desc": "コードを計画・変更する前に、対応するMCPクライアントへレビュー済みブループリントを公開します。",
@@ -1121,6 +1124,18 @@
       {
         "q": "セキュリティやデプロイ要件はどのように評価すればよいですか？",
         "a": "リポジトリアクセス、モデルプロバイダーのデータフロー、デプロイ要件は環境により異なります。エンタープライズ向け詳細については信頼性とセキュリティの概要をご確認ください。"
+      },
+      {
+        "q": "Think4Ever の料金はいくらですか？",
+        "a": "サブスクリプションはありません。無料で始め、必要なときだけクレジットをパックで購入します。Think New のパックは $25 から $100、Think Big のパックは $180 から $960 です。保持するプロジェクトごとに月90クレジットを使用し、AI の作業は使った分だけクレジットを消費します。Think Blue は組織ごとに価格を設定します。",
+        "href": "/price/",
+        "linkText": "料金とプランを見る"
+      },
+      {
+        "q": "無料プランには何が含まれますか？",
+        "a": "Think Free は $0 です。一度だけ付与される500クレジットと1つのプロジェクトが含まれ、AI キーはご自身でご用意いただきます。さらに必要になったら、Think New（1ユーザー、最大10プロジェクト）または Think Big（最大25ユーザー、25プロジェクト）に切り替えてください。",
+        "href": "/price/",
+        "linkText": "料金とプランを見る"
       }
     ],
     "ctaTitle": "実際のプロジェクトひとつから始めましょう。",

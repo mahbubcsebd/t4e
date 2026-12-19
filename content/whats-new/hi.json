@@ -321,12 +321,12 @@
       "year": 2026,
       "count": 13,
       "title": "आपके टूल्स के लिए खुला",
-      "summary": "आपका AI कोडिंग टूल think4ever क्लाउड में ऐप बना और चला सकता है, ऐप वेब जैसी लगभग हर चीज़ समेटता है, और रिपोर्ट तैयार व्यावसायिक दस्तावेज़ों जैसी दिखती हैं।",
+      "summary": "आपका AI कोडिंग टूल Think4Ever क्लाउड में ऐप बना और चला सकता है, ऐप वेब जैसी लगभग हर चीज़ समेटता है, और रिपोर्ट तैयार व्यावसायिक दस्तावेज़ों जैसी दिखती हैं।",
       "features": [
         {
           "category": "Connect",
           "title": "अपने कोडिंग टूल से निर्माण करें और चलाएँ",
-          "description": "Claude Code, Cursor या Codex फ़ाइलें लिख सकते हैं, पैकेज इंस्टॉल कर सकते हैं, ऐप चालू कर सकते हैं, उसके लॉग पढ़ सकते हैं और think4ever क्लाउड में प्रकाशित कर सकते हैं।",
+          "description": "Claude Code, Cursor या Codex फ़ाइलें लिख सकते हैं, पैकेज इंस्टॉल कर सकते हैं, ऐप चालू कर सकते हैं, उसके लॉग पढ़ सकते हैं और Think4Ever क्लाउड में प्रकाशित कर सकते हैं।",
           "links": [
             "mcp",
             "tClaude",
@@ -447,7 +447,7 @@
         {
           "category": "Build",
           "title": "एक क्लिक में निष्कर्ष सुधारें",
-          "description": "निष्कर्ष think4ever एजेंट्स को सौंपें, या Claude Code, Cursor अथवा Codex के लिए तैयार सुधार अनुरोध कॉपी करें। समीक्षा PDF में डाउनलोड करें।",
+          "description": "निष्कर्ष Think4Ever एजेंट्स को सौंपें, या Claude Code, Cursor अथवा Codex के लिए तैयार सुधार अनुरोध कॉपी करें। समीक्षा PDF में डाउनलोड करें।",
           "links": [
             "hard"
           ]
@@ -639,7 +639,7 @@
         {
           "category": "Build",
           "title": "हमारे साथ या अपने टूल के साथ निर्माण करें",
-          "description": "Build दबाएँ और चुनें: think4ever एजेंट्स, या Claude Code, Cursor, Codex और छह अन्य टूल जो सीधे आपका डिज़ाइन पढ़ते हैं।",
+          "description": "Build दबाएँ और चुनें: Think4Ever एजेंट्स, या Claude Code, Cursor, Codex और छह अन्य टूल जो सीधे आपका डिज़ाइन पढ़ते हैं।",
           "links": [
             "mcp",
             "bOneSpec"
@@ -755,7 +755,7 @@
         },
         {
           "category": "App",
-          "title": "Windows और Android के लिए think4ever ऐप",
+          "title": "Windows और Android के लिए Think4Ever ऐप",
           "description": "प्रोजेक्ट्स, कॉन्सेप्ट कैनवास, आवश्यकताएँ, UI प्रीव्यू, Sidekick और डेवलपर वर्कस्पेस एक नेटिव ऐप में।",
           "links": [
             "apps"

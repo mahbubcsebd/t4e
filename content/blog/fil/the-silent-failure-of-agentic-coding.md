@@ -12,7 +12,7 @@ hideThumbnail: true
 <div class="space-y-8 text-gray-600">
 <section>
 <p>Ang pagbibigay sa coding agent ng detalyadong context, kahit kumpletong design, ay hindi nangangahulugang bubuuin nito ang application na nasa isip mo. May bubuuin itong tumatakbo, habang tahimik na lumilihis sa specification. Tinatawag namin itong spec drift, at hindi ang agent ang magsasabi sa iyo tungkol dito.</p>
-<p class="mt-4">Binuo namin ang Gap Analysis ng think4ever, ang pinakabago naming feature, para mahuli ito. Narito ang nakita nito sa isang totoong proyekto.</p>
+<p class="mt-4">Binuo namin ang Gap Analysis ng Think4Ever, ang pinakabago naming feature, para mahuli ito. Narito ang nakita nito sa isang totoong proyekto.</p>
 </section>
 
 <section>
@@ -42,12 +42,12 @@ hideThumbnail: true
 <section>
 <h2 class="text-2xl font-bold text-gray-900 mb-4">Ang design ang harness</h2>
 <p>Ito ang pinakamatibay na argumento para mag-design muna. Kung walang design, ad hoc ang agentic coding: iniimbento ng agent ang mga screen, data at flow habang tumatakbo, at walang makapagsasabi kung ano ang kulang, dahil walang tumutukoy kung ano ang dapat naroon.</p>
-<p class="mt-4">Sa design sa think4ever, may depinisyon ang "tapos". Pero ang pag-abot ng design sa agent ay nagbibigay lang ng context. Kailangan din ng harness ng feedback loop na sumusukat sa code laban sa design at nagbabalik ng mga agwat. Iyon ang idinaragdag ng Gap Analysis.</p>
+<p class="mt-4">Sa design sa Think4Ever, may depinisyon ang "tapos". Pero ang pag-abot ng design sa agent ay nagbibigay lang ng context. Kailangan din ng harness ng feedback loop na sumusukat sa code laban sa design at nagbabalik ng mga agwat. Iyon ang idinaragdag ng Gap Analysis.</p>
 </section>
 
 <section>
-<h2 class="text-2xl font-bold text-gray-900 mb-4">Ipinakikilala ang Gap Analysis ng think4ever</h2>
-<p>Ang Gap Analysis ang pinakabagong feature ng think4ever. Ipinapakita nito kung ano ang nabuo at ano ang kulang pa: inihahambing nito ang think4ever design mo sa code sa proyekto mo at naglalagay ng porsyento sa bawat bahagi nito.</p>
+<h2 class="text-2xl font-bold text-gray-900 mb-4">Ipinakikilala ang Gap Analysis ng Think4Ever</h2>
+<p>Ang Gap Analysis ang pinakabagong feature ng Think4Ever. Ipinapakita nito kung ano ang nabuo at ano ang kulang pa: inihahambing nito ang Think4Ever design mo sa code sa proyekto mo at naglalagay ng porsyento sa bawat bahagi nito.</p>
 <ul class="list-disc pl-6 mt-4 space-y-2">
 <li><strong>Binibigyan ng score ang bawat bahagi ng design:</strong> mga screen hanggang sa bawat field at button, mga business flow hakbang por hakbang, mga data object, business rule, API endpoint, role, at iba pa. Pula kung halos kulang, orange kung bahagyang nabuo, berde kung nabuo.</li>
 <li><strong>May dahilan ang bawat score:</strong> kung ano ang nakita, ano ang kulang, at ang mismong code, na may marka sa agwat.</li>
@@ -60,9 +60,9 @@ hideThumbnail: true
 <h2 class="text-2xl font-bold text-gray-900 mb-4">Ang saradong loop</h2>
 <p class="rounded-xl bg-[#eaf1ff] px-5 py-4 text-center text-sm font-bold text-[#1b30a7] md:text-base">Design &rarr; Build &rarr; Ibalik ang code &rarr; Gap Analysis &rarr; Mga Task &rarr; Ayusin &rarr; Suriin muli</p>
 <ol class="list-decimal pl-6 mt-6 space-y-3">
-<li><strong>Mag-design sa think4ever:</strong> concept, flow, data, patakaran at mga UI screen.</li>
-<li><strong>Bumuo</strong> gamit ang Claude Code sa pamamagitan ng MCP, o Cursor, Codex o ang mga agent ng think4ever.</li>
-<li><strong>Ibalik ang code</strong> sa think4ever at patakbuhin ang Gap Analysis laban sa design.</li>
+<li><strong>Mag-design sa Think4Ever:</strong> concept, flow, data, patakaran at mga UI screen.</li>
+<li><strong>Bumuo</strong> gamit ang Claude Code sa pamamagitan ng MCP, o Cursor, Codex o ang mga agent ng Think4Ever.</li>
+<li><strong>Ibalik ang code</strong> sa Think4Ever at patakbuhin ang Gap Analysis laban sa design.</li>
 <li><strong>Gawin ang listahan ng task</strong> mula sa mga finding.</li>
 <li><strong>Ibigay ang mga task sa Claude Code</strong> para ayusin, saka ibalik ang naayos na code.</li>
 <li><strong>Suriin muli</strong> at ulitin hanggang maging berde ang mahahalagang bahagi.</li>
@@ -72,7 +72,7 @@ hideThumbnail: true
 
 <section>
 <h2 class="text-2xl font-bold text-gray-900 mb-4">Sa praktika: isang totoong proyekto sa siklo</h2>
-<p>Ang mga screen sa ibaba ay mula sa totoong proyekto ng isang customer, isang manufacturing ERP na dinisenyo sa think4ever at na-code ng Claude Code sa pamamagitan ng MCP, na dumadaan sa siklong ito. Naka-blur ang mga nakakakilalang detalye.</p>
+<p>Ang mga screen sa ibaba ay mula sa totoong proyekto ng isang customer, isang manufacturing ERP na dinisenyo sa Think4Ever at na-code ng Claude Code sa pamamagitan ng MCP, na dumadaan sa siklong ito. Naka-blur ang mga nakakakilalang detalye.</p>
 <div class="overflow-x-auto my-8">
 <table class="w-full text-sm text-left border border-gray-200 rounded-lg shadow-sm">
 <thead class="bg-[#eaf1ff] text-[#1b30a7]"><tr><th class="py-3 px-4 font-bold border-b border-gray-200">Phase</th><th class="py-3 px-4 font-bold border-b border-gray-200">Unang analysis</th><th class="py-3 px-4 font-bold border-b border-gray-200">Pagkatapos isara ang mga agwat</th></tr></thead>
@@ -108,18 +108,18 @@ hideThumbnail: true
 <h2 class="text-2xl font-bold text-gray-900 mb-4">Ang aral</h2>
 <p>Huwag hilingin sa coding agent na husgahan kung binuo nito ang intensyon mo. Bigyan ito ng design, saka sukatin ang code laban sa design na iyon, sa bawat pagkakataon.</p>
 <p class="mt-4">Mabilis at may kakayahan ang mga coding agent, at mas pinahuhusay sila ng design sa pamamagitan ng MCP. Pero kahit may buong context, hindi nila maaasahang mabubuo ang nilalayong application. Tinutukoy ng design kung ano ang ibig sabihin ng "tapos". Sinusukat ito ng Gap Analysis, ginagawang mga task ang mga agwat, at isinasara ang loop hanggang tumugma ang code sa design.</p>
-<p class="mt-4">Subukan ang Gap Analysis ng think4ever sa sarili mong proyekto: <a href="https://think4ever.com/docs/gap_analysis/" target="_blank" rel="noopener noreferrer" class="text-[#1b30a7] hover:underline font-medium">think4ever.com/docs/gap_analysis/</a></p>
+<p class="mt-4">Subukan ang Gap Analysis ng Think4Ever sa sarili mong proyekto: <a href="https://think4ever.com/docs/gap_analysis/" target="_blank" rel="noopener noreferrer" class="text-[#1b30a7] hover:underline font-medium">think4ever.com/docs/gap_analysis/</a></p>
 </section>
 
 <section>
 <h2 class="text-2xl font-bold text-gray-900 mb-4">Alamin pa</h2>
 <ul class="list-disc pl-6 space-y-2">
 <li><a href="https://think4ever.com/docs/gap_analysis/" target="_blank" rel="noopener noreferrer" class="text-[#1b30a7] hover:underline font-medium">Dokumentasyon ng Gap Analysis</a>: paano magpatakbo ng analysis, basahin ang mga resulta at isara ang mga agwat</li>
-<li><a href="/fil/tutorials/how-to-design-in-think/" class="text-[#1b30a7] hover:underline font-medium">Tutorial: Mag-design sa Think, Mag-code sa Claude</a>: ikonekta ang Claude Code sa think4ever design mo sa pamamagitan ng MCP</li>
+<li><a href="/fil/tutorials/how-to-design-in-think/" class="text-[#1b30a7] hover:underline font-medium">Tutorial: Mag-design sa Think, Mag-code sa Claude</a>: ikonekta ang Claude Code sa Think4Ever design mo sa pamamagitan ng MCP</li>
 <li><a href="https://think4ever.com/docs/mcp_claude_code/" target="_blank" rel="noopener noreferrer" class="text-[#1b30a7] hover:underline font-medium">Think MCP kasama ang Claude Code</a>: setup at mga tool</li>
 <li><a href="/fil/blog/white-paper-think-design-redefining-the-ai-coding-harness-for-enterprise-software-development/" class="text-[#1b30a7] hover:underline font-medium">White paper: Think Design, Muling Pagtukoy sa AI Coding Harness</a>: bakit ang design ang harness</li>
-<li><a href="/fil/blog/architecture-first-agentic-development-with-think4ever/" class="text-[#1b30a7] hover:underline font-medium">Architecture-first na agentic development gamit ang think4ever</a></li>
-<li><a href="/fil/tutorials/design-artifacts-guide/" class="text-[#1b30a7] hover:underline font-medium">Gamitin ang Blueprint</a>: paggamit ng mga design artifact ng think4ever sa buong SDLC</li>
+<li><a href="/fil/blog/architecture-first-agentic-development-with-think4ever/" class="text-[#1b30a7] hover:underline font-medium">Architecture-first na agentic development gamit ang Think4Ever</a></li>
+<li><a href="/fil/tutorials/design-artifacts-guide/" class="text-[#1b30a7] hover:underline font-medium">Gamitin ang Blueprint</a>: paggamit ng mga design artifact ng Think4Ever sa buong SDLC</li>
 </ul>
 </section>
 </div>

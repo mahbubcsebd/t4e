@@ -155,8 +155,8 @@ args = [
 </div>
 
 <ol class="list-decimal pl-6 mt-4 space-y-4" start="4">
-<li>保存文件并重启 Codex。think4ever 工具将在新会话中加载。</li>
-<li>检查连接：让 Codex 列出它的 think4ever 工具，或者说出您当前的活动项目。</li>
+<li>保存文件并重启 Codex。Think4Ever 工具将在新会话中加载。</li>
+<li>检查连接：让 Codex 列出它的 Think4Ever 工具，或者说出您当前的活动项目。</li>
 </ol>
 
 <figure class="my-10">
@@ -243,7 +243,7 @@ args = [
 <section>
 <h2 class="text-2xl font-bold text-gray-900 mb-4">故障排除</h2>
 
-<p class="mt-4"><strong>Codex 看不到 think4ever 工具。</strong>修改 <code>config.toml</code> 后请重启 Codex。如果桥接程序无法启动，请检查是否已安装 Node.js 和 npx。</p>
+<p class="mt-4"><strong>Codex 看不到 Think4Ever 工具。</strong>修改 <code>config.toml</code> 后请重启 Codex。如果桥接程序无法启动，请检查是否已安装 Node.js 和 npx。</p>
 
 <p class="mt-4"><strong>认证错误。</strong>在 Think4Ever 中创建新令牌，替换 <code>config.toml</code> 中的旧令牌，并重启 Codex。吊销任何已泄露的令牌。</p>
 

@@ -187,7 +187,7 @@ description: "ビジネス成果の説明から出発し、Think4Everがそれ�
 </thead>
 <tbody class="divide-y divide-gray-200">
 <tr>
-<td class="py-3 px-4 text-gray-800 border-r border-gray-200">think4ever Agents</td>
+<td class="py-3 px-4 text-gray-800 border-r border-gray-200">Think4Ever Agents</td>
 <td class="py-3 px-4 text-gray-800 border-r border-gray-200">Think4Everのエージェントがプラットフォーム上でアプリ全体（データベース、サービス、UI）を構築し、起動・テストまで実行します</td>
 <td class="py-3 px-4 text-gray-800">Think4Everクレジット</td>
 </tr>
@@ -220,7 +220,7 @@ description: "ビジネス成果の説明から出発し、Think4Everがそれ�
 </div>
 </figure>
 
-<p class="mt-4">このステップの残りでは<strong>think4ever Agents</strong>を使用します。</p>
+<p class="mt-4">このステップの残りでは<strong>Think4Ever Agents</strong>を使用します。</p>
 
 <h3 class="text-xl font-bold text-gray-900 mb-3 mt-8">ビルドを計画する</h3>
 <ol class="list-decimal pl-6 space-y-4">

@@ -155,8 +155,8 @@ args = [
 </div>
 
 <ol class="list-decimal pl-6 mt-4 space-y-4" start="4">
-<li>Lưu tệp và khởi động lại Codex. Các công cụ của think4ever sẽ được nạp trong phiên làm việc mới.</li>
-<li>Kiểm tra kết nối: yêu cầu Codex liệt kê các công cụ think4ever hiện có, hoặc nêu tên dự án đang hoạt động của quý vị.</li>
+<li>Lưu tệp và khởi động lại Codex. Các công cụ của Think4Ever sẽ được nạp trong phiên làm việc mới.</li>
+<li>Kiểm tra kết nối: yêu cầu Codex liệt kê các công cụ Think4Ever hiện có, hoặc nêu tên dự án đang hoạt động của quý vị.</li>
 </ol>
 
 <figure class="my-10">
@@ -243,7 +243,7 @@ args = [
 <section>
 <h2 class="text-2xl font-bold text-gray-900 mb-4">Khắc phục sự cố</h2>
 
-<p class="mt-4"><strong>Codex không nhìn thấy các công cụ think4ever.</strong> Hãy khởi động lại Codex sau khi chỉnh sửa <code>config.toml</code>. Nếu cầu nối không khởi động được, hãy kiểm tra xem Node.js và npx đã được cài đặt chưa.</p>
+<p class="mt-4"><strong>Codex không nhìn thấy các công cụ Think4Ever.</strong> Hãy khởi động lại Codex sau khi chỉnh sửa <code>config.toml</code>. Nếu cầu nối không khởi động được, hãy kiểm tra xem Node.js và npx đã được cài đặt chưa.</p>
 
 <p class="mt-4"><strong>Lỗi xác thực.</strong> Tạo token mới trong Think4Ever, thay token cũ trong <code>config.toml</code> và khởi động lại Codex. Thu hồi bất kỳ token nào đã bị lộ.</p>
 

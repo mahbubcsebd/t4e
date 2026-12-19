@@ -23,6 +23,8 @@ hideThumbnail: true
 </ul>
 
 <p class="mt-4">Gamitin ang mga company user para sa sarili mong team: mga developer, designer, tester at business analyst. Para umupa ng panlabas na talento, gamitin ang <a href="/fil/marketplaces/" class="text-blue-600 hover:underline">Think4Ever Marketplace</a>. Ang freelancer na tumanggap ng Marketplace contract ay awtomatikong idinadagdag sa parehong listahan ng user na ito, kasama ang role at mga proyektong itinakda sa contract.</p>
+
+<p class="mt-4"><strong>Limitasyon ng plan.</strong> Isang user ang kasama sa Think New. Para magdagdag ng mga company user, kailangan mo ang Think Big.</p>
 </section>
 
 <section>
@@ -149,7 +151,7 @@ hideThumbnail: true
   <li><strong>Username</strong> (kinakailangan)</li>
   <li><strong>Email</strong> (kinakailangan)</li>
   <li><strong>First Name</strong> at <strong>Last Name</strong></li>
-  <li><strong>Password</strong> (kinakailangan para sa mga bagong user). Ibahagi ito nang ligtas sa tao. Hindi nila ito mababago nang sila lang.</li>
+  <li><strong>Password</strong>: hindi mo kailangang magtakda nito. Makakatanggap ang bagong miyembro ng welcome email at pipili siya ng sarili niyang password sa unang sign-in.</li>
   <li><strong>Active</strong>: iwanang may tsek para makapag-sign in sila</li>
   </ul>
 </li>
@@ -192,7 +194,7 @@ hideThumbnail: true
 </div>
 </figure>
 
-<p class="mt-4">Sa parehong dialog, maaari mo ring baguhin ang mga role nila o magtakda ng bagong password. Iwanang blangko ang password para panatilihin ang kasalukuyan.</p>
+<p class="mt-4">Sa parehong dialog, puwede mo ring baguhin ang kanilang mga role.</p>
 
 <p class="mt-4">Makikita na ng user ang mga proyektong iyon, kasama ang anumang ginawa niya mismo, at makakapagtrabaho siya sa mga ito gamit ang mga permission ng mga role niya.</p>
 
@@ -209,7 +211,7 @@ hideThumbnail: true
 <section>
 <h2 class="text-2xl font-bold text-gray-900 mb-4">Ang nakikita ng bagong user</h2>
 <ul class="list-disc pl-6 mt-4 space-y-2">
-<li><strong>Sarili nilang login.</strong> Nagsa-sign in sila sa <a href="https://portal.think4ever.com" class="text-blue-600 hover:underline">portal.think4ever.com</a>, sa parehong lugar ng bawat user ng Think4Ever, gamit ang username at password na itinakda mo. Hindi nila mababago nang sila lang ang password nila. Para bigyan sila ng bago, i-edit ang user at maglagay ng bagong password. Hiwalay ang account nila sa iyo, pero nasa ilalim ito ng company account mo.</li>
+<li><strong>Sarili nilang login.</strong> Makakatanggap sila ng welcome email, saka sila magsa-sign in sa <a href="https://portal.think4ever.com" class="text-blue-600 hover:underline">portal.think4ever.com</a>, ang parehong lugar ng bawat user ng Think4Ever, gamit ang username nila at ang password na pinili nila sa unang sign-in. Hiwalay ang account nila sa iyo, pero nasa ilalim ito ng company account mo.</li>
 <li><strong>Mga proyekto lang nila.</strong> Ipinapakita ng listahan ng proyekto nila ang mga proyektong ibinigay mo at anumang ginawa nila mismo.</li>
 <li><strong>Mga permission lang nila.</strong> Hindi magagamit ng mga ito ang mga feature na wala sa mga role nila.</li>
 <li><strong>Mga credit mo.</strong> Ang trabahong ginagawa nila gamit ang Think4Ever AI ay gumagamit ng mga credit ng account mo.</li>
@@ -287,7 +289,7 @@ hideThumbnail: true
 </span>
 </summary>
 <div class="p-4 text-gray-600 border-t border-gray-100">
-<p>Hindi. Ang may-ari lang ng account ang makakapagtakda nito. Para baguhin ito, i-edit ang user sa <strong>Company Users</strong> at maglagay ng bagong password.</p>
+<p>Oo. Pumipili ang bagong miyembro ng sarili niyang password sa unang sign-in. Kung makalimutan niya ito sa susunod, maaari niya itong i-reset gamit ang code na ipinadala sa email.</p>
 </div>
 </details>
 </div>

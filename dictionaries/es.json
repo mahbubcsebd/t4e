@@ -109,12 +109,12 @@
     "startFree": "Comenzar gratis",
     "docsMenu": {
       "onboardingTitle": "Integración de Clientes",
-      "onboardingDesc": "1 - Comienza con Think4ever.",
-      "designerTitle": "Think4ever Designer",
+      "onboardingDesc": "1 - Comienza con Think4Ever.",
+      "designerTitle": "Think4Ever Designer",
       "designerDesc": "7 - Aprende a mapear sistemas.",
       "workspaceTitle": "Espacio de Trabajo",
       "workspaceDesc": "2 - Gestiona tu espacio de trabajo",
-      "developerTitle": "Think4ever Developer",
+      "developerTitle": "Think4Ever Developer",
       "developerDesc": "8 - Guía técnica para desarrolladores.",
       "createProjectTitle": "Construir un Nuevo Proyecto",
       "createProjectDesc": "3 - Crea tu nuevo proyecto.",
@@ -126,7 +126,7 @@
       "apiDesc": "11 - Administra tokens programáticamente.",
       "productionHardeningTitle": "Endurecimiento de Producción",
       "productionHardeningDesc": "5 - Evalúa la preparación de tu proyecto.",
-      "portalTitle": "Think4ever Portal",
+      "portalTitle": "Think4Ever Portal",
       "portalDesc": "12 - Administra el panel de equipo",
       "marketplaceTitle": "Marketplace",
       "marketplaceDesc": "6 - Encuentra freelancers o contrata.",
@@ -181,11 +181,11 @@
       },
       "moveRocketApp": {
         "title": "Mover tu app de Rocket a Think4Ever",
-        "desc": "Trae tu código de Rocket y publícalo antes del 31 de diciembre"
+        "desc": "Trae tu código de Rocket y publícalo antes del 2026-12-31"
       },
       "moveAnythingApp": {
         "title": "Mover tu app de Anything a Think4Ever",
-        "desc": "Trae tu app de Anything y tus registros de Postgres"
+        "desc": "Trae tu app de Anything y tus registros de Postgres antes del 2027-01-04"
       },
       "postQuantumMigration": {
         "title": "Migración de seguridad poscuántica",
@@ -203,6 +203,7 @@
     "titlePrefix": "Entiende el sistema. ",
     "titleHighlight": "Cámbialo con confianza.",
     "subtitle": "Desarrollo guiado por especificaciones con un plano vivo: transforma una base de código en un mapa de sistema compartido y revisable en minutos, luego mantén cada cambio alineado con la intención del negocio.",
+    "intro": "Un plano vivo es el diagrama de arquitectura y la especificación de tu software en un solo lugar. Tu equipo lo revisa y tus agentes de código construyen a partir de él. Eso es el desarrollo guiado por especificaciones: acordar qué debe hacer el sistema y después escribir el código.",
     "ctaPrimary": "Analizar un proyecto →",
     "ctaSecondary": "Ver la demostración ↗",
     "micro": "Sin tarjeta de crédito · Conserva tus herramientas de código actuales",
@@ -213,7 +214,7 @@
     "cardOneBlueprintTag": "PLANO VIVO",
     "cardOneBlueprintName": "El sistema conectado",
     "cardTwoBadge": "DISEÑO → CÓDIGO",
-    "cardTwoTitle": "Construye código fiel a la intención del negocio.",
+    "cardTwoTitle": "Desarrollo guiado por especificaciones, fiel a la intención del negocio.",
     "cardTwoIntentTag": "OBJETIVO APROBADO",
     "cardTwoIntentName": "Los reembolsos permanecen revisables y visibles para el cliente.",
     "cardTwoImplTag": "IMPLEMENTACIÓN",
@@ -260,7 +261,8 @@
     "persp4Title": "Servicios, APIs y flujos de información",
     "centerTag": "PLANO VIVO",
     "centerTitle": "Contexto compartido que permanece con el sistema.",
-    "titleHighlight": "Cada perspectiva.",
+    "titleHighlight": "Cada perspectiva."
+,
     "carousel": [
       { "title": "Pantallas y navegación", "description": "Todas las pantallas de tu aplicación en un solo mapa visual, con las rutas de navegación entre ellas. Haz clic en cualquier pantalla más adelante para perfeccionarla o diseñar su interfaz." },
       { "title": "Flujos de negocio", "description": "Flujos paso a paso que muestran cómo avanza el trabajo en tu app (reservas, aprobaciones, escalados), para que todos acuerden el proceso antes de construirlo." },
@@ -373,7 +375,7 @@
     "heroMicro": "Sin tarjeta de crédito · Conserva tu editor y herramientas de código",
     "twoWaysEyebrow": "Dos vías de acceso",
     "twoWaysTitle": "Empieza desde el código o la intención.",
-    "twoWaysSubtitle": "Ambos caminos convergen en un plano vivo: contexto compartido para personas y agentes.",
+    "twoWaysSubtitle": "Ambos caminos llevan a un plano vivo: el diagrama de arquitectura y la especificación de tu sistema en un solo lugar, compartidos por personas y agentes de código.",
     "explorePath1": "Explorar Código → Diseño",
     "explorePath2": "Explorar Diseño → Código",
     "path1Tag": "Código → Diseño",
@@ -416,13 +418,13 @@
     "metaTitle": "Diagramas de arquitectura desde el código | Think4Ever",
     "metaDesc": "Importa un repositorio y obtén un mapa siempre actualizado de su arquitectura, dependencias, flujos de trabajo y reglas de negocio. Entiéndelo en minutos.",
     "heroEyebrow": "Código → Diseño",
-    "heroTitlePrefix": "Comprende y visualiza cualquier base de código ",
+    "heroTitlePrefix": "Visualiza cualquier base de código con diagramas de arquitectura, ",
     "heroTitleHighlight": "en minutos.",
-    "heroSubtitle": "Genera diagramas de arquitectura desde el código. Convierte los archivos en un mapa del sistema compartido: arquitectura, flujos de trabajo, dependencias y reglas de negocio, antes de que alguien cambie el código.",
+    "heroSubtitle": "Convierte tu código en diagramas de arquitectura, junto con un mapa de sus flujos de trabajo, dependencias y reglas de negocio. Tu equipo puede revisar todo el sistema antes de que alguien cambie el código.",
     "heroCtaPrimary": "Comenzar gratis →",
     "heroCtaSecondary": "Ver demostración de producto ↗",
     "seeSystemEyebrow": "Mira el sistema",
-    "seeSystemTitle": "Mira el sistema en diagramas de arquitectura vivos, no en otro resumen de código.",
+    "seeSystemTitle": "Diagramas de arquitectura de todo el sistema, no otro resumen de código.",
     "seeSystemSubtitle": "Think4Ever conecta la estructura y el comportamiento dispersos en el repositorio en un modelo revisable.",
     "seeSystemLinkText": "Aprende lo que debe mostrar una visualización efectiva de bases de código",
     "seeSystemList": [
@@ -458,9 +460,9 @@
     "metaTitle": "Desarrollo por especificaciones: Claude Code, Codex, Cursor",
     "metaDesc": "Convierte la intención de negocio aprobada en una especificación viva y desarrolla con Think4Ever o tu propio agente de código mediante Think MCP.",
     "heroEyebrow": "Diseño → Código",
-    "heroTitlePrefix": "Convierte la intención aprobada en ",
+    "heroTitlePrefix": "Desarrollo guiado por especificaciones: convierte la intención aprobada en ",
     "heroTitleHighlight": "una implementación coherente.",
-    "heroSubtitle": "Desarrollo guiado por especificaciones para equipos: define lo que debe ser verdadero, revísalo con las personas responsables y luego construye con contexto compartido.",
+    "heroSubtitle": "El desarrollo guiado por especificaciones consiste en acordar qué debe hacer el software antes de escribir el código. En Think4Ever defines las reglas y las revisas con las personas responsables. Después construyes con Claude Code, Codex, Cursor u otro agente de código compatible con MCP.",
     "heroCtaPrimary": "Comenzar gratis →",
     "heroCtaSecondary": "Ver demostración de producto ↗",
     "coherenceEyebrow": "Coherencia",
@@ -497,6 +499,7 @@
     "heroCtaSecondary": "Ver guías de integración ↗",
     "chooseEyebrow": "Elige la conexión",
     "chooseTitle": "El contexto debe perdurar más allá de la sesión del agente.",
+    "guidesTitle": "Guías de configuración",
     "card1Tag": "Think MCP",
     "card1Title": "Contexto del sistema a través de MCP",
     "card1Desc": "Expón el plano revisado a clientes MCP compatibles antes de que planifiquen o cambien código.",
@@ -1121,6 +1124,18 @@
       {
         "q": "¿Cómo evalúo los requisitos de seguridad y despliegue?",
         "a": "El acceso al repositorio y los flujos de datos varían según el entorno. Revisa la sección de Confianza y Seguridad para más detalles."
+      },
+      {
+        "q": "¿Cuánto cuesta Think4Ever?",
+        "a": "No hay suscripción. Empiezas gratis y compras créditos en paquetes solo cuando los necesitas: los paquetes de Think New cuestan de $25 a $100 y los de Think Big, de $180 a $960. Cada proyecto que conservas usa 90 créditos al mes y el trabajo de IA usa créditos a medida que lo haces. Think Blue tiene un precio para cada organización.",
+        "href": "/price/",
+        "linkText": "Ver precios y planes"
+      },
+      {
+        "q": "¿Qué incluye el plan gratuito?",
+        "a": "Think Free cuesta $0. Incluye 500 créditos, concedidos una sola vez, y un proyecto, y tú aportas tu propia clave de IA. Cuando necesites más, pasa a Think New (1 usuario, hasta 10 proyectos) o a Think Big (hasta 25 usuarios y 25 proyectos).",
+        "href": "/price/",
+        "linkText": "Ver precios y planes"
       }
     ],
     "ctaTitle": "Comienza con un proyecto real.",
@@ -2035,12 +2050,12 @@
     "note": "Plan gratuito con 500 créditos. Sin tarjeta de crédito."
   },
   "whatsNewPage": {
-    "metaTitle": "Novedades de think4ever | Think4Ever",
-    "metaDesc": "Todo lo que think4ever ha aprendido desde septiembre de 2025, mes a mes: 202 funciones nuevas para planificar, diseñar, crear y compartir software con IA.",
+    "metaTitle": "Novedades de Think4Ever | Think4Ever",
+    "metaDesc": "Todo lo que Think4Ever ha aprendido desde septiembre de 2025, mes a mes: 202 funciones nuevas para planificar, diseñar, crear y compartir software con IA.",
     "eyebrow": "Septiembre 2025 – Diciembre 2026",
     "titleLine1": "Novedades",
     "titleLine2Prefix": "en ",
-    "lead": "¿Ya probaste think4ever? Esto es todo lo que ha aprendido desde entonces, mes a mes y en palabras sencillas.",
+    "lead": "¿Ya probaste Think4Ever? Esto es todo lo que ha aprendido desde entonces, mes a mes y en palabras sencillas.",
     "seeLatest": "Ver lo último",
     "downloadPdf": "Descargar en PDF",
     "chartAria": "Funciones nuevas por mes",

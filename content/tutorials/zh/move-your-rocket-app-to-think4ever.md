@@ -271,7 +271,7 @@ hideThumbnail: true
 
 <ol class="list-decimal pl-6 mt-4 space-y-4">
 <li>点击 <strong>Dev Mode</strong> 按钮。</li>
-<li>在 <strong>What's next?</strong> 窗口中点击 <strong>Develop the app</strong>，并选择 <strong>think4ever Agents</strong>。您也可以通过 Think MCP Server 将设计交给 Claude Code、Cursor 或 Codex。</li>
+<li>在 <strong>What's next?</strong> 窗口中点击 <strong>Develop the app</strong>，并选择 <strong>Think4Ever Agents</strong>。您也可以通过 Think MCP Server 将设计交给 Claude Code、Cursor 或 Codex。</li>
 </ol>
 
 <figure class="my-10">
@@ -548,7 +548,7 @@ hideThumbnail: true
 </span>
 </summary>
 <div class="p-4 text-gray-600 border-t border-gray-100">
-<p>没有平台费用。Think Free 为 0 美元，包含 500 积分和一个项目，您需自带 AI 密钥。如果您迁移多个应用，Think New 积分包的起价为 500 积分 25 美元，项目数量不限，您只需为实际使用的部分付费。</p>
+<p>没有平台费用。Think Free 为 0 美元，包含 500 积分和一个项目，您需自带 AI 密钥。如果您迁移多个应用，Think New 积分包的起价为 500 积分 25 美元，最多 10 个项目，您只需为实际使用的部分付费。</p>
 </div>
 </details>
 

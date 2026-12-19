@@ -124,10 +124,6 @@ hideThumbnail: true
 </ol>
 
 <p class="mt-4">जब ThinkBrain किसी क्लाइंट के लिए प्रस्तावों को स्कोर करता है, तो मज़बूत प्रोफ़ाइल मदद करती है। स्कोर आपकी प्रोफ़ाइल और आपके जवाबों को जॉब की आवश्यकताओं के विरुद्ध तौलता है।</p>
-
-<blockquote class="border-l-4 border-[#314865] bg-[#314865]/5 py-2 px-6 rounded-r-lg text-gray-900 font-medium not-italic my-6">
-प्रकाशित करने से पहले पुष्टि करने के लिए: My Profile टैब के सटीक फ़ील्ड। डेमो रिकॉर्डिंग प्रोफ़ाइल सेटअप स्क्रीन नहीं दिखाती।
-</blockquote>
 </section>
 
 <div class="h-px bg-gray-100 my-8"></div>

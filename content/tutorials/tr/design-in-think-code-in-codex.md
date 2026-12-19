@@ -155,8 +155,8 @@ args = [
 </div>
 
 <ol class="list-decimal pl-6 mt-4 space-y-4" start="4">
-<li>Dosyayı kaydedin ve Codex'i yeniden başlatın. think4ever araçları yeni oturumda yüklenir.</li>
-<li>Bağlantıyı kontrol edin: Codex'ten think4ever araçlarını listelemesini veya etkin projenizin adını söylemesini isteyin.</li>
+<li>Dosyayı kaydedin ve Codex'i yeniden başlatın. Think4Ever araçları yeni oturumda yüklenir.</li>
+<li>Bağlantıyı kontrol edin: Codex'ten Think4Ever araçlarını listelemesini veya etkin projenizin adını söylemesini isteyin.</li>
 </ol>
 
 <figure class="my-10">
@@ -243,7 +243,7 @@ args = [
 <section>
 <h2 class="text-2xl font-bold text-gray-900 mb-4">Sorun giderme</h2>
 
-<p class="mt-4"><strong>Codex think4ever araçlarını görmüyor.</strong> Codex'i, <code>config.toml</code>dosyasını değiştirdikten sonra yeniden başlatın. Köprü başlamazsa Node.js ve npx'in kurulu olduğunu kontrol edin.</p>
+<p class="mt-4"><strong>Codex Think4Ever araçlarını görmüyor.</strong> Codex'i, <code>config.toml</code>dosyasını değiştirdikten sonra yeniden başlatın. Köprü başlamazsa Node.js ve npx'in kurulu olduğunu kontrol edin.</p>
 
 <p class="mt-4"><strong>Kimlik doğrulama hataları.</strong> Think4Ever'da yeni bir belirteç oluşturun, eskisini <code>config.toml</code>içinde değiştirin ve Codex'i yeniden başlatın. Açığa çıkan her belirteci iptal edin.</p>
 

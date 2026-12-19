@@ -321,12 +321,12 @@
       "year": 2026,
       "count": 13,
       "title": "Bukas sa mga tool mo",
-      "summary": "Maaaring bumuo at magpatakbo ng app sa think4ever cloud ang AI coding tool mo, halos lahat ng ginagawa ng web ay saklaw ng app, at mababasa na parang inihandang business document ang mga ulat.",
+      "summary": "Maaaring bumuo at magpatakbo ng app sa Think4Ever cloud ang AI coding tool mo, halos lahat ng ginagawa ng web ay saklaw ng app, at mababasa na parang inihandang business document ang mga ulat.",
       "features": [
         {
           "category": "Connect",
           "title": "Bumuo at magpatakbo mula sa coding tool mo",
-          "description": "Makakasulat ng mga file, makakapag-install ng package, makakapagsimula ng app, makakabasa ng mga log nito at makakapag-publish nito sa think4ever cloud ang Claude Code, Cursor o Codex.",
+          "description": "Makakasulat ng mga file, makakapag-install ng package, makakapagsimula ng app, makakabasa ng mga log nito at makakapag-publish nito sa Think4Ever cloud ang Claude Code, Cursor o Codex.",
           "links": [
             "mcp",
             "tClaude",
@@ -447,7 +447,7 @@
         {
           "category": "Build",
           "title": "Ayusin ang mga finding sa isang click",
-          "description": "Ibigay ang mga finding sa mga agent ng think4ever, o kopyahin ang handang fix request para sa Claude Code, Cursor o Codex. I-download ang review bilang PDF.",
+          "description": "Ibigay ang mga finding sa mga agent ng Think4Ever, o kopyahin ang handang fix request para sa Claude Code, Cursor o Codex. I-download ang review bilang PDF.",
           "links": [
             "hard"
           ]
@@ -639,7 +639,7 @@
         {
           "category": "Build",
           "title": "Bumuo kasama namin o gamit ang sarili mong tool",
-          "description": "Pindutin ang Build at pumili: mga agent ng think4ever, o Claude Code, Cursor, Codex at anim pang tool na direktang bumabasa ng design mo.",
+          "description": "Pindutin ang Build at pumili: mga agent ng Think4Ever, o Claude Code, Cursor, Codex at anim pang tool na direktang bumabasa ng design mo.",
           "links": [
             "mcp",
             "bOneSpec"
@@ -756,7 +756,7 @@
         },
         {
           "category": "App",
-          "title": "App ng think4ever para sa Windows at Android",
+          "title": "App ng Think4Ever para sa Windows at Android",
           "description": "Mga proyekto, concept canvas, mga requirement, UI preview, Sidekick at developer workspace sa isang native app.",
           "links": [
             "apps"

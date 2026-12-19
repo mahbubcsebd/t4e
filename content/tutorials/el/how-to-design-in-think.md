@@ -86,7 +86,7 @@ hideThumbnail: true
 </figure>
 
 <ol class="list-decimal pl-6 mt-4 space-y-4" start="5">
-<li>Επικολλήστε την εντολή στο τερματικό σας ή στο Claude Code και αφήστε το να την εκτελέσει. Το Claude Code επιβεβαιώνει ότι ο διακομιστής MCP think4ever προστέθηκε και συνδέθηκε.</li>
+<li>Επικολλήστε την εντολή στο τερματικό σας ή στο Claude Code και αφήστε το να την εκτελέσει. Το Claude Code επιβεβαιώνει ότι ο διακομιστής MCP Think4Ever προστέθηκε και συνδέθηκε.</li>
 </ol>
 
 <figure class="my-10">
@@ -174,7 +174,7 @@ hideThumbnail: true
 </table>
 </div>
 
-<p class="mt-4">Το Claude Code μπορεί να χρησιμοποιεί δικές του ονομασίες. Στο demo τα ονόμασε «Develop inside think4ever» (σενάριο 1), «Develop locally with me» (σενάριο 2) και «Hybrid» (σενάριο 3).</p>
+<p class="mt-4">Το Claude Code μπορεί να χρησιμοποιεί δικές του ονομασίες. Στο demo τα ονόμασε «Develop inside Think4Ever» (σενάριο 1), «Develop locally with me» (σενάριο 2) και «Hybrid» (σενάριο 3).</p>
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
@@ -184,7 +184,7 @@ hideThumbnail: true
 
 <p class="mt-4"><strong>Προτείνεται: σενάριο 3.</strong> Το Claude Code κάνει τον προγραμματισμό με το δικό σας πλάνο και το Think4Ever κρατά τον σχεδιασμό, την εφαρμογή που φιλοξενείται και τη βάση δεδομένων της σε ένα μέρος που μοιράζεται η ομάδα σας.</p>
 
-<p class="mt-4">Για το σενάριο 3, το Claude Code ρωτά στη συνέχεια <strong>πώς πρέπει να χτιστεί ο κώδικας μέσα στο Think4Ever</strong>. Επιλέξτε <strong>I write it into think4ever</strong>. Το Claude Code γράφει τότε κάθε αρχείο απευθείας στο workspace σας στο Think4Ever. Οι άλλες επιλογές αναθέτουν τον προγραμματισμό σε πράκτορες του Think4Ever, που είναι το σενάριο 1 και χρησιμοποιεί credits AI του Think4Ever.</p>
+<p class="mt-4">Για το σενάριο 3, το Claude Code ρωτά στη συνέχεια <strong>πώς πρέπει να χτιστεί ο κώδικας μέσα στο Think4Ever</strong>. Επιλέξτε <strong>I write it into Think4Ever</strong>. Το Claude Code γράφει τότε κάθε αρχείο απευθείας στο workspace σας στο Think4Ever. Οι άλλες επιλογές αναθέτουν τον προγραμματισμό σε πράκτορες του Think4Ever, που είναι το σενάριο 1 και χρησιμοποιεί credits AI του Think4Ever.</p>
 
 <p class="mt-4">Αν το Claude Code ξεκινήσει παρ' όλα αυτά να γράφει αρχεία τοπικά, πείτε του <em>«όχι τοπικά»</em>. Ρωτά αν θα διαγράψει το τοπικό σκαρίφωμα και περνά στη γραφή μέσα στο Think4Ever.</p>
 

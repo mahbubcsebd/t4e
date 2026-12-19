@@ -239,7 +239,7 @@ hideThumbnail: true
 <div class="overflow-x-auto mt-6 mb-8 border border-gray-200 rounded-lg">
 <table class="w-full text-left border-collapse">
 <thead>
-<tr class="bg-gray-50 border-b border-gray-200"><th class="py-3 px-4 font-semibold text-gray-900"></th><th class="py-3 px-4 font-semibold text-gray-900">Агенти think4ever (режим DEV)</th><th class="py-3 px-4 font-semibold text-gray-900">Ваш інструмент для коду через MCP</th></tr>
+<tr class="bg-gray-50 border-b border-gray-200"><th class="py-3 px-4 font-semibold text-gray-900"></th><th class="py-3 px-4 font-semibold text-gray-900">Агенти Think4Ever (режим DEV)</th><th class="py-3 px-4 font-semibold text-gray-900">Ваш інструмент для коду через MCP</th></tr>
 </thead>
 <tbody class="divide-y divide-gray-200">
 <tr>
@@ -270,7 +270,7 @@ hideThumbnail: true
 <div class="w-full md:max-w-[560px] mx-auto overflow-hidden rounded-xl border border-gray-100 shadow-sm">
 <img src="/images/tutorials/hardening/choose-fixer.png" width="787" height="811" alt="Як ви хочете виправити: Claude Code, Cursor, Codex чи агенти think4ever у режимі DEV" class="w-full h-auto" />
 </div>
-<figcaption class="mt-3 text-sm text-center text-gray-500">Виберіть свій інструмент або агентів think4ever.</figcaption>
+<figcaption class="mt-3 text-sm text-center text-gray-500">Виберіть свій інструмент або агентів Think4Ever.</figcaption>
 </figure>
 
 <figure class="my-10">

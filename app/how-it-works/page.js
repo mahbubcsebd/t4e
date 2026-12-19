@@ -20,7 +20,7 @@ export default async function HowItWorksPage({ params }) {
       <main className="flex-grow">
         <HowItWorksHero />
         <TwoWaysIn />
-        <HowItWorksSection />
+        <HowItWorksSection lang={lang} />
         <ControlPoint />
         <CtaSection />
       </main>

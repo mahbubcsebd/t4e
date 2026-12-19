@@ -104,6 +104,17 @@ export default function FaqAccordion() {
                       <div className="px-6 pb-6 pt-2 text-sm text-muted-foreground leading-relaxed">
                         <div className="pt-4 border-t border-border/50">
                           {item.a}
+                          {item.href && item.linkText && (
+                            <>
+                              {" "}
+                              <Link
+                                href={localizeHref(item.href)}
+                                className="font-medium text-primary underline-offset-4 hover:underline"
+                              >
+                                {item.linkText}
+                              </Link>
+                            </>
+                          )}
                         </div>
                       </div>
                     </div>

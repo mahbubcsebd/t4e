@@ -124,10 +124,6 @@ hideThumbnail: true
 </ol>
 
 <p class="mt-4">Un profil solid ajută atunci când ThinkBrain punctează propunerile pentru un client. Scorul cântărește profilul și răspunsurile dumneavoastră în raport cu cerințele jobului.</p>
-
-<blockquote class="border-l-4 border-[#314865] bg-[#314865]/5 py-2 px-6 rounded-r-lg text-gray-900 font-medium not-italic my-6">
-De confirmat înainte de publicare: câmpurile exacte din fila My Profile. Înregistrarea demo nu arată ecranul de configurare a profilului.
-</blockquote>
 </section>
 
 <div class="h-px bg-gray-100 my-8"></div>

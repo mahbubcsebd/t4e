@@ -155,8 +155,8 @@ args = [
 </div>
 
 <ol class="list-decimal pl-6 mt-4 space-y-4" start="4">
-<li>ফাইল সেভ করে Codex রিস্টার্ট করুন। নতুন সেশনে think4ever টুল লোড হয়।</li>
-<li>সংযোগ যাচাই করুন: Codex-কে তার think4ever টুলের তালিকা দিতে বলুন, বা আপনার সক্রিয় প্রজেক্টের নাম বলতে বলুন।</li>
+<li>ফাইল সেভ করে Codex রিস্টার্ট করুন। নতুন সেশনে Think4Ever টুল লোড হয়।</li>
+<li>সংযোগ যাচাই করুন: Codex-কে তার Think4Ever টুলের তালিকা দিতে বলুন, বা আপনার সক্রিয় প্রজেক্টের নাম বলতে বলুন।</li>
 </ol>
 
 <figure class="my-10">
@@ -243,7 +243,7 @@ args = [
 <section>
 <h2 class="text-2xl font-bold text-gray-900 mb-4">সমস্যা সমাধান</h2>
 
-<p class="mt-4"><strong>Codex think4ever টুল দেখতে পাচ্ছে না।</strong> <code>config.toml</code> বদলানোর পর Codex রিস্টার্ট করুন। ব্রিজ চালু না হলে Node.js ও npx ইনস্টল আছে কি না দেখুন।</p>
+<p class="mt-4"><strong>Codex Think4Ever টুল দেখতে পাচ্ছে না।</strong> <code>config.toml</code> বদলানোর পর Codex রিস্টার্ট করুন। ব্রিজ চালু না হলে Node.js ও npx ইনস্টল আছে কি না দেখুন।</p>
 
 <p class="mt-4"><strong>অথেনটিকেশন এরর।</strong> Think4Ever-এ একটি নতুন টোকেন তৈরি করুন, <code>config.toml</code>-এ পুরোনোটি বদলান, এবং Codex রিস্টার্ট করুন। যে টোকেন প্রকাশ হয়ে গেছে তা বাতিল করুন।</p>
 

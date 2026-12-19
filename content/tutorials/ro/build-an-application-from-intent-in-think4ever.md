@@ -189,7 +189,7 @@ seoDescription: "Porniți de la un rezultat de business și lăsați Think4Ever 
 </thead>
 <tbody class="divide-y divide-gray-200">
 <tr>
-<td class="py-3 px-4 text-gray-800 border-r border-gray-200">think4ever Agents</td>
+<td class="py-3 px-4 text-gray-800 border-r border-gray-200">Think4Ever Agents</td>
 <td class="py-3 px-4 text-gray-800 border-r border-gray-200">Agenții Think4Ever construiesc aplicația completă pe platformă (baza de date, serviciile și UI-ul), apoi o rulează și o testează pentru dumneavoastră</td>
 <td class="py-3 px-4 text-gray-800">Credite Think4Ever</td>
 </tr>
@@ -222,7 +222,7 @@ seoDescription: "Porniți de la un rezultat de business și lăsați Think4Ever 
 </div>
 </figure>
 
-<p class="mt-4">Restul acestui pas folosește <strong>think4ever Agents</strong>.</p>
+<p class="mt-4">Restul acestui pas folosește <strong>Think4Ever Agents</strong>.</p>
 
 <h3 class="text-xl font-bold text-gray-900 mb-3 mt-8">Planificați construirea</h3>
 <ol class="list-decimal pl-6 space-y-4">

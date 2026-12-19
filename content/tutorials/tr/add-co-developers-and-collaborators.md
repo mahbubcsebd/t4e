@@ -23,6 +23,8 @@ hideThumbnail: true
 </ul>
 
 <p class="mt-4">Şirket kullanıcılarını kendi ekibiniz için kullanın: geliştiriciler, tasarımcılar, test uzmanları ve iş analistleri. Dışarıdan yetenek işe almak için şunu kullanın: <a href="/tr/marketplaces/" class="text-blue-600 hover:underline">Think4Ever Marketplace</a>. Bir Marketplace sözleşmesini kabul eden serbest çalışan, sözleşmede belirlenen rol ve projelerle bu kullanıcı listesine otomatik olarak eklenir.</p>
+
+<p class="mt-4"><strong>Plan sınırı.</strong> Think New tek kullanıcı içerir. Şirket kullanıcısı eklemek için Think Big gerekir.</p>
 </section>
 
 <section>
@@ -149,7 +151,7 @@ hideThumbnail: true
   <li><strong>Username</strong> (zorunlu)</li>
   <li><strong>Email</strong> (zorunlu)</li>
   <li><strong>First Name</strong> ve <strong>Last Name</strong></li>
-  <li><strong>Password</strong> (yeni kullanıcılar için zorunlu). Kişiyle güvenli bir şekilde paylaşın. Kendileri değiştiremez.</li>
+  <li><strong>Password</strong>: belirlemeniz gerekmez. Yeni üye bir karşılama e-postası alır ve ilk girişte kendi parolasını seçer.</li>
   <li><strong>Active</strong>: oturum açabilmeleri için işaretli bırakın</li>
   </ul>
 </li>
@@ -192,7 +194,7 @@ hideThumbnail: true
 </div>
 </figure>
 
-<p class="mt-4">Aynı iletişim kutusunda rollerini de değiştirebilir veya yeni bir parola belirleyebilirsiniz. Mevcut parolayı korumak için parola alanını boş bırakın.</p>
+<p class="mt-4">Aynı pencerede rollerini de değiştirebilirsiniz.</p>
 
 <p class="mt-4">Kullanıcı artık bu projeleri ve kendi oluşturduğu projeleri görür ve rollerinin izinleriyle bunlarda çalışabilir.</p>
 
@@ -209,7 +211,7 @@ hideThumbnail: true
 <section>
 <h2 class="text-2xl font-bold text-gray-900 mb-4">Yeni kullanıcı ne görür</h2>
 <ul class="list-disc pl-6 mt-4 space-y-2">
-<li><strong>Kendi oturum açma bilgileri.</strong> Şuradan oturum açarlar: <a href="https://portal.think4ever.com" class="text-blue-600 hover:underline">portal.think4ever.com</a>, her Think4Ever kullanıcısıyla aynı yer; belirlediğiniz kullanıcı adı ve parolayla. Parolalarını kendileri değiştiremez. Onlara yeni bir parola vermek için kullanıcıyı düzenleyin ve yeni bir parola girin. Hesapları sizinkinden ayrıdır ancak şirket hesabınızın altında yer alır.</li>
+<li><strong>Kendi oturum açma bilgileri.</strong> Karşılama e-postası alır, ardından <a href="https://portal.think4ever.com" class="text-blue-600 hover:underline">portal.think4ever.com</a> adresinden, tüm Think4Ever kullanıcılarıyla aynı yerden, kullanıcı adı ve ilk girişte seçtiği parolayla oturum açar. Hesabı sizinkinden ayrıdır ancak şirket hesabınızın altında yer alır.</li>
 <li><strong>Yalnızca kendi projeleri.</strong> Proje listeleri yalnızca sizin verdiğiniz projeleri ve kendi oluşturdukları projeleri gösterir.</li>
 <li><strong>Yalnızca kendi izinleri.</strong> Rollerinin dışındaki özellikler onlar için kullanılamaz.</li>
 <li><strong>Sizin kredileriniz.</strong> Think4Ever yapay zekâ ile yaptıkları çalışma, hesabınızın kredilerini kullanır.</li>
@@ -287,7 +289,7 @@ hideThumbnail: true
 </span>
 </summary>
 <div class="p-4 text-gray-600 border-t border-gray-100">
-<p>Hayır. Yalnızca hesap sahibi belirleyebilir. Değiştirmek için <strong>Company Users</strong> sayfasında kullanıcıyı düzenleyin ve yeni bir parola girin.</p>
+<p>Evet. Yeni üye, ilk girişte kendi parolasını seçer. Daha sonra unutursa e-postayla gönderilen bir kodla sıfırlayabilir.</p>
 </div>
 </details>
 </div>

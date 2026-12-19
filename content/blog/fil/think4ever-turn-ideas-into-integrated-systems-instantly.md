@@ -103,7 +103,7 @@ image: "/images/blog/ideas-integrated-systems-thumbnail.jpg"
 <div class="h-px bg-gray-100 my-8"></div>
 
 <section>
-<h2 class="text-2xl font-bold text-gray-900 mb-4">6. Case Study: Digital Banking at mga Payment Network</h2>
+<h2 class="text-2xl font-bold text-gray-900 mb-4">6. Case Study: Platform para sa Insurance Policy at Claims</h2>
 <p><strong>Ang Hamon:</strong> Isang pandaigdigang kumpanya ng insurance na bumubuo ng komprehensibong application na nakaharap sa kliyente para sa paggawa ng polisiya at pagproseso ng claim para suportahan ang negosyo ng insurance sa maraming bansa.</p>
 
 <h3 class="text-xl font-bold text-gray-900 mt-8 mb-4">Ang Diskarte ng Think4Ever:</h3>

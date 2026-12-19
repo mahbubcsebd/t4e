@@ -124,10 +124,6 @@ hideThumbnail: true
 </ol>
 
 <p class="mt-4">Un profilo solido aiuta quando ThinkBrain assegna un punteggio alle proposte per un cliente. Il punteggio valuta il suo profilo e le sue risposte rispetto ai requisiti del lavoro.</p>
-
-<blockquote class="border-l-4 border-[#314865] bg-[#314865]/5 py-2 px-6 rounded-r-lg text-gray-900 font-medium not-italic my-6">
-Da confermare prima della pubblicazione: i campi esatti della scheda My Profile. La registrazione della demo non mostra la schermata di configurazione del profilo.
-</blockquote>
 </section>
 
 <div class="h-px bg-gray-100 my-8"></div>

@@ -65,7 +65,7 @@ hideThumbnail: true
 </tr>
 <tr>
 <td class="p-3 font-medium text-gray-900 border border-gray-200">Observabilidad</td>
-<td class="p-3 border border-gray-200">5</td>
+<td class="p-3 border border-gray-200">3</td>
 <td class="p-3 border border-gray-200">Sin registros estructurados, IDs de correlación, seguimiento de errores ni métricas</td>
 </tr>
 <tr>
@@ -124,8 +124,7 @@ hideThumbnail: true
 <p class="mt-6">La <strong>Puntuación de Preparación para Producción (Production Readiness Score)</strong> es la proporción de comprobaciones aplicables que se superan, donde las advertencias cuentan como la mitad, calificada de la A a la E:</p>
 
 <div class="my-6 p-4 bg-gray-50 rounded-xl border border-gray-200 font-mono text-sm text-gray-800 overflow-x-auto whitespace-pre-wrap">
-\text{score} = 100 \times \frac{\text{passed} + 0.5 \times
-\text{warnings}}{\text{passed} + \text{warnings} + \text{failed}}
+score = 100 × (passed + 0.5 × warnings) ÷ (passed + warnings + failed)
 </div>
 
 <p class="mt-4">La gravedad no cambia la puntuación. Determina el orden en el que se deben solucionar los problemas.</p>

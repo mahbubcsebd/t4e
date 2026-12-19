@@ -188,7 +188,7 @@ description: "Parta da un obiettivo di business e lasci che Think4Ever lo trasfo
 </thead>
 <tbody class="divide-y divide-gray-200">
 <tr>
-<td class="py-3 px-4 text-gray-800 border-r border-gray-200">think4ever Agents</td>
+<td class="py-3 px-4 text-gray-800 border-r border-gray-200">Think4Ever Agents</td>
 <td class="py-3 px-4 text-gray-800 border-r border-gray-200">Gli agenti di Think4Ever sviluppano l'intera app sulla piattaforma (database, servizi e interfaccia), poi la eseguono e la testano per lei</td>
 <td class="py-3 px-4 text-gray-800">Crediti Think4Ever</td>
 </tr>
@@ -221,7 +221,7 @@ description: "Parta da un obiettivo di business e lasci che Think4Ever lo trasfo
 </div>
 </figure>
 
-<p class="mt-4">Il resto di questo passaggio utilizza <strong>think4ever Agents</strong>.</p>
+<p class="mt-4">Il resto di questo passaggio utilizza <strong>Think4Ever Agents</strong>.</p>
 
 <h3 class="text-xl font-bold text-gray-900 mb-3 mt-8">Pianificare lo sviluppo</h3>
 <ol class="list-decimal pl-6 space-y-4">

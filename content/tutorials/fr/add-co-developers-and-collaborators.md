@@ -23,6 +23,8 @@ hideThumbnail: true
 </ul>
 
 <p class="mt-4">Utilisez les utilisateurs d'entreprise pour votre propre équipe : développeurs, designers, testeurs et analystes métier. Pour recruter des talents externes, passez par <a href="/fr/marketplaces/" class="text-blue-600 hover:underline">Think4Ever Marketplace</a>. Un freelance qui accepte un contrat Marketplace est automatiquement ajouté à cette même liste d'utilisateurs, avec le rôle et les projets définis dans le contrat.</p>
+
+<p class="mt-4"><strong>Limite du forfait.</strong> Think New inclut un seul utilisateur. Pour ajouter des utilisateurs de l'entreprise, il faut Think Big.</p>
 </section>
 
 <section>
@@ -149,7 +151,7 @@ hideThumbnail: true
   <li><strong>Username</strong> (obligatoire)</li>
   <li><strong>Email</strong> (obligatoire)</li>
   <li><strong>First Name</strong> et <strong>Last Name</strong></li>
-  <li><strong>Password</strong> (obligatoire pour les nouveaux utilisateurs). Communiquez-le à la personne de façon sécurisée. Elle ne peut pas le modifier elle-même.</li>
+  <li><strong>Password</strong> : inutile d'en définir un. Le nouveau membre reçoit un e-mail de bienvenue et choisit son propre mot de passe à sa première connexion.</li>
   <li><strong>Active</strong> : laissez coché pour qu'elle puisse se connecter</li>
   </ul>
 </li>
@@ -192,7 +194,7 @@ hideThumbnail: true
 </div>
 </figure>
 
-<p class="mt-4">Dans cette même fenêtre, vous pouvez aussi modifier ses rôles ou définir un nouveau mot de passe. Laissez le champ mot de passe vide pour conserver l'actuel.</p>
+<p class="mt-4">Dans la même boîte de dialogue, vous pouvez aussi modifier ses rôles.</p>
 
 <p class="mt-4">L'utilisateur voit désormais ces projets, ainsi que ceux qu'il crée lui-même, et peut y travailler selon les permissions de ses rôles.</p>
 
@@ -209,7 +211,7 @@ hideThumbnail: true
 <section>
 <h2 class="text-2xl font-bold text-gray-900 mb-4">Ce que voit le nouvel utilisateur</h2>
 <ul class="list-disc pl-6 mt-4 space-y-2">
-<li><strong>Son propre identifiant.</strong> Il se connecte sur <a href="https://portal.think4ever.com" class="text-blue-600 hover:underline">portal.think4ever.com</a>, au même endroit que chaque utilisateur Think4Ever, avec le nom d'utilisateur et le mot de passe que vous avez définis. Il ne peut pas changer son mot de passe lui-même. Pour lui en attribuer un nouveau, modifiez l'utilisateur et saisissez un nouveau mot de passe. Son compte est distinct du vôtre, mais rattaché à votre compte d'entreprise.</li>
+<li><strong>Son propre identifiant.</strong> Il reçoit un e-mail de bienvenue, puis se connecte sur <a href="https://portal.think4ever.com" class="text-blue-600 hover:underline">portal.think4ever.com</a>, au même endroit que tout utilisateur Think4Ever, avec son nom d'utilisateur et le mot de passe choisi à sa première connexion. Son compte est distinct du vôtre, mais rattaché au compte de votre entreprise.</li>
 <li><strong>Uniquement ses projets.</strong> Sa liste de projets n'affiche que ceux que vous avez accordés et ceux qu'il crée lui-même.</li>
 <li><strong>Uniquement ses permissions.</strong> Les fonctionnalités hors de ses rôles ne lui sont pas accessibles.</li>
 <li><strong>Vos crédits.</strong> Le travail qu'il effectue avec l'IA Think4Ever consomme les crédits de votre compte.</li>
@@ -287,7 +289,7 @@ hideThumbnail: true
 </span>
 </summary>
 <div class="p-4 text-gray-600 border-t border-gray-100">
-<p>Non. Seul le propriétaire du compte peut le définir. Pour le changer, modifiez l'utilisateur dans <strong>Company Users</strong> et saisissez un nouveau mot de passe.</p>
+<p>Oui. Un nouveau membre choisit son propre mot de passe à sa première connexion. S'il l'oublie plus tard, il peut le réinitialiser avec un code envoyé par e-mail.</p>
 </div>
 </details>
 </div>

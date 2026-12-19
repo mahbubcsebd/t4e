@@ -102,7 +102,7 @@ image: "/images/blog/ideas-integrated-systems-thumbnail.jpg"
 <div class="h-px bg-gray-100 my-8"></div>
 
 <section>
-<h2 class="text-2xl font-bold text-gray-900 mb-4">6. Μελέτη περίπτωσης: ψηφιακή τραπεζική και δίκτυα πληρωμών</h2>
+<h2 class="text-2xl font-bold text-gray-900 mb-4">6. Μελέτη περίπτωσης: πλατφόρμα ασφαλιστηρίων και αποζημιώσεων</h2>
 <p><strong>Η πρόκληση:</strong> Μια παγκόσμια ασφαλιστική εταιρεία χτίζει μια ολοκληρωμένη εφαρμογή προς πελάτες για έκδοση συμβολαίων και διαχείριση αποζημιώσεων, για να υποστηρίξει τις ασφαλιστικές εργασίες σε πολλές χώρες.</p>
 
 <h3 class="text-xl font-bold text-gray-900 mt-8 mb-4">Η προσέγγιση του Think4Ever:</h3>

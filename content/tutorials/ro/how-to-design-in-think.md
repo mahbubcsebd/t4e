@@ -86,7 +86,7 @@ hideThumbnail: true
 </figure>
 
 <ol class="list-decimal pl-6 mt-4 space-y-4" start="5">
-<li>Lipiți comanda în terminal sau în Claude Code și lăsați-l să o ruleze. Claude Code confirmă că serverul MCP think4ever a fost adăugat și conectat.</li>
+<li>Lipiți comanda în terminal sau în Claude Code și lăsați-l să o ruleze. Claude Code confirmă că serverul MCP Think4Ever a fost adăugat și conectat.</li>
 </ol>
 
 <figure class="my-10">
@@ -174,7 +174,7 @@ hideThumbnail: true
 </table>
 </div>
 
-<p class="mt-4">Claude Code poate folosi propriile denumiri pentru acestea. În demo le-a numit „Develop inside think4ever” (scenariul 1), „Develop locally with me” (scenariul 2) și „Hybrid” (scenariul 3).</p>
+<p class="mt-4">Claude Code poate folosi propriile denumiri pentru acestea. În demo le-a numit „Develop inside Think4Ever” (scenariul 1), „Develop locally with me” (scenariul 2) și „Hybrid” (scenariul 3).</p>
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
@@ -184,7 +184,7 @@ hideThumbnail: true
 
 <p class="mt-4"><strong>Recomandat: scenariul 3.</strong> Claude Code face programarea pe propriul dumneavoastră plan, iar Think4Ever păstrează designul, aplicația găzduită și baza ei de date într-un singur loc, comun echipei.</p>
 
-<p class="mt-4">Pentru scenariul 3, Claude Code vă întreabă apoi <strong>cum ar trebui construit codul în Think4Ever</strong>. Alegeți <strong>I write it into think4ever</strong>. Claude Code scrie atunci fiecare fișier direct în spațiul dumneavoastră de lucru Think4Ever. Celelalte opțiuni încredințează programarea agenților Think4Ever, ceea ce corespunde scenariului 1 și consumă credite AI Think4Ever.</p>
+<p class="mt-4">Pentru scenariul 3, Claude Code vă întreabă apoi <strong>cum ar trebui construit codul în Think4Ever</strong>. Alegeți <strong>I write it into Think4Ever</strong>. Claude Code scrie atunci fiecare fișier direct în spațiul dumneavoastră de lucru Think4Ever. Celelalte opțiuni încredințează programarea agenților Think4Ever, ceea ce corespunde scenariului 1 și consumă credite AI Think4Ever.</p>
 
 <p class="mt-4">Dacă Claude Code începe totuși să scrie fișiere local, spuneți-i <em>„nu local”</em>. Vă întreabă dacă să șteargă scheletul local și trece la scrierea în Think4Ever.</p>
 

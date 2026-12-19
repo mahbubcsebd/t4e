@@ -23,6 +23,8 @@ hideThumbnail: true
 </ul>
 
 <p class="mt-4">A céges felhasználókat a saját csapatához használja: fejlesztőkhöz, tervezőkhöz, tesztelőkhöz és üzleti elemzőkhöz. Külső szakemberek felvételéhez használja a <a href="/hu/marketplaces/" class="text-blue-600 hover:underline">Think4Ever Marketplace</a> oldalt. A szabadúszó, aki elfogad egy Marketplace-szerződést, automatikusan bekerül ugyanebbe a felhasználói listába, a szerződésben megadott szerepkörrel és projektekkel.</p>
+
+<p class="mt-4"><strong>Csomagkorlát.</strong> A Think New egy felhasználót tartalmaz. Céges felhasználók hozzáadásához Think Big szükséges.</p>
 </section>
 
 <section>
@@ -149,7 +151,7 @@ hideThumbnail: true
   <li><strong>Username</strong> (kötelező)</li>
   <li><strong>Email</strong> (kötelező)</li>
   <li><strong>First Name</strong> és <strong>Last Name</strong></li>
-  <li><strong>Password</strong> (új felhasználóknál kötelező). Biztonságosan juttassa el az illetőnek. Ő maga nem tudja megváltoztatni.</li>
+  <li><strong>Password</strong>: nem kell megadnia. Az új tag üdvözlő e-mailt kap, és az első bejelentkezéskor maga választ jelszót.</li>
   <li><strong>Active</strong>: hagyja bejelölve, hogy be tudjon jelentkezni</li>
   </ul>
 </li>
@@ -192,7 +194,7 @@ hideThumbnail: true
 </div>
 </figure>
 
-<p class="mt-4">Ugyanebben a párbeszédablakban módosíthatja a szerepköreit is, vagy új jelszót állíthat be. Hagyja üresen a jelszót, ha a jelenlegit meg kívánja tartani.</p>
+<p class="mt-4">Ugyanebben a párbeszédablakban a szerepköreit is módosíthatja.</p>
 
 <p class="mt-4">A felhasználó ezután látja ezeket a projekteket, valamint azokat, amelyeket maga hoz létre, és a szerepköreinek engedélyeivel dolgozhat bennük.</p>
 
@@ -209,7 +211,7 @@ hideThumbnail: true
 <section>
 <h2 class="text-2xl font-bold text-gray-900 mb-4">Mit lát az új felhasználó</h2>
 <ul class="list-disc pl-6 mt-4 space-y-2">
-<li><strong>Saját bejelentkezés.</strong> A <a href="https://portal.think4ever.com" class="text-blue-600 hover:underline">portal.think4ever.com</a> oldalon jelentkezik be, ugyanott, mint minden Think4Ever-felhasználó, az Ön által beállított felhasználónévvel és jelszóval. A jelszavát ő maga nem tudja megváltoztatni. Ha újat szeretne neki adni, szerkessze a felhasználót, és adjon meg új jelszót. A fiókja elkülönül az Öntől, de az Ön céges fiókja alá tartozik.</li>
+<li><strong>Saját bejelentkezés.</strong> Üdvözlő e-mailt kap, majd a <a href="https://portal.think4ever.com" class="text-blue-600 hover:underline">portal.think4ever.com</a> oldalon jelentkezik be, ugyanott, ahol minden Think4Ever-felhasználó, a felhasználónevével és az első bejelentkezéskor választott jelszavával. Fiókja különálló, de az Ön cégfiókja alá tartozik.</li>
 <li><strong>Csak a saját projektjei.</strong> A projektlistája csak az Ön által megadott projekteket és az általa létrehozottakat mutatja.</li>
 <li><strong>Csak a saját engedélyei.</strong> A szerepkörein kívüli funkciók nem érhetők el számára.</li>
 <li><strong>Az Ön kreditjei.</strong> A Think4Ever MI-vel végzett munkája az Ön fiókjának krediteit használja.</li>
@@ -287,7 +289,7 @@ hideThumbnail: true
 </span>
 </summary>
 <div class="p-4 text-gray-600 border-t border-gray-100">
-<p>Nem. Csak a fiók tulajdonosa állíthatja be. A módosításhoz szerkessze a felhasználót a <strong>Company Users</strong> oldalon, és adjon meg új jelszót.</p>
+<p>Igen. Az új tag az első bejelentkezéskor maga választ jelszót. Ha később elfelejti, e-mailben küldött kóddal visszaállíthatja.</p>
 </div>
 </details>
 </div>

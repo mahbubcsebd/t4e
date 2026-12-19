@@ -321,12 +321,12 @@
       "year": 2026,
       "count": 13,
       "title": "Ouvert à vos outils",
-      "summary": "Votre outil de codage IA peut construire et exécuter une app dans le cloud think4ever, l'application couvre presque tout ce que fait le web et les rapports se lisent comme de vrais documents métier.",
+      "summary": "Votre outil de codage IA peut construire et exécuter une app dans le cloud Think4Ever, l'application couvre presque tout ce que fait le web et les rapports se lisent comme de vrais documents métier.",
       "features": [
         {
           "category": "Connect",
           "title": "Construire et exécuter depuis votre outil de codage",
-          "description": "Claude Code, Cursor ou Codex peuvent écrire des fichiers, installer des paquets, démarrer l'app, lire ses journaux et la publier dans le cloud think4ever.",
+          "description": "Claude Code, Cursor ou Codex peuvent écrire des fichiers, installer des paquets, démarrer l'app, lire ses journaux et la publier dans le cloud Think4Ever.",
           "links": [
             "mcp",
             "tClaude",
@@ -447,7 +447,7 @@
         {
           "category": "Build",
           "title": "Corrigez les constats en un clic",
-          "description": "Confiez les constats aux agents think4ever, ou copiez une demande de correction prête à l'emploi pour Claude Code, Cursor ou Codex. Téléchargez la revue en PDF.",
+          "description": "Confiez les constats aux agents Think4Ever, ou copiez une demande de correction prête à l'emploi pour Claude Code, Cursor ou Codex. Téléchargez la revue en PDF.",
           "links": [
             "hard"
           ]
@@ -639,7 +639,7 @@
         {
           "category": "Build",
           "title": "Construisez avec nous ou avec votre propre outil",
-          "description": "Cliquez sur Build et choisissez\u00A0: les agents think4ever, ou Claude Code, Cursor, Codex et six autres outils qui lisent directement votre conception.",
+          "description": "Cliquez sur Build et choisissez\u00A0: les agents Think4Ever, ou Claude Code, Cursor, Codex et six autres outils qui lisent directement votre conception.",
           "links": [
             "mcp",
             "bOneSpec"
@@ -756,7 +756,7 @@
         },
         {
           "category": "App",
-          "title": "Application think4ever pour Windows et Android",
+          "title": "Application Think4Ever pour Windows et Android",
           "description": "Projets, canevas du concept, exigences, aperçus UI, Sidekick et espace développeur dans une application native.",
           "links": [
             "apps"

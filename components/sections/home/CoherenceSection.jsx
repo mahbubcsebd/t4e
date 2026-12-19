@@ -1,9 +1,7 @@
-"use client";
-
 import SectionHeading from "@/components/layout/SectionHeading";
 import SectionCard from "@/components/layout/SectionCard";
 
-import { useLanguage } from "@/context/LanguageContext";
+import { getServerT } from "@/lib/i18n/serverT";
 import {
   AlertCircle,
   ArrowRight,
@@ -18,8 +16,8 @@ import {
 } from "lucide-react";
 import Container from "@/components/layout/Container";
 
-export default function CoherenceSection() {
-  const { t } = useLanguage();
+export default function CoherenceSection({ lang = "en" }) {
+  const t = getServerT(lang);
 
   const impactNodes = t("coherence.nodes") || [
     "Refund policy",

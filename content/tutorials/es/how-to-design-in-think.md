@@ -86,7 +86,7 @@ hideThumbnail: true
 </figure>
 
 <ol class="list-decimal pl-6 mt-4 space-y-4" start="5">
-<li>Pega el comando en tu terminal, o en Claude Code y déjalo ejecutar. Claude Code confirmará que el servidor MCP think4ever ha sido agregado y conectado.</li>
+<li>Pega el comando en tu terminal, o en Claude Code y déjalo ejecutar. Claude Code confirmará que el servidor MCP Think4Ever ha sido agregado y conectado.</li>
 </ol>
 
 <figure class="my-10">
@@ -174,7 +174,7 @@ hideThumbnail: true
 </table>
 </div>
 
-<p class="mt-4">Claude Code puede usar sus propios nombres para estos. En la demostración los llamó "Develop inside think4ever" (escenario 1), "Develop locally with me" (escenario 2) y "Hybrid" (escenario 3).</p>
+<p class="mt-4">Claude Code puede usar sus propios nombres para estos. En la demostración los llamó "Develop inside Think4Ever" (escenario 1), "Develop locally with me" (escenario 2) y "Hybrid" (escenario 3).</p>
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
@@ -184,7 +184,7 @@ hideThumbnail: true
 
 <p class="mt-4"><strong>Recomendado: escenario 3.</strong> Claude Code realiza la codificación en tu propio plan, y Think4Ever mantiene el diseño, la aplicación alojada y su base de datos en un solo lugar que tu equipo comparte.</p>
 
-<p class="mt-4">Para el escenario 3, Claude Code luego pregunta <strong>cómo debería construirse el código dentro de Think4Ever</strong>. Elige <strong>I write it into think4ever</strong> (Yo lo escribo en think4ever). Claude Code entonces escribe cada archivo directamente en tu espacio de trabajo de Think4Ever. Las otras opciones le entregan la codificación a los agentes de Think4Ever, lo cual es el escenario 1 y usa créditos de IA de Think4Ever.</p>
+<p class="mt-4">Para el escenario 3, Claude Code luego pregunta <strong>cómo debería construirse el código dentro de Think4Ever</strong>. Elige <strong>I write it into Think4Ever</strong> (Yo lo escribo en Think4Ever). Claude Code entonces escribe cada archivo directamente en tu espacio de trabajo de Think4Ever. Las otras opciones le entregan la codificación a los agentes de Think4Ever, lo cual es el escenario 1 y usa créditos de IA de Think4Ever.</p>
 
 <p class="mt-4">Si Claude Code comienza a escribir archivos localmente de todos modos, dile <em>"not locally"</em> (no localmente). Te preguntará si deseas eliminar la estructura local y cambiará a escribir en Think4Ever.</p>
 

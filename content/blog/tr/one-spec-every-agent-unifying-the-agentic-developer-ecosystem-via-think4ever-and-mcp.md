@@ -79,7 +79,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 <p>Kodlama ajanları bağlam pencereleriyle tamamen sınırlıdır. Think4Ever, ürün planını kavramları, tasarım sözleşmelerini, kullanıcı akışlarını, adlandırılmış iş kurallarını, ERD'leri, API sözleşmelerini, arayüz tasarımlarını ve rol/erişim matrislerini kapsayan kalıcı, makine tarafından okunabilir bir yapı olarak saklar. Ortamdaki her araç tam olarak bu spesifikasyona MCP üzerinden bağlandığı için araç bağımlılığı kırılır.</p>
 <div class="bg-blue-50/50 border-l-4 border-primary p-4 rounded-r-xl my-4">
 <span class="block text-[10px] font-bold text-primary uppercase tracking-wider mb-1">Standart İstemci Birlikte Çalışma İstem Kalıbı</span>
-<p class="text-sm italic text-gray-700">"Başka bir şey yapmadan önce etkin think4ever kavramını oku ve bu oturum için doğruluk kaynağı olarak kabul et."</p>
+<p class="text-sm italic text-gray-700">"Başka bir şey yapmadan önce etkin Think4Ever kavramını oku ve bu oturum için doğruluk kaynağı olarak kabul et."</p>
 </div>
 </div>
 
@@ -88,7 +88,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 <p>Geliştiriciler artık her kodlama oturumunun ilk 20 dakikasını sohbet asistanlarına veri modellerini, uç noktaları veya tasarım kurallarını yeniden anlatarak harcamıyor. İstemci bu parametreleri başlangıçta programatik olarak alır.</p>
 <div class="bg-blue-50/50 border-l-4 border-primary p-4 rounded-r-xl my-4">
 <span class="block text-[10px] font-bold text-primary uppercase tracking-wider mb-1">Standart İstemci Birlikte Çalışma İstem Kalıbı</span>
-<p class="text-sm italic text-gray-700">"Bana anlatmamı istemek yerine proje bağlamımı think4ever'dan yükle — kavram, veri nesneleri, API sözleşmeleri ve tasarım kuralları."</p>
+<p class="text-sm italic text-gray-700">"Bana anlatmamı istemek yerine proje bağlamımı Think4Ever'dan yükle — kavram, veri nesneleri, API sözleşmeleri ve tasarım kuralları."</p>
 </div>
 </div>
 
@@ -97,7 +97,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 <p>Görev yaşam döngüsü araçlar arasında tamamen demokratikleşir. Alt ajanlar, bağlı herhangi bir arayüzün içinden proje görevlerini yerel olarak listeleyebilir, üstlenebilir, güncelleyebilir ve kapatabilir; böylece geliştirici bir terminalde de görsel bir IDE çalışma alanında da çalışsa ekip durumu kusursuz biçimde senkronize kalır.</p>
 <div class="bg-blue-50/50 border-l-4 border-primary p-4 rounded-r-xl my-4">
 <span class="block text-[10px] font-bold text-primary uppercase tracking-wider mb-1">Standart İstemci Birlikte Çalışma İstem Kalıbı</span>
-<p class="text-sm italic text-gray-700">"Açık think4ever görevlerimi listele ve en yüksek öncelikli olanı başlat."</p>
+<p class="text-sm italic text-gray-700">"Açık Think4Ever görevlerimi listele ve en yüksek öncelikli olanı başlat."</p>
 </div>
 </div>
 
@@ -106,7 +106,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 <p>Yerel test paketleri başarısız olduğunda veya oturum sırasında çalışma zamanı hataları ortaya çıktığında, yürüten ajan MCP ağ geçidine doğrudan seslenerek tam mimari bağlamla donatılmış bir sorun bloğu açar; böylece anlık sohbet bitince hata ayıklama günlükleri kaybolmaz.</p>
 <div class="bg-blue-50/50 border-l-4 border-primary p-4 rounded-r-xl my-4">
 <span class="block text-[10px] font-bold text-primary uppercase tracking-wider mb-1">Standart İstemci Birlikte Çalışma İstem Kalıbı</span>
-<p class="text-sm italic text-gray-700">"Bu başarısız test için yığın izi ve kök neden analizinle bir think4ever sorunu oluştur."</p>
+<p class="text-sm italic text-gray-700">"Bu başarısız test için yığın izi ve kök neden analizinle bir Think4Ever sorunu oluştur."</p>
 </div>
 </div>
 
@@ -115,7 +115,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 <p>Bir mühendis yapısal bir yeniden düzenleme yaptığında ajan yalnızca yerel dosyaları güncellemez; Think4Ever içindeki temel planları da günceller ve dokümantasyonun kod değişikliklerini dinamik olarak doğal biçimde izlemesini sağlar.</p>
 <div class="bg-blue-50/50 border-l-4 border-primary p-4 rounded-r-xl my-4">
 <span class="block text-[10px] font-bold text-primary uppercase tracking-wider mb-1">Standart İstemci Birlikte Çalışma İstem Kalıbı</span>
-<p class="text-sm italic text-gray-700">"Faturalama modülünü ikiye böldüm — think4ever kavramını ve gereksinimlerini buna uyacak şekilde güncelle."</p>
+<p class="text-sm italic text-gray-700">"Faturalama modülünü ikiye böldüm — Think4Ever kavramını ve gereksinimlerini buna uyacak şekilde güncelle."</p>
 </div>
 </div>
 
@@ -124,7 +124,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 <p>Ürün bilgisi, birbirinden kopuk sağlayıcı sohbet geçmişi günlüklerine dağılmak yerine Think4Ever içinde kalır. Mühendislik ekipleri bağlam ivmesini kaybetmeden proje ortasında ajan yığınlarını değiştirebilir.</p>
 <div class="bg-blue-50/50 border-l-4 border-primary p-4 rounded-r-xl my-4">
 <span class="block text-[10px] font-bold text-primary uppercase tracking-wider mb-1">Standart İstemci Birlikte Çalışma İstem Kalıbı</span>
-<p class="text-sm italic text-gray-700">"Bu projede yenisin — think4ever'daki her şeyi oku ve önceki ajanın bıraktığı yerden devam et."</p>
+<p class="text-sm italic text-gray-700">"Bu projede yenisin — Think4Ever'daki her şeyi oku ve önceki ajanın bıraktığı yerden devam et."</p>
 </div>
 </div>
 </div>
@@ -322,7 +322,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 <h2 class="text-2xl font-bold text-gray-900 mb-4">Daha Fazla Bilgi</h2>
 <p>Platformu daha ayrıntılı keşfetmek için aşağıdaki Think4Ever kaynakları; ürün bilgileri, belgeler ve ekiple doğrudan iletişim için yararlı bir başlangıç noktası sunar.</p>
 <ul class="list-disc pl-5 space-y-3 mt-4">
-<li><strong><a href="https://portal.think4ever.com" class="text-primary hover:underline">Erken Erişim Alın</a></strong> – Ücretsiz deneme ve aylık abonelik.</li>
+<li><strong><a href="https://portal.think4ever.com" class="text-primary hover:underline">Erken Erişim Alın</a></strong> – Ücretsiz başlayın, abonelik yok.</li>
 <li><strong><a href="/" class="text-primary hover:underline">Think4Ever Ana Sayfası</a></strong> – Şirkete genel bakış ve platform tanıtımı.</li>
 <li><strong><a href="https://think4ever.com/docs/" class="text-primary hover:underline">Belgeler</a></strong> – Ürün belgeleri ve uygulama kaynakları.</li>
 <li><strong><a href="/faq" class="text-primary hover:underline">SSS</a></strong> – Ürün ve platforma ilişkin sık sorulan sorulara yanıtlar.</li>

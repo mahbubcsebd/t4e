@@ -155,7 +155,7 @@ args = [
 </div>
 
 <ol class="list-decimal pl-6 mt-4 space-y-4" start="4">
-<li>Simpan fail dan mulakan semula Codex. Alat think4ever dimuatkan dalam sesi baharu.</li>
+<li>Simpan fail dan mulakan semula Codex. Alat Think4Ever dimuatkan dalam sesi baharu.</li>
 <li>Semak sambungan: minta Codex menyenaraikan alat think4ever-nya, atau menyebut projek aktif Anda.</li>
 </ol>
 
@@ -243,7 +243,7 @@ args = [
 <section>
 <h2 class="text-2xl font-bold text-gray-900 mb-4">Penyelesaian masalah</h2>
 
-<p class="mt-4"><strong>Codex tidak melihat alat think4ever.</strong> Mulakan semula Codex selepas menukar <code>config.toml</code>. Jika jambatan tidak bermula, semak bahawa Node.js dan npx dipasang.</p>
+<p class="mt-4"><strong>Codex tidak melihat alat Think4Ever.</strong> Mulakan semula Codex selepas menukar <code>config.toml</code>. Jika jambatan tidak bermula, semak bahawa Node.js dan npx dipasang.</p>
 
 <p class="mt-4"><strong>Ralat pengesahan.</strong> Cipta token baharu dalam Think4Ever, gantikan yang lama dalam <code>config.toml</code>, dan mulakan semula Codex. Batalkan mana-mana token yang terdedah.</p>
 

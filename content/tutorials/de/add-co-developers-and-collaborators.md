@@ -23,6 +23,8 @@ hideThumbnail: true
 </ul>
 
 <p class="mt-4">Nutzen Sie Company Users für Ihr eigenes Team: Entwickler, Designer, Tester und Business-Analysten. Um externe Fachkräfte zu beauftragen, nutzen Sie den <a href="/de/marketplaces/" class="text-blue-600 hover:underline">Think4Ever Marketplace</a>. Ein Freelancer, der einen Marketplace-Vertrag annimmt, wird automatisch mit der im Vertrag festgelegten Rolle und den dort definierten Projekten in derselben Benutzerliste eingetragen.</p>
+
+<p class="mt-4"><strong>Tarifgrenze.</strong> Think New enthält einen Nutzer. Um Unternehmensnutzer hinzuzufügen, brauchen Sie Think Big.</p>
 </section>
 
 <section>
@@ -149,7 +151,7 @@ hideThumbnail: true
   <li><strong>Username</strong> (Pflichtfeld)</li>
   <li><strong>Email</strong> (Pflichtfeld)</li>
   <li><strong>First Name</strong> und <strong>Last Name</strong></li>
-  <li><strong>Password</strong> (für neue Benutzer erforderlich). Teilen Sie es der Person sicher mit. Sie kann es nicht selbst ändern.</li>
+  <li><strong>Password</strong>: Sie müssen keines festlegen. Das neue Mitglied erhält eine Willkommens-E-Mail und wählt bei der ersten Anmeldung selbst ein Passwort.</li>
   <li><strong>Active</strong>: Aktiviert lassen, damit sich die Person anmelden kann</li>
   </ul>
 </li>
@@ -192,7 +194,7 @@ hideThumbnail: true
 </div>
 </figure>
 
-<p class="mt-4">Im selben Dialog können Sie außerdem Rollen ändern oder ein neues Passwort setzen. Lassen Sie das Passwortfeld leer, um das bisherige Passwort beizubehalten.</p>
+<p class="mt-4">Im selben Dialog können Sie auch die Rollen ändern.</p>
 
 <p class="mt-4">Der Benutzer sieht nun diese Projekte sowie alle Projekte, die er selbst anlegt, und kann darin mit den Berechtigungen seiner Rollen arbeiten.</p>
 
@@ -209,7 +211,7 @@ hideThumbnail: true
 <section>
 <h2 class="text-2xl font-bold text-gray-900 mb-4">Was der neue Benutzer sieht</h2>
 <ul class="list-disc pl-6 mt-4 space-y-2">
-<li><strong>Eigener Login.</strong> Die Anmeldung erfolgt unter <a href="https://portal.think4ever.com" class="text-blue-600 hover:underline">portal.think4ever.com</a>, genau wie bei jedem Think4Ever-Nutzer, mit dem von Ihnen festgelegten Benutzernamen und Passwort. Ein eigenes Ändern des Passworts ist nicht möglich. Um ein neues Passwort zu vergeben, bearbeiten Sie den Benutzer und tragen ein neues ein. Das Konto ist von Ihrem getrennt, läuft aber unter Ihrem Unternehmenskonto.</li>
+<li><strong>Eigener Login.</strong> Die Person erhält eine Willkommens-E-Mail und meldet sich dann unter <a href="https://portal.think4ever.com" class="text-blue-600 hover:underline">portal.think4ever.com</a> an, am selben Ort wie alle Think4Ever-Nutzer, mit dem Benutzernamen und dem Passwort, das sie bei der ersten Anmeldung gewählt hat. Das Konto ist von Ihrem getrennt, gehört aber zu Ihrem Unternehmenskonto.</li>
 <li><strong>Nur die eigenen Projekte.</strong> Die Projektliste zeigt ausschließlich die von Ihnen freigegebenen sowie selbst erstellte Projekte.</li>
 <li><strong>Nur die eigenen Berechtigungen.</strong> Funktionen außerhalb der zugewiesenen Rollen stehen nicht zur Verfügung.</li>
 <li><strong>Ihre Credits.</strong> Arbeiten, die mit Think4Ever-KI ausgeführt werden, nutzen die Credits Ihres Kontos.</li>
@@ -287,7 +289,7 @@ hideThumbnail: true
 </span>
 </summary>
 <div class="p-4 text-gray-600 border-t border-gray-100">
-<p>Nein. Nur der Kontoinhaber kann es festlegen. Um es zu ändern, bearbeiten Sie den Benutzer unter <strong>Company Users</strong> und geben Sie ein neues Passwort ein.</p>
+<p>Ja. Ein neues Mitglied wählt bei der ersten Anmeldung selbst ein Passwort. Wird es später vergessen, lässt es sich mit einem per E-Mail gesendeten Code zurücksetzen.</p>
 </div>
 </details>
 </div>

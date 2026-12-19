@@ -12,7 +12,7 @@ hideThumbnail: true
 <div class="space-y-8 text-gray-600">
 <section>
 <p>Даването на подробен контекст — дори завършен дизайн — на агент за програмиране не означава, че той ще изгради приложението, което сте планирали. Той ще изгради нещо, което работи, като тихо се отклонява от спецификацията. Наричаме това отклонение от спецификацията (spec drift), а агентът няма да Ви предупреди за него.</p>
-<p class="mt-4">Създадохме think4ever Gap Analysis — най-новата ни функция — точно за да го улавя. Ето какво откри тя в реален проект.</p>
+<p class="mt-4">Създадохме Think4Ever Gap Analysis — най-новата ни функция — точно за да го улавя. Ето какво откри тя в реален проект.</p>
 </section>
 
 <section>
@@ -42,12 +42,12 @@ hideThumbnail: true
 <section>
 <h2 class="text-2xl font-bold text-gray-900 mb-4">Дизайнът е контролната рамка</h2>
 <p>Това е най-силният аргумент първо да се проектира. Без дизайн агентното програмиране е импровизация: агентът измисля екрани, данни и потоци в движение и никой не може да каже какво липсва, защото нищо не определя какво трябва да има там.</p>
-<p class="mt-4">С дизайн в think4ever „готово“ има дефиниция. Но предаването на дизайна на агента му дава само контекст. Рамката се нуждае и от цикъл за обратна връзка, който измерва кода спрямо дизайна и връща несъответствията обратно. Именно това добавя Gap Analysis.</p>
+<p class="mt-4">С дизайн в Think4Ever „готово“ има дефиниция. Но предаването на дизайна на агента му дава само контекст. Рамката се нуждае и от цикъл за обратна връзка, който измерва кода спрямо дизайна и връща несъответствията обратно. Именно това добавя Gap Analysis.</p>
 </section>
 
 <section>
-<h2 class="text-2xl font-bold text-gray-900 mb-4">Представяме think4ever Gap Analysis</h2>
-<p>Gap Analysis е най-новата ни функция в think4ever. Тя показва какво е изградено и какво все още липсва: сравнява Вашия think4ever дизайн с кода в проекта и поставя процент на всяка негова част.</p>
+<h2 class="text-2xl font-bold text-gray-900 mb-4">Представяме Think4Ever Gap Analysis</h2>
+<p>Gap Analysis е най-новата ни функция в Think4Ever. Тя показва какво е изградено и какво все още липсва: сравнява Вашия Think4Ever дизайн с кода в проекта и поставя процент на всяка негова част.</p>
 <ul class="list-disc pl-6 mt-4 space-y-2">
 <li><strong>Всяка част от дизайна се оценява:</strong> екрани чак до всяко поле и бутон, бизнес потоци стъпка по стъпка, обекти на данни, бизнес правила, API крайни точки, роли и още. Червеното е предимно липсващо, оранжевото е частично изградено, зеленото е изградено.</li>
 <li><strong>Всяка оценка има причина:</strong> какво е намерено, какво липсва и самият код с отбелязаното несъответствие.</li>
@@ -60,9 +60,9 @@ hideThumbnail: true
 <h2 class="text-2xl font-bold text-gray-900 mb-4">Затвореният цикъл</h2>
 <p class="rounded-xl bg-[#eaf1ff] px-5 py-4 text-center text-sm font-bold text-[#1b30a7] md:text-base">Дизайн &rarr; Изграждане &rarr; Връщане на кода &rarr; Gap Analysis &rarr; Задачи &rarr; Поправка &rarr; Нова проверка</p>
 <ol class="list-decimal pl-6 mt-6 space-y-3">
-<li><strong>Проектирайте в think4ever:</strong> концепция, потоци, данни, правила и UI екрани.</li>
-<li><strong>Изграждайте</strong> с Claude Code през MCP, или с Cursor, Codex или агентите на think4ever.</li>
-<li><strong>Върнете кода</strong> обратно в think4ever и стартирайте Gap Analysis спрямо дизайна.</li>
+<li><strong>Проектирайте в Think4Ever:</strong> концепция, потоци, данни, правила и UI екрани.</li>
+<li><strong>Изграждайте</strong> с Claude Code през MCP, или с Cursor, Codex или агентите на Think4Ever.</li>
+<li><strong>Върнете кода</strong> обратно в Think4Ever и стартирайте Gap Analysis спрямо дизайна.</li>
 <li><strong>Създайте списъка със задачи</strong> от находките.</li>
 <li><strong>Предайте задачите на Claude Code</strong> за поправка и после върнете поправения код.</li>
 <li><strong>Проверете отново</strong> и повтаряйте, докато важните части станат зелени.</li>
@@ -72,7 +72,7 @@ hideThumbnail: true
 
 <section>
 <h2 class="text-2xl font-bold text-gray-900 mb-4">На практика: реален проект през цикъла</h2>
-<p>Екраните по-долу са от реален клиентски проект — производствен ERP, проектиран в think4ever и кодиран от Claude Code през MCP — преминаващ през този цикъл. Идентифициращите детайли са замъглени.</p>
+<p>Екраните по-долу са от реален клиентски проект — производствен ERP, проектиран в Think4Ever и кодиран от Claude Code през MCP — преминаващ през този цикъл. Идентифициращите детайли са замъглени.</p>
 <div class="overflow-x-auto my-8">
 <table class="w-full text-sm text-left border border-gray-200 rounded-lg shadow-sm">
 <thead class="bg-[#eaf1ff] text-[#1b30a7]"><tr><th class="py-3 px-4 font-bold border-b border-gray-200">Фаза</th><th class="py-3 px-4 font-bold border-b border-gray-200">Първи анализ</th><th class="py-3 px-4 font-bold border-b border-gray-200">След затваряне на несъответствията</th></tr></thead>
@@ -108,17 +108,17 @@ hideThumbnail: true
 <h2 class="text-2xl font-bold text-gray-900 mb-4">Изводът</h2>
 <p>Не искайте от агент за програмиране сам да преценява дали е изградил замисленото от Вас. Дайте му дизайн, след което измервайте кода спрямо дизайна всеки път.</p>
 <p class="mt-4">Агентите за програмиране са бързи и способни, а дизайнът през MCP ги прави много по-добри. Но дори с пълен контекст те не произвеждат надеждно замисленото приложение. Дизайнът определя какво означава „готово“. Gap Analysis го измерва, превръща несъответствията в задачи и затваря цикъла, докато кодът не съвпадне с дизайна.</p>
-<p class="mt-4">Изпробвайте think4ever Gap Analysis във Вашия проект: <a href="https://think4ever.com/docs/gap_analysis/" target="_blank" rel="noopener noreferrer" class="text-[#1b30a7] hover:underline font-medium">think4ever.com/docs/gap_analysis/</a></p>
+<p class="mt-4">Изпробвайте Think4Ever Gap Analysis във Вашия проект: <a href="https://think4ever.com/docs/gap_analysis/" target="_blank" rel="noopener noreferrer" class="text-[#1b30a7] hover:underline font-medium">think4ever.com/docs/gap_analysis/</a></p>
 </section>
 
 <section>
 <h2 class="text-2xl font-bold text-gray-900 mb-4">Научете повече</h2>
 <ul class="list-disc pl-6 space-y-2">
 <li><a href="https://think4ever.com/docs/gap_analysis/" target="_blank" rel="noopener noreferrer" class="text-[#1b30a7] hover:underline font-medium">Документация за Gap Analysis</a>: как да пуснете анализ, да четете резултатите и да затворите несъответствията</li>
-<li><a href="/bg/tutorials/how-to-design-in-think/" class="text-[#1b30a7] hover:underline font-medium">Ръководство: Проектирайте в Think, кодирайте в Claude</a>: свържете Claude Code към Вашия дизайн в think4ever през MCP</li>
+<li><a href="/bg/tutorials/how-to-design-in-think/" class="text-[#1b30a7] hover:underline font-medium">Ръководство: Проектирайте в Think, кодирайте в Claude</a>: свържете Claude Code към Вашия дизайн в Think4Ever през MCP</li>
 <li><a href="https://think4ever.com/docs/mcp_claude_code/" target="_blank" rel="noopener noreferrer" class="text-[#1b30a7] hover:underline font-medium">Think MCP с Claude Code</a>: настройка и инструменти</li>
 <li><a href="/bg/blog/white-paper-think-design-redefining-the-ai-coding-harness-for-enterprise-software-development/" class="text-[#1b30a7] hover:underline font-medium">Бяла книга: Think Design — преосмисляне на ИИ средата за програмиране</a>: защо дизайнът е контролната рамка</li>
-<li><a href="/bg/blog/architecture-first-agentic-development-with-think4ever/" class="text-[#1b30a7] hover:underline font-medium">Агентна разработка с фокус върху архитектурата с think4ever</a></li>
+<li><a href="/bg/blog/architecture-first-agentic-development-with-think4ever/" class="text-[#1b30a7] hover:underline font-medium">Агентна разработка с фокус върху архитектурата с Think4Ever</a></li>
 <li><a href="/bg/tutorials/design-artifacts-guide/" class="text-[#1b30a7] hover:underline font-medium">Приложете плана в действие</a>: използване на дизайнерските артефакти в SDLC</li>
 </ul>
 </section>

@@ -65,7 +65,7 @@ hideThumbnail: true
 </tr>
 <tr>
 <td class="p-3 font-medium text-gray-900 border border-gray-200">অবজার্ভেবিলিটি</td>
-<td class="p-3 border border-gray-200">5</td>
+<td class="p-3 border border-gray-200">3</td>
 <td class="p-3 border border-gray-200">স্ট্রাকচার্ড লগিং, কোরিলেশন ID, এরর ট্র্যাকিং বা মেট্রিক নেই</td>
 </tr>
 <tr>
@@ -124,8 +124,7 @@ hideThumbnail: true
 <p class="mt-6"><strong>Production Readiness Score</strong> হলো প্রযোজ্য চেকের মধ্যে যেগুলো পাস করে তার অনুপাত, warning অর্ধেক গণ্য হয়, A থেকে E গ্রেডে:</p>
 
 <div class="my-6 p-4 bg-gray-50 rounded-xl border border-gray-200 font-mono text-sm text-gray-800 overflow-x-auto whitespace-pre-wrap">
-\text{score} = 100 \times \frac{\text{passed} + 0.5 \times
-\text{warnings}}{\text{passed} + \text{warnings} + \text{failed}}
+score = 100 × (passed + 0.5 × warnings) ÷ (passed + warnings + failed)
 </div>
 
 <p class="mt-4">তীব্রতা স্কোর বদলায় না। এটি ঠিক করে কোন ক্রমে জিনিসগুলো ঠিক করবেন।</p>

@@ -78,7 +78,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 <p>Kodningsagenter begränsas helt av sitt kontextfönster. Think4Ever lagrar produktblueprinten som en permanent, maskinläsbar struktur som omfattar koncept, designkontrakt, användarflöden, namngivna affärsregler, ERD:er, API-kontrakt, UI-designer och roll-/åtkomstmatriser. Eftersom varje verktyg i miljön ansluter till exakt den specifikationen via MCP bryts verktygsinlåsningen.</p>
 <div class="bg-blue-50/50 border-l-4 border-primary p-4 rounded-r-xl my-4">
 <span class="block text-[10px] font-bold text-primary uppercase tracking-wider mb-1">Standardmönster för klientinteroperation</span>
-<p class="text-sm italic text-gray-700">"Read the active think4ever concept before doing anything else, and treat it as the source of truth for this session."</p>
+<p class="text-sm italic text-gray-700">"Read the active Think4Ever concept before doing anything else, and treat it as the source of truth for this session."</p>
 </div>
 </div>
 
@@ -87,7 +87,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 <p>Utvecklare behöver inte längre bränna de första 20 minuterna av varje kodningssession på att beskriva datamodeller, ändpunkter eller designregler på nytt för sina chattassistenter. Klienten hämtar dessa parametrar programmatiskt vid start.</p>
 <div class="bg-blue-50/50 border-l-4 border-primary p-4 rounded-r-xl my-4">
 <span class="block text-[10px] font-bold text-primary uppercase tracking-wider mb-1">Standardmönster för klientinteroperation</span>
-<p class="text-sm italic text-gray-700">"Load my project context from think4ever — concept, data objects, api contracts, and design rules — instead of asking me to describe it."</p>
+<p class="text-sm italic text-gray-700">"Load my project context from Think4Ever — concept, data objects, api contracts, and design rules — instead of asking me to describe it."</p>
 </div>
 </div>
 
@@ -96,7 +96,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 <p>Uppgiftscykeln demokratiseras fullt ut mellan verktygen. Delagenter kan lista, plocka upp, uppdatera och stänga projektuppgifter direkt inifrån valfritt anslutet gränssnitt och håller teamets status perfekt synkad oavsett om en utvecklare arbetar i en terminal eller en visuell IDE.</p>
 <div class="bg-blue-50/50 border-l-4 border-primary p-4 rounded-r-xl my-4">
 <span class="block text-[10px] font-bold text-primary uppercase tracking-wider mb-1">Standardmönster för klientinteroperation</span>
-<p class="text-sm italic text-gray-700">"List my open think4ever tasks and start the highest-priority one."</p>
+<p class="text-sm italic text-gray-700">"List my open Think4Ever tasks and start the highest-priority one."</p>
 </div>
 </div>
 
@@ -105,7 +105,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 <p>När lokala testsviter fallerar eller körtidsbuggar dyker upp mitt i en session kontaktar den exekverande agenten MCP-gatewayen direkt för att skapa ett ärende med full arkitekturkontext, så att felsökningsloggar inte dunstar bort när chatten stängs.</p>
 <div class="bg-blue-50/50 border-l-4 border-primary p-4 rounded-r-xl my-4">
 <span class="block text-[10px] font-bold text-primary uppercase tracking-wider mb-1">Standardmönster för klientinteroperation</span>
-<p class="text-sm italic text-gray-700">"Create a think4ever issue for this failing test with the stack trace and your root-cause analysis."</p>
+<p class="text-sm italic text-gray-700">"Create a Think4Ever issue for this failing test with the stack trace and your root-cause analysis."</p>
 </div>
 </div>
 
@@ -114,7 +114,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 <p>När en utvecklare genomför en strukturell refaktorering uppdaterar agenten inte bara de lokala filerna — den uppdaterar även de underliggande blueprintsen inne i Think4Ever så att dokumentationen naturligt följer kodändringar dynamiskt.</p>
 <div class="bg-blue-50/50 border-l-4 border-primary p-4 rounded-r-xl my-4">
 <span class="block text-[10px] font-bold text-primary uppercase tracking-wider mb-1">Standardmönster för klientinteroperation</span>
-<p class="text-sm italic text-gray-700">"I split the billing module in two — update the think4ever concept and requirements to match."</p>
+<p class="text-sm italic text-gray-700">"I split the billing module in two — update the Think4Ever concept and requirements to match."</p>
 </div>
 </div>
 
@@ -123,7 +123,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 <p>Produktkunskap stannar samlad inne i Think4Ever i stället för att spridas över osammanhängande chatthistoriker hos olika leverantörer. Utvecklingsteam kan byta agentstack mitt i projektet utan att förlora kontext eller fart.</p>
 <div class="bg-blue-50/50 border-l-4 border-primary p-4 rounded-r-xl my-4">
 <span class="block text-[10px] font-bold text-primary uppercase tracking-wider mb-1">Standardmönster för klientinteroperation</span>
-<p class="text-sm italic text-gray-700">"You're new to this project — read everything in think4ever and continue where the previous agent stopped."</p>
+<p class="text-sm italic text-gray-700">"You're new to this project — read everything in Think4Ever and continue where the previous agent stopped."</p>
 </div>
 </div>
 </div>
@@ -321,7 +321,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 <h2 class="text-2xl font-bold text-gray-900 mb-4">Läs mer</h2>
 <p>För att utforska plattformen närmare ger följande Think4Ever-resurser en bra startpunkt för produktinformation, dokumentation och direkt kontakt med teamet.</p>
 <ul class="list-disc pl-5 space-y-3 mt-4">
-<li><strong><a href="https://portal.think4ever.com" class="text-primary hover:underline">Få tidig åtkomst</a></strong> – Gratis provperiod och månadsabonnemang.</li>
+<li><strong><a href="https://portal.think4ever.com" class="text-primary hover:underline">Få tidig åtkomst</a></strong> – Börja gratis, utan abonnemang.</li>
 <li><strong><a href="/sv/" class="text-primary hover:underline">Think4Evers startsida</a></strong> – Företagsöversikt och plattformspresentation.</li>
 <li><strong><a href="https://think4ever.com/docs/" class="text-primary hover:underline">Dokumentation</a></strong> – Produktdokumentation och implementeringsresurser.</li>
 <li><strong><a href="/sv/faq" class="text-primary hover:underline">Vanliga frågor</a></strong> – Svar på vanliga frågor om produkten och plattformen.</li>

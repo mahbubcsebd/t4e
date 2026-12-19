@@ -86,7 +86,7 @@ hideThumbnail: true
 </figure>
 
 <ol class="list-decimal pl-6 mt-4 space-y-4" start="5">
-<li>Indsæt kommandoen i din terminal, eller i Claude Code og lad den køre den. Claude Code bekræfter, at think4ever MCP-serveren er tilføjet og forbundet.</li>
+<li>Indsæt kommandoen i din terminal, eller i Claude Code og lad den køre den. Claude Code bekræfter, at Think4Ever MCP-serveren er tilføjet og forbundet.</li>
 </ol>
 
 <figure class="my-10">
@@ -174,7 +174,7 @@ hideThumbnail: true
 </table>
 </div>
 
-<p class="mt-4">Claude Code kan bruge sine egne navne for disse. I demoen kaldte den dem "Develop inside think4ever" (scenarie 1), "Develop locally with me" (scenarie 2) og "Hybrid" (scenarie 3).</p>
+<p class="mt-4">Claude Code kan bruge sine egne navne for disse. I demoen kaldte den dem "Develop inside Think4Ever" (scenarie 1), "Develop locally with me" (scenarie 2) og "Hybrid" (scenarie 3).</p>
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
@@ -184,7 +184,7 @@ hideThumbnail: true
 
 <p class="mt-4"><strong>Anbefalet: scenarie 3.</strong> Claude Code udfører kodningen på dit eget abonnement, mens Think4Ever samler designet, den hostede app og databasen ét sted, som hele dit team deler.</p>
 
-<p class="mt-4">Ved scenarie 3 spørger Claude Code derefter, <strong>hvordan koden skal bygges inde i Think4Ever</strong>. Vælg <strong>I write it into think4ever</strong>. Claude Code skriver så hver fil direkte ind i dit Think4Ever-arbejdsområde. De øvrige valg overdrager kodningen til Think4Ever-agenter, hvilket svarer til scenarie 1 og bruger Think4Ever AI-credits.</p>
+<p class="mt-4">Ved scenarie 3 spørger Claude Code derefter, <strong>hvordan koden skal bygges inde i Think4Ever</strong>. Vælg <strong>I write it into Think4Ever</strong>. Claude Code skriver så hver fil direkte ind i dit Think4Ever-arbejdsområde. De øvrige valg overdrager kodningen til Think4Ever-agenter, hvilket svarer til scenarie 1 og bruger Think4Ever AI-credits.</p>
 
 <p class="mt-4">Hvis Claude Code alligevel begynder at skrive filer lokalt, så sig <em>"not locally"</em>. Den spørger så, om den lokale skabelon skal slettes, og skifter til at skrive ind i Think4Ever.</p>
 

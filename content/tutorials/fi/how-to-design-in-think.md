@@ -86,7 +86,7 @@ hideThumbnail: true
 </figure>
 
 <ol class="list-decimal pl-6 mt-4 space-y-4" start="5">
-<li>Liittäkää komento päätteeseenne tai Claude Codeen ja antakaa sen suorittaa komento. Claude Code vahvistaa, että think4ever MCP -palvelin on lisätty ja yhdistetty.</li>
+<li>Liittäkää komento päätteeseenne tai Claude Codeen ja antakaa sen suorittaa komento. Claude Code vahvistaa, että Think4Ever MCP -palvelin on lisätty ja yhdistetty.</li>
 </ol>
 
 <figure class="my-10">
@@ -174,7 +174,7 @@ hideThumbnail: true
 </table>
 </div>
 
-<p class="mt-4">Claude Code saattaa käyttää näistä omia nimiään. Demossa se kutsui niitä nimillä ”Develop inside think4ever” (skenaario 1), ”Develop locally with me” (skenaario 2) ja ”Hybrid” (skenaario 3).</p>
+<p class="mt-4">Claude Code saattaa käyttää näistä omia nimiään. Demossa se kutsui niitä nimillä ”Develop inside Think4Ever” (skenaario 1), ”Develop locally with me” (skenaario 2) ja ”Hybrid” (skenaario 3).</p>
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
@@ -184,7 +184,7 @@ hideThumbnail: true
 
 <p class="mt-4"><strong>Suositeltu: skenaario 3.</strong> Claude Code hoitaa koodaamisen omalla tilauksellanne, ja Think4Ever pitää suunnitelman, isännöidyn sovelluksen ja sen tietokannan yhdessä paikassa, jonka tiiminne jakaa.</p>
 
-<p class="mt-4">Skenaariossa 3 Claude Code kysyy seuraavaksi <strong>miten koodi tulisi rakentaa Think4Everin sisällä</strong>. Valitkaa <strong>I write it into think4ever</strong>. Silloin Claude Code kirjoittaa jokaisen tiedoston suoraan Think4Ever-työtilaanne. Muut vaihtoehdot antavat koodaamisen Think4Ever-agenteille, mikä on skenaario 1 ja kuluttaa Think4Everin tekoälykrediittejä.</p>
+<p class="mt-4">Skenaariossa 3 Claude Code kysyy seuraavaksi <strong>miten koodi tulisi rakentaa Think4Everin sisällä</strong>. Valitkaa <strong>I write it into Think4Ever</strong>. Silloin Claude Code kirjoittaa jokaisen tiedoston suoraan Think4Ever-työtilaanne. Muut vaihtoehdot antavat koodaamisen Think4Ever-agenteille, mikä on skenaario 1 ja kuluttaa Think4Everin tekoälykrediittejä.</p>
 
 <p class="mt-4">Jos Claude Code alkaa kuitenkin kirjoittaa tiedostoja paikallisesti, sanokaa sille <em>”not locally”</em>. Se kysyy poistetaanko paikallinen runko ja vaihtaa kirjoittamaan Think4Everiin.</p>
 

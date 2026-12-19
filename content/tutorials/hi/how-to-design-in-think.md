@@ -86,7 +86,7 @@ hideThumbnail: true
 </figure>
 
 <ol class="list-decimal pl-6 mt-4 space-y-4" start="5">
-<li>कमांड को अपने टर्मिनल में पेस्ट करें, या Claude Code में पेस्ट करके उसे चलाने दें। Claude Code पुष्टि करता है कि think4ever MCP सर्वर जुड़ गया है।</li>
+<li>कमांड को अपने टर्मिनल में पेस्ट करें, या Claude Code में पेस्ट करके उसे चलाने दें। Claude Code पुष्टि करता है कि Think4Ever MCP सर्वर जुड़ गया है।</li>
 </ol>
 
 <figure class="my-10">
@@ -174,7 +174,7 @@ hideThumbnail: true
 </table>
 </div>
 
-<p class="mt-4">Claude Code इनके लिए अपने नाम इस्तेमाल कर सकता है। डेमो में उसने इन्हें "Develop inside think4ever" (परिदृश्य 1), "Develop locally with me" (परिदृश्य 2) और "Hybrid" (परिदृश्य 3) कहा।</p>
+<p class="mt-4">Claude Code इनके लिए अपने नाम इस्तेमाल कर सकता है। डेमो में उसने इन्हें "Develop inside Think4Ever" (परिदृश्य 1), "Develop locally with me" (परिदृश्य 2) और "Hybrid" (परिदृश्य 3) कहा।</p>
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
@@ -184,7 +184,7 @@ hideThumbnail: true
 
 <p class="mt-4"><strong>अनुशंसित: परिदृश्य 3।</strong> Claude Code आपके अपने प्लान पर कोडिंग करता है, और Think4Ever डिज़ाइन, होस्ट किया हुआ ऐप और उसका डेटाबेस एक ऐसी जगह रखता है जिसे आपकी टीम साझा करती है।</p>
 
-<p class="mt-4">परिदृश्य 3 के लिए, Claude Code फिर पूछता है कि <strong>Think4Ever के भीतर कोड कैसे बनना चाहिए</strong>। <strong>I write it into think4ever</strong> चुनें। तब Claude Code हर फ़ाइल सीधे आपके Think4Ever वर्कस्पेस में लिखता है। बाकी विकल्प कोडिंग Think4Ever एजेंट्स को सौंप देते हैं, जो परिदृश्य 1 है और Think4Ever AI क्रेडिट इस्तेमाल करता है।</p>
+<p class="mt-4">परिदृश्य 3 के लिए, Claude Code फिर पूछता है कि <strong>Think4Ever के भीतर कोड कैसे बनना चाहिए</strong>। <strong>I write it into Think4Ever</strong> चुनें। तब Claude Code हर फ़ाइल सीधे आपके Think4Ever वर्कस्पेस में लिखता है। बाकी विकल्प कोडिंग Think4Ever एजेंट्स को सौंप देते हैं, जो परिदृश्य 1 है और Think4Ever AI क्रेडिट इस्तेमाल करता है।</p>
 
 <p class="mt-4">अगर Claude Code फिर भी फ़ाइलें लोकली लिखना शुरू कर दे, तो उससे <em>"not locally"</em> कहें। वह पूछता है कि लोकल स्कैफ़ोल्ड हटाना है या नहीं, और Think4Ever में लिखने पर आ जाता है।</p>
 

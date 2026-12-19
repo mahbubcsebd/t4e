@@ -12,7 +12,7 @@ hideThumbnail: true
 <div class="space-y-8 text-gray-600">
 <section>
 <p>To što agentu za kodiranje date detaljan kontekst, čak i cjelovit dizajn, ne znači da će izgraditi aplikaciju koju ste namjeravali. Izgradit će nešto što radi, dok se tiho udaljava od specifikacije. To zovemo spec drift, a agent neće biti taj koji će vam to reći.</p>
-<p class="mt-4">Izgradili smo think4ever Gap Analysis, našu najnoviju značajku, da ga uhvatimo. Evo što je pronašla na stvarnom projektu.</p>
+<p class="mt-4">Izgradili smo Think4Ever Gap Analysis, našu najnoviju značajku, da ga uhvatimo. Evo što je pronašla na stvarnom projektu.</p>
 </section>
 
 <section>
@@ -46,8 +46,8 @@ hideThumbnail: true
 </section>
 
 <section>
-<h2 class="text-2xl font-bold text-gray-900 mb-4">Predstavljamo think4ever Gap Analysis</h2>
-<p>Gap Analysis je naša najnovija think4ever značajka. Pokazuje što je izgrađeno, a što još nedostaje: uspoređuje vaš think4ever dizajn s kodom u vašem projektu i stavlja postotak na svaki njegov dio.</p>
+<h2 class="text-2xl font-bold text-gray-900 mb-4">Predstavljamo Think4Ever Gap Analysis</h2>
+<p>Gap Analysis je naša najnovija Think4Ever značajka. Pokazuje što je izgrađeno, a što još nedostaje: uspoređuje vaš Think4Ever dizajn s kodom u vašem projektu i stavlja postotak na svaki njegov dio.</p>
 <ul class="list-disc pl-6 mt-4 space-y-2">
 <li><strong>Svaki dio dizajna je ocijenjen:</strong> ekrani sve do svakog polja i gumba, poslovni tijekovi korak po korak, podatkovni objekti, poslovna pravila, API endpointi, uloge i više. Crveno znači uglavnom nedostaje, narančasto djelomično izgrađeno, zeleno izgrađeno.</li>
 <li><strong>Svaka ocjena ima razlog:</strong> što je pronađeno, što nedostaje i sam kod, s označenom prazninom.</li>
@@ -61,8 +61,8 @@ hideThumbnail: true
 <p class="rounded-xl bg-[#eaf1ff] px-5 py-4 text-center text-sm font-bold text-[#1b30a7] md:text-base">Dizajn &rarr; Izrada &rarr; Povratak koda &rarr; Gap Analysis &rarr; Zadaci &rarr; Popravak &rarr; Ponovna provjera</p>
 <ol class="list-decimal pl-6 mt-6 space-y-3">
 <li><strong>Dizajn u think4everu:</strong> koncept, tijekovi, podaci, pravila i UI ekrani.</li>
-<li><strong>Izrada</strong> uz Claude Code putem MCP-a ili uz Cursor, Codex ili think4ever agente.</li>
-<li><strong>Vratite kod</strong> u think4ever i pokrenite Gap Analysis prema dizajnu.</li>
+<li><strong>Izrada</strong> uz Claude Code putem MCP-a ili uz Cursor, Codex ili Think4Ever agente.</li>
+<li><strong>Vratite kod</strong> u Think4Ever i pokrenite Gap Analysis prema dizajnu.</li>
 <li><strong>Izradite popis zadataka</strong> iz nalaza.</li>
 <li><strong>Predajte zadatke Claude Codeu</strong> na popravak, a zatim vratite popravljeni kod.</li>
 <li><strong>Ponovno provjerite</strong> i ponavljajte dok dijelovi koji su važni ne postanu zeleni.</li>
@@ -108,18 +108,18 @@ hideThumbnail: true
 <h2 class="text-2xl font-bold text-gray-900 mb-4">Zaključak</h2>
 <p>Ne tražite od agenta za kodiranje da prosudi je li izgradio ono što ste namjeravali. Dajte mu dizajn, a zatim svaki put izmjerite kod prema tom dizajnu.</p>
 <p class="mt-4">Agenti za kodiranje su brzi i sposobni, a dizajn putem MCP-a čini ih znatno boljima. No čak i uz puni kontekst ne proizvode pouzdano namjeravanu aplikaciju. Dizajn definira što znači „gotovo”. Gap Analysis to mjeri, pretvara praznine u zadatke i zatvara petlju dok kod ne postane sukladan dizajnu.</p>
-<p class="mt-4">Isprobajte think4ever Gap Analysis na vlastitom projektu: <a href="https://think4ever.com/docs/gap_analysis/" target="_blank" rel="noopener noreferrer" class="text-[#1b30a7] hover:underline font-medium">think4ever.com/docs/gap_analysis/</a></p>
+<p class="mt-4">Isprobajte Think4Ever Gap Analysis na vlastitom projektu: <a href="https://think4ever.com/docs/gap_analysis/" target="_blank" rel="noopener noreferrer" class="text-[#1b30a7] hover:underline font-medium">think4ever.com/docs/gap_analysis/</a></p>
 </section>
 
 <section>
 <h2 class="text-2xl font-bold text-gray-900 mb-4">Saznajte više</h2>
 <ul class="list-disc pl-6 space-y-2">
 <li><a href="https://think4ever.com/docs/gap_analysis/" target="_blank" rel="noopener noreferrer" class="text-[#1b30a7] hover:underline font-medium">Dokumentacija za Gap Analysis</a>: kako pokrenuti analizu, pročitati rezultate i zatvoriti praznine</li>
-<li><a href="/hr/tutorials/how-to-design-in-think/" class="text-[#1b30a7] hover:underline font-medium">Vodič: dizajn u Thinku, kod u Claudeu</a>: povežite Claude Code sa svojim think4ever dizajnom putem MCP-a</li>
+<li><a href="/hr/tutorials/how-to-design-in-think/" class="text-[#1b30a7] hover:underline font-medium">Vodič: dizajn u Thinku, kod u Claudeu</a>: povežite Claude Code sa svojim Think4Ever dizajnom putem MCP-a</li>
 <li><a href="https://think4ever.com/docs/mcp_claude_code/" target="_blank" rel="noopener noreferrer" class="text-[#1b30a7] hover:underline font-medium">Think MCP s Claude Codeom</a>: postavljanje i alati</li>
 <li><a href="/hr/blog/white-paper-think-design-redefining-the-ai-coding-harness-for-enterprise-software-development/" class="text-[#1b30a7] hover:underline font-medium">White paper: Think Design, redefiniranje AI harnessa za kodiranje</a>: zašto je dizajn harness</li>
-<li><a href="/hr/blog/architecture-first-agentic-development-with-think4ever/" class="text-[#1b30a7] hover:underline font-medium">Agentni razvoj s arhitekturom na prvom mjestu uz think4ever</a></li>
-<li><a href="/hr/tutorials/design-artifacts-guide/" class="text-[#1b30a7] hover:underline font-medium">Stavite nacrt u pogon</a>: korištenje think4ever dizajnerskih artefakata kroz cijeli SDLC</li>
+<li><a href="/hr/blog/architecture-first-agentic-development-with-think4ever/" class="text-[#1b30a7] hover:underline font-medium">Agentni razvoj s arhitekturom na prvom mjestu uz Think4Ever</a></li>
+<li><a href="/hr/tutorials/design-artifacts-guide/" class="text-[#1b30a7] hover:underline font-medium">Stavite nacrt u pogon</a>: korištenje Think4Ever dizajnerskih artefakata kroz cijeli SDLC</li>
 </ul>
 </section>
 </div>

@@ -86,7 +86,7 @@ hideThumbnail: true
 </figure>
 
 <ol class="list-decimal pl-6 mt-4 space-y-4" start="5">
-<li>Incolli il comando nel terminale, oppure in Claude Code lasciando che lo esegua lui. Claude Code conferma che il server MCP think4ever è stato aggiunto e collegato.</li>
+<li>Incolli il comando nel terminale, oppure in Claude Code lasciando che lo esegua lui. Claude Code conferma che il server MCP Think4Ever è stato aggiunto e collegato.</li>
 </ol>
 
 <figure class="my-10">
@@ -174,7 +174,7 @@ hideThumbnail: true
 </table>
 </div>
 
-<p class="mt-4">Claude Code può utilizzare nomi propri per questi scenari. Nella demo li ha chiamati «Develop inside think4ever» (scenario 1), «Develop locally with me» (scenario 2) e «Hybrid» (scenario 3).</p>
+<p class="mt-4">Claude Code può utilizzare nomi propri per questi scenari. Nella demo li ha chiamati «Develop inside Think4Ever» (scenario 1), «Develop locally with me» (scenario 2) e «Hybrid» (scenario 3).</p>
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
@@ -184,7 +184,7 @@ hideThumbnail: true
 
 <p class="mt-4"><strong>Consigliato: scenario 3.</strong> Claude Code scrive il codice con il suo piano, e Think4Ever conserva in un unico posto condiviso dal team il progetto, l'app ospitata e il relativo database.</p>
 
-<p class="mt-4">Per lo scenario 3, Claude Code le chiede poi <strong>come deve essere creato il codice all'interno di Think4Ever</strong>. Scelga <strong>I write it into think4ever</strong>. Claude Code scrive allora ogni file direttamente nel suo workspace Think4Ever. Le altre scelte affidano la scrittura del codice agli agenti di Think4Ever, ovvero lo scenario 1, che consuma crediti IA di Think4Ever.</p>
+<p class="mt-4">Per lo scenario 3, Claude Code le chiede poi <strong>come deve essere creato il codice all'interno di Think4Ever</strong>. Scelga <strong>I write it into Think4Ever</strong>. Claude Code scrive allora ogni file direttamente nel suo workspace Think4Ever. Le altre scelte affidano la scrittura del codice agli agenti di Think4Ever, ovvero lo scenario 1, che consuma crediti IA di Think4Ever.</p>
 
 <p class="mt-4">Se Claude Code inizia comunque a scrivere i file in locale, gli dica <em>«not locally»</em>. Le chiederà se eliminare la struttura locale e passerà a scrivere in Think4Ever.</p>
 

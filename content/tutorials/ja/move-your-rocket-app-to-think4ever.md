@@ -271,7 +271,7 @@ hideThumbnail: true
 
 <ol class="list-decimal pl-6 mt-4 space-y-4">
 <li><strong>Dev Mode</strong>ボタンを押します。</li>
-<li><strong>What's next?</strong>ウィンドウで<strong>Develop the app</strong>を押し、<strong>think4ever Agents</strong>を選択します。Think MCP Server経由で設計をClaude Code、Cursor、またはCodexへ引き継ぐこともできます。</li>
+<li><strong>What's next?</strong>ウィンドウで<strong>Develop the app</strong>を押し、<strong>Think4Ever Agents</strong>を選択します。Think MCP Server経由で設計をClaude Code、Cursor、またはCodexへ引き継ぐこともできます。</li>
 </ol>
 
 <figure class="my-10">
@@ -548,7 +548,7 @@ hideThumbnail: true
 </span>
 </summary>
 <div class="p-4 text-gray-600 border-t border-gray-100">
-<p>プラットフォーム利用料はかかりません。Think Freeは\$0で500クレジット・1プロジェクトを含み、ご自身のAIキーを持ち込めます。複数のアプリを移行する場合はThink Newクレジットパック（500クレジット\$25から、プロジェクト数無制限、使った分だけ支払う従量制）をご利用いただけます。</p>
+<p>プラットフォーム利用料はかかりません。Think Freeは\$0で500クレジット・1プロジェクトを含み、ご自身のAIキーを持ち込めます。複数のアプリを移行する場合はThink Newクレジットパック（500クレジット\$25から、プロジェクト数は最大10、使った分だけ支払う従量制）をご利用いただけます。</p>
 </div>
 </details>
 

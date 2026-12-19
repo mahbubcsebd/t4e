@@ -104,7 +104,7 @@ image: "/images/blog/ideas-integrated-systems-thumbnail.jpg"
 <div class="h-px bg-gray-100 my-8"></div>
 
 <section>
-<h2 class="text-2xl font-bold text-gray-900 mb-4">6. Кейс: цифровий банкінг і платіжні мережі</h2>
+<h2 class="text-2xl font-bold text-gray-900 mb-4">6. Кейс: платформа страхових полісів і виплат</h2>
 <p><strong>Виклик:</strong> міжнародна страхова компанія створювала комплексний клієнтський застосунок для оформлення полісів і обробки страхових випадків, що підтримує страховий бізнес у кількох країнах.</p>
 
 <h3 class="text-xl font-bold text-gray-900 mt-8 mb-4">Підхід Think4Ever:</h3>

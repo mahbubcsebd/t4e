@@ -183,11 +183,11 @@
       },
       "moveRocketApp": {
         "title": "Rocket-App zu Think4Ever umziehen",
-        "desc": "Rocket-Code vor dem 31. Dezember übertragen und veröffentlichen"
+        "desc": "Rocket-Code bis 2026-12-31 übertragen und veröffentlichen"
       },
       "moveAnythingApp": {
         "title": "Anything-App zu Think4Ever umziehen",
-        "desc": "Anything-App samt Postgres-Datenbank übertragen"
+        "desc": "Anything-App samt Postgres-Datenbank bis 2027-01-04 übertragen"
       },
       "postQuantumMigration": {
         "title": "Post-Quantum-Sicherheitsmigration",
@@ -203,6 +203,7 @@
     "titlePrefix": "Verstehen Sie das System. ",
     "titleHighlight": "Ändern Sie es mit Sicherheit.",
     "subtitle": "Spec-Driven Development mit einem lebendigen Bauplan: Verwandeln Sie eine Codebasis in Minuten in eine gemeinsame, prüfbare Systemkarte, und halten Sie jede Änderung an den Geschäftszielen ausgerichtet.",
+    "intro": "Ein lebendiger Bauplan ist das Architekturdiagramm und die Spezifikation Ihrer Software an einem Ort. Ihr Team prüft ihn, und Ihre Coding-Agenten bauen darauf auf. Das ist Spec-Driven Development: Erst festlegen, was das System leisten muss, dann den Code schreiben.",
     "ctaPrimary": "Projekt analysieren →",
     "ctaSecondary": "Demo ansehen ↗",
     "micro": "Keine Kreditkarte · Behalten Sie Ihre vorhandenen Entwicklungswerkzeuge",
@@ -213,7 +214,7 @@
     "cardOneBlueprintTag": "LEBENDIGER BAUPLAN",
     "cardOneBlueprintName": "Das vernetzte System",
     "cardTwoBadge": "DESIGN → CODE",
-    "cardTwoTitle": "Systeme passgenau zur Geschäftsintention bauen.",
+    "cardTwoTitle": "Spec-Driven Development, treu zur Geschäftsintention.",
     "cardTwoIntentTag": "GENEHMIGTES ZIEL",
     "cardTwoIntentName": "Erstattungen bleiben prüfbar und für Kunden sichtbar.",
     "cardTwoImplTag": "UMSETZUNG",
@@ -260,7 +261,8 @@
     "persp4Title": "Dienste, APIs und Informationsflüsse",
     "centerTag": "LEBENDIGER BAUPLAN",
     "centerTitle": "Gemeinsamer Kontext, der beim System bleibt.",
-    "titleHighlight": "Jede Perspektive.",
+    "titleHighlight": "Jede Perspektive."
+,
     "carousel": [
       { "title": "Bildschirme und Navigation", "description": "Alle Bildschirme Ihrer Anwendung auf einer visuellen Karte, mit den Navigationspfaden dazwischen. Klicken Sie später auf einen Bildschirm, um ihn zu verfeinern oder seine Oberfläche zu gestalten." },
       { "title": "Geschäftsabläufe", "description": "Schrittweise Abläufe, die zeigen, wie Arbeit durch Ihre App fließt (Buchungen, Freigaben, Eskalationen), damit sich alle vor dem Bau auf den Prozess einigen." },
@@ -371,7 +373,7 @@
     "heroMicro": "Keine Kreditkarte · Behalten Sie Editor, Stack und Coding-Tools",
     "twoWaysEyebrow": "Zwei Einstiege",
     "twoWaysTitle": "Aus Code oder Intention starten.",
-    "twoWaysSubtitle": "Beide Pfade führen zu einem lebendigen Bauplan: gemeinsamer Kontext für Menschen und Coding-Agenten.",
+    "twoWaysSubtitle": "Beide Pfade führen zu einem lebendigen Bauplan: dem Architekturdiagramm und der Spezifikation Ihres Systems an einem Ort, geteilt von Menschen und Coding-Agenten.",
     "explorePath1": "Code zu Design entdecken",
     "explorePath2": "Design zu Code entdecken",
     "path1Tag": "Code → Design",
@@ -416,13 +418,13 @@
     "metaTitle": "Codebasis visualisieren: Architekturdiagramme | Think4Ever",
     "metaDesc": "Importieren Sie ein Repo und erhalten Sie eine stets aktuelle Karte von Architektur, Abhängigkeiten, Abläufen und Regeln. Jede Codebasis schnell verstehen.",
     "heroEyebrow": "Code → Design",
-    "heroTitlePrefix": "Jede Codebasis verstehen und visualisieren ",
+    "heroTitlePrefix": "Jede Codebasis mit Architekturdiagrammen visualisieren, ",
     "heroTitleHighlight": "in Minuten.",
-    "heroSubtitle": "Erzeugen Sie Architekturdiagramme aus Code: Machen Sie aus Dateien eine gemeinsame Systemkarte — Architektur, Abläufe, Abhängigkeiten und Geschäftsregeln — bevor jemand Code ändert.",
+    "heroSubtitle": "Verwandeln Sie Ihren Code in Architekturdiagramme samt einer Karte seiner Abläufe, Abhängigkeiten und Geschäftsregeln. Ihr Team kann das gesamte System prüfen, bevor jemand den Code ändert.",
     "heroCtaPrimary": "Jetzt starten →",
     "heroCtaSecondary": "Produktdemo ansehen ↗",
     "seeSystemEyebrow": "Das System sehen",
-    "seeSystemTitle": "Sehen Sie das System als lebendige Architekturdiagramme, nicht als weitere Code-Zusammenfassung.",
+    "seeSystemTitle": "Architekturdiagramme des gesamten Systems, keine weitere Code-Zusammenfassung.",
     "seeSystemSubtitle": "Think4Ever führt Struktur und Verhalten, die über das Repository verstreut sind, zu einem prüfbaren Modell zusammen.",
     "seeSystemLinkText": "Erfahren Sie, was gute Codebasis-Visualisierung zeigen sollte",
     "seeSystemList": [
@@ -458,9 +460,9 @@
     "metaTitle": "Spec-Driven Development für Claude Code, Codex und Cursor",
     "metaDesc": "Machen Sie aus genehmigter Geschäftsintention eine lebendige Spezifikation und bauen Sie mit Think4Ever oder Ihrem Coding-Agenten via Think MCP.",
     "heroEyebrow": "Design → Code",
-    "heroTitlePrefix": "Aus genehmigter Intention ",
+    "heroTitlePrefix": "Spec-Driven Development: aus genehmigter Intention ",
     "heroTitleHighlight": "kohärente Umsetzung machen.",
-    "heroSubtitle": "Spec-Driven Development für Teams: Definieren Sie, was gelten muss, stimmen Sie es mit den Fachverantwortlichen ab und bauen Sie mit gemeinsamem Kontext.",
+    "heroSubtitle": "Spec-Driven Development heißt: Erst festlegen, was die Software leisten muss, dann den Code schreiben. In Think4Ever definieren Sie die Regeln und stimmen sie mit den Verantwortlichen ab. Anschließend bauen Sie mit Claude Code, Codex, Cursor oder einem anderen MCP-kompatiblen Coding-Agenten.",
     "heroCtaPrimary": "Jetzt starten →",
     "heroCtaSecondary": "Produktdemo ansehen ↗",
     "coherenceEyebrow": "Kohärenz",
@@ -497,6 +499,7 @@
     "heroCtaSecondary": "Integrationsleitfäden ansehen ↗",
     "chooseEyebrow": "Verbindung wählen",
     "chooseTitle": "Kontext sollte die Agenten-Sitzung überdauern.",
+    "guidesTitle": "Einrichtungsanleitungen",
     "card1Tag": "Think MCP",
     "card1Title": "Systemkontext über MCP",
     "card1Desc": "Stellen Sie den geprüften Bauplan unterstützten MCP-Clients bereit, bevor diese Code planen oder ändern.",
@@ -1121,6 +1124,18 @@
       {
         "q": "Wie bewerte ich Sicherheits- und Deployment-Anforderungen?",
         "a": "Repository-Zugriff, Datenflüsse zu Modellanbietern und Deployment-Anforderungen hängen von Ihrer Umgebung ab. Details für Unternehmen finden Sie in der Übersicht zu Vertrauen & Sicherheit."
+      },
+      {
+        "q": "Was kostet Think4Ever?",
+        "a": "Es gibt kein Abonnement. Sie starten kostenlos und kaufen Credits in Paketen nur bei Bedarf: Think-New-Pakete kosten 25 bis 100 $, Think-Big-Pakete 180 bis 960 $. Jedes Projekt, das Sie behalten, verbraucht 90 Credits pro Monat, KI-Arbeit verbraucht Credits nach Nutzung. Think Blue wird für jede Organisation individuell berechnet.",
+        "href": "/price/",
+        "linkText": "Preise und Tarife ansehen"
+      },
+      {
+        "q": "Was ist im kostenlosen Tarif enthalten?",
+        "a": "Think Free kostet 0 $. Enthalten sind einmalig 500 Credits und ein Projekt; den KI-Schlüssel bringen Sie selbst mit. Wenn Sie mehr brauchen, wechseln Sie zu Think New (1 Nutzer, bis zu 10 Projekte) oder Think Big (bis zu 25 Nutzer und 25 Projekte).",
+        "href": "/price/",
+        "linkText": "Preise und Tarife ansehen"
       }
     ],
     "ctaTitle": "Starten Sie mit einem realen Projekt.",
@@ -1834,12 +1849,12 @@
     "note": "Kostenloser Plan mit 500 Credits. Keine Kreditkarte."
   },
   "whatsNewPage": {
-    "metaTitle": "Neuigkeiten in think4ever | Think4Ever",
-    "metaDesc": "Alles, was think4ever seit September 2025 dazugelernt hat, Monat für Monat: 202 neue Funktionen fürs Planen, Entwerfen, Bauen und Teilen mit KI.",
+    "metaTitle": "Neuigkeiten in Think4Ever | Think4Ever",
+    "metaDesc": "Alles, was Think4Ever seit September 2025 dazugelernt hat, Monat für Monat: 202 neue Funktionen fürs Planen, Entwerfen, Bauen und Teilen mit KI.",
     "eyebrow": "September 2025 – Dezember 2026",
     "titleLine1": "Neuigkeiten",
     "titleLine2Prefix": "in ",
-    "lead": "Haben Sie think4ever schon einmal getestet? Hier erfahren Sie Monat für Monat und verständlich erklärt, was seitdem dazugekommen ist.",
+    "lead": "Haben Sie Think4Ever schon einmal getestet? Hier erfahren Sie Monat für Monat und verständlich erklärt, was seitdem dazugekommen ist.",
     "seeLatest": "Neuestes ansehen",
     "downloadPdf": "Als PDF herunterladen",
     "chartAria": "Neue Funktionen pro Monat",

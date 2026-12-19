@@ -65,7 +65,7 @@ hideThumbnail: true
 </tr>
 <tr>
 <td class="p-3 font-medium text-gray-900 border border-gray-200">Observability</td>
-<td class="p-3 border border-gray-200">5</td>
+<td class="p-3 border border-gray-200">3</td>
 <td class="p-3 border border-gray-200">Kein strukturiertes Logging, keine Korrelations-IDs, kein Fehler-Tracking und keine Metriken</td>
 </tr>
 <tr>
@@ -124,8 +124,7 @@ hideThumbnail: true
 <p class="mt-6">Der <strong>Production Readiness Score</strong> ist der Anteil bestandener Prüfungen an allen anwendbaren Prüfungen (Warnungen zählen halb), bewertet von A bis E:</p>
 
 <div class="my-6 p-4 bg-gray-50 rounded-xl border border-gray-200 font-mono text-sm text-gray-800 overflow-x-auto whitespace-pre-wrap">
-\text{score} = 100 \times \frac{\text{passed} + 0.5 \times
-\text{warnings}}{\text{passed} + \text{warnings} + \text{failed}}
+score = 100 × (passed + 0.5 × warnings) ÷ (passed + warnings + failed)
 </div>
 
 <p class="mt-4">Der Schweregrad verändert den Score nicht. Er legt die Reihenfolge fest, in der Sie Probleme beheben sollten.</p>

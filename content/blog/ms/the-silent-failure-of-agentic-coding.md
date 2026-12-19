@@ -13,7 +13,7 @@ hideThumbnail: true
 <div class="space-y-8 text-gray-600">
 <section>
 <p>Memberi ejen pengekodan konteks terperinci, malah reka bentuk yang lengkap, tidak bermakna ia akan membina aplikasi yang Anda maksudkan. Ia akan membina sesuatu yang berjalan, sambil diam-diam menyimpang daripada spesifikasi. Kami memanggil ini hanyutan spesifikasi, dan ejen bukanlah yang akan memberitahu Anda mengenainya.</p>
-<p class="mt-4">Kami membina think4ever Gap Analysis, ciri terbaharu kami, untuk menangkapnya. Inilah yang ditemuinya pada projek sebenar.</p>
+<p class="mt-4">Kami membina Think4Ever Gap Analysis, ciri terbaharu kami, untuk menangkapnya. Inilah yang ditemuinya pada projek sebenar.</p>
 </section>
 
 <section>
@@ -43,12 +43,12 @@ hideThumbnail: true
 <section>
 <h2 class="text-2xl font-bold text-gray-900 mb-4">Reka bentuk ialah harness</h2>
 <p>Ini hujah terkuat untuk mereka bentuk dahulu. Tanpa reka bentuk, pengekodan agentik bersifat ad hoc: ejen mencipta skrin, data dan aliran semasa berjalan, dan tiada sesiapa dapat mengatakan apa yang tiada, kerana tiada apa yang mentakrifkan apa yang sepatutnya ada.</p>
-<p class="mt-4">Dengan reka bentuk dalam think4ever, “siap” mempunyai takrifan. Tetapi menyerahkan reka bentuk kepada ejen hanya memberinya konteks. Harness juga memerlukan gelung maklum balas yang mengukur kod berbanding reka bentuk dan menghantar jurang kembali. Itulah yang ditambah oleh Gap Analysis.</p>
+<p class="mt-4">Dengan reka bentuk dalam Think4Ever, “siap” mempunyai takrifan. Tetapi menyerahkan reka bentuk kepada ejen hanya memberinya konteks. Harness juga memerlukan gelung maklum balas yang mengukur kod berbanding reka bentuk dan menghantar jurang kembali. Itulah yang ditambah oleh Gap Analysis.</p>
 </section>
 
 <section>
-<h2 class="text-2xl font-bold text-gray-900 mb-4">Memperkenalkan think4ever Gap Analysis</h2>
-<p>Gap Analysis ialah ciri think4ever terbaharu kami. Ia menunjukkan apa yang telah dibina dan apa yang masih tiada: ia membandingkan reka bentuk think4ever Anda dengan kod dalam projek Anda dan meletakkan peratusan pada setiap bahagiannya.</p>
+<h2 class="text-2xl font-bold text-gray-900 mb-4">Memperkenalkan Think4Ever Gap Analysis</h2>
+<p>Gap Analysis ialah ciri Think4Ever terbaharu kami. Ia menunjukkan apa yang telah dibina dan apa yang masih tiada: ia membandingkan reka bentuk Think4Ever Anda dengan kod dalam projek Anda dan meletakkan peratusan pada setiap bahagiannya.</p>
 <ul class="list-disc pl-6 mt-4 space-y-2">
 <li><strong>Setiap bahagian reka bentuk diberi skor:</strong> skrin hingga ke setiap medan dan butang, aliran perniagaan langkah demi langkah, objek data, peraturan perniagaan, titik akhir API, peranan dan banyak lagi. Merah bermakna kebanyakannya tiada, jingga bermakna sebahagian dibina, hijau bermakna dibina.</li>
 <li><strong>Setiap skor ada sebabnya:</strong> apa yang ditemui, apa yang tiada, dan kod itu sendiri, dengan jurang ditandakan.</li>
@@ -61,9 +61,9 @@ hideThumbnail: true
 <h2 class="text-2xl font-bold text-gray-900 mb-4">Gelung tertutup</h2>
 <p class="rounded-xl bg-[#eaf1ff] px-5 py-4 text-center text-sm font-bold text-[#1b30a7] md:text-base">Reka bentuk &rarr; Bina &rarr; Bawa kod kembali &rarr; Gap Analysis &rarr; Tugas &rarr; Baiki &rarr; Semak semula</p>
 <ol class="list-decimal pl-6 mt-6 space-y-3">
-<li><strong>Reka bentuk dalam think4ever:</strong> konsep, aliran, data, peraturan dan skrin UI.</li>
-<li><strong>Bina</strong> dengan Claude Code melalui MCP, atau Cursor, Codex atau ejen think4ever.</li>
-<li><strong>Bawa kod kembali</strong> ke think4ever dan jalankan Gap Analysis berbanding reka bentuk.</li>
+<li><strong>Reka bentuk dalam Think4Ever:</strong> konsep, aliran, data, peraturan dan skrin UI.</li>
+<li><strong>Bina</strong> dengan Claude Code melalui MCP, atau Cursor, Codex atau ejen Think4Ever.</li>
+<li><strong>Bawa kod kembali</strong> ke Think4Ever dan jalankan Gap Analysis berbanding reka bentuk.</li>
 <li><strong>Cipta senarai tugas</strong> daripada dapatan.</li>
 <li><strong>Serahkan tugas kepada Claude Code</strong> untuk dibaiki, kemudian bawa kod yang telah dibaiki kembali.</li>
 <li><strong>Semak semula</strong> dan ulang sehingga bahagian yang penting berwarna hijau.</li>
@@ -73,7 +73,7 @@ hideThumbnail: true
 
 <section>
 <h2 class="text-2xl font-bold text-gray-900 mb-4">Dalam amalan: projek sebenar melalui kitaran</h2>
-<p>Skrin di bawah datang daripada projek pelanggan sebenar, ERP pembuatan yang direka dalam think4ever dan dikodkan oleh Claude Code melalui MCP, melalui kitaran ini. Butiran pengenalan dikaburkan.</p>
+<p>Skrin di bawah datang daripada projek pelanggan sebenar, ERP pembuatan yang direka dalam Think4Ever dan dikodkan oleh Claude Code melalui MCP, melalui kitaran ini. Butiran pengenalan dikaburkan.</p>
 <div class="overflow-x-auto my-8">
 <table class="w-full text-sm text-left border border-gray-200 rounded-lg shadow-sm">
 <thead class="bg-[#eaf1ff] text-[#1b30a7]"><tr><th class="py-3 px-4 font-bold border-b border-gray-200">Fasa</th><th class="py-3 px-4 font-bold border-b border-gray-200">Analisis pertama</th><th class="py-3 px-4 font-bold border-b border-gray-200">Selepas menutup jurang</th></tr></thead>
@@ -109,18 +109,18 @@ hideThumbnail: true
 <h2 class="text-2xl font-bold text-gray-900 mb-4">Pengajaran</h2>
 <p>Jangan minta ejen pengekodan menilai sama ada ia membina apa yang Anda maksudkan. Berikan ia reka bentuk, kemudian ukur kod berbanding reka bentuk itu, setiap kali.</p>
 <p class="mt-4">Ejen pengekodan pantas dan berkebolehan, dan reka bentuk melalui MCP menjadikan mereka jauh lebih baik. Tetapi walaupun dengan konteks penuh, mereka tidak menghasilkan aplikasi yang dimaksudkan dengan boleh dipercayai. Reka bentuk menentukan maksud “siap”. Gap Analysis mengukurnya, menukar jurang menjadi tugas, dan menutup gelung sehingga kod mematuhi reka bentuk.</p>
-<p class="mt-4">Cuba think4ever Gap Analysis pada projek Anda sendiri: <a href="https://think4ever.com/docs/gap_analysis/" target="_blank" rel="noopener noreferrer" class="text-[#1b30a7] hover:underline font-medium">think4ever.com/docs/gap_analysis/</a></p>
+<p class="mt-4">Cuba Think4Ever Gap Analysis pada projek Anda sendiri: <a href="https://think4ever.com/docs/gap_analysis/" target="_blank" rel="noopener noreferrer" class="text-[#1b30a7] hover:underline font-medium">think4ever.com/docs/gap_analysis/</a></p>
 </section>
 
 <section>
 <h2 class="text-2xl font-bold text-gray-900 mb-4">Ketahui lebih lanjut</h2>
 <ul class="list-disc pl-6 space-y-2">
 <li><a href="https://think4ever.com/docs/gap_analysis/" target="_blank" rel="noopener noreferrer" class="text-[#1b30a7] hover:underline font-medium">Dokumentasi Gap Analysis</a>: cara menjalankan analisis, membaca hasil dan menutup jurang</li>
-<li><a href="/ms/tutorials/how-to-design-in-think/" class="text-[#1b30a7] hover:underline font-medium">Tutorial: Reka bentuk dalam Think, Kod dalam Claude</a>: sambungkan Claude Code ke reka bentuk think4ever Anda melalui MCP</li>
+<li><a href="/ms/tutorials/how-to-design-in-think/" class="text-[#1b30a7] hover:underline font-medium">Tutorial: Reka bentuk dalam Think, Kod dalam Claude</a>: sambungkan Claude Code ke reka bentuk Think4Ever Anda melalui MCP</li>
 <li><a href="https://think4ever.com/docs/mcp_claude_code/" target="_blank" rel="noopener noreferrer" class="text-[#1b30a7] hover:underline font-medium">Think MCP dengan Claude Code</a>: persediaan dan alat</li>
 <li><a href="/ms/blog/white-paper-think-design-redefining-the-ai-coding-harness-for-enterprise-software-development/" class="text-[#1b30a7] hover:underline font-medium">Kertas putih: Think Design, Mentakrif Semula Harness Pengekodan AI</a>: mengapa reka bentuk ialah harness</li>
-<li><a href="/ms/blog/architecture-first-agentic-development-with-think4ever/" class="text-[#1b30a7] hover:underline font-medium">Pembangunan agentik mengutamakan seni bina dengan think4ever</a></li>
-<li><a href="/ms/tutorials/design-artifacts-guide/" class="text-[#1b30a7] hover:underline font-medium">Gunakan Blueprint dalam Kerja Sebenar</a>: menggunakan artifak reka bentuk think4ever sepanjang SDLC</li>
+<li><a href="/ms/blog/architecture-first-agentic-development-with-think4ever/" class="text-[#1b30a7] hover:underline font-medium">Pembangunan agentik mengutamakan seni bina dengan Think4Ever</a></li>
+<li><a href="/ms/tutorials/design-artifacts-guide/" class="text-[#1b30a7] hover:underline font-medium">Gunakan Blueprint dalam Kerja Sebenar</a>: menggunakan artifak reka bentuk Think4Ever sepanjang SDLC</li>
 </ul>
 </section>
 </div>

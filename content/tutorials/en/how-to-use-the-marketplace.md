@@ -124,10 +124,6 @@ hideThumbnail: true
 </ol>
 
 <p class="mt-4">A strong profile helps when ThinkBrain scores proposals for a client. The score weighs your profile and your answers against the job's requirements.</p>
-
-<blockquote class="border-l-4 border-[#314865] bg-[#314865]/5 py-2 px-6 rounded-r-lg text-gray-900 font-medium not-italic my-6">
-To confirm before publishing: the exact fields on the My Profile tab. The demo recording does not show the profile setup screen.
-</blockquote>
 </section>
 
 <div class="h-px bg-gray-100 my-8"></div>

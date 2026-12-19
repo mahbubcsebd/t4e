@@ -1,9 +1,7 @@
-"use client";
-
 import SectionHeading from "@/components/layout/SectionHeading";
 import SectionCard from "@/components/layout/SectionCard";
 
-import { useLanguage } from "@/context/LanguageContext";
+import { getServerT } from "@/lib/i18n/serverT";
 import {
   Cpu,
   Database,
@@ -157,8 +155,8 @@ const carouselItems = [
   },
 ];
 
-export default function ProductModelSection() {
-  const { t } = useLanguage();
+export default function ProductModelSection({ lang = "en" }) {
+  const t = getServerT(lang);
   const localizedCopy = t("productModel.carousel");
   const items = carouselItems.map((item, idx) => ({
     ...item,

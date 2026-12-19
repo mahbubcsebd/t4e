@@ -78,7 +78,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 <p>Agentes de código são totalmente limitados por sua janela de contexto. A Think4Ever armazena o blueprint do produto como uma estrutura permanente e legível por máquinas abrangendo conceitos, contratos de design, fluxos de usuário, regras de negócio nomeadas, ERDs, contratos de API, designs de UI e matrizes de perfis e acesso. Como toda ferramenta do ambiente se conecta exatamente a essa especificação via MCP, o aprisionamento a ferramentas acaba.</p>
 <div class="bg-blue-50/50 border-l-4 border-primary p-4 rounded-r-xl my-4">
 <span class="block text-[10px] font-bold text-primary uppercase tracking-wider mb-1">Padrão de Prompt para Interoperabilidade de Clientes</span>
-<p class="text-sm italic text-gray-700">"Leia o conceito ativo da think4ever antes de fazer qualquer outra coisa e trate-o como fonte da verdade nesta sessão."</p>
+<p class="text-sm italic text-gray-700">"Leia o conceito ativo da Think4Ever antes de fazer qualquer outra coisa e trate-o como fonte da verdade nesta sessão."</p>
 </div>
 </div>
 
@@ -87,7 +87,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 <p>Desenvolvedores não desperdiçam mais os primeiros 20 minutos de cada sessão reescrevendo modelos de dados, endpoints ou regras de design para assistentes de chat. O cliente busca esses parâmetros programaticamente na inicialização.</p>
 <div class="bg-blue-50/50 border-l-4 border-primary p-4 rounded-r-xl my-4">
 <span class="block text-[10px] font-bold text-primary uppercase tracking-wider mb-1">Padrão de Prompt para Interoperabilidade de Clientes</span>
-<p class="text-sm italic text-gray-700">"Carregue o contexto do meu projeto da think4ever — conceito, objetos de dados, contratos de api e regras de design — em vez de pedir que eu descreva."</p>
+<p class="text-sm italic text-gray-700">"Carregue o contexto do meu projeto da Think4Ever — conceito, objetos de dados, contratos de api e regras de design — em vez de pedir que eu descreva."</p>
 </div>
 </div>
 
@@ -96,7 +96,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 <p>O ciclo de vida das tarefas é totalmente democratizado entre ferramentas. Subagentes podem listar, assumir, atualizar e concluir tarefas do projeto diretamente de qualquer interface conectada, mantendo o status da equipe sincronizado, seja no terminal ou em uma IDE visual.</p>
 <div class="bg-blue-50/50 border-l-4 border-primary p-4 rounded-r-xl my-4">
 <span class="block text-[10px] font-bold text-primary uppercase tracking-wider mb-1">Padrão de Prompt para Interoperabilidade de Clientes</span>
-<p class="text-sm italic text-gray-700">"Liste minhas tarefas abertas na think4ever e inicie a de maior prioridade."</p>
+<p class="text-sm italic text-gray-700">"Liste minhas tarefas abertas na Think4Ever e inicie a de maior prioridade."</p>
 </div>
 </div>
 
@@ -105,7 +105,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 <p>Quando suítes de testes locais falham ou surgem bugs em tempo de execução no meio da sessão, o agente executor aciona diretamente o gateway MCP para abrir um bloco de incidente já equipado com todo o contexto arquitetural, evitando que logs de depuração evaporem ao fechar o chat.</p>
 <div class="bg-blue-50/50 border-l-4 border-primary p-4 rounded-r-xl my-4">
 <span class="block text-[10px] font-bold text-primary uppercase tracking-wider mb-1">Padrão de Prompt para Interoperabilidade de Clientes</span>
-<p class="text-sm italic text-gray-700">"Crie uma issue na think4ever para este teste que falhou, com o stack trace e sua análise de causa raiz."</p>
+<p class="text-sm italic text-gray-700">"Crie uma issue na Think4Ever para este teste que falhou, com o stack trace e sua análise de causa raiz."</p>
 </div>
 </div>
 
@@ -114,7 +114,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 <p>Quando um engenheiro realiza uma refatoração estrutural, o agente não atualiza apenas arquivos locais — ele atualiza os blueprints subjacentes dentro da Think4Ever, garantindo que a documentação acompanhe as mudanças de código dinamicamente.</p>
 <div class="bg-blue-50/50 border-l-4 border-primary p-4 rounded-r-xl my-4">
 <span class="block text-[10px] font-bold text-primary uppercase tracking-wider mb-1">Padrão de Prompt para Interoperabilidade de Clientes</span>
-<p class="text-sm italic text-gray-700">"Dividi o módulo de faturamento em dois — atualize o conceito e os requisitos na think4ever para refletir isso."</p>
+<p class="text-sm italic text-gray-700">"Dividi o módulo de faturamento em dois — atualize o conceito e os requisitos na Think4Ever para refletir isso."</p>
 </div>
 </div>
 
@@ -123,7 +123,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 <p>O conhecimento do produto permanece consolidado dentro da Think4Ever, em vez de ficar espalhado em históricos de chat desconexos entre fornecedores. Equipes de engenharia podem trocar sua stack de agentes no meio do projeto sem perder ritmo nem contexto.</p>
 <div class="bg-blue-50/50 border-l-4 border-primary p-4 rounded-r-xl my-4">
 <span class="block text-[10px] font-bold text-primary uppercase tracking-wider mb-1">Padrão de Prompt para Interoperabilidade de Clientes</span>
-<p class="text-sm italic text-gray-700">"Você acabou de entrar neste projeto — leia tudo na think4ever e continue de onde o agente anterior parou."</p>
+<p class="text-sm italic text-gray-700">"Você acabou de entrar neste projeto — leia tudo na Think4Ever e continue de onde o agente anterior parou."</p>
 </div>
 </div>
 </div>
@@ -321,7 +321,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 <h2 class="text-2xl font-bold text-gray-900 mb-4">Saiba Mais</h2>
 <p>Para explorar a plataforma em mais detalhes, os recursos da Think4Ever abaixo oferecem um ponto de partida útil para informações do produto, documentação e contato direto com a equipe.</p>
 <ul class="list-disc pl-5 space-y-3 mt-4">
-<li><strong><a href="https://portal.think4ever.com" class="text-primary hover:underline">Obter Acesso Antecipado</a></strong> – Teste gratuito e assinatura mensal.</li>
+<li><strong><a href="https://portal.think4ever.com" class="text-primary hover:underline">Obter Acesso Antecipado</a></strong> – Comece de graça, sem assinatura.</li>
 <li><strong><a href="/pt/" class="text-primary hover:underline">Página inicial da Think4Ever</a></strong> – Visão geral da empresa e introdução à plataforma.</li>
 <li><strong><a href="https://think4ever.com/docs/" class="text-primary hover:underline">Documentação</a></strong> – Documentação do produto e recursos de implementação.</li>
 <li><strong><a href="/pt/faq" class="text-primary hover:underline">Perguntas Frequentes (FAQ)</a></strong> – Respostas para dúvidas comuns sobre o produto e a plataforma.</li>

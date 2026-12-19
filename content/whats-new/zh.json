@@ -321,12 +321,12 @@
       "year": 2026,
       "count": 13,
       "title": "向您的工具开放",
-      "summary": "您的 AI 编码工具可以在 think4ever 云端构建并运行应用，应用几乎涵盖网页版的全部功能，报告读起来就像精心准备的商务文档。",
+      "summary": "您的 AI 编码工具可以在 Think4Ever 云端构建并运行应用，应用几乎涵盖网页版的全部功能，报告读起来就像精心准备的商务文档。",
       "features": [
         {
           "category": "Connect",
           "title": "在编码工具中构建并运行",
-          "description": "Claude Code、Cursor 或 Codex 可以编写文件、安装软件包、启动应用、读取其日志，并将其发布到 think4ever 云端。",
+          "description": "Claude Code、Cursor 或 Codex 可以编写文件、安装软件包、启动应用、读取其日志，并将其发布到 Think4Ever 云端。",
           "links": [
             "mcp",
             "tClaude",
@@ -447,7 +447,7 @@
         {
           "category": "Build",
           "title": "一键修复发现的问题",
-          "description": "将发现的问题交给 think4ever 智能体，或复制现成的修复请求，用于 Claude Code、Cursor 或 Codex。可将审查结果下载为 PDF。",
+          "description": "将发现的问题交给 Think4Ever 智能体，或复制现成的修复请求，用于 Claude Code、Cursor 或 Codex。可将审查结果下载为 PDF。",
           "links": [
             "hard"
           ]
@@ -639,7 +639,7 @@
         {
           "category": "Build",
           "title": "与我们一起构建，或使用您自己的工具",
-          "description": "点击 Build 后选择：think4ever 智能体，或 Claude Code、Cursor、Codex 及另外六种可直接读取您设计的工具。",
+          "description": "点击 Build 后选择：Think4Ever 智能体，或 Claude Code、Cursor、Codex 及另外六种可直接读取您设计的工具。",
           "links": [
             "mcp",
             "bOneSpec"
@@ -756,7 +756,7 @@
         },
         {
           "category": "App",
-          "title": "适用于 Windows 和 Android 的 think4ever 应用",
+          "title": "适用于 Windows 和 Android 的 Think4Ever 应用",
           "description": "在原生应用中提供项目、概念画布、需求、UI 预览、Sidekick 和开发者工作区。",
           "links": [
             "apps"

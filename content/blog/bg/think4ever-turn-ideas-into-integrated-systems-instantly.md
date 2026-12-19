@@ -102,7 +102,7 @@ image: "/images/blog/ideas-integrated-systems-thumbnail.jpg"
 <div class="h-px bg-gray-100 my-8"></div>
 
 <section>
-<h2 class="text-2xl font-bold text-gray-900 mb-4">6. Казус: Дигитално банкиране и платежни мрежи</h2>
+<h2 class="text-2xl font-bold text-gray-900 mb-4">6. Казус: Платформа за застрахователни полици и щети</h2>
 <p><strong>Предизвикателството:</strong> Глобална застрахователна компания изгражда цялостно клиентско приложение за издаване на полици и обработка на щети в множество държави.</p>
 
 <h3 class="text-xl font-bold text-gray-900 mt-8 mb-4">Подходът на Think4Ever:</h3>

@@ -12,7 +12,7 @@ hideThumbnail: true
 <div class="space-y-8 text-gray-600">
 <section>
 <p>为编码智能体提供详尽的上下文，甚至完整的设计，并不意味着它会构建出您想要的应用。它会构建出能运行的东西，却悄悄偏离规范。我们把这称为规范漂移，而智能体并不会主动告诉您这一点。</p>
-<p class="mt-4">我们打造了 think4ever 差距分析，这是我们最新的功能，用来发现这个问题。下面是它在一个真实项目上的发现。</p>
+<p class="mt-4">我们打造了 Think4Ever 差距分析，这是我们最新的功能，用来发现这个问题。下面是它在一个真实项目上的发现。</p>
 </section>
 
 <section>
@@ -42,12 +42,12 @@ hideThumbnail: true
 <section>
 <h2 class="text-2xl font-bold text-gray-900 mb-4">设计就是约束框架</h2>
 <p>这是“先设计”最有力的论据。没有设计，智能体编码就是临时拼凑：智能体边做边发明界面、数据和流程，而没有人能说出缺了什么，因为没有任何东西定义了应该有什么。</p>
-<p class="mt-4">有了 think4ever 中的设计，“完成”就有了定义。但把设计交给智能体，只是给了它上下文。约束框架还需要一个反馈回路，对照设计衡量代码，并将差距送回去。这正是差距分析所增加的能力。</p>
+<p class="mt-4">有了 Think4Ever 中的设计，“完成”就有了定义。但把设计交给智能体，只是给了它上下文。约束框架还需要一个反馈回路，对照设计衡量代码，并将差距送回去。这正是差距分析所增加的能力。</p>
 </section>
 
 <section>
-<h2 class="text-2xl font-bold text-gray-900 mb-4">介绍 think4ever 差距分析</h2>
-<p>差距分析是我们最新的 think4ever 功能。它展示哪些已经构建、哪些仍然缺失：它将您的 think4ever 设计与项目中的代码进行对比，并为每个部分给出一个百分比。</p>
+<h2 class="text-2xl font-bold text-gray-900 mb-4">介绍 Think4Ever 差距分析</h2>
+<p>差距分析是我们最新的 Think4Ever 功能。它展示哪些已经构建、哪些仍然缺失：它将您的 Think4Ever 设计与项目中的代码进行对比，并为每个部分给出一个百分比。</p>
 <ul class="list-disc pl-6 mt-4 space-y-2">
 <li><strong>设计的每个部分都会评分：</strong>细化到每个字段和按钮的界面、逐步展开的业务流程、数据对象、业务规则、API 端点、角色等等。红色表示基本缺失，橙色表示部分构建，绿色表示已构建。</li>
 <li><strong>每个得分都有理由：</strong>发现了什么、缺少什么，以及代码本身，并标出差距所在。</li>
@@ -60,9 +60,9 @@ hideThumbnail: true
 <h2 class="text-2xl font-bold text-gray-900 mb-4">闭环</h2>
 <p class="rounded-xl bg-[#eaf1ff] px-5 py-4 text-center text-sm font-bold text-[#1b30a7] md:text-base">设计 &rarr; 构建 &rarr; 将代码带回 &rarr; 差距分析 &rarr; 任务 &rarr; 修复 &rarr; 再次检查</p>
 <ol class="list-decimal pl-6 mt-6 space-y-3">
-<li><strong>在 think4ever 中设计：</strong>概念、流程、数据、规则和 UI 界面。</li>
-<li><strong>构建：</strong>通过 MCP 使用 Claude Code，或使用 Cursor、Codex，或 think4ever 智能体。</li>
-<li><strong>将代码带回</strong> think4ever，并对照设计运行差距分析。</li>
+<li><strong>在 Think4Ever 中设计：</strong>概念、流程、数据、规则和 UI 界面。</li>
+<li><strong>构建：</strong>通过 MCP 使用 Claude Code，或使用 Cursor、Codex，或 Think4Ever 智能体。</li>
+<li><strong>将代码带回</strong> Think4Ever，并对照设计运行差距分析。</li>
 <li><strong>根据发现的问题创建</strong>任务列表。</li>
 <li><strong>将任务交给 Claude Code</strong> 修复，然后将修复后的代码带回。</li>
 <li><strong>再次检查</strong>，并不断重复，直到重要的部分都变成绿色。</li>
@@ -72,7 +72,7 @@ hideThumbnail: true
 
 <section>
 <h2 class="text-2xl font-bold text-gray-900 mb-4">实践：一个真实项目的完整周期</h2>
-<p>以下界面来自一个真实的客户项目：一个在 think4ever 中设计、由 Claude Code 通过 MCP 编写代码的制造业 ERP，正经历这一周期。可识别的细节已做模糊处理。</p>
+<p>以下界面来自一个真实的客户项目：一个在 Think4Ever 中设计、由 Claude Code 通过 MCP 编写代码的制造业 ERP，正经历这一周期。可识别的细节已做模糊处理。</p>
 <div class="overflow-x-auto my-8">
 <table class="w-full text-sm text-left border border-gray-200 rounded-lg shadow-sm">
 <thead class="bg-[#eaf1ff] text-[#1b30a7]"><tr><th class="py-3 px-4 font-bold border-b border-gray-200">阶段</th><th class="py-3 px-4 font-bold border-b border-gray-200">首次分析</th><th class="py-3 px-4 font-bold border-b border-gray-200">弥补差距后</th></tr></thead>
@@ -108,18 +108,18 @@ hideThumbnail: true
 <h2 class="text-2xl font-bold text-gray-900 mb-4">核心结论</h2>
 <p>不要让编码智能体来判断它是否构建了您想要的东西。给它一份设计，然后每一次都对照这份设计来衡量代码。</p>
 <p class="mt-4">编码智能体快速而强大，通过 MCP 提供设计会让它们表现得好得多。但即使有完整的上下文，它们也无法可靠地产出预期的应用。设计定义了“完成”的含义，差距分析对其进行衡量，把差距转化为任务，并闭合这个回路，直到代码符合设计。</p>
-<p class="mt-4">在您自己的项目上试用 think4ever 差距分析：<a href="https://think4ever.com/docs/gap_analysis/" target="_blank" rel="noopener noreferrer" class="text-[#1b30a7] hover:underline font-medium">think4ever.com/docs/gap_analysis/</a></p>
+<p class="mt-4">在您自己的项目上试用 Think4Ever 差距分析：<a href="https://think4ever.com/docs/gap_analysis/" target="_blank" rel="noopener noreferrer" class="text-[#1b30a7] hover:underline font-medium">think4ever.com/docs/gap_analysis/</a></p>
 </section>
 
 <section>
 <h2 class="text-2xl font-bold text-gray-900 mb-4">了解更多</h2>
 <ul class="list-disc pl-6 space-y-2">
 <li><a href="https://think4ever.com/docs/gap_analysis/" target="_blank" rel="noopener noreferrer" class="text-[#1b30a7] hover:underline font-medium">差距分析文档</a>：如何运行分析、阅读结果并弥补差距</li>
-<li><a href="/zh/tutorials/how-to-design-in-think/" class="text-[#1b30a7] hover:underline font-medium">教程：在 Think 中设计，在 Claude 中编码</a>：通过 MCP 将 Claude Code 连接到您的 think4ever 设计</li>
+<li><a href="/zh/tutorials/how-to-design-in-think/" class="text-[#1b30a7] hover:underline font-medium">教程：在 Think 中设计，在 Claude 中编码</a>：通过 MCP 将 Claude Code 连接到您的 Think4Ever 设计</li>
 <li><a href="https://think4ever.com/docs/mcp_claude_code/" target="_blank" rel="noopener noreferrer" class="text-[#1b30a7] hover:underline font-medium">Think MCP 与 Claude Code</a>：设置与工具</li>
 <li><a href="/zh/blog/white-paper-think-design-redefining-the-ai-coding-harness-for-enterprise-software-development/" class="text-[#1b30a7] hover:underline font-medium">白皮书：Think Design，重新定义 AI 编码框架</a>：为什么设计就是约束框架</li>
-<li><a href="/zh/blog/architecture-first-agentic-development-with-think4ever/" class="text-[#1b30a7] hover:underline font-medium">借助 think4ever 实现架构优先的智能体开发</a></li>
-<li><a href="/zh/tutorials/design-artifacts-guide/" class="text-[#1b30a7] hover:underline font-medium">让蓝图发挥作用</a>：在整个 SDLC 中使用 think4ever 设计制品</li>
+<li><a href="/zh/blog/architecture-first-agentic-development-with-think4ever/" class="text-[#1b30a7] hover:underline font-medium">借助 Think4Ever 实现架构优先的智能体开发</a></li>
+<li><a href="/zh/tutorials/design-artifacts-guide/" class="text-[#1b30a7] hover:underline font-medium">让蓝图发挥作用</a>：在整个 SDLC 中使用 Think4Ever 设计制品</li>
 </ul>
 </section>
 </div>

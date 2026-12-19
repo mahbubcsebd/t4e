@@ -124,10 +124,6 @@ hideThumbnail: true
 </ol>
 
 <p class="mt-4">Profil yang kuat membantu saat ThinkBrain memberi skor proposal untuk klien. Skor mempertimbangkan profil dan jawaban Anda terhadap kebutuhan pekerjaan.</p>
-
-<blockquote class="border-l-4 border-[#314865] bg-[#314865]/5 py-2 px-6 rounded-r-lg text-gray-900 font-medium not-italic my-6">
-Untuk dikonfirmasi sebelum publikasi: kolom persis di tab My Profile. Rekaman demo tidak menampilkan layar penyiapan profil.
-</blockquote>
 </section>
 
 <div class="h-px bg-gray-100 my-8"></div>

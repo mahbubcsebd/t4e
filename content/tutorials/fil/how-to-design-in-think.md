@@ -86,7 +86,7 @@ hideThumbnail: true
 </figure>
 
 <ol class="list-decimal pl-6 mt-4 space-y-4" start="5">
-<li>I-paste ang command sa terminal mo, o sa Claude Code at hayaan itong patakbuhin. Kinukumpirma ng Claude Code na naidagdag at nakakonekta na ang think4ever MCP server.</li>
+<li>I-paste ang command sa terminal mo, o sa Claude Code at hayaan itong patakbuhin. Kinukumpirma ng Claude Code na naidagdag at nakakonekta na ang Think4Ever MCP server.</li>
 </ol>
 
 <figure class="my-10">
@@ -174,7 +174,7 @@ hideThumbnail: true
 </table>
 </div>
 
-<p class="mt-4">Maaaring gumamit ang Claude Code ng sarili nitong mga pangalan para sa mga ito. Sa demo, tinawag nitong "Develop inside think4ever" (senaryo 1), "Develop locally with me" (senaryo 2) at "Hybrid" (senaryo 3).</p>
+<p class="mt-4">Maaaring gumamit ang Claude Code ng sarili nitong mga pangalan para sa mga ito. Sa demo, tinawag nitong "Develop inside Think4Ever" (senaryo 1), "Develop locally with me" (senaryo 2) at "Hybrid" (senaryo 3).</p>
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
@@ -184,7 +184,7 @@ hideThumbnail: true
 
 <p class="mt-4"><strong>Inirerekomenda: senaryo 3.</strong> Ang Claude Code ang nagko-code sa sarili mong plan, at pinananatili ng Think4Ever ang design, ang naka-host na app at ang database nito sa iisang lugar na pinagsasaluhan ng team mo.</p>
 
-<p class="mt-4">Para sa senaryo 3, itatanong ng Claude Code kung <strong>paano bubuuin ang code sa loob ng Think4Ever</strong>. Piliin ang <strong>I write it into think4ever</strong>. Isusulat na ng Claude Code ang bawat file nang direkta sa Think4Ever workspace mo. Ibinibigay naman ng ibang pagpipilian ang pagko-code sa mga Think4Ever agent, na senaryo 1 at gumagamit ng mga AI credit ng Think4Ever.</p>
+<p class="mt-4">Para sa senaryo 3, itatanong ng Claude Code kung <strong>paano bubuuin ang code sa loob ng Think4Ever</strong>. Piliin ang <strong>I write it into Think4Ever</strong>. Isusulat na ng Claude Code ang bawat file nang direkta sa Think4Ever workspace mo. Ibinibigay naman ng ibang pagpipilian ang pagko-code sa mga Think4Ever agent, na senaryo 1 at gumagamit ng mga AI credit ng Think4Ever.</p>
 
 <p class="mt-4">Kung nagsimulang magsulat ng mga file nang lokal ang Claude Code, sabihin ditong <em>"not locally"</em>. Itatanong nito kung buburahin ang lokal na scaffold at lilipat sa pagsusulat sa Think4Ever.</p>
 

@@ -111,12 +111,12 @@
     "startFree": "Počnite besplatno",
     "docsMenu": {
       "onboardingTitle": "Uvođenje korisnika",
-      "onboardingDesc": "1 - Započnite s Think4ever.",
-      "designerTitle": "Think4ever Designer",
+      "onboardingDesc": "1 - Započnite s Think4Ever.",
+      "designerTitle": "Think4Ever Designer",
       "designerDesc": "7 - Naučite mapirati sustave.",
       "workspaceTitle": "Radni prostor korisnika",
       "workspaceDesc": "2 - Upravljanje radnim prostorom",
-      "developerTitle": "Think4ever Developer",
+      "developerTitle": "Think4Ever Developer",
       "developerDesc": "8 - Tehnički vodič za developere.",
       "createProjectTitle": "Izrada novog projekta",
       "createProjectDesc": "3 - Izradite svoj novi projekt.",
@@ -128,7 +128,7 @@
       "apiDesc": "11 - Programatski upravljajte tokenima.",
       "productionHardeningTitle": "Jačanje sigurnosti za produkciju",
       "productionHardeningDesc": "5 - Procijenite spremnost projekta za produkciju.",
-      "portalTitle": "Think4ever Portal",
+      "portalTitle": "Think4Ever Portal",
       "portalDesc": "12 - Upravljajte nadzornom pločom tima",
       "marketplaceTitle": "Marketplace",
       "marketplaceDesc": "6 - Pronađite freelancere, zaposlite ili budite zaposleni.",
@@ -183,11 +183,11 @@
       },
       "moveRocketApp": {
         "title": "Prebacite svoju Rocket aplikaciju na Think4Ever",
-        "desc": "Donesite svoj Rocket kod i objavite ga prije 31. prosinca"
+        "desc": "Donesite svoj Rocket kod i objavite ga prije 2026-12-31"
       },
       "moveAnythingApp": {
         "title": "Prebacite svoju Anything aplikaciju na Think4Ever",
-        "desc": "Donesite svoju Anything aplikaciju i njezine Postgres zapise"
+        "desc": "Donesite svoju Anything aplikaciju i njezine Postgres zapise prije 2027-01-04"
       },
       "postQuantumMigration": {
         "title": "Migracija na postkvantnu sigurnost",
@@ -203,6 +203,7 @@
     "titlePrefix": "Razumite sustav. ",
     "titleHighlight": "Mijenjajte ga s povjerenjem.",
     "subtitle": "Pretvorite bazu koda u zajedničku, pregledivu kartu sustava u nekoliko minuta – a zatim svaku promjenu držite usklađenom s poslovnom namjerom.",
+    "intro": "Živi nacrt je arhitektonski dijagram i specifikacija vašeg softvera na jednom mjestu. Vaš tim ga pregledava, a agenti za kodiranje grade na temelju njega. To je razvoj vođen specifikacijama: dogovorite što sustav mora raditi, pa tek onda napišite kod.",
     "ctaPrimary": "Analizirajte projekt →",
     "ctaSecondary": "Pogledajte demo ↗",
     "micro": "Bez kreditne kartice · Zadržite svoje postojeće alate za kodiranje",
@@ -213,7 +214,7 @@
     "cardOneBlueprintTag": "ŽIVI NACRT",
     "cardOneBlueprintName": "Povezani sustav",
     "cardTwoBadge": "DIZAJN → KOD",
-    "cardTwoTitle": "Gradite sustave vjerne poslovnoj namjeri.",
+    "cardTwoTitle": "Razvoj vođen specifikacijama, vjeran poslovnoj namjeri.",
     "cardTwoIntentTag": "ODOBRENI CILJ",
     "cardTwoIntentName": "Povrati ostaju provjerljivi i vidljivi kupcu.",
     "cardTwoImplTag": "IMPLEMENTACIJA",
@@ -260,7 +261,8 @@
     "persp4Title": "Servisi, API-ji i tokovi informacija",
     "centerTag": "ŽIVI NACRT",
     "centerTitle": "Zajednički kontekst koji ostaje uz sustav.",
-    "titleHighlight": "Svaka perspektiva.",
+    "titleHighlight": "Svaka perspektiva."
+,
     "carousel": [
       { "title": "Zasloni i navigacija", "description": "Svi zasloni vaše aplikacije na jednoj vizualnoj karti, s putovima navigacije među njima. Kasnije kliknite bilo koji zaslon kako biste ga doradili ili oblikovali njegovo sučelje." },
       { "title": "Poslovni tokovi", "description": "Tokovi korak po korak koji prikazuju kako se posao kreće kroz vašu aplikaciju (rezervacije, odobrenja, eskalacije), kako bi se svi složili oko procesa prije izrade." },
@@ -371,7 +373,7 @@
     "heroMicro": "Bez kreditne kartice · Zadržite svoj editor, stack i alate za kodiranje",
     "twoWaysEyebrow": "Dva ulaza",
     "twoWaysTitle": "Krenite od koda ili od namjere.",
-    "twoWaysSubtitle": "Oba puta vode do jednog živog nacrta: zajedničkog konteksta za ljude i agente za kodiranje.",
+    "twoWaysSubtitle": "Oba puta vode do jednog živog nacrta: arhitektonskog dijagrama i specifikacije vašeg sustava na jednom mjestu, koje dijele ljudi i agenti za kodiranje.",
     "explorePath1": "Istražite Kod → Dizajn",
     "explorePath2": "Istražite Dizajn → Kod",
     "path1Tag": "Kod → Dizajn",
@@ -416,13 +418,13 @@
     "metaTitle": "Vizualizirajte bilo koju bazu koda: arhitektura iz koda | Think4Ever",
     "metaDesc": "Uvezite repozitorij i dobijte uvijek aktualnu kartu arhitekture, ovisnosti, tijekova rada i poslovnih pravila. Razumite bilo koju bazu koda u nekoliko minuta.",
     "heroEyebrow": "Kod → Dizajn",
-    "heroTitlePrefix": "Razumite i vizualizirajte bilo koju bazu koda ",
+    "heroTitlePrefix": "Vizualizirajte bilo koju bazu koda dijagramima arhitekture ",
     "heroTitleHighlight": "u nekoliko minuta.",
-    "heroSubtitle": "Pretvorite datoteke u zajedničku kartu sustava – arhitekturu, tijekove rada, ovisnosti i poslovna pravila – prije nego itko promijeni kod.",
+    "heroSubtitle": "Pretvorite svoj kod u dijagrame arhitekture, zajedno s kartom njegovih tijekova rada, ovisnosti i poslovnih pravila. Vaš tim može pregledati cijeli sustav prije nego što itko promijeni kod.",
     "heroCtaPrimary": "Počnite besplatno →",
     "heroCtaSecondary": "Pogledajte demo proizvoda ↗",
     "seeSystemEyebrow": "Vidite sustav",
-    "seeSystemTitle": "Vidite sustav – a ne još jedan sažetak koda.",
+    "seeSystemTitle": "Dijagrami arhitekture cijelog sustava, a ne još jedan sažetak koda.",
     "seeSystemSubtitle": "Think4Ever povezuje strukturu i ponašanje raspršeno po repozitoriju u jedan model koji se može pregledati.",
     "seeSystemLinkText": "Saznajte što bi dobra vizualizacija baze koda trebala prikazati",
     "seeSystemList": [
@@ -458,9 +460,9 @@
     "metaTitle": "Razvoj vođen specifikacijom za Claude Code, Codex i Cursor | Think4Ever",
     "metaDesc": "Pretvorite odobrenu poslovnu namjeru u živu specifikaciju, a zatim gradite u Think4Everu ili sa svojim agentom za kodiranje putem Think MCP-a.",
     "heroEyebrow": "Dizajn → Kod",
-    "heroTitlePrefix": "Pretvorite odobrenu namjeru u ",
+    "heroTitlePrefix": "Razvoj vođen specifikacijama: pretvorite odobrenu namjeru u ",
     "heroTitleHighlight": "koherentnu implementaciju.",
-    "heroSubtitle": "Definirajte što mora biti istina, pregledajte to s ljudima koji su za to odgovorni, a zatim gradite uz zajednički kontekst.",
+    "heroSubtitle": "Razvoj vođen specifikacijama znači da se dogovorite što softver mora raditi prije nego što napišete kod. U Think4Everu definirate pravila i pregledavate ih s ljudima koji za njih odgovaraju. Zatim gradite uz Claude Code, Codex, Cursor ili drugog agenta za kodiranje kompatibilnog s MCP-om.",
     "heroCtaPrimary": "Počnite besplatno →",
     "heroCtaSecondary": "Pogledajte demo proizvoda ↗",
     "coherenceEyebrow": "Koherentnost",
@@ -497,6 +499,7 @@
     "heroCtaSecondary": "Pogledajte vodiče za integraciju ↗",
     "chooseEyebrow": "Odaberite vezu",
     "chooseTitle": "Kontekst treba nadživjeti sesiju agenta.",
+    "guidesTitle": "Vodiči za postavljanje",
     "card1Tag": "Think MCP",
     "card1Title": "Kontekst sustava putem MCP-a",
     "card1Desc": "Izložite pregledani nacrt podržanim MCP klijentima prije nego što planiraju ili mijenjaju kod.",
@@ -1121,6 +1124,18 @@
       {
         "q": "Kako procijeniti sigurnosne zahtjeve i zahtjeve za implementaciju?",
         "a": "Pristup repozitoriju, tokovi podataka prema pružateljima modela i zahtjevi za implementaciju razlikuju se ovisno o okruženju. Za pojedinosti za poduzeća pogledajte pregled Povjerenja i sigurnosti."
+      },
+      {
+        "q": "Koliko košta Think4Ever?",
+        "a": "Nema pretplate. Počinjete besplatno i kredite kupujete u paketima samo kad vam trebaju: paketi Think New koštaju od $25 do $100, a paketi Think Big od $180 do $960. Svaki projekt koji zadržite troši 90 kredita mjesečno, a rad umjetne inteligencije troši kredite prema korištenju. Think Blue se cijeni za svaku organizaciju zasebno.",
+        "href": "/price/",
+        "linkText": "Pogledajte cijene i planove"
+      },
+      {
+        "q": "Što uključuje besplatni plan?",
+        "a": "Think Free košta $0. Uključuje 500 kredita, dodijeljenih jednom, i jedan projekt, a vlastiti AI ključ donosite vi. Kad vam treba više, prijeđite na Think New (1 korisnik, do 10 projekata) ili Think Big (do 25 korisnika i 25 projekata).",
+        "href": "/price/",
+        "linkText": "Pogledajte cijene i planove"
       }
     ],
     "ctaTitle": "Počnite s jednim stvarnim projektom.",
@@ -1834,12 +1849,12 @@
     "note": "Besplatan plan s 500 kredita. Bez kreditne kartice."
   },
   "whatsNewPage": {
-    "metaTitle": "Što je novo u think4ever | Think4Ever",
-    "metaDesc": "Sve što je think4ever naučio od rujna 2025., mjesec po mjesec: 202 nove značajke za planiranje, dizajn, izradu i dijeljenje softvera uz AI.",
+    "metaTitle": "Što je novo u Think4Ever | Think4Ever",
+    "metaDesc": "Sve što je Think4Ever naučio od rujna 2025., mjesec po mjesec: 202 nove značajke za planiranje, dizajn, izradu i dijeljenje softvera uz AI.",
     "eyebrow": "Rujan 2025. – prosinac 2026.",
     "titleLine1": "Što je novo",
     "titleLine2Prefix": "u ",
-    "lead": "Već ste isprobali think4ever? Evo svega što je od tada naučio, mjesec po mjesec, jednostavnim riječima.",
+    "lead": "Već ste isprobali Think4Ever? Evo svega što je od tada naučio, mjesec po mjesec, jednostavnim riječima.",
     "seeLatest": "Pogledajte najnovije",
     "downloadPdf": "Preuzmite kao PDF",
     "chartAria": "Nove značajke po mjesecu",

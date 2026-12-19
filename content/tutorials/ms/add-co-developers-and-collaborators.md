@@ -23,6 +23,8 @@ hideThumbnail: true
 </ul>
 
 <p class="mt-4">Gunakan pengguna syarikat untuk pasukan Anda sendiri: pembangun, pereka, penguji dan penganalisis perniagaan. Untuk mengambil bakat luar, gunakan <a href="/ms/marketplaces/" class="text-blue-600 hover:underline">Think4Ever Marketplace</a>. Pekerja bebas yang menerima kontrak Marketplace ditambah secara automatik ke senarai pengguna yang sama, dengan peranan dan projek yang ditetapkan dalam kontrak.</p>
+
+<p class="mt-4"><strong>Had pelan.</strong> Think New termasuk satu pengguna. Untuk menambah pengguna syarikat, anda memerlukan Think Big.</p>
 </section>
 
 <section>
@@ -149,7 +151,7 @@ hideThumbnail: true
   <li><strong>Username</strong> (wajib)</li>
   <li><strong>Email</strong> (wajib)</li>
   <li><strong>First Name</strong> dan <strong>Last Name</strong></li>
-  <li><strong>Password</strong> (wajib untuk pengguna baharu). Kongsikannya dengan orang itu secara selamat. Mereka tidak boleh mengubahnya sendiri.</li>
+  <li><strong>Password</strong>: anda tidak perlu menetapkannya. Ahli baharu menerima e-mel alu-aluan dan memilih sendiri kata laluan semasa log masuk pertama.</li>
   <li><strong>Active</strong>: biarkan bertanda supaya mereka boleh log masuk</li>
   </ul>
 </li>
@@ -192,7 +194,7 @@ hideThumbnail: true
 </div>
 </figure>
 
-<p class="mt-4">Dalam dialog yang sama, Anda juga boleh menukar peranan mereka atau menetapkan kata laluan baharu. Biarkan kata laluan kosong untuk mengekalkan yang sedia ada.</p>
+<p class="mt-4">Dalam dialog yang sama, anda juga boleh menukar peranan mereka.</p>
 
 <p class="mt-4">Pengguna kini melihat projek tersebut, serta mana-mana projek yang mereka cipta sendiri, dan boleh bekerja di dalamnya dengan kebenaran peranan mereka.</p>
 
@@ -209,7 +211,7 @@ hideThumbnail: true
 <section>
 <h2 class="text-2xl font-bold text-gray-900 mb-4">Apa yang dilihat pengguna baharu</h2>
 <ul class="list-disc pl-6 mt-4 space-y-2">
-<li><strong>Log masuk sendiri.</strong> Mereka log masuk di <a href="https://portal.think4ever.com" class="text-blue-600 hover:underline">portal.think4ever.com</a>, tempat yang sama dengan setiap pengguna Think4Ever, dengan nama pengguna dan kata laluan yang Anda tetapkan. Mereka tidak boleh menukar kata laluan sendiri. Untuk memberi mereka yang baharu, edit pengguna dan masukkan kata laluan baharu. Akaun mereka berasingan daripada akaun Anda, tetapi berada di bawah akaun syarikat Anda.</li>
+<li><strong>Log masuk sendiri.</strong> Mereka menerima e-mel alu-aluan, kemudian log masuk di <a href="https://portal.think4ever.com" class="text-blue-600 hover:underline">portal.think4ever.com</a>, tempat yang sama seperti semua pengguna Think4Ever, dengan nama pengguna dan kata laluan yang dipilih semasa log masuk pertama. Akaun mereka berasingan daripada akaun anda, tetapi berada di bawah akaun syarikat anda.</li>
 <li><strong>Hanya projek mereka.</strong> Senarai projek mereka hanya menunjukkan projek yang Anda beri akses dan mana-mana yang mereka cipta sendiri.</li>
 <li><strong>Hanya kebenaran mereka.</strong> Ciri di luar peranan mereka tidak tersedia kepada mereka.</li>
 <li><strong>Kredit Anda.</strong> Kerja yang mereka lakukan dengan Think4Ever AI menggunakan kredit akaun Anda.</li>
@@ -287,7 +289,7 @@ hideThumbnail: true
 </span>
 </summary>
 <div class="p-4 text-gray-600 border-t border-gray-100">
-<p>Tidak. Hanya pemilik akaun yang boleh menetapkannya. Untuk menukarnya, edit pengguna pada <strong>Company Users</strong> dan masukkan kata laluan baharu.</p>
+<p>Ya. Ahli baharu memilih sendiri kata laluan semasa log masuk pertama. Jika terlupa kemudian, mereka boleh menetapkannya semula dengan kod yang dihantar melalui e-mel.</p>
 </div>
 </details>
 </div>

@@ -124,10 +124,6 @@ hideThumbnail: true
 </ol>
 
 <p class="mt-4">Profil yang kukuh membantu apabila ThinkBrain menskor cadangan untuk klien. Skor itu menimbang profil dan jawapan Anda berbanding keperluan kerja.</p>
-
-<blockquote class="border-l-4 border-[#314865] bg-[#314865]/5 py-2 px-6 rounded-r-lg text-gray-900 font-medium not-italic my-6">
-Untuk disahkan sebelum diterbitkan: medan tepat pada tab My Profile. Rakaman demo tidak menunjukkan skrin persediaan profil.
-</blockquote>
 </section>
 
 <div class="h-px bg-gray-100 my-8"></div>

@@ -22,7 +22,7 @@ export default async function DesignToCodePage({ params }) {
         <DesignToCodeHero />
         <CoherencePrompt />
         <ReviewedHandoff />
-        <PersistentContextSection />
+        <PersistentContextSection lang={lang} />
         <CtaSection />
       </main>
       <Footer />

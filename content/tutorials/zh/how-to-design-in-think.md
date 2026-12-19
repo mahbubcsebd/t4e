@@ -86,7 +86,7 @@ hideThumbnail: true
 </figure>
 
 <ol class="list-decimal pl-6 mt-4 space-y-4" start="5">
-<li>将该命令粘贴到终端，或粘贴到 Claude Code 中让它来运行。Claude Code 会确认 think4ever MCP 服务器已添加并已连接。</li>
+<li>将该命令粘贴到终端，或粘贴到 Claude Code 中让它来运行。Claude Code 会确认 Think4Ever MCP 服务器已添加并已连接。</li>
 </ol>
 
 <figure class="my-10">
@@ -174,7 +174,7 @@ hideThumbnail: true
 </table>
 </div>
 
-<p class="mt-4">Claude Code 可能对这些情形使用自己的名称。在演示中，它分别称之为“Develop inside think4ever”（情形 1）、“Develop locally with me”（情形 2）和“Hybrid”（情形 3）。</p>
+<p class="mt-4">Claude Code 可能对这些情形使用自己的名称。在演示中，它分别称之为“Develop inside Think4Ever”（情形 1）、“Develop locally with me”（情形 2）和“Hybrid”（情形 3）。</p>
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
@@ -184,7 +184,7 @@ hideThumbnail: true
 
 <p class="mt-4"><strong>推荐：情形 3。</strong>Claude Code 使用您自己的套餐完成编码，而 Think4Ever 把设计、托管的应用及其数据库集中保存在团队共享的同一处。</p>
 
-<p class="mt-4">对于情形 3，Claude Code 接着会询问<strong>代码应如何在 Think4Ever 内构建</strong>。请选择 <strong>I write it into think4ever</strong>。随后 Claude Code 会把每个文件直接写入您的 Think4Ever 工作区。其他选项则把编码交给 Think4Ever 智能体，即情形 1，并会消耗 Think4Ever AI 积分。</p>
+<p class="mt-4">对于情形 3，Claude Code 接着会询问<strong>代码应如何在 Think4Ever 内构建</strong>。请选择 <strong>I write it into Think4Ever</strong>。随后 Claude Code 会把每个文件直接写入您的 Think4Ever 工作区。其他选项则把编码交给 Think4Ever 智能体，即情形 1，并会消耗 Think4Ever AI 积分。</p>
 
 <p class="mt-4">如果 Claude Code 仍然在本地写入文件，请告诉它 <em>“不要在本地”</em>。它会询问是否删除本地脚手架，然后切换为写入 Think4Ever。</p>
 

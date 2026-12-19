@@ -23,6 +23,8 @@ hideThumbnail: true
 </ul>
 
 <p class="mt-4">Folosiți utilizatorii companiei pentru propria echipă: dezvoltatori, designeri, testeri și analiști de business. Pentru a angaja talente din exterior, folosiți <a href="/ro/marketplaces/" class="text-blue-600 hover:underline">Think4Ever Marketplace</a>. Un freelancer care acceptă un contract din Marketplace este adăugat automat în aceeași listă de utilizatori, cu rolul și proiectele stabilite în contract.</p>
+
+<p class="mt-4"><strong>Limita planului.</strong> Think New include un singur utilizator. Pentru a adăuga utilizatori ai companiei aveți nevoie de Think Big.</p>
 </section>
 
 <section>
@@ -149,7 +151,7 @@ hideThumbnail: true
   <li><strong>Username</strong> (obligatoriu)</li>
   <li><strong>Email</strong> (obligatoriu)</li>
   <li><strong>First Name</strong> și <strong>Last Name</strong></li>
-  <li><strong>Password</strong> (obligatoriu pentru utilizatorii noi). Transmiteți-o persoanei în siguranță. Aceasta nu și-o poate schimba singură.</li>
+  <li><strong>Password</strong>: nu trebuie să setați una. Membrul nou primește un e-mail de bun venit și își alege singur parola la prima autentificare.</li>
   <li><strong>Active</strong>: lăsați bifat pentru ca persoana să se poată autentifica</li>
   </ul>
 </li>
@@ -192,7 +194,7 @@ hideThumbnail: true
 </div>
 </figure>
 
-<p class="mt-4">În același dialog puteți și să schimbați rolurile sau să setați o parolă nouă. Lăsați parola goală pentru a o păstra pe cea curentă.</p>
+<p class="mt-4">În aceeași fereastră puteți modifica și rolurile utilizatorului.</p>
 
 <p class="mt-4">Utilizatorul vede acum acele proiecte, plus pe cele pe care le creează singur, și poate lucra în ele cu permisiunile rolurilor sale.</p>
 
@@ -209,7 +211,7 @@ hideThumbnail: true
 <section>
 <h2 class="text-2xl font-bold text-gray-900 mb-4">Ce vede noul utilizator</h2>
 <ul class="list-disc pl-6 mt-4 space-y-2">
-<li><strong>Propria autentificare.</strong> Se autentifică la <a href="https://portal.think4ever.com" class="text-blue-600 hover:underline">portal.think4ever.com</a>, același loc ca pentru orice utilizator Think4Ever, cu numele de utilizator și parola pe care le-ați setat dumneavoastră. Nu își poate schimba singur parola. Pentru a-i da una nouă, editați utilizatorul și introduceți o parolă nouă. Contul lui este separat de al dumneavoastră, dar se află sub contul companiei dumneavoastră.</li>
+<li><strong>Propria autentificare.</strong> Acesta primește un e-mail de bun venit, apoi se autentifică la <a href="https://portal.think4ever.com" class="text-blue-600 hover:underline">portal.think4ever.com</a>, același loc ca orice utilizator Think4Ever, cu numele de utilizator și parola aleasă la prima autentificare. Contul lui este separat de al dumneavoastră, dar se află sub contul companiei dumneavoastră.</li>
 <li><strong>Doar proiectele lui.</strong> Lista lui de proiecte arată doar proiectele pe care le-ați acordat și pe cele pe care le creează singur.</li>
 <li><strong>Doar permisiunile lui.</strong> Funcțiile din afara rolurilor lui nu îi sunt disponibile.</li>
 <li><strong>Creditele dumneavoastră.</strong> Munca pe care o face cu AI-ul Think4Ever folosește creditele contului dumneavoastră.</li>
@@ -287,7 +289,7 @@ hideThumbnail: true
 </span>
 </summary>
 <div class="p-4 text-gray-600 border-t border-gray-100">
-<p>Nu. Doar proprietarul contului o poate seta. Pentru a o schimba, editați utilizatorul în <strong>Company Users</strong> și introduceți o parolă nouă.</p>
+<p>Da. Un membru nou își alege singur parola la prima autentificare. Dacă o uită ulterior, o poate reseta cu un cod trimis prin e-mail.</p>
 </div>
 </details>
 </div>

@@ -272,7 +272,7 @@ hideThumbnail: true
 
 <ol class="list-decimal pl-6 mt-4 space-y-4">
 <li><strong>Dev Mode</strong> बटन दबाएँ।</li>
-<li><strong>What's next?</strong> विंडो में <strong>Develop the app</strong> दबाएँ और <strong>think4ever Agents</strong> चुनें। आप Think MCP Server के ज़रिए डिज़ाइन Claude Code, Cursor या Codex को भी दे सकते हैं।</li>
+<li><strong>What's next?</strong> विंडो में <strong>Develop the app</strong> दबाएँ और <strong>Think4Ever Agents</strong> चुनें। आप Think MCP Server के ज़रिए डिज़ाइन Claude Code, Cursor या Codex को भी दे सकते हैं।</li>
 </ol>
 
 <figure class="my-10">
@@ -549,7 +549,7 @@ hideThumbnail: true
 </span>
 </summary>
 <div class="p-4 text-gray-600 border-t border-gray-100">
-<p>कोई प्लैटफ़ॉर्म शुल्क नहीं है। Think Free $0 का है और उसमें 500 क्रेडिट, एक प्रोजेक्ट शामिल हैं, और आप अपनी AI की लाते हैं। अगर आप एक से ज़्यादा ऐप ले जाते हैं, तो Think New क्रेडिट पैक 500 क्रेडिट के लिए $25 से शुरू होते हैं, असीमित प्रोजेक्ट के साथ, और आप सिर्फ़ उतना भरते हैं जितना इस्तेमाल करते हैं।</p>
+<p>कोई प्लैटफ़ॉर्म शुल्क नहीं है। Think Free $0 का है और उसमें 500 क्रेडिट, एक प्रोजेक्ट शामिल हैं, और आप अपनी AI की लाते हैं। अगर आप एक से ज़्यादा ऐप ले जाते हैं, तो Think New क्रेडिट पैक 500 क्रेडिट के लिए $25 से शुरू होते हैं, अधिकतम 10 प्रोजेक्ट के साथ, और आप सिर्फ़ उतना भरते हैं जितना इस्तेमाल करते हैं।</p>
 </div>
 </details>
 

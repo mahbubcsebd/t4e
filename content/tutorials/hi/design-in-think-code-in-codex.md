@@ -155,8 +155,8 @@ args = [
 </div>
 
 <ol class="list-decimal pl-6 mt-4 space-y-4" start="4">
-<li>फ़ाइल सेव करें और Codex को रीस्टार्ट करें। think4ever टूल्स नए सेशन में लोड हो जाते हैं।</li>
-<li>कनेक्शन जाँचें: Codex से अपने think4ever टूल्स की सूची बताने को कहें, या अपना सक्रिय प्रोजेक्ट बताने को।</li>
+<li>फ़ाइल सेव करें और Codex को रीस्टार्ट करें। Think4Ever टूल्स नए सेशन में लोड हो जाते हैं।</li>
+<li>कनेक्शन जाँचें: Codex से अपने Think4Ever टूल्स की सूची बताने को कहें, या अपना सक्रिय प्रोजेक्ट बताने को।</li>
 </ol>
 
 <figure class="my-10">
@@ -243,7 +243,7 @@ args = [
 <section>
 <h2 class="text-2xl font-bold text-gray-900 mb-4">समस्या निवारण</h2>
 
-<p class="mt-4"><strong>Codex को think4ever टूल्स नहीं दिखते।</strong> <code>config.toml</code> बदलने के बाद Codex को रीस्टार्ट करें। अगर ब्रिज शुरू नहीं होता, तो जाँचें कि Node.js और npx इंस्टॉल हैं।</p>
+<p class="mt-4"><strong>Codex को Think4Ever टूल्स नहीं दिखते।</strong> <code>config.toml</code> बदलने के बाद Codex को रीस्टार्ट करें। अगर ब्रिज शुरू नहीं होता, तो जाँचें कि Node.js और npx इंस्टॉल हैं।</p>
 
 <p class="mt-4"><strong>ऑथेंटिकेशन त्रुटियाँ।</strong> Think4Ever में नया टोकन बनाएँ, <code>config.toml</code> में पुराने की जगह उसे डालें और Codex को रीस्टार्ट करें। जो भी टोकन उजागर हुआ हो, उसे रद्द करें।</p>
 

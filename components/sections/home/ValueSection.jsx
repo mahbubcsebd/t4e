@@ -1,8 +1,6 @@
-"use client";
-
 import CodingToolPills from "@/components/ui/CodingToolPills";
 import SectionCard from "@/components/layout/SectionCard";
-import { useLanguage } from "@/context/LanguageContext";
+import { getServerT } from "@/lib/i18n/serverT";
 import {
   CheckCircle2,
   Database,
@@ -19,8 +17,8 @@ import {
   ToggleLeft,
 } from "lucide-react";
 
-export default function ValueSection() {
-  const { t } = useLanguage();
+export default function ValueSection({ lang = "en" }) {
+  const t = getServerT(lang);
 
   return (
     <section className="py-6 md:py-8 lg:py-12 ">

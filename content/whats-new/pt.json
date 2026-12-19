@@ -639,7 +639,7 @@
         {
           "category": "Build",
           "title": "Construa conosco ou com sua ferramenta",
-          "description": "Clique em Build e escolha: agentes think4ever, ou Claude Code, Cursor, Codex e outras seis ferramentas que leem seu design.",
+          "description": "Clique em Build e escolha: agentes Think4Ever, ou Claude Code, Cursor, Codex e outras seis ferramentas que leem seu design.",
           "links": [
             "mcp",
             "bOneSpec"
@@ -756,7 +756,7 @@
         },
         {
           "category": "App",
-          "title": "App think4ever para Windows e Android",
+          "title": "App Think4Ever para Windows e Android",
           "description": "Projetos, tela de conceitos, requisitos, prévias de UI, Sidekick e espaço de desenvolvimento em um aplicativo nativo.",
           "links": [
             "apps"

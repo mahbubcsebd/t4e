@@ -102,7 +102,7 @@ image: "/images/blog/ideas-integrated-systems-thumbnail.jpg"
 <div class="h-px bg-gray-100 my-8"></div>
 
 <section>
-<h2 class="text-2xl font-bold text-gray-900 mb-4">6. Étude de cas : banque numérique et réseaux de paiement</h2>
+<h2 class="text-2xl font-bold text-gray-900 mb-4">6. Étude de cas : plateforme de polices et de sinistres d'assurance</h2>
 <p><strong>Le défi :</strong> une compagnie d'assurance mondiale construisant une application complète destinée aux clients pour l'émission de polices et le traitement des sinistres dans plusieurs pays.</p>
 
 <h3 class="text-xl font-bold text-gray-900 mt-8 mb-4">L'approche Think4Ever :</h3>

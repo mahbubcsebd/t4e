@@ -104,7 +104,7 @@ image: "/images/blog/ideas-integrated-systems-thumbnail.jpg"
 <div class="h-px bg-gray-100 my-8"></div>
 
 <section>
-<h2 class="text-2xl font-bold text-gray-900 mb-4">6. Դեպքի ուսումնասիրություն. թվային բանկինգ և վճարային ցանցեր</h2>
+<h2 class="text-2xl font-bold text-gray-900 mb-4">6. Դեպքի ուսումնասիրություն. ապահովագրական պոլիսների և հայցերի հարթակ</h2>
 <p><strong>Մարտահրավերը.</strong> Համաշխարհային ապահովագրական ընկերություն, որը կառուցում էր համապարփակ, հաճախորդին ուղղված քաղաքականությունների գեներացման և պահանջների մշակման հավելված՝ բազմաթիվ երկրներում ապահովագրական բիզնեսն աջակցելու համար։</p>
 
 <h3 class="text-xl font-bold text-gray-900 mt-8 mb-4">Think4Ever-ի մոտեցումը՝</h3>

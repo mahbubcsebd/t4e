@@ -272,7 +272,7 @@ hideThumbnail: true
 
 <ol class="list-decimal pl-6 mt-4 space-y-4">
 <li>Натисніть кнопку <strong>Dev Mode</strong>.</li>
-<li>У вікні <strong>What's next?</strong> натисніть <strong>Develop the app</strong> і оберіть <strong>think4ever Agents</strong>. Ви також можете передати дизайн у Claude Code, Cursor або Codex через Think MCP Server.</li>
+<li>У вікні <strong>What's next?</strong> натисніть <strong>Develop the app</strong> і оберіть <strong>Think4Ever Agents</strong>. Ви також можете передати дизайн у Claude Code, Cursor або Codex через Think MCP Server.</li>
 </ol>
 
 <figure class="my-10">
@@ -549,7 +549,7 @@ hideThumbnail: true
 </span>
 </summary>
 <div class="p-4 text-gray-600 border-t border-gray-100">
-<p>Плати за платформу немає. Think Free коштує $0 і містить 500 кредитів та один проєкт, а свій ключ ШІ ви приносите самі. Якщо ви переносите більше одного застосунку, пакети кредитів Think New починаються від $25 за 500 кредитів, з необмеженою кількістю проєктів, і ви платите лише за те, що використовуєте.</p>
+<p>Плати за платформу немає. Think Free коштує $0 і містить 500 кредитів та один проєкт, а свій ключ ШІ ви приносите самі. Якщо ви переносите більше одного застосунку, пакети кредитів Think New починаються від $25 за 500 кредитів, з кількістю проєктів до 10, і ви платите лише за те, що використовуєте.</p>
 </div>
 </details>
 

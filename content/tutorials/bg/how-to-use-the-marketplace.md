@@ -124,10 +124,6 @@ hideThumbnail: true
 </ol>
 
 <p class="mt-4">Силният профил помага, когато ThinkBrain оценява предложенията за даден клиент. Оценката сравнява Вашия профил и отговорите Ви с изискванията по обявата.</p>
-
-<blockquote class="border-l-4 border-[#314865] bg-[#314865]/5 py-2 px-6 rounded-r-lg text-gray-900 font-medium not-italic my-6">
-Да се потвърди преди публикуване: точните полета в раздела My Profile. Демо записът не показва екрана за настройка на профила.
-</blockquote>
 </section>
 
 <div class="h-px bg-gray-100 my-8"></div>

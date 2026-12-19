@@ -87,7 +87,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 <p>Entwickler verlieren nicht mehr die ersten 20 Minuten jeder Coding-Sitzung damit, ihrem Chat-Assistenten Datenmodelle, Endpunkte oder Designregeln erneut zu erklären. Der Client ruft diese Parameter beim Start programmatisch ab.</p>
 <div class="bg-blue-50/50 border-l-4 border-primary p-4 rounded-r-xl my-4">
 <span class="block text-[10px] font-bold text-primary uppercase tracking-wider mb-1">Standard-Prompt-Muster für Client-Interoperabilität</span>
-<p class="text-sm italic text-gray-700">„Lade meinen Projektkontext aus think4ever – Konzept, Datenobjekte, API-Verträge und Designregeln –, statt mich um eine Beschreibung zu bitten.“</p>
+<p class="text-sm italic text-gray-700">„Lade meinen Projektkontext aus Think4Ever – Konzept, Datenobjekte, API-Verträge und Designregeln –, statt mich um eine Beschreibung zu bitten.“</p>
 </div>
 </div>
 
@@ -123,7 +123,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 <p>Produktwissen bleibt zentral in Think4Ever gebündelt, statt über getrennte Chatverläufe verschiedener Anbieter verstreut zu sein. Entwicklungsteams können ihren Agenten-Stack mitten im Projekt wechseln, ohne Kontext oder Tempo zu verlieren.</p>
 <div class="bg-blue-50/50 border-l-4 border-primary p-4 rounded-r-xl my-4">
 <span class="block text-[10px] font-bold text-primary uppercase tracking-wider mb-1">Standard-Prompt-Muster für Client-Interoperabilität</span>
-<p class="text-sm italic text-gray-700">„Du bist neu in diesem Projekt – lies alles in think4ever und setze genau dort fort, wo der vorherige Agent aufgehört hat.“</p>
+<p class="text-sm italic text-gray-700">„Du bist neu in diesem Projekt – lies alles in Think4Ever und setze genau dort fort, wo der vorherige Agent aufgehört hat.“</p>
 </div>
 </div>
 </div>
@@ -321,7 +321,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 <h2 class="text-2xl font-bold text-gray-900 mb-4">Mehr erfahren</h2>
 <p>Um die Plattform näher kennenzulernen, bieten die folgenden Think4Ever-Ressourcen einen hilfreichen Einstieg zu Produktinformationen, Dokumentation und dem direkten Kontakt mit unserem Team.</p>
 <ul class="list-disc pl-5 space-y-3 mt-4">
-<li><strong><a href="https://portal.think4ever.com" class="text-primary hover:underline">Early Access sichern</a></strong> – Kostenlose Testphase und Monatsabonnement.</li>
+<li><strong><a href="https://portal.think4ever.com" class="text-primary hover:underline">Early Access sichern</a></strong> – Kostenlos starten, ohne Abonnement.</li>
 <li><strong><a href="/de/" class="text-primary hover:underline">Think4Ever-Startseite</a></strong> – Unternehmensüberblick und Einführung in die Plattform.</li>
 <li><strong><a href="https://think4ever.com/docs/" class="text-primary hover:underline">Dokumentation</a></strong> – Produktdokumentation und Implementierungsleitfäden.</li>
 <li><strong><a href="/de/faq" class="text-primary hover:underline">FAQ</a></strong> – Antworten auf häufige Fragen zu Produkt und Plattform.</li>

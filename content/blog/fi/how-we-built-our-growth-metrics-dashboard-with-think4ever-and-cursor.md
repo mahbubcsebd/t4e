@@ -49,10 +49,10 @@ hideThumbnail: true
 <p>Emme aloittaneet koodieditorista. Aloitimme think4everissä toiminnolla Design from intent.</p>
 <ol class="list-decimal pl-6 mt-4 space-y-3">
 <li><strong>Kuvailkaa tavoite.</strong> Kirjoitimme ylös haluamamme mittarit, miten ne jaetaan osioihin, ketkä koontinäyttöä käyttävät ja miltä ”valmis” näyttää.</li>
-<li><strong>Ratkaiskaa isot päätökset ensin.</strong> think4ever nosti avoimet kysymykset esiin etukäteen: kuinka usein data päivittyy, mitä tietokantaa käytetään, miten aktiivinen käyttäjä määritellään ja miten jokainen tietolähde yhdistetään.</li>
+<li><strong>Ratkaiskaa isot päätökset ensin.</strong> Think4Ever nosti avoimet kysymykset esiin etukäteen: kuinka usein data päivittyy, mitä tietokantaa käytetään, miten aktiivinen käyttäjä määritellään ja miten jokainen tietolähde yhdistetään.</li>
 <li><strong>Vastatkaa vaatimuskysymyksiin.</strong> Kolmen kierroksen aikana lukitsimme mittarimäärittelyt, aikavälit ja käyttöoikeussäännöt. Annoimme tekoälyn päättää vain silloin, kun valinnalla ei ollut väliä.</li>
 <li><strong>Hyväksykää blueprint.</strong> Tarkastimme tavoitteet, roolit, säännöt, työnkulut ja tekniset päätökset ja klikkasimme Approve &amp; Build.</li>
-<li><strong>Tarkastakaa näkymät.</strong> think4ever loi kaikki yhdeksän näkymää kirjautumisesta aikajanamuistiinpanoihin. Tarkastimme ne Preview Designs -näkymässä ja korjasimme puutteet ennen yhtäkään koodiriviä.</li>
+<li><strong>Tarkastakaa näkymät.</strong> Think4Ever loi kaikki yhdeksän näkymää kirjautumisesta aikajanamuistiinpanoihin. Tarkastimme ne Preview Designs -näkymässä ja korjasimme puutteet ennen yhtäkään koodiriviä.</li>
 </ol>
 <figure class="my-8">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
@@ -89,13 +89,13 @@ hideThumbnail: true
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
 <img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-6.jpg" alt="think4ever antaa Cursorin asennuskatkelman. Tunniste näytetään vain kerran." class="w-full h-auto" />
 </div>
-<figcaption class="mt-4 text-center text-sm italic text-gray-500">think4ever antaa Cursorin asennuskatkelman. Tunniste näytetään vain kerran.</figcaption>
+<figcaption class="mt-4 text-center text-sm italic text-gray-500">Think4Ever antaa Cursorin asennuskatkelman. Tunniste näytetään vain kerran.</figcaption>
 </figure>
 <figure class="my-8">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
 <img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-7.jpg" alt="think4ever yhdistettynä Cursorissa." class="w-full h-auto" />
 </div>
-<figcaption class="mt-4 text-center text-sm italic text-gray-500">think4ever yhdistettynä Cursorissa.</figcaption>
+<figcaption class="mt-4 text-center text-sm italic text-gray-500">Think4Ever yhdistettynä Cursorissa.</figcaption>
 </figure>
 <p class="mt-4"><strong>Kopioikaa toteutusohje.</strong> Klikatkaa UI Designs -osiossa Build UI ja kopioikaa ohje. Se neuvoo agenttia lataamaan konseptin, tekniset vaatimukset ja näkymäsuunnitelmat ennen koodin kirjoittamista.</p>
 <p class="mt-4"><strong>Aloittakaa tyhjästä kansiosta.</strong> Avasimme uuden kansion Cursorissa, liitimme ohjeen ja annoimme Cursorin noutaa suunnitelman.</p>
@@ -107,7 +107,7 @@ hideThumbnail: true
 <figcaption class="mt-4 text-center text-sm italic text-gray-500">Cursor rakentamassa koontinäyttöä think4ever-suunnitelmasta.</figcaption>
 </figure>
 <h3 class="text-xl font-bold text-gray-900 mb-3 mt-6">Koodin tuominen takaisin</h3>
-<p>Pitääksemme suunnitelman ja koodin samassa tahdissa yhdistimme projektin GitHubiin think4everin versionhallinnan kautta. Yksi push Cursorista ja yksi pull think4everissä, ja think4ever luki koodin sekä kartoitti, mitä Cursor oli rakentanut.</p>
+<p>Pitääksemme suunnitelman ja koodin samassa tahdissa yhdistimme projektin GitHubiin think4everin versionhallinnan kautta. Yksi push Cursorista ja yksi pull think4everissä, ja Think4Ever luki koodin sekä kartoitti, mitä Cursor oli rakentanut.</p>
 <figure class="my-8">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
 <img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-9.jpg" alt="Koontinäytön koodi GitHubissa." class="w-full h-auto" />
@@ -118,7 +118,7 @@ hideThumbnail: true
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
 <img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-10.jpg" alt="think4ever lukee koodin takaisin ja kartoittaa sen suunnitelmaan." class="w-full h-auto" />
 </div>
-<figcaption class="mt-4 text-center text-sm italic text-gray-500">think4ever lukee koodin takaisin ja kartoittaa sen suunnitelmaan.</figcaption>
+<figcaption class="mt-4 text-center text-sm italic text-gray-500">Think4Ever lukee koodin takaisin ja kartoittaa sen suunnitelmaan.</figcaption>
 </figure>
 <figure class="my-8">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
@@ -126,7 +126,7 @@ hideThumbnail: true
 </div>
 <figcaption class="mt-4 text-center text-sm italic text-gray-500">Miten osat sopivat yhteen: jokainen lähde päätyy yhteen tietokantaan ennen kuin koontinäyttö lukee sen.</figcaption>
 </figure>
-<p class="mt-4">think4ever tarkisti koodin myös omia rakennussääntöjämme vasten. Se huomautti, että kaikki API-reitit sijaitsevat yhdessä palvelintiedostossa erillisten kansioiden sijaan. Se riittää sisäiselle työkalulle toistaiseksi, ja tuotantokovennustarkastuksemme kertoo myöhemmin, kannattaako sitä jakaa ennen kasvua.</p>
+<p class="mt-4">Think4Ever tarkisti koodin myös omia rakennussääntöjämme vasten. Se huomautti, että kaikki API-reitit sijaitsevat yhdessä palvelintiedostossa erillisten kansioiden sijaan. Se riittää sisäiselle työkalulle toistaiseksi, ja tuotantokovennustarkastuksemme kertoo myöhemmin, kannattaako sitä jakaa ennen kasvua.</p>
 </section>
 
 <section>
@@ -162,7 +162,7 @@ hideThumbnail: true
 <p class="mt-4"><strong>Muuttakaa suunnitelmaa, älkää kehotetta.</strong> Kun jokin kaipaa muutosta, päivittäkää se think4everissä ja rakentakaa uudelleen. Suunnitelma pysyy totuuden lähteenä.</p>
 <p class="mt-4"><strong>Pitäkää toteutusohje tuoreena.</strong> Kopioikaa se uudelleen aina suunnitelmaa muutettaessa tai projektia vaihdettaessa, muuten agentti työskentelee vanhasta versiosta.</p>
 <p class="mt-4"><strong>Kohdelkaa tunnisteita kuin salasanoja.</strong> Pitäkää ne poissa koodista ja kuvakaappauksista ja kumotkaa kaikki vuotaneet tunnisteet.</p>
-<p class="mt-4"><strong>Käyttäkää jokaista työkalua siihen, missä se on parhaimmillaan.</strong> Tekoälyagentteja on enemmän kuin koskaan. Varsinainen työ on tietää, mikä niistä sopii kuhunkin tehtävään, ja yhdistää ne. think4ever tekee tästä yhteydestä helpon ja estää kontekstia katoamasta.</p>
+<p class="mt-4"><strong>Käyttäkää jokaista työkalua siihen, missä se on parhaimmillaan.</strong> Tekoälyagentteja on enemmän kuin koskaan. Varsinainen työ on tietää, mikä niistä sopii kuhunkin tehtävään, ja yhdistää ne. Think4Ever tekee tästä yhteydestä helpon ja estää kontekstia katoamasta.</p>
 </section>
 
 <section>

@@ -7,6 +7,20 @@ import Container from "@/components/layout/Container";
 import SectionHeading from "@/components/layout/SectionHeading";
 import SectionCard from "@/components/layout/SectionCard";
 
+// Setup guides live in /docs/ (separate repo, English). Names are product names, not translated.
+const SETUP_GUIDES = [
+  { name: "Claude Code", href: "/docs/mcp_claude_code/" },
+  { name: "Claude Desktop", href: "/docs/mcp_claude_desktop/" },
+  { name: "Codex", href: "/docs/mcp_codex/" },
+  { name: "Cursor", href: "/docs/mcp_cursor/" },
+  { name: "Windsurf", href: "/docs/mcp_windsurf/" },
+  { name: "VS Code", href: "/docs/mcp_vscode/" },
+  { name: "Gemini", href: "/docs/mcp_gemini/" },
+  { name: "Kiro", href: "/docs/mcp_kiro/" },
+  { name: "Amazon Q", href: "/docs/mcp_amazonq/" },
+  { name: "Think API", href: "/docs/think_api/" },
+];
+
 export default function ChooseConnection() {
   const { t } = useLanguage();
 
@@ -99,6 +113,24 @@ export default function ChooseConnection() {
                 </div>
               );
             })}
+          </div>
+
+          <div className="relative z-10 mt-10 md:mt-12 text-center">
+            <h3 className="text-sm font-extrabold uppercase tracking-[0.2em] text-foreground mb-5">
+              {t("integrationsPage.guidesTitle")}
+            </h3>
+            <ul className="flex flex-wrap justify-center gap-3">
+              {SETUP_GUIDES.map((g) => (
+                <li key={g.href}>
+                  <a
+                    href={g.href}
+                    className="inline-flex items-center rounded-full border border-border bg-background px-4 py-2 text-sm font-semibold text-foreground transition-colors hover:border-primary/50 hover:text-primary focus-visible:outline-2 focus-visible:outline-primary"
+                  >
+                    {g.name}
+                  </a>
+                </li>
+              ))}
+            </ul>
           </div>
         </Container>
       </SectionCard>

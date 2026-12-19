@@ -79,7 +79,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 <p>Կոդավորման գործակալները լիովին սահմանափակված են իրենց կոնտեքստի պատուհանով։ Think4Ever-ը ապրանքի blueprint-ը պահում է որպես մշտական, մեքենայաընթեռնելի կառուցվածք, որն ընդգրկում է concept-ներ, դիզայնի պայմանագրեր, օգտատիրոջ հոսքեր, անվանված բիզնես կանոններ, ERD-ներ, API պայմանագրեր, UI դիզայններ և դերերի/մուտքի մատրիցներ։ Քանի որ միջավայրի յուրաքանչյուր գործիք միանում է հենց այդ սպեցիֆիկացիային MCP-ով, գործիքին կապվածությունը կոտրվում է։</p>
 <div class="bg-blue-50/50 border-l-4 border-primary p-4 rounded-r-xl my-4">
 <span class="block text-[10px] font-bold text-primary uppercase tracking-wider mb-1">Կլիենտների փոխգործակցության ստանդարտ prompt օրինաչափություն</span>
-<p class="text-sm italic text-gray-700">"Read the active think4ever concept before doing anything else, and treat it as the source of truth for this session."</p>
+<p class="text-sm italic text-gray-700">"Read the active Think4Ever concept before doing anything else, and treat it as the source of truth for this session."</p>
 </div>
 </div>
 
@@ -88,7 +88,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 <p>Ծրագրավորողներն այլևս չեն վատնում կոդավորման յուրաքանչյուր սեսիայի առաջին 20 րոպեն՝ տվյալների մոդելները, endpoint-ները կամ դիզայնի կանոնները իրենց չատ օգնականներին նորից նկարագրելով։ Կլիենտը այս պարամետրերը ստանում է ծրագրային եղանակով՝ գործարկման ժամանակ։</p>
 <div class="bg-blue-50/50 border-l-4 border-primary p-4 rounded-r-xl my-4">
 <span class="block text-[10px] font-bold text-primary uppercase tracking-wider mb-1">Կլիենտների փոխգործակցության ստանդարտ prompt օրինաչափություն</span>
-<p class="text-sm italic text-gray-700">"Load my project context from think4ever — concept, data objects, api contracts, and design rules — instead of asking me to describe it."</p>
+<p class="text-sm italic text-gray-700">"Load my project context from Think4Ever — concept, data objects, api contracts, and design rules — instead of asking me to describe it."</p>
 </div>
 </div>
 
@@ -97,7 +97,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 <p>Առաջադրանքների կյանքի ցիկլը լիովին դեմոկրատացված է գործիքների միջև։ Ենթագործակալները կարող են թվարկել, վերցնել, թարմացնել և փակել նախագծի առաջադրանքները բնիկ կերպով՝ ցանկացած միացված ինտերֆեյսի ներսից՝ պահելով թիմի կարգավիճակը կատարելապես համաժամանակ, անկախ նրանից՝ ծրագրավորողը աշխատում է տերմինալում թե վիզուալ IDE աշխատանքային տարածքում։</p>
 <div class="bg-blue-50/50 border-l-4 border-primary p-4 rounded-r-xl my-4">
 <span class="block text-[10px] font-bold text-primary uppercase tracking-wider mb-1">Կլիենտների փոխգործակցության ստանդարտ prompt օրինաչափություն</span>
-<p class="text-sm italic text-gray-700">"List my open think4ever tasks and start the highest-priority one."</p>
+<p class="text-sm italic text-gray-700">"List my open Think4Ever tasks and start the highest-priority one."</p>
 </div>
 </div>
 
@@ -106,7 +106,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 <p>Երբ տեղական թեստային փաթեթները ձախողվում են կամ runtime սխալներ են հայտնվում սեսիայի ընթացքում, կատարող գործակալը ուղիղ դիմում է MCP դարպասին՝ գրանցելու խնդրի բլոկ՝ լրիվ ճարտարապետական կոնտեքստով, կանխելով վրիպազերծման լոգերի գոլորշիացումը, երբ անմիջական չատն ավարտվում է։</p>
 <div class="bg-blue-50/50 border-l-4 border-primary p-4 rounded-r-xl my-4">
 <span class="block text-[10px] font-bold text-primary uppercase tracking-wider mb-1">Կլիենտների փոխգործակցության ստանդարտ prompt օրինաչափություն</span>
-<p class="text-sm italic text-gray-700">"Create a think4ever issue for this failing test with the stack trace and your root-cause analysis."</p>
+<p class="text-sm italic text-gray-700">"Create a Think4Ever issue for this failing test with the stack trace and your root-cause analysis."</p>
 </div>
 </div>
 
@@ -115,7 +115,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 <p>Երբ ինժեները կատարում է կառուցվածքային ռեֆակտորինգ, գործակալը ոչ միայն թարմացնում է տեղական ֆայլերը, այլ թարմացնում է նաև Think4Ever-ի հիմքում ընկած blueprint-ները՝ ապահովելով, որ փաստաթղթերը բնիկ կերպով դինամիկ հետևեն կոդի փոփոխություններին։</p>
 <div class="bg-blue-50/50 border-l-4 border-primary p-4 rounded-r-xl my-4">
 <span class="block text-[10px] font-bold text-primary uppercase tracking-wider mb-1">Կլիենտների փոխգործակցության ստանդարտ prompt օրինաչափություն</span>
-<p class="text-sm italic text-gray-700">"I split the billing module in two — update the think4ever concept and requirements to match."</p>
+<p class="text-sm italic text-gray-700">"I split the billing module in two — update the Think4Ever concept and requirements to match."</p>
 </div>
 </div>
 
@@ -124,7 +124,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 <p>Ապրանքի գիտելիքը մնում է տեղայնացված Think4Ever-ում՝ տարբեր մատակարարների չատի պատմության լոգերի միջև մասնատվելու փոխարեն։ Ինժեներական թիմերը կարող են նախագծի ընթացքում փոխել իրենց գործակալների ստեկը՝ առանց կոնտեքստի թափը կորցնելու։</p>
 <div class="bg-blue-50/50 border-l-4 border-primary p-4 rounded-r-xl my-4">
 <span class="block text-[10px] font-bold text-primary uppercase tracking-wider mb-1">Կլիենտների փոխգործակցության ստանդարտ prompt օրինաչափություն</span>
-<p class="text-sm italic text-gray-700">"You're new to this project — read everything in think4ever and continue where the previous agent stopped."</p>
+<p class="text-sm italic text-gray-700">"You're new to this project — read everything in Think4Ever and continue where the previous agent stopped."</p>
 </div>
 </div>
 </div>
@@ -322,7 +322,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 <h2 class="text-2xl font-bold text-gray-900 mb-4">Իմանալ ավելին</h2>
 <p>Հարթակն ավելի մանրամասն ուսումնասիրելու համար հետևյալ Think4Ever ռեսուրսները լավ մեկնարկային կետ են ապրանքի տեղեկատվության, փաստաթղթերի և թիմի հետ ուղիղ կապի համար։</p>
 <ul class="list-disc pl-5 space-y-3 mt-4">
-<li><strong><a href="https://portal.think4ever.com" class="text-primary hover:underline">Ստացեք վաղ հասանելիություն</a></strong> – Անվճար փորձաշրջան և ամսական բաժանորդագրություն։</li>
+<li><strong><a href="https://portal.think4ever.com" class="text-primary hover:underline">Ստացեք վաղ հասանելիություն</a></strong> – Սկսեք անվճար, առանց բաժանորդագրության։</li>
 <li><strong><a href="/hy/" class="text-primary hover:underline">Think4Ever-ի գլխավոր էջ</a></strong> – Ընկերության ակնարկ և հարթակի ներածություն։</li>
 <li><strong><a href="https://think4ever.com/docs/" class="text-primary hover:underline">Փաստաթղթեր</a></strong> – Ապրանքի փաստաթղթեր և իրականացման ռեսուրսներ։</li>
 <li><strong><a href="/hy/faq" class="text-primary hover:underline">ՀՏՀ</a></strong> – Պատասխաններ ապրանքի և հարթակի մասին հաճախ տրվող հարցերին։</li>

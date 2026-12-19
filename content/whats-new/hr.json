@@ -321,12 +321,12 @@
       "year": 2026,
       "count": 13,
       "title": "Otvoreno za vaše alate",
-      "summary": "Vaš AI alat za kodiranje može izgraditi i pokrenuti aplikaciju u think4ever oblaku, aplikacija pokriva gotovo sve što i web, a izvješća se čitaju kao pripremljeni poslovni dokumenti.",
+      "summary": "Vaš AI alat za kodiranje može izgraditi i pokrenuti aplikaciju u Think4Ever oblaku, aplikacija pokriva gotovo sve što i web, a izvješća se čitaju kao pripremljeni poslovni dokumenti.",
       "features": [
         {
           "category": "Povezivanje",
           "title": "Izrada i pokretanje iz vašeg alata za kodiranje",
-          "description": "Claude Code, Cursor ili Codex mogu pisati datoteke, instalirati pakete, pokrenuti aplikaciju, čitati njezine zapisnike i objaviti je u think4ever oblaku.",
+          "description": "Claude Code, Cursor ili Codex mogu pisati datoteke, instalirati pakete, pokrenuti aplikaciju, čitati njezine zapisnike i objaviti je u Think4Ever oblaku.",
           "links": [
             "mcp",
             "tClaude",
@@ -447,7 +447,7 @@
         {
           "category": "Izrada",
           "title": "Popravite nalaze jednim klikom",
-          "description": "Predajte nalaze think4ever agentima ili kopirajte gotov zahtjev za popravak za Claude Code, Cursor ili Codex. Preuzmite pregled kao PDF.",
+          "description": "Predajte nalaze Think4Ever agentima ili kopirajte gotov zahtjev za popravak za Claude Code, Cursor ili Codex. Preuzmite pregled kao PDF.",
           "links": [
             "hard"
           ]
@@ -639,7 +639,7 @@
         {
           "category": "Izrada",
           "title": "Gradite s nama ili vlastitim alatom",
-          "description": "Pritisnite Build i odaberite: think4ever agente ili Claude Code, Cursor, Codex i šest drugih alata koji izravno čitaju vaš dizajn.",
+          "description": "Pritisnite Build i odaberite: Think4Ever agente ili Claude Code, Cursor, Codex i šest drugih alata koji izravno čitaju vaš dizajn.",
           "links": [
             "mcp",
             "bOneSpec"
@@ -756,7 +756,7 @@
         },
         {
           "category": "Aplikacija",
-          "title": "think4ever aplikacija za Windows i Android",
+          "title": "Think4Ever aplikacija za Windows i Android",
           "description": "Projekti, platno koncepta, zahtjevi, UI pregledi, Sidekick i razvojni radni prostor u izvornoj aplikaciji.",
           "links": [
             "apps"

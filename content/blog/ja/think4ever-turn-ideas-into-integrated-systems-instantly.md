@@ -102,7 +102,7 @@ image: "/images/blog/ideas-integrated-systems-thumbnail.jpg"
 <div class="h-px bg-gray-100 my-8"></div>
 
 <section>
-<h2 class="text-2xl font-bold text-gray-900 mb-4">6. ケーススタディ：デジタルバンキングと決済ネットワーク</h2>
+<h2 class="text-2xl font-bold text-gray-900 mb-4">6. ケーススタディ：保険の契約・保険金請求プラットフォーム</h2>
 <p><strong>課題：</strong> 複数国の保険事業を支える、包括的な顧客向け保険証券発行・保険金請求処理アプリケーションを構築するグローバル保険会社の事例。</p>
 
 <h3 class="text-xl font-bold text-gray-900 mt-8 mb-4">Think4Everのアプローチ：</h3>

@@ -86,7 +86,7 @@ hideThumbnail: true
 </figure>
 
 <ol class="list-decimal pl-6 mt-4 space-y-4" start="5">
-<li>Տեղադրեք հրամանը Ձեր տերմինալում կամ Claude Code-ում և թողեք, որ այն գործարկի։ Claude Code-ը հաստատում է, որ think4ever MCP սերվերը ավելացվել և միացված է։</li>
+<li>Տեղադրեք հրամանը Ձեր տերմինալում կամ Claude Code-ում և թողեք, որ այն գործարկի։ Claude Code-ը հաստատում է, որ Think4Ever MCP սերվերը ավելացվել և միացված է։</li>
 </ol>
 
 <figure class="my-10">
@@ -174,7 +174,7 @@ hideThumbnail: true
 </table>
 </div>
 
-<p class="mt-4">Claude Code-ը կարող է դրանց համար օգտագործել իր սեփական անունները։ Դեմոյում այն դրանք կոչեց "Develop inside think4ever" (սցենար 1), "Develop locally with me" (սցենար 2) և "Hybrid" (սցենար 3)։</p>
+<p class="mt-4">Claude Code-ը կարող է դրանց համար օգտագործել իր սեփական անունները։ Դեմոյում այն դրանք կոչեց "Develop inside Think4Ever" (սցենար 1), "Develop locally with me" (սցենար 2) և "Hybrid" (սցենար 3)։</p>
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
@@ -184,7 +184,7 @@ hideThumbnail: true
 
 <p class="mt-4"><strong>Խորհուրդ է տրվում՝ սցենար 3։</strong> Claude Code-ը կոդավորում է Ձեր սեփական պլանով, իսկ Think4Ever-ը դիզայնը, հոսթավորված հավելվածը և դրա տվյալների բազան պահում է մեկ վայրում, որը կիսում է Ձեր թիմը։</p>
 
-<p class="mt-4">Սցենար 3-ի համար Claude Code-ը հետո հարցնում է՝ <strong>ինչպես պետք է կոդը կառուցվի Think4Ever-ի ներսում</strong>։ Ընտրեք <strong>I write it into think4ever</strong>։ Այդ դեպքում Claude Code-ը յուրաքանչյուր ֆայլ գրում է ուղղակիորեն Ձեր Think4Ever աշխատանքային տարածքում։ Մյուս ընտրությունները կոդավորումը հանձնում են Think4Ever agent-ներին, ինչը սցենար 1-ն է և օգտագործում է Think4Ever AI կրեդիտներ։</p>
+<p class="mt-4">Սցենար 3-ի համար Claude Code-ը հետո հարցնում է՝ <strong>ինչպես պետք է կոդը կառուցվի Think4Ever-ի ներսում</strong>։ Ընտրեք <strong>I write it into Think4Ever</strong>։ Այդ դեպքում Claude Code-ը յուրաքանչյուր ֆայլ գրում է ուղղակիորեն Ձեր Think4Ever աշխատանքային տարածքում։ Մյուս ընտրությունները կոդավորումը հանձնում են Think4Ever agent-ներին, ինչը սցենար 1-ն է և օգտագործում է Think4Ever AI կրեդիտներ։</p>
 
 <p class="mt-4">Եթե Claude Code-ը, այնուամենայնիվ, սկսում է ֆայլեր գրել տեղայնորեն, ասեք նրան <em>"not locally"</em>։ Այն հարցնում է՝ ջնջել տեղական կմախքը, թե ոչ, և անցնում է Think4Ever-ում գրելուն։</p>
 

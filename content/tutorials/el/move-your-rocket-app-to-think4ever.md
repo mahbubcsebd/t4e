@@ -271,7 +271,7 @@ hideThumbnail: true
 
 <ol class="list-decimal pl-6 mt-4 space-y-4">
 <li>Πατήστε το κουμπί <strong>Dev Mode</strong>.</li>
-<li>Στο παράθυρο <strong>What's next?</strong> πατήστε <strong>Develop the app</strong> και επιλέξτε <strong>think4ever Agents</strong>. Μπορείτε επίσης να δώσετε τον σχεδιασμό στο Claude Code, το Cursor ή το Codex μέσω του Think MCP Server.</li>
+<li>Στο παράθυρο <strong>What's next?</strong> πατήστε <strong>Develop the app</strong> και επιλέξτε <strong>Think4Ever Agents</strong>. Μπορείτε επίσης να δώσετε τον σχεδιασμό στο Claude Code, το Cursor ή το Codex μέσω του Think MCP Server.</li>
 </ol>
 
 <figure class="my-10">
@@ -548,7 +548,7 @@ hideThumbnail: true
 </span>
 </summary>
 <div class="p-4 text-gray-600 border-t border-gray-100">
-<p>Δεν υπάρχει χρέωση πλατφόρμας. Το Think Free κοστίζει $0 και περιλαμβάνει 500 credits, ένα έργο και φέρνετε το δικό σας κλειδί AI. Αν μεταφέρετε περισσότερες από μία εφαρμογές, τα πακέτα credits Think New ξεκινούν από $25 για 500 credits, με απεριόριστα έργα, και πληρώνετε μόνο για ό,τι χρησιμοποιείτε.</p>
+<p>Δεν υπάρχει χρέωση πλατφόρμας. Το Think Free κοστίζει $0 και περιλαμβάνει 500 credits, ένα έργο και φέρνετε το δικό σας κλειδί AI. Αν μεταφέρετε περισσότερες από μία εφαρμογές, τα πακέτα credits Think New ξεκινούν από $25 για 500 credits, με έως 10 έργα, και πληρώνετε μόνο για ό,τι χρησιμοποιείτε.</p>
 </div>
 </details>
 

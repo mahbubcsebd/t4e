@@ -40,3 +40,5 @@ Next.js 16.3.1 (App Router), React 19, JavaScript (jsconfig), Tailwind v4, shadc
 - DM Sans: display "optional" + preload injected by postbuild (scripts/set-html-lang.mjs), because static export drops next/font preloads.
 - Auth modal loads on first input (context/AuthModalContext.jsx), not with the page.
 - Auth modal copy: dictionaries `authModal.*` (components/auth/AuthModal.jsx uses t()); keep all langs in sync via i18n:check.
+- Text-only home sections (Value, ProductModel, Coherence, PersistentContext, HowItWorks, Problem) are server components: take `lang` prop, use getServerT from lib/i18n/serverT.js (no useLanguage). Keeps their JS out of the browser; new text-only sections should do the same.
+- Home hero paragraph = dictionaries hero.intro (hero.subtitle is the footer blurb). FAQ items (faqPage.items) may carry href + linkText to show a link. Menu deadline dates are ISO (2026-12-31). Showcase NEXT_EVENT null = no "Coming next" card.

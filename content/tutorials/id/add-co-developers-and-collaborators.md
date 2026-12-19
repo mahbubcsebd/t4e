@@ -23,6 +23,8 @@ hideThumbnail: true
 </ul>
 
 <p class="mt-4">Gunakan pengguna perusahaan untuk tim Anda sendiri: pengembang, desainer, penguji, dan analis bisnis. Untuk merekrut talenta eksternal, gunakan <a href="/id/marketplaces/" class="text-blue-600 hover:underline">Think4Ever Marketplace</a>. Pekerja lepas yang menerima kontrak Marketplace otomatis ditambahkan ke daftar pengguna yang sama ini, dengan peran dan proyek sesuai kontrak.</p>
+
+<p class="mt-4"><strong>Batas paket.</strong> Think New mencakup satu pengguna. Untuk menambahkan pengguna perusahaan, Anda memerlukan Think Big.</p>
 </section>
 
 <section>
@@ -149,7 +151,7 @@ hideThumbnail: true
   <li><strong>Username</strong> (wajib)</li>
   <li><strong>Email</strong> (wajib)</li>
   <li><strong>First Name</strong> dan <strong>Last Name</strong></li>
-  <li><strong>Password</strong> (wajib untuk pengguna baru). Bagikan secara aman kepada orang yang bersangkutan. Mereka tidak dapat mengubahnya sendiri.</li>
+  <li><strong>Password</strong>: Anda tidak perlu menetapkannya. Anggota baru menerima email selamat datang dan memilih sendiri kata sandinya saat login pertama.</li>
   <li><strong>Active</strong>: biarkan tercentang agar mereka dapat masuk</li>
   </ul>
 </li>
@@ -192,7 +194,7 @@ hideThumbnail: true
 </div>
 </figure>
 
-<p class="mt-4">Di dialog yang sama Anda juga dapat mengubah peran atau menetapkan kata sandi baru. Biarkan kata sandi kosong untuk mempertahankan yang sekarang.</p>
+<p class="mt-4">Di dialog yang sama, Anda juga dapat mengubah perannya.</p>
 
 <p class="mt-4">Pengguna kini melihat proyek-proyek tersebut, ditambah proyek apa pun yang mereka buat sendiri, dan dapat bekerja di dalamnya dengan izin dari perannya.</p>
 
@@ -209,7 +211,7 @@ hideThumbnail: true
 <section>
 <h2 class="text-2xl font-bold text-gray-900 mb-4">Yang dilihat pengguna baru</h2>
 <ul class="list-disc pl-6 mt-4 space-y-2">
-<li><strong>Login mereka sendiri.</strong> Mereka masuk di <a href="https://portal.think4ever.com" class="text-blue-600 hover:underline">portal.think4ever.com</a>, tempat yang sama seperti setiap pengguna Think4Ever, dengan nama pengguna dan kata sandi yang Anda tetapkan. Mereka tidak dapat mengubah kata sandi sendiri. Untuk memberi kata sandi baru, sunting pengguna dan masukkan kata sandi baru. Akun mereka terpisah dari milik Anda, namun berada di bawah akun perusahaan Anda.</li>
+<li><strong>Login mereka sendiri.</strong> Mereka menerima email selamat datang, lalu login di <a href="https://portal.think4ever.com" class="text-blue-600 hover:underline">portal.think4ever.com</a>, tempat yang sama dengan semua pengguna Think4Ever, dengan nama pengguna dan kata sandi yang mereka pilih saat login pertama. Akun mereka terpisah dari akun Anda, tetapi berada di bawah akun perusahaan Anda.</li>
 <li><strong>Hanya proyek mereka.</strong> Daftar proyek mereka hanya menampilkan proyek yang Anda berikan dan proyek apa pun yang mereka buat sendiri.</li>
 <li><strong>Hanya izin mereka.</strong> Fitur di luar peran mereka tidak tersedia bagi mereka.</li>
 <li><strong>Kredit Anda.</strong> Pekerjaan yang mereka lakukan dengan Think4Ever AI menggunakan kredit akun Anda.</li>
@@ -287,7 +289,7 @@ hideThumbnail: true
 </span>
 </summary>
 <div class="p-4 text-gray-600 border-t border-gray-100">
-<p>Tidak. Hanya pemilik akun yang dapat menetapkannya. Untuk mengubahnya, sunting pengguna di <strong>Company Users</strong> dan masukkan kata sandi baru.</p>
+<p>Ya. Anggota baru memilih sendiri kata sandinya saat login pertama. Jika lupa di kemudian hari, mereka dapat meresetnya dengan kode yang dikirim lewat email.</p>
 </div>
 </details>
 </div>

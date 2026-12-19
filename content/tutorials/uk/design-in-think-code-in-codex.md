@@ -155,8 +155,8 @@ args = [
 </div>
 
 <ol class="list-decimal pl-6 mt-4 space-y-4" start="4">
-<li>Збережіть файл і перезапустіть Codex. Інструменти think4ever завантажаться в новій сесії.</li>
-<li>Перевірте підключення: попросіть Codex перелічити його інструменти think4ever або назвати ваш активний проєкт.</li>
+<li>Збережіть файл і перезапустіть Codex. Інструменти Think4Ever завантажаться в новій сесії.</li>
+<li>Перевірте підключення: попросіть Codex перелічити його інструменти Think4Ever або назвати ваш активний проєкт.</li>
 </ol>
 
 <figure class="my-10">
@@ -243,7 +243,7 @@ args = [
 <section>
 <h2 class="text-2xl font-bold text-gray-900 mb-4">Усунення несправностей</h2>
 
-<p class="mt-4"><strong>Codex не бачить інструментів think4ever.</strong> Перезапустіть Codex після зміни <code>config.toml</code>. Якщо міст не запускається, перевірте, що Node.js і npx встановлено.</p>
+<p class="mt-4"><strong>Codex не бачить інструментів Think4Ever.</strong> Перезапустіть Codex після зміни <code>config.toml</code>. Якщо міст не запускається, перевірте, що Node.js і npx встановлено.</p>
 
 <p class="mt-4"><strong>Помилки автентифікації.</strong> Створіть новий токен у Think4Ever, замініть старий у <code>config.toml</code> і перезапустіть Codex. Відкличте будь-який токен, що був розкритий.</p>
 

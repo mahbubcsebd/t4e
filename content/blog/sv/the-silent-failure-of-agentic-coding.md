@@ -12,7 +12,7 @@ hideThumbnail: true
 <div class="space-y-8 text-gray-600">
 <section>
 <p>Att ge en kodningsagent detaljerad kontext, även en komplett design, betyder inte att den kommer att bygga den applikation du avsett. Den kommer att bygga något som körs, medan det i tysthet glider iväg från specifikationen. Vi kallar det specifikationsglidning (spec drift), och det är inte agenten som kommer att berätta för dig om det.</p>
-<p class="mt-4">Vi byggde think4ever Gapanalys, vår nyaste funktion, för att fånga det. Här är vad den hittade i ett verkligt projekt.</p>
+<p class="mt-4">Vi byggde Think4Ever Gapanalys, vår nyaste funktion, för att fånga det. Här är vad den hittade i ett verkligt projekt.</p>
 </section>
 
 <section>
@@ -42,12 +42,12 @@ hideThumbnail: true
 <section>
 <h2 class="text-2xl font-bold text-gray-900 mb-4">Design är styrramen</h2>
 <p>Detta är det starkaste argumentet för att designa först. Utan en design blir agentkodning ad hoc: agenten hittar på skärmar, data och flöden under gång, och ingen kan säga vad som saknas eftersom inget definierar vad som borde finnas där.</p>
-<p class="mt-4">Med en design i think4ever får "klar" en definition. Men att lämna designen till agenten ger den bara kontext. En styrram (harness) behöver också en återkopplingsloop som mäter koden mot designen och skickar tillbaka luckorna. Det är vad Gapanalys lägger till.</p>
+<p class="mt-4">Med en design i Think4Ever får "klar" en definition. Men att lämna designen till agenten ger den bara kontext. En styrram (harness) behöver också en återkopplingsloop som mäter koden mot designen och skickar tillbaka luckorna. Det är vad Gapanalys lägger till.</p>
 </section>
 
 <section>
-<h2 class="text-2xl font-bold text-gray-900 mb-4">Vi introducerar think4ever Gapanalys</h2>
-<p>Gapanalys är vår nyaste funktion i think4ever. Den visar vad som är byggt och vad som fortfarande saknas: den jämför din think4ever-design med koden i ditt projekt och sätter en procentsats på varje del av den.</p>
+<h2 class="text-2xl font-bold text-gray-900 mb-4">Vi introducerar Think4Ever Gapanalys</h2>
+<p>Gapanalys är vår nyaste funktion i Think4Ever. Den visar vad som är byggt och vad som fortfarande saknas: den jämför din think4ever-design med koden i ditt projekt och sätter en procentsats på varje del av den.</p>
 <ul class="list-disc pl-6 mt-4 space-y-2">
 <li><strong>Varje del av designen poängsätts:</strong> skärmar ner till varje fält och knapp, affärsflöden steg för steg, dataobjekt, affärsregler, API-ändpunkter, roller med mera. Rött saknas till stor del, orange är delvis byggt och grönt är byggt.</li>
 <li><strong>Varje poäng har en motivering:</strong> vad som hittades, vad som saknas och själva koden med gapet markerat.</li>
@@ -60,9 +60,9 @@ hideThumbnail: true
 <h2 class="text-2xl font-bold text-gray-900 mb-4">Den slutna loopen</h2>
 <p class="rounded-xl bg-[#eaf1ff] px-5 py-4 text-center text-sm font-bold text-[#1b30a7] md:text-base">Design &rarr; Bygg &rarr; Ta tillbaka koden &rarr; Gapanalys &rarr; Uppgifter &rarr; Åtgärda &rarr; Kontrollera igen</p>
 <ol class="list-decimal pl-6 mt-6 space-y-3">
-<li><strong>Designa i think4ever:</strong> koncept, flöden, data, regler och UI-skärmar.</li>
+<li><strong>Designa i Think4Ever:</strong> koncept, flöden, data, regler och UI-skärmar.</li>
 <li><strong>Bygg</strong> med Claude Code via MCP, eller Cursor, Codex eller think4ever-agenterna.</li>
-<li><strong>Ta tillbaka koden</strong> in i think4ever och kör Gapanalys mot designen.</li>
+<li><strong>Ta tillbaka koden</strong> in i Think4Ever och kör Gapanalys mot designen.</li>
 <li><strong>Skapa uppgiftslistan</strong> från fynden.</li>
 <li><strong>Ge uppgifterna till Claude Code</strong> för att rätta och ta sedan tillbaka den rättade koden.</li>
 <li><strong>Kontrollera igen</strong> och upprepa tills de delar som spelar roll är gröna.</li>
@@ -72,7 +72,7 @@ hideThumbnail: true
 
 <section>
 <h2 class="text-2xl font-bold text-gray-900 mb-4">I praktiken: ett verkligt projekt genom cykeln</h2>
-<p>Skärmdumparna nedan kommer från ett verkligt kundprojekt, ett tillverknings-ERP designat i think4ever och kodat av Claude Code via MCP, som går igenom denna cykel. Identifierande detaljer har maskerats.</p>
+<p>Skärmdumparna nedan kommer från ett verkligt kundprojekt, ett tillverknings-ERP designat i Think4Ever och kodat av Claude Code via MCP, som går igenom denna cykel. Identifierande detaljer har maskerats.</p>
 <div class="overflow-x-auto my-8">
 <table class="w-full text-sm text-left border border-gray-200 rounded-lg shadow-sm">
 <thead class="bg-[#eaf1ff] text-[#1b30a7]"><tr><th class="py-3 px-4 font-bold border-b border-gray-200">Fas</th><th class="py-3 px-4 font-bold border-b border-gray-200">Första analysen</th><th class="py-3 px-4 font-bold border-b border-gray-200">Efter stängda gap</th></tr></thead>
@@ -108,7 +108,7 @@ hideThumbnail: true
 <h2 class="text-2xl font-bold text-gray-900 mb-4">Slutsatsen</h2>
 <p>Be inte en kodningsagent bedöma om den byggt det du avsåg. Ge den en design och mät sedan koden mot den designen, varje gång.</p>
 <p class="mt-4">Kodningsagenter är snabba och kompetenta, och en design via MCP gör dem mycket bättre. Men även med full kontext skapar de inte tillförlitligt den avsedda applikationen. Designen definierar vad "klar" betyder. Gapanalys mäter det, gör om luckorna till uppgifter och sluter loopen tills koden stämmer med designen.</p>
-<p class="mt-4">Prova think4ever Gapanalys på ditt eget projekt: <a href="https://think4ever.com/docs/gap_analysis/" target="_blank" rel="noopener noreferrer" class="text-[#1b30a7] hover:underline font-medium">think4ever.com/docs/gap_analysis/</a></p>
+<p class="mt-4">Prova Think4Ever Gapanalys på ditt eget projekt: <a href="https://think4ever.com/docs/gap_analysis/" target="_blank" rel="noopener noreferrer" class="text-[#1b30a7] hover:underline font-medium">think4ever.com/docs/gap_analysis/</a></p>
 </section>
 
 <section>
@@ -118,7 +118,7 @@ hideThumbnail: true
 <li><a href="/sv/tutorials/how-to-design-in-think/" class="text-[#1b30a7] hover:underline font-medium">Guide: Designa i Think, koda i Claude</a>: anslut Claude Code till din think4ever-design via MCP</li>
 <li><a href="https://think4ever.com/docs/mcp_claude_code/" target="_blank" rel="noopener noreferrer" class="text-[#1b30a7] hover:underline font-medium">Think MCP med Claude Code</a>: installation och verktyg</li>
 <li><a href="/sv/blog/white-paper-think-design-redefining-the-ai-coding-harness-for-enterprise-software-development/" class="text-[#1b30a7] hover:underline font-medium">White paper: Think Design, Att omdefiniera AI-kodningsmiljön</a>: varför designen är styrramen</li>
-<li><a href="/sv/blog/architecture-first-agentic-development-with-think4ever/" class="text-[#1b30a7] hover:underline font-medium">Arkitektur-först agentdriven utveckling med think4ever</a></li>
+<li><a href="/sv/blog/architecture-first-agentic-development-with-think4ever/" class="text-[#1b30a7] hover:underline font-medium">Arkitektur-först agentdriven utveckling med Think4Ever</a></li>
 <li><a href="/sv/tutorials/design-artifacts-guide/" class="text-[#1b30a7] hover:underline font-medium">Sätt blueprinten i arbete</a>: använd think4evers designartefakter genom hela SDLC</li>
 </ul>
 </section>

@@ -78,7 +78,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 <p>Agenții de programare sunt complet limitați de fereastra lor de context. Think4Ever stochează blueprintul produsului ca o structură permanentă, citibilă de mașini, care cuprinde concepte, contracte de design, fluxuri de utilizator, reguli de business denumite, ERD-uri, contracte API, designuri UI și matrice de roluri/acces. Deoarece fiecare instrument din mediu se conectează la exact aceeași specificație prin MCP, dependența de un singur instrument dispare.</p>
 <div class="bg-blue-50/50 border-l-4 border-primary p-4 rounded-r-xl my-4">
 <span class="block text-[10px] font-bold text-primary uppercase tracking-wider mb-1">Model standard de prompt pentru interoperarea clienților</span>
-<p class="text-sm italic text-gray-700">„Citește conceptul think4ever activ înainte de orice altceva și tratează-l ca sursă de adevăr pentru această sesiune.”</p>
+<p class="text-sm italic text-gray-700">„Citește conceptul Think4Ever activ înainte de orice altceva și tratează-l ca sursă de adevăr pentru această sesiune.”</p>
 </div>
 </div>
 
@@ -87,7 +87,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 <p>Dezvoltatorii nu mai pierd primele 20 de minute ale fiecărei sesiuni de programare redescriind modelele de date, endpoint-urile sau regulile de design asistenților lor de chat. Clientul preia acești parametri programatic, la pornire.</p>
 <div class="bg-blue-50/50 border-l-4 border-primary p-4 rounded-r-xl my-4">
 <span class="block text-[10px] font-bold text-primary uppercase tracking-wider mb-1">Model standard de prompt pentru interoperarea clienților</span>
-<p class="text-sm italic text-gray-700">„Încarcă contextul proiectului meu din think4ever (conceptul, obiectele de date, contractele API și regulile de design) în loc să-mi ceri să-l descriu.”</p>
+<p class="text-sm italic text-gray-700">„Încarcă contextul proiectului meu din Think4Ever (conceptul, obiectele de date, contractele API și regulile de design) în loc să-mi ceri să-l descriu.”</p>
 </div>
 </div>
 
@@ -96,7 +96,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 <p>Ciclul de viață al sarcinilor este complet democratizat între instrumente. Sub-agenții pot lista, prelua, actualiza și închide sarcinile proiectului nativ, din orice interfață conectată, menținând starea echipei perfect sincronizată, indiferent dacă dezvoltatorul lucrează într-un terminal sau într-un spațiu vizual de IDE.</p>
 <div class="bg-blue-50/50 border-l-4 border-primary p-4 rounded-r-xl my-4">
 <span class="block text-[10px] font-bold text-primary uppercase tracking-wider mb-1">Model standard de prompt pentru interoperarea clienților</span>
-<p class="text-sm italic text-gray-700">„Listează sarcinile mele deschise din think4ever și începe-o pe cea cu prioritatea cea mai mare.”</p>
+<p class="text-sm italic text-gray-700">„Listează sarcinile mele deschise din Think4Ever și începe-o pe cea cu prioritatea cea mai mare.”</p>
 </div>
 </div>
 
@@ -105,7 +105,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 <p>Când suitele de teste locale eșuează sau apar bug-uri la rulare în timpul sesiunii, agentul care execută contactează direct gateway-ul MCP pentru a raporta o problemă cu tot contextul arhitectural, împiedicând dispariția jurnalelor de depanare odată cu încheierea conversației.</p>
 <div class="bg-blue-50/50 border-l-4 border-primary p-4 rounded-r-xl my-4">
 <span class="block text-[10px] font-bold text-primary uppercase tracking-wider mb-1">Model standard de prompt pentru interoperarea clienților</span>
-<p class="text-sm italic text-gray-700">„Creează o problemă think4ever pentru acest test eșuat, cu stack trace-ul și analiza ta a cauzei principale.”</p>
+<p class="text-sm italic text-gray-700">„Creează o problemă Think4Ever pentru acest test eșuat, cu stack trace-ul și analiza ta a cauzei principale.”</p>
 </div>
 </div>
 
@@ -114,7 +114,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 <p>Când un inginer execută o refactorizare structurală, agentul nu actualizează doar fișierele locale, ci și blueprinturile din Think4Ever, asigurând că documentația urmărește nativ și dinamic modificările de cod.</p>
 <div class="bg-blue-50/50 border-l-4 border-primary p-4 rounded-r-xl my-4">
 <span class="block text-[10px] font-bold text-primary uppercase tracking-wider mb-1">Model standard de prompt pentru interoperarea clienților</span>
-<p class="text-sm italic text-gray-700">„Am împărțit modulul de facturare în două; actualizează conceptul și cerințele think4ever în consecință.”</p>
+<p class="text-sm italic text-gray-700">„Am împărțit modulul de facturare în două; actualizează conceptul și cerințele Think4Ever în consecință.”</p>
 </div>
 </div>
 
@@ -123,7 +123,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 <p>Cunoștințele despre produs rămân localizate în Think4Ever, în loc să fie fragmentate în istoricele de chat disparate ale furnizorilor. Echipele de inginerie își pot schimba stack-ul de agenți în mijlocul proiectului fără a pierde elanul contextului.</p>
 <div class="bg-blue-50/50 border-l-4 border-primary p-4 rounded-r-xl my-4">
 <span class="block text-[10px] font-bold text-primary uppercase tracking-wider mb-1">Model standard de prompt pentru interoperarea clienților</span>
-<p class="text-sm italic text-gray-700">„Ești nou în acest proiect: citește tot ce se află în think4ever și continuă de unde s-a oprit agentul anterior.”</p>
+<p class="text-sm italic text-gray-700">„Ești nou în acest proiect: citește tot ce se află în Think4Ever și continuă de unde s-a oprit agentul anterior.”</p>
 </div>
 </div>
 </div>
@@ -321,7 +321,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 <h2 class="text-2xl font-bold text-gray-900 mb-4">Aflați mai multe</h2>
 <p>Pentru a explora platforma în detaliu, următoarele resurse Think4Ever oferă un punct de plecare util pentru informații despre produs, documentație și contact direct cu echipa.</p>
 <ul class="list-disc pl-5 space-y-3 mt-4">
-<li><strong><a href="https://portal.think4ever.com" class="text-primary hover:underline">Obțineți acces timpuriu</a></strong> – probă gratuită și abonament lunar.</li>
+<li><strong><a href="https://portal.think4ever.com" class="text-primary hover:underline">Obțineți acces timpuriu</a></strong> – începeți gratuit, fără abonament.</li>
 <li><strong><a href="/ro/" class="text-primary hover:underline">Pagina principală Think4Ever</a></strong> – prezentarea companiei și introducere în platformă.</li>
 <li><strong><a href="https://think4ever.com/docs/" class="text-primary hover:underline">Documentație</a></strong> – documentația produsului și resurse de implementare.</li>
 <li><strong><a href="/ro/faq" class="text-primary hover:underline">Întrebări frecvente</a></strong> – răspunsuri la întrebări uzuale despre produs și platformă.</li>

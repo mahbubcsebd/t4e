@@ -65,7 +65,7 @@ hideThumbnail: true
 </tr>
 <tr>
 <td class="p-3 font-medium text-gray-900 border border-gray-200">Observabilidade</td>
-<td class="p-3 border border-gray-200">5</td>
+<td class="p-3 border border-gray-200">3</td>
 <td class="p-3 border border-gray-200">Sem logs estruturados, IDs de correlação, rastreamento de erros ou métricas</td>
 </tr>
 <tr>
@@ -124,8 +124,7 @@ hideThumbnail: true
 <p class="mt-6">A <strong>Pontuação de Prontidão para Produção</strong> é a parcela de verificações aplicáveis aprovadas, com avisos valendo metade, graduada de A a E:</p>
 
 <div class="my-6 p-4 bg-gray-50 rounded-xl border border-gray-200 font-mono text-sm text-gray-800 overflow-x-auto whitespace-pre-wrap">
-\text{pontuação} = 100 \times \frac{\text{aprovados} + 0.5 \times
-\text{avisos}}{\text{aprovados} + \text{avisos} + \text{reprovados}}
+pontuação = 100 × (aprovados + 0.5 × avisos) ÷ (aprovados + avisos + reprovados)
 </div>
 
 <p class="mt-4">A severidade não altera a pontuação. Ela define a ordem em que você deve corrigir os pontos.</p>

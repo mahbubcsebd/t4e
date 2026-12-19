@@ -86,7 +86,7 @@ hideThumbnail: true
 </figure>
 
 <ol class="list-decimal pl-6 mt-4 space-y-4" start="5">
-<li>Plak de opdracht in uw terminal of in Claude Code en laat deze uitvoeren. Claude Code bevestigt dat de think4ever MCP-server is toegevoegd en verbonden.</li>
+<li>Plak de opdracht in uw terminal of in Claude Code en laat deze uitvoeren. Claude Code bevestigt dat de Think4Ever MCP-server is toegevoegd en verbonden.</li>
 </ol>
 
 <figure class="my-10">
@@ -174,7 +174,7 @@ hideThumbnail: true
 </table>
 </div>
 
-<p class="mt-4">Claude Code kan hier eigen namen voor gebruiken. In de demo noemde het deze "Develop inside think4ever" (scenario 1), "Develop locally with me" (scenario 2) en "Hybrid" (scenario 3).</p>
+<p class="mt-4">Claude Code kan hier eigen namen voor gebruiken. In de demo noemde het deze "Develop inside Think4Ever" (scenario 1), "Develop locally with me" (scenario 2) en "Hybrid" (scenario 3).</p>
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
@@ -184,7 +184,7 @@ hideThumbnail: true
 
 <p class="mt-4"><strong>Aanbevolen: scenario 3.</strong> Claude Code verzorgt de code op uw eigen abonnement, en Think4Ever houdt het ontwerp, de gehoste app en de database op één plek die uw team deelt.</p>
 
-<p class="mt-4">Bij scenario 3 vraagt Claude Code vervolgens <strong>hoe de code binnen Think4Ever moet worden gebouwd</strong>. Kies <strong>I write it into think4ever</strong>. Claude Code schrijft elk bestand daarna rechtstreeks naar uw Think4Ever-werkruimte. De overige keuzes dragen het coderen over aan Think4Ever-agents, wat scenario 1 is en Think4Ever AI-credits verbruikt.</p>
+<p class="mt-4">Bij scenario 3 vraagt Claude Code vervolgens <strong>hoe de code binnen Think4Ever moet worden gebouwd</strong>. Kies <strong>I write it into Think4Ever</strong>. Claude Code schrijft elk bestand daarna rechtstreeks naar uw Think4Ever-werkruimte. De overige keuzes dragen het coderen over aan Think4Ever-agents, wat scenario 1 is en Think4Ever AI-credits verbruikt.</p>
 
 <p class="mt-4">Begint Claude Code toch lokaal bestanden te schrijven, zeg dan <em>"not locally"</em>. Het vraagt of de lokale opzet verwijderd mag worden en schakelt over naar schrijven in Think4Ever.</p>
 

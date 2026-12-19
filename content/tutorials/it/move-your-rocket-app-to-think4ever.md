@@ -272,7 +272,7 @@ hideThumbnail: true
 
 <ol class="list-decimal pl-6 mt-4 space-y-4">
 <li>Prema il pulsante <strong>Dev Mode</strong>.</li>
-<li>Nella finestra <strong>What's next?</strong> prema <strong>Develop the app</strong> e scelga <strong>think4ever Agents</strong>. Può anche consegnare il progetto a Claude Code, Cursor o Codex tramite il Think MCP Server.</li>
+<li>Nella finestra <strong>What's next?</strong> prema <strong>Develop the app</strong> e scelga <strong>Think4Ever Agents</strong>. Può anche consegnare il progetto a Claude Code, Cursor o Codex tramite il Think MCP Server.</li>
 </ol>
 
 <figure class="my-10">
@@ -549,7 +549,7 @@ hideThumbnail: true
 </span>
 </summary>
 <div class="p-4 text-gray-600 border-t border-gray-100">
-<p>Non ci sono costi di piattaforma. Think Free costa $0 e include 500 crediti, un progetto, e utilizza una chiave IA propria. Se sposta più di un'app, i pacchetti di crediti Think New partono da $25 per 500 crediti, con progetti illimitati, e paga solo ciò che utilizza.</p>
+<p>Non ci sono costi di piattaforma. Think Free costa $0 e include 500 crediti, un progetto, e utilizza una chiave IA propria. Se sposta più di un'app, i pacchetti di crediti Think New partono da $25 per 500 crediti, con fino a 10 progetti, e paga solo ciò che utilizza.</p>
 </div>
 </details>
 

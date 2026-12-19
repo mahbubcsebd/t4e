@@ -321,12 +321,12 @@
       "year": 2026,
       "count": 13,
       "title": "Nyitva az eszközei felé",
-      "summary": "Az AI-kódolóeszköze képes alkalmazást építeni és futtatni a think4ever felhőben, az alkalmazás szinte mindent tud, amit a web, a jelentések pedig elkészített üzleti dokumentumként olvashatók.",
+      "summary": "Az AI-kódolóeszköze képes alkalmazást építeni és futtatni a Think4Ever felhőben, az alkalmazás szinte mindent tud, amit a web, a jelentések pedig elkészített üzleti dokumentumként olvashatók.",
       "features": [
         {
           "category": "Connect",
           "title": "Építés és futtatás a kódolóeszközből",
-          "description": "A Claude Code, a Cursor vagy a Codex fájlokat írhat, csomagokat telepíthet, elindíthatja az alkalmazást, olvashatja a naplóit és közzéteheti a think4ever felhőben.",
+          "description": "A Claude Code, a Cursor vagy a Codex fájlokat írhat, csomagokat telepíthet, elindíthatja az alkalmazást, olvashatja a naplóit és közzéteheti a Think4Ever felhőben.",
           "links": [
             "mcp",
             "tClaude",
@@ -447,7 +447,7 @@
         {
           "category": "Build",
           "title": "A megállapítások javítása egy kattintással",
-          "description": "Adja át a megállapításokat a think4ever ügynököknek, vagy másoljon ki egy kész javítási kérést a Claude Code-hoz, a Cursorhoz vagy a Codexhez. Töltse le a felülvizsgálatot PDF-ként.",
+          "description": "Adja át a megállapításokat a Think4Ever ügynököknek, vagy másoljon ki egy kész javítási kérést a Claude Code-hoz, a Cursorhoz vagy a Codexhez. Töltse le a felülvizsgálatot PDF-ként.",
           "links": [
             "hard"
           ]
@@ -639,7 +639,7 @@
         {
           "category": "Build",
           "title": "Építsen velünk vagy a saját eszközével",
-          "description": "Nyomja meg az Építés gombot, és válasszon: think4ever ügynökök, vagy a Claude Code, a Cursor, a Codex és hat másik eszköz, amelyek közvetlenül olvassák a tervét.",
+          "description": "Nyomja meg az Építés gombot, és válasszon: Think4Ever ügynökök, vagy a Claude Code, a Cursor, a Codex és hat másik eszköz, amelyek közvetlenül olvassák a tervét.",
           "links": [
             "mcp",
             "bOneSpec"
@@ -756,7 +756,7 @@
         },
         {
           "category": "App",
-          "title": "think4ever alkalmazás Windowsra és Androidra",
+          "title": "Think4Ever alkalmazás Windowsra és Androidra",
           "description": "Projektek, koncepcióvászon, követelmények, UI-előnézetek, Sidekick és fejlesztői munkaterület natív alkalmazásban.",
           "links": [
             "apps"

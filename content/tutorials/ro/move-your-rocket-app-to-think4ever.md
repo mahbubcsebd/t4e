@@ -272,7 +272,7 @@ hideThumbnail: true
 
 <ol class="list-decimal pl-6 mt-4 space-y-4">
 <li>Apăsați butonul <strong>Dev Mode</strong>.</li>
-<li>În fereastra <strong>What's next?</strong> apăsați <strong>Develop the app</strong> și alegeți <strong>think4ever Agents</strong>. Puteți preda designul și lui Claude Code, Cursor sau Codex prin Think MCP Server.</li>
+<li>În fereastra <strong>What's next?</strong> apăsați <strong>Develop the app</strong> și alegeți <strong>Think4Ever Agents</strong>. Puteți preda designul și lui Claude Code, Cursor sau Codex prin Think MCP Server.</li>
 </ol>
 
 <figure class="my-10">
@@ -549,7 +549,7 @@ hideThumbnail: true
 </span>
 </summary>
 <div class="p-4 text-gray-600 border-t border-gray-100">
-<p>Nu există taxă de platformă. Think Free costă 0 $ și include 500 de credite și un proiect, iar dumneavoastră aduceți propria cheie AI. Dacă mutați mai multe aplicații, pachetele de credite Think New încep de la 25 $ pentru 500 de credite, cu proiecte nelimitate, iar plătiți doar pentru ce folosiți.</p>
+<p>Nu există taxă de platformă. Think Free costă 0 $ și include 500 de credite și un proiect, iar dumneavoastră aduceți propria cheie AI. Dacă mutați mai multe aplicații, pachetele de credite Think New încep de la 25 $ pentru 500 de credite, cu până la 10 proiecte, iar plătiți doar pentru ce folosiți.</p>
 </div>
 </details>
 

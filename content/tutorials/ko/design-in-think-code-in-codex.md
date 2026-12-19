@@ -243,7 +243,7 @@ args = [
 <section>
 <h2 class="text-2xl font-bold text-gray-900 mb-4">문제 해결</h2>
 
-<p class="mt-4"><strong>Codex에 think4ever 도구가 보이지 않을 때.</strong> <code>config.toml</code>을 수정한 후에는 Codex를 재시작하세요. 브리지가 시작되지 않으면 Node.js와 npx가 설치되어 있는지 확인하세요.</p>
+<p class="mt-4"><strong>Codex에 Think4Ever 도구가 보이지 않을 때.</strong> <code>config.toml</code>을 수정한 후에는 Codex를 재시작하세요. 브리지가 시작되지 않으면 Node.js와 npx가 설치되어 있는지 확인하세요.</p>
 
 <p class="mt-4"><strong>인증 오류가 발생할 때.</strong> Think4Ever에서 새 토큰을 생성하고 <code>config.toml</code>의 기존 토큰을 교체한 뒤 Codex를 재시작하세요. 노출된 토큰은 반드시 폐기하세요.</p>
 

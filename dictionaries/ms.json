@@ -111,12 +111,12 @@
     "startFree": "Mulakan percuma",
     "docsMenu": {
       "onboardingTitle": "Orientasi Pelanggan",
-      "onboardingDesc": "1 - Mulakan dengan Think4ever.",
-      "designerTitle": "Think4ever Designer",
+      "onboardingDesc": "1 - Mulakan dengan Think4Ever.",
+      "designerTitle": "Think4Ever Designer",
       "designerDesc": "7 - Ketahui cara memetakan sistem.",
       "workspaceTitle": "Ruang Kerja Pelanggan",
       "workspaceDesc": "2 - Mengurus Ruang Kerja Anda",
-      "developerTitle": "Think4ever Developer",
+      "developerTitle": "Think4Ever Developer",
       "developerDesc": "8 - Panduan teknikal untuk pembangun.",
       "createProjectTitle": "Bina Projek Baharu",
       "createProjectDesc": "3 - Cipta projek baharu Anda.",
@@ -128,7 +128,7 @@
       "apiDesc": "11 - Urus token secara pengaturcaraan.",
       "productionHardeningTitle": "Production Hardening",
       "productionHardeningDesc": "5 - Nilai kesediaan pengeluaran projek Anda.",
-      "portalTitle": "Think4ever Portal",
+      "portalTitle": "Think4Ever Portal",
       "portalDesc": "12 - Urus papan pemuka pasukan Anda",
       "marketplaceTitle": "Marketplace",
       "marketplaceDesc": "6 - Cari pekerja bebas, ambil pekerja atau dapatkan kerja.",
@@ -183,11 +183,11 @@
       },
       "moveRocketApp": {
         "title": "Pindahkan Aplikasi Rocket Anda ke Think4Ever",
-        "desc": "Bawa kod Rocket Anda dan terbitkan sebelum 31 Dis"
+        "desc": "Bawa kod Rocket Anda dan terbitkan sebelum 2026-12-31"
       },
       "moveAnythingApp": {
         "title": "Pindahkan Aplikasi Anything Anda ke Think4Ever",
-        "desc": "Bawa aplikasi Anything Anda beserta rekod Postgres-nya"
+        "desc": "Bawa aplikasi Anything Anda beserta rekod Postgres-nya sebelum 2027-01-04"
       },
       "postQuantumMigration": {
         "title": "Migrasi Keselamatan Pasca-Kuantum",
@@ -203,6 +203,7 @@
     "titlePrefix": "Fahami sistem. ",
     "titleHighlight": "Ubah dengan yakin.",
     "subtitle": "Pembangunan dipacu spesifikasi daripada blueprint hidup: tukar pangkalan kod menjadi peta sistem bersama yang boleh disemak dalam beberapa minit, kemudian pastikan setiap perubahan selari dengan hasrat perniagaan.",
+    "intro": "Blueprint hidup ialah gambar rajah seni bina dan spesifikasi perisian anda di satu tempat. Pasukan anda menyemaknya, dan ejen pengekodan anda membina daripadanya. Itulah pembangunan dipacu spesifikasi: bersetuju tentang apa yang perlu dilakukan sistem, kemudian tulis kod.",
     "ctaPrimary": "Analisis projek →",
     "ctaSecondary": "Tonton demo ↗",
     "micro": "Tanpa kad kredit · Teruskan menggunakan alat pengekodan sedia ada",
@@ -213,7 +214,7 @@
     "cardOneBlueprintTag": "LIVING BLUEPRINT",
     "cardOneBlueprintName": "Sistem yang saling bersambung",
     "cardTwoBadge": "REKA BENTUK → KOD",
-    "cardTwoTitle": "Bina sistem yang setia kepada hasrat perniagaan.",
+    "cardTwoTitle": "Pembangunan dipacu spesifikasi, setia kepada hasrat perniagaan.",
     "cardTwoIntentTag": "OBJEKTIF DILULUSKAN",
     "cardTwoIntentName": "Bayaran balik kekal boleh disemak dan kelihatan kepada pelanggan.",
     "cardTwoImplTag": "PELAKSANAAN",
@@ -428,7 +429,7 @@
     "heroMicro": "Tanpa kad kredit · Teruskan menggunakan editor, stack dan alat pengekodan Anda",
     "twoWaysEyebrow": "Dua cara masuk",
     "twoWaysTitle": "Mulakan daripada kod atau hasrat.",
-    "twoWaysSubtitle": "Kedua-dua laluan bertemu pada satu blueprint hidup: konteks bersama untuk manusia dan ejen pengekodan.",
+    "twoWaysSubtitle": "Kedua-dua laluan membawa kepada satu blueprint hidup: gambar rajah seni bina dan spesifikasi sistem anda di satu tempat, dikongsi oleh manusia dan ejen pengekodan.",
     "explorePath1": "Terokai Kod ke Reka bentuk",
     "explorePath2": "Terokai Reka bentuk ke Kod",
     "path1Tag": "Kod → Reka bentuk",
@@ -473,13 +474,13 @@
     "metaTitle": "Gambar Rajah Seni Bina daripada Kod | Think4Ever",
     "metaDesc": "Import repo dan dapatkan peta seni bina, kebergantungan, aliran kerja dan peraturan perniagaan yang sentiasa terkini, dalam beberapa minit.",
     "heroEyebrow": "Kod → Reka bentuk",
-    "heroTitlePrefix": "Fahami dan visualkan mana-mana pangkalan kod ",
+    "heroTitlePrefix": "Visualkan mana-mana pangkalan kod dengan gambar rajah seni bina, ",
     "heroTitleHighlight": "dalam beberapa minit.",
-    "heroSubtitle": "Jana gambar rajah seni bina daripada kod: tukar fail menjadi peta sistem bersama—seni bina, aliran kerja, kebergantungan dan peraturan perniagaan—sebelum sesiapa mengubah kod.",
+    "heroSubtitle": "Tukarkan kod anda kepada gambar rajah seni bina, bersama peta aliran kerja, kebergantungan dan peraturan perniagaannya. Pasukan anda boleh menyemak keseluruhan sistem sebelum sesiapa mengubah kod.",
     "heroCtaPrimary": "Mulakan percuma →",
     "heroCtaSecondary": "Tonton demo produk ↗",
     "seeSystemEyebrow": "Lihat sistem",
-    "seeSystemTitle": "Lihat sistem sebagai gambar rajah seni bina yang hidup, bukan satu lagi ringkasan kod.",
+    "seeSystemTitle": "Gambar rajah seni bina keseluruhan sistem, bukan ringkasan kod yang lain.",
     "seeSystemSubtitle": "Think4Ever menghubungkan struktur dan tingkah laku yang bertaburan di seluruh repositori menjadi satu model yang boleh disemak.",
     "seeSystemLinkText": "Ketahui apa yang perlu ditunjukkan oleh visualisasi pangkalan kod yang berkesan",
     "seeSystemList": [
@@ -515,9 +516,9 @@
     "metaTitle": "Pembangunan Dipacu Spesifikasi untuk Claude Code dan Codex",
     "metaDesc": "Tukar hasrat perniagaan yang diluluskan menjadi spesifikasi hidup, kemudian bina dengan Think4Ever atau ejen pengekodan Anda sendiri melalui Think MCP.",
     "heroEyebrow": "Reka bentuk → Kod",
-    "heroTitlePrefix": "Tukar hasrat yang diluluskan menjadi ",
+    "heroTitlePrefix": "Pembangunan dipacu spesifikasi: tukar hasrat yang diluluskan menjadi ",
     "heroTitleHighlight": "pelaksanaan yang koheren.",
-    "heroSubtitle": "Pembangunan dipacu spesifikasi untuk pasukan: tentukan apa yang mesti benar, semak bersama pemiliknya, kemudian bina dengan konteks bersama.",
+    "heroSubtitle": "Pembangunan dipacu spesifikasi bermaksud bersetuju tentang apa yang perlu dilakukan perisian sebelum menulis kod. Dalam Think4Ever, anda mentakrifkan peraturan dan menyemaknya bersama orang yang memilikinya. Kemudian anda membina dengan Claude Code, Codex, Cursor atau ejen pengekodan lain yang serasi MCP.",
     "heroCtaPrimary": "Mulakan percuma →",
     "heroCtaSecondary": "Tonton demo produk ↗",
     "coherenceEyebrow": "Koheren",
@@ -554,6 +555,7 @@
     "heroCtaSecondary": "Lihat panduan integrasi ↗",
     "chooseEyebrow": "Pilih sambungan",
     "chooseTitle": "Konteks harus bertahan lebih lama daripada sesi ejen.",
+    "guidesTitle": "Panduan persediaan",
     "card1Tag": "Think MCP",
     "card1Title": "Konteks sistem melalui MCP",
     "card1Desc": "Dedahkan blueprint yang telah disemak kepada klien MCP yang disokong sebelum mereka merancang atau mengubah kod.",
@@ -1178,6 +1180,18 @@
       {
         "q": "Bagaimanakah saya menilai keperluan keselamatan dan penempatan?",
         "a": "Akses repositori, aliran data pembekal model dan keperluan penempatan berbeza mengikut persekitaran. Semak gambaran keseluruhan Kepercayaan & Keselamatan untuk butiran perusahaan."
+      },
+      {
+        "q": "Berapakah kos Think4Ever?",
+        "a": "Tiada langganan. Anda bermula secara percuma dan membeli kredit dalam pakej hanya apabila perlu: pakej Think New berharga $25 hingga $100, dan pakej Think Big $180 hingga $960. Setiap projek yang anda kekalkan menggunakan 90 kredit sebulan, dan kerja AI menggunakan kredit mengikut penggunaan. Think Blue dihargakan untuk setiap organisasi.",
+        "href": "/price/",
+        "linkText": "Lihat harga dan pelan"
+      },
+      {
+        "q": "Apakah yang termasuk dalam pelan percuma?",
+        "a": "Think Free berharga $0. Ia merangkumi 500 kredit yang diberikan sekali dan satu projek, dan anda membawa kunci AI sendiri. Apabila memerlukan lebih, tukar kepada Think New (1 pengguna, sehingga 10 projek) atau Think Big (sehingga 25 pengguna dan 25 projek).",
+        "href": "/price/",
+        "linkText": "Lihat harga dan pelan"
       }
     ],
     "ctaTitle": "Mulakan dengan satu projek sebenar.",
@@ -1891,12 +1905,12 @@
     "note": "Pelan percuma dengan 500 kredit. Tanpa kad kredit."
   },
   "whatsNewPage": {
-    "metaTitle": "Apa yang terbaharu dalam think4ever | Think4Ever",
+    "metaTitle": "Apa yang terbaharu dalam Think4Ever | Think4Ever",
     "metaDesc": "Semua yang baharu di Think4Ever sejak September 2025, bulan demi bulan: 202 ciri untuk merancang, mereka bentuk, membina dan berkongsi perisian dengan AI.",
     "eyebrow": "September 2025 – Disember 2026",
     "titleLine1": "Terbaharu",
     "titleLine2Prefix": "dalam ",
-    "lead": "Pernah mencuba think4ever sebelum ini? Inilah segala yang telah dipelajarinya sejak itu, bulan demi bulan, dalam bahasa mudah.",
+    "lead": "Pernah mencuba Think4Ever sebelum ini? Inilah segala yang telah dipelajarinya sejak itu, bulan demi bulan, dalam bahasa mudah.",
     "seeLatest": "Lihat yang terkini",
     "downloadPdf": "Muat turun sebagai PDF",
     "chartAria": "Ciri baharu setiap bulan",

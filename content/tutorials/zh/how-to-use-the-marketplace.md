@@ -124,10 +124,6 @@ hideThumbnail: true
 </ol>
 
 <p class="mt-4">完善的个人资料有助于 ThinkBrain 为客户的提案打分。该分数会将您的个人资料和您的回答与职位要求进行对照评估。</p>
-
-<blockquote class="border-l-4 border-[#314865] bg-[#314865]/5 py-2 px-6 rounded-r-lg text-gray-900 font-medium not-italic my-6">
-发布前需确认：My Profile 选项卡上的具体字段。演示录像未显示个人资料设置界面。
-</blockquote>
 </section>
 
 <div class="h-px bg-gray-100 my-8"></div>

@@ -155,7 +155,7 @@ args = [
 </div>
 
 <ol class="list-decimal pl-6 mt-4 space-y-4" start="4">
-<li>Simpan berkas dan mulai ulang Codex. Alat think4ever akan dimuat pada sesi baru.</li>
+<li>Simpan berkas dan mulai ulang Codex. Alat Think4Ever akan dimuat pada sesi baru.</li>
 <li>Periksa koneksinya: minta Codex mencantumkan alat think4ever-nya, atau menyebutkan nama proyek aktif Anda.</li>
 </ol>
 
@@ -243,7 +243,7 @@ args = [
 <section>
 <h2 class="text-2xl font-bold text-gray-900 mb-4">Pemecahan Masalah</h2>
 
-<p class="mt-4"><strong>Codex tidak melihat alat think4ever.</strong> Mulai ulang Codex setelah mengubah <code>config.toml</code>. Jika bridge tidak mau berjalan, pastikan Node.js dan npx sudah terpasang.</p>
+<p class="mt-4"><strong>Codex tidak melihat alat Think4Ever.</strong> Mulai ulang Codex setelah mengubah <code>config.toml</code>. Jika bridge tidak mau berjalan, pastikan Node.js dan npx sudah terpasang.</p>
 
 <p class="mt-4"><strong>Kesalahan autentikasi.</strong> Buat token baru di Think4Ever, ganti token lama di <code>config.toml</code>, lalu mulai ulang Codex. Cabut token mana pun yang sempat terekspos.</p>
 

@@ -78,7 +78,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 <p>Kodningsagenter er fuldstændig begrænset af deres kontekstvindue. Think4Ever gemmer produktets blueprint som en permanent, maskinlæsbar struktur, der omfatter koncepter, designkontrakter, brugerflows, navngivne forretningsregler, ERD'er, API-kontrakter, UI-design og rolle-/adgangsmatricer. Fordi alle værktøjer i miljøet forbinder til præcis den specifikation over MCP, brydes værktøjsbindingen.</p>
 <div class="bg-blue-50/50 border-l-4 border-primary p-4 rounded-r-xl my-4">
 <span class="block text-[10px] font-bold text-primary uppercase tracking-wider mb-1">Standard promptmønster til klientintegration</span>
-<p class="text-sm italic text-gray-700">"Read the active think4ever concept before doing anything else, and treat it as the source of truth for this session."</p>
+<p class="text-sm italic text-gray-700">"Read the active Think4Ever concept before doing anything else, and treat it as the source of truth for this session."</p>
 </div>
 </div>
 
@@ -87,7 +87,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 <p>Udviklere brænder ikke længere de første 20 minutter af hver kodningssession af på at genbeskrive datamodeller, endpoints eller designregler for deres chatassistenter. Klienten henter disse parametre programmatisk ved opstart.</p>
 <div class="bg-blue-50/50 border-l-4 border-primary p-4 rounded-r-xl my-4">
 <span class="block text-[10px] font-bold text-primary uppercase tracking-wider mb-1">Standard promptmønster til klientintegration</span>
-<p class="text-sm italic text-gray-700">"Load my project context from think4ever — concept, data objects, api contracts, and design rules — instead of asking me to describe it."</p>
+<p class="text-sm italic text-gray-700">"Load my project context from Think4Ever — concept, data objects, api contracts, and design rules — instead of asking me to describe it."</p>
 </div>
 </div>
 
@@ -96,7 +96,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 <p>Opgavens livscyklus demokratiseres fuldt ud på tværs af værktøjer. Underagenter kan liste, samle op, opdatere og lukke projektopgaver direkte fra enhver forbundet grænseflade og holde teamstatus perfekt synkroniseret, uanset om en udvikler arbejder i en terminal eller et visuelt IDE-arbejdsområde.</p>
 <div class="bg-blue-50/50 border-l-4 border-primary p-4 rounded-r-xl my-4">
 <span class="block text-[10px] font-bold text-primary uppercase tracking-wider mb-1">Standard promptmønster til klientintegration</span>
-<p class="text-sm italic text-gray-700">"List my open think4ever tasks and start the highest-priority one."</p>
+<p class="text-sm italic text-gray-700">"List my open Think4Ever tasks and start the highest-priority one."</p>
 </div>
 </div>
 
@@ -105,7 +105,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 <p>Når lokale testsuiter fejler eller runtime-fejl opstår midt i en session, pinger den udførende agent direkte MCP-gatewayen for at oprette en sag med komplet arkitektonisk kontekst, så fejlsøgningslogfiler ikke fordamper, når den aktuelle chat slutter.</p>
 <div class="bg-blue-50/50 border-l-4 border-primary p-4 rounded-r-xl my-4">
 <span class="block text-[10px] font-bold text-primary uppercase tracking-wider mb-1">Standard promptmønster til klientintegration</span>
-<p class="text-sm italic text-gray-700">"Create a think4ever issue for this failing test with the stack trace and your root-cause analysis."</p>
+<p class="text-sm italic text-gray-700">"Create a Think4Ever issue for this failing test with the stack trace and your root-cause analysis."</p>
 </div>
 </div>
 
@@ -114,7 +114,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 <p>Når en udvikler udfører en strukturel refaktorering, opdaterer agenten ikke kun de lokale filer — den opdaterer de underliggende blueprints inde i Think4Ever, så dokumentationen naturligt følger kodeændringer dynamisk.</p>
 <div class="bg-blue-50/50 border-l-4 border-primary p-4 rounded-r-xl my-4">
 <span class="block text-[10px] font-bold text-primary uppercase tracking-wider mb-1">Standard promptmønster til klientintegration</span>
-<p class="text-sm italic text-gray-700">"I split the billing module in two — update the think4ever concept and requirements to match."</p>
+<p class="text-sm italic text-gray-700">"I split the billing module in two — update the Think4Ever concept and requirements to match."</p>
 </div>
 </div>
 
@@ -123,7 +123,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 <p>Produktviden forbliver forankret inde i Think4Ever i stedet for at være spredt over uensartede chatlogfiler hos forskellige leverandører. Udviklingsteams kan skifte deres agentstack midt i et projekt uden at miste kontekstuelt momentum.</p>
 <div class="bg-blue-50/50 border-l-4 border-primary p-4 rounded-r-xl my-4">
 <span class="block text-[10px] font-bold text-primary uppercase tracking-wider mb-1">Standard promptmønster til klientintegration</span>
-<p class="text-sm italic text-gray-700">"You're new to this project — read everything in think4ever and continue where the previous agent stopped."</p>
+<p class="text-sm italic text-gray-700">"You're new to this project — read everything in Think4Ever and continue where the previous agent stopped."</p>
 </div>
 </div>
 </div>

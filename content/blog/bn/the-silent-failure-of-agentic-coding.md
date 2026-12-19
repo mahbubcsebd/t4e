@@ -12,7 +12,7 @@ hideThumbnail: true
 <div class="space-y-8 text-gray-600">
 <section>
 <p>একটি কোডিং এজেন্টকে বিস্তারিত কনটেক্সট দিলে, এমনকি সম্পূর্ণ ডিজাইন দিলেও, তার মানে এই নয় যে সে আপনার উদ্দেশ্য অনুযায়ী অ্যাপ্লিকেশনটিই বানাবে। সে এমন কিছু বানাবে যা চলে, অথচ নীরবে স্পেসিফিকেশন থেকে সরে যায়। আমরা একে বলি স্পেক ড্রিফট, আর এজেন্ট নিজে থেকে আপনাকে তা জানাবে না।</p>
-<p class="mt-4">এটি ধরার জন্যই আমরা বানিয়েছি think4ever Gap Analysis, আমাদের সবচেয়ে নতুন ফিচার। একটি বাস্তব প্রজেক্টে এটি কী পেয়েছে, তা এখানে।</p>
+<p class="mt-4">এটি ধরার জন্যই আমরা বানিয়েছি Think4Ever Gap Analysis, আমাদের সবচেয়ে নতুন ফিচার। একটি বাস্তব প্রজেক্টে এটি কী পেয়েছে, তা এখানে।</p>
 </section>
 
 <section>
@@ -46,8 +46,8 @@ hideThumbnail: true
 </section>
 
 <section>
-<h2 class="text-2xl font-bold text-gray-900 mb-4">পরিচিতি: think4ever Gap Analysis</h2>
-<p>Gap Analysis আমাদের সবচেয়ে নতুন think4ever ফিচার। এটি দেখায় কী তৈরি হয়েছে আর কী এখনও বাকি: আপনার think4ever ডিজাইনকে প্রজেক্টের কোডের সঙ্গে তুলনা করে এবং এর প্রতিটি অংশের ওপর একটি শতাংশ বসায়।</p>
+<h2 class="text-2xl font-bold text-gray-900 mb-4">পরিচিতি: Think4Ever Gap Analysis</h2>
+<p>Gap Analysis আমাদের সবচেয়ে নতুন Think4Ever ফিচার। এটি দেখায় কী তৈরি হয়েছে আর কী এখনও বাকি: আপনার Think4Ever ডিজাইনকে প্রজেক্টের কোডের সঙ্গে তুলনা করে এবং এর প্রতিটি অংশের ওপর একটি শতাংশ বসায়।</p>
 <ul class="list-disc pl-6 mt-4 space-y-2">
 <li><strong>ডিজাইনের প্রতিটি অংশ স্কোর পায়:</strong> প্রতিটি ফিল্ড ও বোতাম পর্যন্ত স্ক্রিন, ধাপে ধাপে বিজনেস ফ্লো, ডেটা অবজেক্ট, বিজনেস রুল, API এন্ডপয়েন্ট, রোল ও আরও। লাল মানে প্রায় অনুপস্থিত, কমলা মানে আংশিক তৈরি, সবুজ মানে তৈরি।</li>
 <li><strong>প্রতিটি স্কোরের কারণ আছে:</strong> কী পাওয়া গেছে, কী অনুপস্থিত, এবং কোড নিজে, ফাঁক চিহ্নিত করে।</li>
@@ -61,7 +61,7 @@ hideThumbnail: true
 <p class="rounded-xl bg-[#eaf1ff] px-5 py-4 text-center text-sm font-bold text-[#1b30a7] md:text-base">ডিজাইন &rarr; তৈরি &rarr; কোড ফিরিয়ে আনা &rarr; Gap Analysis &rarr; টাস্ক &rarr; ঠিক করা &rarr; আবার যাচাই</p>
 <ol class="list-decimal pl-6 mt-6 space-y-3">
 <li><strong>think4ever-এ ডিজাইন করুন:</strong> কনসেপ্ট, ফ্লো, ডেটা, রুল ও UI স্ক্রিন।</li>
-<li><strong>তৈরি করুন</strong> MCP-র মাধ্যমে Claude Code দিয়ে, অথবা Cursor, Codex বা think4ever এজেন্ট দিয়ে।</li>
+<li><strong>তৈরি করুন</strong> MCP-র মাধ্যমে Claude Code দিয়ে, অথবা Cursor, Codex বা Think4Ever এজেন্ট দিয়ে।</li>
 <li><strong>কোড ফিরিয়ে আনুন</strong> think4ever-এ এবং ডিজাইনের বিপরীতে Gap Analysis চালান।</li>
 <li><strong>টাস্ক তালিকা তৈরি করুন</strong> ফাইন্ডিং থেকে।</li>
 <li><strong>টাস্কগুলো Claude Code-কে দিন</strong> ঠিক করতে, তারপর ঠিক করা কোড ফিরিয়ে আনুন।</li>
@@ -108,18 +108,18 @@ hideThumbnail: true
 <h2 class="text-2xl font-bold text-gray-900 mb-4">মূল শিক্ষা</h2>
 <p>কোডিং এজেন্টকে জিজ্ঞেস করবেন না সে আপনার উদ্দেশ্য অনুযায়ী বানিয়েছে কি না। তাকে একটি ডিজাইন দিন, তারপর প্রতিবার সেই ডিজাইনের বিপরীতে কোড মাপুন।</p>
 <p class="mt-4">কোডিং এজেন্ট দ্রুত ও সক্ষম, আর MCP-র মাধ্যমে একটি ডিজাইন তাদের অনেক ভালো করে তোলে। কিন্তু পূর্ণ কনটেক্সট থাকলেও তারা নির্ভরযোগ্যভাবে উদ্দিষ্ট অ্যাপ্লিকেশন তৈরি করে না। ডিজাইন নির্ধারণ করে "সম্পন্ন" মানে কী। Gap Analysis তা মাপে, ফাঁকগুলোকে টাস্কে রূপ দেয় এবং কোড ডিজাইনের সঙ্গে না মেলা পর্যন্ত লুপ বন্ধ করে।</p>
-<p class="mt-4">নিজের প্রজেক্টে think4ever Gap Analysis চেষ্টা করুন: <a href="https://think4ever.com/docs/gap_analysis/" target="_blank" rel="noopener noreferrer" class="text-[#1b30a7] hover:underline font-medium">think4ever.com/docs/gap_analysis/</a></p>
+<p class="mt-4">নিজের প্রজেক্টে Think4Ever Gap Analysis চেষ্টা করুন: <a href="https://think4ever.com/docs/gap_analysis/" target="_blank" rel="noopener noreferrer" class="text-[#1b30a7] hover:underline font-medium">think4ever.com/docs/gap_analysis/</a></p>
 </section>
 
 <section>
 <h2 class="text-2xl font-bold text-gray-900 mb-4">আরও জানুন</h2>
 <ul class="list-disc pl-6 space-y-2">
 <li><a href="https://think4ever.com/docs/gap_analysis/" target="_blank" rel="noopener noreferrer" class="text-[#1b30a7] hover:underline font-medium">Gap Analysis ডকুমেন্টেশন</a>: কীভাবে বিশ্লেষণ চালাতে, ফলাফল পড়তে ও ফাঁক বন্ধ করতে হয়</li>
-<li><a href="/bn/tutorials/how-to-design-in-think/" class="text-[#1b30a7] hover:underline font-medium">টিউটোরিয়াল: Think-এ ডিজাইন, Claude-এ কোড</a>: MCP-র মাধ্যমে Claude Code-কে আপনার think4ever ডিজাইনের সঙ্গে যুক্ত করুন</li>
+<li><a href="/bn/tutorials/how-to-design-in-think/" class="text-[#1b30a7] hover:underline font-medium">টিউটোরিয়াল: Think-এ ডিজাইন, Claude-এ কোড</a>: MCP-র মাধ্যমে Claude Code-কে আপনার Think4Ever ডিজাইনের সঙ্গে যুক্ত করুন</li>
 <li><a href="https://think4ever.com/docs/mcp_claude_code/" target="_blank" rel="noopener noreferrer" class="text-[#1b30a7] hover:underline font-medium">Claude Code-এর সঙ্গে Think MCP</a>: সেটআপ ও টুল</li>
 <li><a href="/bn/blog/white-paper-think-design-redefining-the-ai-coding-harness-for-enterprise-software-development/" class="text-[#1b30a7] hover:underline font-medium">হোয়াইট পেপার: Think Design, AI কোডিং হারনেসের নতুন সংজ্ঞা</a>: কেন ডিজাইনই হারনেস</li>
 <li><a href="/bn/blog/architecture-first-agentic-development-with-think4ever/" class="text-[#1b30a7] hover:underline font-medium">think4ever-এর সঙ্গে আর্কিটেকচার-ফার্স্ট এজেন্টিক ডেভেলপমেন্ট</a></li>
-<li><a href="/bn/tutorials/design-artifacts-guide/" class="text-[#1b30a7] hover:underline font-medium">ব্লুপ্রিন্টকে কাজে লাগান</a>: SDLC জুড়ে think4ever ডিজাইন আর্টিফ্যাক্ট ব্যবহার</li>
+<li><a href="/bn/tutorials/design-artifacts-guide/" class="text-[#1b30a7] hover:underline font-medium">ব্লুপ্রিন্টকে কাজে লাগান</a>: SDLC জুড়ে Think4Ever ডিজাইন আর্টিফ্যাক্ট ব্যবহার</li>
 </ul>
 </section>
 </div>

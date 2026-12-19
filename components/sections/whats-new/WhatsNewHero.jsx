@@ -29,7 +29,7 @@ export default function WhatsNewHero({ months, total }) {
         <h1 className="mt-5 text-4xl font-black leading-[1.05] tracking-tight text-foreground sm:text-6xl lg:text-7xl">
           {t("whatsNewPage.titleLine1")}
           <br />
-          {t("whatsNewPage.titleLine2Prefix")}think<span className="text-primary">4</span>ever
+          {t("whatsNewPage.titleLine2Prefix")}Think<span className="text-primary">4</span>Ever
         </h1>
 
         <p className="mt-5 max-w-xl text-base leading-relaxed text-muted-foreground sm:text-lg">

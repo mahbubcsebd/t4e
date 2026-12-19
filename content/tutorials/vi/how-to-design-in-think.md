@@ -86,7 +86,7 @@ hideThumbnail: true
 </figure>
 
 <ol class="list-decimal pl-6 mt-4 space-y-4" start="5">
-<li>Dán lệnh đó vào cửa sổ dòng lệnh của quý vị, hoặc vào thẳng Claude Code để công cụ tự chạy. Claude Code sẽ xác nhận máy chủ MCP think4ever đã được thêm và kết nối.</li>
+<li>Dán lệnh đó vào cửa sổ dòng lệnh của quý vị, hoặc vào thẳng Claude Code để công cụ tự chạy. Claude Code sẽ xác nhận máy chủ MCP Think4Ever đã được thêm và kết nối.</li>
 </ol>
 
 <figure class="my-10">
@@ -174,7 +174,7 @@ hideThumbnail: true
 </table>
 </div>
 
-<p class="mt-4">Claude Code có thể dùng tên gọi riêng cho các kịch bản này. Trong bản demo, công cụ gọi chúng là "Develop inside think4ever" (kịch bản 1), "Develop locally with me" (kịch bản 2) và "Hybrid" (kịch bản 3).</p>
+<p class="mt-4">Claude Code có thể dùng tên gọi riêng cho các kịch bản này. Trong bản demo, công cụ gọi chúng là "Develop inside Think4Ever" (kịch bản 1), "Develop locally with me" (kịch bản 2) và "Hybrid" (kịch bản 3).</p>
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
@@ -184,7 +184,7 @@ hideThumbnail: true
 
 <p class="mt-4"><strong>Khuyên dùng: kịch bản 3.</strong> Claude Code thực hiện việc lập trình bằng gói đăng ký của riêng quý vị, còn Think4Ever lưu giữ thiết kế, ứng dụng được lưu trữ và cơ sở dữ liệu ở một nơi dùng chung cho cả nhóm.</p>
 
-<p class="mt-4">Với kịch bản 3, Claude Code tiếp tục hỏi <strong>cách thức xây dựng mã nguồn bên trong Think4Ever</strong>. Hãy chọn <strong>I write it into think4ever</strong>. Claude Code sau đó sẽ ghi từng tệp trực tiếp vào không gian làm việc Think4Ever của quý vị. Các lựa chọn còn lại sẽ chuyển phần lập trình sang cho agent của Think4Ever, tức là kịch bản 1 và sử dụng credit AI của Think4Ever.</p>
+<p class="mt-4">Với kịch bản 3, Claude Code tiếp tục hỏi <strong>cách thức xây dựng mã nguồn bên trong Think4Ever</strong>. Hãy chọn <strong>I write it into Think4Ever</strong>. Claude Code sau đó sẽ ghi từng tệp trực tiếp vào không gian làm việc Think4Ever của quý vị. Các lựa chọn còn lại sẽ chuyển phần lập trình sang cho agent của Think4Ever, tức là kịch bản 1 và sử dụng credit AI của Think4Ever.</p>
 
 <p class="mt-4">Nếu Claude Code vẫn bắt đầu ghi tệp cục bộ, hãy nói với công cụ <em>"not locally"</em>. Công cụ sẽ hỏi có xóa bộ khung cục bộ không và chuyển sang ghi trực tiếp vào Think4Ever.</p>
 

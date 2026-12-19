@@ -86,7 +86,7 @@ hideThumbnail: true
 <section>
 <h2 class="text-2xl font-bold text-gray-900 mb-4">Քայլ 2. դիզայնը հանձնեք Cursor-ին</h2>
 <p>Դիզայնը հաստատելուց հետո մենք թույլ տվեցինք Cursor-ին գրել կոդը։ Cursor-ը կարդում է դիզայնը ուղիղ think4ever-ից MCP-ով, ուստի ոչինչ չի կորչում պատճենել-տեղադրել սպեցիֆիկացիայի մեջ։ Մեր <a href="https://think4ever.com/docs/think_mcp/" target="_blank" rel="noopener noreferrer" class="text-[#1b30a7] hover:underline font-medium">Think MCP փաստաթղթերը</a> բացատրում են, թե ինչպես միացնել Claude-ը, Codex-ը և Cursor-ը։</p>
-<p class="mt-4"><strong>Միացրեք Cursor-ը մեկ անգամ.</strong> Նախագծում բացեք MCP &amp; Tools և ստեղծեք մուտքի թոքեն։ Ավելացրեք think4ever սերվերը Cursor-ի MCP կարգավորումներում, վերագործարկեք Cursor-ը և ստուգեք, որ think4ever գործիքները բեռնվում են։ Քայլերը նույնն են, ինչ մեր <a href="/hy/tutorials/design-in-think-code-in-codex/" class="text-[#1b30a7] hover:underline font-medium">Նախագծեք Think-ում, կոդավորեք Codex-ով</a> ուսումնական նյութում։</p>
+<p class="mt-4"><strong>Միացրեք Cursor-ը մեկ անգամ.</strong> Նախագծում բացեք MCP &amp; Tools և ստեղծեք մուտքի թոքեն։ Ավելացրեք Think4Ever սերվերը Cursor-ի MCP կարգավորումներում, վերագործարկեք Cursor-ը և ստուգեք, որ Think4Ever գործիքները բեռնվում են։ Քայլերը նույնն են, ինչ մեր <a href="/hy/tutorials/design-in-think-code-in-codex/" class="text-[#1b30a7] hover:underline font-medium">Նախագծեք Think-ում, կոդավորեք Codex-ով</a> ուսումնական նյութում։</p>
 <figure class="my-8">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
 <img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-6.jpg" alt="think4ever-ը տալիս է Cursor-ի կարգավորման հատվածը։ Ձեր թոքենը ցուցադրվում է միայն մեկ անգամ։" class="w-full h-auto" />
@@ -101,12 +101,12 @@ hideThumbnail: true
 </figure>
 <p class="mt-4"><strong>Պատճենեք build brief-ը.</strong> UI Designs-ում սեղմեք Build UI և պատճենեք brief-ը։ Այն գործակալին ասում է բեռնել concept-ը, տեխնիկական պահանջները և էկրանների դիզայնները՝ նախքան որևէ կոդ գրելը։</p>
 <p class="mt-4"><strong>Սկսեք դատարկ թղթապանակից.</strong> Մենք Cursor-ում բացեցինք նոր թղթապանակ, տեղադրեցինք brief-ը և թույլ տվեցինք Cursor-ին քաշել դիզայնը։</p>
-<p class="mt-4">Այնտեղից Cursor-ը կառուցեց Node.js և Express հավելված՝ MySQL տվյալների բազայով և պարզ JavaScript frontend-ով։ Այն միացրեց տվյալների աղբյուրները և կառուցեց յուրաքանչյուր էկրան՝ հաստատված դիզայններին համապատասխան։ Կառուցումը աշխատում է Cursor-ում, ուստի think4ever կրեդիտներ չի օգտագործում։</p>
+<p class="mt-4">Այնտեղից Cursor-ը կառուցեց Node.js և Express հավելված՝ MySQL տվյալների բազայով և պարզ JavaScript frontend-ով։ Այն միացրեց տվյալների աղբյուրները և կառուցեց յուրաքանչյուր էկրան՝ հաստատված դիզայններին համապատասխան։ Կառուցումը աշխատում է Cursor-ում, ուստի Think4Ever կրեդիտներ չի օգտագործում։</p>
 <figure class="my-8">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
 <img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-8.jpg" alt="Cursor-ը կառուցում է dashboard-ը think4ever դիզայնից։" class="w-full h-auto" />
 </div>
-<figcaption class="mt-4 text-center text-sm italic text-gray-500">Cursor-ը կառուցում է dashboard-ը think4ever դիզայնից։</figcaption>
+<figcaption class="mt-4 text-center text-sm italic text-gray-500">Cursor-ը կառուցում է dashboard-ը Think4Ever դիզայնից։</figcaption>
 </figure>
 <h3 class="text-xl font-bold text-gray-900 mb-3 mt-6">Կոդի հետ բերումը</h3>
 <p>Դիզայնը և կոդը համաժամանակ պահելու համար մենք նախագիծը միացրեցինք GitHub-ին think4ever-ի տարբերակների կառավարման միջոցով։ Մեկ push Cursor-ից և մեկ pull think4ever-ում, և think4ever-ը կարդաց կոդը ու քարտեզագրեց, թե ինչ էր կառուցել Cursor-ը։</p>

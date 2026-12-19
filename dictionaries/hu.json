@@ -111,12 +111,12 @@
     "startFree": "Ingyenes indulás",
     "docsMenu": {
       "onboardingTitle": "Ügyfél-onboarding",
-      "onboardingDesc": "1 - Első lépések a Think4ever használatához.",
-      "designerTitle": "Think4ever Designer",
+      "onboardingDesc": "1 - Első lépések a Think4Ever használatához.",
+      "designerTitle": "Think4Ever Designer",
       "designerDesc": "7 - Tanulja meg a rendszerek feltérképezését.",
       "workspaceTitle": "Ügyfél-munkaterület",
       "workspaceDesc": "2 - A munkaterület kezelése",
-      "developerTitle": "Think4ever Developer",
+      "developerTitle": "Think4Ever Developer",
       "developerDesc": "8 - Műszaki útmutató fejlesztőknek.",
       "createProjectTitle": "Új projekt építése",
       "createProjectDesc": "3 - Hozza létre új projektjét.",
@@ -128,7 +128,7 @@
       "apiDesc": "11 - Tokenek programozott kezelése.",
       "productionHardeningTitle": "Production hardening",
       "productionHardeningDesc": "5 - Mérje fel projektje éles üzemi készenlétét.",
-      "portalTitle": "Think4ever Portal",
+      "portalTitle": "Think4Ever Portal",
       "portalDesc": "12 - A csapat irányítópultjának kezelése",
       "marketplaceTitle": "Marketplace",
       "marketplaceDesc": "6 - Találjon szabadúszókat, vegyen fel vagy vállaljon munkát.",
@@ -183,11 +183,11 @@
       },
       "moveRocketApp": {
         "title": "Rocket-alkalmazás áthelyezése a Think4Everre",
-        "desc": "Hozza át a Rocket kódját, és tegye közzé dec. 31. előtt"
+        "desc": "Hozza át a Rocket kódját, és tegye közzé 2026-12-31 előtt"
       },
       "moveAnythingApp": {
         "title": "Anything-alkalmazás áthelyezése a Think4Everre",
-        "desc": "Hozza át az Anything-alkalmazást és Postgres-rekordjait"
+        "desc": "Hozza át az Anything-alkalmazást és Postgres-rekordjait 2027-01-04 előtt"
       },
       "postQuantumMigration": {
         "title": "Posztkvantum biztonsági migráció",
@@ -203,6 +203,7 @@
     "titlePrefix": "Értse meg a rendszert. ",
     "titleHighlight": "Változtasson magabiztosan.",
     "subtitle": "Specifikációvezérelt fejlesztés élő tervből: alakítson egy kódbázist perceken belül közös, áttekinthető rendszertérképpé, majd tartsa minden változtatást összhangban az üzleti szándékkal.",
+    "intro": "Az élő blueprint a szoftver architektúradiagramja és specifikációja egy helyen. A csapat átnézi, a kódolóügynökök pedig ebből építkeznek. Ez a specifikációvezérelt fejlesztés: először megállapodnak abban, mit kell tennie a rendszernek, és csak utána írják meg a kódot.",
     "ctaPrimary": "Projekt elemzése →",
     "ctaSecondary": "Demó megtekintése ↗",
     "micro": "Bankkártya nélkül · Megtarthatja meglévő kódolóeszközeit",
@@ -213,7 +214,7 @@
     "cardOneBlueprintTag": "ÉLŐ BLUEPRINT",
     "cardOneBlueprintName": "Az összekapcsolt rendszer",
     "cardTwoBadge": "TERV → KÓD",
-    "cardTwoTitle": "Építsen az üzleti szándékhoz hű rendszereket.",
+    "cardTwoTitle": "Specifikációvezérelt fejlesztés, hűen az üzleti szándékhoz.",
     "cardTwoIntentTag": "JÓVÁHAGYOTT CÉL",
     "cardTwoIntentName": "A visszatérítések áttekinthetők és az ügyfél számára láthatók maradnak.",
     "cardTwoImplTag": "MEGVALÓSÍTÁS",
@@ -428,7 +429,7 @@
     "heroMicro": "Bankkártya nélkül · Megtarthatja szerkesztőjét, stackjét és kódolóeszközeit",
     "twoWaysEyebrow": "Két belépési pont",
     "twoWaysTitle": "Indulhat kódból vagy szándékból.",
-    "twoWaysSubtitle": "Mindkét út egyetlen élő blueprintben találkozik: közös kontextus embereknek és kódolóügynököknek.",
+    "twoWaysSubtitle": "Mindkét út egyetlen élő blueprinthez vezet: a rendszer architektúradiagramja és specifikációja egy helyen, emberek és kódolóügynökök közös használatában.",
     "explorePath1": "A Kód → Terv megismerése",
     "explorePath2": "A Terv → Kód megismerése",
     "path1Tag": "Kód → Terv",
@@ -473,13 +474,13 @@
     "metaTitle": "Architektúradiagramok kódból, bármely kódbázishoz",
     "metaDesc": "Importáljon egy tárolót, és kapjon mindig naprakész térképet az architektúráról, függőségekről, munkafolyamatokról és üzleti szabályokról.",
     "heroEyebrow": "Kód → Terv",
-    "heroTitlePrefix": "Értsen meg és vizualizáljon bármely kódbázist ",
+    "heroTitlePrefix": "Jelenítsen meg bármely kódbázist architektúradiagramokkal, ",
     "heroTitleHighlight": "percek alatt.",
-    "heroSubtitle": "Készítsen architektúradiagramokat kódból: alakítsa a fájlokat közös rendszertérképpé – architektúra, munkafolyamatok, függőségek és üzleti szabályok –, mielőtt bárki hozzányúlna a kódhoz.",
+    "heroSubtitle": "Alakítsa a kódját architektúradiagramokká, a munkafolyamatok, függőségek és üzleti szabályok térképével együtt. A csapat az egész rendszert átnézheti, mielőtt bárki módosítaná a kódot.",
     "heroCtaPrimary": "Ingyenes indulás →",
     "heroCtaSecondary": "Termékdemó megtekintése ↗",
     "seeSystemEyebrow": "Lássa a rendszert",
-    "seeSystemTitle": "Élő architektúradiagramokon lássa a rendszert, ne még egy kódösszefoglalóban.",
+    "seeSystemTitle": "Az egész rendszer architektúradiagramjai, nem újabb kódösszefoglaló.",
     "seeSystemSubtitle": "A Think4Ever a tárolóban szétszórt struktúrát és működést egyetlen, áttekinthető modellé kapcsolja össze.",
     "seeSystemLinkText": "Mit kell mutatnia egy hatékony kódbázis-vizualizációnak",
     "seeSystemList": [
@@ -515,9 +516,9 @@
     "metaTitle": "Specifikációvezérelt fejlesztés Claude Code-hoz és Codexhez",
     "metaDesc": "Alakítsa a jóváhagyott üzleti szándékot élő specifikációvá, majd építsen a Think4Everrel vagy a saját kódolóügynökével a Think MCP-n keresztül.",
     "heroEyebrow": "Terv → Kód",
-    "heroTitlePrefix": "Alakítsa a jóváhagyott szándékot ",
+    "heroTitlePrefix": "Specifikációvezérelt fejlesztés: alakítsa a jóváhagyott szándékot ",
     "heroTitleHighlight": "összhangban álló megvalósítássá.",
-    "heroSubtitle": "Specifikációvezérelt fejlesztés csapatoknak: határozza meg, minek kell igaznak lennie, vizsgálja felül azokkal, akiké a felelősség, majd építsen közös kontextussal.",
+    "heroSubtitle": "A specifikációvezérelt fejlesztés azt jelenti, hogy a kód megírása előtt megállapodnak abban, mit kell tennie a szoftvernek. A Think4Everben Ön határozza meg a szabályokat, és átnézi őket azokkal, akik felelnek értük. Ezután Claude Code-dal, Codexszel, Cursorral vagy más MCP-kompatibilis kódolóügynökkel épít.",
     "heroCtaPrimary": "Ingyenes indulás →",
     "heroCtaSecondary": "Termékdemó megtekintése ↗",
     "coherenceEyebrow": "Összhang",
@@ -554,6 +555,7 @@
     "heroCtaSecondary": "Integrációs útmutatók megtekintése ↗",
     "chooseEyebrow": "Válassza ki a kapcsolatot",
     "chooseTitle": "A kontextusnak túl kell élnie az ügynökmenetet.",
+    "guidesTitle": "Beállítási útmutatók",
     "card1Tag": "Think MCP",
     "card1Title": "Rendszerkontextus MCP-n keresztül",
     "card1Desc": "Tegye elérhetővé a felülvizsgált blueprintet a támogatott MCP-kliensek számára, mielőtt kódot terveznek vagy módosítanak.",
@@ -1178,6 +1180,18 @@
       {
         "q": "Hogyan értékelhetem a biztonsági és telepítési követelményeket?",
         "a": "A tárolóhozzáférés, a modellszolgáltatói adatfolyamok és a telepítési követelmények környezetenként eltérnek. A vállalati részletekért tekintse át a Bizalom és biztonság áttekintést."
+      },
+      {
+        "q": "Mennyibe kerül a Think4Ever?",
+        "a": "Előfizetés nincs. Ingyenesen kezdhet, és kreditcsomagokat csak akkor vásárol, amikor szüksége van rájuk: a Think New csomagok $25-tól $100-ig, a Think Big csomagok $180-tól $960-ig terjednek. Minden megtartott projekt havonta 90 kreditet használ, az MI-munka pedig használat szerint fogyaszt krediteket. A Think Blue ára szervezetenként egyedi.",
+        "href": "/price/",
+        "linkText": "Árak és csomagok megtekintése"
+      },
+      {
+        "q": "Mit tartalmaz az ingyenes csomag?",
+        "a": "A Think Free $0, egyszeri 500 kreditet és egy projektet tartalmaz, a saját MI-kulcsot Ön hozza. Ha többre van szüksége, váltson Think New (1 felhasználó, legfeljebb 10 projekt) vagy Think Big (legfeljebb 25 felhasználó és 25 projekt) csomagra.",
+        "href": "/price/",
+        "linkText": "Árak és csomagok megtekintése"
       }
     ],
     "ctaTitle": "Kezdje egyetlen valódi projekttel.",

@@ -86,7 +86,7 @@ hideThumbnail: true
 </figure>
 
 <ol class="list-decimal pl-6 mt-4 space-y-4" start="5">
-<li>Komutu terminalinize yapıştırın veya Claude Code'a yapıştırıp çalıştırmasını sağlayın. Claude Code, think4ever MCP sunucusunun eklendiğini ve bağlandığını doğrular.</li>
+<li>Komutu terminalinize yapıştırın veya Claude Code'a yapıştırıp çalıştırmasını sağlayın. Claude Code, Think4Ever MCP sunucusunun eklendiğini ve bağlandığını doğrular.</li>
 </ol>
 
 <figure class="my-10">
@@ -174,7 +174,7 @@ hideThumbnail: true
 </table>
 </div>
 
-<p class="mt-4">Claude Code bunlar için kendi adlarını kullanabilir. Demoda bunlara "Develop inside think4ever" (1. senaryo), "Develop locally with me" (2. senaryo) ve "Hybrid" (3. senaryo) dedi.</p>
+<p class="mt-4">Claude Code bunlar için kendi adlarını kullanabilir. Demoda bunlara "Develop inside Think4Ever" (1. senaryo), "Develop locally with me" (2. senaryo) ve "Hybrid" (3. senaryo) dedi.</p>
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
@@ -184,7 +184,7 @@ hideThumbnail: true
 
 <p class="mt-4"><strong>Önerilen: 3. senaryo.</strong> Claude Code kodlamayı kendi planınızda yapar; Think4Ever ise tasarımı, barındırılan uygulamayı ve veritabanını ekibinizin paylaştığı tek bir yerde tutar.</p>
 
-<p class="mt-4">3. senaryo için Claude Code ardından <strong>kodun Think4Ever içinde nasıl geliştirileceğini</strong>sorar. Şunu seçin: <strong>I write it into think4ever</strong>. Claude Code bu durumda her dosyayı doğrudan Think4Ever çalışma alanınıza yazar. Diğer seçenekler kodlamayı Think4Ever ajanlarına devreder; bu 1. senaryodur ve Think4Ever yapay zekâ kredilerini kullanır.</p>
+<p class="mt-4">3. senaryo için Claude Code ardından <strong>kodun Think4Ever içinde nasıl geliştirileceğini</strong>sorar. Şunu seçin: <strong>I write it into Think4Ever</strong>. Claude Code bu durumda her dosyayı doğrudan Think4Ever çalışma alanınıza yazar. Diğer seçenekler kodlamayı Think4Ever ajanlarına devreder; bu 1. senaryodur ve Think4Ever yapay zekâ kredilerini kullanır.</p>
 
 <p class="mt-4">Claude Code yine de dosyaları yerel olarak yazmaya başlarsa şunu söyleyin: <em>"yerel olarak değil"</em>. Yerel iskeleti silmek isteyip istemediğinizi sorar ve Think4Ever'a yazmaya geçer.</p>
 

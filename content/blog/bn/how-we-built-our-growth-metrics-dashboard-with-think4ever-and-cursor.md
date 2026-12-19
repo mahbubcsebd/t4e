@@ -1,5 +1,5 @@
 ---
-title: "think4ever ও Cursor দিয়ে আমরা কীভাবে আমাদের গ্রোথ মেট্রিক্স ড্যাশবোর্ড তৈরি করলাম"
+title: "Think4Ever ও Cursor দিয়ে আমরা কীভাবে আমাদের গ্রোথ মেট্রিক্স ড্যাশবোর্ড তৈরি করলাম"
 description: "think4ever-এ সিস্টেম ডিজাইন করুন, Cursor-কে একটি বিল্ড ব্রিফ দিন এবং ফলাফল ডিজাইনের সঙ্গে মিলিয়ে দেখুন। দুই দিনে আমাদের অভ্যন্তরীণ গ্রোথ মেট্রিক্স ড্যাশবোর্ড এভাবেই তৈরি হয়েছে।"
 date: "17 নভেম্বর, 2026"
 readTime: "8 মিনিটের পড়া"
@@ -12,7 +12,7 @@ hideThumbnail: true
 <div class="space-y-8 text-gray-600">
 <section>
 <p>think4ever-এর প্রতিটি অভ্যন্তরীণ টুল শুরু হয় think4ever-এ একটি ডিজাইন হিসেবে এবং শেষ হয় একটি AI কোডিং এজেন্টের লেখা কোড হিসেবে। আমরা think4ever-এ সিস্টেম ডিজাইন করি, তারপর কাজের উপযোগী এজেন্টকে একটি বিল্ড ব্রিফ দিই: Codex, Claude, অথবা এই লেখায়, Cursor।</p>
-<p class="mt-4">এখানে একটি বাস্তব উদাহরণ: আমাদের লিডারশিপ টিম think4ever কীভাবে বাড়ছে তা দেখতে যে ড্যাশবোর্ড ব্যবহার করে। এটি আমাদের <a href="/bn/tutorials/design-in-think-code-in-codex/" class="text-[#1b30a7] hover:underline font-medium">Think-এ ডিজাইন, Codex-এ কোড</a> টিউটোরিয়ালের একই প্যাটার্ন অনুসরণ করে, শুধু কোড লিখেছে Cursor।</p>
+<p class="mt-4">এখানে একটি বাস্তব উদাহরণ: আমাদের লিডারশিপ টিম Think4Ever কীভাবে বাড়ছে তা দেখতে যে ড্যাশবোর্ড ব্যবহার করে। এটি আমাদের <a href="/bn/tutorials/design-in-think-code-in-codex/" class="text-[#1b30a7] hover:underline font-medium">Think-এ ডিজাইন, Codex-এ কোড</a> টিউটোরিয়ালের একই প্যাটার্ন অনুসরণ করে, শুধু কোড লিখেছে Cursor।</p>
 <figure class="my-8">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
 <img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-1.jpg" alt="সমাপ্ত ড্যাশবোর্ড: সব ডেটা সোর্স এক জায়গায়।" class="w-full h-auto" />
@@ -49,10 +49,10 @@ hideThumbnail: true
 <p>আমরা কোড এডিটরে শুরু করিনি। শুরু করেছি think4ever-এ, Design from intent দিয়ে।</p>
 <ol class="list-decimal pl-6 mt-4 space-y-3">
 <li><strong>লক্ষ্য বর্ণনা করুন।</strong> আমরা যে মেট্রিক চাই, সেগুলোকে কীভাবে সেকশনে ভাগ করব, কারা ড্যাশবোর্ড ব্যবহার করবে এবং "সম্পন্ন" দেখতে কেমন, তা লিখে রেখেছি।</li>
-<li><strong>বড় সিদ্ধান্তগুলো আগে ঠিক করুন।</strong> think4ever শুরুতেই খোলা প্রশ্নগুলো তুলেছে: ডেটা কত ঘন ঘন রিফ্রেশ হবে, কোন ডাটাবেস ব্যবহার করব, অ্যাক্টিভ ইউজার কীভাবে সংজ্ঞায়িত হবে এবং প্রতিটি ডেটা সোর্স কীভাবে যুক্ত হবে।</li>
+<li><strong>বড় সিদ্ধান্তগুলো আগে ঠিক করুন।</strong> Think4Ever শুরুতেই খোলা প্রশ্নগুলো তুলেছে: ডেটা কত ঘন ঘন রিফ্রেশ হবে, কোন ডাটাবেস ব্যবহার করব, অ্যাক্টিভ ইউজার কীভাবে সংজ্ঞায়িত হবে এবং প্রতিটি ডেটা সোর্স কীভাবে যুক্ত হবে।</li>
 <li><strong>রিকোয়ারমেন্টের প্রশ্নের উত্তর দিন।</strong> তিন দফায় আমরা মেট্রিকের সংজ্ঞা, তারিখের পরিসর ও অ্যাক্সেসের নিয়ম পাকা করেছি। যেখানে পছন্দ গুরুত্বপূর্ণ ছিল না, শুধু সেখানেই AI-কে ঠিক করতে দিয়েছি।</li>
 <li><strong>ব্লুপ্রিন্ট অনুমোদন করুন।</strong> আমরা লক্ষ্য, রোল, রুল, ওয়ার্কফ্লো ও টেকনিক্যাল সিদ্ধান্ত রিভিউ করে Approve &amp; Build ক্লিক করেছি।</li>
-<li><strong>স্ক্রিন রিভিউ করুন।</strong> think4ever সাইন-ইন থেকে টাইমলাইন নোট পর্যন্ত নয়টি স্ক্রিনই তৈরি করেছে। কোড থাকার আগেই আমরা Preview Designs-এ সেগুলো দেখেছি এবং ফাঁক ঠিক করেছি।</li>
+<li><strong>স্ক্রিন রিভিউ করুন।</strong> Think4Ever সাইন-ইন থেকে টাইমলাইন নোট পর্যন্ত নয়টি স্ক্রিনই তৈরি করেছে। কোড থাকার আগেই আমরা Preview Designs-এ সেগুলো দেখেছি এবং ফাঁক ঠিক করেছি।</li>
 </ol>
 <figure class="my-8">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
@@ -83,31 +83,31 @@ hideThumbnail: true
 
 <section>
 <h2 class="text-2xl font-bold text-gray-900 mb-4">ধাপ 2: ডিজাইন Cursor-কে দিন</h2>
-<p>ডিজাইন অনুমোদিত হওয়ার পর আমরা Cursor-কে কোড লিখতে দিয়েছি। Cursor MCP-র মাধ্যমে সরাসরি think4ever থেকে ডিজাইন পড়ে, তাই কপি-পেস্ট করা স্পেকে কিছু হারায় না। আমাদের <a href="https://think4ever.com/docs/think_mcp/" target="_blank" rel="noopener noreferrer" class="text-[#1b30a7] hover:underline font-medium">Think MCP ডকস</a> ব্যাখ্যা করে কীভাবে Claude, Codex ও Cursor যুক্ত করবেন।</p>
-<p class="mt-4"><strong>Cursor একবারই যুক্ত করুন।</strong> প্রজেক্টে MCP &amp; Tools খুলে একটি অ্যাক্সেস টোকেন তৈরি করুন। Cursor-এর MCP সেটিংসে think4ever সার্ভার যোগ করুন, Cursor রিস্টার্ট করুন এবং দেখুন think4ever টুলগুলো লোড হয়েছে কি না। ধাপগুলো আমাদের <a href="/bn/tutorials/design-in-think-code-in-codex/" class="text-[#1b30a7] hover:underline font-medium">Think-এ ডিজাইন, Codex-এ কোড</a> টিউটোরিয়ালের মতোই।</p>
+<p>ডিজাইন অনুমোদিত হওয়ার পর আমরা Cursor-কে কোড লিখতে দিয়েছি। Cursor MCP-র মাধ্যমে সরাসরি Think4Ever থেকে ডিজাইন পড়ে, তাই কপি-পেস্ট করা স্পেকে কিছু হারায় না। আমাদের <a href="https://think4ever.com/docs/think_mcp/" target="_blank" rel="noopener noreferrer" class="text-[#1b30a7] hover:underline font-medium">Think MCP ডকস</a> ব্যাখ্যা করে কীভাবে Claude, Codex ও Cursor যুক্ত করবেন।</p>
+<p class="mt-4"><strong>Cursor একবারই যুক্ত করুন।</strong> প্রজেক্টে MCP &amp; Tools খুলে একটি অ্যাক্সেস টোকেন তৈরি করুন। Cursor-এর MCP সেটিংসে Think4Ever সার্ভার যোগ করুন, Cursor রিস্টার্ট করুন এবং দেখুন Think4Ever টুলগুলো লোড হয়েছে কি না। ধাপগুলো আমাদের <a href="/bn/tutorials/design-in-think-code-in-codex/" class="text-[#1b30a7] hover:underline font-medium">Think-এ ডিজাইন, Codex-এ কোড</a> টিউটোরিয়ালের মতোই।</p>
 <figure class="my-8">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
 <img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-6.jpg" alt="think4ever আপনাকে Cursor সেটআপ স্নিপেট দেয়। আপনার টোকেন শুধু একবারই দেখানো হয়।" class="w-full h-auto" />
 </div>
-<figcaption class="mt-4 text-center text-sm italic text-gray-500">think4ever আপনাকে Cursor সেটআপ স্নিপেট দেয়। আপনার টোকেন শুধু একবারই দেখানো হয়।</figcaption>
+<figcaption class="mt-4 text-center text-sm italic text-gray-500">Think4Ever আপনাকে Cursor সেটআপ স্নিপেট দেয়। আপনার টোকেন শুধু একবারই দেখানো হয়।</figcaption>
 </figure>
 <figure class="my-8">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
 <img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-7.jpg" alt="Cursor-এ যুক্ত হওয়া think4ever।" class="w-full h-auto" />
 </div>
-<figcaption class="mt-4 text-center text-sm italic text-gray-500">Cursor-এ যুক্ত হওয়া think4ever।</figcaption>
+<figcaption class="mt-4 text-center text-sm italic text-gray-500">Cursor-এ যুক্ত হওয়া Think4Ever।</figcaption>
 </figure>
 <p class="mt-4"><strong>বিল্ড ব্রিফ কপি করুন।</strong> UI Designs-এ Build UI ক্লিক করে ব্রিফ কপি করুন। এটি এজেন্টকে বলে কোড লেখার আগে কনসেপ্ট, টেকনিক্যাল রিকোয়ারমেন্ট ও স্ক্রিন ডিজাইন লোড করতে।</p>
 <p class="mt-4"><strong>খালি ফোল্ডারে শুরু করুন।</strong> আমরা Cursor-এ একটি নতুন ফোল্ডার খুলে ব্রিফ পেস্ট করেছি এবং Cursor-কে ডিজাইন টেনে আনতে দিয়েছি।</p>
-<p class="mt-4">সেখান থেকে Cursor একটি Node.js ও Express অ্যাপ তৈরি করেছে, MySQL ডাটাবেস ও সাধারণ JavaScript ফ্রন্টএন্ডসহ। এটি ডেটা সোর্স যুক্ত করেছে এবং অনুমোদিত ডিজাইনের বিপরীতে প্রতিটি স্ক্রিন বানিয়েছে। বিল্ড Cursor-এ চলে, তাই think4ever ক্রেডিট ব্যবহার হয় না।</p>
+<p class="mt-4">সেখান থেকে Cursor একটি Node.js ও Express অ্যাপ তৈরি করেছে, MySQL ডাটাবেস ও সাধারণ JavaScript ফ্রন্টএন্ডসহ। এটি ডেটা সোর্স যুক্ত করেছে এবং অনুমোদিত ডিজাইনের বিপরীতে প্রতিটি স্ক্রিন বানিয়েছে। বিল্ড Cursor-এ চলে, তাই Think4Ever ক্রেডিট ব্যবহার হয় না।</p>
 <figure class="my-8">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
 <img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-8.jpg" alt="think4ever ডিজাইন থেকে ড্যাশবোর্ড তৈরি করছে Cursor।" class="w-full h-auto" />
 </div>
-<figcaption class="mt-4 text-center text-sm italic text-gray-500">think4ever ডিজাইন থেকে ড্যাশবোর্ড তৈরি করছে Cursor।</figcaption>
+<figcaption class="mt-4 text-center text-sm italic text-gray-500">Think4Ever ডিজাইন থেকে ড্যাশবোর্ড তৈরি করছে Cursor।</figcaption>
 </figure>
 <h3 class="text-xl font-bold text-gray-900 mb-3 mt-6">কোড ফিরিয়ে আনা</h3>
-<p>ডিজাইন ও কোড তালমিলিয়ে রাখতে আমরা think4ever-এর ভার্সন কন্ট্রোলের মাধ্যমে প্রজেক্টকে GitHub-এর সঙ্গে যুক্ত করেছি। Cursor থেকে একটি push এবং think4ever-এ একটি pull, আর think4ever কোড পড়ে Cursor যা তৈরি করেছে তা ম্যাপ করেছে।</p>
+<p>ডিজাইন ও কোড তালমিলিয়ে রাখতে আমরা think4ever-এর ভার্সন কন্ট্রোলের মাধ্যমে প্রজেক্টকে GitHub-এর সঙ্গে যুক্ত করেছি। Cursor থেকে একটি push এবং think4ever-এ একটি pull, আর Think4Ever কোড পড়ে Cursor যা তৈরি করেছে তা ম্যাপ করেছে।</p>
 <figure class="my-8">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
 <img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-9.jpg" alt="GitHub-এ ড্যাশবোর্ডের কোড।" class="w-full h-auto" />
@@ -118,7 +118,7 @@ hideThumbnail: true
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
 <img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-10.jpg" alt="think4ever কোড ফেরত পড়ে এবং ডিজাইনের সঙ্গে ম্যাপ করে।" class="w-full h-auto" />
 </div>
-<figcaption class="mt-4 text-center text-sm italic text-gray-500">think4ever কোড ফেরত পড়ে এবং ডিজাইনের সঙ্গে ম্যাপ করে।</figcaption>
+<figcaption class="mt-4 text-center text-sm italic text-gray-500">Think4Ever কোড ফেরত পড়ে এবং ডিজাইনের সঙ্গে ম্যাপ করে।</figcaption>
 </figure>
 <figure class="my-8">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
@@ -126,7 +126,7 @@ hideThumbnail: true
 </div>
 <figcaption class="mt-4 text-center text-sm italic text-gray-500">অংশগুলো কীভাবে খাপ খায়: ড্যাশবোর্ড পড়ার আগে প্রতিটি সোর্স একটি ডাটাবেসে জমা হয়।</figcaption>
 </figure>
-<p class="mt-4">think4ever আমাদের নিজস্ব বিল্ড রুলের বিপরীতেও কোড যাচাই করেছে। এটি চিহ্নিত করেছে যে API রুটগুলো আলাদা ফোল্ডারে না থেকে একটি সার্ভার ফাইলেই আছে। এখনকার জন্য একটি অভ্যন্তরীণ টুলে তা ঠিক আছে, আর এটি বড় হওয়ার আগে ভাগ করা উচিত কি না তা আমাদের প্রোডাকশন হার্ডেনিং রিভিউ জানাবে।</p>
+<p class="mt-4">Think4Ever আমাদের নিজস্ব বিল্ড রুলের বিপরীতেও কোড যাচাই করেছে। এটি চিহ্নিত করেছে যে API রুটগুলো আলাদা ফোল্ডারে না থেকে একটি সার্ভার ফাইলেই আছে। এখনকার জন্য একটি অভ্যন্তরীণ টুলে তা ঠিক আছে, আর এটি বড় হওয়ার আগে ভাগ করা উচিত কি না তা আমাদের প্রোডাকশন হার্ডেনিং রিভিউ জানাবে।</p>
 </section>
 
 <section>
@@ -139,7 +139,7 @@ hideThumbnail: true
 <li>প্রতিটি চার্টের empty, loading ও error অবস্থা আছে</li>
 <li>পরিষ্কার চেকআউট থেকে টেস্ট ও বিল্ড পাস করে</li>
 </ul>
-<p class="mt-4">কোড যখন ডিজাইন থেকে সরে গেছে, আমরা এজেন্টের সঙ্গে তর্ক করিনি। আমরা তাকে বলেছি think4ever থেকে প্রাসঙ্গিক স্ক্রিন ও রুল আবার লোড করে ফাঁক ঠিক করতে। কোনো পরিবর্তন চাইলে আমরা প্রথমে ডিজাইনে তা করেছি, তারপর Cursor-কে হালনাগাদ ব্রিফ থেকে আবার বানাতে বলেছি।</p>
+<p class="mt-4">কোড যখন ডিজাইন থেকে সরে গেছে, আমরা এজেন্টের সঙ্গে তর্ক করিনি। আমরা তাকে বলেছি Think4Ever থেকে প্রাসঙ্গিক স্ক্রিন ও রুল আবার লোড করে ফাঁক ঠিক করতে। কোনো পরিবর্তন চাইলে আমরা প্রথমে ডিজাইনে তা করেছি, তারপর Cursor-কে হালনাগাদ ব্রিফ থেকে আবার বানাতে বলেছি।</p>
 <p class="mt-4">প্রথম প্রম্পট থেকে এমন একটি ড্যাশবোর্ড পর্যন্ত যা টিম প্রতিদিন ব্যবহার করে, লেগেছে দুই দিন, টিমের সদস্যদের সমান্তরালে করা পরিবর্তনসহ।</p>
 </section>
 
@@ -162,7 +162,7 @@ hideThumbnail: true
 <p class="mt-4"><strong>প্রম্পট নয়, ডিজাইন বদলান।</strong> কিছু বদলাতে হলে think4ever-এ হালনাগাদ করে আবার বিল্ড করুন। ডিজাইনই সত্যের উৎস থাকে।</p>
 <p class="mt-4"><strong>ব্রিফ তাজা রাখুন।</strong> ডিজাইন বদলালে বা প্রজেক্ট পাল্টালে আবার কপি করুন, নইলে এজেন্ট পুরোনো ভার্সন থেকে কাজ করে।</p>
 <p class="mt-4"><strong>টোকেনকে পাসওয়ার্ডের মতো দেখুন।</strong> সেগুলো কোড ও স্ক্রিনশটের বাইরে রাখুন, আর যেটি ফাঁস হয় তা বাতিল করুন।</p>
-<p class="mt-4"><strong>প্রতিটি টুল তার সেরা কাজে ব্যবহার করুন।</strong> আগের চেয়ে বেশি AI এজেন্ট আছে। কাজ হলো জানা কোনটি কোন কাজের জন্য উপযুক্ত এবং সেগুলোকে যুক্ত করা। think4ever সেই সংযোগ সহজ করে এবং কনটেক্সট হারিয়ে যাওয়া ঠেকায়।</p>
+<p class="mt-4"><strong>প্রতিটি টুল তার সেরা কাজে ব্যবহার করুন।</strong> আগের চেয়ে বেশি AI এজেন্ট আছে। কাজ হলো জানা কোনটি কোন কাজের জন্য উপযুক্ত এবং সেগুলোকে যুক্ত করা। Think4Ever সেই সংযোগ সহজ করে এবং কনটেক্সট হারিয়ে যাওয়া ঠেকায়।</p>
 </section>
 
 <section>

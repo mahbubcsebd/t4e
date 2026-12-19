@@ -12,7 +12,7 @@ hideThumbnail: true
 <div class="space-y-8 text-gray-600">
 <section>
 <p>Faptul că oferiți unui agent de programare un context detaliat, chiar și un design complet, nu înseamnă că el va construi aplicația pe care ați intenționat-o. Va construi ceva care rulează, abătându-se pe tăcute de la specificație. Numim aceasta spec drift, iar agentul nu este cel care vă va spune despre ea.</p>
-<p class="mt-4">Am construit think4ever Gap Analysis, cea mai nouă funcție a noastră, pentru a o depista. Iată ce a găsit într-un proiect real.</p>
+<p class="mt-4">Am construit Think4Ever Gap Analysis, cea mai nouă funcție a noastră, pentru a o depista. Iată ce a găsit într-un proiect real.</p>
 </section>
 
 <section>
@@ -42,12 +42,12 @@ hideThumbnail: true
 <section>
 <h2 class="text-2xl font-bold text-gray-900 mb-4">Designul este harness-ul</h2>
 <p>Acesta este cel mai puternic argument pentru a proiecta mai întâi. Fără un design, programarea agentică este ad-hoc: agentul inventează ecrane, date și fluxuri pe parcurs, iar nimeni nu poate spune ce lipsește, deoarece nimic nu definește ce ar trebui să existe.</p>
-<p class="mt-4">Cu un design în think4ever, „gata” are o definiție. Dar a da designul agentului îi oferă doar context. Un harness are nevoie și de o buclă de feedback care măsoară codul față de design și trimite lacunele înapoi. Asta adaugă Gap Analysis.</p>
+<p class="mt-4">Cu un design în Think4Ever, „gata” are o definiție. Dar a da designul agentului îi oferă doar context. Un harness are nevoie și de o buclă de feedback care măsoară codul față de design și trimite lacunele înapoi. Asta adaugă Gap Analysis.</p>
 </section>
 
 <section>
-<h2 class="text-2xl font-bold text-gray-900 mb-4">Vă prezentăm think4ever Gap Analysis</h2>
-<p>Gap Analysis este cea mai nouă funcție think4ever. Arată ce este construit și ce lipsește încă: compară designul dumneavoastră think4ever cu codul din proiect și pune un procent pe fiecare parte a lui.</p>
+<h2 class="text-2xl font-bold text-gray-900 mb-4">Vă prezentăm Think4Ever Gap Analysis</h2>
+<p>Gap Analysis este cea mai nouă funcție Think4Ever. Arată ce este construit și ce lipsește încă: compară designul dumneavoastră Think4Ever cu codul din proiect și pune un procent pe fiecare parte a lui.</p>
 <ul class="list-disc pl-6 mt-4 space-y-2">
 <li><strong>Fiecare parte a designului primește un scor:</strong> ecrane până la fiecare câmp și buton, fluxuri de business pas cu pas, obiecte de date, reguli de business, endpoint-uri API, roluri și altele. Roșu înseamnă în mare parte lipsă, portocaliu înseamnă parțial construit, verde înseamnă construit.</li>
 <li><strong>Fiecare scor are un motiv:</strong> ce s-a găsit, ce lipsește și codul însuși, cu lacuna marcată.</li>
@@ -60,9 +60,9 @@ hideThumbnail: true
 <h2 class="text-2xl font-bold text-gray-900 mb-4">Bucla închisă</h2>
 <p class="rounded-xl bg-[#eaf1ff] px-5 py-4 text-center text-sm font-bold text-[#1b30a7] md:text-base">Design &rarr; Construire &rarr; Readucerea codului &rarr; Gap Analysis &rarr; Sarcini &rarr; Remediere &rarr; Verificare din nou</p>
 <ol class="list-decimal pl-6 mt-6 space-y-3">
-<li><strong>Proiectați în think4ever:</strong> concept, fluxuri, date, reguli și ecrane UI.</li>
-<li><strong>Construiți</strong> cu Claude Code prin MCP sau cu Cursor, Codex ori agenții think4ever.</li>
-<li><strong>Aduceți codul înapoi</strong> în think4ever și rulați Gap Analysis față de design.</li>
+<li><strong>Proiectați în Think4Ever:</strong> concept, fluxuri, date, reguli și ecrane UI.</li>
+<li><strong>Construiți</strong> cu Claude Code prin MCP sau cu Cursor, Codex ori agenții Think4Ever.</li>
+<li><strong>Aduceți codul înapoi</strong> în Think4Ever și rulați Gap Analysis față de design.</li>
 <li><strong>Creați lista de sarcini</strong> pornind de la constatări.</li>
 <li><strong>Predați sarcinile lui Claude Code</strong> pentru remediere, apoi aduceți înapoi codul corectat.</li>
 <li><strong>Verificați din nou</strong> și repetați până când părțile care contează sunt verzi.</li>
@@ -72,7 +72,7 @@ hideThumbnail: true
 
 <section>
 <h2 class="text-2xl font-bold text-gray-900 mb-4">În practică: un proiect real parcurgând ciclul</h2>
-<p>Ecranele de mai jos provin dintr-un proiect real al unui client, un ERP de producție proiectat în think4ever și programat de Claude Code prin MCP, care parcurge acest ciclu. Detaliile de identificare sunt estompate.</p>
+<p>Ecranele de mai jos provin dintr-un proiect real al unui client, un ERP de producție proiectat în Think4Ever și programat de Claude Code prin MCP, care parcurge acest ciclu. Detaliile de identificare sunt estompate.</p>
 <div class="overflow-x-auto my-8">
 <table class="w-full text-sm text-left border border-gray-200 rounded-lg shadow-sm">
 <thead class="bg-[#eaf1ff] text-[#1b30a7]"><tr><th class="py-3 px-4 font-bold border-b border-gray-200">Faza</th><th class="py-3 px-4 font-bold border-b border-gray-200">Prima analiză</th><th class="py-3 px-4 font-bold border-b border-gray-200">După închiderea lacunelor</th></tr></thead>
@@ -108,18 +108,18 @@ hideThumbnail: true
 <h2 class="text-2xl font-bold text-gray-900 mb-4">Concluzia</h2>
 <p>Nu cereți unui agent de programare să judece dacă a construit ce ați intenționat. Dați-i un design, apoi măsurați de fiecare dată codul față de acel design.</p>
 <p class="mt-4">Agenții de programare sunt rapizi și capabili, iar un design livrat prin MCP îi face mult mai buni. Dar chiar și cu context complet, ei nu produc în mod fiabil aplicația intenționată. Designul definește ce înseamnă „gata”. Gap Analysis măsoară acest lucru, transformă lacunele în sarcini și închide bucla până când codul se conformează designului.</p>
-<p class="mt-4">Încercați think4ever Gap Analysis pe propriul proiect: <a href="https://think4ever.com/docs/gap_analysis/" target="_blank" rel="noopener noreferrer" class="text-[#1b30a7] hover:underline font-medium">think4ever.com/docs/gap_analysis/</a></p>
+<p class="mt-4">Încercați Think4Ever Gap Analysis pe propriul proiect: <a href="https://think4ever.com/docs/gap_analysis/" target="_blank" rel="noopener noreferrer" class="text-[#1b30a7] hover:underline font-medium">think4ever.com/docs/gap_analysis/</a></p>
 </section>
 
 <section>
 <h2 class="text-2xl font-bold text-gray-900 mb-4">Aflați mai multe</h2>
 <ul class="list-disc pl-6 space-y-2">
 <li><a href="https://think4ever.com/docs/gap_analysis/" target="_blank" rel="noopener noreferrer" class="text-[#1b30a7] hover:underline font-medium">Documentația Gap Analysis</a>: cum rulați o analiză, citiți rezultatele și închideți lacunele</li>
-<li><a href="/ro/tutorials/how-to-design-in-think/" class="text-[#1b30a7] hover:underline font-medium">Tutorial: Proiectați în Think, programați în Claude</a>: conectați Claude Code la designul dumneavoastră think4ever prin MCP</li>
+<li><a href="/ro/tutorials/how-to-design-in-think/" class="text-[#1b30a7] hover:underline font-medium">Tutorial: Proiectați în Think, programați în Claude</a>: conectați Claude Code la designul dumneavoastră Think4Ever prin MCP</li>
 <li><a href="https://think4ever.com/docs/mcp_claude_code/" target="_blank" rel="noopener noreferrer" class="text-[#1b30a7] hover:underline font-medium">Think MCP cu Claude Code</a>: configurare și instrumente</li>
 <li><a href="/ro/blog/white-paper-think-design-redefining-the-ai-coding-harness-for-enterprise-software-development/" class="text-[#1b30a7] hover:underline font-medium">Carte albă: Think Design, redefinirea harness-ului de programare AI</a>: de ce este designul harness-ul</li>
-<li><a href="/ro/blog/architecture-first-agentic-development-with-think4ever/" class="text-[#1b30a7] hover:underline font-medium">Dezvoltare agentică bazată pe arhitectură cu think4ever</a></li>
-<li><a href="/ro/tutorials/design-artifacts-guide/" class="text-[#1b30a7] hover:underline font-medium">Puneți blueprintul la treabă</a>: folosirea artefactelor de design think4ever pe tot ciclul SDLC</li>
+<li><a href="/ro/blog/architecture-first-agentic-development-with-think4ever/" class="text-[#1b30a7] hover:underline font-medium">Dezvoltare agentică bazată pe arhitectură cu Think4Ever</a></li>
+<li><a href="/ro/tutorials/design-artifacts-guide/" class="text-[#1b30a7] hover:underline font-medium">Puneți blueprintul la treabă</a>: folosirea artefactelor de design Think4Ever pe tot ciclul SDLC</li>
 </ul>
 </section>
 </div>

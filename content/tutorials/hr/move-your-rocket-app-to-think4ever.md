@@ -271,7 +271,7 @@ hideThumbnail: true
 
 <ol class="list-decimal pl-6 mt-4 space-y-4">
 <li>Pritisnite gumb <strong>Dev Mode</strong>.</li>
-<li>U prozoru <strong>What's next?</strong> pritisnite <strong>Develop the app</strong> i odaberite <strong>think4ever Agents</strong>. Dizajn možete predati i Claude Codeu, Cursoru ili Codexu preko Think MCP poslužitelja.</li>
+<li>U prozoru <strong>What's next?</strong> pritisnite <strong>Develop the app</strong> i odaberite <strong>Think4Ever Agents</strong>. Dizajn možete predati i Claude Codeu, Cursoru ili Codexu preko Think MCP poslužitelja.</li>
 </ol>
 
 <figure class="my-10">
@@ -548,7 +548,7 @@ hideThumbnail: true
 </span>
 </summary>
 <div class="p-4 text-gray-600 border-t border-gray-100">
-<p>Nema naknade za platformu. Think Free košta 0 $ i uključuje 500 kredita, jedan projekt, a vi donosite vlastiti AI ključ. Ako selite više od jedne aplikacije, paketi kredita Think New počinju od 25 $ za 500 kredita, s neograničenim brojem projekata, a plaćate samo ono što koristite.</p>
+<p>Nema naknade za platformu. Think Free košta 0 $ i uključuje 500 kredita, jedan projekt, a vi donosite vlastiti AI ključ. Ako selite više od jedne aplikacije, paketi kredita Think New počinju od 25 $ za 500 kredita, s do 10 projekata, a plaćate samo ono što koristite.</p>
 </div>
 </details>
 

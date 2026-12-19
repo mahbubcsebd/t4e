@@ -12,7 +12,7 @@ hideThumbnail: true
 <div class="space-y-8 text-gray-600">
 <section>
 <p>Ha egy kódolóügynöknek részletes kontextust, sőt teljes tervet adunk, az még nem jelenti, hogy azt az alkalmazást építi meg, amelyet szántunk. Valamit építeni fog, ami fut, miközben csendben eltér a specifikációtól. Ezt hívjuk spec drift-nek, és nem az ügynök fogja elmondani Önnek.</p>
-<p class="mt-4">A think4ever Gap Analysist, legújabb funkciónkat azért építettük, hogy ezt elkapjuk. Íme, mit talált egy valódi projekten.</p>
+<p class="mt-4">A Think4Ever Gap Analysist, legújabb funkciónkat azért építettük, hogy ezt elkapjuk. Íme, mit talált egy valódi projekten.</p>
 </section>
 
 <section>
@@ -46,8 +46,8 @@ hideThumbnail: true
 </section>
 
 <section>
-<h2 class="text-2xl font-bold text-gray-900 mb-4">Bemutatjuk a think4ever Gap Analysist</h2>
-<p>A Gap Analysis a legújabb think4ever-funkciónk. Megmutatja, mi épült meg, és mi hiányzik még: összeveti a think4ever tervét a projekt kódjával, és minden részére százalékot tesz.</p>
+<h2 class="text-2xl font-bold text-gray-900 mb-4">Bemutatjuk a Think4Ever Gap Analysist</h2>
+<p>A Gap Analysis a legújabb think4ever-funkciónk. Megmutatja, mi épült meg, és mi hiányzik még: összeveti a Think4Ever tervét a projekt kódjával, és minden részére százalékot tesz.</p>
 <ul class="list-disc pl-6 mt-4 space-y-2">
 <li><strong>A terv minden része pontszámot kap:</strong> a képernyők egészen az egyes mezőkig és gombokig, az üzleti folyamatok lépésenként, az adatobjektumok, üzleti szabályok, API-végpontok, szerepek és más. A piros főleg hiányzik, a narancs részben megépült, a zöld megépült.</li>
 <li><strong>Minden pontszámnak oka van:</strong> mit találtunk, mi hiányzik, és maga a kód, a hiányosság megjelölésével.</li>
@@ -61,7 +61,7 @@ hideThumbnail: true
 <p class="rounded-xl bg-[#eaf1ff] px-5 py-4 text-center text-sm font-bold text-[#1b30a7] md:text-base">Terv &rarr; Építés &rarr; A kód visszahozása &rarr; Gap Analysis &rarr; Feladatok &rarr; Javítás &rarr; Újraellenőrzés</p>
 <ol class="list-decimal pl-6 mt-6 space-y-3">
 <li><strong>Tervezés a think4everben:</strong> koncepció, folyamatok, adatok, szabályok és UI-képernyők.</li>
-<li><strong>Építés</strong> a Claude Code-dal MCP-n keresztül, vagy a Cursorral, a Codexszel vagy a think4ever ügynökeivel.</li>
+<li><strong>Építés</strong> a Claude Code-dal MCP-n keresztül, vagy a Cursorral, a Codexszel vagy a Think4Ever ügynökeivel.</li>
 <li><strong>A kód visszahozása</strong> a think4everbe, és a Gap Analysis futtatása a tervvel szemben.</li>
 <li><strong>A feladatlista létrehozása</strong> a megállapításokból.</li>
 <li><strong>A feladatok átadása a Claude Code-nak</strong> javításra, majd a javított kód visszahozása.</li>
@@ -108,7 +108,7 @@ hideThumbnail: true
 <h2 class="text-2xl font-bold text-gray-900 mb-4">A tanulság</h2>
 <p>Ne kérje egy kódolóügynöktől, hogy ítélje meg, azt építette-e meg, amit Ön szánt. Adjon neki tervet, majd mérje a kódot ahhoz a tervhez, minden alkalommal.</p>
 <p class="mt-4">A kódolóügynökök gyorsak és képesek, és az MCP-n át kapott terv sokkal jobbá teszi őket. De még teljes kontextussal sem állítják elő megbízhatóan a szándékolt alkalmazást. A terv határozza meg, mit jelent a „kész”. A Gap Analysis méri, a hiányosságokat feladatokká alakítja, és addig zárja a hurkot, amíg a kód meg nem felel a tervnek.</p>
-<p class="mt-4">Próbálja ki a think4ever Gap Analysist a saját projektjén: <a href="https://think4ever.com/docs/gap_analysis/" target="_blank" rel="noopener noreferrer" class="text-[#1b30a7] hover:underline font-medium">think4ever.com/docs/gap_analysis/</a></p>
+<p class="mt-4">Próbálja ki a Think4Ever Gap Analysist a saját projektjén: <a href="https://think4ever.com/docs/gap_analysis/" target="_blank" rel="noopener noreferrer" class="text-[#1b30a7] hover:underline font-medium">think4ever.com/docs/gap_analysis/</a></p>
 </section>
 
 <section>
@@ -119,7 +119,7 @@ hideThumbnail: true
 <li><a href="https://think4ever.com/docs/mcp_claude_code/" target="_blank" rel="noopener noreferrer" class="text-[#1b30a7] hover:underline font-medium">Think MCP a Claude Code-dal</a>: beállítás és eszközök</li>
 <li><a href="/hu/blog/white-paper-think-design-redefining-the-ai-coding-harness-for-enterprise-software-development/" class="text-[#1b30a7] hover:underline font-medium">Tanulmány: Think Design, az AI-kódolási keretrendszer újradefiniálása</a>: miért a terv a védőkeret</li>
 <li><a href="/hu/blog/architecture-first-agentic-development-with-think4ever/" class="text-[#1b30a7] hover:underline font-medium">Architektúra-első ágensalapú fejlesztés a think4everrel</a></li>
-<li><a href="/hu/tutorials/design-artifacts-guide/" class="text-[#1b30a7] hover:underline font-medium">A blueprint munkába állítása</a>: a think4ever tervezési artefaktumainak használata az SDLC során</li>
+<li><a href="/hu/tutorials/design-artifacts-guide/" class="text-[#1b30a7] hover:underline font-medium">A blueprint munkába állítása</a>: a Think4Ever tervezési artefaktumainak használata az SDLC során</li>
 </ul>
 </section>
 </div>

@@ -124,10 +124,6 @@ hideThumbnail: true
 </ol>
 
 <p class="mt-4">Vahva profiili auttaa, kun ThinkBrain pisteyttää tarjoukset asiakkaalle. Pisteet painottavat profiilianne ja vastauksianne työn vaatimuksia vasten.</p>
-
-<blockquote class="border-l-4 border-[#314865] bg-[#314865]/5 py-2 px-6 rounded-r-lg text-gray-900 font-medium not-italic my-6">
-Vahvistettava ennen julkaisua: My Profile -välilehden tarkat kentät. Demotallenne ei näytä profiilin määritysnäkymää.
-</blockquote>
 </section>
 
 <div class="h-px bg-gray-100 my-8"></div>

@@ -12,7 +12,7 @@ hideThumbnail: true
 <div class="space-y-8 text-gray-600">
 <section>
 <p>Yksityiskohtaisen kontekstin – edes täydellisen suunnitelman – antaminen koodausagentille ei tarkoita, että se rakentaisi tarkoitetun sovelluksen. Se rakentaa jotain, mikä toimii, mutta luisuu huomaamatta sivuun määrityksestä. Kutsumme tätä määritysluisuksi (spec drift), eikä agentti itse kerro siitä.</p>
-<p class="mt-4">Rakensimme think4ever Gap Analysis -ominaisuuden – uusimman toimintomme – havaitsemaan sen. Tässä on, mitä se löysi todellisesta projektista.</p>
+<p class="mt-4">Rakensimme Think4Ever Gap Analysis -ominaisuuden – uusimman toimintomme – havaitsemaan sen. Tässä on, mitä se löysi todellisesta projektista.</p>
 </section>
 
 <section>
@@ -46,7 +46,7 @@ hideThumbnail: true
 </section>
 
 <section>
-<h2 class="text-2xl font-bold text-gray-900 mb-4">Esittelyssä think4ever Gap Analysis</h2>
+<h2 class="text-2xl font-bold text-gray-900 mb-4">Esittelyssä Think4Ever Gap Analysis</h2>
 <p>Gap Analysis on uusin think4ever-toimintomme. Se näyttää, mikä on rakennettu ja mikä puuttuu yhä: se vertaa think4ever-suunnitelmaanne projektin koodiin ja laskee prosenttiosuuden jokaiselle sen osalle.</p>
 <ul class="list-disc pl-6 mt-4 space-y-2">
 <li><strong>Jokainen suunnitelman osa pisteytetään:</strong> näkymät aina jokaista kenttää ja painiketta myöten, liiketoimintaprosessit vaihe vaiheelta, tieto-objektit, liiketoimintasäännöt, API-rajapintapisteet, roolit ja paljon muuta. Punainen tarkoittaa enimmäkseen puuttuvaa, oranssi osittain rakennettua ja vihreä rakennettua.</li>
@@ -108,7 +108,7 @@ hideThumbnail: true
 <h2 class="text-2xl font-bold text-gray-900 mb-4">Keskeinen oppi</h2>
 <p>Älkää pyytäkö koodausagenttia arvioimaan, rakensiko se tarkoitetun ratkaisun. Antakaa sille suunnitelma ja mitatkaa koodia sitä vasten joka kerta.</p>
 <p class="mt-4">Koodausagentit ovat nopeita ja kyvykkäitä, ja MCP:n kautta tarjottu suunnitelma tekee niistä huomattavasti parempia. Täydelliselläkin kontekstilla ne eivät kuitenkaan tuota luotettavasti tarkoitettua sovellusta. Suunnitelma määrittelee, mitä ”valmis” tarkoittaa. Gap Analysis mittaa sitä, muuttaa aukot tehtäviksi ja sulkee silmukan, kunnes koodi vastaa suunnitelmaa.</p>
-<p class="mt-4">Kokeilkaa think4ever Gap Analysis -ominaisuutta omassa projektissa: <a href="https://think4ever.com/docs/gap_analysis/" target="_blank" rel="noopener noreferrer" class="text-[#1b30a7] hover:underline font-medium">think4ever.com/docs/gap_analysis/</a></p>
+<p class="mt-4">Kokeilkaa Think4Ever Gap Analysis -ominaisuutta omassa projektissa: <a href="https://think4ever.com/docs/gap_analysis/" target="_blank" rel="noopener noreferrer" class="text-[#1b30a7] hover:underline font-medium">think4ever.com/docs/gap_analysis/</a></p>
 </section>
 
 <section>

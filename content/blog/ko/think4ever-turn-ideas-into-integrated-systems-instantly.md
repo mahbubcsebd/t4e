@@ -102,7 +102,7 @@ image: "/images/blog/ideas-integrated-systems-thumbnail.jpg"
 <div class="h-px bg-gray-100 my-8"></div>
 
 <section>
-<h2 class="text-2xl font-bold text-gray-900 mb-4">6. 사례 연구: 디지털 뱅킹 및 결제 네트워크</h2>
+<h2 class="text-2xl font-bold text-gray-900 mb-4">6. 사례 연구: 보험 계약 및 보험금 청구 플랫폼</h2>
 <p><strong>과제:</strong> 여러 국가에 걸친 보험 사업을 지원하기 위해 포괄적인 고객용 보험 증권 생성 및 보험금 청구 처리 애플리케이션을 구축해야 하는 글로벌 보험사 사례.</p>
 
 <h3 class="text-xl font-bold text-gray-900 mt-8 mb-4">Think4Ever 접근 방식:</h3>

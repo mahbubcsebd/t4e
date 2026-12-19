@@ -86,7 +86,7 @@ hideThumbnail: true
 </figure>
 
 <ol class="list-decimal pl-6 mt-4 space-y-4" start="5">
-<li>명령을 터미널이나 Claude Code에 붙여넣어 실행합니다. Claude Code가 think4ever MCP 서버가 추가 및 연결되었음을 확인해 줍니다.</li>
+<li>명령을 터미널이나 Claude Code에 붙여넣어 실행합니다. Claude Code가 Think4Ever MCP 서버가 추가 및 연결되었음을 확인해 줍니다.</li>
 </ol>
 
 <figure class="my-10">
@@ -174,7 +174,7 @@ hideThumbnail: true
 </table>
 </div>
 
-<p class="mt-4">Claude Code가 각 시나리오를 자체 명칭으로 부를 수 있습니다. 데모에서는 "Develop inside think4ever"(시나리오 1), "Develop locally with me"(시나리오 2), "Hybrid"(시나리오 3)라고 표시했습니다.</p>
+<p class="mt-4">Claude Code가 각 시나리오를 자체 명칭으로 부를 수 있습니다. 데모에서는 "Develop inside Think4Ever"(시나리오 1), "Develop locally with me"(시나리오 2), "Hybrid"(시나리오 3)라고 표시했습니다.</p>
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
@@ -184,7 +184,7 @@ hideThumbnail: true
 
 <p class="mt-4"><strong>권장: 시나리오 3.</strong> Claude Code는 여러분의 요금제로 코딩을 수행하고, Think4Ever는 설계와 호스팅된 앱 및 데이터베이스를 팀이 공유하는 한곳에 유지합니다.</p>
 
-<p class="mt-4">시나리오 3을 고르면 Claude Code가 <strong>Think4Ever 내부에서 코드를 어떻게 구축할지</strong> 묻습니다. <strong>I write it into think4ever</strong>를 선택하세요. 그러면 Claude Code가 모든 파일을 Think4Ever 워크스페이스에 직접 씁니다. 다른 선택지는 코딩을 Think4Ever 에이전트에 넘기는 시나리오 1이므로 Think4Ever AI 크레딧을 사용하게 됩니다.</p>
+<p class="mt-4">시나리오 3을 고르면 Claude Code가 <strong>Think4Ever 내부에서 코드를 어떻게 구축할지</strong> 묻습니다. <strong>I write it into Think4Ever</strong>를 선택하세요. 그러면 Claude Code가 모든 파일을 Think4Ever 워크스페이스에 직접 씁니다. 다른 선택지는 코딩을 Think4Ever 에이전트에 넘기는 시나리오 1이므로 Think4Ever AI 크레딧을 사용하게 됩니다.</p>
 
 <p class="mt-4">만약 Claude Code가 로컬에 파일을 쓰기 시작하면 <em>"not locally"</em>라고 지시하세요. 그러면 로컬 스캐폴딩을 삭제할지 묻고 Think4Ever에 직접 쓰는 방식으로 전환합니다.</p>
 

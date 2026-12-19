@@ -187,7 +187,7 @@ description: "Learn how to start from a business outcome and let Think4Ever turn
 </thead>
 <tbody class="divide-y divide-gray-200">
 <tr>
-<td class="py-3 px-4 text-gray-800 border-r border-gray-200">think4ever Agents</td>
+<td class="py-3 px-4 text-gray-800 border-r border-gray-200">Think4Ever Agents</td>
 <td class="py-3 px-4 text-gray-800 border-r border-gray-200">Think4Ever agents build the full app on the platform (database, services and UI), then run and test it for you</td>
 <td class="py-3 px-4 text-gray-800">Think4Ever credits</td>
 </tr>
@@ -220,7 +220,7 @@ description: "Learn how to start from a business outcome and let Think4Ever turn
 </div>
 </figure>
 
-<p class="mt-4">The rest of this step uses <strong>think4ever Agents</strong>.</p>
+<p class="mt-4">The rest of this step uses <strong>Think4Ever Agents</strong>.</p>
 
 <h3 class="text-xl font-bold text-gray-900 mb-3 mt-8">Plan the build</h3>
 <ol class="list-decimal pl-6 space-y-4">

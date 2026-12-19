@@ -1,9 +1,7 @@
-"use client";
-
 import SectionHeading from "@/components/layout/SectionHeading";
 import SectionCard from "@/components/layout/SectionCard";
 
-import { useLanguage } from "@/context/LanguageContext";
+import { getServerT } from "@/lib/i18n/serverT";
 import {
   Check,
   CheckCircle2,
@@ -13,8 +11,8 @@ import {
 } from "lucide-react";
 import { SiGithub } from "react-icons/si";
 
-export default function HowItWorksSection() {
-  const { t } = useLanguage();
+export default function HowItWorksSection({ lang = "en" }) {
+  const t = getServerT(lang);
 
   return (
     <section className="py-6 md:py-8 lg:py-12 " id="how-it-works">

@@ -188,7 +188,7 @@ seoDescription: "Начните с бизнес-результата, и Think4E
 </thead>
 <tbody class="divide-y divide-gray-200">
 <tr>
-<td class="py-3 px-4 text-gray-800 border-r border-gray-200">think4ever Agents</td>
+<td class="py-3 px-4 text-gray-800 border-r border-gray-200">Think4Ever Agents</td>
 <td class="py-3 px-4 text-gray-800 border-r border-gray-200">Агенты Think4Ever строят полное приложение на платформе (база данных, сервисы и интерфейс), затем запускают и тестируют его за вас</td>
 <td class="py-3 px-4 text-gray-800">Кредиты Think4Ever</td>
 </tr>
@@ -221,7 +221,7 @@ seoDescription: "Начните с бизнес-результата, и Think4E
 </div>
 </figure>
 
-<p class="mt-4">Остальная часть этого шага использует <strong>think4ever Agents</strong>.</p>
+<p class="mt-4">Остальная часть этого шага использует <strong>Think4Ever Agents</strong>.</p>
 
 <h3 class="text-xl font-bold text-gray-900 mb-3 mt-8">Спланируйте сборку</h3>
 <ol class="list-decimal pl-6 space-y-4">

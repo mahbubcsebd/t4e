@@ -86,7 +86,7 @@ hideThumbnail: true
 </figure>
 
 <ol class="list-decimal pl-6 mt-4 space-y-4" start="5">
-<li>Вставьте команду в терминал или в Claude Code, чтобы он выполнил её сам. Claude Code подтвердит, что MCP-сервер think4ever добавлен и подключён.</li>
+<li>Вставьте команду в терминал или в Claude Code, чтобы он выполнил её сам. Claude Code подтвердит, что MCP-сервер Think4Ever добавлен и подключён.</li>
 </ol>
 
 <figure class="my-10">
@@ -174,7 +174,7 @@ hideThumbnail: true
 </table>
 </div>
 
-<p class="mt-4">Claude Code может называть их по-своему. В демонстрации он назвал их «Develop inside think4ever» (сценарий 1), «Develop locally with me» (сценарий 2) и «Hybrid» (сценарий 3).</p>
+<p class="mt-4">Claude Code может называть их по-своему. В демонстрации он назвал их «Develop inside Think4Ever» (сценарий 1), «Develop locally with me» (сценарий 2) и «Hybrid» (сценарий 3).</p>
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
@@ -184,7 +184,7 @@ hideThumbnail: true
 
 <p class="mt-4"><strong>Рекомендуется сценарий 3.</strong> Claude Code пишет код по вашему тарифу, а Think4Ever хранит дизайн, размещённое приложение и его базу данных в одном месте, общем для вашей команды.</p>
 
-<p class="mt-4">Для сценария 3 Claude Code затем спрашивает, <strong>как создавать код внутри Think4Ever</strong>. Выберите <strong>I write it into think4ever</strong>. Тогда Claude Code записывает каждый файл прямо в ваше рабочее пространство Think4Ever. Остальные варианты передают написание кода агентам Think4Ever — это сценарий 1, и он расходует кредиты ИИ Think4Ever.</p>
+<p class="mt-4">Для сценария 3 Claude Code затем спрашивает, <strong>как создавать код внутри Think4Ever</strong>. Выберите <strong>I write it into Think4Ever</strong>. Тогда Claude Code записывает каждый файл прямо в ваше рабочее пространство Think4Ever. Остальные варианты передают написание кода агентам Think4Ever — это сценарий 1, и он расходует кредиты ИИ Think4Ever.</p>
 
 <p class="mt-4">Если Claude Code всё равно начнёт писать файлы локально, скажите ему <em>«не локально»</em>. Он спросит, удалить ли локальный каркас, и переключится на запись в Think4Ever.</p>
 

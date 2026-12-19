@@ -271,7 +271,7 @@ hideThumbnail: true
 
 <ol class="list-decimal pl-6 mt-4 space-y-4">
 <li>Painakaa <strong>Dev Mode</strong> -painiketta.</li>
-<li>Painakaa <strong>What's next?</strong> -ikkunassa <strong>Develop the app</strong> ja valitkaa <strong>think4ever Agents</strong>. Voitte myös antaa suunnitelman Claude Codelle, Cursorille tai Codexille Think MCP Serverin kautta.</li>
+<li>Painakaa <strong>What's next?</strong> -ikkunassa <strong>Develop the app</strong> ja valitkaa <strong>Think4Ever Agents</strong>. Voitte myös antaa suunnitelman Claude Codelle, Cursorille tai Codexille Think MCP Serverin kautta.</li>
 </ol>
 
 <figure class="my-10">
@@ -548,7 +548,7 @@ hideThumbnail: true
 </span>
 </summary>
 <div class="p-4 text-gray-600 border-t border-gray-100">
-<p>Alustamaksua ei ole. Think Free on $0 ja sisältää 500 krediittiä, yhden projektin ja tuotte oman tekoälyavaimenne. Jos siirrätte useamman kuin yhden sovelluksen, Think New -krediittipaketit alkavat $25:stä 500 krediitillä rajattomilla projekteilla, ja maksatte vain siitä mitä käytätte.</p>
+<p>Alustamaksua ei ole. Think Free on $0 ja sisältää 500 krediittiä, yhden projektin ja tuotte oman tekoälyavaimenne. Jos siirrätte useamman kuin yhden sovelluksen, Think New -krediittipaketit alkavat $25:stä 500 krediitillä enintään 10 projektilla, ja maksatte vain siitä mitä käytätte.</p>
 </div>
 </details>
 

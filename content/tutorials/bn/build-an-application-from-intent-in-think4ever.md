@@ -187,7 +187,7 @@ description: "জানুন কীভাবে একটি ব্যবসা
 </thead>
 <tbody class="divide-y divide-gray-200">
 <tr>
-<td class="py-3 px-4 text-gray-800 border-r border-gray-200">think4ever Agents</td>
+<td class="py-3 px-4 text-gray-800 border-r border-gray-200">Think4Ever Agents</td>
 <td class="py-3 px-4 text-gray-800 border-r border-gray-200">Think4Ever এজেন্টরা প্ল্যাটফর্মে পূর্ণ অ্যাপ (ডাটাবেস, সার্ভিস ও UI) তৈরি করে, তারপর আপনার জন্য চালায় ও টেস্ট করে</td>
 <td class="py-3 px-4 text-gray-800">Think4Ever ক্রেডিট</td>
 </tr>
@@ -220,7 +220,7 @@ description: "জানুন কীভাবে একটি ব্যবসা
 </div>
 </figure>
 
-<p class="mt-4">এই ধাপের বাকি অংশ <strong>think4ever Agents</strong> ব্যবহার করে।</p>
+<p class="mt-4">এই ধাপের বাকি অংশ <strong>Think4Ever Agents</strong> ব্যবহার করে।</p>
 
 <h3 class="text-xl font-bold text-gray-900 mb-3 mt-8">বিল্ড পরিকল্পনা করুন</h3>
 <ol class="list-decimal pl-6 space-y-4">

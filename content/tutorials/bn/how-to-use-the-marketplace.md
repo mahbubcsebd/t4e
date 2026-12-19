@@ -124,8 +124,6 @@ hideThumbnail: true
 </ol>
 
 <p class="mt-4">ক্লায়েন্টের জন্য ThinkBrain যখন প্রস্তাব স্কোর করে তখন একটি শক্তিশালী প্রোফাইল সাহায্য করে। স্কোর জবের রিকোয়ারমেন্টের বিপরীতে আপনার প্রোফাইল ও উত্তর ওজন করে।</p>
-
-<blockquote class="border-l-4 border-[#314865] bg-[#314865]/5 py-2 px-6 rounded-r-lg text-gray-900 font-medium not-italic my-6">প্রকাশের আগে নিশ্চিত করার বিষয়: My Profile ট্যাবের সুনির্দিষ্ট ফিল্ড। ডেমো রেকর্ডিং প্রোফাইল সেটআপ স্ক্রিন দেখায় না।</blockquote>
 </section>
 
 <div class="h-px bg-gray-100 my-8"></div>

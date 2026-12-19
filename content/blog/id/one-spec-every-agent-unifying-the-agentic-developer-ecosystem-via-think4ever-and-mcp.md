@@ -78,7 +78,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 <p>Agen koding sepenuhnya dibatasi oleh jendela konteksnya. Think4Ever menyimpan blueprint produk sebagai struktur permanen yang dapat dibaca mesin mencakup konsep, kontrak desain, alur pengguna, aturan bisnis bernama, ERD, kontrak API, desain UI, serta matriks peran/akses. Karena setiap alat di lingkungan terhubung ke spesifikasi yang persis sama melalui MCP, penguncian pada satu alat pun terpecahkan.</p>
 <div class="bg-blue-50/50 border-l-4 border-primary p-4 rounded-r-xl my-4">
 <span class="block text-[10px] font-bold text-primary uppercase tracking-wider mb-1">Pola Prompt Interoperasi Klien Standar</span>
-<p class="text-sm italic text-gray-700">"Read the active think4ever concept before doing anything else, and treat it as the source of truth for this session."</p>
+<p class="text-sm italic text-gray-700">"Read the active Think4Ever concept before doing anything else, and treat it as the source of truth for this session."</p>
 </div>
 </div>
 
@@ -87,7 +87,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 <p>Pengembang tidak lagi membuang 20 menit pertama di setiap sesi koding untuk menjelaskan ulang model data, endpoint, atau aturan desain kepada asisten chat mereka. Klien mengambil parameter tersebut secara terprogram saat mulai berjalan.</p>
 <div class="bg-blue-50/50 border-l-4 border-primary p-4 rounded-r-xl my-4">
 <span class="block text-[10px] font-bold text-primary uppercase tracking-wider mb-1">Pola Prompt Interoperasi Klien Standar</span>
-<p class="text-sm italic text-gray-700">"Load my project context from think4ever — concept, data objects, api contracts, and design rules — instead of asking me to describe it."</p>
+<p class="text-sm italic text-gray-700">"Load my project context from Think4Ever — concept, data objects, api contracts, and design rules — instead of asking me to describe it."</p>
 </div>
 </div>
 
@@ -96,7 +96,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 <p>Siklus hidup tugas sepenuhnya terbuka lintas alat. Sub-agen dapat mendaftar, mengambil, memperbarui, dan menutup tugas proyek secara native dari dalam antarmuka terhubung mana pun, menjaga status tim tetap sinkron sempurna baik saat pengembang bekerja di terminal maupun di workspace IDE visual.</p>
 <div class="bg-blue-50/50 border-l-4 border-primary p-4 rounded-r-xl my-4">
 <span class="block text-[10px] font-bold text-primary uppercase tracking-wider mb-1">Pola Prompt Interoperasi Klien Standar</span>
-<p class="text-sm italic text-gray-700">"List my open think4ever tasks and start the highest-priority one."</p>
+<p class="text-sm italic text-gray-700">"List my open Think4Ever tasks and start the highest-priority one."</p>
 </div>
 </div>
 
@@ -105,7 +105,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 <p>Saat rangkaian pengujian lokal gagal atau bug runtime muncul di tengah sesi, agen pelaksana langsung menghubungi gateway MCP untuk mencatat blok masalah yang dilengkapi konteks arsitektur lengkap, mencegah log debugging lenyap saat chat berakhir.</p>
 <div class="bg-blue-50/50 border-l-4 border-primary p-4 rounded-r-xl my-4">
 <span class="block text-[10px] font-bold text-primary uppercase tracking-wider mb-1">Pola Prompt Interoperasi Klien Standar</span>
-<p class="text-sm italic text-gray-700">"Create a think4ever issue for this failing test with the stack trace and your root-cause analysis."</p>
+<p class="text-sm italic text-gray-700">"Create a Think4Ever issue for this failing test with the stack trace and your root-cause analysis."</p>
 </div>
 </div>
 
@@ -114,7 +114,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 <p>Saat insinyur melakukan refactor struktural, agen tidak hanya memperbarui berkas lokal—ia memperbarui blueprint dasar di dalam Think4Ever, memastikan dokumentasi secara native mengikuti perubahan kode secara dinamis.</p>
 <div class="bg-blue-50/50 border-l-4 border-primary p-4 rounded-r-xl my-4">
 <span class="block text-[10px] font-bold text-primary uppercase tracking-wider mb-1">Pola Prompt Interoperasi Klien Standar</span>
-<p class="text-sm italic text-gray-700">"I split the billing module in two — update the think4ever concept and requirements to match."</p>
+<p class="text-sm italic text-gray-700">"I split the billing module in two — update the Think4Ever concept and requirements to match."</p>
 </div>
 </div>
 
@@ -123,7 +123,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 <p>Pengetahuan produk tetap berada di dalam Think4Ever, bukan tercecer di log riwayat chat berbagai vendor. Tim rekayasa dapat mengganti tumpukan agen mereka di tengah proyek tanpa kehilangan momentum konteks.</p>
 <div class="bg-blue-50/50 border-l-4 border-primary p-4 rounded-r-xl my-4">
 <span class="block text-[10px] font-bold text-primary uppercase tracking-wider mb-1">Pola Prompt Interoperasi Klien Standar</span>
-<p class="text-sm italic text-gray-700">"You're new to this project — read everything in think4ever and continue where the previous agent stopped."</p>
+<p class="text-sm italic text-gray-700">"You're new to this project — read everything in Think4Ever and continue where the previous agent stopped."</p>
 </div>
 </div>
 </div>
@@ -321,7 +321,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 <h2 class="text-2xl font-bold text-gray-900 mb-4">Pelajari Lebih Lanjut</h2>
 <p>Untuk menjelajahi platform lebih detail, sumber daya Think4Ever berikut menyediakan titik awal yang berguna untuk informasi produk, dokumentasi, dan kontak langsung dengan tim.</p>
 <ul class="list-disc pl-5 space-y-3 mt-4">
-<li><strong><a href="https://portal.think4ever.com" class="text-primary hover:underline">Dapatkan Akses Awal</a></strong> – Uji coba gratis dan langganan bulanan.</li>
+<li><strong><a href="https://portal.think4ever.com" class="text-primary hover:underline">Dapatkan Akses Awal</a></strong> – Mulai gratis, tanpa langganan.</li>
 <li><strong><a href="/id/" class="text-primary hover:underline">Beranda Think4Ever</a></strong> – Gambaran perusahaan dan pengenalan platform.</li>
 <li><strong><a href="https://think4ever.com/docs/" class="text-primary hover:underline">Dokumentasi</a></strong> – Dokumentasi produk dan sumber daya implementasi.</li>
 <li><strong><a href="/id/faq" class="text-primary hover:underline">FAQ</a></strong> – Jawaban atas pertanyaan umum mengenai produk dan platform.</li>

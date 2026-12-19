@@ -86,7 +86,7 @@ hideThumbnail: true
 </figure>
 
 <ol class="list-decimal pl-6 mt-4 space-y-4" start="5">
-<li>Tampal arahan itu ke dalam terminal Anda, atau ke dalam Claude Code dan biarkan ia menjalankannya. Claude Code mengesahkan bahawa pelayan MCP think4ever telah ditambah dan disambungkan.</li>
+<li>Tampal arahan itu ke dalam terminal Anda, atau ke dalam Claude Code dan biarkan ia menjalankannya. Claude Code mengesahkan bahawa pelayan MCP Think4Ever telah ditambah dan disambungkan.</li>
 </ol>
 
 <figure class="my-10">
@@ -174,7 +174,7 @@ hideThumbnail: true
 </table>
 </div>
 
-<p class="mt-4">Claude Code mungkin menggunakan nama sendiri untuk ini. Dalam demo, ia menamakannya "Develop inside think4ever" (senario 1), "Develop locally with me" (senario 2) dan "Hybrid" (senario 3).</p>
+<p class="mt-4">Claude Code mungkin menggunakan nama sendiri untuk ini. Dalam demo, ia menamakannya "Develop inside Think4Ever" (senario 1), "Develop locally with me" (senario 2) dan "Hybrid" (senario 3).</p>
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
@@ -184,7 +184,7 @@ hideThumbnail: true
 
 <p class="mt-4"><strong>Disyorkan: senario 3.</strong> Claude Code melakukan pengekodan menggunakan pelan Anda sendiri, dan Think4Ever menyimpan reka bentuk, aplikasi yang dihoskan dan pangkalan datanya di satu tempat yang dikongsi pasukan Anda.</p>
 
-<p class="mt-4">Untuk senario 3, Claude Code kemudian bertanya <strong>bagaimana kod patut dibina di dalam Think4Ever</strong>. Pilih <strong>I write it into think4ever</strong>. Claude Code kemudian menulis setiap fail terus ke dalam ruang kerja Think4Ever Anda. Pilihan lain menyerahkan pengekodan kepada ejen Think4Ever, iaitu senario 1 dan menggunakan kredit AI Think4Ever.</p>
+<p class="mt-4">Untuk senario 3, Claude Code kemudian bertanya <strong>bagaimana kod patut dibina di dalam Think4Ever</strong>. Pilih <strong>I write it into Think4Ever</strong>. Claude Code kemudian menulis setiap fail terus ke dalam ruang kerja Think4Ever Anda. Pilihan lain menyerahkan pengekodan kepada ejen Think4Ever, iaitu senario 1 dan menggunakan kredit AI Think4Ever.</p>
 
 <p class="mt-4">Jika Claude Code tetap mula menulis fail secara tempatan, beritahu ia <em>"jangan secara tempatan"</em>. Ia bertanya sama ada hendak memadam perancah tempatan dan beralih kepada menulis ke dalam Think4Ever.</p>
 

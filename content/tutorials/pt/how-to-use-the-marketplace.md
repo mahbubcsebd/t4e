@@ -124,10 +124,6 @@ hideThumbnail: true
 </ol>
 
 <p class="mt-4">Um perfil completo ajuda quando a ThinkBrain pontua propostas para um cliente. A nota pondera seu perfil e suas respostas em relação aos requisitos da vaga.</p>
-
-<blockquote class="border-l-4 border-[#314865] bg-[#314865]/5 py-2 px-6 rounded-r-lg text-gray-900 font-medium not-italic my-6">
-A confirmar antes de publicar: os campos exatos da aba My Profile. A gravação de demonstração não exibe a tela de configuração de perfil.
-</blockquote>
 </section>
 
 <div class="h-px bg-gray-100 my-8"></div>

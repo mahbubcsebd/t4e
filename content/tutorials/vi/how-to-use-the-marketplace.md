@@ -124,10 +124,6 @@ hideThumbnail: true
 </ol>
 
 <p class="mt-4">Một hồ sơ vững chắc sẽ mang lại lợi thế khi ThinkBrain chấm điểm đề xuất cho khách hàng. Điểm số sẽ cân nhắc hồ sơ và câu trả lời của quý vị đối chiếu với các yêu cầu của công việc.</p>
-
-<blockquote class="border-l-4 border-[#314865] bg-[#314865]/5 py-2 px-6 rounded-r-lg text-gray-900 font-medium not-italic my-6">
-Cần xác nhận trước khi xuất bản: các trường chính xác trên thẻ My Profile. Bản ghi demo không hiển thị màn hình thiết lập hồ sơ.
-</blockquote>
 </section>
 
 <div class="h-px bg-gray-100 my-8"></div>

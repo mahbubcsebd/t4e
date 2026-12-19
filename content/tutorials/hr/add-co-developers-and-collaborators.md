@@ -22,6 +22,8 @@ hideThumbnail: true
 </ul>
 
 <p class="mt-4">Korisnike tvrtke koristite za vlastiti tim: programere, dizajnere, testere i poslovne analitičare. Za angažiranje vanjskih stručnjaka koristite <a href="/hr/marketplaces/" class="text-blue-600 hover:underline">Think4Ever Marketplace</a>. Freelancer koji prihvati ugovor na Marketplaceu automatski se dodaje na isti popis korisnika, s ulogom i projektima navedenima u ugovoru.</p>
+
+<p class="mt-4"><strong>Ograničenje plana.</strong> Think New uključuje jednog korisnika. Za dodavanje korisnika tvrtke potreban je Think Big.</p>
 </section>
 
 <section>
@@ -148,7 +150,7 @@ hideThumbnail: true
   <li><strong>Username</strong> (obavezno)</li>
   <li><strong>Email</strong> (obavezno)</li>
   <li><strong>First Name</strong> i <strong>Last Name</strong></li>
-  <li><strong>Password</strong> (obavezno za nove korisnike). Podijelite ga s osobom na siguran način. Osoba ga ne može sama promijeniti.</li>
+  <li><strong>Password</strong>: nije je potrebno postavljati. Novi član dobiva e-poštu dobrodošlice i sam odabire lozinku pri prvoj prijavi.</li>
   <li><strong>Active</strong>: ostavite označeno kako bi se mogli prijaviti</li>
   </ul>
 </li>
@@ -191,7 +193,7 @@ hideThumbnail: true
 </div>
 </figure>
 
-<p class="mt-4">U istom dijalogu možete promijeniti i njihove uloge ili postaviti novu lozinku. Ostavite lozinku praznom kako biste zadržali trenutačnu.</p>
+<p class="mt-4">U istom dijaloškom okviru možete promijeniti i njegove uloge.</p>
 
 <p class="mt-4">Korisnik sada vidi te projekte, plus sve koje sam izradi, i u njima može raditi s dopuštenjima svojih uloga.</p>
 
@@ -208,7 +210,7 @@ hideThumbnail: true
 <section>
 <h2 class="text-2xl font-bold text-gray-900 mb-4">Što novi korisnik vidi</h2>
 <ul class="list-disc pl-6 mt-4 space-y-2">
-<li><strong>Vlastitu prijavu.</strong> Prijavljuje se na <a href="https://portal.think4ever.com" class="text-blue-600 hover:underline">portal.think4ever.com</a>, na istom mjestu kao i svaki Think4Ever korisnik, s korisničkim imenom i lozinkom koje ste postavili. Ne može sam promijeniti lozinku. Da biste mu dali novu, uredite korisnika i unesite novu lozinku. Njegov je račun odvojen od vašeg, ali nalazi se unutar vašeg korporativnog računa.</li>
+<li><strong>Vlastitu prijavu.</strong> Dobiva e-poštu dobrodošlice, a zatim se prijavljuje na <a href="https://portal.think4ever.com" class="text-blue-600 hover:underline">portal.think4ever.com</a>, na istom mjestu kao i svaki korisnik usluge Think4Ever, sa svojim korisničkim imenom i lozinkom koju je odabrao pri prvoj prijavi. Njegov je račun odvojen od vašeg, ali pripada računu vaše tvrtke.</li>
 <li><strong>Samo svoje projekte.</strong> Njegov popis projekata prikazuje samo projekte koje ste mu dodijelili i sve koje sam izradi.</li>
 <li><strong>Samo svoja dopuštenja.</strong> Značajke izvan njegovih uloga nisu mu dostupne.</li>
 <li><strong>Vaše kredite.</strong> Rad koji obavi uz Think4Ever AI troši kredite vašeg računa.</li>
@@ -286,7 +288,7 @@ hideThumbnail: true
 </span>
 </summary>
 <div class="p-4 text-gray-600 border-t border-gray-100">
-<p>Ne. Postaviti je može samo vlasnik računa. Za promjenu uredite korisnika na stranici <strong>Company Users</strong> i unesite novu lozinku.</p>
+<p>Da. Novi član sam odabire lozinku pri prvoj prijavi. Ako je kasnije zaboravi, može je poništiti kodom poslanim e-poštom.</p>
 </div>
 </details>
 </div>

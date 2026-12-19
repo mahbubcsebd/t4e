@@ -78,7 +78,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 <p>Agenti za kodiranje potpuno su ograničeni svojim kontekstnim prozorom. Think4Ever pohranjuje nacrt proizvoda kao trajnu, strojno čitljivu strukturu koja obuhvaća koncepte, dizajnerske ugovore, korisničke tijekove, imenovana poslovna pravila, ERD-ove, API ugovore, UI dizajne te matrice uloga i pristupa. Budući da se svaki alat u okruženju putem MCP-a povezuje na istu specifikaciju, vezanost uz alat je razbijena.</p>
 <div class="bg-blue-50/50 border-l-4 border-primary p-4 rounded-r-xl my-4">
 <span class="block text-[10px] font-bold text-primary uppercase tracking-wider mb-1">Standardni obrazac upita za interoperabilnost klijenta</span>
-<p class="text-sm italic text-gray-700">„Pročitaj aktivni think4ever koncept prije svega ostalog i smatraj ga izvorom istine za ovu sesiju.”</p>
+<p class="text-sm italic text-gray-700">„Pročitaj aktivni Think4Ever koncept prije svega ostalog i smatraj ga izvorom istine za ovu sesiju.”</p>
 </div>
 </div>
 
@@ -96,7 +96,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 <p>Životni ciklus zadataka potpuno je demokratiziran među alatima. Podagenti mogu izravno iz bilo kojeg povezanog sučelja izlistati, preuzeti, ažurirati i zatvoriti zadatke projekta, pa je status tima savršeno sinkroniziran bez obzira radi li programer u terminalu ili u vizualnom IDE radnom prostoru.</p>
 <div class="bg-blue-50/50 border-l-4 border-primary p-4 rounded-r-xl my-4">
 <span class="block text-[10px] font-bold text-primary uppercase tracking-wider mb-1">Standardni obrazac upita za interoperabilnost klijenta</span>
-<p class="text-sm italic text-gray-700">„Izlistaj moje otvorene think4ever zadatke i započni onaj najvišeg prioriteta.”</p>
+<p class="text-sm italic text-gray-700">„Izlistaj moje otvorene Think4Ever zadatke i započni onaj najvišeg prioriteta.”</p>
 </div>
 </div>
 
@@ -105,7 +105,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 <p>Kad lokalni skupovi testova padnu ili se usred sesije pojave greške u izvođenju, agent koji izvršava posao izravno poziva MCP pristupnik kako bi prijavio problem s potpunim arhitekturnim kontekstom, pa zapisnici otklanjanja pogrešaka ne ishlape kad se razgovor završi.</p>
 <div class="bg-blue-50/50 border-l-4 border-primary p-4 rounded-r-xl my-4">
 <span class="block text-[10px] font-bold text-primary uppercase tracking-wider mb-1">Standardni obrazac upita za interoperabilnost klijenta</span>
-<p class="text-sm italic text-gray-700">„Stvori think4ever problem za ovaj test koji pada, sa stack traceom i svojom analizom uzroka.”</p>
+<p class="text-sm italic text-gray-700">„Stvori Think4Ever problem za ovaj test koji pada, sa stack traceom i svojom analizom uzroka.”</p>
 </div>
 </div>
 
@@ -114,7 +114,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 <p>Kad inženjer provede strukturno refaktoriranje, agent ne ažurira samo lokalne datoteke, nego i temeljne nacrte unutar Think4Evera, pa dokumentacija prirodno dinamički prati promjene koda.</p>
 <div class="bg-blue-50/50 border-l-4 border-primary p-4 rounded-r-xl my-4">
 <span class="block text-[10px] font-bold text-primary uppercase tracking-wider mb-1">Standardni obrazac upita za interoperabilnost klijenta</span>
-<p class="text-sm italic text-gray-700">„Razdvojio sam modul naplate na dva – uskladi think4ever koncept i zahtjeve s tim.”</p>
+<p class="text-sm italic text-gray-700">„Razdvojio sam modul naplate na dva – uskladi Think4Ever koncept i zahtjeve s tim.”</p>
 </div>
 </div>
 
@@ -321,7 +321,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 <h2 class="text-2xl font-bold text-gray-900 mb-4">Saznajte više</h2>
 <p>Za detaljnije upoznavanje platforme sljedeći Think4Ever resursi dobro su polazište za informacije o proizvodu, dokumentaciju i izravan kontakt s timom.</p>
 <ul class="list-disc pl-5 space-y-3 mt-4">
-<li><strong><a href="https://portal.think4ever.com" class="text-primary hover:underline">Zatražite rani pristup</a></strong> – besplatno probno razdoblje i mjesečna pretplata.</li>
+<li><strong><a href="https://portal.think4ever.com" class="text-primary hover:underline">Zatražite rani pristup</a></strong> – počnite besplatno, bez pretplate.</li>
 <li><strong><a href="/hr/" class="text-primary hover:underline">Početna stranica Think4Evera</a></strong> – pregled tvrtke i uvod u platformu.</li>
 <li><strong><a href="https://think4ever.com/docs/" class="text-primary hover:underline">Dokumentacija</a></strong> – dokumentacija proizvoda i resursi za implementaciju.</li>
 <li><strong><a href="/hr/faq" class="text-primary hover:underline">Česta pitanja</a></strong> – odgovori na uobičajena pitanja o proizvodu i platformi.</li>

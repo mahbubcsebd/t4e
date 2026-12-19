@@ -78,7 +78,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 <p>কোডিং এজেন্ট পুরোপুরি তার কনটেক্সট উইন্ডো দ্বারা সীমিত। Think4Ever প্রোডাক্ট ব্লুপ্রিন্টকে একটি স্থায়ী, মেশিন-পাঠযোগ্য কাঠামো হিসেবে সংরক্ষণ করে, যাতে আছে কনসেপ্ট, ডিজাইন কন্ট্রাক্ট, ইউজার ফ্লো, নামযুক্ত বিজনেস রুল, ERD, API কন্ট্রাক্ট, UI ডিজাইন এবং রোল/অ্যাক্সেস ম্যাট্রিক্স। পরিবেশের প্রতিটি টুল MCP-র মাধ্যমে ঠিক সেই একই স্পেকের সঙ্গে যুক্ত হয়, ফলে টুল-লক-ইন ভেঙে যায়।</p>
 <div class="bg-blue-50/50 border-l-4 border-primary p-4 rounded-r-xl my-4">
 <span class="block text-[10px] font-bold text-primary uppercase tracking-wider mb-1">আদর্শ ক্লায়েন্ট ইন্টারঅপারেশন প্রম্পট প্যাটার্ন</span>
-<p class="text-sm italic text-gray-700">"আর কিছু করার আগে সক্রিয় think4ever কনসেপ্ট পড়ো, এবং এই সেশনের জন্য সেটিকে সত্যের উৎস হিসেবে ধরো।"</p>
+<p class="text-sm italic text-gray-700">"আর কিছু করার আগে সক্রিয় Think4Ever কনসেপ্ট পড়ো, এবং এই সেশনের জন্য সেটিকে সত্যের উৎস হিসেবে ধরো।"</p>
 </div>
 </div>
 
@@ -87,7 +87,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 <p>ডেভেলপারদের আর প্রতিটি কোডিং সেশনের প্রথম 20 মিনিট চ্যাট অ্যাসিস্ট্যান্টকে ডেটা মডেল, এন্ডপয়েন্ট বা ডিজাইন রুল নতুন করে বোঝাতে খরচ করতে হয় না। ক্লায়েন্ট স্টার্টআপে এই প্যারামিটারগুলো প্রোগ্রাম্যাটিকভাবে নিয়ে আসে।</p>
 <div class="bg-blue-50/50 border-l-4 border-primary p-4 rounded-r-xl my-4">
 <span class="block text-[10px] font-bold text-primary uppercase tracking-wider mb-1">আদর্শ ক্লায়েন্ট ইন্টারঅপারেশন প্রম্পট প্যাটার্ন</span>
-<p class="text-sm italic text-gray-700">"আমাকে বর্ণনা করতে বলার বদলে think4ever থেকে আমার প্রজেক্ট কনটেক্সট লোড করো — কনসেপ্ট, ডেটা অবজেক্ট, API কন্ট্রাক্ট ও ডিজাইন রুল।"</p>
+<p class="text-sm italic text-gray-700">"আমাকে বর্ণনা করতে বলার বদলে Think4Ever থেকে আমার প্রজেক্ট কনটেক্সট লোড করো — কনসেপ্ট, ডেটা অবজেক্ট, API কন্ট্রাক্ট ও ডিজাইন রুল।"</p>
 </div>
 </div>
 
@@ -96,7 +96,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 <p>টাস্কের লাইফসাইকেল টুল জুড়ে পুরোপুরি গণতান্ত্রিক। সাব-এজেন্টরা যেকোনো যুক্ত ইন্টারফেসের ভেতর থেকেই প্রজেক্ট টাস্ক তালিকা করতে, তুলে নিতে, হালনাগাদ করতে ও বন্ধ করতে পারে, ফলে ডেভেলপার টার্মিনালে কাজ করুন বা ভিজুয়াল IDE ওয়ার্কস্পেসে, টিমের স্ট্যাটাস নিখুঁতভাবে সিঙ্ক্রোনাইজড থাকে।</p>
 <div class="bg-blue-50/50 border-l-4 border-primary p-4 rounded-r-xl my-4">
 <span class="block text-[10px] font-bold text-primary uppercase tracking-wider mb-1">আদর্শ ক্লায়েন্ট ইন্টারঅপারেশন প্রম্পট প্যাটার্ন</span>
-<p class="text-sm italic text-gray-700">"আমার খোলা think4ever টাস্কগুলো তালিকা করো এবং সর্বোচ্চ প্রায়োরিটির টাস্কটি শুরু করো।"</p>
+<p class="text-sm italic text-gray-700">"আমার খোলা Think4Ever টাস্কগুলো তালিকা করো এবং সর্বোচ্চ প্রায়োরিটির টাস্কটি শুরু করো।"</p>
 </div>
 </div>
 
@@ -105,7 +105,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 <p>লোকাল টেস্ট স্যুট ব্যর্থ হলে বা সেশনের মাঝখানে রানটাইম বাগ দেখা দিলে কার্যরত এজেন্ট সরাসরি MCP গেটওয়েকে ডেকে পূর্ণ আর্কিটেকচারাল কনটেক্সটসহ একটি ইস্যু ব্লক দায়ের করে, ফলে তাৎক্ষণিক চ্যাট শেষ হলে ডিবাগিং লগ উবে যায় না।</p>
 <div class="bg-blue-50/50 border-l-4 border-primary p-4 rounded-r-xl my-4">
 <span class="block text-[10px] font-bold text-primary uppercase tracking-wider mb-1">আদর্শ ক্লায়েন্ট ইন্টারঅপারেশন প্রম্পট প্যাটার্ন</span>
-<p class="text-sm italic text-gray-700">"স্ট্যাক ট্রেস ও তোমার রুট-কজ বিশ্লেষণসহ এই ব্যর্থ টেস্টের জন্য একটি think4ever ইস্যু তৈরি করো।"</p>
+<p class="text-sm italic text-gray-700">"স্ট্যাক ট্রেস ও তোমার রুট-কজ বিশ্লেষণসহ এই ব্যর্থ টেস্টের জন্য একটি Think4Ever ইস্যু তৈরি করো।"</p>
 </div>
 </div>
 
@@ -114,7 +114,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 <p>একজন ইঞ্জিনিয়ার কাঠামোগত রিফ্যাক্টর চালালে এজেন্ট শুধু লোকাল ফাইল হালনাগাদ করে না—সে Think4Ever-এর ভেতরের মূল ব্লুপ্রিন্টও হালনাগাদ করে, ফলে ডকুমেন্টেশন স্বাভাবিকভাবেই কোড পরিবর্তনের সঙ্গে গতিশীলভাবে তাল মেলায়।</p>
 <div class="bg-blue-50/50 border-l-4 border-primary p-4 rounded-r-xl my-4">
 <span class="block text-[10px] font-bold text-primary uppercase tracking-wider mb-1">আদর্শ ক্লায়েন্ট ইন্টারঅপারেশন প্রম্পট প্যাটার্ন</span>
-<p class="text-sm italic text-gray-700">"আমি বিলিং মডিউলটি দুই ভাগ করেছি — এর সঙ্গে মিলিয়ে think4ever কনসেপ্ট ও রিকোয়ারমেন্ট হালনাগাদ করো।"</p>
+<p class="text-sm italic text-gray-700">"আমি বিলিং মডিউলটি দুই ভাগ করেছি — এর সঙ্গে মিলিয়ে Think4Ever কনসেপ্ট ও রিকোয়ারমেন্ট হালনাগাদ করো।"</p>
 </div>
 </div>
 
@@ -321,7 +321,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 <h2 class="text-2xl font-bold text-gray-900 mb-4">আরও জানুন</h2>
 <p>প্ল্যাটফর্ম আরও বিস্তারিত দেখতে নিচের Think4Ever রিসোর্সগুলো প্রোডাক্টের তথ্য, ডকুমেন্টেশন ও টিমের সঙ্গে সরাসরি যোগাযোগের একটি ভালো সূচনা।</p>
 <ul class="list-disc pl-5 space-y-3 mt-4">
-<li><strong><a href="https://portal.think4ever.com" class="text-primary hover:underline">আর্লি অ্যাক্সেস নিন</a></strong> – বিনামূল্যে ট্রায়াল ও মাসিক সাবস্ক্রিপশন।</li>
+<li><strong><a href="https://portal.think4ever.com" class="text-primary hover:underline">আর্লি অ্যাক্সেস নিন</a></strong> – বিনামূল্যে শুরু করুন, কোনো সাবস্ক্রিপশন ছাড়া।</li>
 <li><strong><a href="/bn/" class="text-primary hover:underline">Think4Ever হোমপেজ</a></strong> – কোম্পানির পরিচিতি ও প্ল্যাটফর্মের ভূমিকা।</li>
 <li><strong><a href="https://think4ever.com/docs/" class="text-primary hover:underline">ডকুমেন্টেশন</a></strong> – প্রোডাক্ট ডকুমেন্টেশন ও বাস্তবায়নের রিসোর্স।</li>
 <li><strong><a href="/bn/faq" class="text-primary hover:underline">FAQ</a></strong> – প্রোডাক্ট ও প্ল্যাটফর্ম নিয়ে সাধারণ প্রশ্নের উত্তর।</li>

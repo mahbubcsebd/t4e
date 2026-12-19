@@ -35,13 +35,13 @@ export default async function Home({ params }) {
         <HeroSection />
         {/* Same message as the comparison table above; phones skip the repeat */}
         <div className="max-md:hidden">
-          <ProblemSection />
+          <ProblemSection lang={lang} />
         </div>
-        <ProductModelSection />
-        <ValueSection />
-        <CoherenceSection />
-        <PersistentContextSection />
-        <HowItWorksSection />
+        <ProductModelSection lang={lang} />
+        <ValueSection lang={lang} />
+        <CoherenceSection lang={lang} />
+        <PersistentContextSection lang={lang} />
+        <HowItWorksSection lang={lang} />
         <ReviewedHandoffSection />
         <ProductDemoSection />
         {/* <CustomersQuoteBand /> */}

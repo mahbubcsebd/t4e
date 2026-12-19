@@ -124,10 +124,6 @@ hideThumbnail: true
 </ol>
 
 <p class="mt-4">Ένα δυνατό προφίλ βοηθά όταν το ThinkBrain βαθμολογεί προτάσεις για έναν πελάτη. Η βαθμολογία συνεκτιμά το προφίλ σας και τις απαντήσεις σας σε σχέση με τις απαιτήσεις της αγγελίας.</p>
-
-<blockquote class="border-l-4 border-[#314865] bg-[#314865]/5 py-2 px-6 rounded-r-lg text-gray-900 font-medium not-italic my-6">
-Προς επιβεβαίωση πριν τη δημοσίευση: τα ακριβή πεδία της καρτέλας My Profile. Η καταγραφή του demo δεν δείχνει την οθόνη ρύθμισης του προφίλ.
-</blockquote>
 </section>
 
 <div class="h-px bg-gray-100 my-8"></div>

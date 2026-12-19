@@ -1,9 +1,7 @@
-"use client";
-
 import SectionHeading from "@/components/layout/SectionHeading";
 import SectionCard from "@/components/layout/SectionCard";
 
-import { useLanguage } from "@/context/LanguageContext";
+import { getServerT } from "@/lib/i18n/serverT";
 import {
   Bot,
   Database,
@@ -15,8 +13,8 @@ import {
   Workflow,
 } from "lucide-react";
 
-export default function ProblemSection() {
-  const { t } = useLanguage();
+export default function ProblemSection({ lang = "en" }) {
+  const t = getServerT(lang);
 
   return (
     <section className="py-6 md:py-8 lg:py-12 ">

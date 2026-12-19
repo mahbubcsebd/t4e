@@ -22,6 +22,8 @@ hideThumbnail: true
 </ul>
 
 <p class="mt-4">Gebruik bedrijfsgebruikers voor uw eigen team: ontwikkelaars, ontwerpers, testers en bedrijfsanalisten. Om extern talent in te huren, gebruikt u de <a href="/nl/marketplaces/" class="text-blue-600 hover:underline">Think4Ever Marketplace</a>. Een freelancer die een Marketplace-contract accepteert, wordt automatisch aan dezezelfde gebruikerslijst toegevoegd, met de rol en de projecten uit het contract.</p>
+
+<p class="mt-4"><strong>Abonnementslimiet.</strong> Think New bevat één gebruiker. Om bedrijfsgebruikers toe te voegen hebt u Think Big nodig.</p>
 </section>
 
 <section>
@@ -148,7 +150,7 @@ hideThumbnail: true
   <li><strong>Username</strong> (verplicht)</li>
   <li><strong>Email</strong> (verplicht)</li>
   <li><strong>First Name</strong> en <strong>Last Name</strong></li>
-  <li><strong>Password</strong> (verplicht voor nieuwe gebruikers). Deel dit veilig met de gebruiker; zij kunnen het niet zelf wijzigen.</li>
+  <li><strong>Password</strong>: die hoeft u niet in te stellen. Het nieuwe lid ontvangt een welkomstmail en kiest bij de eerste aanmelding een eigen wachtwoord.</li>
   <li><strong>Active</strong>: laat aangevinkt zodat zij kunnen inloggen</li>
   </ul>
 </li>
@@ -191,7 +193,7 @@ hideThumbnail: true
 </div>
 </figure>
 
-<p class="mt-4">In ditzelfde venster kunt u ook de rollen aanpassen of een nieuw wachtwoord instellen. Laat het wachtwoordveld leeg om het huidige wachtwoord te behouden.</p>
+<p class="mt-4">In hetzelfde venster kunt u ook de rollen wijzigen.</p>
 
 <p class="mt-4">De gebruiker ziet nu deze projecten, plus eventuele zelf aangemaakte projecten, en kan daarin werken met de machtigingen van zijn rollen.</p>
 
@@ -208,7 +210,7 @@ hideThumbnail: true
 <section>
 <h2 class="text-2xl font-bold text-gray-900 mb-4">Wat de nieuwe gebruiker ziet</h2>
 <ul class="list-disc pl-6 mt-4 space-y-2">
-<li><strong>Een eigen login.</strong> Zij melden zich aan via <a href="https://portal.think4ever.com" class="text-blue-600 hover:underline">portal.think4ever.com</a>, dezelfde omgeving als elke Think4Ever-gebruiker, met de gebruikersnaam en het wachtwoord die u hebt ingesteld. Zij kunnen het wachtwoord niet zelf wijzigen. Om een nieuw wachtwoord te geven, bewerkt u de gebruiker en vult u een nieuw wachtwoord in. Het account staat los van het uwe, maar valt onder uw bedrijfsaccount.</li>
+<li><strong>Een eigen login.</strong> Het lid ontvangt een welkomstmail en meldt zich daarna aan op <a href="https://portal.think4ever.com" class="text-blue-600 hover:underline">portal.think4ever.com</a>, dezelfde plek als elke Think4Ever-gebruiker, met de gebruikersnaam en het wachtwoord dat bij de eerste aanmelding is gekozen. Het account staat los van het uwe, maar valt onder uw bedrijfsaccount.</li>
 <li><strong>Alleen eigen projecten.</strong> De projectenlijst toont alleen de door u toegekende projecten en wat zij zelf aanmaken.</li>
 <li><strong>Alleen eigen machtigingen.</strong> Functies buiten hun rollen zijn niet beschikbaar.</li>
 <li><strong>Uw credits.</strong> Werk dat zij met Think4Ever AI uitvoeren gebruikt de credits van uw account.</li>
@@ -286,7 +288,7 @@ hideThumbnail: true
 </span>
 </summary>
 <div class="p-4 text-gray-600 border-t border-gray-100">
-<p>Nee. Alleen de accounteigenaar kan dit instellen. Bewerk hiervoor de gebruiker onder <strong>Company Users</strong> en voer een nieuw wachtwoord in.</p>
+<p>Ja. Een nieuw lid kiest bij de eerste aanmelding een eigen wachtwoord. Wordt het later vergeten, dan kan het worden gereset met een code die per e-mail wordt verstuurd.</p>
 </div>
 </details>
 </div>

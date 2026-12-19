@@ -187,7 +187,7 @@ description: "Научете как да започнете от бизнес ц
 </thead>
 <tbody class="divide-y divide-gray-200">
 <tr>
-<td class="py-3 px-4 text-gray-800 border-r border-gray-200">think4ever Agents</td>
+<td class="py-3 px-4 text-gray-800 border-r border-gray-200">Think4Ever Agents</td>
 <td class="py-3 px-4 text-gray-800 border-r border-gray-200">Агентите на Think4Ever изграждат цялото приложение в платформата (база данни, услуги и UI), след което го пускат и тестват</td>
 <td class="py-3 px-4 text-gray-800">Кредити на Think4Ever</td>
 </tr>
@@ -220,7 +220,7 @@ description: "Научете как да започнете от бизнес ц
 </div>
 </figure>
 
-<p class="mt-4">Останалата част от тази стъпка използва <strong>think4ever Agents</strong>.</p>
+<p class="mt-4">Останалата част от тази стъпка използва <strong>Think4Ever Agents</strong>.</p>
 
 <h3 class="text-xl font-bold text-gray-900 mb-3 mt-8">Планирайте изграждането</h3>
 <ol class="list-decimal pl-6 space-y-4">

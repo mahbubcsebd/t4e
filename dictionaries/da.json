@@ -112,11 +112,11 @@
     "docsMenu": {
       "onboardingTitle": "Kundeonboarding",
       "onboardingDesc": "1 - Kom i gang med Think4Ever.",
-      "designerTitle": "Think4ever Designer",
+      "designerTitle": "Think4Ever Designer",
       "designerDesc": "7 - Lær at kortlægge systemer.",
       "workspaceTitle": "Kundearbejdsområde",
       "workspaceDesc": "2 - Administration af dit arbejdsområde",
-      "developerTitle": "Think4ever Developer",
+      "developerTitle": "Think4Ever Developer",
       "developerDesc": "8 - Teknisk vejledning til udviklere.",
       "createProjectTitle": "Byg et nyt projekt",
       "createProjectDesc": "3 - Opret dit nye projekt.",
@@ -128,7 +128,7 @@
       "apiDesc": "11 - Administrer tokens programmatisk.",
       "productionHardeningTitle": "Production Hardening",
       "productionHardeningDesc": "5 - Vurder dit projekts produktionsparathed.",
-      "portalTitle": "Think4ever Portal",
+      "portalTitle": "Think4Ever Portal",
       "portalDesc": "12 - Administrer dit teams dashboard",
       "marketplaceTitle": "Marketplace",
       "marketplaceDesc": "6 - Find freelancere, ansæt eller bliv ansat.",
@@ -183,11 +183,11 @@
       },
       "moveRocketApp": {
         "title": "Flyt din Rocket-app til Think4Ever",
-        "desc": "Tag din Rocket-kode med og publicer før 31. dec."
+        "desc": "Tag din Rocket-kode med og publicer inden 2026-12-31"
       },
       "moveAnythingApp": {
         "title": "Flyt din Anything-app til Think4Ever",
-        "desc": "Flyt din Anything-app og dens Postgres-data med over"
+        "desc": "Flyt din Anything-app og dens Postgres-data med over inden 2027-01-04"
       },
       "postQuantumMigration": {
         "title": "Post-kvante sikkerhedsmigrering",
@@ -203,6 +203,7 @@
     "titlePrefix": "Forstå systemet. ",
     "titleHighlight": "Ændr det med tryghed.",
     "subtitle": "Specifikationsdrevet udvikling fra en levende blueprint: omdan en kodebase til et fælles, gennemgåeligt systemkort på få minutter, og hold hver ændring på linje med forretningshensigten.",
+    "intro": "Et levende blueprint er din softwares arkitekturdiagram og specifikation samlet ét sted. Dit team gennemgår det, og dine kodningsagenter bygger ud fra det. Det er specifikationsdrevet udvikling: aftal, hvad systemet skal kunne, og skriv derefter koden.",
     "ctaPrimary": "Analyser et projekt →",
     "ctaSecondary": "Se demoen ↗",
     "micro": "Intet kreditkort · Behold dine eksisterende kodningsværktøjer",
@@ -213,7 +214,7 @@
     "cardOneBlueprintTag": "LEVENDE BLUEPRINT",
     "cardOneBlueprintName": "Det forbundne system",
     "cardTwoBadge": "DESIGN → KODE",
-    "cardTwoTitle": "Byg systemer tro mod forretningshensigten.",
+    "cardTwoTitle": "Specifikationsdrevet udvikling, tro mod forretningens hensigt.",
     "cardTwoIntentTag": "GODKENDT MÅL",
     "cardTwoIntentName": "Refusioner forbliver sporbare og synlige for kunden.",
     "cardTwoImplTag": "IMPLEMENTERING",
@@ -260,7 +261,8 @@
     "persp4Title": "Tjenester, API'er og informationsstrømme",
     "centerTag": "LEVENDE BLUEPRINT",
     "centerTitle": "Fælles kontekst, der følger systemet.",
-    "titleHighlight": "Alle perspektiver.",
+    "titleHighlight": "Alle perspektiver."
+,
     "carousel": [
       { "title": "Skærme og navigation", "description": "Alle skærme i din applikation på ét visuelt kort, med navigationsstierne imellem dem. Klik senere på en skærm for at finpudse den eller designe dens brugerflade." },
       { "title": "Forretningsflows", "description": "Trin-for-trin-flows, der viser, hvordan arbejdet bevæger sig gennem din app (bookinger, godkendelser, eskaleringer), så alle er enige om processen, før den bygges." },
@@ -371,7 +373,7 @@
     "heroMicro": "Intet kreditkort · Behold din editor, stack og kodningsværktøjer",
     "twoWaysEyebrow": "To indgange",
     "twoWaysTitle": "Start fra kode eller hensigt.",
-    "twoWaysSubtitle": "Begge veje samles i ét levende blueprint: fælles kontekst for mennesker og kodningsagenter.",
+    "twoWaysSubtitle": "Begge veje fører til ét levende blueprint: dit systems arkitekturdiagram og specifikation samlet ét sted, delt af mennesker og kodningsagenter.",
     "explorePath1": "Udforsk Kode til Design",
     "explorePath2": "Udforsk Design til Kode",
     "path1Tag": "Kode → Design",
@@ -416,13 +418,13 @@
     "metaTitle": "Visualiser enhver kodebase: Arkitektur | Think4Ever",
     "metaDesc": "Importer et repo og få et opdateret kort over arkitektur, afhængigheder, arbejdsgange og forretningsregler. Forstå enhver kodebase på få minutter.",
     "heroEyebrow": "Kode → Design",
-    "heroTitlePrefix": "Forstå og visualiser enhver kodebase ",
+    "heroTitlePrefix": "Visualiser enhver kodebase med arkitekturdiagrammer, ",
     "heroTitleHighlight": "på få minutter.",
-    "heroSubtitle": "Generer arkitekturdiagrammer fra kode: omdan filer til et fælles systemkort — arkitektur, arbejdsgange, afhængigheder og forretningsregler — før nogen ændrer koden.",
+    "heroSubtitle": "Gør din kode til arkitekturdiagrammer sammen med et kort over arbejdsgange, afhængigheder og forretningsregler. Dit team kan gennemgå hele systemet, før nogen ændrer koden.",
     "heroCtaPrimary": "Start gratis →",
     "heroCtaSecondary": "Se produktdemo ↗",
     "seeSystemEyebrow": "Se systemet",
-    "seeSystemTitle": "Se systemet som levende arkitekturdiagrammer, ikke endnu en kodeopsummering.",
+    "seeSystemTitle": "Arkitekturdiagrammer af hele systemet, ikke endnu en kodeopsummering.",
     "seeSystemSubtitle": "Think4Ever forbinder struktur og adfærd spredt ud over repositoryet i én gennemgåelig model.",
     "seeSystemLinkText": "Lær hvad effektiv visualisering af kodebaser bør vise",
     "seeSystemList": [
@@ -458,9 +460,9 @@
     "metaTitle": "Spec-drevet udvikling til Claude Code, Codex og Cursor",
     "metaDesc": "Omdan godkendt forretningshensigt til en levende specifikation, og byg med Think4Ever eller din egen kodningsagent via Think MCP.",
     "heroEyebrow": "Design → Kode",
-    "heroTitlePrefix": "Omdan godkendt hensigt til ",
+    "heroTitlePrefix": "Specifikationsdrevet udvikling: omdan godkendt hensigt til ",
     "heroTitleHighlight": "sammenhængende implementering.",
-    "heroSubtitle": "Specifikationsdrevet udvikling for teams: definer, hvad der skal være sandt, gennemgå det med dem, der ejer det, og byg med fælles kontekst.",
+    "heroSubtitle": "Specifikationsdrevet udvikling betyder, at man aftaler, hvad softwaren skal kunne, før koden skrives. I Think4Ever definerer du reglerne og gennemgår dem med dem, der ejer dem. Derefter bygger du med Claude Code, Codex, Cursor eller en anden MCP-kompatibel kodningsagent.",
     "heroCtaPrimary": "Start gratis →",
     "heroCtaSecondary": "Se produktdemo ↗",
     "coherenceEyebrow": "Sammenhæng",
@@ -497,6 +499,7 @@
     "heroCtaSecondary": "Se integrationsvejledninger ↗",
     "chooseEyebrow": "Vælg forbindelsen",
     "chooseTitle": "Kontekst bør overleve den enkelte agentsession.",
+    "guidesTitle": "Opsætningsguider",
     "card1Tag": "Think MCP",
     "card1Title": "Systemkontekst gennem MCP",
     "card1Desc": "Eksponer det gennemgåede blueprint til understøttede MCP-klienter, før de planlægger eller ændrer kode.",
@@ -1121,6 +1124,18 @@
       {
         "q": "Hvordan vurderer jeg sikkerheds- og udrulningskrav?",
         "a": "Adgang til repositories, dataflows hos modeludbydere og udrulningskrav varierer efter miljø. Læs oversigten under Tillid & Sikkerhed for enterprise-detaljer."
+      },
+      {
+        "q": "Hvad koster Think4Ever?",
+        "a": "Der er intet abonnement. Du starter gratis og køber kun kreditpakker, når du har brug for dem: Think New-pakker koster $25 til $100, og Think Big-pakker koster $180 til $960. Hvert projekt, du beholder, bruger 90 credits om måneden, og AI-arbejde bruger credits løbende. Think Blue prissættes for hver organisation.",
+        "href": "/price/",
+        "linkText": "Se priser og planer"
+      },
+      {
+        "q": "Hvad indeholder den gratis plan?",
+        "a": "Think Free koster $0. Den indeholder 500 credits, givet én gang, og ét projekt, og du medbringer din egen AI-nøgle. Når du har brug for mere, kan du skifte til Think New (1 bruger, op til 10 projekter) eller Think Big (op til 25 brugere og 25 projekter).",
+        "href": "/price/",
+        "linkText": "Se priser og planer"
       }
     ],
     "ctaTitle": "Start med ét rigtigt projekt.",
@@ -1834,12 +1849,12 @@
     "note": "Gratis plan med 500 credits. Intet kreditkort."
   },
   "whatsNewPage": {
-    "metaTitle": "Nyheder i think4ever | Think4Ever",
-    "metaDesc": "Alt det, think4ever har lært siden september 2025, måned for måned: 202 nye funktioner til planlægning, design, bygning og deling af software med AI.",
+    "metaTitle": "Nyheder i Think4Ever | Think4Ever",
+    "metaDesc": "Alt det, Think4Ever har lært siden september 2025, måned for måned: 202 nye funktioner til planlægning, design, bygning og deling af software med AI.",
     "eyebrow": "September 2025 – December 2026",
     "titleLine1": "Nyheder",
     "titleLine2Prefix": "i ",
-    "lead": "Prøvet think4ever før? Her er alt det, platformen har lært siden da, måned for måned, i klart sprog.",
+    "lead": "Prøvet Think4Ever før? Her er alt det, platformen har lært siden da, måned for måned, i klart sprog.",
     "seeLatest": "Se det nyeste",
     "downloadPdf": "Download som PDF",
     "chartAria": "Nye funktioner pr. måned",

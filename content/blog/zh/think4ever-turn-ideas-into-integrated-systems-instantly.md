@@ -102,7 +102,7 @@ image: "/images/blog/ideas-integrated-systems-thumbnail.jpg"
 <div class="h-px bg-gray-100 my-8"></div>
 
 <section>
-<h2 class="text-2xl font-bold text-gray-900 mb-4">6. 案例研究：数字银行与支付网络</h2>
+<h2 class="text-2xl font-bold text-gray-900 mb-4">6. 案例研究：保险保单与理赔平台</h2>
 <p><strong>挑战：</strong>一家全球保险公司要构建一个面向客户的综合保单生成与理赔处理应用，以支持其在多个国家的保险业务。</p>
 
 <h3 class="text-xl font-bold text-gray-900 mt-8 mb-4">Think4Ever 的方法：</h3>
