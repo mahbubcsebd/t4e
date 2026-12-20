@@ -35,7 +35,7 @@ import { useEffect, useRef, useState } from 'react';
 
 const HIGHLIGHT_COLOR = '#E8541A';
 // Comparison page: English only, so it never gets a language prefix.
-const COMPARE_HREF = '/compare/ai-app-builders/';
+const COMPARE_HREF = '/resources/compare-ai-app-builders/';
 
 function HighlightedTitle({ title, word }) {
   const index = word ? title.indexOf(word) : -1;
@@ -127,7 +127,7 @@ export default function Header() {
     {
       title: t('nav.compare'),
       desc: t('nav.compareDesc'),
-      href: COMPARE_HREF,
+      href: localizeHref(COMPARE_HREF),
       icon: <Scale className="w-4 h-4 text-foreground" />,
     },
     {
@@ -911,7 +911,7 @@ export default function Header() {
                         {t('nav.blog')}
                       </a>
                       <a
-                        href={COMPARE_HREF}
+                        href={localizeHref(COMPARE_HREF)}
                         onClick={() => setMobileMenuOpen(false)}
                         className="text-[13px] font-medium text-muted-foreground hover:text-primary transition-colors"
                       >

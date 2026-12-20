@@ -379,7 +379,7 @@ hideThumbnail: true
 <li><a href="https://think4ever.com/docs/production_hardening/" class="text-blue-600 hover:underline">Production Hardening ডকুমেন্টেশন</a></li>
 <li><a href="/tutorials/add-co-developers-and-collaborators/" class="text-blue-600 hover:underline">আপনার প্রজেক্টে সহ-ডেভেলপার ও সহযোগী কীভাবে যোগ করবেন</a></li>
 <li><a href="/tutorials/build-an-application-from-intent-in-think4ever/" class="text-blue-600 hover:underline">Think4Ever-এ উদ্দেশ্য থেকে অ্যাপ্লিকেশন কীভাবে তৈরি করবেন</a></li>
-<li><a href="/compare/ai-app-builders/" class="text-blue-600 hover:underline">Think4Ever-কে অন্যান্য AI অ্যাপ বিল্ডারের সঙ্গে তুলনা করুন</a></li>
+<li><a href="/resources/compare-ai-app-builders/" class="text-blue-600 hover:underline">Think4Ever-কে অন্যান্য AI অ্যাপ বিল্ডারের সঙ্গে তুলনা করুন</a></li>
 </ul>
 
 </section>

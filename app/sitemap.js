@@ -4,6 +4,7 @@ import { DOCS_ROUTES } from "@/lib/docsRoutes";
 import { toIsoDate } from "@/lib/jsonLd";
 import { getAllPosts } from "@/lib/markdown";
 import { getAllTutorials } from "@/lib/tutorials";
+import { COMPARE_PATH, VERIFIED_ISO, hasCompareTranslation } from "@/lib/compare";
 import { hasTranslation } from "@/lib/contentSeo";
 import { SHOWCASE_APPS } from "@/lib/showcase/apps";
 import { ENABLED_LANGS, localePath } from "@/lib/i18n/config";
@@ -69,8 +70,11 @@ export default function sitemap() {
     }
   }
 
-  // Static page served from public/compare/ (English only, hand-written HTML).
-  entries.push({ url: `${SITE_URL}/compare/ai-app-builders/`, lastModified: "2026-12-09" });
+  // Next page app/resources/compare-ai-app-builders/; copy in lib/compare/{lang}.js (untranslated langs are noindex, so skipped).
+  for (const lang of LANGS) {
+    if (!hasCompareTranslation(lang)) continue;
+    entries.push({ url: `${SITE_URL}${localePath(lang, COMPARE_PATH)}`, lastModified: VERIFIED_ISO });
+  }
 
   // Docs dates are unknown here, so no lastModified.
   for (const path of DOCS_ROUTES) entries.push({ url: `${SITE_URL}${path}` });

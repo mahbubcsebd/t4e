@@ -1195,7 +1195,9 @@
     "cardCaseStudiesType": "導入事例",
     "cardCaseStudiesTitle": "導入事例",
     "cardCaseStudiesDesc": "EY、YogiFi、Insignian Homes、そしてセキュリティアナリストがThink4Everで構築前に設計している事例。",
-    "cardCaseStudiesLink": "事例を読む"
+    "cardCaseStudiesLink": "事例を読む",
+    "cardCompareType": "比較",
+    "cardCompareLink": "比較を見る"
   },
   "securityPage": {
     "evalContactBtn": "Think4Everに問い合わせる",

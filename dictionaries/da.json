@@ -1195,7 +1195,9 @@
     "cardCaseStudiesType": "Casestudier",
     "cardCaseStudiesTitle": "Kundehistorier",
     "cardCaseStudiesDesc": "Hvordan EY, YogiFi, Insignian Homes og en sikkerhedsanalytiker designer, før de bygger med Think4Ever.",
-    "cardCaseStudiesLink": "Læs historier"
+    "cardCaseStudiesLink": "Læs historier",
+    "cardCompareType": "Sammenligning",
+    "cardCompareLink": "Se sammenligningen"
   },
   "securityPage": {
     "evalContactBtn": "Kontakt Think4Ever",

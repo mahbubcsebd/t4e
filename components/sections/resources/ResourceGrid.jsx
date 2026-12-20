@@ -4,11 +4,13 @@ import React, { useState } from "react";
 import Image from "next/image";
 import Link from "@/components/ui/AppLink";
 import { useLanguage } from "@/context/LanguageContext";
-import { Play, BookOpen, Layers } from "lucide-react";
+import { Play, BookOpen, Layers, Scale } from "lucide-react";
 import VideoModal from "@/components/ui/VideoModal";
 import SectionCard from "@/components/layout/SectionCard";
 import Container from "@/components/layout/Container";
 import SectionHeading from "@/components/layout/SectionHeading";
+
+const COMPARE_HREF = "/resources/compare-ai-app-builders/";
 
 export default function ResourceGrid() {
   const { t, language } = useLanguage();
@@ -205,6 +207,32 @@ export default function ResourceGrid() {
                     >
                       <BookOpen className="w-4 h-4" />
                       <span>{t('resourcesPage.cardCaseStudiesLink')}</span>
+                    </Link>
+                  </div>
+                </div>
+
+                {/* Compare Card (static HTML page, plain anchor) */}
+                <div className="shadow-sm relative bg-card/80 backdrop-blur-xl border border-border/60 rounded-xl p-8 hover:border-primary/50 transition-all duration-500 hover:shadow-2xl hover:shadow-primary/10 flex flex-col justify-between group overflow-hidden translate-y-0 hover:-translate-y-1">
+                  <div className="absolute inset-0 bg-gradient-to-br from-primary/5 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+
+                  <div className="relative z-10 flex flex-col h-full">
+                    <div>
+                      <span className="text-[10px] font-extrabold text-foreground bg-muted px-3 py-1 rounded-full uppercase tracking-wider inline-block mb-4 border border-border">
+                        {t('resourcesPage.cardCompareType')}
+                      </span>
+                      <h3 className="text-lg font-bold text-foreground mb-3 group-hover:text-primary transition-colors duration-300">
+                        {t('nav.compare')}
+                      </h3>
+                      <p className="text-sm text-muted-foreground mb-8 leading-relaxed">
+                        {t('nav.compareDesc')}
+                      </p>
+                    </div>
+                    <Link
+                      href={localizeHref(COMPARE_HREF)}
+                      className="mt-auto inline-flex items-center gap-2 text-sm font-bold text-primary hover:text-primary/80 transition-colors w-max"
+                    >
+                      <Scale className="w-4 h-4" />
+                      <span>{t('resourcesPage.cardCompareLink')}</span>
                     </Link>
                   </div>
                 </div>

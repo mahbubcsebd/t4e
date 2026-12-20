@@ -379,7 +379,7 @@ hideThumbnail: true
 <li><a href="https://think4ever.com/docs/production_hardening/" class="text-blue-600 hover:underline">Dokumentation zu Production Hardening</a></li>
 <li><a href="/tutorials/add-co-developers-and-collaborators/" class="text-blue-600 hover:underline">Co-Entwickler und Mitwirkende zu Ihrem Projekt hinzufügen</a></li>
 <li><a href="/tutorials/build-an-application-from-intent-in-think4ever/" class="text-blue-600 hover:underline">Eine Anwendung aus einer Absicht in Think4Ever erstellen</a></li>
-<li><a href="/compare/ai-app-builders/" class="text-blue-600 hover:underline">Think4Ever mit anderen KI-App-Buildern vergleichen</a></li>
+<li><a href="/resources/compare-ai-app-builders/" class="text-blue-600 hover:underline">Think4Ever mit anderen KI-App-Buildern vergleichen</a></li>
 </ul>
 
 </section>

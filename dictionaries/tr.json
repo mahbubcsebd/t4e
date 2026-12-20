@@ -1195,7 +1195,9 @@
     "cardCaseStudiesType": "Vaka Çalışmaları",
     "cardCaseStudiesTitle": "Müşteri hikâyeleri",
     "cardCaseStudiesDesc": "EY, YogiFi, Insignian Homes ve bir güvenlik analistinin Think4Ever ile oluşturmadan önce nasıl tasarladığı.",
-    "cardCaseStudiesLink": "Hikâyeleri okuyun"
+    "cardCaseStudiesLink": "Hikâyeleri okuyun",
+    "cardCompareType": "Karşılaştırma",
+    "cardCompareLink": "Karşılaştırmayı gör"
   },
   "securityPage": {
     "evalContactBtn": "Think4Ever ile iletişime geçin",

@@ -1195,7 +1195,9 @@
     "cardCaseStudiesType": "案例研究",
     "cardCaseStudiesTitle": "客户案例",
     "cardCaseStudiesDesc": "EY、YogiFi、Insignian Homes 和一位安全分析师如何借助 Think4Ever 先设计，再构建。",
-    "cardCaseStudiesLink": "阅读案例"
+    "cardCaseStudiesLink": "阅读案例",
+    "cardCompareType": "对比",
+    "cardCompareLink": "查看对比"
   },
   "securityPage": {
     "evalContactBtn": "联系 Think4Ever",

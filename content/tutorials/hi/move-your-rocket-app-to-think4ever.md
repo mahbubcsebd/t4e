@@ -618,5 +618,5 @@ hideThumbnail: true
 </div>
 </details>
 </div>
-<p class="mt-6"><a href="/compare/ai-app-builders/" class="text-blue-600 hover:underline">Think4Ever की तुलना अन्य AI ऐप बिल्डर से करें</a></p>
+<p class="mt-6"><a href="/resources/compare-ai-app-builders/" class="text-blue-600 hover:underline">Think4Ever की तुलना अन्य AI ऐप बिल्डर से करें</a></p>
 </section>

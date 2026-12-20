@@ -1194,7 +1194,9 @@
     "cardCaseStudiesType": "केस स्टडी",
     "cardCaseStudiesTitle": "ग्राहक कहानियाँ",
     "cardCaseStudiesDesc": "कैसे EY, YogiFi, Insignian Homes और एक सुरक्षा विश्लेषक Think4Ever के साथ निर्माण से पहले डिज़ाइन करते हैं।",
-    "cardCaseStudiesLink": "कहानियाँ पढ़ें"
+    "cardCaseStudiesLink": "कहानियाँ पढ़ें",
+    "cardCompareType": "तुलना",
+    "cardCompareLink": "तुलना देखें"
   },
   "securityPage": {
     "evalContactBtn": "Think4Ever से संपर्क करें",

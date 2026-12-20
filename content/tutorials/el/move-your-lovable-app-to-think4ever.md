@@ -380,7 +380,7 @@ hideThumbnail: true
 <li><a href="https://think4ever.com/docs/production_hardening/" class="text-blue-600 hover:underline">Τεκμηρίωση Production Hardening</a></li>
 <li><a href="/tutorials/add-co-developers-and-collaborators/" class="text-blue-600 hover:underline">Πώς να προσθέσετε συνεργάτες ανάπτυξης και συνεργάτες στο έργο σας</a></li>
 <li><a href="/tutorials/build-an-application-from-intent-in-think4ever/" class="text-blue-600 hover:underline">Πώς να χτίσετε μια εφαρμογή από πρόθεση στο Think4Ever</a></li>
-<li><a href="/compare/ai-app-builders/" class="text-blue-600 hover:underline">Συγκρίνετε το Think4Ever με άλλα εργαλεία δημιουργίας εφαρμογών με AI</a></li>
+<li><a href="/resources/compare-ai-app-builders/" class="text-blue-600 hover:underline">Συγκρίνετε το Think4Ever με άλλα εργαλεία δημιουργίας εφαρμογών με AI</a></li>
 </ul>
 
 </section>

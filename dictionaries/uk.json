@@ -1251,7 +1251,9 @@
     "cardCaseStudiesType": "Кейси",
     "cardCaseStudiesTitle": "Історії клієнтів",
     "cardCaseStudiesDesc": "Як EY, YogiFi, Insignian Homes і аналітик безпеки проєктують, перш ніж створювати, з Think4Ever.",
-    "cardCaseStudiesLink": "Читати історії"
+    "cardCaseStudiesLink": "Читати історії",
+    "cardCompareType": "Порівняння",
+    "cardCompareLink": "Переглянути порівняння"
   },
   "securityPage": {
     "evalContactBtn": "Зв'язатися з Think4Ever",

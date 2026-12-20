@@ -1195,7 +1195,9 @@
     "cardCaseStudiesType": "Nghiên cứu tình huống",
     "cardCaseStudiesTitle": "Câu chuyện khách hàng",
     "cardCaseStudiesDesc": "Cách EY, YogiFi, Insignian Homes và một chuyên viên phân tích bảo mật thiết kế trước khi xây dựng cùng Think4Ever.",
-    "cardCaseStudiesLink": "Đọc câu chuyện"
+    "cardCaseStudiesLink": "Đọc câu chuyện",
+    "cardCompareType": "So sánh",
+    "cardCompareLink": "Xem so sánh"
   },
   "securityPage": {
     "evalContactBtn": "Liên hệ Think4Ever",

@@ -1251,7 +1251,9 @@
     "cardCaseStudiesType": "Mga Case Study",
     "cardCaseStudiesTitle": "Mga kuwento ng customer",
     "cardCaseStudiesDesc": "Kung paano nagdi-design bago bumuo ang EY, YogiFi, Insignian Homes at isang security analyst gamit ang Think4Ever.",
-    "cardCaseStudiesLink": "Basahin ang mga kuwento"
+    "cardCaseStudiesLink": "Basahin ang mga kuwento",
+    "cardCompareType": "Paghahambing",
+    "cardCompareLink": "Tingnan ang paghahambing"
   },
   "securityPage": {
     "evalContactBtn": "Makipag-ugnayan sa Think4Ever",

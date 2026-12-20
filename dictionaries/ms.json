@@ -1251,7 +1251,9 @@
     "cardCaseStudiesType": "Kajian Kes",
     "cardCaseStudiesTitle": "Kisah pelanggan",
     "cardCaseStudiesDesc": "Cara EY, YogiFi, Insignian Homes dan seorang penganalisis keselamatan mereka bentuk sebelum membina dengan Think4Ever.",
-    "cardCaseStudiesLink": "Baca kisah"
+    "cardCaseStudiesLink": "Baca kisah",
+    "cardCompareType": "Perbandingan",
+    "cardCompareLink": "Lihat perbandingan"
   },
   "securityPage": {
     "evalContactBtn": "Hubungi Think4Ever",

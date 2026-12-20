@@ -41,6 +41,9 @@ ErrorDocument 404 /404.html
   RewriteRule ^tutorials/?$ /resources/ [R=301,L]
   RewriteRule ^(es|fr|de|it|id|tr|vi|da|sv|fi|bg|ru|hr|el|ja|zh|ko|ar|bn|pt|nl|uk|ro|hi|hu|ms|fil|hy)/tutorials/?$ /$1/resources/ [R=301,L]
 
+  # 1e2. Compare page moved under Resources
+  RewriteRule ^compare/ai-app-builders/?$ /resources/compare-ai-app-builders/ [R=301,L]
+
   # 1f. Old /marketplace/ copies left on the server -> the real page
   RewriteRule ^marketplace/?$ /marketplaces/ [R=301,L]
   RewriteRule ^(es|fr|de|it|id|tr|vi|da|sv|fi|bg|ru|hr|el|ja|zh|ko|ar|bn|pt|nl|uk|ro|hi|hu|ms|fil|hy)/marketplace/?$ /$1/marketplaces/ [R=301,L]

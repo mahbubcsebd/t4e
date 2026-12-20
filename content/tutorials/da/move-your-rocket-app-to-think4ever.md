@@ -617,5 +617,5 @@ hideThumbnail: true
 </div>
 </details>
 </div>
-<p class="mt-6"><a href="/compare/ai-app-builders/" class="text-blue-600 hover:underline">Sammenlign Think4Ever med andre AI-appbyggere</a></p>
+<p class="mt-6"><a href="/resources/compare-ai-app-builders/" class="text-blue-600 hover:underline">Sammenlign Think4Ever med andre AI-appbyggere</a></p>
 </section>

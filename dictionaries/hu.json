@@ -1251,7 +1251,9 @@
     "cardCaseStudiesType": "Esettanulmányok",
     "cardCaseStudiesTitle": "Ügyfélsztorik",
     "cardCaseStudiesDesc": "Hogyan terveznek az EY, a YogiFi, az Insignian Homes és egy biztonsági elemző, mielőtt a Think4Everrel építenének.",
-    "cardCaseStudiesLink": "Történetek olvasása"
+    "cardCaseStudiesLink": "Történetek olvasása",
+    "cardCompareType": "Összehasonlítás",
+    "cardCompareLink": "Összehasonlítás megtekintése"
   },
   "securityPage": {
     "evalContactBtn": "Kapcsolatfelvétel a Think4Everrel",

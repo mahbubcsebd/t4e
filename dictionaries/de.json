@@ -1195,7 +1195,9 @@
     "cardCaseStudiesType": "Fallstudien",
     "cardCaseStudiesTitle": "Kundengeschichten",
     "cardCaseStudiesDesc": "Wie EY, YogiFi, Insignian Homes und ein Sicherheitsanalyst mit Think4Ever vor dem Bauen entwerfen.",
-    "cardCaseStudiesLink": "Geschichten lesen"
+    "cardCaseStudiesLink": "Geschichten lesen",
+    "cardCompareType": "Vergleich",
+    "cardCompareLink": "Zum Vergleich"
   },
   "securityPage": {
     "evalContactBtn": "Think4Ever kontaktieren",

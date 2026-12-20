@@ -393,5 +393,5 @@ hideThumbnail: true
 </div>
 </details>
 </div>
-<p class="mt-6"><a href="/compare/ai-app-builders/" class="text-blue-600 hover:underline">Порівняйте Think4Ever з іншими AI-конструкторами застосунків</a></p>
+<p class="mt-6"><a href="/resources/compare-ai-app-builders/" class="text-blue-600 hover:underline">Порівняйте Think4Ever з іншими AI-конструкторами застосунків</a></p>
 </section>

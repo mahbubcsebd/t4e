@@ -1195,7 +1195,9 @@
     "cardCaseStudiesType": "دراسات حالة",
     "cardCaseStudiesTitle": "قصص العملاء",
     "cardCaseStudiesDesc": "كيف تصمّم EY وYogiFi وInsignian Homes ومحلل أمني أنظمتهم قبل البناء مع Think4Ever.",
-    "cardCaseStudiesLink": "اقرأ القصص"
+    "cardCaseStudiesLink": "اقرأ القصص",
+    "cardCompareType": "مقارنة",
+    "cardCompareLink": "عرض المقارنة"
   },
   "securityPage": {
     "evalContactBtn": "تواصل مع Think4Ever",

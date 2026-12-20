@@ -393,5 +393,5 @@ hideThumbnail: true
 </div>
 </details>
 </div>
-<p class="mt-6"><a href="/compare/ai-app-builders/" class="text-blue-600 hover:underline">Compara Think4Ever con otros creadores de apps con IA</a></p>
+<p class="mt-6"><a href="/resources/compare-ai-app-builders/" class="text-blue-600 hover:underline">Compara Think4Ever con otros creadores de apps con IA</a></p>
 </section>

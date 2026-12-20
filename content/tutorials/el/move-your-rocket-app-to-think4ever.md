@@ -618,5 +618,5 @@ hideThumbnail: true
 </div>
 </details>
 </div>
-<p class="mt-6"><a href="/compare/ai-app-builders/" class="text-blue-600 hover:underline">Συγκρίνετε το Think4Ever με άλλα εργαλεία δημιουργίας εφαρμογών με AI</a></p>
+<p class="mt-6"><a href="/resources/compare-ai-app-builders/" class="text-blue-600 hover:underline">Συγκρίνετε το Think4Ever με άλλα εργαλεία δημιουργίας εφαρμογών με AI</a></p>
 </section>

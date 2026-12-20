@@ -387,7 +387,7 @@ hideThumbnail: true
 <li><a href="https://think4ever.com/docs/production_hardening/" class="text-blue-600 hover:underline">Production Hardening dokumentáció</a></li>
 <li><a href="/tutorials/add-co-developers-and-collaborators/" class="text-blue-600 hover:underline">Társfejlesztők és közreműködők hozzáadása a projekthez</a></li>
 <li><a href="/tutorials/build-an-application-from-intent-in-think4ever/" class="text-blue-600 hover:underline">Alkalmazás készítése szándékból a Think4Everben</a></li>
-<li><a href="/compare/ai-app-builders/" class="text-blue-600 hover:underline">Hasonlítsa össze a Think4Evert más MI-alkalmazásépítőkkel</a></li>
+<li><a href="/resources/compare-ai-app-builders/" class="text-blue-600 hover:underline">Hasonlítsa össze a Think4Evert más MI-alkalmazásépítőkkel</a></li>
 </ul>
 
 </section>

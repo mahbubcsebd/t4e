@@ -1251,7 +1251,9 @@
     "cardCaseStudiesType": "Հաճախորդների պատմություններ",
     "cardCaseStudiesTitle": "Հաճախորդների պատմություններ",
     "cardCaseStudiesDesc": "Ինչպես են EY-ը, YogiFi-ը, Insignian Homes-ը և անվտանգության վերլուծաբանը նախագծում՝ նախքան Think4Ever-ով կառուցելը։",
-    "cardCaseStudiesLink": "Կարդալ պատմությունները"
+    "cardCaseStudiesLink": "Կարդալ պատմությունները",
+    "cardCompareType": "Համեմատություն",
+    "cardCompareLink": "Տեսնել համեմատությունը"
   },
   "securityPage": {
     "evalContactBtn": "Կապվել Think4Ever-ի հետ",

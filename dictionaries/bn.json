@@ -1195,7 +1195,9 @@
     "cardCaseStudiesType": "কেস স্টাডি",
     "cardCaseStudiesTitle": "গ্রাহকদের গল্প",
     "cardCaseStudiesDesc": "EY, YogiFi, Insignian Homes ও একজন নিরাপত্তা বিশ্লেষক Think4Ever দিয়ে তৈরির আগে কীভাবে ডিজাইন করেন।",
-    "cardCaseStudiesLink": "গল্পগুলো পড়ুন"
+    "cardCaseStudiesLink": "গল্পগুলো পড়ুন",
+    "cardCompareType": "তুলনা",
+    "cardCompareLink": "তুলনা দেখুন"
   },
   "securityPage": {
     "evalContactBtn": "Think4Ever-এর সঙ্গে যোগাযোগ করুন",

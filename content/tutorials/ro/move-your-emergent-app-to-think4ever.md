@@ -386,7 +386,7 @@ hideThumbnail: true
 <li><a href="https://think4ever.com/docs/production_hardening/" class="text-blue-600 hover:underline">Documentația Production Hardening</a></li>
 <li><a href="/tutorials/add-co-developers-and-collaborators/" class="text-blue-600 hover:underline">Cum adăugați codezvoltatori și colaboratori în proiect</a></li>
 <li><a href="/tutorials/build-an-application-from-intent-in-think4ever/" class="text-blue-600 hover:underline">Cum construiți o aplicație pornind de la intenție în Think4Ever</a></li>
-<li><a href="/compare/ai-app-builders/" class="text-blue-600 hover:underline">Comparați Think4Ever cu alți constructori de aplicații AI</a></li>
+<li><a href="/resources/compare-ai-app-builders/" class="text-blue-600 hover:underline">Comparați Think4Ever cu alți constructori de aplicații AI</a></li>
 </ul>
 
 </section>

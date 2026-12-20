@@ -386,7 +386,7 @@ hideThumbnail: true
 <li><a href="https://think4ever.com/docs/production_hardening/" class="text-blue-600 hover:underline">Production Hardening -dokumentaatio</a></li>
 <li><a href="/tutorials/add-co-developers-and-collaborators/" class="text-blue-600 hover:underline">Kehittäjäkumppanien ja yhteistyökumppanien lisääminen projektiin</a></li>
 <li><a href="/tutorials/build-an-application-from-intent-in-think4ever/" class="text-blue-600 hover:underline">Sovelluksen rakentaminen aikomuksen pohjalta Think4Everissä</a></li>
-<li><a href="/compare/ai-app-builders/" class="text-blue-600 hover:underline">Vertaile Think4Everiä muihin tekoälysovellusten rakennustyökaluihin</a></li>
+<li><a href="/resources/compare-ai-app-builders/" class="text-blue-600 hover:underline">Vertaile Think4Everiä muihin tekoälysovellusten rakennustyökaluihin</a></li>
 </ul>
 
 </section>

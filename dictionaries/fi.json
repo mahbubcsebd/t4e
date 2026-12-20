@@ -1053,7 +1053,9 @@
     "cardCaseStudiesType": "Tapaustutkimukset",
     "cardCaseStudiesTitle": "Asiakastarinat",
     "cardCaseStudiesDesc": "Miten EY, YogiFi, Insignian Homes ja tietoturva-analyytikko suunnittelevat ennen rakentamista Think4Everillä.",
-    "cardCaseStudiesLink": "Lue tarinat"
+    "cardCaseStudiesLink": "Lue tarinat",
+    "cardCompareType": "Vertailu",
+    "cardCompareLink": "Katso vertailu"
   },
   "securityPage": {
     "evalContactBtn": "Ota yhteyttä Think4Everiin",
