@@ -83,9 +83,9 @@ export default function Footer() {
           <div className="md:col-span-8 lg:col-span-7 grid grid-cols-2 sm:grid-cols-3 gap-8">
             {/* Product Column */}
             <div className="flex flex-col gap-3 text-sm">
-              <h3 className="text-foreground font-bold uppercase tracking-wider text-xs mb-2">
+              <h2 className="text-foreground font-bold uppercase tracking-wider text-xs mb-2">
                 {t('nav.product')}
-              </h3>
+              </h2>
               <Link
                 href={localizeHref('/how-it-works')}
                 className="text-foreground/70 dark:text-foreground/80 hover:text-primary transition-colors duration-200"
@@ -126,9 +126,9 @@ export default function Footer() {
 
             {/* Resources Column */}
             <div className="flex flex-col gap-3 text-sm">
-              <h3 className="text-foreground font-bold uppercase tracking-wider text-xs mb-2">
+              <h2 className="text-foreground font-bold uppercase tracking-wider text-xs mb-2">
                 {t('nav.resources')}
-              </h3>
+              </h2>
               <Link
                 href={localizeHref('/resources/')}
                 className="text-foreground/70 dark:text-foreground/80 hover:text-primary transition-colors duration-200"
@@ -191,9 +191,9 @@ export default function Footer() {
 
             {/* Legal Column */}
             <div className="flex flex-col gap-3 text-sm">
-              <h3 className="text-foreground font-bold uppercase tracking-wider text-xs mb-2">
+              <h2 className="text-foreground font-bold uppercase tracking-wider text-xs mb-2">
                 {t('footer.legal')}
-              </h3>
+              </h2>
               <Link
                 href={localizeHref('/contact-us')}
                 className="text-foreground/70 dark:text-foreground/80 hover:text-primary transition-colors duration-200"
