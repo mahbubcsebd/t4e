@@ -1,79 +1,258 @@
 {
   "portalStart": {
-    "startHere": "여기서 시작",
-    "titleA": "무엇을 구축하고",
-    "titleB": "싶으신가요?",
-    "subMobile": "설명만 하세요. 설계부터 구축까지 함께합니다.",
-    "subDesktop": "경로를 선택하고 간단한 내용을 입력한 뒤 가입하시면 해당 단계가 열린 워크스페이스에서 바로 시작하실 수 있습니다.",
-    "signup": "계속하고 가입하기",
-    "haveAccount": "이미 계정이 있습니다",
-    "haveAccountShort": "이미 계정이 있으신가요?",
-    "signIn": "로그인",
     "installApp": "또는 앱 설치하기",
-    "send": "내 블루프린트 만들기",
-    "orSignUp": "또는 다음으로 무료 가입",
-    "google": "Google",
-    "email": "이메일",
     "finePre": "계속 진행하시면 Think4Ever의",
     "terms": "이용약관",
     "finePost": "및",
     "privacy": "개인정보 처리방침에 동의하게 됩니다.",
-    "perk": "500크레딧이 포함된 무료 플랜",
-    "compactLine": "500크레딧 무료 플랜 · 신용카드 불필요 · EY, YogiFi, Insignian Homes에서 사용 중",
-    "phrases": {
-      "p1": "시스템을 설계하세요",
-      "p2": "UX/UI를 생성하세요",
-      "p3": "코드를 매핑하세요",
-      "p4": "살아 있는 블루프린트",
-      "p5": "보유한 AI로 구축하세요",
-      "p6": "코드를 감사하세요"
-    },
-    "modeLabel": "빌드 모드",
     "modes": {
       "design": {
-        "eyebrow": "의도 → 시스템 설계",
         "title": "의도에서 설계하기",
-        "description": "구축하고자 하는 내용을 설명하세요. Think4Ever가 역할, 워크플로우, 규칙 및 수용 기준이 담긴 검토 가능한 블루프린트로 전환한 뒤 직접 구축합니다.",
         "promptLabel": "무엇을 구축하고 싶으신가요?",
-        "placeholder": "현장 서비스 엔지니어가 작업을 배정받고 부품을 기록하며 작업 지시를 마감하는 앱",
-        "preparing": "좋습니다 — 블루프린트를 준비하고 있습니다. 가입 후 바로 구축을 시작해 보세요.",
-        "required": "구축하고자 하는 내용을 입력해 주세요."
+        "preparing": "좋습니다 — 블루프린트를 준비하고 있습니다. 가입 후 바로 구축을 시작해 보세요."
       },
       "analyze": {
-        "eyebrow": "코드 → 구조 이해",
         "title": "기존 코드 분석하기",
-        "description": "실제 프로젝트를 가져오세요 — 지금 바로 공개 GitHub URL을 입력하거나 가입 후 ZIP 또는 리포지토리를 연결할 수 있습니다. 시스템을 가져와 검토 가능한 시각적 구조로 매핑합니다.",
         "promptLabel": "프로젝트 중점 영역 또는 리포지토리 URL 입력",
-        "placeholder": "예: https://github.com/owner/repository 또는 이해하고 시각화하려는 코드베이스 영역을 설명하세요...",
-        "preparing": "좋습니다 — 리포지토리를 매핑하고 있습니다. 가입 후 바로 이어서 진행해 보세요.",
-        "required": "프로젝트 중점 영역 또는 리포지토리 URL은 필수입니다."
+        "preparing": "좋습니다 — 리포지토리를 매핑하고 있습니다. 가입 후 바로 이어서 진행해 보세요."
       },
       "harden": {
-        "eyebrow": "코드 → 프로덕션 준비 완료",
         "title": "프로덕션 하드닝",
-        "description": "코드베이스를 가져와 시스템을 매핑한 뒤, 리뷰어 에이전트가 보안, 구성, 안정성, 데이터, 관측 가능성, 배포 등 프로덕션 준비 체크리스트에 따라 감사를 수행합니다.",
         "promptLabel": "구체적인 보안 또는 아키텍처 우려 사항 입력",
-        "placeholder": "예: 보안, 구성, 안정성, 데이터, 관측 가능성 및 배포 준비 상태 체크리스트 감사...",
-        "preparing": "좋습니다 — 프로덕션 검토를 준비하고 있습니다. 가입 후 바로 확인해 보세요.",
-        "required": "보안 또는 아키텍처 우려 사항을 입력해 주세요."
+        "preparing": "좋습니다 — 프로덕션 검토를 준비하고 있습니다. 가입 후 바로 확인해 보세요."
       },
       "prototype": {
-        "eyebrow": "아이디어 → 동작하는 프로토타입",
         "title": "빠른 프로토타입",
-        "description": "아이디어를 설명하면 개발 단계에서 바로 동작하는 프로토타입을 구축합니다. 프로덕션 하드닝과 심층 설계는 나중에 이어서 진행할 수 있습니다.",
         "promptLabel": "프로토타입이 어떤 동작을 해야 하나요?",
-        "placeholder": "매일 연속 기록을 추적하고 주간 리뷰 화면이 포함된 습관 트래커",
-        "preparing": "좋습니다 — 프로토타입을 준비하고 있습니다. 가입 후 바로 구축을 시작해 보세요.",
-        "required": "프로토타입 동작 설명을 입력해 주세요."
+        "preparing": "좋습니다 — 프로토타입을 준비하고 있습니다. 가입 후 바로 구축을 시작해 보세요."
+      }
+    }
+  },
+  "homeCustomers": {
+    "title": "만들기 전에 설계하는 팀",
+    "storyLabel": "{name} 고객 사례",
+    "link": "고객 사례 보기"
+  },
+  "homeWhy": {
+    "eyebrow": "Think4Ever를 선택하는 이유",
+    "titleA": "설계를 먼저 하고 명세로 움직이는",
+    "titleB": "AI 앱 빌더",
+    "titleC": "입니다.",
+    "lede": "대부분의 AI 앱 빌더는 프롬프트에서 곧장 코드로 달려갑니다. Think4Ever는 설계를 먼저 합니다. 무엇이든 만들어지기 전에 명세와 아키텍처를 확인하고 승인합니다. 데모까지 가장 빠른 길은 아닙니다. 제대로 하는 바이브 코딩입니다.",
+    "caption": "일반적인 AI 앱 빌더와 Think4Ever 비교",
+    "area": "항목",
+    "typical": "일반적인 AI 앱 빌더",
+    "ours": "Think4Ever",
+    "rows": {
+      "start": {
+        "label": "출발점",
+        "typical": "프롬프트가 곧바로 코드가 됩니다.",
+        "ours": "프롬프트가 먼저 검토하는 설계가 됩니다."
+      },
+      "spec": {
+        "label": "명세",
+        "typical": "채팅 기록 어딘가에 묻혀 버립니다.",
+        "ours": "요구사항, 규칙, 흐름을 담은 문서형 명세로, 읽고 편집할 수 있습니다."
+      },
+      "architecture": {
+        "label": "아키텍처",
+        "typical": "모델이 고른 대로, 코드 속에 숨어 있습니다.",
+        "ours": "의도적으로 설계되어 눈에 보이고, 결정은 당신이 합니다."
+      },
+      "transparency": {
+        "label": "투명성",
+        "typical": "블랙박스입니다. 결과는 보이지만 이유는 보이지 않습니다.",
+        "ours": "모든 결정이 보이며 명세까지 추적할 수 있습니다."
+      },
+      "agents": {
+        "label": "코딩 에이전트",
+        "typical": "에이전트마다 채팅의 일부분에서 시작합니다.",
+        "ours": "Claude Code, Cursor, Codex가 모두 승인된 같은 설계를 살아 있는 컨텍스트로 삼아 작업합니다."
+      },
+      "changes": {
+        "label": "변경",
+        "typical": "한 곳을 고치면 다른 곳이 조용히 깨집니다.",
+        "ours": "모든 변경은 만들어지기 전에 승인한 내용과 대조됩니다."
+      }
+    }
+  },
+  "homeHow": {
+    "eyebrow": "작동 방식",
+    "titleA": "먼저 설계합니다.",
+    "titleB": "그다음 만듭니다.",
+    "lede": "첫 프롬프트부터 명세 기반이며 모든 단계가 보입니다. 블랙박스는 없습니다.",
+    "steps": {
+      "design": {
+        "title": "설계",
+        "text": "아이디어를 설명하거나 코드를 가져오세요. Think4Ever가 명세와 아키텍처를 하나의 살아 있는 블루프린트로 정리합니다. 앱이 어떻게 동작하는지 항상 최신 상태로 보여 주는 하나의 그림입니다."
+      },
+      "review": {
+        "title": "검토",
+        "text": "코드가 생기기 전에 설계를 승인합니다. Think4Ever는 모든 요청을 승인한 규칙과 대조하고 충돌을 알려 줍니다."
+      },
+      "build": {
+        "title": "구축",
+        "text": "코드는 승인된 명세를 바탕으로 Think4Ever에서, 또는 직접 쓰는 코딩 에이전트로 만들어집니다. 모든 변경은 무엇을 건드리는지 먼저 보여 줍니다."
       }
     },
-    "noCard": "신용카드 불필요",
-    "seoH1": "Think4Ever는 아이디어나 기존 코드를 살아 있는 블루프린트로 전환합니다.",
-    "seeHowItWorks": "작동 방식 보기",
-    "proofPre": "글로벌 기업",
-    "proofAnd": "및",
-    "proofPost": "의 팀들은 Think4Ever로 먼저 설계한 후 구축합니다.",
-    "proofLink": "고객 사례 읽기"
+    "map": {
+      "center": "블루프린트",
+      "requirements": "요구사항",
+      "rules": "비즈니스 규칙",
+      "workflows": "워크플로",
+      "architecture": "아키텍처",
+      "screens": "화면"
+    },
+    "check": {
+      "label": "일관성 검사: 충돌",
+      "conflict": "“60일 이내 환불”은 승인된 규칙에 어긋납니다.",
+      "ruleLabel": "승인된 규칙:",
+      "rule": "환불은 구매 후 30일 이내에만 가능합니다.",
+      "edit": "요청 편집",
+      "update": "규칙 업데이트"
+    },
+    "impact": {
+      "refund": "환불 정책",
+      "refundType": "규칙",
+      "payments": "결제 API",
+      "paymentsType": "서비스",
+      "ui": "고객 UI",
+      "uiType": "화면",
+      "tests": "인수 테스트",
+      "testsType": "테스트",
+      "mcpClients": "MCP 클라이언트"
+    },
+    "existing": {
+      "label": "이미 코드가 있나요?",
+      "legacy": {
+        "title": "설계 없는 레거시 코드",
+        "text": "코드 자체에서 빠진 블루프린트를 생성합니다."
+      },
+      "migrate": {
+        "title": "새 스택으로 이전",
+        "text": "설계를 리버스 엔지니어링한 뒤 최신 기술로 다시 구축합니다."
+      },
+      "harden": {
+        "title": "AI로 만든 앱 강화",
+        "text": "보안을 넘어서는 9가지 검사: 안정성, 성능, 테스트 등."
+      }
+    },
+    "context": {
+      "titleA": "당신의 설계가 코딩 에이전트를 위한",
+      "titleB": "살아 있는 컨텍스트",
+      "titleC": "가 됩니다.",
+      "text": "Think4Ever MCP 서버를 통해 Claude Code, Cursor, Codex를 프로젝트에 연결하세요. 모든 에이전트가 추측하는 대신 승인된 같은 명세를 읽고, 에이전트가 만든 코드는 Think4Ever 워크스페이스로 돌아옵니다.",
+      "step1A": "다음에서 토큰을 만드세요:",
+      "step1Menu": "MCP & Tools",
+      "step1B": ". 그런 다음 서버",
+      "step1C": "를 에이전트에 추가하세요",
+      "step2": "에이전트가 프로젝트와 그 콘셉트, 작업, 파일을 읽습니다",
+      "step3": "코드가 다시 흘러 들어오고, 새로 스캔하면 설계가 코드와 보조를 맞춥니다"
+    },
+    "videos": {
+      "label": "작동 방식 보기",
+      "codeToDesign": "코드 → 설계",
+      "designToCode": "설계 → 코드",
+      "hardening": "Production Hardening",
+      "more": "제품 영상 더 보기"
+    }
+  },
+  "homeBlueprint": {
+    "eyebrow": "Think4Ever 설계에 담기는 것",
+    "titleA": "AI는 코드를 저렴하게 만들었습니다.",
+    "titleB": "하지만 올바르게 만들지는 못했습니다.",
+    "lede": "Think4Ever 설계는 살아 있는 블루프린트입니다. 코드가 이미 무엇을 하는지 설명하는 데 그치지 않고, 앱이 무엇을 해야 하는지에 대한 승인된 기록입니다.",
+    "groups": {
+      "intent": {
+        "title": "의도",
+        "items": ["요구사항", "개념 맵", "기능 아키텍처"]
+      },
+      "behavior": {
+        "title": "동작",
+        "items": ["비즈니스 흐름", "비즈니스 규칙", "역할과 권한"]
+      },
+      "structure": {
+        "title": "구조",
+        "items": ["데이터 객체", "통합 및 API", "기술 아키텍처"]
+      },
+      "experience": {
+        "title": "경험",
+        "items": ["UI 디자인"]
+      },
+      "delivery": {
+        "title": "산출물",
+        "items": ["요구사항 문서", "로드맵과 구축 계획", "프로덕션 준비 보고서"]
+      }
+    },
+    "props": ["생성만 된 것이 아니라 승인됨", "연결되어 있어 영향을 먼저 볼 수 있음", "양방향으로 살아 있음: 의도에서도, 코드에서도"],
+    "link": "읽어 보기: 기준 시스템으로서의 살아 있는 블루프린트"
+  },
+  "homeBuilt": {
+    "eyebrow": "Think4Ever로 구축",
+    "title": "만들기 전에 설계한 실제 앱.",
+    "link": "쇼케이스 보기",
+    "imageAlt": "{name} 앱 스크린샷",
+    "apps": {
+      "luden": {
+        "meta": "교육 · 라틴 아메리카",
+        "text": "화이트보드를 찍으면 4단계 학습 레이스가 만들어집니다. AI 튜터는 힌트를 주되 정답은 절대 알려주지 않습니다."
+      },
+      "plazo": {
+        "meta": "의료 · 콜롬비아",
+        "text": "환자에게 건강보험사가 아직 법정 기한 안에 있는지 알려 주고, 기한이 지났을 때 민원 작성을 돕습니다."
+      },
+      "ruta-del-tramite": {
+        "meta": "의료 · 콜롬비아",
+        "text": "의료 절차가 막힌 사람을 안내합니다. 현재 진행 상황, 다음 공식 절차, 신청서 작성까지 도와줍니다."
+      }
+    }
+  },
+  "homeClosing": {
+    "title": "두려운 코드베이스를 업로드하세요.",
+    "text": "500 크레딧이 포함된 무료 요금제. 신용카드 필요 없음.",
+    "button": "무료로 시작하기"
+  },
+  "homeHero": {
+    "titleA": "무엇을",
+    "titleB": "설계하고 만들고 싶으신가요",
+    "titleC": "?",
+    "lede": "아이디어를 설명하거나 코드를 가져오세요. Think4Ever가 어떻게 동작해야 하는지 정리해, 팀과 AI 에이전트가 올바른 것을 만들 수 있게 합니다.",
+    "ideaLabel": "아이디어를 설명하거나 GitHub 링크를 붙여넣으세요",
+    "chipsLabel": "시작할 방법을 선택하세요",
+    "required": "먼저 간단히 알려 주세요. 한 문장이면 충분합니다.",
+    "freePlan": "500 크레딧이 포함된 무료 요금제",
+    "noCard": "신용카드 필요 없음",
+    "haveAccount": "계정이 있으신가요?",
+    "signIn": "로그인",
+    "campaignLine": "Lovable이나 Emergent에서 오셨나요? 무료 준비 상태 보고서를 받아 보세요",
+    "lovable": "Lovable 앱",
+    "emergent": "Emergent 앱",
+    "modes": {
+      "design": {
+        "chip": "의도에서 설계",
+        "chipShort": "의도에서 설계",
+        "button": "구축 시작",
+        "placeholder": "기술자가 작업을 받고, 부품을 기록하고, 작업 지시를 마감하는 현장 서비스 앱"
+      },
+      "analyze": {
+        "chip": "기존 코드 분석",
+        "chipShort": "코드 분석",
+        "button": "내 코드 분석",
+        "placeholder": "공개 GitHub 링크를 붙여넣으세요. 예: https://github.com/your-org/your-app"
+      },
+      "harden": {
+        "chip": "Production Hardening",
+        "chipShort": "코드 강화",
+        "button": "내 코드 점검",
+        "placeholder": "GitHub 링크를 붙여넣고 프로덕션 준비가 필요한 부분을 알려 주세요"
+      },
+      "prototype": {
+        "chip": "빠른 프로토타입",
+        "chipShort": "빠른 프로토타입",
+        "button": "프로토타입 만들기",
+        "placeholder": "수업, 캘린더, 결제를 갖춘 요가 스튜디오 예약 페이지"
+      }
+    }
   },
   "nav": {
     "productionHardeningShort": "AI가 생성한 코드를 점검하고 수정",
@@ -196,131 +375,12 @@
     },
     "apps": "앱",
     "whatsNew": "새로운 소식",
-    "whatsNewDesc": "매달 추가되는 모든 새로운 기능을 확인하세요."
+    "whatsNewDesc": "매달 추가되는 모든 새로운 기능을 확인하세요.",
+    "docsDesc": "Think4Ever의 모든 부분을 위한 가이드.",
+    "showcaseDesc": "Think4Ever로 만든 실제 앱."
   },
   "hero": {
-    "eyebrow": "레거시 코드나 AI가 생성한 코드는 아무도 파악하지 못하는 사각지대를 만듭니다.",
-    "titlePrefix": "시스템을 정확히 이해하세요. ",
-    "titleHighlight": "확신을 가지고 변경하세요.",
-    "subtitle": "살아 있는 블루프린트로 시작하는 명세 기반 개발: 단 몇 분 만에 코드베이스를 팀이 함께 검토할 수 있는 공유 시스템 지도로 전환하고, 이후의 모든 변경이 비즈니스 의도와 일치하도록 유지하세요.",
-    "intro": "살아 있는 블루프린트는 소프트웨어의 아키텍처 다이어그램과 명세를 한곳에 모은 것입니다. 팀이 검토하고, 코딩 에이전트가 이를 바탕으로 구축합니다. 이것이 명세 기반 개발입니다. 시스템이 무엇을 해야 하는지 먼저 합의한 다음 코드를 작성합니다.",
-    "ctaPrimary": "프로젝트 분석하기 →",
-    "ctaSecondary": "데모 보기 ↗",
-    "micro": "신용카드 불필요 · 기존 코딩 도구 그대로 유지",
-    "cardOneBadge": "CODE → DESIGN",
-    "cardOneTitle": "시스템을 이해하고 시각화하세요.",
-    "cardOneRepoTag": "기존 프로젝트",
-    "cardOneRepoName": "appointment-platform",
-    "cardOneBlueprintTag": "살아 있는 블루프린트",
-    "cardOneBlueprintName": "연결된 전체 시스템",
-    "cardTwoBadge": "DESIGN → CODE",
-    "cardTwoTitle": "비즈니스 의도에 충실한 명세 기반 개발.",
-    "cardTwoIntentTag": "승인된 목표",
-    "cardTwoIntentName": "환불 절차는 검토 가능하며 고객에게 투명하게 공개됩니다.",
-    "cardTwoImplTag": "구현 요소",
-    "cardTwoImplName": "규칙, 워크플로우 및 수용 기준",
-    "cardTwoStatus": "✓ 비즈니스 목표 보존됨",
-    "tabOne": "CODE → DESIGN",
-    "tabTwo": "DESIGN → CODE",
-    "cardOneFooter": "실시간으로 동기화되는 살아 있는 리포지토리 지도",
-    "cardTwoFooter": "코드 실행 전 승인된 비즈니스 의도를 강제 적용",
-    "nodeBooking": "예약",
-    "nodePayments": "결제",
-    "nodeRefundRule": "환불 규칙",
-    "nodeUI": "UI",
-    "watchDemo": "데모 보기"
-  },
-  "problem": {
-    "layerCode": "코드",
-    "layerWorkflows": "워크플로",
-    "layerDecisions": "의사결정",
-    "eyebrow": "컨텍스트 격차",
-    "title": "AI는 팀이 이해할 수 있는 속도보다 빠르게 코드를 작성합니다. 스프린트가 거듭될수록",
-    "card1Tag": "컨텍스트 초기화",
-    "card1Title": "모든 작업이 조각난 단편에서 시작됩니다",
-    "card1Desc": "각 에이전트 세션은 전체 시스템의 일부만 불완전하게 재구성합니다.",
-    "card2Tag": "팀마다 다른 인식",
-    "card2Title": "지식이 여러 곳에 흩어져 있습니다",
-    "card2Desc": "코드, 워크플로우, 비즈니스 의사결정이 서로 어긋나기 시작합니다.",
-    "card3Tag": "뒤늦게 드러나는 영향",
-    "card3Title": "작은 수정이 시스템 전체의 변경이 됩니다",
-    "card3Desc": "단 하나의 결정이 API, 데이터, 워크플로우, UI 및 테스트를 모두 바꿀 수 있습니다.",
-    "titleHighlight": "그 격차는 더욱 벌어집니다."
-  },
-  "productModel": {
-    "eyebrow": "살아 있는 블루프린트",
-    "title": "하나의 시스템.",
-    "subtitle": "엔지니어링을 위한 아키텍처, 운영을 위한 워크플로우, 프로덕트를 위한 비즈니스 규칙까지. 그 기반에는 하나로 연결된 단일 모델이 있습니다.",
-    "persp1Tag": "엔지니어링",
-    "persp1Title": "아키텍처 및 종속성",
-    "persp2Tag": "프로덕트",
-    "persp2Title": "사용자 여정 및 비즈니스 규칙",
-    "persp3Tag": "운영",
-    "persp3Title": "워크플로우 및 예외 처리",
-    "persp4Tag": "아키텍처 및 데이터",
-    "persp4Title": "서비스, API 및 정보 흐름",
-    "centerTag": "살아 있는 블루프린트",
-    "centerTitle": "시스템과 함께 유지되는 공유 컨텍스트.",
-    "titleHighlight": "모든 관점을 하나로."
-,
-    "carousel": [
-      { "title": "화면 및 내비게이션", "description": "애플리케이션의 모든 화면을 화면 간 이동 경로와 함께 하나의 시각적 지도에서 확인합니다. 나중에 화면을 클릭해 다듬거나 UI를 설계할 수 있습니다." },
-      { "title": "비즈니스 플로우", "description": "예약, 승인, 에스컬레이션 등 앱에서 업무가 어떻게 흘러가는지 단계별로 보여 주어, 구축 전에 모두가 프로세스에 합의할 수 있습니다." },
-      { "title": "데이터 객체", "description": "완전한 데이터 모델입니다. 각 엔티티의 필드와 객체 간 관계를 담고 있으며, 나중에 실제 데이터베이스가 됩니다." },
-      { "title": "역할 및 권한", "description": "누가 무엇을 보고 할 수 있는지 정의합니다. 각 사용자 역할의 접근 권한을 화면과 작업에 매핑합니다." },
-      { "title": "비즈니스 규칙", "description": "애플리케이션이 자동으로 적용하는 정책과 제약입니다. 유효성 검사, 한도, 계산, 조건이 포함됩니다." },
-      { "title": "통합", "description": "앱이 연동하는 외부 시스템(결제, 이메일, 메시징, 서드파티 API)과 각각의 연결 지점입니다." },
-      { "title": "기능 아키텍처", "description": "솔루션 전체를 포스터 한 장으로 정리한 개요 문서로, 콘셉트 직후 자동 생성되어 팀과 바로 공유할 수 있습니다." },
-      { "title": "API 엔드포인트", "description": "서비스 계약입니다. 각 API 엔드포인트의 메서드, 경로, 요청, 응답을 담아 화면과 데이터를 연결합니다." },
-      { "title": "상태 및 수명 주기", "description": "주요 객체가 상태 간에 어떻게 이동하는지(예약이 요청됨, 확인됨, 완료됨으로 변하는 과정)와 전환 조건, 전환을 실행할 수 있는 주체를 보여 줍니다." },
-      { "title": "이벤트 및 작업", "description": "백그라운드 동작 체계입니다. 예약된 작업, 알림, 이벤트 기반 반응이 아무도 클릭하지 않아도 앱을 계속 실행합니다." },
-      { "title": "요구 사항", "description": "MVP(Minimum Viable Product) 기능과 사용자 역할을 정의합니다." },
-      { "title": "콘셉트", "description": "요구 사항을 개별 콘셉트 블록으로 나눕니다." },
-      { "title": "UI 디자인", "description": "콘셉트별로 생성된 UI 디자인을 확인하고 직접 사용해 볼 수 있습니다." },
-      { "title": "콘셉트 요약", "description": "시스템의 상위 수준 보기" },
-      { "title": "환경 및 구성", "description": "시스템의 환경 및 구성 매개변수" },
-      { "title": "소프트웨어 문서", "description": "프로젝트의 요구 사항 문서를 관리합니다." },
-      { "title": "MCP 연결 및 도구", "description": "Model Context Protocol을 통해 AI 클라이언트를 이 플랫폼에 연결합니다" },
-      { "title": "MCP: 도구 및 테스트", "description": "Model Context Protocol을 통해 AI 클라이언트를 이 플랫폼에 연결합니다" },
-      { "title": "프로젝트 구조 맵", "description": "프로젝트 전체를 아우르는 종합 보기" }
-    ]
-  },
-  "values": {
-    "card1Tag": "명확성",
-    "card1Title": "전체 시스템이 어떻게 작동하는지 한눈에 파악하세요.",
-    "card1Desc": "동일한 시스템 이해의 원천에 연결하여 각 역할에 꼭 필요한 뷰를 제공합니다.",
-    "card2Tag": "일관성",
-    "card2Title": "모든 변경 사항이 원래의 의도를 벗어나지 않도록 유지하세요.",
-    "card2Desc": "제안된 구현을 승인된 비즈니스 규칙과 비교하고 시스템 전체에 미치는 영향을 미리 확인합니다.",
-    "card3Tag": "통제력",
-    "card3Title": "작업이 수행되는 방식을 직접 선택하세요.",
-    "card3Desc": "코딩 도구, AI 모델, 실행 환경이 달라져도 검토된 컨텍스트를 일관되게 유지합니다.",
-    "compatTitle": "사용 중인 코딩 도구를 그대로 유지하세요.",
-    "compatDesc": "검토된 동일한 컨텍스트를 Claude Code, Codex, Cursor, Windsurf 및 기타 MCP 클라이언트와 공유할 수 있습니다."
-  },
-  "coherence": {
-    "eyebrow": "실전에서의 일관성 검증",
-    "titlePrefix": "의도를 승인하세요. ",
-    "titleHighlight": "실행 전에 영향을 확인하세요.",
-    "subtitle": "제안된 변경 사항이 승인된 규칙과 충돌할 때, 그리고 그 밖에 어떤 요소에 영향을 미치는지 사전에 파악하세요.",
-    "approvedTag": "승인된 비즈니스 의도",
-    "approvedTitle": "결제가 확정된 이후에만 주문을 출고합니다.",
-    "approvedDesc": "",
-    "proposedTag": "제안된 구현 내용",
-    "proposedTitle": "체크아웃이 완료되자마자 즉시 출고 대기 상태로 주문을 전환합니다.",
-    "proposedDesc": "",
-    "alertTag": "일관성 검사",
-    "alertTitle": "이 변경 사항은 승인된 비즈니스 의도와 충돌합니다.",
-    "alertDesc": "코드를 실행하기 전에 설계 의사결정을 먼저 조율하세요.",
-    "impactTag": "변경 영향 범위",
-    "impactTitle": "이 변경으로 영향을 받는 영역",
-    "nodes": [
-      "환불 정책",
-      "결제 API",
-      "고객 UI",
-      "알림",
-      "수용 테스트"
-    ]
+    "intro": "살아 있는 블루프린트는 소프트웨어의 아키텍처 다이어그램과 명세를 한곳에 모은 것입니다. 팀이 검토하고, 코딩 에이전트가 이를 바탕으로 구축합니다. 이것이 명세 기반 개발입니다. 시스템이 무엇을 해야 하는지 먼저 합의한 다음 코드를 작성합니다."
   },
   "persistent": {
     "eyebrow": "사람과 에이전트를 위한 영속적 컨텍스트",
@@ -341,14 +401,6 @@
     "step3Desc": "Think4Ever 내부에서 구축하거나 승인된 컨텍스트를 보유한 코딩 에이전트로 전달하세요.",
     "titleHighlight": "변경하세요."
   },
-  "demo": {
-    "eyebrow": "제품 살펴보기",
-    "title": "양방향으로 작동하는 Think4Ever를",
-    "subtitle": "기존 프로젝트가 검증 가능한 시스템 모델로 전환되는 과정과, 검토된 시스템 의도가 실제 구현을 이끄는 모습을 직접 확인하세요.",
-    "btnCodeToDesign": "Code → Design",
-    "btnDesignToCode": "Design → Code",
-    "titleHighlight": "직접 확인해 보세요."
-  },
   "cta": {
     "title": "손대기 두려운 코드베이스를 지금 업로드해 보세요.",
     "subtitle": "단 몇 분 만에 실제 동작 구조와 각 변경이 미칠 영향 범위를 한눈에 파악하실 수 있습니다.",
@@ -361,7 +413,9 @@
     "contact": "문의하기",
     "faq": "FAQ",
     "trust": "신뢰 및 보안",
-    "copyright": "© 2026 Think4Ever™"
+    "copyright": "© 2026 Think4Ever™",
+    "tagline": "만들기 전에 제대로 설계하세요.",
+    "trademark": "Lovable과 Emergent는 각 소유자의 상표입니다. Think4Ever는 이들과 제휴하지 않았으며, 이들의 승인이나 후원을 받지 않았습니다."
   },
   "howItWorksPage": {
     "heroEyebrow": "작동 방식",
@@ -1814,42 +1868,6 @@
       }
     }
   },
-  "contextGap": {
-    "eyebrow": "컨텍스트 격차",
-    "titleBefore": "AI는 팀이",
-    "titleHighlight": "이해할 수 있는 속도보다 빠르게",
-    "titleAfter": " 코드를 작성합니다.",
-    "caption": "공유 시스템 지도 없이 일할 때와 Think4Ever에서 일할 때의 비교",
-    "area": "영역",
-    "withoutTitle": "공유 지도 없음",
-    "withTitle": "Think4Ever 사용 시",
-    "compareShow": "공유 지도 없이 일하는 방식과 비교",
-    "compareHide": "비교 접기",
-    "rows": {
-      "context": {
-        "label": "컨텍스트",
-        "without": "모든 작업이 조각난 단편에서 시작됩니다. 각 에이전트가 시스템의 서로 다른 조각만 봅니다.",
-        "with": "모든 코딩 에이전트가 동일하게 검토된 시스템 컨텍스트를 전달받습니다."
-      },
-      "knowledge": {
-        "label": "지식",
-        "without": "코드, 워크플로우 및 비즈니스 의사결정이 여러 곳에 흩어져 점점 어긋납니다.",
-        "with": "요구사항, 규칙, 흐름 및 아키텍처가 하나의 모델로 긴밀하게 연결됩니다."
-      },
-      "changes": {
-        "label": "변경",
-        "without": "작은 로컬 수정이 조용히 시스템 전체의 변경으로 번집니다.",
-        "with": "어떤 작업도 실행되기 전에 변경의 영향 범위를 먼저 확인합니다."
-      },
-      "tools": {
-        "label": "도구",
-        "without": "새로운 에이전트와 새 팀원이 들어올 때마다 제품을 매번 다시 설명해야 합니다.",
-        "with": "기존 코딩 도구를 그대로 유지하세요. Claude Code, Cursor, Codex 등이 모두 같은 블루프린트를 읽습니다."
-      }
-    },
-    "cta": "무료로 시작하기",
-    "note": "500크레딧 무료 플랜. 신용카드 불필요."
-  },
   "whatsNewPage": {
     "metaTitle": "Think4Ever의 새로운 소식 | Think4Ever",
     "metaDesc": "2025년 9월 이후 Think4Ever가 매달 새롭게 선보인 모든 제품 기능의 업데이트 역사를 한눈에 살펴보세요. AI로 소프트웨어를 계획, 설계, 구축 및 공유하기 위해 추가된 202가지 기능을 월별로 정리해 드립니다.",
@@ -1895,6 +1913,16 @@
     "ariaLabel": "Think4Ever 최신 소식",
     "items": [
       {
+        "tag": "무료",
+        "text": "**Lovable**로 만드셨나요? 무료 프로덕션 준비 보고서를 받아 보세요",
+        "campaign": "lovable"
+      },
+      {
+        "tag": "무료",
+        "text": "**Emergent**로 만드셨나요? 무료 프로덕션 준비 보고서를 받아 보세요",
+        "campaign": "emergent"
+      },
+      {
         "tag": "마이그레이션",
         "text": "Think4Ever가 이제 **Anything** 앱의 간편한 이전을 지원합니다",
         "link": "/tutorials/move-your-anything-app-to-think4ever/"
@@ -1926,29 +1954,7 @@
     ]
   },
   "reviewedHandoff": {
-    "customersLink": "YogiFi와 Insignian Homes가 승인된 설계로 구축한 방법 보기",
-    "eyebrow": "Think4Ever에 오신 것을 환영합니다",
-    "title": "무엇을 이해하거나",
-    "titleHighlight": "변경해야 하나요?",
-    "subtitle": "유용한 시스템 뷰를 얻을 수 있는 가장 빠른 경로를 선택하세요. 경로는 나중에 언제든 바꿀 수 있습니다.",
-    "recommended": "추천",
-    "steps": [
-      {
-        "category": "코드 → 구조 이해",
-        "title": "기존 코드 분석하기",
-        "desc": "프로젝트를 시각적이고 검토 가능한 시스템 지도로 전환합니다."
-      },
-      {
-        "category": "코드 → 프로덕션 준비 완료",
-        "title": "프로덕션 하드닝",
-        "desc": "코드베이스를 가져와 시스템을 매핑한 뒤, 리뷰어 에이전트가 보안, 구성, 안정성, 데이터, 관측 가능성, 배포 등 프로덕션 준비 체크리스트에 따라 감사를 수행하도록 합니다."
-      },
-      {
-        "category": "의도 → 시스템 설계",
-        "title": "의도에서 설계하기",
-        "desc": "구현을 시작하기 전에 반드시 충족해야 할 조건을 정의하고 시스템을 검토합니다."
-      }
-    ]
+    "customersLink": "YogiFi와 Insignian Homes가 승인된 설계로 구축한 방법 보기"
   },
   "marketplace": {
     "hero": {

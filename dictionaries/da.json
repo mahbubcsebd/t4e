@@ -1,79 +1,258 @@
 {
   "portalStart": {
-    "startHere": "START HER",
-    "titleA": "Hvad vil du",
-    "titleB": "bygge?",
-    "subMobile": "Beskriv det. Vi designer det, og derefter bygger vi det.",
-    "subDesktop": "Vælg en vej, fortæl os lidt, og opret en konto — dit arbejdsområde åbner på det trin, klar til brug.",
-    "signup": "Fortsæt & opret konto",
-    "haveAccount": "Jeg har allerede en konto",
-    "haveAccountShort": "Har du allerede en konto?",
-    "signIn": "Log ind",
     "installApp": "Eller installer appen",
-    "send": "Opret mit blueprint",
-    "orSignUp": "eller opret en gratis konto med",
-    "google": "Google",
-    "email": "E-mail",
     "finePre": "Ved at fortsætte accepterer du",
     "terms": "Vilkårene",
     "finePost": "og",
     "privacy": "Privatlivspolitikken",
-    "perk": "Gratis plan med 500 credits",
-    "compactLine": "Gratis plan med 500 credits · Intet kreditkort · Bruges af EY, YogiFi og Insignian Homes",
-    "phrases": {
-      "p1": "Design dit system",
-      "p2": "Generer din UX/UI",
-      "p3": "Kortlæg din kode",
-      "p4": "Levende blueprint",
-      "p5": "Byg med din AI",
-      "p6": "Revider din kode"
-    },
-    "modeLabel": "Byggetilstand",
     "modes": {
       "design": {
-        "eyebrow": "Hensigt → Systemdesign",
         "title": "Design ud fra hensigt",
-        "description": "Beskriv, hvad du vil bygge. Think4Ever omdanner det til et gennemgået blueprint med roller, arbejdsgange, regler og acceptkriterier — og bygger det derefter.",
         "promptLabel": "Hvad vil du bygge?",
-        "placeholder": "En feltserviceapp, hvor teknikere modtager opgaver, registrerer reservedele og lukker arbejdsordrer",
-        "preparing": "Perfekt — vi forbereder dit blueprint. Opret en konto, så bygger vi det.",
-        "required": "Beskrivelsen af, hvad du vil bygge, er påkrævet."
+        "preparing": "Perfekt — vi forbereder dit blueprint. Opret en konto, så bygger vi det."
       },
       "analyze": {
-        "eyebrow": "Kode → Forståelse",
         "title": "Analyser eksisterende kode",
-        "description": "Medbring et rigtigt projekt — en offentlig GitHub-URL nu, eller en ZIP / tilkoblet repository, når du er logget ind. Vi importerer det og kortlægger systemet i en visuel, gennemgåelig visning.",
         "promptLabel": "Beskriv projektets fokusområder eller repository-URL",
-        "placeholder": "f.eks. https://github.com/owner/repository eller beskriv de dele af kodebasen, du vil forstå og visualisere...",
-        "preparing": "Perfekt — vi kortlægger dit repository. Opret en konto, så går vi i gang.",
-        "required": "Projektets fokusområder eller repository-URL er påkrævet."
+        "preparing": "Perfekt — vi kortlægger dit repository. Opret en konto, så går vi i gang."
       },
       "harden": {
-        "eyebrow": "Kode → Produktionsklar",
         "title": "Produktionshærdning",
-        "description": "Importer din kodebase, kortlæg systemet, og lad derefter reviewer-agenter revidere det mod en tjekliste for produktionsparathed: sikkerhed, konfiguration, driftssikkerhed, data, observerbarhed, udrulning og mere.",
         "promptLabel": "Beskriv konkrete bekymringer om sikkerhed eller arkitektur",
-        "placeholder": "f.eks. Tjekliste til revision af sikkerhed, konfiguration, driftssikkerhed, data, observerbarhed og klarhed til udrulning...",
-        "preparing": "Perfekt — vi forbereder din produktionsgennemgang. Opret en konto, så bygger vi det.",
-        "required": "Bekymringer om sikkerhed eller arkitektur er påkrævet."
+        "preparing": "Perfekt — vi forbereder din produktionsgennemgang. Opret en konto, så bygger vi det."
       },
       "prototype": {
-        "eyebrow": "Idé → Fungerende prototype",
         "title": "Hurtig prototype",
-        "description": "Beskriv idéen og få en fungerende prototype bygget direkte fra udviklersiden. Produktionshærdning og dybere design kan følge senere.",
         "promptLabel": "Hvad skal prototypen kunne?",
-        "placeholder": "En vanetracker med daglige serier og en ugentlig oversigtsskærm",
-        "preparing": "Perfekt — vi forbereder din prototype. Opret en konto, så bygger vi det.",
-        "required": "Beskrivelsen af, hvad prototypen skal kunne, er påkrævet."
+        "preparing": "Perfekt — vi forbereder din prototype. Opret en konto, så bygger vi det."
+      }
+    }
+  },
+  "homeCustomers": {
+    "title": "Teams, der designer, før de bygger",
+    "storyLabel": "Kundehistorie fra {name}",
+    "link": "Se kundehistorier"
+  },
+  "homeWhy": {
+    "eyebrow": "Hvorfor Think4Ever",
+    "titleA": "Den",
+    "titleB": "AI-appbygger",
+    "titleC": "hvor design kommer først, og specifikationen styrer.",
+    "lede": "De fleste AI-appbyggere render fra en prompt direkte til kode. Think4Ever designer først: du ser og godkender specifikation og arkitektur, før der bygges noget som helst. Ikke den hurtigste vej til en demo. Vibe coding, gjort ordentligt.",
+    "caption": "Typiske AI-appbyggere sammenlignet med Think4Ever",
+    "area": "Område",
+    "typical": "Typiske AI-appbyggere",
+    "ours": "Think4Ever",
+    "rows": {
+      "start": {
+        "label": "Udgangspunkt",
+        "typical": "En prompt går direkte til kode.",
+        "ours": "En prompt bliver til et design, du gennemgår først."
+      },
+      "spec": {
+        "label": "Specifikationen",
+        "typical": "Væk et sted i chathistorikken.",
+        "ours": "En skrevet specifikation af krav, regler og flows, som du kan læse og redigere."
+      },
+      "architecture": {
+        "label": "Arkitektur",
+        "typical": "Hvad end modellen vælger, skjult i koden.",
+        "ours": "Designet med vilje, synligt og din beslutning."
+      },
+      "transparency": {
+        "label": "Gennemsigtighed",
+        "typical": "En sort boks: du ser resultatet, ikke grundene.",
+        "ours": "Hver beslutning er synlig og kan spores tilbage til specifikationen."
+      },
+      "agents": {
+        "label": "Kodningsagenter",
+        "typical": "Hver agent starter fra sit eget udsnit af en chat.",
+        "ours": "Claude Code, Cursor og Codex arbejder alle ud fra det samme godkendte design som levende kontekst."
+      },
+      "changes": {
+        "label": "Ændringer",
+        "typical": "En rettelse ét sted ødelægger stille noget andet.",
+        "ours": "Hver ændring tjekkes mod det, du har godkendt, før den bygges."
+      }
+    }
+  },
+  "homeHow": {
+    "eyebrow": "Sådan virker det",
+    "titleA": "Design først.",
+    "titleB": "Byg bagefter.",
+    "lede": "Specifikationsdrevet fra den første prompt, og hvert trin er synligt. Intet er en sort boks.",
+    "steps": {
+      "design": {
+        "title": "Design",
+        "text": "Beskriv en idé, eller medbring din kode. Think4Ever udarbejder specifikation og arkitektur som én levende blueprint: ét billede, der altid er opdateret, af hvordan din app fungerer."
+      },
+      "review": {
+        "title": "Gennemgå",
+        "text": "Du godkender designet, før der findes nogen kode. Think4Ever tjekker hver forespørgsel mod de regler, du har godkendt, og markerer konflikter."
+      },
+      "build": {
+        "title": "Byg",
+        "text": "Koden bygges ud fra den godkendte specifikation, i Think4Ever eller af din egen kodningsagent. Hver ændring viser først, hvad den berører."
       }
     },
+    "map": {
+      "center": "Blueprint",
+      "requirements": "Krav",
+      "rules": "Forretningsregler",
+      "workflows": "Workflows",
+      "architecture": "Arkitektur",
+      "screens": "Skærmbilleder"
+    },
+    "check": {
+      "label": "Sammenhængstjek: konflikt",
+      "conflict": "“Refusion inden for 60 dage” bryder en godkendt regel.",
+      "ruleLabel": "Godkendt regel:",
+      "rule": "refusion kun inden for 30 dage efter købet.",
+      "edit": "Rediger forespørgsel",
+      "update": "Opdater regel"
+    },
+    "impact": {
+      "refund": "Refusionspolitik",
+      "refundType": "Regel",
+      "payments": "Betalings-API",
+      "paymentsType": "Service",
+      "ui": "Kunde-UI",
+      "uiType": "Skærmbillede",
+      "tests": "Accepttest",
+      "testsType": "Tests",
+      "mcpClients": "MCP-klienter"
+    },
+    "existing": {
+      "label": "Har du allerede kode?",
+      "legacy": {
+        "title": "Legacy-kode uden design",
+        "text": "Generér den manglende blueprint ud fra selve koden."
+      },
+      "migrate": {
+        "title": "Flyt til en ny stak",
+        "text": "Reverse engineer designet, og genopbyg det på moderne teknologi."
+      },
+      "harden": {
+        "title": "Hærd AI-byggede apps",
+        "text": "Ni tjek ud over sikkerhed: pålidelighed, ydeevne, test og mere."
+      }
+    },
+    "context": {
+      "titleA": "Dit design bliver til",
+      "titleB": "levende kontekst",
+      "titleC": "for dine kodningsagenter.",
+      "text": "Forbind Claude Code, Cursor eller Codex til dit projekt via Think4Evers MCP-server. Hver agent læser den samme godkendte specifikation i stedet for at gætte, og dens kode lander tilbage i dit Think4Ever-workspace.",
+      "step1A": "Opret et token under",
+      "step1Menu": "MCP & Tools",
+      "step1B": ", og tilføj derefter serveren",
+      "step1C": "til din agent",
+      "step2": "Din agent læser projektet, dets koncept, opgaver og filer",
+      "step3": "Kode flyder tilbage, og en ny scanning holder designet på linje med koden"
+    },
+    "videos": {
+      "label": "Se hvordan det virker",
+      "codeToDesign": "Kode → Design",
+      "designToCode": "Design → Kode",
+      "hardening": "Production Hardening",
+      "more": "Flere produktvideoer"
+    }
+  },
+  "homeBlueprint": {
+    "eyebrow": "Hvad der er i et Think4Ever-design",
+    "titleA": "AI gjorde kode billig.",
+    "titleB": "Den gjorde den ikke rigtig.",
+    "lede": "Et Think4Ever-design er en levende blueprint: den godkendte oversigt over, hvad din app skal gøre, ikke blot en beskrivelse af, hvad koden allerede gør.",
+    "groups": {
+      "intent": {
+        "title": "Hensigt",
+        "items": ["Krav", "Konceptkort", "Funktionel arkitektur"]
+      },
+      "behavior": {
+        "title": "Adfærd",
+        "items": ["Forretningsflows", "Forretningsregler", "Roller og tilladelser"]
+      },
+      "structure": {
+        "title": "Struktur",
+        "items": ["Dataobjekter", "Integrationer og API'er", "Teknisk arkitektur"]
+      },
+      "experience": {
+        "title": "Oplevelse",
+        "items": ["UI-designs"]
+      },
+      "delivery": {
+        "title": "Levering",
+        "items": ["Kravdokumenter", "Køreplan og byggeplan", "Rapport om produktionsparathed"]
+      }
+    },
+    "props": ["Godkendt, ikke bare genereret", "Forbundet, så du først ser konsekvensen", "Levende i begge retninger: fra hensigt eller fra kode"],
+    "link": "Læs: Den levende blueprint som kilde til sandhed"
+  },
+  "homeBuilt": {
+    "eyebrow": "Bygget med Think4Ever",
+    "title": "Rigtige apps, designet før de blev bygget.",
+    "link": "Se showcase",
+    "imageAlt": "Skærmbillede af appen {name}",
+    "apps": {
+      "luden": {
+        "meta": "Uddannelse · Latinamerika",
+        "text": "Tag et billede af tavlen og få et læringsræs i fire niveauer, med en AI-tutor, der giver hints, aldrig svaret."
+      },
+      "plazo": {
+        "meta": "Sundhed · Colombia",
+        "text": "Viser patienter, om deres sundhedsforsikring stadig er inden for den lovbestemte frist, og hjælper med at skrive klagen, når den er overskredet."
+      },
+      "ruta-del-tramite": {
+        "meta": "Sundhed · Colombia",
+        "text": "Guider folk, hvis sundhedssag er gået i stå: hvor den står, det næste officielle skridt og hjælp til at skrive anmodningen."
+      }
+    }
+  },
+  "homeClosing": {
+    "title": "Upload den kodebase, du er bange for.",
+    "text": "Gratis plan med 500 credits. Intet kreditkort.",
+    "button": "Start gratis"
+  },
+  "homeHero": {
+    "titleA": "Hvad vil du",
+    "titleB": "designe og bygge",
+    "titleC": "?",
+    "lede": "Beskriv en idé, eller medbring din kode. Think4Ever kortlægger, hvordan det skal fungere, så dit team og dine AI-agenter bygger det rigtige.",
+    "ideaLabel": "Beskriv din idé, eller indsæt et GitHub-link",
+    "chipsLabel": "Vælg, hvor du vil starte",
+    "required": "Fortæl os lidt om den først: én sætning er nok.",
+    "freePlan": "Gratis plan med 500 credits",
     "noCard": "Intet kreditkort",
-    "seoH1": "Think4Ever omdanner din idé eller din kode til et levende blueprint.",
-    "seeHowItWorks": "Se hvordan det virker",
-    "proofPre": "Teams hos",
-    "proofAnd": "og",
-    "proofPost": "designer, før de bygger med Think4Ever.",
-    "proofLink": "Læs deres kundehistorier"
+    "haveAccount": "Har du en konto?",
+    "signIn": "Log ind",
+    "campaignLine": "Kommer du fra Lovable eller Emergent? Få din gratis parathedsrapport",
+    "lovable": "Lovable-app",
+    "emergent": "Emergent-app",
+    "modes": {
+      "design": {
+        "chip": "Design ud fra hensigt",
+        "chipShort": "Design ud fra hensigt",
+        "button": "Begynd at bygge",
+        "placeholder": "En feltserviceapp, hvor teknikere får opgaver, registrerer dele og lukker arbejdsordrer"
+      },
+      "analyze": {
+        "chip": "Analysér eksisterende kode",
+        "chipShort": "Analysér kode",
+        "button": "Analysér min kode",
+        "placeholder": "Indsæt et offentligt GitHub-link, f.eks. https://github.com/your-org/your-app"
+      },
+      "harden": {
+        "chip": "Production Hardening",
+        "chipShort": "Hærd kode",
+        "button": "Tjek min kode",
+        "placeholder": "Indsæt et GitHub-link, og fortæl os, hvad der skal være produktionsklart"
+      },
+      "prototype": {
+        "chip": "Hurtig prototype",
+        "chipShort": "Hurtig prototype",
+        "button": "Byg en prototype",
+        "placeholder": "En bookingside til et yogastudie med hold, kalender og betalinger"
+      }
+    }
   },
   "nav": {
     "productionHardeningShort": "Gennemgå og ret AI-genereret kode",
@@ -196,131 +375,12 @@
     },
     "apps": "Apps",
     "whatsNew": "Nyheder",
-    "whatsNewDesc": "Alle nye funktioner, måned for måned."
+    "whatsNewDesc": "Alle nye funktioner, måned for måned.",
+    "docsDesc": "Guides til alle dele af Think4Ever.",
+    "showcaseDesc": "Rigtige apps bygget med Think4Ever."
   },
   "hero": {
-    "eyebrow": "Legacy-kode eller AI-genereret kode skaber blinde vinkler, ingen kan se.",
-    "titlePrefix": "Forstå systemet. ",
-    "titleHighlight": "Ændr det med tryghed.",
-    "subtitle": "Specifikationsdrevet udvikling fra en levende blueprint: omdan en kodebase til et fælles, gennemgåeligt systemkort på få minutter, og hold hver ændring på linje med forretningshensigten.",
-    "intro": "Et levende blueprint er din softwares arkitekturdiagram og specifikation samlet ét sted. Dit team gennemgår det, og dine kodningsagenter bygger ud fra det. Det er specifikationsdrevet udvikling: aftal, hvad systemet skal kunne, og skriv derefter koden.",
-    "ctaPrimary": "Analyser et projekt →",
-    "ctaSecondary": "Se demoen ↗",
-    "micro": "Intet kreditkort · Behold dine eksisterende kodningsværktøjer",
-    "cardOneBadge": "KODE → DESIGN",
-    "cardOneTitle": "Forstå og visualiser dit system.",
-    "cardOneRepoTag": "EKSISTERENDE PROJEKT",
-    "cardOneRepoName": "appointment-platform",
-    "cardOneBlueprintTag": "LEVENDE BLUEPRINT",
-    "cardOneBlueprintName": "Det forbundne system",
-    "cardTwoBadge": "DESIGN → KODE",
-    "cardTwoTitle": "Specifikationsdrevet udvikling, tro mod forretningens hensigt.",
-    "cardTwoIntentTag": "GODKENDT MÅL",
-    "cardTwoIntentName": "Refusioner forbliver sporbare og synlige for kunden.",
-    "cardTwoImplTag": "IMPLEMENTERING",
-    "cardTwoImplName": "Regel, arbejdsgang og acceptkriterier",
-    "cardTwoStatus": "✓ mål bevaret",
-    "tabOne": "KODE → DESIGN",
-    "tabTwo": "DESIGN → KODE",
-    "cardOneFooter": "Levende repository-kort synkroniseret i realtid",
-    "cardTwoFooter": "Godkendt hensigt håndhævet før kodekørsel",
-    "nodeBooking": "Booking",
-    "nodePayments": "Betalinger",
-    "nodeRefundRule": "Refusionsregel",
-    "nodeUI": "UI",
-    "watchDemo": "Se demo"
-  },
-  "problem": {
-    "layerCode": "Kode",
-    "layerWorkflows": "Workflows",
-    "layerDecisions": "Beslutninger",
-    "eyebrow": "Kontekstkløften",
-    "title": "AI skriver kode hurtigere, end dit team kan nå at forstå den. Med hvert sprint,",
-    "card1Tag": "Kontekst nulstilles",
-    "card1Title": "Hver opgave starter ud fra fragmenter",
-    "card1Desc": "Hver agentsession genskaber kun en del af systemet.",
-    "card2Tag": "Teams ser forskellige billeder",
-    "card2Title": "Viden ligger spredt forskellige steder",
-    "card2Desc": "Kode, arbejdsgange og forretningsbeslutninger glider fra hinanden.",
-    "card3Tag": "Konsekvenser opdages sent",
-    "card3Title": "En lokal ændring bliver en systemændring",
-    "card3Desc": "Én beslutning kan påvirke API'er, data, arbejdsgange, UI og tests.",
-    "titleHighlight": "vokser kløften."
-  },
-  "productModel": {
-    "eyebrow": "Det levende blueprint",
-    "title": "Ét system.",
-    "subtitle": "Arkitektur for udvikling. Arbejdsgange for drift. Forretningsregler for produkt. Én sammenhængende model nedenunder.",
-    "persp1Tag": "UDVIKLING",
-    "persp1Title": "Arkitektur og afhængigheder",
-    "persp2Tag": "PRODUKT",
-    "persp2Title": "Brugerrejser og forretningsregler",
-    "persp3Tag": "DRIFT",
-    "persp3Title": "Arbejdsgange og undtagelser",
-    "persp4Tag": "ARKITEKTUR & DATA",
-    "persp4Title": "Tjenester, API'er og informationsstrømme",
-    "centerTag": "LEVENDE BLUEPRINT",
-    "centerTitle": "Fælles kontekst, der følger systemet.",
-    "titleHighlight": "Alle perspektiver."
-,
-    "carousel": [
-      { "title": "Skærme og navigation", "description": "Alle skærme i din applikation på ét visuelt kort, med navigationsstierne imellem dem. Klik senere på en skærm for at finpudse den eller designe dens brugerflade." },
-      { "title": "Forretningsflows", "description": "Trin-for-trin-flows, der viser, hvordan arbejdet bevæger sig gennem din app (bookinger, godkendelser, eskaleringer), så alle er enige om processen, før den bygges." },
-      { "title": "Dataobjekter", "description": "Din komplette datamodel: hver enhed med sine felter og relationerne mellem objekter. Den bliver senere til den rigtige database." },
-      { "title": "Roller og tilladelser", "description": "Hvem der kan se og gøre hvad: hver brugerrolle med sine adgangsrettigheder, knyttet til skærme og handlinger." },
-      { "title": "Forretningsregler", "description": "De politikker og begrænsninger, din applikation håndhæver automatisk: valideringer, grænser, beregninger og betingelser." },
-      { "title": "Integrationer", "description": "De eksterne systemer, din app taler med (betalinger, e-mail, beskeder, tredjeparts-API'er), og hvor hvert enkelt forbindes." },
-      { "title": "Funktionel arkitektur", "description": "Et overblikdokument i plakatformat over hele løsningen, genereret automatisk lige efter dit koncept og klar til at dele med dit team." },
-      { "title": "API-endpoints", "description": "Servicekontrakten: hvert API-endpoint med metode, sti, forespørgsel og svar, broen mellem dine skærme og dine data." },
-      { "title": "Tilstand og livscyklus", "description": "Hvordan centrale objekter bevæger sig mellem tilstande (en booking fra anmodet til bekræftet til gennemført), med overgangene og hvem der kan udløse dem." },
-      { "title": "Events og jobs", "description": "Maskineriet i baggrunden: planlagte jobs, notifikationer og eventdrevne reaktioner, der holder appen i gang, uden at nogen klikker." },
-      { "title": "Krav", "description": "Definér dit MVP's (Minimum Viable Product) funktioner og brugerroller." },
-      { "title": "Koncept", "description": "Opdeler dine krav i individuelle konceptblokke." },
-      { "title": "UI-designs", "description": "Se og interager med de genererede UI-designs til dine koncepter." },
-      { "title": "Konceptoversigt", "description": "Overblik over systemet" },
-      { "title": "Miljø og konfiguration", "description": "Systemets miljø- og konfigurationsparametre" },
-      { "title": "Softwaredokumentation", "description": "Administrér kravdokumentationen til dit projekt." },
-      { "title": "MCP-forbindelse og værktøjer", "description": "Forbind AI-klienter til denne platform via Model Context Protocol" },
-      { "title": "MCP: værktøjer og test", "description": "Forbind AI-klienter til denne platform via Model Context Protocol" },
-      { "title": "Kort over projektstruktur", "description": "Helhedsorienteret overblik over hele projektet" }
-    ]
-  },
-  "values": {
-    "card1Tag": "Klarhed",
-    "card1Title": "Se, hvordan hele systemet fungerer.",
-    "card1Desc": "Giv hver rolle den visning, den har brug for, forbundet til den samme kilde til forståelse.",
-    "card2Tag": "Sammenhæng",
-    "card2Title": "Hold hver ændring tro mod hensigten.",
-    "card2Desc": "Sammenlign foreslået implementering med godkendte forretningsregler, og se dens påvirkning på tværs af systemet.",
-    "card3Tag": "Kontrol",
-    "card3Title": "Vælg, hvordan arbejdet udføres.",
-    "card3Desc": "Hold gennemgået kontekst ensartet på tværs af kodningsværktøjer, modeller og kørselsmiljøer.",
-    "compatTitle": "Behold dine kodningsværktøjer.",
-    "compatDesc": "Del den samme gennemgåede kontekst med Claude Code, Codex, Cursor, Windsurf og andre MCP-klienter."
-  },
-  "coherence": {
-    "eyebrow": "Sammenhæng i praksis",
-    "titlePrefix": "Godkend hensigt. ",
-    "titleHighlight": "Se konsekvens før udførelse.",
-    "subtitle": "Se, når en foreslået ændring strider mod en godkendt regel — og hvad den ellers påvirker.",
-    "approvedTag": "GODKENDT FORRETNINGSHENSIGT",
-    "approvedTitle": "Send først ordrer, når betalingen er bekræftet.",
-    "approvedDesc": "",
-    "proposedTag": "FORESLÅET IMPLEMENTERING",
-    "proposedTitle": "Frigiv ordrer til forsendelse, så snart betalingen ved kassen er gennemført.",
-    "proposedDesc": "",
-    "alertTag": "SAMMENHÆNGSTJEK",
-    "alertTitle": "Denne ændring strider mod godkendt hensigt.",
-    "alertDesc": "Afklaring af beslutningen kræves før udførelse.",
-    "impactTag": "ÆNDRINGSPÅVIRKNING",
-    "impactTitle": "Berørt af denne ændring",
-    "nodes": [
-      "Refusionspolitik",
-      "Betalings-API",
-      "Kunde-UI",
-      "Notifikationer",
-      "Accepttests"
-    ]
+    "intro": "Et levende blueprint er din softwares arkitekturdiagram og specifikation samlet ét sted. Dit team gennemgår det, og dine kodningsagenter bygger ud fra det. Det er specifikationsdrevet udvikling: aftal, hvad systemet skal kunne, og skriv derefter koden."
   },
   "persistent": {
     "eyebrow": "Vedvarende kontekst for mennesker og agenter",
@@ -341,14 +401,6 @@
     "step3Desc": "Byg i Think4Ever eller før godkendt kontekst over i din kodningsagent.",
     "titleHighlight": "ændr."
   },
-  "demo": {
-    "eyebrow": "Se produktet",
-    "title": "Se Think4Ever arbejde i",
-    "subtitle": "Se et eksisterende projekt blive til en inspicerbar systemmodel, og se derefter gennemgået systemhensigt styre implementeringen.",
-    "btnCodeToDesign": "Kode → Design",
-    "btnDesignToCode": "Design → Kode",
-    "titleHighlight": "begge retninger."
-  },
   "cta": {
     "title": "Upload den kodebase, du frygter at røre ved.",
     "subtitle": "På få minutter ser du, hvordan den faktisk fungerer — og hvad enhver ændring ville berøre.",
@@ -361,7 +413,9 @@
     "contact": "Kontakt",
     "faq": "Ofte stillede spørgsmål",
     "trust": "Tillid & Sikkerhed",
-    "copyright": "© 2026 Think4Ever™"
+    "copyright": "© 2026 Think4Ever™",
+    "tagline": "Design det rigtigt, før du bygger det.",
+    "trademark": "Lovable og Emergent er varemærker tilhørende deres respektive ejere. Think4Ever er ikke tilknyttet, godkendt af eller sponsoreret af dem."
   },
   "howItWorksPage": {
     "heroEyebrow": "Sådan fungerer det",
@@ -1814,42 +1868,6 @@
       }
     }
   },
-  "contextGap": {
-    "eyebrow": "Kontekstkløften",
-    "titleBefore": "AI skriver kode hurtigere, end dit team kan",
-    "titleHighlight": "forstå den",
-    "titleAfter": ".",
-    "caption": "Arbejde uden et fælles systemkort sammenlignet med arbejde i Think4Ever",
-    "area": "Område",
-    "withoutTitle": "Uden et fælles kort",
-    "withTitle": "Med Think4Ever",
-    "compareShow": "Sammenlign med arbejde uden et fælles kort",
-    "compareHide": "Skjul sammenligningen",
-    "rows": {
-      "context": {
-        "label": "Kontekst",
-        "without": "Hver opgave starter ud fra fragmenter. Hver agent får sit eget udsnit af systemet.",
-        "with": "Hver kodningsagent får den samme gennemgåede systemkontekst."
-      },
-      "knowledge": {
-        "label": "Viden",
-        "without": "Kode, arbejdsgange og forretningsbeslutninger bor forskellige steder og glider fra hinanden.",
-        "with": "Én samlet model for krav, regler, flows og arkitektur."
-      },
-      "changes": {
-        "label": "Ændringer",
-        "without": "En lokal ændring bliver ubemærket til en systemændring.",
-        "with": "Se konsekvensen, før noget udføres."
-      },
-      "tools": {
-        "label": "Værktøjer",
-        "without": "Du genforklarer produktet for hver ny agent og hvert nyt teammedlem.",
-        "with": "Behold dine kodningsværktøjer. Claude Code, Cursor, Codex og andre læser det samme blueprint."
-      }
-    },
-    "cta": "Start gratis",
-    "note": "Gratis plan med 500 credits. Intet kreditkort."
-  },
   "whatsNewPage": {
     "metaTitle": "Nyheder i Think4Ever | Think4Ever",
     "metaDesc": "Alt det, Think4Ever har lært siden september 2025, måned for måned: 202 nye funktioner til planlægning, design, bygning og deling af software med AI.",
@@ -1895,6 +1913,16 @@
     "ariaLabel": "Seneste fra Think4Ever",
     "items": [
       {
+        "tag": "Gratis",
+        "text": "Bygget på **Lovable**? Få en gratis rapport om produktionsparathed",
+        "campaign": "lovable"
+      },
+      {
+        "tag": "Gratis",
+        "text": "Bygget på **Emergent**? Få en gratis rapport om produktionsparathed",
+        "campaign": "emergent"
+      },
+      {
         "tag": "Migrer",
         "text": "Think4Ever understøtter nu nem migrering af **Anything**-apps",
         "link": "/tutorials/move-your-anything-app-to-think4ever/"
@@ -1926,29 +1954,7 @@
     ]
   },
   "reviewedHandoff": {
-    "customersLink": "Se, hvordan YogiFi og Insignian Homes byggede ud fra et godkendt design",
-    "eyebrow": "Velkommen til Think4Ever",
-    "title": "Hvad har du brug for at forstå",
-    "titleHighlight": "eller ændre?",
-    "subtitle": "Vælg den hurtigste vej til en brugbar systemvisning. Du kan skifte vej senere.",
-    "recommended": "Anbefalet",
-    "steps": [
-      {
-        "category": "KODE → FORSTÅELSE",
-        "title": "Analyser eksisterende kode",
-        "desc": "Omdan et projekt til et visuelt, gennemgåeligt kort over systemet."
-      },
-      {
-        "category": "KODE → PRODUKTIONSKLAR",
-        "title": "Produktionshærdning",
-        "desc": "Importer din kodebase, kortlæg systemet, og lad derefter reviewer-agenter revidere det mod en tjekliste for produktionsparathed: sikkerhed, konfiguration, driftssikkerhed, data, observerbarhed, udrulning og mere."
-      },
-      {
-        "category": "HENSIGT → SYSTEMDESIGN",
-        "title": "Design ud fra hensigt",
-        "desc": "Definer, hvad der skal være sandt, og gennemgå systemet før implementering."
-      }
-    ]
+    "customersLink": "Se, hvordan YogiFi og Insignian Homes byggede ud fra et godkendt design"
   },
   "marketplace": {
     "hero": {

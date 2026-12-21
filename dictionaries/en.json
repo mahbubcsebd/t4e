@@ -1,79 +1,32 @@
 {
   "portalStart": {
-    "startHere": "START HERE",
-    "titleA": "What do you want to",
-    "titleB": "build?",
-    "subMobile": "Describe it. We design it, then build it.",
-    "subDesktop": "Pick a path, tell us a little, and sign up — your workspace opens on that step, ready to go.",
-    "signup": "Continue & sign up",
-    "haveAccount": "I already have an account",
-    "haveAccountShort": "Already have an account?",
-    "signIn": "Sign in",
     "installApp": "Or install the app",
-    "send": "Create my blueprint",
-    "orSignUp": "or sign up free with",
-    "google": "Google",
-    "email": "Email",
     "finePre": "By continuing you accept the",
     "terms": "Terms",
     "finePost": "and the",
     "privacy": "Privacy Policy",
-    "perk": "Free plan with 500 credits",
-    "compactLine": "Free plan with 500 credits · No credit card · Used by EY, YogiFi and Insignian Homes",
-    "phrases": {
-      "p1": "Design your system",
-      "p2": "Generate your UX/UI",
-      "p3": "Map your code",
-      "p4": "Living blueprint",
-      "p5": "Build with your AI",
-      "p6": "Audit your code"
-    },
-    "modeLabel": "Build mode",
     "modes": {
       "design": {
-        "eyebrow": "Intent → System design",
         "title": "Design from intent",
-        "description": "Describe what you want to build. Think4Ever turns it into a reviewable blueprint of roles, workflows, rules and acceptance criteria — then builds it.",
         "promptLabel": "What do you want to build?",
-        "placeholder": "A field service app where technicians get jobs, log parts and close work orders",
-        "preparing": "Great — we are preparing your blueprint. Sign up and let's build it.",
-        "required": "What do you want to build is required."
+        "preparing": "Great — we are preparing your blueprint. Sign up and let's build it."
       },
       "analyze": {
-        "eyebrow": "Code → Understanding",
         "title": "Analyze existing code",
-        "description": "Bring a real project — a public GitHub URL now, or a ZIP / connected repository once you are in. We import it and map the system into a visual, reviewable view.",
         "promptLabel": "Describe project focus areas or repository URL",
-        "placeholder": "e.g. https://github.com/owner/repository or describe the parts of the codebase you want to understand and visualize...",
-        "preparing": "Great — we are mapping your repository. Sign up and let's build it.",
-        "required": "Project focus areas or repository URL is required."
+        "preparing": "Great — we are mapping your repository. Sign up and let's build it."
       },
       "harden": {
-        "eyebrow": "Code → Production ready",
         "title": "Production hardening",
-        "description": "Import your codebase, map the system, then reviewer agents audit it against a production-readiness checklist: security, configuration, reliability, data, observability, deploy and more.",
         "promptLabel": "Describe specific security or architecture concerns",
-        "placeholder": "e.g. Audit checklist for security, configuration, reliability, data, observability, and deploy readiness...",
-        "preparing": "Great — we are preparing your production review. Sign up and let's build it.",
-        "required": "Security or architecture concerns are required."
+        "preparing": "Great — we are preparing your production review. Sign up and let's build it."
       },
       "prototype": {
-        "eyebrow": "Idea → Working prototype",
         "title": "Fast prototype",
-        "description": "Describe the idea and get a working prototype built straight from the dev side. Production hardening and deeper design can follow later.",
         "promptLabel": "What should the prototype do?",
-        "placeholder": "A habit tracker with daily streaks and a weekly review screen",
-        "preparing": "Great — we are preparing your prototype. Sign up and let's build it.",
-        "required": "What the prototype should do is required."
+        "preparing": "Great — we are preparing your prototype. Sign up and let's build it."
       }
-    },
-    "noCard": "No credit card",
-    "seoH1": "Think4Ever turns your idea or your code into a living blueprint.",
-    "seeHowItWorks": "See how it works",
-    "proofPre": "Teams at",
-    "proofAnd": "and",
-    "proofPost": "design before they build with Think4Ever.",
-    "proofLink": "Read their stories"
+    }
   },
   "homeCustomers": {
     "title": "Teams that design before they build",
@@ -427,128 +380,7 @@
     "showcaseDesc": "Real apps built with Think4Ever."
   },
   "hero": {
-    "eyebrow": "Legacy code or AI Generated code creates blind spots no one can see.",
-    "titlePrefix": "Understand the system. ",
-    "titleHighlight": "Change it with confidence.",
-    "subtitle": "Spec-driven development from a living blueprint: turn a codebase into a shared, reviewable system map in minutes, then keep every change aligned with business intent.",
-    "intro": "A living blueprint is your software's architecture diagram and specification in one place. Your team reviews it, and your coding agents build from it. That is spec-driven development: agree on what the system must do, then write the code.",
-    "ctaPrimary": "Analyze a project →",
-    "ctaSecondary": "Watch the demo ↗",
-    "micro": "No credit card · Keep your existing coding tools",
-    "cardOneBadge": "CODE → DESIGN",
-    "cardOneTitle": "Understand and visualize your system.",
-    "cardOneRepoTag": "EXISTING PROJECT",
-    "cardOneRepoName": "appointment-platform",
-    "cardOneBlueprintTag": "LIVING BLUEPRINT",
-    "cardOneBlueprintName": "The connected system",
-    "cardTwoBadge": "DESIGN → CODE",
-    "cardTwoTitle": "Spec-driven development, faithful to business intent.",
-    "cardTwoIntentTag": "APPROVED OBJECTIVE",
-    "cardTwoIntentName": "Refunds remain reviewable and customer-visible.",
-    "cardTwoImplTag": "IMPLEMENTATION",
-    "cardTwoImplName": "Rule, workflow and acceptance criteria",
-    "cardTwoStatus": "✓ objective preserved",
-    "tabOne": "CODE → DESIGN",
-    "tabTwo": "DESIGN → CODE",
-    "cardOneFooter": "Living repository map synced in real-time",
-    "cardTwoFooter": "Approved intent enforced before code execution",
-    "nodeBooking": "Booking",
-    "nodePayments": "Payments",
-    "nodeRefundRule": "Refund rule",
-    "nodeUI": "UI",
-    "watchDemo": "Watch Demo"
-  },
-  "problem": {
-    "layerCode": "Code",
-    "layerWorkflows": "Workflows",
-    "layerDecisions": "Decisions",
-    "eyebrow": "The context gap",
-    "title": "AI writes code faster than your team can understand it. With every sprint,",
-    "card1Tag": "Context resets",
-    "card1Title": "Every task starts from fragments",
-    "card1Desc": "Each agent session reconstructs only part of the system.",
-    "card2Tag": "Teams see different pictures",
-    "card2Title": "Knowledge lives in different places",
-    "card2Desc": "Code, workflows and business decisions drift apart.",
-    "card3Tag": "Impact appears late",
-    "card3Title": "A local change becomes a system change",
-    "card3Desc": "One decision can alter APIs, data, workflows, UI and tests.",
-    "titleHighlight": "the gap grows."
-  },
-  "productModel": {
-    "eyebrow": "The living blueprint",
-    "title": "One system.",
-    "subtitle": "Architecture for engineering. Workflows for operations. Business rules for product. One connected model underneath.",
-    "persp1Tag": "ENGINEERING",
-    "persp1Title": "Architecture and dependencies",
-    "persp2Tag": "PRODUCT",
-    "persp2Title": "Journeys and business rules",
-    "persp3Tag": "OPERATIONS",
-    "persp3Title": "Workflows and exceptions",
-    "persp4Tag": "ARCHITECTURE & DATA",
-    "persp4Title": "Services, APIs and information flows",
-    "centerTag": "LIVING BLUEPRINT",
-    "centerTitle": "Shared context that stays with the system.",
-    "titleHighlight": "Every perspective."
-,
-    "carousel": [
-      { "title": "Screens & Navigation", "description": "Every screen of your application on one visual map, with the navigation paths between them. Click any screen later to refine it or design its UI." },
-      { "title": "Business Flows", "description": "Step-by-step flows showing how work moves through your app — bookings, approvals, escalations — so everyone agrees on the process before it is built." },
-      { "title": "Data Objects", "description": "Your complete data model: every entity with its fields and the relationships between objects. This later becomes the real database." },
-      { "title": "Roles & Permissions", "description": "Who can see and do what — every user role with its access rights, mapped to screens and actions." },
-      { "title": "Business Rules", "description": "The policies and constraints your application enforces automatically — validations, limits, calculations and conditions." },
-      { "title": "Integrations", "description": "The external systems your app talks to — payments, email, messaging, third-party APIs — and where each one connects." },
-      { "title": "Functional Architecture", "description": "A one-poster overview document of the whole solution, built automatically right after your concept — ready to share with your team." },
-      { "title": "API Endpoints", "description": "The service contract: every API endpoint with its method, path, request and response — the bridge between your screens and your data." },
-      { "title": "State & Lifecycle", "description": "How key objects move between states — a booking from requested to confirmed to completed — with the transitions and who can trigger them." },
-      { "title": "Events & Jobs", "description": "The background machinery: scheduled jobs, notifications and event-driven reactions that keep the app running without anyone clicking." },
-      { "title": "Requirements", "description": "Define your MVP (Minimum Viable Product) features and user roles." },
-      { "title": "Concept", "description": "Breaks your requirements down into individual Concept Blocks." },
-      { "title": "UI Designs", "description": "View and interact with generated UI designs for your concepts." },
-      { "title": "Concept Summary", "description": "High level view of the System" },
-      { "title": "Environment & Config", "description": "Environment and Configuration parameters of the System" },
-      { "title": "Software Documentation", "description": "Manage requirements documentation for your project." },
-      { "title": "MCP Connect & Tools", "description": "Connect AI clients to this platform over the Model Context Protocol" },
-      { "title": "MCP — Tools & Test", "description": "Connect AI clients to this platform over the Model Context Protocol" },
-      { "title": "Project Structure Map", "description": "Holistic view of the entire Project" }
-    ]
-  },
-  "values": {
-    "card1Tag": "Clarity",
-    "card1Title": "See how the whole system works.",
-    "card1Desc": "Give every role the view it needs, connected to the same source of understanding.",
-    "card2Tag": "Coherence",
-    "card2Title": "Keep every change true to intent.",
-    "card2Desc": "Compare proposed implementation with approved business rules and see its system-wide impact.",
-    "card3Tag": "Control",
-    "card3Title": "Choose how the work gets done.",
-    "card3Desc": "Keep reviewed context consistent across coding tools, models and execution environments.",
-    "compatTitle": "Keep your coding tools.",
-    "compatDesc": "Share the same reviewed context with Claude Code, Codex, Cursor, Windsurf and other MCP clients."
-  },
-  "coherence": {
-    "eyebrow": "Coherence in action",
-    "titlePrefix": "Approve intent. ",
-    "titleHighlight": "See impact before execution.",
-    "subtitle": "See when a proposed change conflicts with an approved rule—and what else it affects.",
-    "approvedTag": "APPROVED BUSINESS INTENT",
-    "approvedTitle": "Ship orders only after payment is confirmed.",
-    "approvedDesc": "",
-    "proposedTag": "PROPOSED IMPLEMENTATION",
-    "proposedTitle": "Release orders for shipping as soon as checkout completes.",
-    "proposedDesc": "",
-    "alertTag": "COHERENCE CHECK",
-    "alertTitle": "This change conflicts with approved intent.",
-    "alertDesc": "Resolve the decision before execution.",
-    "impactTag": "CHANGE IMPACT",
-    "impactTitle": "Affected by this change",
-    "nodes": [
-      "Refund policy",
-      "Payments API",
-      "Customer UI",
-      "Notifications",
-      "Acceptance tests"
-    ]
+    "intro": "A living blueprint is your software's architecture diagram and specification in one place. Your team reviews it, and your coding agents build from it. That is spec-driven development: agree on what the system must do, then write the code."
   },
   "persistent": {
     "eyebrow": "Persistent context for people and agents",
@@ -568,14 +400,6 @@
     "step3Title": "Change",
     "step3Desc": "Build in Think4Ever or carry approved context into your coding agent.",
     "titleHighlight": "change."
-  },
-  "demo": {
-    "eyebrow": "See the product",
-    "title": "Watch Think4Ever work in",
-    "subtitle": "See an existing project become an inspectable system model, then see reviewed system intent guide implementation.",
-    "btnCodeToDesign": "Code → Design",
-    "btnDesignToCode": "Design → Code",
-    "titleHighlight": "both directions."
   },
   "cta": {
     "title": "Upload the codebase you're afraid of.",
@@ -2044,42 +1868,6 @@
       }
     }
   },
-  "contextGap": {
-    "eyebrow": "The context gap",
-    "titleBefore": "AI writes code faster than your team can",
-    "titleHighlight": "understand it",
-    "titleAfter": ".",
-    "caption": "Working without a shared system map compared with working in Think4Ever",
-    "area": "Area",
-    "withoutTitle": "Without a shared map",
-    "withTitle": "With Think4Ever",
-    "compareShow": "Compare with working without a shared map",
-    "compareHide": "Hide the comparison",
-    "rows": {
-      "context": {
-        "label": "Context",
-        "without": "Every task starts from fragments. Each agent gets a different slice of the system.",
-        "with": "Every coding agent gets the same reviewed system context."
-      },
-      "knowledge": {
-        "label": "Knowledge",
-        "without": "Code, workflows and business decisions live in different places and drift apart.",
-        "with": "One connected model of requirements, rules, flows and architecture."
-      },
-      "changes": {
-        "label": "Changes",
-        "without": "A local change quietly becomes a system change.",
-        "with": "See the impact before anything is executed."
-      },
-      "tools": {
-        "label": "Tools",
-        "without": "You re-explain the product to every agent and every new teammate.",
-        "with": "Keep your coding tools. Claude Code, Cursor, Codex and others read the same blueprint."
-      }
-    },
-    "cta": "Start free",
-    "note": "Free plan with 500 credits. No credit card."
-  },
   "whatsNewPage": {
     "metaTitle": "What's new in Think4Ever | Think4Ever",
     "metaDesc": "Everything Think4Ever has learned since September 2025, month by month: 202 new features for planning, designing, building and sharing software with AI.",
@@ -2166,29 +1954,7 @@
     ]
   },
   "reviewedHandoff": {
-    "customersLink": "See how YogiFi and Insignian Homes built from an approved design",
-    "eyebrow": "Welcome to Think4Ever",
-    "title": "What do you need to understand",
-    "titleHighlight": "or change?",
-    "subtitle": "Choose the fastest path to a useful system view. You can switch paths later.",
-    "recommended": "Recommended",
-    "steps": [
-      {
-        "category": "CODE → UNDERSTANDING",
-        "title": "Analyze existing code",
-        "desc": "Turn a project into a visual, reviewable map of the system."
-      },
-      {
-        "category": "CODE → PRODUCTION READY",
-        "title": "Production hardening",
-        "desc": "Import your codebase, map the system, then let reviewer agents audit it against a production-readiness checklist: security, configuration, reliability, data, observability, deploy and more."
-      },
-      {
-        "category": "INTENT → SYSTEM DESIGN",
-        "title": "Design from intent",
-        "desc": "Define what must be true and review the system before implementation."
-      }
-    ]
+    "customersLink": "See how YogiFi and Insignian Homes built from an approved design"
   },
   "marketplace": {
     "hero": {

@@ -1,79 +1,258 @@
 {
   "portalStart": {
-    "startHere": "KEZDJE ITT",
-    "titleA": "Mit szeretne",
-    "titleB": "építeni?",
-    "subMobile": "Írja le. Mi megtervezzük, aztán megépítjük.",
-    "subDesktop": "Válasszon utat, mondjon el néhány dolgot, és regisztráljon – a munkaterülete az adott lépésnél nyílik meg, indulásra készen.",
-    "signup": "Tovább és regisztráció",
-    "haveAccount": "Már van fiókom",
-    "haveAccountShort": "Már van fiókja?",
-    "signIn": "Bejelentkezés",
     "installApp": "Vagy telepítse az alkalmazást",
-    "send": "Blueprint létrehozása",
-    "orSignUp": "vagy regisztráljon ingyen ezzel:",
-    "google": "Google",
-    "email": "E-mail",
     "finePre": "A folytatással elfogadja a",
     "terms": "Felhasználási feltételeket",
     "finePost": "és az",
     "privacy": "Adatvédelmi irányelveket",
-    "perk": "Ingyenes csomag 500 kredittel",
-    "compactLine": "Ingyenes csomag 500 kredittel · Bankkártya nélkül · Az EY, a YogiFi és az Insignian Homes is használja",
-    "phrases": {
-      "p1": "Tervezze meg a rendszerét",
-      "p2": "Készítse el az UX/UI-t",
-      "p3": "Térképezze fel a kódját",
-      "p4": "Élő blueprint",
-      "p5": "Építsen a saját AI-jával",
-      "p6": "Auditálja a kódját"
-    },
-    "modeLabel": "Építési mód",
     "modes": {
       "design": {
-        "eyebrow": "Szándék → Rendszertervezés",
         "title": "Tervezés szándékból",
-        "description": "Írja le, mit szeretne építeni. A Think4Ever áttekinthető blueprintté alakítja a szerepekkel, munkafolyamatokkal, szabályokkal és elfogadási feltételekkel – majd megépíti.",
         "promptLabel": "Mit szeretne építeni?",
-        "placeholder": "Terepi szervizalkalmazás, amelyben a technikusok munkákat kapnak, alkatrészeket rögzítenek és lezárják a munkalapokat",
-        "preparing": "Remek – készítjük a blueprintjét. Regisztráljon, és építsük meg.",
-        "required": "A „Mit szeretne építeni?” mező kitöltése kötelező."
+        "preparing": "Remek – készítjük a blueprintjét. Regisztráljon, és építsük meg."
       },
       "analyze": {
-        "eyebrow": "Kód → Megértés",
         "title": "Meglévő kód elemzése",
-        "description": "Hozzon egy valódi projektet – most egy nyilvános GitHub URL-t, belépés után ZIP-et vagy összekötött tárolót. Importáljuk, és a rendszert vizuális, áttekinthető nézetbe térképezzük.",
         "promptLabel": "Adja meg a projekt fókuszterületeit vagy a tároló URL-jét",
-        "placeholder": "pl. https://github.com/owner/repository, vagy írja le a kódbázis azon részeit, amelyeket meg szeretne érteni és vizualizálni...",
-        "preparing": "Remek – feltérképezzük a tárolóját. Regisztráljon, és építsük meg.",
-        "required": "A projekt fókuszterületei vagy a tároló URL-je kötelező."
+        "preparing": "Remek – feltérképezzük a tárolóját. Regisztráljon, és építsük meg."
       },
       "harden": {
-        "eyebrow": "Kód → Éles üzemre kész",
         "title": "Production hardening",
-        "description": "Importálja a kódbázist, térképezzük fel a rendszert, majd ellenőrző ügynökök auditálják egy éles üzemi készenléti ellenőrzőlista alapján: biztonság, konfiguráció, megbízhatóság, adatok, megfigyelhetőség, telepítés és más területek.",
         "promptLabel": "Írja le a konkrét biztonsági vagy architektúrális aggályokat",
-        "placeholder": "pl. Ellenőrzőlista a biztonságról, konfigurációról, megbízhatóságról, adatokról, megfigyelhetőségről és a telepítési készségről...",
-        "preparing": "Remek – készítjük az éles üzemi felülvizsgálatot. Regisztráljon, és építsük meg.",
-        "required": "A biztonsági vagy architektúrális aggályok megadása kötelező."
+        "preparing": "Remek – készítjük az éles üzemi felülvizsgálatot. Regisztráljon, és építsük meg."
       },
       "prototype": {
-        "eyebrow": "Ötlet → Működő prototípus",
         "title": "Gyors prototípus",
-        "description": "Írja le az ötletet, és közvetlenül a fejlesztői oldalról kap egy működő prototípust. A production hardening és a mélyebb tervezés később jöhet.",
         "promptLabel": "Mit csináljon a prototípus?",
-        "placeholder": "Szokáskövető napi sorozatokkal és heti áttekintő képernyővel",
-        "preparing": "Remek – készítjük a prototípusát. Regisztráljon, és építsük meg.",
-        "required": "Meg kell adni, mit csináljon a prototípus."
+        "preparing": "Remek – készítjük a prototípusát. Regisztráljon, és építsük meg."
+      }
+    }
+  },
+  "homeCustomers": {
+    "title": "Csapatok, amelyek építés előtt terveznek",
+    "storyLabel": "{name} ügyfélsztori",
+    "link": "Ügyfélsztorik megtekintése"
+  },
+  "homeWhy": {
+    "eyebrow": "Miért a Think4Ever",
+    "titleA": "A",
+    "titleB": "tervezéssel induló, specifikációvezérelt",
+    "titleC": "MI-alkalmazásépítő.",
+    "lede": "A legtöbb MI-alkalmazásépítő egy promptból egyenesen kódba rohan. A Think4Ever előbb tervez: a specifikációt és az architektúrát látod és jóváhagyod, mielőtt bármi megépülne. Nem a demóhoz vezető leggyorsabb út. Vibe coding, rendesen csinálva.",
+    "caption": "Átlagos MI-alkalmazásépítők a Think4Ever-rel összevetve",
+    "area": "Terület",
+    "typical": "Átlagos MI-alkalmazásépítők",
+    "ours": "Think4Ever",
+    "rows": {
+      "start": {
+        "label": "Kiindulópont",
+        "typical": "A prompt egyenesen kóddá válik.",
+        "ours": "A prompt egy tervvé válik, amelyet előbb átnézel."
+      },
+      "spec": {
+        "label": "A specifikáció",
+        "typical": "Elveszik valahol a csevegési előzményekben.",
+        "ours": "Írott specifikáció követelményekről, szabályokról és folyamatokról, amelyet el tudsz olvasni és szerkeszthetsz."
+      },
+      "architecture": {
+        "label": "Architektúra",
+        "typical": "Amit a modell éppen választ, elrejtve a kódban.",
+        "ours": "Szándékosan megtervezett, látható, és te döntesz róla."
+      },
+      "transparency": {
+        "label": "Átláthatóság",
+        "typical": "Fekete doboz: a kimenetet látod, az okokat nem.",
+        "ours": "Minden döntés látható és visszakövethető a specifikációig."
+      },
+      "agents": {
+        "label": "Kódolóügynökök",
+        "typical": "Minden ügynök a csevegés saját szeletéből indul.",
+        "ours": "A Claude Code, a Cursor és a Codex mind ugyanabból a jóváhagyott tervből dolgozik, élő kontextusként."
+      },
+      "changes": {
+        "label": "Módosítások",
+        "typical": "Egy helyen javítasz, és észrevétlenül elromlik valami más.",
+        "ours": "Minden módosítást a jóváhagyott tervhez mérünk, mielőtt megépülne."
+      }
+    }
+  },
+  "homeHow": {
+    "eyebrow": "Hogyan működik",
+    "titleA": "Előbb a tervezés.",
+    "titleB": "Aztán az építés.",
+    "lede": "Specifikációvezérelt az első prompttól kezdve, és minden lépés látható. Semmi sem fekete doboz.",
+    "steps": {
+      "design": {
+        "title": "Tervezés",
+        "text": "Írj le egy ötletet, vagy hozd a kódodat. A Think4Ever a specifikációt és az architektúrát egyetlen élő tervként állítja össze: mindig naprakész kép arról, hogyan működik az alkalmazásod."
+      },
+      "review": {
+        "title": "Átnézés",
+        "text": "Jóváhagyod a tervet, mielőtt bármilyen kód létezne. A Think4Ever minden kérést összevet a jóváhagyott szabályokkal, és jelzi az ütközéseket."
+      },
+      "build": {
+        "title": "Építés",
+        "text": "A kód a jóváhagyott specifikációból épül, a Think4Everben vagy a saját kódolóügynököddel. Minden módosítás előre megmutatja, mit érint."
       }
     },
+    "map": {
+      "center": "Terv",
+      "requirements": "Követelmények",
+      "rules": "Üzleti szabályok",
+      "workflows": "Munkafolyamatok",
+      "architecture": "Architektúra",
+      "screens": "Képernyők"
+    },
+    "check": {
+      "label": "Koherenciaellenőrzés: ütközés",
+      "conflict": "A „60 napon belüli visszatérítés” sérti egy jóváhagyott szabályt.",
+      "ruleLabel": "Jóváhagyott szabály:",
+      "rule": "visszatérítés csak a vásárlástól számított 30 napon belül.",
+      "edit": "Kérés szerkesztése",
+      "update": "Szabály frissítése"
+    },
+    "impact": {
+      "refund": "Visszatérítési szabályzat",
+      "refundType": "Szabály",
+      "payments": "Fizetési API",
+      "paymentsType": "Szolgáltatás",
+      "ui": "Ügyfélfelület",
+      "uiType": "Képernyő",
+      "tests": "Elfogadási tesztek",
+      "testsType": "Tesztek",
+      "mcpClients": "MCP-kliensek"
+    },
+    "existing": {
+      "label": "Már van kódod?",
+      "legacy": {
+        "title": "Örökölt kód, terv nélkül",
+        "text": "Generáld a hiányzó tervet magából a kódból."
+      },
+      "migrate": {
+        "title": "Átállás új technológiai alapra",
+        "text": "Fejtsd vissza a tervet, majd építsd újra modern technológiával."
+      },
+      "harden": {
+        "title": "MI-vel épített alkalmazások megerősítése",
+        "text": "Kilenc ellenőrzés a biztonságon túl: megbízhatóság, teljesítmény, tesztelés és más."
+      }
+    },
+    "context": {
+      "titleA": "A terved",
+      "titleB": "élő kontextussá",
+      "titleC": "válik a kódolóügynökeid számára.",
+      "text": "Kösd össze a Claude Code-ot, a Cursort vagy a Codexet a projekteddel a Think4Ever MCP-szerveren keresztül. Minden ügynök ugyanazt a jóváhagyott specifikációt olvassa találgatás helyett, és a kódjuk visszakerül a Think4Ever munkaterületedre.",
+      "step1A": "Hozz létre egy tokent itt:",
+      "step1Menu": "MCP & Tools",
+      "step1B": ", majd add hozzá a szervert",
+      "step1C": "az ügynöködhöz",
+      "step2": "Az ügynököd beolvassa a projektet, annak koncepcióját, feladatait és fájljait",
+      "step3": "A kód visszaáramlik, és egy friss vizsgálat összhangban tartja a tervet a kóddal"
+    },
+    "videos": {
+      "label": "Nézd meg, hogyan működik",
+      "codeToDesign": "Kód → Terv",
+      "designToCode": "Terv → Kód",
+      "hardening": "Production Hardening",
+      "more": "További termékvideók"
+    }
+  },
+  "homeBlueprint": {
+    "eyebrow": "Mi van egy Think4Ever-tervben",
+    "titleA": "Az MI olcsóvá tette a kódot.",
+    "titleB": "De nem tette helyessé.",
+    "lede": "A Think4Ever-terv egy élő terv: a jóváhagyott nyilvántartás arról, mit kell tennie az alkalmazásodnak, nem csupán leírás arról, mit tesz már a kód.",
+    "groups": {
+      "intent": {
+        "title": "Szándék",
+        "items": ["Követelmények", "Fogalmi térkép", "Funkcionális architektúra"]
+      },
+      "behavior": {
+        "title": "Viselkedés",
+        "items": ["Üzleti folyamatok", "Üzleti szabályok", "Szerepkörök és jogosultságok"]
+      },
+      "structure": {
+        "title": "Szerkezet",
+        "items": ["Adatobjektumok", "Integrációk és API-k", "Műszaki architektúra"]
+      },
+      "experience": {
+        "title": "Élmény",
+        "items": ["Felhasználói felület tervei"]
+      },
+      "delivery": {
+        "title": "Átadás",
+        "items": ["Követelménydokumentumok", "Ütemterv és építési terv", "Éles üzemi készenléti jelentés"]
+      }
+    },
+    "props": ["Jóváhagyott, nem csak generált", "Összekapcsolt, így előbb látod a hatást", "Élő mindkét irányban: a szándékból vagy a kódból"],
+    "link": "Olvasd el: Az élő terv mint a hiteles forrás"
+  },
+  "homeBuilt": {
+    "eyebrow": "Think4Everrel készítve",
+    "title": "Valódi alkalmazások, megtervezve, mielőtt megépültek.",
+    "link": "A bemutató megtekintése",
+    "imageAlt": "A(z) {name} alkalmazás képernyőképe",
+    "apps": {
+      "luden": {
+        "meta": "Oktatás · Latin-Amerika",
+        "text": "Fotózd le a táblát, és kapj egy négyszintes tanulóversenyt, MI-oktatóval, aki tippeket ad, de a választ soha."
+      },
+      "plazo": {
+        "meta": "Egészségügy · Kolumbia",
+        "text": "Megmutatja a betegeknek, hogy az egészségbiztosítójuk még a törvényes határidőn belül van-e, és segít megírni a panaszt, ha késik."
+      },
+      "ruta-del-tramite": {
+        "meta": "Egészségügy · Kolumbia",
+        "text": "Végigvezeti azokat, akiknek elakadt az egészségügyi ügyintézésük: hol tart, mi a következő hivatalos lépés, és segít megírni a kérelmet."
+      }
+    }
+  },
+  "homeClosing": {
+    "title": "Töltsd fel a kódbázist, amitől tartasz.",
+    "text": "Ingyenes csomag 500 kredittel. Bankkártya nélkül.",
+    "button": "Indulás ingyen"
+  },
+  "homeHero": {
+    "titleA": "Mit szeretnél",
+    "titleB": "megtervezni és megépíteni",
+    "titleC": "?",
+    "lede": "Írj le egy ötletet, vagy hozd a kódodat. A Think4Ever feltérképezi, hogyan kell működnie, hogy a csapatod és az MI-ügynökeid a helyes dolgot építsék.",
+    "ideaLabel": "Írd le az ötletedet, vagy illessz be egy GitHub-hivatkozást",
+    "chipsLabel": "Válaszd ki, hol kezdesz",
+    "required": "Mesélj róla röviden: egy mondat elég.",
+    "freePlan": "Ingyenes csomag 500 kredittel",
     "noCard": "Bankkártya nélkül",
-    "seoH1": "A Think4Ever az ötletéből vagy a kódjából élő blueprintet készít.",
-    "seeHowItWorks": "Így működik",
-    "proofPre": "Az",
-    "proofAnd": "és az",
-    "proofPost": "csapatai a Think4Ever segítségével terveznek, mielőtt építenek.",
-    "proofLink": "Olvassa el a történetüket"
+    "haveAccount": "Van fiókod?",
+    "signIn": "Bejelentkezés",
+    "campaignLine": "A Lovable-től vagy az Emergenttől érkezel? Kérd az ingyenes készenléti jelentésedet",
+    "lovable": "Lovable-alkalmazás",
+    "emergent": "Emergent-alkalmazás",
+    "modes": {
+      "design": {
+        "chip": "Tervezés a szándékból",
+        "chipShort": "Tervezés a szándékból",
+        "button": "Építés indítása",
+        "placeholder": "Kiszállásos szervizalkalmazás, ahol a technikusok munkát kapnak, alkatrészeket rögzítenek, és lezárják a munkalapokat"
+      },
+      "analyze": {
+        "chip": "Meglévő kód elemzése",
+        "chipShort": "Kód elemzése",
+        "button": "Kódom elemzése",
+        "placeholder": "Illessz be egy nyilvános GitHub-hivatkozást, pl. https://github.com/your-org/your-app"
+      },
+      "harden": {
+        "chip": "Production Hardening",
+        "chipShort": "Kód megerősítése",
+        "button": "Kódom ellenőrzése",
+        "placeholder": "Illessz be egy GitHub-hivatkozást, és írd meg, minek kell éles üzemre késznek lennie"
+      },
+      "prototype": {
+        "chip": "Gyors prototípus",
+        "chipShort": "Gyors prototípus",
+        "button": "Prototípus építése",
+        "placeholder": "Foglalási oldal egy jógastúdiónak órákkal, naptárral és fizetéssel"
+      }
+    }
   },
   "nav": {
     "productionHardeningShort": "AI által generált kód auditja és javítása",
@@ -196,187 +375,12 @@
     },
     "apps": "Alkalmazások",
     "whatsNew": "Újdonságok",
-    "whatsNewDesc": "Minden új funkció, hónapról hónapra."
+    "whatsNewDesc": "Minden új funkció, hónapról hónapra.",
+    "docsDesc": "Útmutatók a Think4Ever minden részéhez.",
+    "showcaseDesc": "Valódi alkalmazások, a Think4Everrel építve."
   },
   "hero": {
-    "eyebrow": "Az örökölt vagy AI által generált kód vakfoltokat hoz létre, amelyeket senki sem lát.",
-    "titlePrefix": "Értse meg a rendszert. ",
-    "titleHighlight": "Változtasson magabiztosan.",
-    "subtitle": "Specifikációvezérelt fejlesztés élő tervből: alakítson egy kódbázist perceken belül közös, áttekinthető rendszertérképpé, majd tartsa minden változtatást összhangban az üzleti szándékkal.",
-    "intro": "Az élő blueprint a szoftver architektúradiagramja és specifikációja egy helyen. A csapat átnézi, a kódolóügynökök pedig ebből építkeznek. Ez a specifikációvezérelt fejlesztés: először megállapodnak abban, mit kell tennie a rendszernek, és csak utána írják meg a kódot.",
-    "ctaPrimary": "Projekt elemzése →",
-    "ctaSecondary": "Demó megtekintése ↗",
-    "micro": "Bankkártya nélkül · Megtarthatja meglévő kódolóeszközeit",
-    "cardOneBadge": "KÓD → TERV",
-    "cardOneTitle": "Értse meg és vizualizálja a rendszerét.",
-    "cardOneRepoTag": "MEGLÉVŐ PROJEKT",
-    "cardOneRepoName": "appointment-platform",
-    "cardOneBlueprintTag": "ÉLŐ BLUEPRINT",
-    "cardOneBlueprintName": "Az összekapcsolt rendszer",
-    "cardTwoBadge": "TERV → KÓD",
-    "cardTwoTitle": "Specifikációvezérelt fejlesztés, hűen az üzleti szándékhoz.",
-    "cardTwoIntentTag": "JÓVÁHAGYOTT CÉL",
-    "cardTwoIntentName": "A visszatérítések áttekinthetők és az ügyfél számára láthatók maradnak.",
-    "cardTwoImplTag": "MEGVALÓSÍTÁS",
-    "cardTwoImplName": "Szabály, munkafolyamat és elfogadási feltételek",
-    "cardTwoStatus": "✓ a cél megőrizve",
-    "tabOne": "KÓD → TERV",
-    "tabTwo": "TERV → KÓD",
-    "cardOneFooter": "Az élő tárolótérkép valós időben szinkronizálva",
-    "cardTwoFooter": "A jóváhagyott szándék a kód futtatása előtt érvényesül",
-    "nodeBooking": "Foglalás",
-    "nodePayments": "Fizetések",
-    "nodeRefundRule": "Visszatérítési szabály",
-    "nodeUI": "UI",
-    "watchDemo": "Demó megtekintése"
-  },
-  "problem": {
-    "layerCode": "Kód",
-    "layerWorkflows": "Munkafolyamatok",
-    "layerDecisions": "Döntések",
-    "eyebrow": "A kontextushiány",
-    "title": "Az AI gyorsabban ír kódot, mint ahogy a csapata megértheti. Minden sprinttel",
-    "card1Tag": "A kontextus elveszik",
-    "card1Title": "Minden feladat töredékekből indul",
-    "card1Desc": "Minden ügynökmenet a rendszernek csak egy részét rekonstruálja.",
-    "card2Tag": "A csapatok eltérő képet látnak",
-    "card2Title": "A tudás különböző helyeken él",
-    "card2Desc": "A kód, a munkafolyamatok és az üzleti döntések szétcsúsznak.",
-    "card3Tag": "A hatás későn derül ki",
-    "card3Title": "Egy helyi változtatásból rendszerszintű változás lesz",
-    "card3Desc": "Egyetlen döntés érintheti az API-kat, az adatokat, a munkafolyamatokat, a UI-t és a teszteket.",
-    "titleHighlight": "nő a szakadék."
-  },
-  "productModel": {
-    "eyebrow": "Az élő blueprint",
-    "title": "Egy rendszer.",
-    "subtitle": "Architektúra a mérnököknek. Munkafolyamatok a működésnek. Üzleti szabályok a terméknek. Alatta egyetlen összekapcsolt modell.",
-    "persp1Tag": "MÉRNÖKI",
-    "persp1Title": "Architektúra és függőségek",
-    "persp2Tag": "TERMÉK",
-    "persp2Title": "Felhasználói útvonalak és üzleti szabályok",
-    "persp3Tag": "MŰKÖDÉS",
-    "persp3Title": "Munkafolyamatok és kivételek",
-    "persp4Tag": "ARCHITEKTÚRA ÉS ADATOK",
-    "persp4Title": "Szolgáltatások, API-k és információáramlások",
-    "centerTag": "ÉLŐ BLUEPRINT",
-    "centerTitle": "Közös kontextus, amely a rendszerrel marad.",
-    "titleHighlight": "Minden nézőpont.",
-    "carousel": [
-      {
-        "title": "Képernyők és navigáció",
-        "description": "Az alkalmazás minden képernyője egyetlen vizuális térképen, a köztük lévő navigációs útvonalakkal. Később bármelyik képernyőre kattintva finomíthatja, vagy megtervezheti a UI-ját."
-      },
-      {
-        "title": "Üzleti folyamatok",
-        "description": "Lépésről lépésre bemutatott folyamatok arról, hogyan halad a munka az alkalmazásban – foglalások, jóváhagyások, eszkalációk –, hogy mindenki egyetértsen a folyamatban, mielőtt megépül."
-      },
-      {
-        "title": "Adatobjektumok",
-        "description": "A teljes adatmodell: minden entitás a mezőivel és az objektumok közötti kapcsolatokkal. Ebből lesz később a valódi adatbázis."
-      },
-      {
-        "title": "Szerepek és jogosultságok",
-        "description": "Ki mit láthat és tehet – minden felhasználói szerep a hozzáférési jogaival, képernyőkhöz és műveletekhez rendelve."
-      },
-      {
-        "title": "Üzleti szabályok",
-        "description": "Az alkalmazás által automatikusan érvényesített szabályzatok és korlátok – ellenőrzések, limitek, számítások és feltételek."
-      },
-      {
-        "title": "Integrációk",
-        "description": "A külső rendszerek, amelyekkel az alkalmazás kommunikál – fizetés, e-mail, üzenetküldés, harmadik fél API-jai –, és hogy mindegyik hol csatlakozik."
-      },
-      {
-        "title": "Funkcionális architektúra",
-        "description": "Az egész megoldás egyoldalas áttekintő dokumentuma, amely a koncepció után automatikusan elkészül – a csapatával azonnal megosztható."
-      },
-      {
-        "title": "API-végpontok",
-        "description": "A szolgáltatási szerződés: minden API-végpont metódusával, útvonalával, kérésével és válaszával – a képernyők és az adatok közötti híd."
-      },
-      {
-        "title": "Állapotok és életciklus",
-        "description": "Hogyan mozognak a kulcsobjektumok az állapotok között – egy foglalás a kérésből a megerősítésen át a teljesítésig – az átmenetekkel és azzal, hogy ki indíthatja őket."
-      },
-      {
-        "title": "Események és feladatok",
-        "description": "A háttérben működő gépezet: ütemezett feladatok, értesítések és eseményvezérelt reakciók, amelyek kattintás nélkül is működésben tartják az alkalmazást."
-      },
-      {
-        "title": "Követelmények",
-        "description": "Határozza meg az MVP (minimálisan életképes termék) funkcióit és a felhasználói szerepeket."
-      },
-      {
-        "title": "Koncepció",
-        "description": "A követelményeket önálló koncepcióblokkokra bontja."
-      },
-      {
-        "title": "UI-tervek",
-        "description": "A koncepciókhoz generált UI-tervek megtekintése és kipróbálása."
-      },
-      {
-        "title": "Koncepció-összefoglaló",
-        "description": "A rendszer magas szintű áttekintése"
-      },
-      {
-        "title": "Környezet és konfiguráció",
-        "description": "A rendszer környezeti és konfigurációs paraméterei"
-      },
-      {
-        "title": "Szoftverdokumentáció",
-        "description": "A projekt követelménydokumentációjának kezelése."
-      },
-      {
-        "title": "MCP-csatlakozás és eszközök",
-        "description": "AI-kliensek csatlakoztatása ehhez a platformhoz a Model Context Protocolon keresztül"
-      },
-      {
-        "title": "MCP – eszközök és teszt",
-        "description": "AI-kliensek csatlakoztatása ehhez a platformhoz a Model Context Protocolon keresztül"
-      },
-      {
-        "title": "Projektstruktúra-térkép",
-        "description": "A teljes projekt átfogó nézete"
-      }
-    ]
-  },
-  "values": {
-    "card1Tag": "Világosság",
-    "card1Title": "Lássa, hogyan működik az egész rendszer.",
-    "card1Desc": "Adja meg minden szerepnek a szükséges nézetet, ugyanahhoz a közös megértési forráshoz kapcsolva.",
-    "card2Tag": "Összhang",
-    "card2Title": "Tartson minden változtatást hűnek a szándékhoz.",
-    "card2Desc": "Vesse össze a javasolt megvalósítást a jóváhagyott üzleti szabályokkal, és lássa a rendszerszintű hatását.",
-    "card3Tag": "Kontroll",
-    "card3Title": "Ön dönti el, hogyan készül el a munka.",
-    "card3Desc": "Tartsa következetesen a felülvizsgált kontextust a kódolóeszközök, modellek és futtatási környezetek között.",
-    "compatTitle": "Tartsa meg a kódolóeszközeit.",
-    "compatDesc": "Ossza meg ugyanazt a felülvizsgált kontextust a Claude Code-dal, a Codexszel, a Cursorral, a Windsurffel és más MCP-kliensekkel."
-  },
-  "coherence": {
-    "eyebrow": "Összhang működés közben",
-    "titlePrefix": "Hagyja jóvá a szándékot. ",
-    "titleHighlight": "Lássa a hatást a végrehajtás előtt.",
-    "subtitle": "Lássa, ha egy javasolt változtatás ütközik egy jóváhagyott szabállyal – és mi mást érint még.",
-    "approvedTag": "JÓVÁHAGYOTT ÜZLETI SZÁNDÉK",
-    "approvedTitle": "A rendelések csak a fizetés megerősítése után kerülnek kiszállításra.",
-    "approvedDesc": "",
-    "proposedTag": "JAVASOLT MEGVALÓSÍTÁS",
-    "proposedTitle": "A rendelések a pénztár befejezésekor azonnal kiadásra kerülnek szállításra.",
-    "proposedDesc": "",
-    "alertTag": "ÖSSZHANGELLENŐRZÉS",
-    "alertTitle": "Ez a változtatás ütközik a jóváhagyott szándékkal.",
-    "alertDesc": "Döntsön a végrehajtás előtt.",
-    "impactTag": "A VÁLTOZTATÁS HATÁSA",
-    "impactTitle": "A változtatás által érintett elemek",
-    "nodes": [
-      "Visszatérítési szabályzat",
-      "Fizetési API",
-      "Ügyfél-UI",
-      "Értesítések",
-      "Átvételi tesztek"
-    ]
+    "intro": "Az élő blueprint a szoftver architektúradiagramja és specifikációja egy helyen. A csapat átnézi, a kódolóügynökök pedig ebből építkeznek. Ez a specifikációvezérelt fejlesztés: először megállapodnak abban, mit kell tennie a rendszernek, és csak utána írják meg a kódot."
   },
   "persistent": {
     "eyebrow": "Tartós kontextus embereknek és ügynököknek",
@@ -397,14 +401,6 @@
     "step3Desc": "Építsen a Think4Everben, vagy vigye a jóváhagyott kontextust a kódolóügynökébe.",
     "titleHighlight": "változtatás."
   },
-  "demo": {
-    "eyebrow": "Ismerje meg a terméket",
-    "title": "Nézze, hogyan működik a Think4Ever",
-    "subtitle": "Lássa, ahogy egy meglévő projekt ellenőrizhető rendszermodellé válik, majd azt, ahogy a felülvizsgált rendszerszándék irányítja a megvalósítást.",
-    "btnCodeToDesign": "Kód → Terv",
-    "btnDesignToCode": "Terv → Kód",
-    "titleHighlight": "mindkét irányban."
-  },
   "cta": {
     "title": "Töltse fel azt a kódbázist, amelytől fél.",
     "subtitle": "Percek alatt látni fogja, hogyan működik valójában – és mit érintene minden változtatás.",
@@ -417,7 +413,9 @@
     "contact": "Kapcsolat",
     "faq": "GYIK",
     "trust": "Bizalom és biztonság",
-    "copyright": "© 2026 Think4Ever™"
+    "copyright": "© 2026 Think4Ever™",
+    "tagline": "Tervezd meg jól, mielőtt megépíted.",
+    "trademark": "A Lovable és az Emergent a megfelelő tulajdonosaik védjegye. A Think4Ever nem áll kapcsolatban velük, és nem tőlük származik támogatás vagy jóváhagyás."
   },
   "howItWorksPage": {
     "heroEyebrow": "Hogyan működik",
@@ -1870,42 +1868,6 @@
       }
     }
   },
-  "contextGap": {
-    "eyebrow": "A kontextushiány",
-    "titleBefore": "Az AI gyorsabban ír kódot, mint ahogy a csapata ",
-    "titleHighlight": "megértheti",
-    "titleAfter": ".",
-    "caption": "Munka közös rendszertérkép nélkül, összehasonlítva a Think4Everben végzett munkával",
-    "area": "Terület",
-    "withoutTitle": "Közös térkép nélkül",
-    "withTitle": "A Think4Everrel",
-    "compareShow": "Összehasonlítás a közös térkép nélküli munkával",
-    "compareHide": "Az összehasonlítás elrejtése",
-    "rows": {
-      "context": {
-        "label": "Kontextus",
-        "without": "Minden feladat töredékekből indul. Minden ügynök a rendszer egy másik szeletét kapja.",
-        "with": "Minden kódolóügynök ugyanazt a felülvizsgált rendszerkontextust kapja."
-      },
-      "knowledge": {
-        "label": "Tudás",
-        "without": "A kód, a munkafolyamatok és az üzleti döntések különböző helyeken élnek, és szétcsúsznak.",
-        "with": "A követelmények, szabályok, folyamatok és az architektúra egyetlen összekapcsolt modellben."
-      },
-      "changes": {
-        "label": "Változtatások",
-        "without": "Egy helyi változtatásból csendben rendszerszintű változás lesz.",
-        "with": "Lássa a hatást, mielőtt bármi végrehajtásra kerülne."
-      },
-      "tools": {
-        "label": "Eszközök",
-        "without": "Minden ügynöknek és minden új csapattagnak újra elmagyarázza a terméket.",
-        "with": "Tartsa meg a kódolóeszközeit. A Claude Code, a Cursor, a Codex és mások ugyanazt a blueprintet olvassák."
-      }
-    },
-    "cta": "Ingyenes indulás",
-    "note": "Ingyenes csomag 500 krediddel. Bankkártya nélkül."
-  },
   "whatsNewPage": {
     "metaTitle": "Újdonságok a think4everben | Think4Ever",
     "metaDesc": "A Think4Ever újdonságai 2025 szeptembere óta, hónapról hónapra: 202 új funkció szoftverek tervezéséhez, építéséhez és megosztásához AI-val.",
@@ -1951,6 +1913,16 @@
     "ariaLabel": "A Think4Ever legújabb hírei",
     "items": [
       {
+        "tag": "Ingyenes",
+        "text": "**Lovable**-lel építetted? Kérj ingyenes éles üzemi készenléti jelentést",
+        "campaign": "lovable"
+      },
+      {
+        "tag": "Ingyenes",
+        "text": "**Emergenttel** építetted? Kérj ingyenes éles üzemi készenléti jelentést",
+        "campaign": "emergent"
+      },
+      {
         "tag": "Migráció",
         "text": "A Think4Ever mostantól támogatja az **Anything**-alkalmazások egyszerű migrációját",
         "link": "/tutorials/move-your-anything-app-to-think4ever/"
@@ -1982,29 +1954,7 @@
     ]
   },
   "reviewedHandoff": {
-    "customersLink": "Nézze meg, hogyan építkezett a YogiFi és az Insignian Homes jóváhagyott tervből",
-    "eyebrow": "Üdvözöljük a Think4Everben",
-    "title": "Mit kell megértenie",
-    "titleHighlight": "vagy módosítania?",
-    "subtitle": "Válassza a leggyorsabb utat egy hasznos rendszernézethez. Az utat később válthatja.",
-    "recommended": "Ajánlott",
-    "steps": [
-      {
-        "category": "KÓD → MEGÉRTÉS",
-        "title": "Meglévő kód elemzése",
-        "desc": "Alakítson egy projektet a rendszer vizuális, áttekinthető térképévé."
-      },
-      {
-        "category": "KÓD → ÉLES ÜZEMRE KÉSZ",
-        "title": "Production hardening",
-        "desc": "Importálja a kódbázisát, térképezze fel a rendszert, majd hagyja, hogy ellenőrző ügynökök auditálják egy éles üzemi készenléti ellenőrzőlista alapján: biztonság, konfiguráció, megbízhatóság, adatok, megfigyelhetőség, telepítés és más területek."
-      },
-      {
-        "category": "SZÁNDÉK → RENDSZERTERV",
-        "title": "Tervezés szándékból",
-        "desc": "Határozza meg, minek kell igaznak lennie, és vizsgálja felül a rendszert a megvalósítás előtt."
-      }
-    ]
+    "customersLink": "Nézze meg, hogyan építkezett a YogiFi és az Insignian Homes jóváhagyott tervből"
   },
   "marketplace": {
     "hero": {

@@ -1,79 +1,258 @@
 {
   "portalStart": {
-    "startHere": "BẮT ĐẦU TẠI ĐÂY",
-    "titleA": "Quý vị muốn xây dựng",
-    "titleB": "gì?",
-    "subMobile": "Mô tả ý tưởng. Chúng tôi thiết kế rồi xây dựng.",
-    "subDesktop": "Chọn một hướng đi, chia sẻ vài thông tin và đăng ký — không gian làm việc sẽ mở ngay tại bước đó, sẵn sàng để sử dụng.",
-    "signup": "Tiếp tục & đăng ký",
-    "haveAccount": "Tôi đã có tài khoản",
-    "haveAccountShort": "Đã có tài khoản?",
-    "signIn": "Đăng nhập",
     "installApp": "Hoặc cài đặt ứng dụng",
-    "send": "Tạo bản thiết kế",
-    "orSignUp": "hoặc đăng ký miễn phí bằng",
-    "google": "Google",
-    "email": "Email",
     "finePre": "Bằng việc tiếp tục, quý vị chấp nhận",
     "terms": "Điều khoản",
     "finePost": "và",
     "privacy": "Chính sách Quyền riêng tư",
-    "perk": "Gói miễn phí với 500 credit",
-    "compactLine": "Gói miễn phí với 500 credit · Không cần thẻ tín dụng · Được EY, YogiFi và Insignian Homes sử dụng",
-    "phrases": {
-      "p1": "Thiết kế hệ thống",
-      "p2": "Tạo UX/UI",
-      "p3": "Lập bản đồ mã nguồn",
-      "p4": "Bản thiết kế sống",
-      "p5": "Xây dựng cùng AI của quý vị",
-      "p6": "Kiểm tra mã nguồn"
-    },
-    "modeLabel": "Chế độ xây dựng",
     "modes": {
       "design": {
-        "eyebrow": "Ý định → Thiết kế hệ thống",
         "title": "Thiết kế từ ý định",
-        "description": "Mô tả điều quý vị muốn xây dựng. Think4Ever chuyển ý tưởng thành bản thiết kế có thể rà soát gồm vai trò, quy trình làm việc, quy tắc và tiêu chí nghiệm thu — sau đó xây dựng ứng dụng.",
         "promptLabel": "Quý vị muốn xây dựng gì?",
-        "placeholder": "Ứng dụng dịch vụ hiện trường nơi kỹ thuật viên nhận việc, ghi nhận linh kiện và đóng lệnh công việc",
-        "preparing": "Tuyệt vời — hệ thống đang chuẩn bị bản thiết kế. Hãy đăng ký để bắt đầu xây dựng.",
-        "required": "Vui lòng nhập nội dung muốn xây dựng."
+        "preparing": "Tuyệt vời — hệ thống đang chuẩn bị bản thiết kế. Hãy đăng ký để bắt đầu xây dựng."
       },
       "analyze": {
-        "eyebrow": "Mã nguồn → Thấu hiểu",
         "title": "Phân tích mã nguồn hiện có",
-        "description": "Đưa vào một dự án thực tế — URL GitHub công khai ngay bây giờ, hoặc tệp ZIP / kho lưu trữ đã kết nối sau khi đăng nhập. Chúng tôi nhập dự án và lập bản đồ hệ thống thành góc nhìn trực quan, có thể rà soát.",
         "promptLabel": "Mô tả vùng trọng tâm của dự án hoặc URL kho lưu trữ",
-        "placeholder": "Ví dụ: https://github.com/owner/repository hoặc mô tả các phần của codebase muốn hiểu và trực quan hóa...",
-        "preparing": "Tuyệt vời — hệ thống đang lập bản đồ kho lưu trữ. Hãy đăng ký để bắt đầu xây dựng.",
-        "required": "Vui lòng nhập vùng trọng tâm của dự án hoặc URL kho lưu trữ."
+        "preparing": "Tuyệt vời — hệ thống đang lập bản đồ kho lưu trữ. Hãy đăng ký để bắt đầu xây dựng."
       },
       "harden": {
-        "eyebrow": "Mã nguồn → Sẵn sàng cho production",
         "title": "Tăng cường bảo mật cho production",
-        "description": "Nhập codebase, lập bản đồ hệ thống, sau đó để các agent rà soát kiểm tra theo danh mục sẵn sàng cho production: bảo mật, cấu hình, độ tin cậy, dữ liệu, khả năng quan sát, triển khai và hơn thế nữa.",
         "promptLabel": "Mô tả các mối quan ngại cụ thể về bảo mật hoặc kiến trúc",
-        "placeholder": "Ví dụ: Danh mục kiểm tra về bảo mật, cấu hình, độ tin cậy, dữ liệu, khả năng quan sát và mức độ sẵn sàng triển khai...",
-        "preparing": "Tuyệt vời — hệ thống đang chuẩn bị báo cáo rà soát production. Hãy đăng ký để bắt đầu xây dựng.",
-        "required": "Vui lòng nhập mối quan ngại về bảo mật hoặc kiến trúc."
+        "preparing": "Tuyệt vời — hệ thống đang chuẩn bị báo cáo rà soát production. Hãy đăng ký để bắt đầu xây dựng."
       },
       "prototype": {
-        "eyebrow": "Ý tưởng → Nguyên mẫu hoạt động",
         "title": "Nguyên mẫu nhanh",
-        "description": "Mô tả ý tưởng và nhận ngay một nguyên mẫu hoạt động được xây dựng trực tiếp từ phía phát triển. Việc tăng cường bảo mật (hardening) cho production và thiết kế chuyên sâu hơn có thể thực hiện sau.",
         "promptLabel": "Nguyên mẫu cần thực hiện những gì?",
-        "placeholder": "Ứng dụng theo dõi thói quen với chuỗi ngày liên tục và màn hình tổng kết hằng tuần",
-        "preparing": "Tuyệt vời — hệ thống đang chuẩn bị nguyên mẫu. Hãy đăng ký để bắt đầu xây dựng.",
-        "required": "Vui lòng nhập chức năng của nguyên mẫu."
+        "preparing": "Tuyệt vời — hệ thống đang chuẩn bị nguyên mẫu. Hãy đăng ký để bắt đầu xây dựng."
+      }
+    }
+  },
+  "homeCustomers": {
+    "title": "Những đội ngũ thiết kế trước khi xây dựng",
+    "storyLabel": "Câu chuyện khách hàng {name}",
+    "link": "Xem câu chuyện khách hàng"
+  },
+  "homeWhy": {
+    "eyebrow": "Vì sao chọn Think4Ever",
+    "titleA": "Công cụ tạo ứng dụng AI",
+    "titleB": "thiết kế trước, dẫn dắt bởi đặc tả",
+    "titleC": ".",
+    "lede": "Hầu hết công cụ tạo ứng dụng AI lao từ một prompt thẳng sang code. Think4Ever thiết kế trước: bạn xem và duyệt đặc tả cùng kiến trúc trước khi bất cứ thứ gì được xây dựng. Không phải đường nhanh nhất tới bản demo. Vibe coding, làm cho đúng.",
+    "caption": "Công cụ tạo ứng dụng AI thông thường so với Think4Ever",
+    "area": "Khía cạnh",
+    "typical": "Công cụ tạo ứng dụng AI thông thường",
+    "ours": "Think4Ever",
+    "rows": {
+      "start": {
+        "label": "Điểm xuất phát",
+        "typical": "Prompt đi thẳng thành code.",
+        "ours": "Prompt trở thành bản thiết kế để bạn xem xét trước."
+      },
+      "spec": {
+        "label": "Đặc tả",
+        "typical": "Thất lạc đâu đó trong lịch sử trò chuyện.",
+        "ours": "Đặc tả bằng văn bản gồm yêu cầu, quy tắc và luồng mà bạn có thể đọc và chỉnh sửa."
+      },
+      "architecture": {
+        "label": "Kiến trúc",
+        "typical": "Mô hình chọn gì thì được nấy, ẩn trong code.",
+        "ours": "Được thiết kế có chủ đích, hiển thị rõ và do bạn quyết định."
+      },
+      "transparency": {
+        "label": "Minh bạch",
+        "typical": "Một chiếc hộp đen: bạn thấy kết quả, không thấy lý do.",
+        "ours": "Mọi quyết định đều hiển thị và truy ngược được về đặc tả."
+      },
+      "agents": {
+        "label": "Agent lập trình",
+        "typical": "Mỗi agent bắt đầu từ một mẩu hội thoại riêng.",
+        "ours": "Claude Code, Cursor và Codex đều làm việc từ cùng một bản thiết kế đã duyệt, như ngữ cảnh sống."
+      },
+      "changes": {
+        "label": "Thay đổi",
+        "typical": "Sửa một chỗ lặng lẽ làm hỏng chỗ khác.",
+        "ours": "Mỗi thay đổi được đối chiếu với những gì bạn đã duyệt trước khi được xây dựng."
+      }
+    }
+  },
+  "homeHow": {
+    "eyebrow": "Cách hoạt động",
+    "titleA": "Thiết kế trước.",
+    "titleB": "Rồi mới xây dựng.",
+    "lede": "Dẫn dắt bởi đặc tả từ prompt đầu tiên, và mọi bước đều hiển thị. Không có gì là hộp đen.",
+    "steps": {
+      "design": {
+        "title": "Thiết kế",
+        "text": "Mô tả một ý tưởng hoặc mang code của bạn đến. Think4Ever soạn đặc tả và kiến trúc thành một bản thiết kế sống duy nhất: bức tranh luôn cập nhật về cách ứng dụng của bạn hoạt động."
+      },
+      "review": {
+        "title": "Xem xét",
+        "text": "Bạn duyệt thiết kế trước khi có bất kỳ dòng code nào. Think4Ever đối chiếu mọi yêu cầu với các quy tắc bạn đã duyệt và đánh dấu xung đột."
+      },
+      "build": {
+        "title": "Xây dựng",
+        "text": "Code được xây dựng từ đặc tả đã duyệt, trong Think4Ever hoặc bởi agent lập trình của riêng bạn. Mỗi thay đổi cho thấy trước nó chạm vào đâu."
       }
     },
+    "map": {
+      "center": "Bản thiết kế",
+      "requirements": "Yêu cầu",
+      "rules": "Quy tắc nghiệp vụ",
+      "workflows": "Quy trình",
+      "architecture": "Kiến trúc",
+      "screens": "Màn hình"
+    },
+    "check": {
+      "label": "Kiểm tra tính nhất quán: xung đột",
+      "conflict": "“Hoàn tiền trong 60 ngày” vi phạm một quy tắc đã duyệt.",
+      "ruleLabel": "Quy tắc đã duyệt:",
+      "rule": "chỉ hoàn tiền trong 30 ngày kể từ ngày mua.",
+      "edit": "Sửa yêu cầu",
+      "update": "Cập nhật quy tắc"
+    },
+    "impact": {
+      "refund": "Chính sách hoàn tiền",
+      "refundType": "Quy tắc",
+      "payments": "API thanh toán",
+      "paymentsType": "Dịch vụ",
+      "ui": "Giao diện khách hàng",
+      "uiType": "Màn hình",
+      "tests": "Kiểm thử chấp nhận",
+      "testsType": "Kiểm thử",
+      "mcpClients": "Máy khách MCP"
+    },
+    "existing": {
+      "label": "Đã có code rồi?",
+      "legacy": {
+        "title": "Code cũ, không có thiết kế",
+        "text": "Tạo bản thiết kế còn thiếu từ chính code."
+      },
+      "migrate": {
+        "title": "Chuyển sang stack mới",
+        "text": "Dịch ngược thiết kế, rồi xây dựng lại bằng công nghệ hiện đại."
+      },
+      "harden": {
+        "title": "Tăng cường ứng dụng do AI tạo",
+        "text": "Chín hạng mục kiểm tra ngoài bảo mật: độ tin cậy, hiệu năng, kiểm thử và hơn thế nữa."
+      }
+    },
+    "context": {
+      "titleA": "Thiết kế của bạn trở thành",
+      "titleB": "ngữ cảnh sống",
+      "titleC": "cho các agent lập trình của bạn.",
+      "text": "Kết nối Claude Code, Cursor hoặc Codex với dự án của bạn qua máy chủ MCP của Think4Ever. Mọi agent đọc cùng một đặc tả đã duyệt thay vì đoán, và code của chúng quay về không gian làm việc Think4Ever của bạn.",
+      "step1A": "Tạo token trong",
+      "step1Menu": "MCP & Tools",
+      "step1B": ", rồi thêm máy chủ",
+      "step1C": "vào agent của bạn",
+      "step2": "Agent của bạn đọc dự án, khái niệm, tác vụ và tệp của nó",
+      "step3": "Code chảy ngược về, và một lần quét mới giữ thiết kế khớp với code"
+    },
+    "videos": {
+      "label": "Xem cách hoạt động",
+      "codeToDesign": "Code → Thiết kế",
+      "designToCode": "Thiết kế → Code",
+      "hardening": "Production Hardening",
+      "more": "Thêm video sản phẩm"
+    }
+  },
+  "homeBlueprint": {
+    "eyebrow": "Một thiết kế Think4Ever gồm những gì",
+    "titleA": "AI làm code trở nên rẻ.",
+    "titleB": "Nhưng không làm nó đúng.",
+    "lede": "Một thiết kế Think4Ever là bản thiết kế sống: bản ghi đã duyệt về những gì ứng dụng của bạn nên làm, không chỉ là mô tả những gì code đang làm.",
+    "groups": {
+      "intent": {
+        "title": "Ý định",
+        "items": ["Yêu cầu", "Sơ đồ khái niệm", "Kiến trúc chức năng"]
+      },
+      "behavior": {
+        "title": "Hành vi",
+        "items": ["Luồng nghiệp vụ", "Quy tắc nghiệp vụ", "Vai trò và quyền"]
+      },
+      "structure": {
+        "title": "Cấu trúc",
+        "items": ["Đối tượng dữ liệu", "Tích hợp và API", "Kiến trúc kỹ thuật"]
+      },
+      "experience": {
+        "title": "Trải nghiệm",
+        "items": ["Thiết kế giao diện"]
+      },
+      "delivery": {
+        "title": "Bàn giao",
+        "items": ["Tài liệu yêu cầu", "Lộ trình và kế hoạch xây dựng", "Báo cáo mức sẵn sàng cho production"]
+      }
+    },
+    "props": ["Đã duyệt, không chỉ được tạo ra", "Liên kết, nên bạn thấy tác động trước", "Sống theo cả hai chiều: từ ý định hoặc từ code"],
+    "link": "Đọc: Bản thiết kế sống như hệ thống ghi nhận chuẩn"
+  },
+  "homeBuilt": {
+    "eyebrow": "Xây dựng với Think4Ever",
+    "title": "Ứng dụng thật, được thiết kế trước khi xây dựng.",
+    "link": "Xem trưng bày",
+    "imageAlt": "Ảnh chụp màn hình ứng dụng {name}",
+    "apps": {
+      "luden": {
+        "meta": "Giáo dục · Mỹ Latinh",
+        "text": "Chụp ảnh bảng trắng và nhận một cuộc đua học tập bốn cấp độ, với gia sư AI chỉ gợi ý, không bao giờ đưa đáp án."
+      },
+      "plazo": {
+        "meta": "Y tế · Colombia",
+        "text": "Cho bệnh nhân biết công ty bảo hiểm y tế của họ còn trong thời hạn pháp lý hay không, và giúp viết đơn khiếu nại khi đã quá hạn."
+      },
+      "ruta-del-tramite": {
+        "meta": "Y tế · Colombia",
+        "text": "Hướng dẫn những người có thủ tục y tế bị kẹt: đang ở đâu, bước chính thức tiếp theo và hỗ trợ viết yêu cầu."
+      }
+    }
+  },
+  "homeClosing": {
+    "title": "Tải lên codebase mà bạn đang e ngại.",
+    "text": "Gói miễn phí với 500 tín dụng. Không cần thẻ tín dụng.",
+    "button": "Bắt đầu miễn phí"
+  },
+  "homeHero": {
+    "titleA": "Bạn muốn",
+    "titleB": "thiết kế và xây dựng",
+    "titleC": "gì?",
+    "lede": "Mô tả một ý tưởng hoặc mang code của bạn đến. Think4Ever lập bản đồ cách nó nên hoạt động, để đội ngũ và các agent AI của bạn xây đúng thứ cần xây.",
+    "ideaLabel": "Mô tả ý tưởng của bạn, hoặc dán liên kết GitHub",
+    "chipsLabel": "Chọn nơi bắt đầu",
+    "required": "Hãy kể sơ qua trước: một câu là đủ.",
+    "freePlan": "Gói miễn phí với 500 tín dụng",
     "noCard": "Không cần thẻ tín dụng",
-    "seoH1": "Think4Ever biến ý tưởng hoặc mã nguồn thành bản thiết kế sống.",
-    "seeHowItWorks": "Xem cách hoạt động",
-    "proofPre": "Các đội ngũ tại",
-    "proofAnd": "và",
-    "proofPost": "thiết kế trước khi xây dựng cùng Think4Ever.",
-    "proofLink": "Đọc câu chuyện của họ"
+    "haveAccount": "Đã có tài khoản?",
+    "signIn": "Đăng nhập",
+    "campaignLine": "Bạn đến từ Lovable hoặc Emergent? Nhận báo cáo mức sẵn sàng miễn phí",
+    "lovable": "Ứng dụng Lovable",
+    "emergent": "Ứng dụng Emergent",
+    "modes": {
+      "design": {
+        "chip": "Thiết kế từ ý định",
+        "chipShort": "Thiết kế từ ý định",
+        "button": "Bắt đầu xây dựng",
+        "placeholder": "Ứng dụng dịch vụ hiện trường nơi kỹ thuật viên nhận việc, ghi nhận linh kiện và đóng lệnh công việc"
+      },
+      "analyze": {
+        "chip": "Phân tích code hiện có",
+        "chipShort": "Phân tích code",
+        "button": "Phân tích code của tôi",
+        "placeholder": "Dán liên kết GitHub công khai, ví dụ https://github.com/your-org/your-app"
+      },
+      "harden": {
+        "chip": "Production Hardening",
+        "chipShort": "Tăng cường code",
+        "button": "Kiểm tra code của tôi",
+        "placeholder": "Dán liên kết GitHub và cho chúng tôi biết điều gì cần sẵn sàng cho production"
+      },
+      "prototype": {
+        "chip": "Nguyên mẫu nhanh",
+        "chipShort": "Nguyên mẫu nhanh",
+        "button": "Xây dựng nguyên mẫu",
+        "placeholder": "Trang đặt lịch cho studio yoga với các lớp học, lịch và thanh toán"
+      }
+    }
   },
   "nav": {
     "productionHardeningShort": "Kiểm tra và sửa mã do AI tạo",
@@ -196,131 +375,12 @@
     },
     "apps": "Ứng dụng",
     "whatsNew": "Có gì mới",
-    "whatsNewDesc": "Mọi tính năng mới, theo từng tháng."
+    "whatsNewDesc": "Mọi tính năng mới, theo từng tháng.",
+    "docsDesc": "Hướng dẫn cho mọi phần của Think4Ever.",
+    "showcaseDesc": "Ứng dụng thật được xây dựng với Think4Ever."
   },
   "hero": {
-    "eyebrow": "Mã nguồn kế thừa hoặc mã nguồn do AI tạo ra sẽ để lại những điểm mù không ai nhìn thấy.",
-    "titlePrefix": "Thấu hiểu hệ thống. ",
-    "titleHighlight": "Thay đổi đầy tự tin.",
-    "subtitle": "Phát triển theo đặc tả từ một bản thiết kế sống: biến một codebase thành bản đồ hệ thống dùng chung có thể rà soát chỉ trong vài phút, sau đó giữ mọi thay đổi đồng nhất với ý định kinh doanh.",
-    "intro": "Bản thiết kế sống là sơ đồ kiến trúc và đặc tả phần mềm của quý vị ở cùng một nơi. Nhóm của quý vị xem xét nó, và các agent lập trình xây dựng dựa trên nó. Đó là phát triển theo đặc tả: thống nhất hệ thống phải làm gì, rồi mới viết mã.",
-    "ctaPrimary": "Phân tích dự án →",
-    "ctaSecondary": "Xem bản demo ↗",
-    "micro": "Không cần thẻ tín dụng · Giữ nguyên các công cụ lập trình hiện có",
-    "cardOneBadge": "MÃ NGUỒN → THIẾT KẾ",
-    "cardOneTitle": "Thấu hiểu và trực quan hóa hệ thống.",
-    "cardOneRepoTag": "DỰ ÁN HIỆN CÓ",
-    "cardOneRepoName": "appointment-platform",
-    "cardOneBlueprintTag": "BẢN THIẾT KẾ SỐNG",
-    "cardOneBlueprintName": "Hệ thống được kết nối",
-    "cardTwoBadge": "THIẾT KẾ → MÃ NGUỒN",
-    "cardTwoTitle": "Phát triển theo đặc tả, trung thành với ý định kinh doanh.",
-    "cardTwoIntentTag": "MỤC TIÊU ĐÃ PHÊ DUYỆT",
-    "cardTwoIntentName": "Quy trình hoàn tiền luôn có thể rà soát và minh bạch với khách hàng.",
-    "cardTwoImplTag": "TRIỂN KHAI",
-    "cardTwoImplName": "Quy tắc, quy trình làm việc và tiêu chí nghiệm thu",
-    "cardTwoStatus": "✓ giữ vững mục tiêu",
-    "tabOne": "MÃ NGUỒN → THIẾT KẾ",
-    "tabTwo": "THIẾT KẾ → MÃ NGUỒN",
-    "cardOneFooter": "Bản đồ kho lưu trữ sống đồng bộ theo thời gian thực",
-    "cardTwoFooter": "Ý định đã phê duyệt được thực thi trước khi chạy mã nguồn",
-    "nodeBooking": "Đặt lịch",
-    "nodePayments": "Thanh toán",
-    "nodeRefundRule": "Quy tắc hoàn tiền",
-    "nodeUI": "UI",
-    "watchDemo": "Xem Demo"
-  },
-  "problem": {
-    "layerCode": "Mã nguồn",
-    "layerWorkflows": "Quy trình",
-    "layerDecisions": "Quyết định",
-    "eyebrow": "Khoảng trống ngữ cảnh",
-    "title": "AI viết mã nguồn nhanh hơn khả năng thấu hiểu của đội ngũ. Sau mỗi sprint,",
-    "card1Tag": "Ngữ cảnh bị đặt lại",
-    "card1Title": "Mỗi tác vụ đều bắt đầu từ các mảnh rời rạc",
-    "card1Desc": "Mỗi phiên agent chỉ tái dựng lại được một phần của hệ thống.",
-    "card2Tag": "Các đội ngũ nhìn thấy những bức tranh khác nhau",
-    "card2Title": "Tri thức nằm rải rác ở nhiều nơi",
-    "card2Desc": "Mã nguồn, quy trình làm việc và quyết định kinh doanh dần lệch khỏi nhau.",
-    "card3Tag": "Tác động xuất hiện muộn",
-    "card3Title": "Một thay đổi cục bộ trở thành thay đổi toàn hệ thống",
-    "card3Desc": "Một quyết định có thể làm thay đổi API, dữ liệu, quy trình làm việc, UI và kiểm thử.",
-    "titleHighlight": "khoảng trống ngày càng lớn."
-  },
-  "productModel": {
-    "eyebrow": "Bản thiết kế sống",
-    "title": "Một hệ thống.",
-    "subtitle": "Kiến trúc cho kỹ thuật. Quy trình làm việc cho vận hành. Quy tắc nghiệp vụ cho sản phẩm. Tất cả dựa trên một mô hình thống nhất bên dưới.",
-    "persp1Tag": "KỸ THUẬT",
-    "persp1Title": "Kiến trúc và các phụ thuộc",
-    "persp2Tag": "SẢN PHẨM",
-    "persp2Title": "Hành trình người dùng và quy tắc nghiệp vụ",
-    "persp3Tag": "VẬN HÀNH",
-    "persp3Title": "Quy trình làm việc và ngoại lệ",
-    "persp4Tag": "KIẾN TRÚC & DỮ LIỆU",
-    "persp4Title": "Dịch vụ, API và luồng thông tin",
-    "centerTag": "BẢN THIẾT KẾ SỐNG",
-    "centerTitle": "Ngữ cảnh dùng chung luôn gắn liền với hệ thống.",
-    "titleHighlight": "Mọi góc nhìn."
-,
-    "carousel": [
-      { "title": "Màn hình & điều hướng", "description": "Mọi màn hình của ứng dụng trên một bản đồ trực quan, kèm các đường điều hướng giữa chúng. Sau này nhấp vào bất kỳ màn hình nào để tinh chỉnh hoặc thiết kế giao diện." },
-      { "title": "Luồng nghiệp vụ", "description": "Các luồng từng bước cho thấy công việc di chuyển trong ứng dụng như thế nào (đặt chỗ, phê duyệt, chuyển cấp xử lý), để mọi người thống nhất quy trình trước khi xây dựng." },
-      { "title": "Đối tượng dữ liệu", "description": "Mô hình dữ liệu hoàn chỉnh: mỗi thực thể cùng các trường và mối quan hệ giữa các đối tượng. Sau này đây trở thành cơ sở dữ liệu thực tế." },
-      { "title": "Vai trò & quyền hạn", "description": "Ai được xem và làm gì: mỗi vai trò người dùng cùng quyền truy cập, được ánh xạ tới màn hình và hành động." },
-      { "title": "Quy tắc nghiệp vụ", "description": "Các chính sách và ràng buộc mà ứng dụng tự động áp dụng: xác thực, giới hạn, phép tính và điều kiện." },
-      { "title": "Tích hợp", "description": "Các hệ thống bên ngoài mà ứng dụng kết nối (thanh toán, email, nhắn tin, API bên thứ ba) và điểm kết nối của từng hệ thống." },
-      { "title": "Kiến trúc chức năng", "description": "Tài liệu tổng quan một poster về toàn bộ giải pháp, được tạo tự động ngay sau khi có concept và sẵn sàng chia sẻ với nhóm." },
-      { "title": "API endpoint", "description": "Hợp đồng dịch vụ: mỗi API endpoint với phương thức, đường dẫn, yêu cầu và phản hồi, là cầu nối giữa màn hình và dữ liệu." },
-      { "title": "Trạng thái & vòng đời", "description": "Cách các đối tượng chính chuyển giữa các trạng thái (một lượt đặt chỗ từ được yêu cầu, được xác nhận đến hoàn tất), cùng các chuyển đổi và người có thể kích hoạt." },
-      { "title": "Sự kiện & tác vụ", "description": "Bộ máy chạy ngầm: tác vụ theo lịch, thông báo và phản ứng theo sự kiện giúp ứng dụng vận hành mà không cần ai nhấp chuột." },
-      { "title": "Yêu cầu", "description": "Xác định các tính năng MVP (Sản phẩm khả thi tối thiểu) và vai trò người dùng." },
-      { "title": "Concept", "description": "Phân tách yêu cầu thành từng Khối concept riêng lẻ." },
-      { "title": "Thiết kế giao diện", "description": "Xem và tương tác với các thiết kế giao diện được tạo cho concept." },
-      { "title": "Tóm tắt concept", "description": "Cái nhìn tổng quan về hệ thống" },
-      { "title": "Môi trường & cấu hình", "description": "Các tham số môi trường và cấu hình của hệ thống" },
-      { "title": "Tài liệu phần mềm", "description": "Quản lý tài liệu yêu cầu cho dự án." },
-      { "title": "MCP: kết nối & công cụ", "description": "Kết nối các ứng dụng khách AI với nền tảng này qua Model Context Protocol" },
-      { "title": "MCP: công cụ & kiểm thử", "description": "Kết nối các ứng dụng khách AI với nền tảng này qua Model Context Protocol" },
-      { "title": "Bản đồ cấu trúc dự án", "description": "Cái nhìn toàn diện về toàn bộ dự án" }
-    ]
-  },
-  "values": {
-    "card1Tag": "Rõ ràng",
-    "card1Title": "Nhìn thấy cách toàn bộ hệ thống vận hành.",
-    "card1Desc": "Cung cấp cho từng vai trò đúng góc nhìn cần thiết, tất cả đều kết nối vào cùng một nguồn thấu hiểu thống nhất.",
-    "card2Tag": "Nhất quán",
-    "card2Title": "Giữ mọi thay đổi đúng với ý định ban đầu.",
-    "card2Desc": "Đối chiếu phần triển khai đề xuất với các quy tắc nghiệp vụ đã phê duyệt và thấy trước tác động trên toàn hệ thống.",
-    "card3Tag": "Kiểm soát",
-    "card3Title": "Chủ động chọn cách công việc được thực hiện.",
-    "card3Desc": "Duy trì ngữ cảnh đã rà soát nhất quán giữa các công cụ lập trình, mô hình và môi trường thực thi.",
-    "compatTitle": "Giữ nguyên công cụ lập trình của quý vị.",
-    "compatDesc": "Chia sẻ cùng một ngữ cảnh đã rà soát với Claude Code, Codex, Cursor, Windsurf và các máy khách MCP khác."
-  },
-  "coherence": {
-    "eyebrow": "Tính nhất quán trong thực tế",
-    "titlePrefix": "Phê duyệt ý định. ",
-    "titleHighlight": "Thấy tác động trước khi thực thi.",
-    "subtitle": "Phát hiện khi một thay đổi đề xuất xung đột với quy tắc đã phê duyệt—và thấy những phần khác bị ảnh hưởng.",
-    "approvedTag": "Ý ĐỊNH KINH DOANH ĐÃ PHÊ DUYỆT",
-    "approvedTitle": "Chỉ giao đơn hàng sau khi thanh toán được xác nhận.",
-    "approvedDesc": "",
-    "proposedTag": "TRIỂN KHAI ĐỀ XUẤT",
-    "proposedTitle": "Giải phóng đơn hàng để giao ngay khi hoàn tất bước thanh toán.",
-    "proposedDesc": "",
-    "alertTag": "KIỂM TRA TÍNH NHẤT QUÁN",
-    "alertTitle": "Thay đổi này xung đột với ý định đã phê duyệt.",
-    "alertDesc": "Hãy giải quyết quyết định này trước khi thực thi.",
-    "impactTag": "TÁC ĐỘNG THAY ĐỔI",
-    "impactTitle": "Các phần bị ảnh hưởng bởi thay đổi này",
-    "nodes": [
-      "Chính sách hoàn tiền",
-      "API thanh toán",
-      "Giao diện khách hàng",
-      "Thông báo",
-      "Kiểm thử nghiệm thu"
-    ]
+    "intro": "Bản thiết kế sống là sơ đồ kiến trúc và đặc tả phần mềm của quý vị ở cùng một nơi. Nhóm của quý vị xem xét nó, và các agent lập trình xây dựng dựa trên nó. Đó là phát triển theo đặc tả: thống nhất hệ thống phải làm gì, rồi mới viết mã."
   },
   "persistent": {
     "eyebrow": "Ngữ cảnh bền vững cho con người và agent",
@@ -341,14 +401,6 @@
     "step3Desc": "Xây dựng ngay trong Think4Ever hoặc đưa ngữ cảnh đã phê duyệt sang agent lập trình.",
     "titleHighlight": "thay đổi."
   },
-  "demo": {
-    "eyebrow": "Xem sản phẩm",
-    "title": "Theo dõi Think4Ever vận hành theo",
-    "subtitle": "Xem một dự án hiện có trở thành mô hình hệ thống có thể kiểm tra, sau đó xem ý định hệ thống đã rà soát dẫn dắt quá trình triển khai.",
-    "btnCodeToDesign": "Mã nguồn → Thiết kế",
-    "btnDesignToCode": "Thiết kế → Mã nguồn",
-    "titleHighlight": "cả hai chiều."
-  },
   "cta": {
     "title": "Tải lên codebase khiến quý vị e ngại nhất.",
     "subtitle": "Chỉ trong vài phút, quý vị sẽ thấy hệ thống thực sự vận hành ra sao—và mọi thay đổi sẽ chạm đến những phần nào.",
@@ -361,7 +413,9 @@
     "contact": "Liên hệ",
     "faq": "Câu hỏi thường gặp",
     "trust": "Tin cậy & Bảo mật",
-    "copyright": "© 2026 Think4Ever™"
+    "copyright": "© 2026 Think4Ever™",
+    "tagline": "Thiết kế cho đúng trước khi xây dựng.",
+    "trademark": "Lovable và Emergent là nhãn hiệu của các chủ sở hữu tương ứng. Think4Ever không liên kết với, không được bảo trợ hay tài trợ bởi họ."
   },
   "howItWorksPage": {
     "heroEyebrow": "Cách hoạt động",
@@ -1814,42 +1868,6 @@
       }
     }
   },
-  "contextGap": {
-    "eyebrow": "Khoảng trống ngữ cảnh",
-    "titleBefore": "AI viết mã nguồn nhanh hơn khả năng",
-    "titleHighlight": "thấu hiểu",
-    "titleAfter": " của đội ngũ.",
-    "caption": "So sánh làm việc khi thiếu bản đồ hệ thống dùng chung và khi làm việc trên Think4Ever",
-    "area": "Khía cạnh",
-    "withoutTitle": "Khi thiếu bản đồ dùng chung",
-    "withTitle": "Khi dùng Think4Ever",
-    "compareShow": "So sánh với cách làm việc thiếu bản đồ dùng chung",
-    "compareHide": "Ẩn bảng so sánh",
-    "rows": {
-      "context": {
-        "label": "Ngữ cảnh",
-        "without": "Mỗi tác vụ đều bắt đầu từ các mảnh rời rạc. Mỗi agent nhận một lát cắt khác nhau của hệ thống.",
-        "with": "Mọi agent lập trình đều nhận cùng một ngữ cảnh hệ thống đã được rà soát."
-      },
-      "knowledge": {
-        "label": "Tri thức",
-        "without": "Mã nguồn, quy trình làm việc và quyết định kinh doanh nằm ở các nơi khác nhau và dần lệch pha.",
-        "with": "Một mô hình kết nối thống nhất gồm yêu cầu, quy tắc, luồng nghiệp vụ và kiến trúc."
-      },
-      "changes": {
-        "label": "Thay đổi",
-        "without": "Một thay đổi cục bộ âm thầm trở thành thay đổi toàn hệ thống.",
-        "with": "Thấy rõ tác động trước khi bất kỳ phần nào được thực thi."
-      },
-      "tools": {
-        "label": "Công cụ",
-        "without": "Quý vị phải giải thích lại sản phẩm cho từng agent và từng thành viên mới.",
-        "with": "Giữ nguyên các công cụ lập trình. Claude Code, Cursor, Codex và các công cụ khác cùng đọc chung một bản thiết kế."
-      }
-    },
-    "cta": "Bắt đầu miễn phí",
-    "note": "Gói miễn phí với 500 credit. Không cần thẻ tín dụng."
-  },
   "whatsNewPage": {
     "metaTitle": "Có gì mới trong Think4Ever | Think4Ever",
     "metaDesc": "Mọi tính năng Think4Ever đã ra mắt từ tháng 9/2025 theo từng tháng: 202 tính năng mới hỗ trợ lập kế hoạch, thiết kế, xây dựng và chia sẻ phần mềm cùng AI.",
@@ -1895,6 +1913,16 @@
     "ariaLabel": "Cập nhật mới nhất từ Think4Ever",
     "items": [
       {
+        "tag": "Miễn phí",
+        "text": "Xây dựng trên **Lovable**? Nhận báo cáo mức sẵn sàng cho production miễn phí",
+        "campaign": "lovable"
+      },
+      {
+        "tag": "Miễn phí",
+        "text": "Xây dựng trên **Emergent**? Nhận báo cáo mức sẵn sàng cho production miễn phí",
+        "campaign": "emergent"
+      },
+      {
         "tag": "Chuyển đổi",
         "text": "Think4Ever hiện hỗ trợ chuyển đổi dễ dàng các ứng dụng **Anything**",
         "link": "/tutorials/move-your-anything-app-to-think4ever/"
@@ -1926,29 +1954,7 @@
     ]
   },
   "reviewedHandoff": {
-    "customersLink": "Xem cách YogiFi và Insignian Homes xây dựng từ một thiết kế đã được duyệt",
-    "eyebrow": "Chào mừng đến với Think4Ever",
-    "title": "Quý vị cần thấu hiểu",
-    "titleHighlight": "hay thay đổi điều gì?",
-    "subtitle": "Chọn lộ trình nhanh nhất để có góc nhìn hệ thống hữu ích. Quý vị có thể chuyển lộ trình bất cứ lúc nào.",
-    "recommended": "Đề xuất",
-    "steps": [
-      {
-        "category": "MÃ NGUỒN → THẤU HIỂU",
-        "title": "Phân tích mã nguồn hiện có",
-        "desc": "Biến một dự án thành bản đồ hệ thống trực quan và có thể rà soát."
-      },
-      {
-        "category": "MÃ NGUỒN → SẴN SÀNG PRODUCTION",
-        "title": "Tăng cường bảo mật cho production",
-        "desc": "Nhập codebase, lập bản đồ hệ thống, sau đó để các agent rà soát kiểm tra theo danh mục sẵn sàng cho production: bảo mật, cấu hình, độ tin cậy, dữ liệu, khả năng quan sát, triển khai và hơn thế nữa."
-      },
-      {
-        "category": "Ý ĐỊNH → THIẾT KẾ HỆ THỐNG",
-        "title": "Thiết kế từ ý định",
-        "desc": "Định nghĩa những điều phải đúng và rà soát hệ thống trước khi triển khai."
-      }
-    ]
+    "customersLink": "Xem cách YogiFi và Insignian Homes xây dựng từ một thiết kế đã được duyệt"
   },
   "marketplace": {
     "hero": {

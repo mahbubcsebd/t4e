@@ -1,79 +1,32 @@
 {
   "portalStart": {
-    "startHere": "ZAPOČNITE OVDJE",
-    "titleA": "Što želite",
-    "titleB": "izgraditi?",
-    "subMobile": "Opišite to. Mi to osmislimo, a zatim izgradimo.",
-    "subDesktop": "Odaberite put, recite nam nešto o sebi i registrirajte se – vaš radni prostor otvara se na tom koraku, spreman za rad.",
-    "signup": "Nastavi i registriraj se",
-    "haveAccount": "Već imam račun",
-    "haveAccountShort": "Već imate račun?",
-    "signIn": "Prijava",
     "installApp": "Ili instalirajte aplikaciju",
-    "send": "Izradi moj nacrt",
-    "orSignUp": "ili se besplatno registrirajte putem",
-    "google": "Google",
-    "email": "E-pošta",
     "finePre": "Nastavkom prihvaćate",
     "terms": "Uvjete korištenja",
     "finePost": "i",
     "privacy": "Politiku privatnosti",
-    "perk": "Besplatan plan s 500 kredita",
-    "compactLine": "Besplatan plan s 500 kredita · Bez kreditne kartice · Koriste ga EY, YogiFi i Insignian Homes",
-    "phrases": {
-      "p1": "Osmislite svoj sustav",
-      "p2": "Generirajte svoj UX/UI",
-      "p3": "Mapirajte svoj kod",
-      "p4": "Živi nacrt",
-      "p5": "Gradite uz svoj AI",
-      "p6": "Provjerite svoj kod"
-    },
-    "modeLabel": "Način izrade",
     "modes": {
       "design": {
-        "eyebrow": "Namjera → Dizajn sustava",
         "title": "Dizajn od namjere",
-        "description": "Opišite što želite izgraditi. Think4Ever to pretvara u nacrt uloga, tijekova rada, pravila i kriterija prihvaćanja koji se može pregledati – a zatim ga izgrađuje.",
         "promptLabel": "Što želite izgraditi?",
-        "placeholder": "Aplikacija za terenski servis u kojoj tehničari primaju zadatke, bilježe dijelove i zatvaraju radne naloge",
-        "preparing": "Odlično – pripremamo vaš nacrt. Registrirajte se i izgradimo ga.",
-        "required": "Polje „Što želite izgraditi” je obavezno."
+        "preparing": "Odlično – pripremamo vaš nacrt. Registrirajte se i izgradimo ga."
       },
       "analyze": {
-        "eyebrow": "Kod → Razumijevanje",
         "title": "Analiza postojećeg koda",
-        "description": "Donesite stvarni projekt – javni GitHub URL odmah, ili ZIP / povezani repozitorij nakon prijave. Uvozimo ga i mapiramo sustav u vizualni prikaz koji se može pregledati.",
         "promptLabel": "Opišite područja fokusa projekta ili URL repozitorija",
-        "placeholder": "npr. https://github.com/owner/repository ili opišite dijelove baze koda koje želite razumjeti i vizualizirati...",
-        "preparing": "Odlično – mapiramo vaš repozitorij. Registrirajte se i izgradimo ga.",
-        "required": "Područja fokusa projekta ili URL repozitorija su obavezni."
+        "preparing": "Odlično – mapiramo vaš repozitorij. Registrirajte se i izgradimo ga."
       },
       "harden": {
-        "eyebrow": "Kod → Spreman za produkciju",
         "title": "Jačanje sigurnosti za produkciju",
-        "description": "Uvezite svoju bazu koda, mapirajte sustav, a zatim ga agenti recenzenti provjeravaju prema kontrolnom popisu spremnosti za produkciju: sigurnost, konfiguracija, pouzdanost, podaci, observabilnost, implementacija i više.",
         "promptLabel": "Opišite konkretne sigurnosne ili arhitekturne zabrinutosti",
-        "placeholder": "npr. Kontrolni popis provjere za sigurnost, konfiguraciju, pouzdanost, podatke, observabilnost i spremnost za implementaciju...",
-        "preparing": "Odlično – pripremamo vaš pregled za produkciju. Registrirajte se i izgradimo ga.",
-        "required": "Sigurnosne ili arhitekturne zabrinutosti su obavezne."
+        "preparing": "Odlično – pripremamo vaš pregled za produkciju. Registrirajte se i izgradimo ga."
       },
       "prototype": {
-        "eyebrow": "Ideja → Radni prototip",
         "title": "Brzi prototip",
-        "description": "Opišite ideju i dobijte radni prototip izgrađen izravno sa strane razvoja. Jačanje sigurnosti za produkciju i dublji dizajn mogu uslijediti kasnije.",
         "promptLabel": "Što prototip treba raditi?",
-        "placeholder": "Praćenje navika s dnevnim nizovima i ekranom tjednog pregleda",
-        "preparing": "Odlično – pripremamo vaš prototip. Registrirajte se i izgradimo ga.",
-        "required": "Opis onoga što prototip treba raditi je obavezan."
+        "preparing": "Odlično – pripremamo vaš prototip. Registrirajte se i izgradimo ga."
       }
-    },
-    "noCard": "Bez kreditne kartice",
-    "seoH1": "Think4Ever pretvara vašu ideju ili vaš kod u živi nacrt.",
-    "seeHowItWorks": "Pogledajte kako radi",
-    "proofPre": "Timovi u tvrtkama",
-    "proofAnd": "i",
-    "proofPost": "prvo osmišljavaju, a tek onda grade uz Think4Ever.",
-    "proofLink": "Pročitajte njihove priče"
+    }
   },
   "nav": {
     "productionHardeningShort": "Provjerite i ispravite kod koji je generirala umjetna inteligencija",
@@ -199,128 +152,7 @@
     "whatsNewDesc": "Svaka nova značajka, mjesec po mjesec."
   },
   "hero": {
-    "eyebrow": "Naslijeđeni ili AI-generirani kod stvara slijepe točke koje nitko ne vidi.",
-    "titlePrefix": "Razumite sustav. ",
-    "titleHighlight": "Mijenjajte ga s povjerenjem.",
-    "subtitle": "Pretvorite bazu koda u zajedničku, pregledivu kartu sustava u nekoliko minuta – a zatim svaku promjenu držite usklađenom s poslovnom namjerom.",
-    "intro": "Živi nacrt je arhitektonski dijagram i specifikacija vašeg softvera na jednom mjestu. Vaš tim ga pregledava, a agenti za kodiranje grade na temelju njega. To je razvoj vođen specifikacijama: dogovorite što sustav mora raditi, pa tek onda napišite kod.",
-    "ctaPrimary": "Analizirajte projekt →",
-    "ctaSecondary": "Pogledajte demo ↗",
-    "micro": "Bez kreditne kartice · Zadržite svoje postojeće alate za kodiranje",
-    "cardOneBadge": "KOD → DIZAJN",
-    "cardOneTitle": "Razumite i vizualizirajte svoj sustav.",
-    "cardOneRepoTag": "POSTOJEĆI PROJEKT",
-    "cardOneRepoName": "appointment-platform",
-    "cardOneBlueprintTag": "ŽIVI NACRT",
-    "cardOneBlueprintName": "Povezani sustav",
-    "cardTwoBadge": "DIZAJN → KOD",
-    "cardTwoTitle": "Razvoj vođen specifikacijama, vjeran poslovnoj namjeri.",
-    "cardTwoIntentTag": "ODOBRENI CILJ",
-    "cardTwoIntentName": "Povrati ostaju provjerljivi i vidljivi kupcu.",
-    "cardTwoImplTag": "IMPLEMENTACIJA",
-    "cardTwoImplName": "Pravilo, tijek rada i kriteriji prihvaćanja",
-    "cardTwoStatus": "✓ cilj sačuvan",
-    "tabOne": "KOD → DIZAJN",
-    "tabTwo": "DIZAJN → KOD",
-    "cardOneFooter": "Živa karta repozitorija sinkronizirana u stvarnom vremenu",
-    "cardTwoFooter": "Odobrena namjera provodi se prije izvršenja koda",
-    "nodeBooking": "Rezervacija",
-    "nodePayments": "Plaćanja",
-    "nodeRefundRule": "Pravilo povrata",
-    "nodeUI": "UI",
-    "watchDemo": "Pogledajte demo"
-  },
-  "problem": {
-    "layerCode": "Kod",
-    "layerWorkflows": "Radni tokovi",
-    "layerDecisions": "Odluke",
-    "eyebrow": "Jaz u kontekstu",
-    "title": "AI piše kod brže nego što ga vaš tim može razumjeti. Sa svakim sprintom",
-    "card1Tag": "Resetiranje konteksta",
-    "card1Title": "Svaki zadatak počinje od fragmenata",
-    "card1Desc": "Svaka sesija agenta rekonstruira samo dio sustava.",
-    "card2Tag": "Timovi vide različite slike",
-    "card2Title": "Znanje živi na različitim mjestima",
-    "card2Desc": "Kod, tijekovi rada i poslovne odluke međusobno se udaljavaju.",
-    "card3Tag": "Utjecaj se pokaže kasno",
-    "card3Title": "Lokalna promjena postaje promjena sustava",
-    "card3Desc": "Jedna odluka može promijeniti API-je, podatke, tijekove rada, UI i testove.",
-    "titleHighlight": "jaz raste."
-  },
-  "productModel": {
-    "eyebrow": "Živi nacrt",
-    "title": "Jedan sustav.",
-    "subtitle": "Arhitektura za inženjering. Tijekovi rada za operacije. Poslovna pravila za proizvod. Jedan povezan model ispod svega.",
-    "persp1Tag": "INŽENJERING",
-    "persp1Title": "Arhitektura i ovisnosti",
-    "persp2Tag": "PROIZVOD",
-    "persp2Title": "Korisnička putovanja i poslovna pravila",
-    "persp3Tag": "OPERACIJE",
-    "persp3Title": "Tijekovi rada i iznimke",
-    "persp4Tag": "ARHITEKTURA I PODACI",
-    "persp4Title": "Servisi, API-ji i tokovi informacija",
-    "centerTag": "ŽIVI NACRT",
-    "centerTitle": "Zajednički kontekst koji ostaje uz sustav.",
-    "titleHighlight": "Svaka perspektiva."
-,
-    "carousel": [
-      { "title": "Zasloni i navigacija", "description": "Svi zasloni vaše aplikacije na jednoj vizualnoj karti, s putovima navigacije među njima. Kasnije kliknite bilo koji zaslon kako biste ga doradili ili oblikovali njegovo sučelje." },
-      { "title": "Poslovni tokovi", "description": "Tokovi korak po korak koji prikazuju kako se posao kreće kroz vašu aplikaciju (rezervacije, odobrenja, eskalacije), kako bi se svi složili oko procesa prije izrade." },
-      { "title": "Podatkovni objekti", "description": "Vaš cjelovit podatkovni model: svaki entitet sa svojim poljima i odnosima među objektima. Kasnije postaje stvarna baza podataka." },
-      { "title": "Uloge i dopuštenja", "description": "Tko što može vidjeti i raditi: svaka korisnička uloga sa svojim pravima pristupa, povezana sa zaslonima i radnjama." },
-      { "title": "Poslovna pravila", "description": "Pravila i ograničenja koja vaša aplikacija automatski primjenjuje: provjere, ograničenja, izračuni i uvjeti." },
-      { "title": "Integracije", "description": "Vanjski sustavi s kojima vaša aplikacija komunicira (plaćanja, e-pošta, poruke, API-ji trećih strana) i mjesto na kojem se svaki povezuje." },
-      { "title": "Funkcionalna arhitektura", "description": "Pregledni dokument cijelog rješenja na jednom posteru, automatski izrađen odmah nakon vašeg koncepta i spreman za dijeljenje s timom." },
-      { "title": "API krajnje točke", "description": "Ugovor usluge: svaka API krajnja točka s metodom, putanjom, zahtjevom i odgovorom, most između vaših zaslona i podataka." },
-      { "title": "Stanja i životni ciklus", "description": "Kako ključni objekti prelaze iz stanja u stanje (rezervacija od zatražene preko potvrđene do dovršene), s prijelazima i onima koji ih mogu pokrenuti." },
-      { "title": "Događaji i zadaci", "description": "Mehanizam u pozadini: zakazani zadaci, obavijesti i reakcije na događaje koji održavaju aplikaciju u radu bez ičijeg klika." },
-      { "title": "Zahtjevi", "description": "Definirajte značajke svog MVP-a (minimalno održivog proizvoda) i korisničke uloge." },
-      { "title": "Koncept", "description": "Razlaže vaše zahtjeve na pojedinačne blokove koncepta." },
-      { "title": "Dizajn sučelja", "description": "Pregledajte i isprobajte generirane dizajne sučelja za svoje koncepte." },
-      { "title": "Sažetak koncepta", "description": "Pregled sustava na visokoj razini" },
-      { "title": "Okruženje i konfiguracija", "description": "Parametri okruženja i konfiguracije sustava" },
-      { "title": "Softverska dokumentacija", "description": "Upravljajte dokumentacijom zahtjeva za svoj projekt." },
-      { "title": "MCP: povezivanje i alati", "description": "Povežite AI klijente s ovom platformom putem Model Context Protocola" },
-      { "title": "MCP: alati i testiranje", "description": "Povežite AI klijente s ovom platformom putem Model Context Protocola" },
-      { "title": "Karta strukture projekta", "description": "Cjelovit pogled na cijeli projekt" }
-    ]
-  },
-  "values": {
-    "card1Tag": "Jasnoća",
-    "card1Title": "Vidite kako radi cijeli sustav.",
-    "card1Desc": "Dajte svakoj ulozi prikaz koji joj treba, povezan s istim izvorom razumijevanja.",
-    "card2Tag": "Koherentnost",
-    "card2Title": "Svaku promjenu držite vjernom namjeri.",
-    "card2Desc": "Usporedite predloženu implementaciju s odobrenim poslovnim pravilima i vidite njezin utjecaj na cijeli sustav.",
-    "card3Tag": "Kontrola",
-    "card3Title": "Odaberite kako se posao obavlja.",
-    "card3Desc": "Održavajte pregledani kontekst dosljednim kroz alate za kodiranje, modele i izvršna okruženja.",
-    "compatTitle": "Zadržite svoje alate za kodiranje.",
-    "compatDesc": "Dijelite isti pregledani kontekst s Claude Codeom, Codexom, Cursorom, Windsurfom i drugim MCP klijentima."
-  },
-  "coherence": {
-    "eyebrow": "Koherentnost na djelu",
-    "titlePrefix": "Odobrite namjeru. ",
-    "titleHighlight": "Vidite utjecaj prije izvršenja.",
-    "subtitle": "Vidite kada predložena promjena proturječi odobrenom pravilu – i na što još utječe.",
-    "approvedTag": "ODOBRENA POSLOVNA NAMJERA",
-    "approvedTitle": "Otpremite narudžbe tek nakon potvrde plaćanja.",
-    "approvedDesc": "",
-    "proposedTag": "PREDLOŽENA IMPLEMENTACIJA",
-    "proposedTitle": "Pustite narudžbe na otpremu čim završi naplata.",
-    "proposedDesc": "",
-    "alertTag": "PROVJERA KOHERENTNOSTI",
-    "alertTitle": "Ova promjena proturječi odobrenoj namjeri.",
-    "alertDesc": "Riješite odluku prije izvršenja.",
-    "impactTag": "UTJECAJ PROMJENE",
-    "impactTitle": "Na što ova promjena utječe",
-    "nodes": [
-      "Politika povrata",
-      "API za plaćanja",
-      "Korisničko sučelje",
-      "Obavijesti",
-      "Testovi prihvaćanja"
-    ]
+    "intro": "Živi nacrt je arhitektonski dijagram i specifikacija vašeg softvera na jednom mjestu. Vaš tim ga pregledava, a agenti za kodiranje grade na temelju njega. To je razvoj vođen specifikacijama: dogovorite što sustav mora raditi, pa tek onda napišite kod."
   },
   "persistent": {
     "eyebrow": "Trajni kontekst za ljude i agente",
@@ -340,14 +172,6 @@
     "step3Title": "Promijenite",
     "step3Desc": "Gradite u Think4Everu ili prenesite odobreni kontekst u svog agenta za kodiranje.",
     "titleHighlight": "Promijenite."
-  },
-  "demo": {
-    "eyebrow": "Pogledajte proizvod",
-    "title": "Pogledajte kako Think4Ever radi u",
-    "subtitle": "Pogledajte kako postojeći projekt postaje model sustava koji se može istražiti, a zatim kako pregledana namjera sustava vodi implementaciju.",
-    "btnCodeToDesign": "Kod → Dizajn",
-    "btnDesignToCode": "Dizajn → Kod",
-    "titleHighlight": "oba smjera."
   },
   "cta": {
     "title": "Učitajte bazu koda koje se bojite.",
@@ -1814,42 +1638,6 @@
       }
     }
   },
-  "contextGap": {
-    "eyebrow": "Jaz u kontekstu",
-    "titleBefore": "AI piše kod brže nego što ga vaš tim može",
-    "titleHighlight": "razumjeti",
-    "titleAfter": ".",
-    "caption": "Rad bez zajedničke karte sustava u usporedbi s radom u Think4Everu",
-    "area": "Područje",
-    "withoutTitle": "Bez zajedničke karte",
-    "withTitle": "S Think4Everom",
-    "compareShow": "Usporedite s radom bez zajedničke karte",
-    "compareHide": "Sakrij usporedbu",
-    "rows": {
-      "context": {
-        "label": "Kontekst",
-        "without": "Svaki zadatak počinje od fragmenata. Svaki agent dobiva drugačiji dio sustava.",
-        "with": "Svaki agent za kodiranje dobiva isti pregledani kontekst sustava."
-      },
-      "knowledge": {
-        "label": "Znanje",
-        "without": "Kod, tijekovi rada i poslovne odluke žive na različitim mjestima i razilaze se.",
-        "with": "Jedan povezan model zahtjeva, pravila, tijekova i arhitekture."
-      },
-      "changes": {
-        "label": "Promjene",
-        "without": "Lokalna promjena neprimjetno postaje promjena sustava.",
-        "with": "Vidite utjecaj prije nego što se išta izvrši."
-      },
-      "tools": {
-        "label": "Alati",
-        "without": "Svakom agentu i svakom novom kolegi iznova objašnjavate proizvod.",
-        "with": "Zadržite svoje alate za kodiranje. Claude Code, Cursor, Codex i drugi čitaju isti nacrt."
-      }
-    },
-    "cta": "Počnite besplatno",
-    "note": "Besplatan plan s 500 kredita. Bez kreditne kartice."
-  },
   "whatsNewPage": {
     "metaTitle": "Što je novo u Think4Ever | Think4Ever",
     "metaDesc": "Sve što je Think4Ever naučio od rujna 2025., mjesec po mjesec: 202 nove značajke za planiranje, dizajn, izradu i dijeljenje softvera uz AI.",
@@ -1926,29 +1714,7 @@
     ]
   },
   "reviewedHandoff": {
-    "customersLink": "Pogledajte kako su YogiFi i Insignian Homes gradili iz odobrenog dizajna",
-    "eyebrow": "Dobro došli u Think4Ever",
-    "title": "Što trebate razumjeti",
-    "titleHighlight": "ili promijeniti?",
-    "subtitle": "Odaberite najbrži put do korisnog prikaza sustava. Put možete promijeniti kasnije.",
-    "recommended": "Preporučeno",
-    "steps": [
-      {
-        "category": "KOD → RAZUMIJEVANJE",
-        "title": "Analizirajte postojeći kod",
-        "desc": "Pretvorite projekt u vizualnu kartu sustava koja se može pregledati."
-      },
-      {
-        "category": "KOD → SPREMAN ZA PRODUKCIJU",
-        "title": "Jačanje sigurnosti za produkciju",
-        "desc": "Uvezite svoju bazu koda, mapirajte sustav, a zatim agenti recenzenti provjeravaju prema kontrolnom popisu spremnosti za produkciju: sigurnost, konfiguracija, pouzdanost, podaci, observabilnost, implementacija i više."
-      },
-      {
-        "category": "NAMJERA → DIZAJN SUSTAVA",
-        "title": "Dizajn od namjere",
-        "desc": "Definirajte što mora biti istina i pregledajte sustav prije implementacije."
-      }
-    ]
+    "customersLink": "Pogledajte kako su YogiFi i Insignian Homes gradili iz odobrenog dizajna"
   },
   "marketplace": {
     "hero": {

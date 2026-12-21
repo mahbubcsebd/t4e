@@ -1,79 +1,258 @@
 {
   "portalStart": {
-    "startHere": "ÎNCEPEȚI AICI",
-    "titleA": "Ce doriți să",
-    "titleB": "construiți?",
-    "subMobile": "Descrieți ideea. Noi o proiectăm, apoi o construim.",
-    "subDesktop": "Alegeți un traseu, spuneți-ne câteva lucruri și creați un cont — spațiul de lucru se deschide direct la acel pas, gata de lucru.",
-    "signup": "Continuați și creați cont",
-    "haveAccount": "Am deja un cont",
-    "haveAccountShort": "Aveți deja un cont?",
-    "signIn": "Autentificare",
     "installApp": "Sau instalați aplicația",
-    "send": "Creați-mi blueprintul",
-    "orSignUp": "sau creați cont gratuit cu",
-    "google": "Google",
-    "email": "E-mail",
     "finePre": "Continuând, acceptați",
     "terms": "Termenii",
     "finePost": "și",
     "privacy": "Politica de confidențialitate",
-    "perk": "Plan gratuit cu 500 de credite",
-    "compactLine": "Plan gratuit cu 500 de credite · Fără card bancar · Folosit de EY, YogiFi și Insignian Homes",
-    "phrases": {
-      "p1": "Proiectați-vă sistemul",
-      "p2": "Generați-vă UX/UI-ul",
-      "p3": "Cartografiați-vă codul",
-      "p4": "Blueprint viu",
-      "p5": "Construiți cu AI-ul dumneavoastră",
-      "p6": "Auditați-vă codul"
-    },
-    "modeLabel": "Mod de construire",
     "modes": {
       "design": {
-        "eyebrow": "Intenție → Proiectarea sistemului",
         "title": "Proiectați pornind de la intenție",
-        "description": "Descrieți ce doriți să construiți. Think4Ever îl transformă într-un blueprint ușor de revizuit, cu roluri, fluxuri de lucru, reguli și criterii de acceptare — apoi îl construiește.",
         "promptLabel": "Ce doriți să construiți?",
-        "placeholder": "O aplicație de service în teren în care tehnicienii primesc lucrări, înregistrează piesele și închid comenzile de lucru",
-        "preparing": "Excelent — vă pregătim blueprintul. Creați un cont și hai să-l construim.",
-        "required": "Câmpul „Ce doriți să construiți” este obligatoriu."
+        "preparing": "Excelent — vă pregătim blueprintul. Creați un cont și hai să-l construim."
       },
       "analyze": {
-        "eyebrow": "Cod → Înțelegere",
         "title": "Analizați codul existent",
-        "description": "Aduceți un proiect real — acum, un URL public de GitHub; după autentificare, un ZIP sau un repository conectat. Îl importăm și cartografiem sistemul într-o vizualizare clară, ușor de revizuit.",
         "promptLabel": "Descrieți zonele de interes ale proiectului sau URL-ul repository-ului",
-        "placeholder": "ex. https://github.com/owner/repository sau descrieți părțile din codebase pe care doriți să le înțelegeți și să le vizualizați...",
-        "preparing": "Excelent — vă cartografiem repository-ul. Creați un cont și hai să construim.",
-        "required": "Zonele de interes ale proiectului sau URL-ul repository-ului sunt obligatorii."
+        "preparing": "Excelent — vă cartografiem repository-ul. Creați un cont și hai să construim."
       },
       "harden": {
-        "eyebrow": "Cod → Gata de producție",
         "title": "Securizarea pentru producție",
-        "description": "Importați codebase-ul, cartografiați sistemul, apoi agenți de revizuire îl auditează pe baza unei liste de verificare pentru producție: securitate, configurare, fiabilitate, date, observabilitate, deploy și altele.",
         "promptLabel": "Descrieți preocupările specifice de securitate sau de arhitectură",
-        "placeholder": "ex. Listă de audit pentru securitate, configurare, fiabilitate, date, observabilitate și pregătirea pentru deploy...",
-        "preparing": "Excelent — vă pregătim revizuirea pentru producție. Creați un cont și hai să construim.",
-        "required": "Preocupările de securitate sau de arhitectură sunt obligatorii."
+        "preparing": "Excelent — vă pregătim revizuirea pentru producție. Creați un cont și hai să construim."
       },
       "prototype": {
-        "eyebrow": "Idee → Prototip funcțional",
         "title": "Prototip rapid",
-        "description": "Descrieți ideea și primiți un prototip funcțional construit direct din partea de dezvoltare. Securizarea pentru producție și un design mai amplu pot veni ulterior.",
         "promptLabel": "Ce ar trebui să facă prototipul?",
-        "placeholder": "Un tracker de obiceiuri cu serii zilnice și un ecran de recapitulare săptămânală",
-        "preparing": "Excelent — vă pregătim prototipul. Creați un cont și hai să construim.",
-        "required": "Descrierea a ceea ce ar trebui să facă prototipul este obligatorie."
+        "preparing": "Excelent — vă pregătim prototipul. Creați un cont și hai să construim."
+      }
+    }
+  },
+  "homeCustomers": {
+    "title": "Echipe care proiectează înainte să construiască",
+    "storyLabel": "Povestea clientului {name}",
+    "link": "Vezi poveștile clienților"
+  },
+  "homeWhy": {
+    "eyebrow": "De ce Think4Ever",
+    "titleA": "Constructorul de aplicații cu AI",
+    "titleB": "care pornește de la design și se ghidează după specificații",
+    "titleC": ".",
+    "lede": "Majoritatea constructorilor de aplicații cu AI aleargă de la un prompt direct la cod. Think4Ever proiectează mai întâi: vezi și aprobi specificația și arhitectura înainte să se construiască orice. Nu e cea mai rapidă cale spre o demonstrație. Vibe coding, făcut cum trebuie.",
+    "caption": "Constructorii obișnuiți de aplicații cu AI comparați cu Think4Ever",
+    "area": "Domeniu",
+    "typical": "Constructori obișnuiți de aplicații cu AI",
+    "ours": "Think4Ever",
+    "rows": {
+      "start": {
+        "label": "Punct de plecare",
+        "typical": "Un prompt se transformă direct în cod.",
+        "ours": "Un prompt devine un design pe care îl verifici mai întâi."
+      },
+      "spec": {
+        "label": "Specificația",
+        "typical": "Pierdută undeva în istoricul conversației.",
+        "ours": "O specificație scrisă cu cerințe, reguli și fluxuri, pe care o poți citi și edita."
+      },
+      "architecture": {
+        "label": "Arhitectura",
+        "typical": "Ce alege modelul, ascuns în cod.",
+        "ours": "Proiectată intenționat, vizibilă și decisă de tine."
+      },
+      "transparency": {
+        "label": "Transparența",
+        "typical": "O cutie neagră: vezi rezultatul, nu motivele.",
+        "ours": "Fiecare decizie este vizibilă și poate fi urmărită până la specificație."
+      },
+      "agents": {
+        "label": "Agenți de programare",
+        "typical": "Fiecare agent pornește de la propria bucată de conversație.",
+        "ours": "Claude Code, Cursor și Codex lucrează toți pornind de la același design aprobat, ca context viu."
+      },
+      "changes": {
+        "label": "Modificări",
+        "typical": "O corecție într-un loc strică pe nesimțite altceva.",
+        "ours": "Fiecare modificare este verificată față de ce ai aprobat înainte de a fi construită."
+      }
+    }
+  },
+  "homeHow": {
+    "eyebrow": "Cum funcționează",
+    "titleA": "Mai întâi designul.",
+    "titleB": "Apoi construcția.",
+    "lede": "Ghidat de specificații de la primul prompt, iar fiecare pas este vizibil. Nimic nu e o cutie neagră.",
+    "steps": {
+      "design": {
+        "title": "Proiectează",
+        "text": "Descrie o idee sau adu codul tău. Think4Ever redactează specificația și arhitectura ca un singur blueprint viu: o imagine mereu la zi a modului în care funcționează aplicația ta."
+      },
+      "review": {
+        "title": "Verifică",
+        "text": "Aprobi designul înainte să existe vreun cod. Think4Ever verifică fiecare cerere față de regulile aprobate și semnalează conflictele."
+      },
+      "build": {
+        "title": "Construiește",
+        "text": "Codul este construit pe baza specificației aprobate, în Think4Ever sau de agentul tău de programare. Fiecare modificare arată mai întâi ce atinge."
       }
     },
-    "noCard": "Fără card bancar",
-    "seoH1": "Think4Ever transformă ideea sau codul dumneavoastră într-un blueprint viu.",
-    "seeHowItWorks": "Vedeți cum funcționează",
-    "proofPre": "Echipele de la",
-    "proofAnd": "și",
-    "proofPost": "proiectează înainte de a construi cu Think4Ever.",
-    "proofLink": "Citiți poveștile lor"
+    "map": {
+      "center": "Blueprint",
+      "requirements": "Cerințe",
+      "rules": "Reguli de business",
+      "workflows": "Fluxuri de lucru",
+      "architecture": "Arhitectură",
+      "screens": "Ecrane"
+    },
+    "check": {
+      "label": "Verificare de coerență: conflict",
+      "conflict": "„Rambursare în 60 de zile” încalcă o regulă aprobată.",
+      "ruleLabel": "Regulă aprobată:",
+      "rule": "rambursări doar în 30 de zile de la achiziție.",
+      "edit": "Editează cererea",
+      "update": "Actualizează regula"
+    },
+    "impact": {
+      "refund": "Politica de rambursare",
+      "refundType": "Regulă",
+      "payments": "API de plăți",
+      "paymentsType": "Serviciu",
+      "ui": "Interfața clientului",
+      "uiType": "Ecran",
+      "tests": "Teste de acceptanță",
+      "testsType": "Teste",
+      "mcpClients": "Clienți MCP"
+    },
+    "existing": {
+      "label": "Ai deja cod?",
+      "legacy": {
+        "title": "Cod moștenit, fără design",
+        "text": "Generează blueprintul lipsă chiar din cod."
+      },
+      "migrate": {
+        "title": "Treci la un stack nou",
+        "text": "Reconstituie designul prin inginerie inversă, apoi reconstruiește-l pe tehnologie modernă."
+      },
+      "harden": {
+        "title": "Securizează aplicațiile create cu AI",
+        "text": "Nouă verificări dincolo de securitate: fiabilitate, performanță, testare și altele."
+      }
+    },
+    "context": {
+      "titleA": "Designul tău devine",
+      "titleB": "context viu",
+      "titleC": "pentru agenții tăi de programare.",
+      "text": "Conectează Claude Code, Cursor sau Codex la proiectul tău prin serverul MCP Think4Ever. Fiecare agent citește aceeași specificație aprobată în loc să ghicească, iar codul lui ajunge înapoi în spațiul tău de lucru Think4Ever.",
+      "step1A": "Creează un token în",
+      "step1Menu": "MCP & Tools",
+      "step1B": ", apoi adaugă serverul",
+      "step1C": "la agentul tău",
+      "step2": "Agentul tău citește proiectul, conceptul, sarcinile și fișierele",
+      "step3": "Codul revine, iar o nouă scanare ține designul aliniat cu codul"
+    },
+    "videos": {
+      "label": "Vezi cum funcționează",
+      "codeToDesign": "Cod → Design",
+      "designToCode": "Design → Cod",
+      "hardening": "Production Hardening",
+      "more": "Mai multe videoclipuri despre produs"
+    }
+  },
+  "homeBlueprint": {
+    "eyebrow": "Ce conține un design Think4Ever",
+    "titleA": "AI a făcut codul ieftin.",
+    "titleB": "Nu l-a făcut corect.",
+    "lede": "Un design Think4Ever este un blueprint viu: evidența aprobată a ceea ce trebuie să facă aplicația ta, nu doar o descriere a ceea ce face deja codul.",
+    "groups": {
+      "intent": {
+        "title": "Intenție",
+        "items": ["Cerințe", "Hartă de concepte", "Arhitectură funcțională"]
+      },
+      "behavior": {
+        "title": "Comportament",
+        "items": ["Fluxuri de business", "Reguli de business", "Roluri și permisiuni"]
+      },
+      "structure": {
+        "title": "Structură",
+        "items": ["Obiecte de date", "Integrări și API-uri", "Arhitectură tehnică"]
+      },
+      "experience": {
+        "title": "Experiență",
+        "items": ["Designuri UI"]
+      },
+      "delivery": {
+        "title": "Livrare",
+        "items": ["Documente de cerințe", "Foaie de parcurs și plan de construcție", "Raport de pregătire pentru producție"]
+      }
+    },
+    "props": ["Aprobat, nu doar generat", "Conectat, ca să vezi mai întâi impactul", "Viu în ambele sensuri: din intenție sau din cod"],
+    "link": "Citește: Blueprintul viu ca sistem de referință"
+  },
+  "homeBuilt": {
+    "eyebrow": "Construit cu Think4Ever",
+    "title": "Aplicații reale, proiectate înainte să fie construite.",
+    "link": "Vezi vitrina",
+    "imageAlt": "Captură de ecran a aplicației {name}",
+    "apps": {
+      "luden": {
+        "meta": "Educație · America Latină",
+        "text": "Fotografiază tabla și primești o cursă de învățare în patru niveluri, cu un tutore AI care dă indicii, niciodată răspunsul."
+      },
+      "plazo": {
+        "meta": "Sănătate · Columbia",
+        "text": "Le arată pacienților dacă asigurătorul lor de sănătate încă se încadrează în termenul legal și ajută la redactarea reclamației când termenul e depășit."
+      },
+      "ruta-del-tramite": {
+        "meta": "Sănătate · Columbia",
+        "text": "Îi ghidează pe cei a căror procedură de sănătate s-a blocat: unde se află, următorul pas oficial și ajutor pentru redactarea cererii."
+      }
+    }
+  },
+  "homeClosing": {
+    "title": "Încarcă codul de care ți-e frică.",
+    "text": "Plan gratuit cu 500 de credite. Fără card de credit.",
+    "button": "Începe gratuit"
+  },
+  "homeHero": {
+    "titleA": "Ce vrei să",
+    "titleB": "proiectezi și să construiești",
+    "titleC": "?",
+    "lede": "Descrie o idee sau adu codul tău. Think4Ever cartografiază cum ar trebui să funcționeze, ca echipa ta și agenții tăi AI să construiască lucrul potrivit.",
+    "ideaLabel": "Descrie-ți ideea sau lipește un link GitHub",
+    "chipsLabel": "Alege de unde începi",
+    "required": "Spune-ne întâi puțin despre ea: o propoziție e suficientă.",
+    "freePlan": "Plan gratuit cu 500 de credite",
+    "noCard": "Fără card de credit",
+    "haveAccount": "Ai deja un cont?",
+    "signIn": "Autentifică-te",
+    "campaignLine": "Vii de la Lovable sau Emergent? Primește gratuit raportul tău de pregătire",
+    "lovable": "Aplicație Lovable",
+    "emergent": "Aplicație Emergent",
+    "modes": {
+      "design": {
+        "chip": "Proiectează pornind de la intenție",
+        "chipShort": "Proiectează pornind de la intenție",
+        "button": "Începe construcția",
+        "placeholder": "O aplicație de service în teren în care tehnicienii primesc lucrări, înregistrează piese și închid ordinele de lucru"
+      },
+      "analyze": {
+        "chip": "Analizează cod existent",
+        "chipShort": "Analizează codul",
+        "button": "Analizează codul meu",
+        "placeholder": "Lipește un link GitHub public, de ex. https://github.com/your-org/your-app"
+      },
+      "harden": {
+        "chip": "Production Hardening",
+        "chipShort": "Securizează codul",
+        "button": "Verifică codul meu",
+        "placeholder": "Lipește un link GitHub și spune-ne ce trebuie să fie gata pentru producție"
+      },
+      "prototype": {
+        "chip": "Prototip rapid",
+        "chipShort": "Prototip rapid",
+        "button": "Construiește un prototip",
+        "placeholder": "O pagină de rezervări pentru un studio de yoga, cu cursuri, calendar și plăți"
+      }
+    }
   },
   "nav": {
     "productionHardeningShort": "Auditați și corectați codul generat de AI",
@@ -196,187 +375,12 @@
     },
     "apps": "Aplicații",
     "whatsNew": "Noutăți",
-    "whatsNewDesc": "Fiecare funcție nouă, lună de lună."
+    "whatsNewDesc": "Fiecare funcție nouă, lună de lună.",
+    "docsDesc": "Ghiduri pentru fiecare parte din Think4Ever.",
+    "showcaseDesc": "Aplicații reale create cu Think4Ever."
   },
   "hero": {
-    "eyebrow": "Codul vechi sau codul generat de AI creează puncte oarbe pe care nimeni nu le vede.",
-    "titlePrefix": "Înțelegeți sistemul. ",
-    "titleHighlight": "Modificați-l cu încredere.",
-    "subtitle": "Dezvoltare bazată pe specificații, pornind de la un blueprint viu: transformați un codebase într-o hartă a sistemului, comună și ușor de revizuit, în câteva minute, apoi păstrați fiecare modificare aliniată cu intenția business.",
-    "intro": "Un blueprint viu este diagrama de arhitectură și specificația software-ului dumneavoastră într-un singur loc. Echipa îl revizuiește, iar agenții de programare construiesc pornind de la el. Aceasta este dezvoltarea bazată pe specificații: stabiliți ce trebuie să facă sistemul, apoi scrieți codul.",
-    "ctaPrimary": "Analizați un proiect →",
-    "ctaSecondary": "Vedeți demonstrația ↗",
-    "micro": "Fără card bancar · Păstrați instrumentele de programare existente",
-    "cardOneBadge": "COD → DESIGN",
-    "cardOneTitle": "Înțelegeți și vizualizați-vă sistemul.",
-    "cardOneRepoTag": "PROIECT EXISTENT",
-    "cardOneRepoName": "appointment-platform",
-    "cardOneBlueprintTag": "BLUEPRINT VIU",
-    "cardOneBlueprintName": "Sistemul conectat",
-    "cardTwoBadge": "DESIGN → COD",
-    "cardTwoTitle": "Dezvoltare bazată pe specificații, fidelă intenției de business.",
-    "cardTwoIntentTag": "OBIECTIV APROBAT",
-    "cardTwoIntentName": "Rambursările rămân ușor de revizuit și vizibile pentru client.",
-    "cardTwoImplTag": "IMPLEMENTARE",
-    "cardTwoImplName": "Regulă, flux de lucru și criterii de acceptare",
-    "cardTwoStatus": "✓ obiectiv respectat",
-    "tabOne": "COD → DESIGN",
-    "tabTwo": "DESIGN → COD",
-    "cardOneFooter": "Harta vie a repository-ului, sincronizată în timp real",
-    "cardTwoFooter": "Intenția aprobată este impusă înainte de execuția codului",
-    "nodeBooking": "Rezervări",
-    "nodePayments": "Plăți",
-    "nodeRefundRule": "Regula de rambursare",
-    "nodeUI": "UI",
-    "watchDemo": "Vedeți demonstrația"
-  },
-  "problem": {
-    "layerCode": "Cod",
-    "layerWorkflows": "Fluxuri de lucru",
-    "layerDecisions": "Decizii",
-    "eyebrow": "Decalajul de context",
-    "title": "AI-ul scrie cod mai repede decât îl poate înțelege echipa dumneavoastră. La fiecare sprint,",
-    "card1Tag": "Contextul se resetează",
-    "card1Title": "Fiecare sarcină pornește din fragmente",
-    "card1Desc": "Fiecare sesiune a unui agent reconstruiește doar o parte din sistem.",
-    "card2Tag": "Echipele văd imagini diferite",
-    "card2Title": "Cunoștințele sunt răspândite în locuri diferite",
-    "card2Desc": "Codul, fluxurile de lucru și deciziile de business se îndepărtează unele de altele.",
-    "card3Tag": "Impactul apare târziu",
-    "card3Title": "O modificare locală devine o modificare de sistem",
-    "card3Desc": "O singură decizie poate schimba API-uri, date, fluxuri de lucru, UI și teste.",
-    "titleHighlight": "decalajul crește."
-  },
-  "productModel": {
-    "eyebrow": "Blueprintul viu",
-    "title": "Un singur sistem.",
-    "subtitle": "Arhitectură pentru inginerie. Fluxuri de lucru pentru operațiuni. Reguli de business pentru produs. Un singur model conectat dedesubt.",
-    "persp1Tag": "INGINERIE",
-    "persp1Title": "Arhitectură și dependențe",
-    "persp2Tag": "PRODUS",
-    "persp2Title": "Trasee ale utilizatorilor și reguli de business",
-    "persp3Tag": "OPERAȚIUNI",
-    "persp3Title": "Fluxuri de lucru și excepții",
-    "persp4Tag": "ARHITECTURĂ ȘI DATE",
-    "persp4Title": "Servicii, API-uri și fluxuri de informații",
-    "centerTag": "BLUEPRINT VIU",
-    "centerTitle": "Context comun care rămâne alături de sistem.",
-    "titleHighlight": "Fiecare perspectivă.",
-    "carousel": [
-      {
-        "title": "Ecrane și navigare",
-        "description": "Fiecare ecran al aplicației pe o singură hartă vizuală, cu traseele de navigare dintre ele. Faceți clic ulterior pe orice ecran pentru a-l rafina sau pentru a-i proiecta interfața."
-      },
-      {
-        "title": "Fluxuri de business",
-        "description": "Fluxuri pas cu pas care arată cum circulă munca prin aplicație — rezervări, aprobări, escaladări — pentru ca toți să fie de acord cu procesul înainte ca acesta să fie construit."
-      },
-      {
-        "title": "Obiecte de date",
-        "description": "Modelul complet de date: fiecare entitate cu câmpurile ei și relațiile dintre obiecte. Mai târziu, acesta devine baza de date reală."
-      },
-      {
-        "title": "Roluri și permisiuni",
-        "description": "Cine poate vedea și face ce — fiecare rol de utilizator cu drepturile lui de acces, asociat ecranelor și acțiunilor."
-      },
-      {
-        "title": "Reguli de business",
-        "description": "Politicile și constrângerile pe care aplicația le impune automat — validări, limite, calcule și condiții."
-      },
-      {
-        "title": "Integrări",
-        "description": "Sistemele externe cu care comunică aplicația — plăți, e-mail, mesagerie, API-uri terțe — și locul în care se conectează fiecare."
-      },
-      {
-        "title": "Arhitectură funcțională",
-        "description": "Un document-afiș cu privire de ansamblu asupra întregii soluții, generat automat imediat după concept — gata de partajat cu echipa."
-      },
-      {
-        "title": "Endpoint-uri API",
-        "description": "Contractul serviciilor: fiecare endpoint API cu metoda, calea, cererea și răspunsul — puntea dintre ecrane și date."
-      },
-      {
-        "title": "Stări și ciclu de viață",
-        "description": "Cum trec obiectele-cheie de la o stare la alta — o rezervare de la solicitată la confirmată și apoi finalizată — cu tranzițiile și persoanele care le pot declanșa."
-      },
-      {
-        "title": "Evenimente și joburi",
-        "description": "Mecanismele din fundal: joburi programate, notificări și reacții declanșate de evenimente, care mențin aplicația în funcțiune fără ca cineva să facă clic."
-      },
-      {
-        "title": "Cerințe",
-        "description": "Definiți funcțiile MVP (Minimum Viable Product) și rolurile utilizatorilor."
-      },
-      {
-        "title": "Concept",
-        "description": "Împarte cerințele în Blocuri de concept individuale."
-      },
-      {
-        "title": "Designuri UI",
-        "description": "Vizualizați și explorați designurile UI generate pentru conceptele dumneavoastră."
-      },
-      {
-        "title": "Rezumatul conceptului",
-        "description": "Vedere de ansamblu asupra sistemului"
-      },
-      {
-        "title": "Mediu și configurare",
-        "description": "Parametrii de mediu și de configurare ai sistemului"
-      },
-      {
-        "title": "Documentația software",
-        "description": "Gestionați documentația cerințelor pentru proiectul dumneavoastră."
-      },
-      {
-        "title": "Conectare MCP și instrumente",
-        "description": "Conectați clienți AI la această platformă prin Model Context Protocol"
-      },
-      {
-        "title": "MCP — instrumente și testare",
-        "description": "Conectați clienți AI la această platformă prin Model Context Protocol"
-      },
-      {
-        "title": "Harta structurii proiectului",
-        "description": "Vedere de ansamblu asupra întregului proiect"
-      }
-    ]
-  },
-  "values": {
-    "card1Tag": "Claritate",
-    "card1Title": "Vedeți cum funcționează întregul sistem.",
-    "card1Desc": "Oferiți fiecărui rol vizualizarea de care are nevoie, legată de aceeași sursă de înțelegere.",
-    "card2Tag": "Coerență",
-    "card2Title": "Păstrați fiecare modificare fidelă intenției.",
-    "card2Desc": "Comparați implementarea propusă cu regulile de business aprobate și vedeți impactul ei asupra întregului sistem.",
-    "card3Tag": "Control",
-    "card3Title": "Alegeți cum se face munca.",
-    "card3Desc": "Păstrați contextul revizuit consecvent între instrumentele de programare, modele și mediile de execuție.",
-    "compatTitle": "Păstrați-vă instrumentele de programare.",
-    "compatDesc": "Partajați același context revizuit cu Claude Code, Codex, Cursor, Windsurf și alți clienți MCP."
-  },
-  "coherence": {
-    "eyebrow": "Coerența în acțiune",
-    "titlePrefix": "Aprobați intenția. ",
-    "titleHighlight": "Vedeți impactul înainte de execuție.",
-    "subtitle": "Vedeți când o modificare propusă intră în conflict cu o regulă aprobată — și ce altceva afectează.",
-    "approvedTag": "INTENȚIE DE BUSINESS APROBATĂ",
-    "approvedTitle": "Expediați comenzile numai după confirmarea plății.",
-    "approvedDesc": "",
-    "proposedTag": "IMPLEMENTARE PROPUSĂ",
-    "proposedTitle": "Trimiteți comenzile spre expediere imediat ce se finalizează plata.",
-    "proposedDesc": "",
-    "alertTag": "VERIFICARE DE COERENȚĂ",
-    "alertTitle": "Această modificare intră în conflict cu intenția aprobată.",
-    "alertDesc": "Rezolvați decizia înainte de execuție.",
-    "impactTag": "IMPACTUL MODIFICĂRII",
-    "impactTitle": "Afectat de această modificare",
-    "nodes": [
-      "Politica de rambursare",
-      "API-ul de plăți",
-      "UI pentru client",
-      "Notificări",
-      "Teste de acceptare"
-    ]
+    "intro": "Un blueprint viu este diagrama de arhitectură și specificația software-ului dumneavoastră într-un singur loc. Echipa îl revizuiește, iar agenții de programare construiesc pornind de la el. Aceasta este dezvoltarea bazată pe specificații: stabiliți ce trebuie să facă sistemul, apoi scrieți codul."
   },
   "persistent": {
     "eyebrow": "Context persistent pentru oameni și agenți",
@@ -397,14 +401,6 @@
     "step3Desc": "Construiți în Think4Ever sau duceți contextul aprobat în agentul dumneavoastră de programare.",
     "titleHighlight": "modificați."
   },
-  "demo": {
-    "eyebrow": "Vedeți produsul",
-    "title": "Vedeți Think4Ever la lucru în",
-    "subtitle": "Vedeți cum un proiect existent devine un model de sistem ce poate fi inspectat, apoi cum intenția revizuită a sistemului ghidează implementarea.",
-    "btnCodeToDesign": "Cod → Design",
-    "btnDesignToCode": "Design → Cod",
-    "titleHighlight": "ambele direcții."
-  },
   "cta": {
     "title": "Încărcați codebase-ul de care vă este teamă.",
     "subtitle": "În câteva minute veți vedea cum funcționează de fapt — și ce ar atinge fiecare modificare.",
@@ -417,7 +413,9 @@
     "contact": "Contact",
     "faq": "Întrebări frecvente",
     "trust": "Încredere și securitate",
-    "copyright": "© 2026 Think4Ever™"
+    "copyright": "© 2026 Think4Ever™",
+    "tagline": "Proiectează corect înainte să construiești.",
+    "trademark": "Lovable și Emergent sunt mărci ale proprietarilor lor. Think4Ever nu este afiliată, susținută sau sponsorizată de aceștia."
   },
   "howItWorksPage": {
     "heroEyebrow": "Cum funcționează",
@@ -1870,42 +1868,6 @@
       }
     }
   },
-  "contextGap": {
-    "eyebrow": "Decalajul de context",
-    "titleBefore": "AI-ul scrie cod mai repede decât îl poate",
-    "titleHighlight": "înțelege echipa dumneavoastră",
-    "titleAfter": ".",
-    "caption": "Munca fără o hartă comună a sistemului, comparată cu munca în Think4Ever",
-    "area": "Domeniu",
-    "withoutTitle": "Fără o hartă comună",
-    "withTitle": "Cu Think4Ever",
-    "compareShow": "Comparați cu munca fără o hartă comună",
-    "compareHide": "Ascundeți comparația",
-    "rows": {
-      "context": {
-        "label": "Context",
-        "without": "Fiecare sarcină pornește din fragmente. Fiecare agent primește o altă parte din sistem.",
-        "with": "Fiecare agent de programare primește același context de sistem revizuit."
-      },
-      "knowledge": {
-        "label": "Cunoștințe",
-        "without": "Codul, fluxurile de lucru și deciziile de business stau în locuri diferite și se îndepărtează unele de altele.",
-        "with": "Un singur model conectat al cerințelor, regulilor, fluxurilor și arhitecturii."
-      },
-      "changes": {
-        "label": "Modificări",
-        "without": "O modificare locală devine pe nesimțite o modificare de sistem.",
-        "with": "Vedeți impactul înainte de a se executa ceva."
-      },
-      "tools": {
-        "label": "Instrumente",
-        "without": "Explicați din nou produsul fiecărui agent și fiecărui coleg nou.",
-        "with": "Păstrați-vă instrumentele de programare. Claude Code, Cursor, Codex și alții citesc același blueprint."
-      }
-    },
-    "cta": "Începeți gratuit",
-    "note": "Plan gratuit cu 500 de credite. Fără card bancar."
-  },
   "whatsNewPage": {
     "metaTitle": "Noutăți în Think4Ever | Think4Ever",
     "metaDesc": "Tot ce a învățat Think4Ever din septembrie 2025, lună de lună: 202 funcții noi pentru planificarea, proiectarea, construirea și partajarea software-ului cu AI.",
@@ -1951,6 +1913,16 @@
     "ariaLabel": "Cele mai recente de la Think4Ever",
     "items": [
       {
+        "tag": "Gratuit",
+        "text": "Ai construit cu **Lovable**? Primește gratuit un raport de pregătire pentru producție",
+        "campaign": "lovable"
+      },
+      {
+        "tag": "Gratuit",
+        "text": "Ai construit cu **Emergent**? Primește gratuit un raport de pregătire pentru producție",
+        "campaign": "emergent"
+      },
+      {
         "tag": "Migrare",
         "text": "Think4Ever acceptă acum migrarea ușoară a aplicațiilor **Anything**",
         "link": "/tutorials/move-your-anything-app-to-think4ever/"
@@ -1982,29 +1954,7 @@
     ]
   },
   "reviewedHandoff": {
-    "customersLink": "Vedeți cum au construit YogiFi și Insignian Homes pornind de la un design aprobat",
-    "eyebrow": "Bun venit la Think4Ever",
-    "title": "Ce trebuie să înțelegeți",
-    "titleHighlight": "sau să modificați?",
-    "subtitle": "Alegeți cea mai rapidă cale către o vizualizare utilă a sistemului. Puteți schimba traseul mai târziu.",
-    "recommended": "Recomandat",
-    "steps": [
-      {
-        "category": "COD → ÎNȚELEGERE",
-        "title": "Analizați codul existent",
-        "desc": "Transformați un proiect într-o hartă vizuală a sistemului, ușor de revizuit."
-      },
-      {
-        "category": "COD → GATA DE PRODUCȚIE",
-        "title": "Securizarea pentru producție",
-        "desc": "Importați codebase-ul, cartografiați sistemul, apoi lăsați agenți de revizuire să-l auditeze pe baza unei liste de verificare pentru producție: securitate, configurare, fiabilitate, date, observabilitate, deploy și altele."
-      },
-      {
-        "category": "INTENȚIE → PROIECTAREA SISTEMULUI",
-        "title": "Proiectați pornind de la intenție",
-        "desc": "Definiți ce trebuie să fie adevărat și revizuiți sistemul înainte de implementare."
-      }
-    ]
+    "customersLink": "Vedeți cum au construit YogiFi și Insignian Homes pornind de la un design aprobat"
   },
   "marketplace": {
     "hero": {

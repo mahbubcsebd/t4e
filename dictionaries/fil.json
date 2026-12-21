@@ -1,79 +1,258 @@
 {
   "portalStart": {
-    "startHere": "MAGSIMULA DITO",
-    "titleA": "Ano ang gusto mong",
-    "titleB": "buuin?",
-    "subMobile": "Ilarawan mo. Idi-design namin, saka bubuuin.",
-    "subDesktop": "Pumili ng landas, magkuwento nang kaunti, at mag-sign up — magbubukas ang workspace mo sa hakbang na iyon, handa nang gamitin.",
-    "signup": "Magpatuloy at mag-sign up",
-    "haveAccount": "May account na ako",
-    "haveAccountShort": "May account na?",
-    "signIn": "Mag-sign in",
     "installApp": "O i-install ang app",
-    "send": "Gawin ang blueprint ko",
-    "orSignUp": "o mag-sign up nang libre gamit ang",
-    "google": "Google",
-    "email": "Email",
     "finePre": "Sa pagpapatuloy, tinatanggap mo ang",
     "terms": "Mga Tuntunin",
     "finePost": "at ang",
     "privacy": "Patakaran sa Privacy",
-    "perk": "Libreng plan na may 500 credit",
-    "compactLine": "Libreng plan na may 500 credit · Walang credit card · Ginagamit ng EY, YogiFi at Insignian Homes",
-    "phrases": {
-      "p1": "I-design ang system mo",
-      "p2": "Gawin ang UX/UI mo",
-      "p3": "I-map ang code mo",
-      "p4": "Buhay na blueprint",
-      "p5": "Bumuo gamit ang AI mo",
-      "p6": "I-audit ang code mo"
-    },
-    "modeLabel": "Mode ng pagbuo",
     "modes": {
       "design": {
-        "eyebrow": "Intent → System design",
         "title": "Mag-design mula sa intent",
-        "description": "Ilarawan ang gusto mong buuin. Gagawin ito ng Think4Ever na blueprint na puwedeng suriin, na may mga role, workflow, patakaran at acceptance criteria — saka ito bubuuin.",
         "promptLabel": "Ano ang gusto mong buuin?",
-        "placeholder": "Isang field service app kung saan nakakakuha ng trabaho ang mga technician, nagtatala ng mga piyesa at nagsasara ng mga work order",
-        "preparing": "Ayos — inihahanda na namin ang blueprint mo. Mag-sign up at buuin natin ito.",
-        "required": "Kailangang sagutan kung ano ang gusto mong buuin."
+        "preparing": "Ayos — inihahanda na namin ang blueprint mo. Mag-sign up at buuin natin ito."
       },
       "analyze": {
-        "eyebrow": "Code → Pag-unawa",
         "title": "Suriin ang kasalukuyang code",
-        "description": "Magdala ng totoong proyekto — public na GitHub URL ngayon, o ZIP / konektadong repository kapag nasa loob ka na. I-import namin ito at imamapa ang system sa visual na view na puwedeng suriin.",
         "promptLabel": "Ilarawan ang mga pokus ng proyekto o ang URL ng repository",
-        "placeholder": "hal. https://github.com/owner/repository o ilarawan ang mga bahagi ng codebase na gusto mong maunawaan at i-visualize...",
-        "preparing": "Ayos — ima-map na namin ang repository mo. Mag-sign up at buuin natin ito.",
-        "required": "Kailangan ang mga pokus ng proyekto o ang URL ng repository."
+        "preparing": "Ayos — ima-map na namin ang repository mo. Mag-sign up at buuin natin ito."
       },
       "harden": {
-        "eyebrow": "Code → Handa na sa production",
         "title": "Production hardening",
-        "description": "I-import ang codebase mo, i-map ang system, at ia-audit ito ng mga reviewer agent batay sa checklist ng kahandaan sa production: seguridad, configuration, pagiging maaasahan, data, observability, deploy at iba pa.",
         "promptLabel": "Ilarawan ang mga partikular na alalahanin sa seguridad o arkitektura",
-        "placeholder": "hal. Audit checklist para sa seguridad, configuration, pagiging maaasahan, data, observability at kahandaan sa deploy...",
-        "preparing": "Ayos — inihahanda na namin ang production review mo. Mag-sign up at buuin natin ito.",
-        "required": "Kailangan ang mga alalahanin sa seguridad o arkitektura."
+        "preparing": "Ayos — inihahanda na namin ang production review mo. Mag-sign up at buuin natin ito."
       },
       "prototype": {
-        "eyebrow": "Ideya → Gumaganang prototype",
         "title": "Mabilis na prototype",
-        "description": "Ilarawan ang ideya at makakuha ng gumaganang prototype na direktang binuo mula sa panig ng dev. Puwedeng sumunod ang production hardening at mas malalim na design.",
         "promptLabel": "Ano ang dapat gawin ng prototype?",
-        "placeholder": "Isang habit tracker na may pang-araw-araw na streak at screen para sa lingguhang review",
-        "preparing": "Ayos — inihahanda na namin ang prototype mo. Mag-sign up at buuin natin ito.",
-        "required": "Kailangang sagutan kung ano ang dapat gawin ng prototype."
+        "preparing": "Ayos — inihahanda na namin ang prototype mo. Mag-sign up at buuin natin ito."
+      }
+    }
+  },
+  "homeCustomers": {
+    "title": "Mga team na nagdidisenyo bago bumuo",
+    "storyLabel": "Kuwento ng customer ng {name}",
+    "link": "Tingnan ang mga kuwento ng customer"
+  },
+  "homeWhy": {
+    "eyebrow": "Bakit Think4Ever",
+    "titleA": "Ang AI app builder",
+    "titleB": "na disenyo muna at spec-driven",
+    "titleC": ".",
+    "lede": "Karamihan ng AI app builder ay mabilis na lumilipat mula prompt diretso sa code. Nagdidisenyo muna ang Think4Ever: nakikita at inaaprubahan mo ang spec at ang architecture bago bumuo ng kahit ano. Hindi ito ang pinakamabilis na daan papunta sa demo. Vibe coding, ginawa nang tama.",
+    "caption": "Karaniwang AI app builder kumpara sa Think4Ever",
+    "area": "Aspeto",
+    "typical": "Karaniwang AI app builder",
+    "ours": "Think4Ever",
+    "rows": {
+      "start": {
+        "label": "Panimulang punto",
+        "typical": "Ang prompt ay diretsong nagiging code.",
+        "ours": "Ang prompt ay nagiging disenyong ire-review mo muna."
+      },
+      "spec": {
+        "label": "Ang spec",
+        "typical": "Nawawala sa kung saang bahagi ng chat history.",
+        "ours": "Nakasulat na spec ng mga requirement, patakaran at daloy na mababasa at mae-edit mo."
+      },
+      "architecture": {
+        "label": "Architecture",
+        "typical": "Kung ano ang piliin ng model, nakatago sa code.",
+        "ours": "Sadyang dinisenyo, nakikita, at ikaw ang magpapasya."
+      },
+      "transparency": {
+        "label": "Transparency",
+        "typical": "Isang black box: nakikita mo ang output, hindi ang dahilan.",
+        "ours": "Nakikita ang bawat desisyon at masusubaybayan hanggang sa spec."
+      },
+      "agents": {
+        "label": "Mga coding agent",
+        "typical": "Bawat agent ay nagsisimula sa sarili nitong bahagi ng chat.",
+        "ours": "Lahat ng Claude Code, Cursor at Codex ay gumagana mula sa iisang aprubadong disenyo, bilang buhay na konteksto."
+      },
+      "changes": {
+        "label": "Mga pagbabago",
+        "typical": "Ang ayos sa isang lugar ay tahimik na sumisira sa iba.",
+        "ours": "Sinusuri ang bawat pagbabago laban sa inaprubahan mo bago ito buuin."
+      }
+    }
+  },
+  "homeHow": {
+    "eyebrow": "Paano ito gumagana",
+    "titleA": "Disenyo muna.",
+    "titleB": "Saka bumuo.",
+    "lede": "Spec-driven mula sa unang prompt, at nakikita ang bawat hakbang. Walang black box.",
+    "steps": {
+      "design": {
+        "title": "Magdisenyo",
+        "text": "Ilarawan ang isang ideya o dalhin ang code mo. Binubuo ng Think4Ever ang spec at architecture bilang iisang buhay na blueprint: laging napapanahong larawan kung paano gumagana ang app mo."
+      },
+      "review": {
+        "title": "Mag-review",
+        "text": "Aaprubahan mo ang disenyo bago pa magkaroon ng code. Sinusuri ng Think4Ever ang bawat request laban sa mga patakarang inaprubahan mo at tinutukoy ang mga salungatan."
+      },
+      "build": {
+        "title": "Bumuo",
+        "text": "Binubuo ang code mula sa aprubadong spec, sa Think4Ever o ng sarili mong coding agent. Ipinapakita muna ng bawat pagbabago kung ano ang tatamaan nito."
       }
     },
+    "map": {
+      "center": "Blueprint",
+      "requirements": "Mga requirement",
+      "rules": "Mga patakaran sa negosyo",
+      "workflows": "Mga workflow",
+      "architecture": "Architecture",
+      "screens": "Mga screen"
+    },
+    "check": {
+      "label": "Coherence check: salungatan",
+      "conflict": "Sinasalungat ng “Refund sa loob ng 60 araw” ang isang aprubadong patakaran.",
+      "ruleLabel": "Aprubadong patakaran:",
+      "rule": "refund lamang sa loob ng 30 araw mula sa pagbili.",
+      "edit": "I-edit ang request",
+      "update": "I-update ang patakaran"
+    },
+    "impact": {
+      "refund": "Patakaran sa refund",
+      "refundType": "Patakaran",
+      "payments": "Payments API",
+      "paymentsType": "Serbisyo",
+      "ui": "Customer UI",
+      "uiType": "Screen",
+      "tests": "Mga acceptance test",
+      "testsType": "Mga test",
+      "mcpClients": "Mga MCP client"
+    },
+    "existing": {
+      "label": "May code ka na ba?",
+      "legacy": {
+        "title": "Lumang code, walang disenyo",
+        "text": "Buuin mula sa mismong code ang nawawalang blueprint."
+      },
+      "migrate": {
+        "title": "Lumipat sa bagong stack",
+        "text": "I-reverse engineer ang disenyo, saka muling buuin gamit ang modernong teknolohiya."
+      },
+      "harden": {
+        "title": "Patibayin ang mga app na gawa ng AI",
+        "text": "Siyam na pagsusuri na lampas sa seguridad: reliability, performance, testing at iba pa."
+      }
+    },
+    "context": {
+      "titleA": "Ang disenyo mo ay nagiging",
+      "titleB": "buhay na konteksto",
+      "titleC": "para sa mga coding agent mo.",
+      "text": "Ikonekta ang Claude Code, Cursor o Codex sa proyekto mo sa pamamagitan ng Think4Ever MCP server. Binabasa ng bawat agent ang iisang aprubadong spec sa halip na manghula, at bumabalik ang code nito sa Think4Ever workspace mo.",
+      "step1A": "Gumawa ng token sa",
+      "step1Menu": "MCP & Tools",
+      "step1B": ", saka idagdag ang server",
+      "step1C": "sa agent mo",
+      "step2": "Binabasa ng agent mo ang proyekto, konsepto, mga task at mga file nito",
+      "step3": "Bumabalik ang code, at pinapanatili ng bagong scan na magkatugma ang disenyo at code"
+    },
+    "videos": {
+      "label": "Tingnan kung paano ito gumagana",
+      "codeToDesign": "Code → Disenyo",
+      "designToCode": "Disenyo → Code",
+      "hardening": "Production Hardening",
+      "more": "Higit pang product video"
+    }
+  },
+  "homeBlueprint": {
+    "eyebrow": "Ano ang nasa disenyo ng Think4Ever",
+    "titleA": "Pinamura ng AI ang code.",
+    "titleB": "Hindi nito ginawang tama.",
+    "lede": "Ang disenyo ng Think4Ever ay buhay na blueprint: ang aprubadong talaan kung ano dapat ang ginagawa ng app mo, hindi lang paglalarawan ng ginagawa na ng code.",
+    "groups": {
+      "intent": {
+        "title": "Layunin",
+        "items": ["Mga requirement", "Concept map", "Functional architecture"]
+      },
+      "behavior": {
+        "title": "Gawi",
+        "items": ["Mga daloy ng negosyo", "Mga patakaran sa negosyo", "Mga role at pahintulot"]
+      },
+      "structure": {
+        "title": "Istruktura",
+        "items": ["Mga data object", "Mga integration at API", "Technical architecture"]
+      },
+      "experience": {
+        "title": "Karanasan",
+        "items": ["Mga disenyo ng UI"]
+      },
+      "delivery": {
+        "title": "Paghahatid",
+        "items": ["Mga requirements doc", "Roadmap at build plan", "Ulat ng kahandaan sa production"]
+      }
+    },
+    "props": ["Aprubado, hindi lang nabuo", "Magkakaugnay, kaya nakikita mo muna ang epekto", "Buhay sa dalawang direksyon: mula sa layunin o mula sa code"],
+    "link": "Basahin: Ang Buhay na Blueprint bilang system of record"
+  },
+  "homeBuilt": {
+    "eyebrow": "Binuo gamit ang Think4Ever",
+    "title": "Totoong mga app, dinisenyo bago binuo.",
+    "link": "Tingnan ang showcase",
+    "imageAlt": "Screenshot ng app na {name}",
+    "apps": {
+      "luden": {
+        "meta": "Edukasyon · Latin America",
+        "text": "Kunan ng litrato ang whiteboard at magkaroon ng apat na antas na learning race, na may AI tutor na nagbibigay ng hint, hindi ng sagot."
+      },
+      "plazo": {
+        "meta": "Kalusugan · Colombia",
+        "text": "Ipinapakita sa mga pasyente kung nasa loob pa ng legal na palugit ang health insurer nila, at tumutulong sumulat ng reklamo kapag lampas na."
+      },
+      "ruta-del-tramite": {
+        "meta": "Kalusugan · Colombia",
+        "text": "Ginagabayan ang mga taong natigil ang health procedure: nasaan na ito, ang susunod na opisyal na hakbang, at tulong sa pagsulat ng request."
+      }
+    }
+  },
+  "homeClosing": {
+    "title": "I-upload ang codebase na kinatatakutan mo.",
+    "text": "Libreng plan na may 500 credit. Walang credit card.",
+    "button": "Magsimula nang libre"
+  },
+  "homeHero": {
+    "titleA": "Ano ang gusto mong",
+    "titleB": "idisenyo at buuin",
+    "titleC": "?",
+    "lede": "Ilarawan ang isang ideya o dalhin ang code mo. Minamapa ng Think4Ever kung paano ito dapat gumana, para ang team mo at mga AI agent mo ay buuin ang tamang bagay.",
+    "ideaLabel": "Ilarawan ang ideya mo, o i-paste ang GitHub link",
+    "chipsLabel": "Piliin kung saan magsisimula",
+    "required": "Magkuwento muna nang kaunti: sapat na ang isang pangungusap.",
+    "freePlan": "Libreng plan na may 500 credit",
     "noCard": "Walang credit card",
-    "seoH1": "Ginagawa ng Think4Ever na buhay na blueprint ang ideya o code mo.",
-    "seeHowItWorks": "Tingnan kung paano gumagana",
-    "proofPre": "Ang mga team sa",
-    "proofAnd": "at",
-    "proofPost": "ay nagdi-design bago bumuo gamit ang Think4Ever.",
-    "proofLink": "Basahin ang kanilang mga kuwento"
+    "haveAccount": "May account ka na?",
+    "signIn": "Mag-sign in",
+    "campaignLine": "Galing ka ba sa Lovable o Emergent? Kunin ang libreng ulat ng kahandaan",
+    "lovable": "Lovable app",
+    "emergent": "Emergent app",
+    "modes": {
+      "design": {
+        "chip": "Magdisenyo mula sa layunin",
+        "chipShort": "Magdisenyo mula sa layunin",
+        "button": "Simulan ang pagbuo",
+        "placeholder": "Isang field service app kung saan nakakakuha ng trabaho ang mga technician, nagla-log ng piyesa at nagsasara ng work order"
+      },
+      "analyze": {
+        "chip": "Suriin ang kasalukuyang code",
+        "chipShort": "Suriin ang code",
+        "button": "Suriin ang code ko",
+        "placeholder": "Mag-paste ng pampublikong GitHub link, hal. https://github.com/your-org/your-app"
+      },
+      "harden": {
+        "chip": "Production Hardening",
+        "chipShort": "Patibayin ang code",
+        "button": "Suriin ang code ko",
+        "placeholder": "Mag-paste ng GitHub link at sabihin kung ano ang kailangang handa na para sa production"
+      },
+      "prototype": {
+        "chip": "Mabilis na prototype",
+        "chipShort": "Mabilis na prototype",
+        "button": "Bumuo ng prototype",
+        "placeholder": "Isang booking page para sa yoga studio na may mga klase, kalendaryo at bayad"
+      }
+    }
   },
   "nav": {
     "productionHardeningShort": "I-audit at ayusin ang AI-generated na code",
@@ -196,187 +375,12 @@
     },
     "apps": "Mga App",
     "whatsNew": "Mga Bago",
-    "whatsNewDesc": "Bawat bagong feature, buwan-buwan."
+    "whatsNewDesc": "Bawat bagong feature, buwan-buwan.",
+    "docsDesc": "Mga gabay para sa bawat bahagi ng Think4Ever.",
+    "showcaseDesc": "Totoong mga app na binuo gamit ang Think4Ever."
   },
   "hero": {
-    "eyebrow": "Ang legacy code o AI-generated na code ay lumilikha ng mga blind spot na walang nakakakita.",
-    "titlePrefix": "Unawain ang system. ",
-    "titleHighlight": "Baguhin ito nang may kumpiyansa.",
-    "subtitle": "Spec-driven development mula sa buhay na blueprint: gawing shared at nasusuring system map ang codebase sa loob ng ilang minuto, at panatilihing nakaayon sa business intent ang bawat pagbabago.",
-    "intro": "Ang living blueprint ay ang architecture diagram at specification ng software mo sa iisang lugar. Nire-review ito ng team mo, at doon bumubuo ang mga coding agent mo. Iyan ang spec-driven development: pagkasunduan muna kung ano ang dapat gawin ng system, saka isulat ang code.",
-    "ctaPrimary": "Suriin ang proyekto →",
-    "ctaSecondary": "Panoorin ang demo ↗",
-    "micro": "Walang credit card · Panatilihin ang mga coding tool mo",
-    "cardOneBadge": "CODE → DESIGN",
-    "cardOneTitle": "Unawain at i-visualize ang system mo.",
-    "cardOneRepoTag": "KASALUKUYANG PROYEKTO",
-    "cardOneRepoName": "appointment-platform",
-    "cardOneBlueprintTag": "LIVING BLUEPRINT",
-    "cardOneBlueprintName": "Ang konektadong system",
-    "cardTwoBadge": "DESIGN → CODE",
-    "cardTwoTitle": "Spec-driven development, tapat sa layunin ng negosyo.",
-    "cardTwoIntentTag": "APRUBADONG LAYUNIN",
-    "cardTwoIntentName": "Nananatiling nasusuri at nakikita ng customer ang mga refund.",
-    "cardTwoImplTag": "IMPLEMENTASYON",
-    "cardTwoImplName": "Patakaran, workflow at acceptance criteria",
-    "cardTwoStatus": "✓ napanatili ang layunin",
-    "tabOne": "CODE → DESIGN",
-    "tabTwo": "DESIGN → CODE",
-    "cardOneFooter": "Real-time na naka-sync ang buhay na mapa ng repository",
-    "cardTwoFooter": "Ipinapatupad ang aprubadong intent bago patakbuhin ang code",
-    "nodeBooking": "Booking",
-    "nodePayments": "Mga Bayad",
-    "nodeRefundRule": "Patakaran sa refund",
-    "nodeUI": "UI",
-    "watchDemo": "Panoorin ang Demo"
-  },
-  "problem": {
-    "layerCode": "Code",
-    "layerWorkflows": "Mga Workflow",
-    "layerDecisions": "Mga Desisyon",
-    "eyebrow": "Ang agwat sa context",
-    "title": "Mas mabilis magsulat ng code ang AI kaysa sa kayang unawain ng team mo. Sa bawat sprint,",
-    "card1Tag": "Nare-reset ang context",
-    "card1Title": "Bawat gawain ay nagsisimula sa mga piraso",
-    "card1Desc": "Bawat session ng agent ay bahagi lang ng system ang muling binubuo.",
-    "card2Tag": "Magkakaiba ang nakikita ng mga team",
-    "card2Title": "Nasa iba't ibang lugar ang kaalaman",
-    "card2Desc": "Naglalayo ang code, mga workflow at mga desisyon sa negosyo.",
-    "card3Tag": "Huli na lumilitaw ang epekto",
-    "card3Title": "Ang lokal na pagbabago ay nagiging pagbabago sa buong system",
-    "card3Desc": "Ang isang desisyon ay maaaring magbago ng mga API, data, workflow, UI at test.",
-    "titleHighlight": "lumalaki ang agwat."
-  },
-  "productModel": {
-    "eyebrow": "Ang living blueprint",
-    "title": "Iisang system.",
-    "subtitle": "Arkitektura para sa engineering. Mga workflow para sa operasyon. Mga patakaran sa negosyo para sa produkto. Iisang konektadong modelo sa ilalim.",
-    "persp1Tag": "ENGINEERING",
-    "persp1Title": "Arkitektura at mga dependency",
-    "persp2Tag": "PRODUKTO",
-    "persp2Title": "Mga journey at patakaran sa negosyo",
-    "persp3Tag": "OPERASYON",
-    "persp3Title": "Mga workflow at exception",
-    "persp4Tag": "ARKITEKTURA AT DATA",
-    "persp4Title": "Mga serbisyo, API at daloy ng impormasyon",
-    "centerTag": "LIVING BLUEPRINT",
-    "centerTitle": "Shared na context na nananatili sa system.",
-    "titleHighlight": "Bawat perspektiba.",
-    "carousel": [
-      {
-        "title": "Mga Screen at Navigation",
-        "description": "Bawat screen ng application mo sa iisang visual na mapa, kasama ang mga landas ng navigation sa pagitan nila. I-click ang kahit anong screen mamaya para pinuhin ito o i-design ang UI nito."
-      },
-      {
-        "title": "Mga Business Flow",
-        "description": "Mga hakbang-hakbang na flow na nagpapakita kung paano dumadaloy ang trabaho sa app mo — mga booking, approval, escalation — para magkasundo ang lahat sa proseso bago ito buuin."
-      },
-      {
-        "title": "Mga Data Object",
-        "description": "Ang kumpletong data model mo: bawat entity kasama ang mga field nito at ang mga ugnayan ng mga object. Ito ang magiging totoong database mamaya."
-      },
-      {
-        "title": "Mga Role at Permission",
-        "description": "Sino ang puwedeng makakita at gumawa ng ano — bawat user role kasama ang mga karapatan nito sa access, naka-map sa mga screen at aksyon."
-      },
-      {
-        "title": "Mga Business Rule",
-        "description": "Ang mga patakaran at limitasyong awtomatikong ipinapatupad ng application mo — mga validation, limitasyon, kalkulasyon at kondisyon."
-      },
-      {
-        "title": "Mga Integration",
-        "description": "Ang mga panlabas na system na kinakausap ng app mo — mga bayad, email, messaging, third-party API — at kung saan kumokonekta ang bawat isa."
-      },
-      {
-        "title": "Functional Architecture",
-        "description": "Isang dokumentong overview ng buong solusyon sa iisang poster, awtomatikong ginagawa pagkatapos ng concept mo — handa nang ibahagi sa team mo."
-      },
-      {
-        "title": "Mga API Endpoint",
-        "description": "Ang kontrata ng serbisyo: bawat API endpoint kasama ang method, path, request at response nito — ang tulay sa pagitan ng mga screen at data mo."
-      },
-      {
-        "title": "State at Lifecycle",
-        "description": "Kung paano lumilipat ng state ang mga pangunahing object — ang booking mula hiniling tungong kumpirmado hanggang natapos — kasama ang mga transition at kung sino ang puwedeng mag-trigger."
-      },
-      {
-        "title": "Mga Event at Job",
-        "description": "Ang makinaryang tumatakbo sa background: mga naka-iskedyul na job, notification at reaksyong hatid ng event na nagpapanatiling tumatakbo ang app nang walang nagki-click."
-      },
-      {
-        "title": "Mga Requirement",
-        "description": "Tukuyin ang mga feature ng MVP (Minimum Viable Product) at mga user role mo."
-      },
-      {
-        "title": "Concept",
-        "description": "Hinahati ang mga requirement mo sa magkakahiwalay na Concept Block."
-      },
-      {
-        "title": "Mga UI Design",
-        "description": "Tingnan at gamitin ang mga nabuong UI design para sa mga concept mo."
-      },
-      {
-        "title": "Buod ng Concept",
-        "description": "Pangkalahatang tanaw ng System"
-      },
-      {
-        "title": "Environment at Config",
-        "description": "Mga parameter ng Environment at Configuration ng System"
-      },
-      {
-        "title": "Software Documentation",
-        "description": "Pamahalaan ang dokumentasyon ng mga requirement para sa proyekto mo."
-      },
-      {
-        "title": "MCP Connect at Mga Tool",
-        "description": "Ikonekta ang mga AI client sa platform na ito sa pamamagitan ng Model Context Protocol"
-      },
-      {
-        "title": "MCP — Mga Tool at Test",
-        "description": "Ikonekta ang mga AI client sa platform na ito sa pamamagitan ng Model Context Protocol"
-      },
-      {
-        "title": "Project Structure Map",
-        "description": "Holistikong tanaw ng buong Proyekto"
-      }
-    ]
-  },
-  "values": {
-    "card1Tag": "Linaw",
-    "card1Title": "Tingnan kung paano gumagana ang buong system.",
-    "card1Desc": "Ibigay sa bawat role ang view na kailangan nito, nakakonekta sa iisang pinagmumulan ng pag-unawa.",
-    "card2Tag": "Pagkakaugnay",
-    "card2Title": "Panatilihing tapat sa intent ang bawat pagbabago.",
-    "card2Desc": "Ihambing ang iminumungkahing implementasyon sa mga aprubadong patakaran sa negosyo at makita ang epekto nito sa buong system.",
-    "card3Tag": "Kontrol",
-    "card3Title": "Piliin kung paano ginagawa ang trabaho.",
-    "card3Desc": "Panatilihing pare-pareho ang nasuring context sa iba't ibang coding tool, model at execution environment.",
-    "compatTitle": "Panatilihin ang mga coding tool mo.",
-    "compatDesc": "Ibahagi ang parehong nasuring context sa Claude Code, Codex, Cursor, Windsurf at iba pang MCP client."
-  },
-  "coherence": {
-    "eyebrow": "Pagkakaugnay sa aksyon",
-    "titlePrefix": "Aprubahan ang intent. ",
-    "titleHighlight": "Makita ang epekto bago ang execution.",
-    "subtitle": "Alamin kung kailan sumasalungat ang iminumungkahing pagbabago sa aprubadong patakaran—at kung ano pa ang naaapektuhan nito.",
-    "approvedTag": "APRUBADONG BUSINESS INTENT",
-    "approvedTitle": "Ipadala lang ang mga order kapag kumpirmado na ang bayad.",
-    "approvedDesc": "",
-    "proposedTag": "IMINUMUNGKAHING IMPLEMENTASYON",
-    "proposedTitle": "Ilabas para ipadala ang mga order sa sandaling matapos ang checkout.",
-    "proposedDesc": "",
-    "alertTag": "COHERENCE CHECK",
-    "alertTitle": "Sumasalungat ang pagbabagong ito sa aprubadong intent.",
-    "alertDesc": "Lutasin ang desisyon bago ang execution.",
-    "impactTag": "EPEKTO NG PAGBABAGO",
-    "impactTitle": "Naaapektuhan ng pagbabagong ito",
-    "nodes": [
-      "Patakaran sa refund",
-      "Payments API",
-      "UI ng customer",
-      "Mga Notification",
-      "Mga acceptance test"
-    ]
+    "intro": "Ang living blueprint ay ang architecture diagram at specification ng software mo sa iisang lugar. Nire-review ito ng team mo, at doon bumubuo ang mga coding agent mo. Iyan ang spec-driven development: pagkasunduan muna kung ano ang dapat gawin ng system, saka isulat ang code."
   },
   "persistent": {
     "eyebrow": "Persistent na context para sa mga tao at agent",
@@ -397,14 +401,6 @@
     "step3Desc": "Bumuo sa Think4Ever o dalhin ang aprubadong context sa coding agent mo.",
     "titleHighlight": "baguhin."
   },
-  "demo": {
-    "eyebrow": "Tingnan ang produkto",
-    "title": "Panoorin ang Think4Ever na gumagana sa",
-    "subtitle": "Tingnan kung paano nagiging nasusuring modelo ng system ang kasalukuyang proyekto, saka kung paano ginagabayan ng nasuring intent ng system ang implementasyon.",
-    "btnCodeToDesign": "Code → Design",
-    "btnDesignToCode": "Design → Code",
-    "titleHighlight": "magkabilang direksyon."
-  },
   "cta": {
     "title": "I-upload ang codebase na kinatatakutan mo.",
     "subtitle": "Sa loob ng ilang minuto, makikita mo kung paano ito talaga gumagana—at kung ano ang tatamaan ng bawat pagbabago.",
@@ -417,7 +413,9 @@
     "contact": "Makipag-ugnayan",
     "faq": "FAQ",
     "trust": "Tiwala at Seguridad",
-    "copyright": "© 2026 Think4Ever™"
+    "copyright": "© 2026 Think4Ever™",
+    "tagline": "Idisenyo nang tama bago buuin.",
+    "trademark": "Ang Lovable at Emergent ay mga trademark ng kani-kanilang may-ari. Walang kaugnayan, pag-endorso o sponsorship ang Think4Ever sa kanila."
   },
   "howItWorksPage": {
     "heroEyebrow": "Paano gumagana",
@@ -1870,42 +1868,6 @@
       }
     }
   },
-  "contextGap": {
-    "eyebrow": "Ang agwat sa context",
-    "titleBefore": "Mas mabilis magsulat ng code ang AI kaysa sa kayang",
-    "titleHighlight": "unawain ng team mo",
-    "titleAfter": ".",
-    "caption": "Pagtatrabaho nang walang shared na system map kumpara sa pagtatrabaho sa Think4Ever",
-    "area": "Aspeto",
-    "withoutTitle": "Walang shared na mapa",
-    "withTitle": "Gamit ang Think4Ever",
-    "compareShow": "Ihambing sa pagtatrabaho nang walang shared na mapa",
-    "compareHide": "Itago ang paghahambing",
-    "rows": {
-      "context": {
-        "label": "Context",
-        "without": "Bawat gawain ay nagsisimula sa mga piraso. Iba-ibang bahagi ng system ang nakukuha ng bawat agent.",
-        "with": "Parehong nasuring context ng system ang nakukuha ng bawat coding agent."
-      },
-      "knowledge": {
-        "label": "Kaalaman",
-        "without": "Nasa iba't ibang lugar ang code, workflow at desisyon sa negosyo at naglalayo sa isa't isa.",
-        "with": "Iisang konektadong modelo ng mga requirement, patakaran, flow at arkitektura."
-      },
-      "changes": {
-        "label": "Mga pagbabago",
-        "without": "Tahimik na nagiging pagbabago sa buong system ang lokal na pagbabago.",
-        "with": "Makita ang epekto bago may isagawa."
-      },
-      "tools": {
-        "label": "Mga tool",
-        "without": "Paulit-ulit mong ipinapaliwanag ang produkto sa bawat agent at bawat bagong kasamahan.",
-        "with": "Panatilihin ang mga coding tool mo. Iisang blueprint ang binabasa ng Claude Code, Cursor, Codex at iba pa."
-      }
-    },
-    "cta": "Magsimula nang libre",
-    "note": "Libreng plan na may 500 credit. Walang credit card."
-  },
   "whatsNewPage": {
     "metaTitle": "Mga bago sa Think4Ever | Think4Ever",
     "metaDesc": "Lahat ng natutunan ng Think4Ever mula Setyembre 2025, buwan-buwan: 202 bagong feature para magplano, mag-design, bumuo at magbahagi ng software gamit ang AI.",
@@ -1951,6 +1913,16 @@
     "ariaLabel": "Pinakabago mula sa Think4Ever",
     "items": [
       {
+        "tag": "Libre",
+        "text": "Binuo sa **Lovable**? Kunin ang libreng ulat ng kahandaan sa production",
+        "campaign": "lovable"
+      },
+      {
+        "tag": "Libre",
+        "text": "Binuo sa **Emergent**? Kunin ang libreng ulat ng kahandaan sa production",
+        "campaign": "emergent"
+      },
+      {
         "tag": "Migration",
         "text": "Sinusuportahan na ng Think4Ever ang madaling migration ng mga **Anything** app",
         "link": "/tutorials/move-your-anything-app-to-think4ever/"
@@ -1982,29 +1954,7 @@
     ]
   },
   "reviewedHandoff": {
-    "customersLink": "Tingnan kung paano bumuo ang YogiFi at Insignian Homes mula sa aprubadong design",
-    "eyebrow": "Maligayang pagdating sa Think4Ever",
-    "title": "Ano ang kailangan mong unawain",
-    "titleHighlight": "o baguhin?",
-    "subtitle": "Piliin ang pinakamabilis na landas tungo sa kapaki-pakinabang na view ng system. Puwede kang magpalit ng landas mamaya.",
-    "recommended": "Inirerekomenda",
-    "steps": [
-      {
-        "category": "CODE → PAG-UNAWA",
-        "title": "Suriin ang kasalukuyang code",
-        "desc": "Gawing visual at nasusuring mapa ng system ang proyekto."
-      },
-      {
-        "category": "CODE → HANDA NA SA PRODUCTION",
-        "title": "Production hardening",
-        "desc": "I-import ang codebase mo, i-map ang system, saka hayaang i-audit ito ng mga reviewer agent batay sa checklist ng kahandaan sa production: seguridad, configuration, pagiging maaasahan, data, observability, deploy at iba pa."
-      },
-      {
-        "category": "INTENT → SYSTEM DESIGN",
-        "title": "Mag-design mula sa intent",
-        "desc": "Tukuyin kung ano ang dapat totoo at suriin ang system bago ang implementasyon."
-      }
-    ]
+    "customersLink": "Tingnan kung paano bumuo ang YogiFi at Insignian Homes mula sa aprubadong design"
   },
   "marketplace": {
     "hero": {

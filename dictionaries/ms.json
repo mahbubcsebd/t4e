@@ -1,79 +1,258 @@
 {
   "portalStart": {
-    "startHere": "MULAKAN DI SINI",
-    "titleA": "Apakah yang ingin Anda",
-    "titleB": "bina?",
-    "subMobile": "Huraikannya. Kami reka bentuk, kemudian bina.",
-    "subDesktop": "Pilih laluan, ceritakan sedikit tentang projek Anda dan daftar — ruang kerja Anda dibuka pada langkah itu, sedia untuk digunakan.",
-    "signup": "Teruskan & daftar",
-    "haveAccount": "Saya sudah mempunyai akaun",
-    "haveAccountShort": "Sudah mempunyai akaun?",
-    "signIn": "Log masuk",
     "installApp": "Atau pasang aplikasi",
-    "send": "Cipta blueprint saya",
-    "orSignUp": "atau daftar percuma dengan",
-    "google": "Google",
-    "email": "E-mel",
     "finePre": "Dengan meneruskan, Anda menerima",
     "terms": "Terma",
     "finePost": "dan",
     "privacy": "Dasar Privasi",
-    "perk": "Pelan percuma dengan 500 kredit",
-    "compactLine": "Pelan percuma dengan 500 kredit · Tanpa kad kredit · Digunakan oleh EY, YogiFi dan Insignian Homes",
-    "phrases": {
-      "p1": "Reka bentuk sistem Anda",
-      "p2": "Jana UX/UI Anda",
-      "p3": "Petakan kod Anda",
-      "p4": "Blueprint hidup",
-      "p5": "Bina dengan AI Anda",
-      "p6": "Audit kod Anda"
-    },
-    "modeLabel": "Mod pembinaan",
     "modes": {
       "design": {
-        "eyebrow": "Hasrat → Reka bentuk sistem",
         "title": "Reka bentuk daripada hasrat",
-        "description": "Huraikan apa yang ingin Anda bina. Think4Ever menukarkannya menjadi blueprint yang boleh disemak merangkumi peranan, aliran kerja, peraturan dan kriteria penerimaan — kemudian membinanya.",
         "promptLabel": "Apakah yang ingin Anda bina?",
-        "placeholder": "Aplikasi servis lapangan yang membolehkan juruteknik menerima tugasan, merekod alat ganti dan menutup perintah kerja",
-        "preparing": "Bagus — kami sedang menyediakan blueprint Anda. Daftar dan mari kita bina.",
-        "required": "Apa yang ingin Anda bina wajib diisi."
+        "preparing": "Bagus — kami sedang menyediakan blueprint Anda. Daftar dan mari kita bina."
       },
       "analyze": {
-        "eyebrow": "Kod → Kefahaman",
         "title": "Analisis kod sedia ada",
-        "description": "Bawa projek sebenar — URL GitHub awam sekarang, atau fail ZIP / repositori yang disambungkan selepas Anda masuk. Kami mengimportnya dan memetakan sistem ke dalam paparan visual yang boleh disemak.",
         "promptLabel": "Huraikan fokus projek atau URL repositori",
-        "placeholder": "cth. https://github.com/owner/repository atau huraikan bahagian pangkalan kod yang ingin Anda fahami dan visualkan...",
-        "preparing": "Bagus — kami sedang memetakan repositori Anda. Daftar dan mari kita bina.",
-        "required": "Fokus projek atau URL repositori wajib diisi."
+        "preparing": "Bagus — kami sedang memetakan repositori Anda. Daftar dan mari kita bina."
       },
       "harden": {
-        "eyebrow": "Kod → Sedia untuk pengeluaran",
         "title": "Pengukuhan pengeluaran",
-        "description": "Import pangkalan kod Anda, petakan sistem, kemudian ejen penyemak mengauditnya berdasarkan senarai semak kesediaan pengeluaran: keselamatan, konfigurasi, kebolehpercayaan, data, kebolehperhatian, penempatan dan banyak lagi.",
         "promptLabel": "Huraikan kebimbangan keselamatan atau seni bina tertentu",
-        "placeholder": "cth. Senarai semak audit untuk keselamatan, konfigurasi, kebolehpercayaan, data, kebolehperhatian dan kesediaan penempatan...",
-        "preparing": "Bagus — kami sedang menyediakan semakan pengeluaran Anda. Daftar dan mari kita bina.",
-        "required": "Kebimbangan keselamatan atau seni bina wajib diisi."
+        "preparing": "Bagus — kami sedang menyediakan semakan pengeluaran Anda. Daftar dan mari kita bina."
       },
       "prototype": {
-        "eyebrow": "Idea → Prototaip berfungsi",
         "title": "Prototaip pantas",
-        "description": "Huraikan idea Anda dan dapatkan prototaip berfungsi yang dibina terus dari sisi pembangunan. Pengukuhan pengeluaran dan reka bentuk yang lebih mendalam boleh menyusul kemudian.",
         "promptLabel": "Apakah yang perlu dilakukan oleh prototaip itu?",
-        "placeholder": "Penjejak tabiat dengan rentetan harian dan skrin semakan mingguan",
-        "preparing": "Bagus — kami sedang menyediakan prototaip Anda. Daftar dan mari kita bina.",
-        "required": "Fungsi prototaip wajib diisi."
+        "preparing": "Bagus — kami sedang menyediakan prototaip Anda. Daftar dan mari kita bina."
+      }
+    }
+  },
+  "homeCustomers": {
+    "title": "Pasukan yang mereka bentuk sebelum membina",
+    "storyLabel": "Kisah pelanggan {name}",
+    "link": "Lihat kisah pelanggan"
+  },
+  "homeWhy": {
+    "eyebrow": "Mengapa Think4Ever",
+    "titleA": "Pembina aplikasi AI",
+    "titleB": "yang mengutamakan reka bentuk dan dipacu spesifikasi",
+    "titleC": ".",
+    "lede": "Kebanyakan pembina aplikasi AI meluru dari prompt terus ke kod. Think4Ever mereka bentuk dahulu: anda melihat dan meluluskan spesifikasi serta seni bina sebelum apa-apa dibina. Bukan jalan terpantas ke demo. Vibe coding, dilakukan dengan betul.",
+    "caption": "Pembina aplikasi AI biasa berbanding Think4Ever",
+    "area": "Aspek",
+    "typical": "Pembina aplikasi AI biasa",
+    "ours": "Think4Ever",
+    "rows": {
+      "start": {
+        "label": "Titik permulaan",
+        "typical": "Prompt terus menjadi kod.",
+        "ours": "Prompt menjadi reka bentuk yang anda semak dahulu."
+      },
+      "spec": {
+        "label": "Spesifikasi",
+        "typical": "Hilang entah di mana dalam sejarah sembang.",
+        "ours": "Spesifikasi bertulis tentang keperluan, peraturan dan aliran yang boleh anda baca dan sunting."
+      },
+      "architecture": {
+        "label": "Seni bina",
+        "typical": "Apa sahaja yang dipilih model, tersembunyi dalam kod.",
+        "ours": "Direka dengan sengaja, kelihatan dan anda yang menentukan."
+      },
+      "transparency": {
+        "label": "Ketelusan",
+        "typical": "Kotak hitam: anda melihat hasilnya, bukan sebabnya.",
+        "ours": "Setiap keputusan kelihatan dan boleh dijejak kepada spesifikasi."
+      },
+      "agents": {
+        "label": "Ejen pengekodan",
+        "typical": "Setiap ejen bermula daripada potongan sembangnya sendiri.",
+        "ours": "Claude Code, Cursor dan Codex semuanya bekerja daripada reka bentuk lulus yang sama, sebagai konteks hidup."
+      },
+      "changes": {
+        "label": "Perubahan",
+        "typical": "Pembetulan di satu tempat senyap-senyap merosakkan tempat lain.",
+        "ours": "Setiap perubahan disemak berdasarkan apa yang anda luluskan sebelum dibina."
+      }
+    }
+  },
+  "homeHow": {
+    "eyebrow": "Cara ia berfungsi",
+    "titleA": "Reka bentuk dahulu.",
+    "titleB": "Kemudian bina.",
+    "lede": "Dipacu spesifikasi sejak prompt pertama, dan setiap langkah kelihatan. Tiada apa-apa yang menjadi kotak hitam.",
+    "steps": {
+      "design": {
+        "title": "Reka bentuk",
+        "text": "Terangkan idea atau bawa kod anda. Think4Ever menyediakan spesifikasi dan seni bina sebagai satu blueprint hidup: gambaran yang sentiasa terkini tentang cara aplikasi anda berfungsi."
+      },
+      "review": {
+        "title": "Semak",
+        "text": "Anda meluluskan reka bentuk sebelum sebarang kod wujud. Think4Ever menyemak setiap permintaan berdasarkan peraturan yang anda luluskan dan menandakan konflik."
+      },
+      "build": {
+        "title": "Bina",
+        "text": "Kod dibina daripada spesifikasi yang diluluskan, dalam Think4Ever atau oleh ejen pengekodan anda sendiri. Setiap perubahan menunjukkan terlebih dahulu apa yang disentuhnya."
       }
     },
+    "map": {
+      "center": "Blueprint",
+      "requirements": "Keperluan",
+      "rules": "Peraturan perniagaan",
+      "workflows": "Aliran kerja",
+      "architecture": "Seni bina",
+      "screens": "Skrin"
+    },
+    "check": {
+      "label": "Semakan koheren: konflik",
+      "conflict": "“Bayaran balik dalam 60 hari” melanggar peraturan yang diluluskan.",
+      "ruleLabel": "Peraturan yang diluluskan:",
+      "rule": "bayaran balik hanya dalam 30 hari selepas pembelian.",
+      "edit": "Sunting permintaan",
+      "update": "Kemas kini peraturan"
+    },
+    "impact": {
+      "refund": "Dasar bayaran balik",
+      "refundType": "Peraturan",
+      "payments": "API pembayaran",
+      "paymentsType": "Perkhidmatan",
+      "ui": "UI pelanggan",
+      "uiType": "Skrin",
+      "tests": "Ujian penerimaan",
+      "testsType": "Ujian",
+      "mcpClients": "Klien MCP"
+    },
+    "existing": {
+      "label": "Sudah ada kod?",
+      "legacy": {
+        "title": "Kod warisan, tanpa reka bentuk",
+        "text": "Jana blueprint yang hilang daripada kod itu sendiri."
+      },
+      "migrate": {
+        "title": "Beralih ke stack baharu",
+        "text": "Lakukan kejuruteraan songsang pada reka bentuk, kemudian bina semula dengan teknologi moden."
+      },
+      "harden": {
+        "title": "Kukuhkan aplikasi buatan AI",
+        "text": "Sembilan semakan melangkaui keselamatan: kebolehpercayaan, prestasi, ujian dan banyak lagi."
+      }
+    },
+    "context": {
+      "titleA": "Reka bentuk anda menjadi",
+      "titleB": "konteks hidup",
+      "titleC": "untuk ejen pengekodan anda.",
+      "text": "Sambungkan Claude Code, Cursor atau Codex ke projek anda melalui pelayan MCP Think4Ever. Setiap ejen membaca spesifikasi lulus yang sama dan bukan meneka, dan kodnya kembali ke ruang kerja Think4Ever anda.",
+      "step1A": "Cipta token dalam",
+      "step1Menu": "MCP & Tools",
+      "step1B": ", kemudian tambah pelayan",
+      "step1C": "pada ejen anda",
+      "step2": "Ejen anda membaca projek, konsep, tugas dan failnya",
+      "step3": "Kod mengalir kembali, dan imbasan baharu memastikan reka bentuk selari dengan kod"
+    },
+    "videos": {
+      "label": "Lihat cara ia berfungsi",
+      "codeToDesign": "Kod → Reka bentuk",
+      "designToCode": "Reka bentuk → Kod",
+      "hardening": "Production Hardening",
+      "more": "Lebih banyak video produk"
+    }
+  },
+  "homeBlueprint": {
+    "eyebrow": "Apa yang ada dalam reka bentuk Think4Ever",
+    "titleA": "AI menjadikan kod murah.",
+    "titleB": "Ia tidak menjadikan kod betul.",
+    "lede": "Reka bentuk Think4Ever ialah blueprint hidup: rekod yang diluluskan tentang apa yang patut dilakukan aplikasi anda, bukan sekadar huraian tentang apa yang sudah dilakukan kod.",
+    "groups": {
+      "intent": {
+        "title": "Hasrat",
+        "items": ["Keperluan", "Peta konsep", "Seni bina fungsian"]
+      },
+      "behavior": {
+        "title": "Tingkah laku",
+        "items": ["Aliran perniagaan", "Peraturan perniagaan", "Peranan dan kebenaran"]
+      },
+      "structure": {
+        "title": "Struktur",
+        "items": ["Objek data", "Integrasi dan API", "Seni bina teknikal"]
+      },
+      "experience": {
+        "title": "Pengalaman",
+        "items": ["Reka bentuk UI"]
+      },
+      "delivery": {
+        "title": "Penyampaian",
+        "items": ["Dokumen keperluan", "Pelan hala tuju dan pelan pembinaan", "Laporan kesediaan pengeluaran"]
+      }
+    },
+    "props": ["Diluluskan, bukan sekadar dijana", "Berhubung, supaya anda melihat kesan dahulu", "Hidup dua hala: daripada hasrat atau daripada kod"],
+    "link": "Baca: Blueprint Hidup sebagai sistem rekod"
+  },
+  "homeBuilt": {
+    "eyebrow": "Dibina dengan Think4Ever",
+    "title": "Aplikasi sebenar, direka sebelum dibina.",
+    "link": "Lihat showcase",
+    "imageAlt": "Tangkapan skrin aplikasi {name}",
+    "apps": {
+      "luden": {
+        "meta": "Pendidikan · Amerika Latin",
+        "text": "Ambil gambar papan putih dan dapatkan perlumbaan pembelajaran empat peringkat, dengan tutor AI yang memberi petunjuk, tidak pernah jawapannya."
+      },
+      "plazo": {
+        "meta": "Kesihatan · Colombia",
+        "text": "Menunjukkan kepada pesakit sama ada syarikat insurans kesihatan mereka masih dalam tempoh undang-undang, dan membantu menulis aduan apabila terlewat."
+      },
+      "ruta-del-tramite": {
+        "meta": "Kesihatan · Colombia",
+        "text": "Membimbing orang yang urusan kesihatannya tersekat: di mana ia sekarang, langkah rasmi seterusnya dan bantuan menulis permohonan."
+      }
+    }
+  },
+  "homeClosing": {
+    "title": "Muat naik pangkalan kod yang anda takuti.",
+    "text": "Pelan percuma dengan 500 kredit. Tanpa kad kredit.",
+    "button": "Mula percuma"
+  },
+  "homeHero": {
+    "titleA": "Apa yang anda mahu",
+    "titleB": "reka bentuk dan bina",
+    "titleC": "?",
+    "lede": "Terangkan idea atau bawa kod anda. Think4Ever memetakan bagaimana ia patut berfungsi, supaya pasukan dan ejen AI anda membina perkara yang betul.",
+    "ideaLabel": "Terangkan idea anda, atau tampal pautan GitHub",
+    "chipsLabel": "Pilih tempat untuk bermula",
+    "required": "Ceritakan sedikit dahulu: satu ayat sudah cukup.",
+    "freePlan": "Pelan percuma dengan 500 kredit",
     "noCard": "Tanpa kad kredit",
-    "seoH1": "Think4Ever menukar idea atau kod Anda menjadi blueprint hidup.",
-    "seeHowItWorks": "Lihat cara ia berfungsi",
-    "proofPre": "Pasukan di",
-    "proofAnd": "dan",
-    "proofPost": "mereka bentuk sebelum membina dengan Think4Ever.",
-    "proofLink": "Baca kisah mereka"
+    "haveAccount": "Ada akaun?",
+    "signIn": "Log masuk",
+    "campaignLine": "Datang dari Lovable atau Emergent? Dapatkan laporan kesediaan percuma anda",
+    "lovable": "Aplikasi Lovable",
+    "emergent": "Aplikasi Emergent",
+    "modes": {
+      "design": {
+        "chip": "Reka bentuk daripada hasrat",
+        "chipShort": "Reka bentuk daripada hasrat",
+        "button": "Mula membina",
+        "placeholder": "Aplikasi servis lapangan tempat juruteknik menerima kerja, merekod alat ganti dan menutup arahan kerja"
+      },
+      "analyze": {
+        "chip": "Analisis kod sedia ada",
+        "chipShort": "Analisis kod",
+        "button": "Analisis kod saya",
+        "placeholder": "Tampal pautan GitHub awam, cth. https://github.com/your-org/your-app"
+      },
+      "harden": {
+        "chip": "Production Hardening",
+        "chipShort": "Kukuhkan kod",
+        "button": "Semak kod saya",
+        "placeholder": "Tampal pautan GitHub dan beritahu kami apa yang perlu sedia untuk pengeluaran"
+      },
+      "prototype": {
+        "chip": "Prototaip pantas",
+        "chipShort": "Prototaip pantas",
+        "button": "Bina prototaip",
+        "placeholder": "Halaman tempahan untuk studio yoga dengan kelas, kalendar dan pembayaran"
+      }
+    }
   },
   "nav": {
     "productionHardeningShort": "Audit & baiki kod janaan AI",
@@ -196,187 +375,12 @@
     },
     "apps": "Aplikasi",
     "whatsNew": "Terbaharu",
-    "whatsNewDesc": "Setiap ciri baharu, bulan demi bulan."
+    "whatsNewDesc": "Setiap ciri baharu, bulan demi bulan.",
+    "docsDesc": "Panduan untuk setiap bahagian Think4Ever.",
+    "showcaseDesc": "Aplikasi sebenar yang dibina dengan Think4Ever."
   },
   "hero": {
-    "eyebrow": "Kod warisan atau kod janaan AI mewujudkan titik buta yang tidak dapat dilihat sesiapa pun.",
-    "titlePrefix": "Fahami sistem. ",
-    "titleHighlight": "Ubah dengan yakin.",
-    "subtitle": "Pembangunan dipacu spesifikasi daripada blueprint hidup: tukar pangkalan kod menjadi peta sistem bersama yang boleh disemak dalam beberapa minit, kemudian pastikan setiap perubahan selari dengan hasrat perniagaan.",
-    "intro": "Blueprint hidup ialah gambar rajah seni bina dan spesifikasi perisian anda di satu tempat. Pasukan anda menyemaknya, dan ejen pengekodan anda membina daripadanya. Itulah pembangunan dipacu spesifikasi: bersetuju tentang apa yang perlu dilakukan sistem, kemudian tulis kod.",
-    "ctaPrimary": "Analisis projek →",
-    "ctaSecondary": "Tonton demo ↗",
-    "micro": "Tanpa kad kredit · Teruskan menggunakan alat pengekodan sedia ada",
-    "cardOneBadge": "KOD → REKA BENTUK",
-    "cardOneTitle": "Fahami dan visualkan sistem Anda.",
-    "cardOneRepoTag": "PROJEK SEDIA ADA",
-    "cardOneRepoName": "appointment-platform",
-    "cardOneBlueprintTag": "LIVING BLUEPRINT",
-    "cardOneBlueprintName": "Sistem yang saling bersambung",
-    "cardTwoBadge": "REKA BENTUK → KOD",
-    "cardTwoTitle": "Pembangunan dipacu spesifikasi, setia kepada hasrat perniagaan.",
-    "cardTwoIntentTag": "OBJEKTIF DILULUSKAN",
-    "cardTwoIntentName": "Bayaran balik kekal boleh disemak dan kelihatan kepada pelanggan.",
-    "cardTwoImplTag": "PELAKSANAAN",
-    "cardTwoImplName": "Peraturan, aliran kerja dan kriteria penerimaan",
-    "cardTwoStatus": "✓ objektif dikekalkan",
-    "tabOne": "KOD → REKA BENTUK",
-    "tabTwo": "REKA BENTUK → KOD",
-    "cardOneFooter": "Peta repositori hidup disegerakkan secara masa nyata",
-    "cardTwoFooter": "Hasrat yang diluluskan dikuatkuasakan sebelum kod dijalankan",
-    "nodeBooking": "Tempahan",
-    "nodePayments": "Pembayaran",
-    "nodeRefundRule": "Peraturan bayaran balik",
-    "nodeUI": "UI",
-    "watchDemo": "Tonton Demo"
-  },
-  "problem": {
-    "layerCode": "Kod",
-    "layerWorkflows": "Aliran kerja",
-    "layerDecisions": "Keputusan",
-    "eyebrow": "Jurang konteks",
-    "title": "AI menulis kod lebih pantas daripada kemampuan pasukan Anda memahaminya. Pada setiap sprint,",
-    "card1Tag": "Konteks ditetapkan semula",
-    "card1Title": "Setiap tugasan bermula daripada serpihan",
-    "card1Desc": "Setiap sesi ejen hanya membina semula sebahagian daripada sistem.",
-    "card2Tag": "Pasukan melihat gambaran berbeza",
-    "card2Title": "Pengetahuan tersebar di pelbagai tempat",
-    "card2Desc": "Kod, aliran kerja dan keputusan perniagaan semakin terpisah.",
-    "card3Tag": "Impak muncul lewat",
-    "card3Title": "Perubahan setempat menjadi perubahan sistem",
-    "card3Desc": "Satu keputusan boleh mengubah API, data, aliran kerja, UI dan ujian.",
-    "titleHighlight": "jurang itu semakin melebar."
-  },
-  "productModel": {
-    "eyebrow": "Blueprint hidup",
-    "title": "Satu sistem.",
-    "subtitle": "Seni bina untuk kejuruteraan. Aliran kerja untuk operasi. Peraturan perniagaan untuk produk. Satu model bersambung di bawahnya.",
-    "persp1Tag": "KEJURUTERAAN",
-    "persp1Title": "Seni bina dan kebergantungan",
-    "persp2Tag": "PRODUK",
-    "persp2Title": "Perjalanan dan peraturan perniagaan",
-    "persp3Tag": "OPERASI",
-    "persp3Title": "Aliran kerja dan pengecualian",
-    "persp4Tag": "SENI BINA & DATA",
-    "persp4Title": "Perkhidmatan, API dan aliran maklumat",
-    "centerTag": "LIVING BLUEPRINT",
-    "centerTitle": "Konteks bersama yang kekal bersama sistem.",
-    "titleHighlight": "Setiap perspektif.",
-    "carousel": [
-      {
-        "title": "Skrin & Navigasi",
-        "description": "Setiap skrin aplikasi Anda pada satu peta visual, beserta laluan navigasi di antaranya. Klik mana-mana skrin kemudian untuk memperhalusinya atau mereka bentuk UI-nya."
-      },
-      {
-        "title": "Aliran Perniagaan",
-        "description": "Aliran langkah demi langkah yang menunjukkan cara kerja bergerak dalam aplikasi Anda — tempahan, kelulusan, eskalasi — supaya semua orang bersetuju tentang proses sebelum ia dibina."
-      },
-      {
-        "title": "Objek Data",
-        "description": "Model data lengkap Anda: setiap entiti dengan medannya dan hubungan antara objek. Ini kemudian menjadi pangkalan data sebenar."
-      },
-      {
-        "title": "Peranan & Kebenaran",
-        "description": "Siapa boleh melihat dan melakukan apa — setiap peranan pengguna dengan hak aksesnya, dipetakan kepada skrin dan tindakan."
-      },
-      {
-        "title": "Peraturan Perniagaan",
-        "description": "Dasar dan kekangan yang dikuatkuasakan aplikasi Anda secara automatik — pengesahan, had, pengiraan dan syarat."
-      },
-      {
-        "title": "Integrasi",
-        "description": "Sistem luaran yang berhubung dengan aplikasi Anda — pembayaran, e-mel, pemesejan, API pihak ketiga — dan di mana setiap satunya bersambung."
-      },
-      {
-        "title": "Seni Bina Fungsian",
-        "description": "Dokumen gambaran keseluruhan satu poster bagi seluruh penyelesaian, dibina secara automatik sejurus selepas konsep Anda — sedia dikongsi dengan pasukan."
-      },
-      {
-        "title": "Titik Akhir API",
-        "description": "Kontrak perkhidmatan: setiap titik akhir API dengan kaedah, laluan, permintaan dan responsnya — jambatan antara skrin dan data Anda."
-      },
-      {
-        "title": "Keadaan & Kitaran Hayat",
-        "description": "Cara objek utama berpindah antara keadaan — tempahan daripada diminta kepada disahkan kepada selesai — beserta peralihan dan siapa yang boleh mencetuskannya."
-      },
-      {
-        "title": "Peristiwa & Tugas",
-        "description": "Jentera di latar belakang: tugas berjadual, pemberitahuan dan tindak balas berasaskan peristiwa yang memastikan aplikasi terus berjalan tanpa sesiapa mengklik."
-      },
-      {
-        "title": "Keperluan",
-        "description": "Tentukan ciri Produk Berdaya Maju Minimum (MVP) dan peranan pengguna Anda."
-      },
-      {
-        "title": "Konsep",
-        "description": "Memecahkan keperluan Anda kepada Blok Konsep individu."
-      },
-      {
-        "title": "Reka Bentuk UI",
-        "description": "Lihat dan berinteraksi dengan reka bentuk UI yang dijana untuk konsep Anda."
-      },
-      {
-        "title": "Ringkasan Konsep",
-        "description": "Paparan peringkat tinggi sistem"
-      },
-      {
-        "title": "Persekitaran & Konfigurasi",
-        "description": "Parameter persekitaran dan konfigurasi sistem"
-      },
-      {
-        "title": "Dokumentasi Perisian",
-        "description": "Urus dokumentasi keperluan untuk projek Anda."
-      },
-      {
-        "title": "MCP Connect & Tools",
-        "description": "Sambungkan klien AI ke platform ini melalui Model Context Protocol"
-      },
-      {
-        "title": "MCP — Tools & Test",
-        "description": "Sambungkan klien AI ke platform ini melalui Model Context Protocol"
-      },
-      {
-        "title": "Peta Struktur Projek",
-        "description": "Paparan menyeluruh keseluruhan Projek"
-      }
-    ]
-  },
-  "values": {
-    "card1Tag": "Kejelasan",
-    "card1Title": "Lihat cara seluruh sistem berfungsi.",
-    "card1Desc": "Berikan setiap peranan paparan yang diperlukan, bersambung dengan sumber kefahaman yang sama.",
-    "card2Tag": "Koheren",
-    "card2Title": "Pastikan setiap perubahan setia kepada hasrat.",
-    "card2Desc": "Bandingkan pelaksanaan yang dicadangkan dengan peraturan perniagaan yang diluluskan dan lihat impaknya ke seluruh sistem.",
-    "card3Tag": "Kawalan",
-    "card3Title": "Pilih cara kerja dilaksanakan.",
-    "card3Desc": "Pastikan konteks yang telah disemak konsisten merentas alat pengekodan, model dan persekitaran pelaksanaan.",
-    "compatTitle": "Teruskan menggunakan alat pengekodan Anda.",
-    "compatDesc": "Kongsi konteks yang telah disemak yang sama dengan Claude Code, Codex, Cursor, Windsurf dan klien MCP yang lain."
-  },
-  "coherence": {
-    "eyebrow": "Koheren dalam tindakan",
-    "titlePrefix": "Luluskan hasrat. ",
-    "titleHighlight": "Lihat impak sebelum pelaksanaan.",
-    "subtitle": "Ketahui bila perubahan yang dicadangkan bercanggah dengan peraturan yang diluluskan — dan apa lagi yang terkesan.",
-    "approvedTag": "HASRAT PERNIAGAAN DILULUSKAN",
-    "approvedTitle": "Hantar pesanan hanya selepas pembayaran disahkan.",
-    "approvedDesc": "",
-    "proposedTag": "PELAKSANAAN DICADANGKAN",
-    "proposedTitle": "Lepaskan pesanan untuk penghantaran sebaik sahaja pembayaran selesai.",
-    "proposedDesc": "",
-    "alertTag": "SEMAKAN KOHEREN",
-    "alertTitle": "Perubahan ini bercanggah dengan hasrat yang diluluskan.",
-    "alertDesc": "Selesaikan keputusan ini sebelum pelaksanaan.",
-    "impactTag": "IMPAK PERUBAHAN",
-    "impactTitle": "Terkesan oleh perubahan ini",
-    "nodes": [
-      "Dasar bayaran balik",
-      "API Pembayaran",
-      "UI Pelanggan",
-      "Pemberitahuan",
-      "Ujian penerimaan"
-    ]
+    "intro": "Blueprint hidup ialah gambar rajah seni bina dan spesifikasi perisian anda di satu tempat. Pasukan anda menyemaknya, dan ejen pengekodan anda membina daripadanya. Itulah pembangunan dipacu spesifikasi: bersetuju tentang apa yang perlu dilakukan sistem, kemudian tulis kod."
   },
   "persistent": {
     "eyebrow": "Konteks berterusan untuk manusia dan ejen",
@@ -397,14 +401,6 @@
     "step3Desc": "Bina dalam Think4Ever atau bawa konteks yang diluluskan ke ejen pengekodan Anda.",
     "titleHighlight": "ubah."
   },
-  "demo": {
-    "eyebrow": "Lihat produk",
-    "title": "Tonton Think4Ever berfungsi dalam",
-    "subtitle": "Lihat projek sedia ada menjadi model sistem yang boleh diperiksa, kemudian lihat hasrat sistem yang telah disemak memandu pelaksanaan.",
-    "btnCodeToDesign": "Kod → Reka bentuk",
-    "btnDesignToCode": "Reka bentuk → Kod",
-    "titleHighlight": "kedua-dua arah."
-  },
   "cta": {
     "title": "Muat naik pangkalan kod yang Anda takuti.",
     "subtitle": "Dalam beberapa minit, Anda akan melihat cara ia sebenarnya berfungsi — dan apa yang akan terkesan oleh setiap perubahan.",
@@ -417,7 +413,9 @@
     "contact": "Hubungi",
     "faq": "Soalan Lazim",
     "trust": "Kepercayaan & Keselamatan",
-    "copyright": "© 2026 Think4Ever™"
+    "copyright": "© 2026 Think4Ever™",
+    "tagline": "Reka bentuk dengan betul sebelum membina.",
+    "trademark": "Lovable dan Emergent ialah tanda dagangan pemilik masing-masing. Think4Ever tidak bergabung dengan, disokong oleh atau ditaja oleh mereka."
   },
   "howItWorksPage": {
     "heroEyebrow": "Cara ia berfungsi",
@@ -1870,42 +1868,6 @@
       }
     }
   },
-  "contextGap": {
-    "eyebrow": "Jurang konteks",
-    "titleBefore": "AI menulis kod lebih pantas daripada kemampuan pasukan Anda untuk",
-    "titleHighlight": "memahaminya",
-    "titleAfter": ".",
-    "caption": "Bekerja tanpa peta sistem bersama berbanding bekerja dalam Think4Ever",
-    "area": "Bidang",
-    "withoutTitle": "Tanpa peta bersama",
-    "withTitle": "Dengan Think4Ever",
-    "compareShow": "Bandingkan dengan bekerja tanpa peta bersama",
-    "compareHide": "Sembunyikan perbandingan",
-    "rows": {
-      "context": {
-        "label": "Konteks",
-        "without": "Setiap tugasan bermula daripada serpihan. Setiap ejen mendapat sebahagian sistem yang berbeza.",
-        "with": "Setiap ejen pengekodan mendapat konteks sistem yang sama dan telah disemak."
-      },
-      "knowledge": {
-        "label": "Pengetahuan",
-        "without": "Kod, aliran kerja dan keputusan perniagaan berada di tempat berbeza dan semakin terpisah.",
-        "with": "Satu model bersambung bagi keperluan, peraturan, aliran dan seni bina."
-      },
-      "changes": {
-        "label": "Perubahan",
-        "without": "Perubahan setempat diam-diam menjadi perubahan sistem.",
-        "with": "Lihat impak sebelum apa-apa dilaksanakan."
-      },
-      "tools": {
-        "label": "Alat",
-        "without": "Anda menerangkan semula produk kepada setiap ejen dan setiap ahli pasukan baharu.",
-        "with": "Teruskan menggunakan alat pengekodan Anda. Claude Code, Cursor, Codex dan lain-lain membaca blueprint yang sama."
-      }
-    },
-    "cta": "Mulakan percuma",
-    "note": "Pelan percuma dengan 500 kredit. Tanpa kad kredit."
-  },
   "whatsNewPage": {
     "metaTitle": "Apa yang terbaharu dalam Think4Ever | Think4Ever",
     "metaDesc": "Semua yang baharu di Think4Ever sejak September 2025, bulan demi bulan: 202 ciri untuk merancang, mereka bentuk, membina dan berkongsi perisian dengan AI.",
@@ -1951,6 +1913,16 @@
     "ariaLabel": "Terkini daripada Think4Ever",
     "items": [
       {
+        "tag": "Percuma",
+        "text": "Dibina dengan **Lovable**? Dapatkan laporan kesediaan pengeluaran percuma",
+        "campaign": "lovable"
+      },
+      {
+        "tag": "Percuma",
+        "text": "Dibina dengan **Emergent**? Dapatkan laporan kesediaan pengeluaran percuma",
+        "campaign": "emergent"
+      },
+      {
         "tag": "Migrasi",
         "text": "Think4Ever kini menyokong migrasi mudah aplikasi **Anything**",
         "link": "/tutorials/move-your-anything-app-to-think4ever/"
@@ -1982,29 +1954,7 @@
     ]
   },
   "reviewedHandoff": {
-    "customersLink": "Lihat cara YogiFi dan Insignian Homes membina daripada reka bentuk yang diluluskan",
-    "eyebrow": "Selamat datang ke Think4Ever",
-    "title": "Apa yang perlu Anda fahami",
-    "titleHighlight": "atau ubah?",
-    "subtitle": "Pilih laluan terpantas ke paparan sistem yang berguna. Anda boleh bertukar laluan kemudian.",
-    "recommended": "Disyorkan",
-    "steps": [
-      {
-        "category": "KOD → KEFAHAMAN",
-        "title": "Analisis kod sedia ada",
-        "desc": "Tukar projek menjadi peta sistem yang visual dan boleh disemak."
-      },
-      {
-        "category": "KOD → SEDIA UNTUK PENGELUARAN",
-        "title": "Pengukuhan pengeluaran",
-        "desc": "Import pangkalan kod Anda, petakan sistem, kemudian biarkan ejen penyemak mengauditnya berdasarkan senarai semak kesediaan pengeluaran: keselamatan, konfigurasi, kebolehpercayaan, data, kebolehperhatian, penempatan dan banyak lagi."
-      },
-      {
-        "category": "HASRAT → REKA BENTUK SISTEM",
-        "title": "Reka bentuk daripada hasrat",
-        "desc": "Tentukan apa yang mesti benar dan semak sistem sebelum pelaksanaan."
-      }
-    ]
+    "customersLink": "Lihat cara YogiFi dan Insignian Homes membina daripada reka bentuk yang diluluskan"
   },
   "marketplace": {
     "hero": {

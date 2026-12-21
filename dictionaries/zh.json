@@ -1,79 +1,258 @@
 {
   "portalStart": {
-    "startHere": "从这里开始",
-    "titleA": "您想要构建",
-    "titleB": "什么？",
-    "subMobile": "描述需求，我们先设计，再构建。",
-    "subDesktop": "选择一条路径，简单告诉我们您的想法并完成注册——您的工作区将直接从这一步开始，随时可用。",
-    "signup": "继续并注册",
-    "haveAccount": "我已有账户",
-    "haveAccountShort": "已有账户？",
-    "signIn": "登录",
     "installApp": "或安装应用",
-    "send": "创建我的蓝图",
-    "orSignUp": "或使用以下方式免费注册",
-    "google": "Google",
-    "email": "邮箱",
     "finePre": "继续即表示您接受",
     "terms": "服务条款",
     "finePost": "和",
     "privacy": "隐私政策",
-    "perk": "免费方案，含 500 积分",
-    "compactLine": "免费方案，含 500 积分 · 无需信用卡 · 已被 EY、YogiFi 和 Insignian Homes 采用",
-    "phrases": {
-      "p1": "设计您的系统",
-      "p2": "生成您的 UX/UI",
-      "p3": "梳理您的代码",
-      "p4": "活蓝图",
-      "p5": "用您的 AI 构建",
-      "p6": "审计您的代码"
-    },
-    "modeLabel": "构建模式",
     "modes": {
       "design": {
-        "eyebrow": "意图 → 系统设计",
         "title": "从意图开始设计",
-        "description": "描述您想要构建的内容。Think4Ever 会将其转化为可审阅的蓝图，涵盖角色、工作流、规则和验收标准，然后进行构建。",
         "promptLabel": "您想要构建什么？",
-        "placeholder": "一款现场服务应用，技术人员可接收任务、记录零件并关闭工单",
-        "preparing": "太好了——我们正在准备您的蓝图。请注册，开始构建吧。",
-        "required": "请填写您想要构建的内容。"
+        "preparing": "太好了——我们正在准备您的蓝图。请注册，开始构建吧。"
       },
       "analyze": {
-        "eyebrow": "代码 → 理解",
         "title": "分析现有代码",
-        "description": "导入真实项目——现在可使用公开的 GitHub URL，登录后还可使用 ZIP 或已连接的代码仓库。我们会导入项目，并将系统梳理为可视化、可审阅的视图。",
         "promptLabel": "描述项目关注点或代码仓库 URL",
-        "placeholder": "例如 https://github.com/owner/repository，或描述您希望理解并可视化的代码库部分……",
-        "preparing": "太好了——我们正在梳理您的代码仓库。请注册，开始构建吧。",
-        "required": "请填写项目关注点或代码仓库 URL。"
+        "preparing": "太好了——我们正在梳理您的代码仓库。请注册，开始构建吧。"
       },
       "harden": {
-        "eyebrow": "代码 → 可投入生产",
         "title": "生产环境加固",
-        "description": "导入您的代码库并梳理系统，然后由审查智能体对照生产就绪清单进行审计：安全、配置、可靠性、数据、可观测性、部署等。",
         "promptLabel": "描述具体的安全或架构方面的顾虑",
-        "placeholder": "例如：针对安全、配置、可靠性、数据、可观测性和部署就绪度的审计清单……",
-        "preparing": "太好了——我们正在准备您的生产评审。请注册，开始构建吧。",
-        "required": "请填写安全或架构方面的顾虑。"
+        "preparing": "太好了——我们正在准备您的生产评审。请注册，开始构建吧。"
       },
       "prototype": {
-        "eyebrow": "创意 → 可运行原型",
         "title": "快速原型",
-        "description": "描述您的创意，即可直接从开发端获得可运行的原型。生产环境加固和更深入的设计可以稍后进行。",
         "promptLabel": "原型需要实现什么功能？",
-        "placeholder": "一款习惯追踪应用，支持每日连续打卡和每周回顾页面",
-        "preparing": "太好了——我们正在准备您的原型。请注册，开始构建吧。",
-        "required": "请填写原型需要实现的功能。"
+        "preparing": "太好了——我们正在准备您的原型。请注册，开始构建吧。"
+      }
+    }
+  },
+  "homeCustomers": {
+    "title": "先设计、再构建的团队",
+    "storyLabel": "{name}客户案例",
+    "link": "查看客户案例"
+  },
+  "homeWhy": {
+    "eyebrow": "为什么选择 Think4Ever",
+    "titleA": "设计优先、规范驱动的",
+    "titleB": "AI 应用构建工具",
+    "titleC": "。",
+    "lede": "大多数 AI 应用构建工具会从一个提示词直接冲向代码。Think4Ever 先做设计：在任何东西被构建之前，你就能看到并批准规范与架构。这不是通往演示的最快路径。这是做对了的 vibe coding。",
+    "caption": "常见 AI 应用构建工具与 Think4Ever 对比",
+    "area": "方面",
+    "typical": "常见 AI 应用构建工具",
+    "ours": "Think4Ever",
+    "rows": {
+      "start": {
+        "label": "起点",
+        "typical": "提示词直接变成代码。",
+        "ours": "提示词先变成一份供你审阅的设计。"
+      },
+      "spec": {
+        "label": "规范",
+        "typical": "丢失在聊天记录的某个角落。",
+        "ours": "一份书面规范，涵盖需求、规则和流程，可阅读、可编辑。"
+      },
+      "architecture": {
+        "label": "架构",
+        "typical": "模型选了什么就是什么，藏在代码里。",
+        "ours": "有意设计、清晰可见，由你决定。"
+      },
+      "transparency": {
+        "label": "透明度",
+        "typical": "黑盒：你看到结果，却看不到原因。",
+        "ours": "每一项决策都清晰可见，并可追溯到规范。"
+      },
+      "agents": {
+        "label": "编码智能体",
+        "typical": "每个智能体都从聊天的一小段开始。",
+        "ours": "Claude Code、Cursor 和 Codex 都基于同一份已批准的设计工作，把它当作活的上下文。"
+      },
+      "changes": {
+        "label": "变更",
+        "typical": "在一处修复，悄悄弄坏了另一处。",
+        "ours": "每次变更在构建之前，都会对照你已批准的内容进行检查。"
+      }
+    }
+  },
+  "homeHow": {
+    "eyebrow": "工作原理",
+    "titleA": "先设计。",
+    "titleB": "再构建。",
+    "lede": "从第一个提示词起就由规范驱动，每一步都清晰可见。没有任何黑盒。",
+    "steps": {
+      "design": {
+        "title": "设计",
+        "text": "描述一个想法，或带上你的代码。Think4Ever 把规范和架构整理成一份活蓝图：一幅始终保持最新的应用运行全貌。"
+      },
+      "review": {
+        "title": "审阅",
+        "text": "在任何代码出现之前，你先批准设计。Think4Ever 会对照你已批准的规则检查每一个请求，并标出冲突。"
+      },
+      "build": {
+        "title": "构建",
+        "text": "代码依据已批准的规范构建，可以在 Think4Ever 中完成，也可以由你自己的编码智能体完成。每次变更都会先显示它涉及的内容。"
       }
     },
+    "map": {
+      "center": "蓝图",
+      "requirements": "需求",
+      "rules": "业务规则",
+      "workflows": "工作流",
+      "architecture": "架构",
+      "screens": "界面"
+    },
+    "check": {
+      "label": "一致性检查：冲突",
+      "conflict": "“60 天内退款”违反了一条已批准的规则。",
+      "ruleLabel": "已批准的规则：",
+      "rule": "仅限购买后 30 天内退款。",
+      "edit": "编辑请求",
+      "update": "更新规则"
+    },
+    "impact": {
+      "refund": "退款政策",
+      "refundType": "规则",
+      "payments": "支付 API",
+      "paymentsType": "服务",
+      "ui": "客户界面",
+      "uiType": "界面",
+      "tests": "验收测试",
+      "testsType": "测试",
+      "mcpClients": "MCP 客户端"
+    },
+    "existing": {
+      "label": "已经有代码了？",
+      "legacy": {
+        "title": "没有设计的遗留代码",
+        "text": "直接从代码本身生成缺失的蓝图。"
+      },
+      "migrate": {
+        "title": "迁移到新技术栈",
+        "text": "反向还原设计，再用现代技术重新构建。"
+      },
+      "harden": {
+        "title": "加固由 AI 构建的应用",
+        "text": "安全之外的九项检查：可靠性、性能、测试等。"
+      }
+    },
+    "context": {
+      "titleA": "你的设计将成为编码智能体的",
+      "titleB": "活的上下文",
+      "titleC": "。",
+      "text": "通过 Think4Ever MCP 服务器，把 Claude Code、Cursor 或 Codex 连接到你的项目。每个智能体读取同一份已批准的规范，而不是靠猜测，它们的代码也会回到你的 Think4Ever 工作区。",
+      "step1A": "在以下位置创建令牌：",
+      "step1Menu": "MCP & Tools",
+      "step1B": "，然后把",
+      "step1C": "服务器添加到你的智能体",
+      "step2": "你的智能体会读取项目、其概念、任务和文件",
+      "step3": "代码流回，重新扫描让设计与代码保持同步"
+    },
+    "videos": {
+      "label": "了解工作原理",
+      "codeToDesign": "代码 → 设计",
+      "designToCode": "设计 → 代码",
+      "hardening": "Production Hardening",
+      "more": "更多产品视频"
+    }
+  },
+  "homeBlueprint": {
+    "eyebrow": "Think4Ever 设计里有什么",
+    "titleA": "AI 让代码变得廉价。",
+    "titleB": "却没有让代码变得正确。",
+    "lede": "Think4Ever 设计是一份活蓝图：它是已批准的记录，说明你的应用应该做什么，而不只是描述代码已经做了什么。",
+    "groups": {
+      "intent": {
+        "title": "意图",
+        "items": ["需求", "概念图", "功能架构"]
+      },
+      "behavior": {
+        "title": "行为",
+        "items": ["业务流程", "业务规则", "角色与权限"]
+      },
+      "structure": {
+        "title": "结构",
+        "items": ["数据对象", "集成与 API", "技术架构"]
+      },
+      "experience": {
+        "title": "体验",
+        "items": ["UI 设计"]
+      },
+      "delivery": {
+        "title": "交付",
+        "items": ["需求文档", "路线图与构建计划", "生产就绪报告"]
+      }
+    },
+    "props": ["已批准，而不只是生成", "相互关联，让你先看到影响", "双向都是活的：从意图出发，或从代码出发"],
+    "link": "阅读：把活蓝图作为权威记录系统"
+  },
+  "homeBuilt": {
+    "eyebrow": "使用 Think4Ever 构建",
+    "title": "真实的应用，先设计、后构建。",
+    "link": "查看案例展示",
+    "imageAlt": "{name}应用截图",
+    "apps": {
+      "luden": {
+        "meta": "教育 · 拉丁美洲",
+        "text": "拍下白板，就能得到一场四个等级的学习竞赛，AI 导师只给提示，从不直接给答案。"
+      },
+      "plazo": {
+        "meta": "医疗 · 哥伦比亚",
+        "text": "向患者显示其医疗保险机构是否仍在法定期限内，逾期时帮助撰写投诉。"
+      },
+      "ruta-del-tramite": {
+        "meta": "医疗 · 哥伦比亚",
+        "text": "为医疗手续卡住的人提供指引：目前进展到哪里、下一个官方步骤，以及撰写申请的帮助。"
+      }
+    }
+  },
+  "homeClosing": {
+    "title": "上传那份让你害怕的代码库。",
+    "text": "免费方案，含 500 点数。无需信用卡。",
+    "button": "免费开始"
+  },
+  "homeHero": {
+    "titleA": "你想要",
+    "titleB": "设计并构建什么",
+    "titleC": "？",
+    "lede": "描述一个想法，或带上你的代码。Think4Ever 会梳理它应该如何运作，让你的团队和 AI 智能体构建出正确的东西。",
+    "ideaLabel": "描述你的想法，或粘贴 GitHub 链接",
+    "chipsLabel": "选择从哪里开始",
+    "required": "先简单说一说：一句话就够了。",
+    "freePlan": "免费方案，含 500 点数",
     "noCard": "无需信用卡",
-    "seoH1": "Think4Ever 将您的创意或代码转化为活蓝图。",
-    "seeHowItWorks": "了解工作原理",
-    "proofPre": "团队包括",
-    "proofAnd": "和",
-    "proofPost": "，他们都在使用 Think4Ever 先设计，再构建。",
-    "proofLink": "阅读他们的故事"
+    "haveAccount": "已有账号？",
+    "signIn": "登录",
+    "campaignLine": "来自 Lovable 或 Emergent？获取免费的就绪度报告",
+    "lovable": "Lovable 应用",
+    "emergent": "Emergent 应用",
+    "modes": {
+      "design": {
+        "chip": "从意图开始设计",
+        "chipShort": "从意图开始设计",
+        "button": "开始构建",
+        "placeholder": "一款现场服务应用：技术人员接单、记录零件并关闭工单"
+      },
+      "analyze": {
+        "chip": "分析现有代码",
+        "chipShort": "分析代码",
+        "button": "分析我的代码",
+        "placeholder": "粘贴公开的 GitHub 链接，例如 https://github.com/your-org/your-app"
+      },
+      "harden": {
+        "chip": "Production Hardening",
+        "chipShort": "加固代码",
+        "button": "检查我的代码",
+        "placeholder": "粘贴 GitHub 链接，并告诉我们哪些内容需要达到生产就绪"
+      },
+      "prototype": {
+        "chip": "快速原型",
+        "chipShort": "快速原型",
+        "button": "构建原型",
+        "placeholder": "一个瑜伽馆预约页面，包含课程、日历和支付"
+      }
+    }
   },
   "nav": {
     "productionHardeningShort": "审计并修复 AI 生成的代码",
@@ -196,131 +375,12 @@
     },
     "apps": "应用",
     "whatsNew": "最新动态",
-    "whatsNewDesc": "每月新增的全部功能。"
+    "whatsNewDesc": "每月新增的全部功能。",
+    "docsDesc": "涵盖 Think4Ever 各个部分的指南。",
+    "showcaseDesc": "使用 Think4Ever 构建的真实应用。"
   },
   "hero": {
-    "eyebrow": "遗留代码或 AI 生成的代码，会形成无人察觉的盲区。",
-    "titlePrefix": "理解系统，",
-    "titleHighlight": "放心地进行变更。",
-    "subtitle": "从活蓝图出发的规范驱动开发：几分钟内将代码库转化为可共享、可审阅的系统图——并让每一次变更始终与业务意图保持一致。",
-    "intro": "活蓝图就是把您软件的架构图和规范放在同一个地方。团队对其进行评审，编码智能体据此构建。这就是规范驱动开发：先约定系统必须做什么，再编写代码。",
-    "ctaPrimary": "分析项目 →",
-    "ctaSecondary": "观看演示 ↗",
-    "micro": "无需信用卡 · 保留您现有的编码工具",
-    "cardOneBadge": "代码 → 设计",
-    "cardOneTitle": "理解并可视化您的系统。",
-    "cardOneRepoTag": "现有项目",
-    "cardOneRepoName": "appointment-platform",
-    "cardOneBlueprintTag": "活蓝图",
-    "cardOneBlueprintName": "互联的系统",
-    "cardTwoBadge": "设计 → 代码",
-    "cardTwoTitle": "规范驱动开发，忠于业务意图。",
-    "cardTwoIntentTag": "已批准的目标",
-    "cardTwoIntentName": "退款保持可审阅，且对客户可见。",
-    "cardTwoImplTag": "实现",
-    "cardTwoImplName": "规则、工作流和验收标准",
-    "cardTwoStatus": "✓ 目标已保留",
-    "tabOne": "代码 → 设计",
-    "tabTwo": "设计 → 代码",
-    "cardOneFooter": "实时同步的代码仓库图",
-    "cardTwoFooter": "代码执行前强制落实已批准的意图",
-    "nodeBooking": "预订",
-    "nodePayments": "支付",
-    "nodeRefundRule": "退款规则",
-    "nodeUI": "UI",
-    "watchDemo": "观看演示"
-  },
-  "problem": {
-    "layerCode": "代码",
-    "layerWorkflows": "工作流",
-    "layerDecisions": "决策",
-    "eyebrow": "上下文差距",
-    "title": "AI 编写代码的速度，快过团队理解代码的速度。随着每一次迭代，",
-    "card1Tag": "上下文重置",
-    "card1Title": "每项任务都从碎片开始",
-    "card1Desc": "每次智能体会话只能还原系统的一部分。",
-    "card2Tag": "团队看到的画面各不相同",
-    "card2Title": "知识分散在不同的地方",
-    "card2Desc": "代码、工作流和业务决策逐渐脱节。",
-    "card3Tag": "影响姗姗来迟",
-    "card3Title": "局部变更演变为系统级变更",
-    "card3Desc": "一个决策就可能改变 API、数据、工作流、UI 和测试。",
-    "titleHighlight": "差距越来越大。"
-  },
-  "productModel": {
-    "eyebrow": "活蓝图",
-    "title": "一个系统。",
-    "subtitle": "为工程提供架构，为运营提供工作流，为产品提供业务规则。底层是同一个互联的模型。",
-    "persp1Tag": "工程",
-    "persp1Title": "架构与依赖关系",
-    "persp2Tag": "产品",
-    "persp2Title": "用户旅程与业务规则",
-    "persp3Tag": "运营",
-    "persp3Title": "工作流与异常情况",
-    "persp4Tag": "架构与数据",
-    "persp4Title": "服务、API 与信息流",
-    "centerTag": "活蓝图",
-    "centerTitle": "与系统同在的共享上下文。",
-    "titleHighlight": "每一种视角。"
-,
-    "carousel": [
-      { "title": "界面与导航", "description": "应用的所有界面集中在一张可视化地图上，并标出界面之间的导航路径。之后可点击任意界面进行优化或设计其 UI。" },
-      { "title": "业务流程", "description": "分步骤展示工作如何在您的应用中流转（预订、审批、升级），让所有人在构建之前就流程达成一致。" },
-      { "title": "数据对象", "description": "您的完整数据模型：每个实体的字段以及对象之间的关系。它之后会成为真正的数据库。" },
-      { "title": "角色与权限", "description": "谁可以查看和执行哪些操作：每个用户角色及其访问权限，并映射到界面和操作。" },
-      { "title": "业务规则", "description": "您的应用自动执行的策略与约束：校验、限制、计算和条件。" },
-      { "title": "集成", "description": "您的应用对接的外部系统（支付、邮件、消息、第三方 API），以及各自的接入位置。" },
-      { "title": "功能架构", "description": "整个解决方案的单页海报式概览文档，在您完成概念后自动生成，可直接分享给团队。" },
-      { "title": "API 端点", "description": "服务契约：每个 API 端点的方法、路径、请求和响应，是界面与数据之间的桥梁。" },
-      { "title": "状态与生命周期", "description": "关键对象如何在不同状态间流转（预订从已申请到已确认再到已完成），以及转换条件和可触发转换的人员。" },
-      { "title": "事件与任务", "description": "后台运转机制：定时任务、通知和事件驱动的响应，让应用无需任何人点击即可持续运行。" },
-      { "title": "需求", "description": "定义 MVP（最小可行产品）的功能和用户角色。" },
-      { "title": "概念", "description": "将您的需求拆解为一个个概念块。" },
-      { "title": "UI 设计", "description": "查看并交互体验为您的概念生成的 UI 设计。" },
-      { "title": "概念摘要", "description": "系统的高层视图" },
-      { "title": "环境与配置", "description": "系统的环境与配置参数" },
-      { "title": "软件文档", "description": "管理项目的需求文档。" },
-      { "title": "MCP 连接与工具", "description": "通过 Model Context Protocol 将 AI 客户端连接到此平台" },
-      { "title": "MCP：工具与测试", "description": "通过 Model Context Protocol 将 AI 客户端连接到此平台" },
-      { "title": "项目结构图", "description": "整个项目的全局视图" }
-    ]
-  },
-  "values": {
-    "card1Tag": "清晰",
-    "card1Title": "看清整个系统如何运转。",
-    "card1Desc": "为每个角色提供所需的视图，并连接到同一个认知来源。",
-    "card2Tag": "一致",
-    "card2Title": "让每一次变更忠于意图。",
-    "card2Desc": "将拟议的实现与已批准的业务规则对比，并查看其对整个系统的影响。",
-    "card3Tag": "掌控",
-    "card3Title": "自主选择工作的完成方式。",
-    "card3Desc": "在不同的编码工具、模型和执行环境之间，保持已审阅的上下文一致。",
-    "compatTitle": "保留您的编码工具。",
-    "compatDesc": "与 Claude Code、Codex、Cursor、Windsurf 及其他 MCP 客户端共享同一份已审阅的上下文。"
-  },
-  "coherence": {
-    "eyebrow": "一致性实战",
-    "titlePrefix": "批准意图，",
-    "titleHighlight": "在执行前查看影响。",
-    "subtitle": "了解拟议的变更何时与已批准的规则冲突，以及它还会影响哪些内容。",
-    "approvedTag": "已批准的业务意图",
-    "approvedTitle": "仅在确认付款后才发货。",
-    "approvedDesc": "",
-    "proposedTag": "拟议的实现",
-    "proposedTitle": "结账完成后立即放行订单发货。",
-    "proposedDesc": "",
-    "alertTag": "一致性检查",
-    "alertTitle": "此变更与已批准的意图冲突。",
-    "alertDesc": "请在执行前解决该决策。",
-    "impactTag": "变更影响",
-    "impactTitle": "受此变更影响的部分",
-    "nodes": [
-      "退款政策",
-      "支付 API",
-      "客户界面",
-      "通知",
-      "验收测试"
-    ]
+    "intro": "活蓝图就是把您软件的架构图和规范放在同一个地方。团队对其进行评审，编码智能体据此构建。这就是规范驱动开发：先约定系统必须做什么，再编写代码。"
   },
   "persistent": {
     "eyebrow": "为人和智能体持续保留的上下文",
@@ -341,14 +401,6 @@
     "step3Desc": "在 Think4Ever 中构建，或将已批准的上下文带入您的编码智能体。",
     "titleHighlight": "变更。"
   },
-  "demo": {
-    "eyebrow": "了解产品",
-    "title": "观看 Think4Ever 在",
-    "subtitle": "看现有项目如何变成可检视的系统模型，再看已审阅的系统意图如何指导实现。",
-    "btnCodeToDesign": "代码 → 设计",
-    "btnDesignToCode": "设计 → 代码",
-    "titleHighlight": "两个方向上的表现。"
-  },
   "cta": {
     "title": "上传那个让您担心的代码库。",
     "subtitle": "几分钟内，您就能看清它的真实运作方式，以及每次变更会牵动哪些部分。",
@@ -361,7 +413,9 @@
     "contact": "联系我们",
     "faq": "常见问题",
     "trust": "信任与安全",
-    "copyright": "© 2026 Think4Ever™"
+    "copyright": "© 2026 Think4Ever™",
+    "tagline": "先设计对，再去构建。",
+    "trademark": "Lovable 和 Emergent 是各自所有者的商标。Think4Ever 与它们没有关联，也未获其认可或赞助。"
   },
   "howItWorksPage": {
     "heroEyebrow": "工作原理",
@@ -1814,42 +1868,6 @@
       }
     }
   },
-  "contextGap": {
-    "eyebrow": "上下文差距",
-    "titleBefore": "AI 编写代码的速度，快过团队",
-    "titleHighlight": "理解代码",
-    "titleAfter": "的速度。",
-    "caption": "没有共享系统图的工作方式与使用 Think4Ever 的工作方式对比",
-    "area": "方面",
-    "withoutTitle": "没有共享系统图",
-    "withTitle": "使用 Think4Ever",
-    "compareShow": "与没有共享系统图的工作方式对比",
-    "compareHide": "隐藏对比",
-    "rows": {
-      "context": {
-        "label": "上下文",
-        "without": "每项任务都从碎片开始。每个智能体只得到系统的一部分。",
-        "with": "每个编码智能体都获得同一份经过审阅的系统上下文。"
-      },
-      "knowledge": {
-        "label": "知识",
-        "without": "代码、工作流和业务决策分散在不同的地方，逐渐脱节。",
-        "with": "需求、规则、流程和架构融为一个互联的模型。"
-      },
-      "changes": {
-        "label": "变更",
-        "without": "局部变更悄然演变为系统级变更。",
-        "with": "在执行任何操作之前，先看到影响。"
-      },
-      "tools": {
-        "label": "工具",
-        "without": "您需要向每个智能体和每位新同事重新解释产品。",
-        "with": "保留您的编码工具。Claude Code、Cursor、Codex 等都读取同一份蓝图。"
-      }
-    },
-    "cta": "免费开始",
-    "note": "免费方案含 500 积分。无需信用卡。"
-  },
   "whatsNewPage": {
     "metaTitle": "Think4Ever 最新动态 | Think4Ever",
     "metaDesc": "自 2025 年 9 月以来 Think4Ever 的全部进展，按月呈现：202 项新功能，助您借助 AI 规划、设计、构建和分享软件。",
@@ -1895,6 +1913,16 @@
     "ariaLabel": "Think4Ever 最新消息",
     "items": [
       {
+        "tag": "免费",
+        "text": "用 **Lovable** 构建的？获取免费的生产就绪报告",
+        "campaign": "lovable"
+      },
+      {
+        "tag": "免费",
+        "text": "用 **Emergent** 构建的？获取免费的生产就绪报告",
+        "campaign": "emergent"
+      },
+      {
         "tag": "迁移",
         "text": "Think4Ever 现已支持轻松迁移 **Anything** 应用",
         "link": "/tutorials/move-your-anything-app-to-think4ever/"
@@ -1926,29 +1954,7 @@
     ]
   },
   "reviewedHandoff": {
-    "customersLink": "了解 YogiFi 和 Insignian Homes 如何基于已批准的设计完成构建",
-    "eyebrow": "欢迎使用 Think4Ever",
-    "title": "您需要理解",
-    "titleHighlight": "或变更什么？",
-    "subtitle": "选择最快获得有用系统视图的路径。您之后可以随时切换。",
-    "recommended": "推荐",
-    "steps": [
-      {
-        "category": "代码 → 理解",
-        "title": "分析现有代码",
-        "desc": "将项目转化为可视化、可审阅的系统图。"
-      },
-      {
-        "category": "代码 → 可投入生产",
-        "title": "生产环境加固",
-        "desc": "导入您的代码库并梳理系统，然后由审查智能体对照生产就绪清单进行审计：安全、配置、可靠性、数据、可观测性、部署等。"
-      },
-      {
-        "category": "意图 → 系统设计",
-        "title": "从意图开始设计",
-        "desc": "定义必须成立的事项，并在实现之前审阅系统。"
-      }
-    ]
+    "customersLink": "了解 YogiFi 和 Insignian Homes 如何基于已批准的设计完成构建"
   },
   "marketplace": {
     "hero": {

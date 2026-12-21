@@ -1,79 +1,258 @@
 {
   "portalStart": {
-    "startHere": "BURADAN BAŞLAYIN",
-    "titleA": "Ne",
-    "titleB": "oluşturmak istiyorsunuz?",
-    "subMobile": "Anlatın. Biz tasarlayalım, sonra oluşturalım.",
-    "subDesktop": "Bir yol seçin, bize biraz bilgi verin ve kaydolun; çalışma alanınız o adımda, hazır olarak açılır.",
-    "signup": "Devam et ve kaydol",
-    "haveAccount": "Zaten hesabım var",
-    "haveAccountShort": "Zaten hesabınız var mı?",
-    "signIn": "Giriş yapın",
     "installApp": "Ya da uygulamayı yükleyin",
-    "send": "Planımı oluştur",
-    "orSignUp": "ya da ücretsiz kaydolun:",
-    "google": "Google",
-    "email": "E-posta",
     "finePre": "Devam ederek",
     "terms": "Koşulları",
     "finePost": "ve",
     "privacy": "Gizlilik Politikasını",
-    "perk": "500 kredilik ücretsiz plan",
-    "compactLine": "500 kredilik ücretsiz plan · Kredi kartı gerekmez · EY, YogiFi ve Insignian Homes tarafından kullanılıyor",
-    "phrases": {
-      "p1": "Sisteminizi tasarlayın",
-      "p2": "UX/UI tasarımınızı üretin",
-      "p3": "Kodunuzu haritalayın",
-      "p4": "Canlı plan",
-      "p5": "Yapay zekânızla oluşturun",
-      "p6": "Kodunuzu denetleyin"
-    },
-    "modeLabel": "Oluşturma modu",
     "modes": {
       "design": {
-        "eyebrow": "Niyet → Sistem tasarımı",
         "title": "Niyetten tasarlayın",
-        "description": "Oluşturmak istediğinizi anlatın. Think4Ever bunu roller, iş akışları, kurallar ve kabul ölçütlerinden oluşan gözden geçirilebilir bir plana dönüştürür, ardından uygulamayı oluşturur.",
         "promptLabel": "Ne oluşturmak istiyorsunuz?",
-        "placeholder": "Teknisyenlerin iş aldığı, parça kaydettiği ve iş emirlerini kapattığı bir saha servisi uygulaması",
-        "preparing": "Harika, planınızı hazırlıyoruz. Kaydolun ve oluşturmaya başlayalım.",
-        "required": "Ne oluşturmak istediğinizi yazmanız gerekir."
+        "preparing": "Harika, planınızı hazırlıyoruz. Kaydolun ve oluşturmaya başlayalım."
       },
       "analyze": {
-        "eyebrow": "Kod → Anlama",
         "title": "Mevcut kodu analiz edin",
-        "description": "Gerçek bir projeyi getirin: şimdi herkese açık bir GitHub URL'si, içeri girdikten sonra ise bir ZIP veya bağlı bir depo. Projeyi içe aktarır ve sistemi görsel, gözden geçirilebilir bir görünümde haritalarız.",
         "promptLabel": "Projenin odak alanlarını veya depo URL'sini yazın",
-        "placeholder": "örn. https://github.com/owner/repository veya kod tabanının anlamak ve görselleştirmek istediğiniz bölümlerini anlatın...",
-        "preparing": "Harika, deponuzu haritalıyoruz. Kaydolun ve oluşturmaya başlayalım.",
-        "required": "Projenin odak alanları veya depo URL'si gereklidir."
+        "preparing": "Harika, deponuzu haritalıyoruz. Kaydolun ve oluşturmaya başlayalım."
       },
       "harden": {
-        "eyebrow": "Kod → Üretime hazır",
         "title": "Üretim sağlamlaştırma",
-        "description": "Kod tabanınızı içe aktarın, sistemi haritalayın; ardından gözden geçirme ajanları onu bir üretim hazırlığı kontrol listesine göre denetler: güvenlik, yapılandırma, güvenilirlik, veri, gözlemlenebilirlik, dağıtım ve daha fazlası.",
         "promptLabel": "Belirli güvenlik veya mimari kaygılarınızı anlatın",
-        "placeholder": "örn. Güvenlik, yapılandırma, güvenilirlik, veri, gözlemlenebilirlik ve dağıtım hazırlığı için denetim kontrol listesi...",
-        "preparing": "Harika, üretim incelemenizi hazırlıyoruz. Kaydolun ve oluşturmaya başlayalım.",
-        "required": "Güvenlik veya mimari kaygıları gereklidir."
+        "preparing": "Harika, üretim incelemenizi hazırlıyoruz. Kaydolun ve oluşturmaya başlayalım."
       },
       "prototype": {
-        "eyebrow": "Fikir → Çalışan prototip",
         "title": "Hızlı prototip",
-        "description": "Fikri anlatın ve doğrudan geliştirme tarafından üretilmiş çalışan bir prototip alın. Üretim sağlamlaştırma ve daha derin tasarım sonradan gelebilir.",
         "promptLabel": "Prototip ne yapmalı?",
-        "placeholder": "Günlük seriler ve haftalık değerlendirme ekranı olan bir alışkanlık takipçisi",
-        "preparing": "Harika, prototipinizi hazırlıyoruz. Kaydolun ve oluşturmaya başlayalım.",
-        "required": "Prototipin ne yapacağını yazmanız gerekir."
+        "preparing": "Harika, prototipinizi hazırlıyoruz. Kaydolun ve oluşturmaya başlayalım."
+      }
+    }
+  },
+  "homeCustomers": {
+    "title": "Kurmadan önce tasarlayan ekipler",
+    "storyLabel": "{name} müşteri hikâyesi",
+    "link": "Müşteri hikâyelerini gör"
+  },
+  "homeWhy": {
+    "eyebrow": "Neden Think4Ever",
+    "titleA": "Önce tasarlayan, spesifikasyon odaklı",
+    "titleB": "yapay zekâ uygulama oluşturucu",
+    "titleC": ".",
+    "lede": "Çoğu yapay zekâ uygulama oluşturucu bir prompttan doğrudan koda koşar. Think4Ever önce tasarlar: hiçbir şey kurulmadan önce spesifikasyonu ve mimariyi görür ve onaylarsınız. Demoya giden en hızlı yol değil. Doğru yapılmış vibe coding.",
+    "caption": "Tipik yapay zekâ uygulama oluşturucular ve Think4Ever karşılaştırması",
+    "area": "Alan",
+    "typical": "Tipik yapay zekâ uygulama oluşturucular",
+    "ours": "Think4Ever",
+    "rows": {
+      "start": {
+        "label": "Başlangıç noktası",
+        "typical": "Prompt doğrudan koda dönüşür.",
+        "ours": "Prompt, önce gözden geçirdiğiniz bir tasarıma dönüşür."
+      },
+      "spec": {
+        "label": "Spesifikasyon",
+        "typical": "Sohbet geçmişinin bir yerinde kaybolur.",
+        "ours": "Okuyup düzenleyebileceğiniz; gereksinimleri, kuralları ve akışları içeren yazılı bir spesifikasyon."
+      },
+      "architecture": {
+        "label": "Mimari",
+        "typical": "Modelin seçtiği her ne ise, kodun içinde gizli.",
+        "ours": "Bilerek tasarlanmış, görünür ve kararı size ait."
+      },
+      "transparency": {
+        "label": "Şeffaflık",
+        "typical": "Kara kutu: çıktıyı görürsünüz, nedenleri değil.",
+        "ours": "Her karar görünür ve spesifikasyona kadar izlenebilir."
+      },
+      "agents": {
+        "label": "Kodlama ajanları",
+        "typical": "Her ajan, sohbetin kendi dilimiyle başlar.",
+        "ours": "Claude Code, Cursor ve Codex hepsi aynı onaylı tasarımdan, canlı bağlam olarak çalışır."
+      },
+      "changes": {
+        "label": "Değişiklikler",
+        "typical": "Bir yerdeki düzeltme sessizce başka bir yeri bozar.",
+        "ours": "Her değişiklik, kurulmadan önce onayladığınızla karşılaştırılır."
+      }
+    }
+  },
+  "homeHow": {
+    "eyebrow": "Nasıl çalışır",
+    "titleA": "Önce tasarım.",
+    "titleB": "Sonra kurulum.",
+    "lede": "İlk prompttan itibaren spesifikasyon odaklı ve her adım görünür. Hiçbir şey kara kutu değil.",
+    "steps": {
+      "design": {
+        "title": "Tasarla",
+        "text": "Bir fikri anlatın ya da kodunuzu getirin. Think4Ever spesifikasyonu ve mimariyi tek bir canlı plan olarak hazırlar: uygulamanızın nasıl çalıştığının her zaman güncel tek bir resmi."
+      },
+      "review": {
+        "title": "Gözden geçir",
+        "text": "Henüz kod yokken tasarımı onaylarsınız. Think4Ever her isteği onayladığınız kurallarla karşılaştırır ve çakışmaları işaretler."
+      },
+      "build": {
+        "title": "Kur",
+        "text": "Kod, onaylı spesifikasyondan Think4Ever'da ya da kendi kodlama ajanınızla kurulur. Her değişiklik önce neye dokunduğunu gösterir."
       }
     },
-    "noCard": "Kredi kartı gerekmez",
-    "seoH1": "Think4Ever, fikrinizi veya kodunuzu canlı bir plana dönüştürür.",
-    "seeHowItWorks": "Nasıl çalıştığını görün",
-    "proofPre": "Think4Ever ile oluşturmadan önce tasarlayan ekipler:",
-    "proofAnd": "ve",
-    "proofPost": ".",
-    "proofLink": "Hikâyelerini okuyun"
+    "map": {
+      "center": "Plan",
+      "requirements": "Gereksinimler",
+      "rules": "İş kuralları",
+      "workflows": "İş akışları",
+      "architecture": "Mimari",
+      "screens": "Ekranlar"
+    },
+    "check": {
+      "label": "Tutarlılık denetimi: çakışma",
+      "conflict": "“60 gün içinde iade”, onaylı bir kuralı bozuyor.",
+      "ruleLabel": "Onaylı kural:",
+      "rule": "iade yalnızca satın alımdan sonraki 30 gün içinde.",
+      "edit": "İsteği düzenle",
+      "update": "Kuralı güncelle"
+    },
+    "impact": {
+      "refund": "İade politikası",
+      "refundType": "Kural",
+      "payments": "Ödeme API'si",
+      "paymentsType": "Servis",
+      "ui": "Müşteri arayüzü",
+      "uiType": "Ekran",
+      "tests": "Kabul testleri",
+      "testsType": "Testler",
+      "mcpClients": "MCP istemcileri"
+    },
+    "existing": {
+      "label": "Kodunuz zaten var mı?",
+      "legacy": {
+        "title": "Eski kod, tasarım yok",
+        "text": "Eksik planı kodun kendisinden üretin."
+      },
+      "migrate": {
+        "title": "Yeni bir yığına geçin",
+        "text": "Tasarımı tersine mühendislikle çıkarın, sonra modern teknolojiyle yeniden kurun."
+      },
+      "harden": {
+        "title": "Yapay zekâyla yapılan uygulamaları sağlamlaştırın",
+        "text": "Güvenliğin ötesinde dokuz denetim: güvenilirlik, performans, test ve daha fazlası."
+      }
+    },
+    "context": {
+      "titleA": "Tasarımınız, kodlama ajanlarınız için",
+      "titleB": "canlı bağlama",
+      "titleC": "dönüşür.",
+      "text": "Claude Code, Cursor veya Codex'i Think4Ever MCP sunucusu aracılığıyla projenize bağlayın. Her ajan tahmin yürütmek yerine aynı onaylı spesifikasyonu okur ve kodu Think4Ever çalışma alanınıza geri döner.",
+      "step1A": "Şurada bir token oluşturun:",
+      "step1Menu": "MCP & Tools",
+      "step1B": ", ardından sunucuyu",
+      "step1C": "ajanınıza ekleyin",
+      "step2": "Ajanınız projeyi, kavramını, görevlerini ve dosyalarını okur",
+      "step3": "Kod geri akar ve yeni bir tarama tasarımı kodla uyumlu tutar"
+    },
+    "videos": {
+      "label": "Nasıl çalıştığını gör",
+      "codeToDesign": "Kod → Tasarım",
+      "designToCode": "Tasarım → Kod",
+      "hardening": "Production Hardening",
+      "more": "Daha fazla ürün videosu"
+    }
+  },
+  "homeBlueprint": {
+    "eyebrow": "Bir Think4Ever tasarımında neler var",
+    "titleA": "Yapay zekâ kodu ucuzlattı.",
+    "titleB": "Doğru yapmadı.",
+    "lede": "Think4Ever tasarımı canlı bir plandır: uygulamanızın ne yapması gerektiğinin onaylı kaydı, kodun zaten ne yaptığının salt bir tarifi değil.",
+    "groups": {
+      "intent": {
+        "title": "Niyet",
+        "items": ["Gereksinimler", "Kavram haritası", "İşlevsel mimari"]
+      },
+      "behavior": {
+        "title": "Davranış",
+        "items": ["İş akışları", "İş kuralları", "Roller ve izinler"]
+      },
+      "structure": {
+        "title": "Yapı",
+        "items": ["Veri nesneleri", "Entegrasyonlar ve API'ler", "Teknik mimari"]
+      },
+      "experience": {
+        "title": "Deneyim",
+        "items": ["Arayüz tasarımları"]
+      },
+      "delivery": {
+        "title": "Teslim",
+        "items": ["Gereksinim belgeleri", "Yol haritası ve kurulum planı", "Üretime hazırlık raporu"]
+      }
+    },
+    "props": ["Onaylı, yalnızca üretilmiş değil", "Bağlantılı, böylece etkiyi önce görürsünüz", "İki yönde canlı: niyetten ya da koddan"],
+    "link": "Okuyun: Kayıt sistemi olarak canlı plan"
+  },
+  "homeBuilt": {
+    "eyebrow": "Think4Ever ile yapıldı",
+    "title": "Kurulmadan önce tasarlanmış gerçek uygulamalar.",
+    "link": "Vitrini gör",
+    "imageAlt": "{name} uygulaması ekran görüntüsü",
+    "apps": {
+      "luden": {
+        "meta": "Eğitim · Latin Amerika",
+        "text": "Beyaz tahtanın fotoğrafını çekin, dört seviyeli bir öğrenme yarışı alın; ipucu veren ama asla cevabı vermeyen bir yapay zekâ öğretmeniyle."
+      },
+      "plazo": {
+        "meta": "Sağlık · Kolombiya",
+        "text": "Hastalara sağlık sigortacılarının hâlâ yasal süre içinde olup olmadığını gösterir, süre aşıldığında şikâyeti yazmaya yardım eder."
+      },
+      "ruta-del-tramite": {
+        "meta": "Sağlık · Kolombiya",
+        "text": "Sağlık işlemi takılan kişilere rehberlik eder: ne aşamada, bir sonraki resmî adım ne ve talebin yazılmasında yardım."
+      }
+    }
+  },
+  "homeClosing": {
+    "title": "Korktuğunuz kod tabanını yükleyin.",
+    "text": "500 kredilik ücretsiz plan. Kredi kartı yok.",
+    "button": "Ücretsiz başla"
+  },
+  "homeHero": {
+    "titleA": "Ne",
+    "titleB": "tasarlayıp kurmak istiyorsunuz",
+    "titleC": "?",
+    "lede": "Bir fikri anlatın ya da kodunuzu getirin. Think4Ever nasıl çalışması gerektiğini haritalar; böylece ekibiniz ve yapay zekâ ajanlarınız doğru şeyi kurar.",
+    "ideaLabel": "Fikrinizi anlatın ya da bir GitHub bağlantısı yapıştırın",
+    "chipsLabel": "Nereden başlayacağınızı seçin",
+    "required": "Önce biraz anlatın: bir cümle yeterli.",
+    "freePlan": "500 kredilik ücretsiz plan",
+    "noCard": "Kredi kartı yok",
+    "haveAccount": "Hesabınız var mı?",
+    "signIn": "Giriş yap",
+    "campaignLine": "Lovable veya Emergent'ten mi geliyorsunuz? Ücretsiz hazırlık raporunuzu alın",
+    "lovable": "Lovable uygulaması",
+    "emergent": "Emergent uygulaması",
+    "modes": {
+      "design": {
+        "chip": "Niyetten tasarla",
+        "chipShort": "Niyetten tasarla",
+        "button": "Kurmaya başla",
+        "placeholder": "Teknisyenlerin iş aldığı, parça kaydettiği ve iş emirlerini kapattığı bir saha servisi uygulaması"
+      },
+      "analyze": {
+        "chip": "Mevcut kodu analiz et",
+        "chipShort": "Kodu analiz et",
+        "button": "Kodumu analiz et",
+        "placeholder": "Herkese açık bir GitHub bağlantısı yapıştırın, ör. https://github.com/your-org/your-app"
+      },
+      "harden": {
+        "chip": "Production Hardening",
+        "chipShort": "Kodu sağlamlaştır",
+        "button": "Kodumu denetle",
+        "placeholder": "Bir GitHub bağlantısı yapıştırın ve nelerin üretime hazır olması gerektiğini söyleyin"
+      },
+      "prototype": {
+        "chip": "Hızlı prototip",
+        "chipShort": "Hızlı prototip",
+        "button": "Prototip kur",
+        "placeholder": "Dersleri, takvimi ve ödemeleri olan bir yoga stüdyosu için rezervasyon sayfası"
+      }
+    }
   },
   "nav": {
     "productionHardeningShort": "Yapay zekâ üretimi kodu denetle ve düzelt",
@@ -196,131 +375,12 @@
     },
     "apps": "Uygulamalar",
     "whatsNew": "Yenilikler",
-    "whatsNewDesc": "Her yeni özellik, ay ay."
+    "whatsNewDesc": "Her yeni özellik, ay ay.",
+    "docsDesc": "Think4Ever'ın her bölümü için rehberler.",
+    "showcaseDesc": "Think4Ever ile kurulmuş gerçek uygulamalar."
   },
   "hero": {
-    "eyebrow": "Eski kod veya yapay zekâ üretimi kod, kimsenin göremediği kör noktalar yaratır.",
-    "titlePrefix": "Sistemi anlayın. ",
-    "titleHighlight": "Güvenle değiştirin.",
-    "subtitle": "Canlı plandan spesifikasyon odaklı geliştirme: bir kod tabanını dakikalar içinde ortak, gözden geçirilebilir bir sistem haritasına dönüştürün; ardından her değişikliği iş niyetiyle uyumlu tutun.",
-    "intro": "Canlı plan, yazılımınızın mimari diyagramı ve spesifikasyonunun tek bir yerde toplanmış halidir. Ekibiniz onu gözden geçirir, kodlama ajanlarınız onun üzerine inşa eder. Spesifikasyon odaklı geliştirme budur: önce sistemin ne yapması gerektiği üzerinde anlaşın, sonra kodu yazın.",
-    "ctaPrimary": "Bir projeyi analiz edin →",
-    "ctaSecondary": "Demoyu izleyin ↗",
-    "micro": "Kredi kartı gerekmez · Mevcut kodlama araçlarınızı koruyun",
-    "cardOneBadge": "KODDAN TASARIMA",
-    "cardOneTitle": "Sisteminizi anlayın ve görselleştirin.",
-    "cardOneRepoTag": "MEVCUT PROJE",
-    "cardOneRepoName": "appointment-platform",
-    "cardOneBlueprintTag": "CANLI PLAN",
-    "cardOneBlueprintName": "Bağlantılı sistem",
-    "cardTwoBadge": "TASARIMDAN KODA",
-    "cardTwoTitle": "Spesifikasyon odaklı geliştirme, iş niyetine sadık.",
-    "cardTwoIntentTag": "ONAYLANMIŞ HEDEF",
-    "cardTwoIntentName": "İadeler gözden geçirilebilir ve müşteri tarafından görülebilir kalır.",
-    "cardTwoImplTag": "UYGULAMA",
-    "cardTwoImplName": "Kural, iş akışı ve kabul ölçütleri",
-    "cardTwoStatus": "✓ hedef korundu",
-    "tabOne": "KODDAN TASARIMA",
-    "tabTwo": "TASARIMDAN KODA",
-    "cardOneFooter": "Canlı depo haritası gerçek zamanlı eşitlenir",
-    "cardTwoFooter": "Onaylanmış niyet, kod çalışmadan önce uygulanır",
-    "nodeBooking": "Rezervasyon",
-    "nodePayments": "Ödemeler",
-    "nodeRefundRule": "İade kuralı",
-    "nodeUI": "Arayüz",
-    "watchDemo": "Demoyu izleyin"
-  },
-  "problem": {
-    "layerCode": "Kod",
-    "layerWorkflows": "İş akışları",
-    "layerDecisions": "Kararlar",
-    "eyebrow": "Bağlam boşluğu",
-    "title": "Yapay zekâ, ekibinizin anlayabileceğinden daha hızlı kod yazıyor. Her sprintte",
-    "card1Tag": "Bağlam sıfırlanır",
-    "card1Title": "Her görev parçalardan başlar",
-    "card1Desc": "Her ajan oturumu sistemin yalnızca bir bölümünü yeniden kurar.",
-    "card2Tag": "Ekipler farklı resimler görür",
-    "card2Title": "Bilgi farklı yerlerde durur",
-    "card2Desc": "Kod, iş akışları ve iş kararları birbirinden uzaklaşır.",
-    "card3Tag": "Etki geç ortaya çıkar",
-    "card3Title": "Yerel bir değişiklik sistem değişikliğine dönüşür",
-    "card3Desc": "Tek bir karar API'leri, veriyi, iş akışlarını, arayüzü ve testleri değiştirebilir.",
-    "titleHighlight": "boşluk büyür."
-  },
-  "productModel": {
-    "eyebrow": "Canlı plan",
-    "title": "Tek sistem.",
-    "subtitle": "Mühendislik için mimari. Operasyon için iş akışları. Ürün için iş kuralları. Altta tek bir bağlantılı model.",
-    "persp1Tag": "MÜHENDİSLİK",
-    "persp1Title": "Mimari ve bağımlılıklar",
-    "persp2Tag": "ÜRÜN",
-    "persp2Title": "Kullanıcı yolculukları ve iş kuralları",
-    "persp3Tag": "OPERASYON",
-    "persp3Title": "İş akışları ve istisnalar",
-    "persp4Tag": "MİMARİ VE VERİ",
-    "persp4Title": "Servisler, API'ler ve bilgi akışları",
-    "centerTag": "CANLI PLAN",
-    "centerTitle": "Sistemle birlikte duran ortak bağlam.",
-    "titleHighlight": "Her bakış açısı."
-,
-    "carousel": [
-      { "title": "Ekranlar ve gezinme", "description": "Uygulamanızın tüm ekranları, aralarındaki gezinme yollarıyla birlikte tek bir görsel haritada. Daha sonra herhangi bir ekrana tıklayarak onu geliştirebilir veya arayüzünü tasarlayabilirsiniz." },
-      { "title": "İş akışları", "description": "İşin uygulamanızda nasıl ilerlediğini adım adım gösteren akışlar (rezervasyonlar, onaylar, yükseltmeler); böylece süreç oluşturulmadan önce herkes üzerinde anlaşır." },
-      { "title": "Veri nesneleri", "description": "Eksiksiz veri modeliniz: her varlık, alanları ve nesneler arasındaki ilişkilerle birlikte. Bu model daha sonra gerçek veritabanına dönüşür." },
-      { "title": "Roller ve izinler", "description": "Kimin neyi görüp yapabileceği: her kullanıcı rolü, erişim haklarıyla birlikte ekranlara ve eylemlere eşlenir." },
-      { "title": "İş kuralları", "description": "Uygulamanızın otomatik olarak uyguladığı ilkeler ve kısıtlar: doğrulamalar, sınırlar, hesaplamalar ve koşullar." },
-      { "title": "Entegrasyonlar", "description": "Uygulamanızın iletişim kurduğu harici sistemler (ödemeler, e-posta, mesajlaşma, üçüncü taraf API'ler) ve her birinin bağlandığı nokta." },
-      { "title": "Fonksiyonel mimari", "description": "Tüm çözüme genel bakış sunan tek posterlik bir belge. Konseptinizin hemen ardından otomatik oluşturulur ve ekibinizle paylaşılmaya hazırdır." },
-      { "title": "API uç noktaları", "description": "Hizmet sözleşmesi: her API uç noktası, yöntemi, yolu, isteği ve yanıtıyla birlikte; ekranlarınız ile verileriniz arasındaki köprü." },
-      { "title": "Durum ve yaşam döngüsü", "description": "Temel nesnelerin durumlar arasında nasıl geçiş yaptığı (talep edilmiş, onaylanmış, tamamlanmış bir rezervasyon) ve geçişleri kimlerin tetikleyebildiği." },
-      { "title": "Olaylar ve görevler", "description": "Arka plandaki mekanizma: zamanlanmış görevler, bildirimler ve olay tabanlı tepkiler; kimse tıklamadan uygulamanın çalışmasını sağlar." },
-      { "title": "Gereksinimler", "description": "MVP (Minimum Uygulanabilir Ürün) özelliklerinizi ve kullanıcı rollerinizi tanımlayın." },
-      { "title": "Konsept", "description": "Gereksinimlerinizi tek tek Konsept Bloklarına ayırır." },
-      { "title": "Arayüz tasarımları", "description": "Konseptleriniz için oluşturulan arayüz tasarımlarını görüntüleyin ve etkileşime geçin." },
-      { "title": "Konsept özeti", "description": "Sisteme üst düzey bakış" },
-      { "title": "Ortam ve yapılandırma", "description": "Sistemin ortam ve yapılandırma parametreleri" },
-      { "title": "Yazılım dokümantasyonu", "description": "Projeniz için gereksinim dokümantasyonunu yönetin." },
-      { "title": "MCP: bağlantı ve araçlar", "description": "Yapay zekâ istemcilerini Model Context Protocol üzerinden bu platforma bağlayın" },
-      { "title": "MCP: araçlar ve test", "description": "Yapay zekâ istemcilerini Model Context Protocol üzerinden bu platforma bağlayın" },
-      { "title": "Proje yapısı haritası", "description": "Projenin tamamına bütünsel bakış" }
-    ]
-  },
-  "values": {
-    "card1Tag": "Netlik",
-    "card1Title": "Tüm sistemin nasıl çalıştığını görün.",
-    "card1Desc": "Her role, aynı anlayış kaynağına bağlı, ihtiyaç duyduğu görünümü sunun.",
-    "card2Tag": "Tutarlılık",
-    "card2Title": "Her değişikliği niyete sadık tutun.",
-    "card2Desc": "Önerilen uygulamayı onaylanmış iş kurallarıyla karşılaştırın ve sistem genelindeki etkisini görün.",
-    "card3Tag": "Kontrol",
-    "card3Title": "İşin nasıl yapılacağını siz seçin.",
-    "card3Desc": "Gözden geçirilmiş bağlamı kodlama araçları, modeller ve çalışma ortamları arasında tutarlı tutun.",
-    "compatTitle": "Kodlama araçlarınızı koruyun.",
-    "compatDesc": "Aynı gözden geçirilmiş bağlamı Claude Code, Codex, Cursor, Windsurf ve diğer MCP istemcileriyle paylaşın."
-  },
-  "coherence": {
-    "eyebrow": "Uygulamada tutarlılık",
-    "titlePrefix": "Niyeti onaylayın. ",
-    "titleHighlight": "Etkiyi, uygulamadan önce görün.",
-    "subtitle": "Önerilen bir değişikliğin onaylanmış bir kuralla ne zaman çeliştiğini ve başka nelerin etkilendiğini görün.",
-    "approvedTag": "ONAYLANMIŞ İŞ NİYETİ",
-    "approvedTitle": "Siparişleri yalnızca ödeme onaylandıktan sonra gönderin.",
-    "approvedDesc": "",
-    "proposedTag": "ÖNERİLEN UYGULAMA",
-    "proposedTitle": "Ödeme tamamlanır tamamlanmaz siparişleri sevkiyata bırakın.",
-    "proposedDesc": "",
-    "alertTag": "TUTARLILIK KONTROLÜ",
-    "alertTitle": "Bu değişiklik onaylanmış niyetle çelişiyor.",
-    "alertDesc": "Uygulamadan önce kararı netleştirin.",
-    "impactTag": "DEĞİŞİKLİK ETKİSİ",
-    "impactTitle": "Bu değişiklikten etkilenenler",
-    "nodes": [
-      "İade politikası",
-      "Ödemeler API'si",
-      "Müşteri arayüzü",
-      "Bildirimler",
-      "Kabul testleri"
-    ]
+    "intro": "Canlı plan, yazılımınızın mimari diyagramı ve spesifikasyonunun tek bir yerde toplanmış halidir. Ekibiniz onu gözden geçirir, kodlama ajanlarınız onun üzerine inşa eder. Spesifikasyon odaklı geliştirme budur: önce sistemin ne yapması gerektiği üzerinde anlaşın, sonra kodu yazın."
   },
   "persistent": {
     "eyebrow": "İnsanlar ve ajanlar için kalıcı bağlam",
@@ -341,14 +401,6 @@
     "step3Desc": "Think4Ever'da oluşturun veya onaylanmış bağlamı kodlama ajanınıza taşıyın.",
     "titleHighlight": "değiştirin."
   },
-  "demo": {
-    "eyebrow": "Ürünü görün",
-    "title": "Think4Ever'ın çalışmasını izleyin:",
-    "subtitle": "Mevcut bir projenin incelenebilir bir sistem modeline dönüşmesini, ardından gözden geçirilmiş sistem niyetinin uygulamaya yön vermesini görün.",
-    "btnCodeToDesign": "Koddan tasarıma",
-    "btnDesignToCode": "Tasarımdan koda",
-    "titleHighlight": "her iki yönde."
-  },
   "cta": {
     "title": "Korktuğunuz kod tabanını yükleyin.",
     "subtitle": "Dakikalar içinde gerçekte nasıl çalıştığını ve her değişikliğin nelere dokunacağını göreceksiniz.",
@@ -361,7 +413,9 @@
     "contact": "İletişim",
     "faq": "SSS",
     "trust": "Güven ve Güvenlik",
-    "copyright": "© 2026 Think4Ever™"
+    "copyright": "© 2026 Think4Ever™",
+    "tagline": "Kurmadan önce doğru tasarlayın.",
+    "trademark": "Lovable ve Emergent, ilgili sahiplerinin ticari markalarıdır. Think4Ever bunlarla bağlantılı değildir; onlar tarafından onaylanmamış veya desteklenmemiştir."
   },
   "howItWorksPage": {
     "heroEyebrow": "Nasıl çalışır",
@@ -1814,42 +1868,6 @@
       }
     }
   },
-  "contextGap": {
-    "eyebrow": "Bağlam boşluğu",
-    "titleBefore": "Yapay zekâ, ekibinizin anlayabileceğinden daha hızlı kod yazıyor:",
-    "titleHighlight": "anlamak",
-    "titleAfter": ".",
-    "caption": "Ortak bir sistem haritası olmadan çalışmak ile Think4Ever'da çalışmanın karşılaştırması",
-    "area": "Alan",
-    "withoutTitle": "Ortak harita olmadan",
-    "withTitle": "Think4Ever ile",
-    "compareShow": "Ortak harita olmadan çalışmayla karşılaştırın",
-    "compareHide": "Karşılaştırmayı gizle",
-    "rows": {
-      "context": {
-        "label": "Bağlam",
-        "without": "Her görev parçalardan başlar. Her ajan sistemin farklı bir dilimini alır.",
-        "with": "Her kodlama ajanı aynı gözden geçirilmiş sistem bağlamını alır."
-      },
-      "knowledge": {
-        "label": "Bilgi",
-        "without": "Kod, iş akışları ve iş kararları farklı yerlerde durur ve birbirinden uzaklaşır.",
-        "with": "Gereksinimlerin, kuralların, akışların ve mimarinin tek bir bağlantılı modeli."
-      },
-      "changes": {
-        "label": "Değişiklikler",
-        "without": "Yerel bir değişiklik sessizce sistem değişikliğine dönüşür.",
-        "with": "Hiçbir şey uygulanmadan önce etkiyi görün."
-      },
-      "tools": {
-        "label": "Araçlar",
-        "without": "Ürünü her ajana ve her yeni ekip arkadaşına yeniden anlatırsınız.",
-        "with": "Kodlama araçlarınızı koruyun. Claude Code, Cursor, Codex ve diğerleri aynı planı okur."
-      }
-    },
-    "cta": "Ücretsiz başlayın",
-    "note": "500 kredilik ücretsiz plan. Kredi kartı gerekmez."
-  },
   "whatsNewPage": {
     "metaTitle": "Think4Ever'daki yenilikler | Think4Ever",
     "metaDesc": "Think4Ever'ın Eylül 2025'ten bu yana öğrendiği her şey, ay ay: yazılımı yapay zekâ ile planlamak, tasarlamak, oluşturmak ve paylaşmak için 202 yeni özellik.",
@@ -1895,6 +1913,16 @@
     "ariaLabel": "Think4Ever'dan son haberler",
     "items": [
       {
+        "tag": "Ücretsiz",
+        "text": "**Lovable** ile mi yaptınız? Ücretsiz üretime hazırlık raporunuzu alın",
+        "campaign": "lovable"
+      },
+      {
+        "tag": "Ücretsiz",
+        "text": "**Emergent** ile mi yaptınız? Ücretsiz üretime hazırlık raporunuzu alın",
+        "campaign": "emergent"
+      },
+      {
         "tag": "Taşıma",
         "text": "Think4Ever artık **Anything** uygulamalarının kolay taşınmasını destekliyor",
         "link": "/tutorials/move-your-anything-app-to-think4ever/"
@@ -1926,29 +1954,7 @@
     ]
   },
   "reviewedHandoff": {
-    "customersLink": "YogiFi ve Insignian Homes'un onaylı bir tasarımdan nasıl inşa ettiğini görün",
-    "eyebrow": "Think4Ever'a hoş geldiniz",
-    "title": "Neyi anlamanız",
-    "titleHighlight": "veya değiştirmeniz gerekiyor?",
-    "subtitle": "Yararlı bir sistem görünümüne giden en hızlı yolu seçin. Yolları daha sonra değiştirebilirsiniz.",
-    "recommended": "Önerilen",
-    "steps": [
-      {
-        "category": "KOD → ANLAMA",
-        "title": "Mevcut kodu analiz edin",
-        "desc": "Bir projeyi görsel, gözden geçirilebilir bir sistem haritasına dönüştürün."
-      },
-      {
-        "category": "KOD → ÜRETİME HAZIR",
-        "title": "Üretim sağlamlaştırma",
-        "desc": "Kod tabanınızı içe aktarın, sistemi haritalayın; ardından gözden geçirme ajanları onu bir üretim hazırlığı kontrol listesine göre denetlesin: güvenlik, yapılandırma, güvenilirlik, veri, gözlemlenebilirlik, dağıtım ve daha fazlası."
-      },
-      {
-        "category": "NİYET → SİSTEM TASARIMI",
-        "title": "Niyetten tasarlayın",
-        "desc": "Neyin doğru olması gerektiğini tanımlayın ve uygulamadan önce sistemi gözden geçirin."
-      }
-    ]
+    "customersLink": "YogiFi ve Insignian Homes'un onaylı bir tasarımdan nasıl inşa ettiğini görün"
   },
   "marketplace": {
     "hero": {

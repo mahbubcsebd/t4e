@@ -1,79 +1,258 @@
 {
   "portalStart": {
-    "startHere": "BEGIN HIER",
-    "titleA": "Wat wilt u",
-    "titleB": "bouwen?",
-    "subMobile": "Beschrijf het. Wij ontwerpen en bouwen het.",
-    "subDesktop": "Kies een pad, vertel ons kort wat u zoekt en meld u aan — uw werkruimte opent direct bij die stap.",
-    "signup": "Doorgaan en aanmelden",
-    "haveAccount": "Ik heb al een account",
-    "haveAccountShort": "Heeft u al een account?",
-    "signIn": "Inloggen",
     "installApp": "Of installeer de app",
-    "send": "Mijn blueprint maken",
-    "orSignUp": "of meld u gratis aan met",
-    "google": "Google",
-    "email": "E-mail",
     "finePre": "Door verder te gaan accepteert u de",
     "terms": "Voorwaarden",
     "finePost": "en het",
     "privacy": "Privacybeleid",
-    "perk": "Gratis abonnement met 500 credits",
-    "compactLine": "Gratis abonnement met 500 credits · Geen creditcard · Gebruikt door EY, YogiFi en Insignian Homes",
-    "phrases": {
-      "p1": "Ontwerp uw systeem",
-      "p2": "Genereer uw UX/UI",
-      "p3": "Breng uw code in kaart",
-      "p4": "Levende blueprint",
-      "p5": "Bouw met uw AI",
-      "p6": "Audit uw code"
-    },
-    "modeLabel": "Bouwmodus",
     "modes": {
       "design": {
-        "eyebrow": "Doel → Systeemontwerp",
         "title": "Ontwerpen vanuit doel",
-        "description": "Beschrijf wat u wilt bouwen. Think4Ever zet het om in een beoordeelbare blueprint met rollen, workflows, regels en acceptatiecriteria — en bouwt het daarna.",
         "promptLabel": "Wat wilt u bouwen?",
-        "placeholder": "Een buitendienst-app waarin monteurs opdrachten ontvangen, onderdelen registreren en werkbonnen afsluiten",
-        "preparing": "Mooi — we bereiden uw blueprint voor. Meld u aan en laten we bouwen.",
-        "required": "Het veld 'Wat wilt u bouwen?' is verplicht."
+        "preparing": "Mooi — we bereiden uw blueprint voor. Meld u aan en laten we bouwen."
       },
       "analyze": {
-        "eyebrow": "Code → Begrip",
         "title": "Bestaande code analyseren",
-        "description": "Breng een echt project mee — nu via een openbare GitHub-URL, of een ZIP / gekoppelde repository zodra u binnen bent. We importeren het en brengen het systeem visueel en beoordeelbaar in kaart.",
         "promptLabel": "Beschrijf aandachtspunten van het project of een repository-URL",
-        "placeholder": "bijv. https://github.com/owner/repository of beschrijf de delen van de codebase die u wilt begrijpen en visualiseren...",
-        "preparing": "Mooi — we brengen uw repository in kaart. Meld u aan en laten we aan de slag gaan.",
-        "required": "Aandachtspunten van het project of een repository-URL zijn verplicht."
+        "preparing": "Mooi — we brengen uw repository in kaart. Meld u aan en laten we aan de slag gaan."
       },
       "harden": {
-        "eyebrow": "Code → Productieklaar",
         "title": "Production hardening",
-        "description": "Importeer uw codebase, breng het systeem in kaart en laat review-agents het doorlichten op een checklist voor productiegereedheid: beveiliging, configuratie, betrouwbaarheid, gegevens, observeerbaarheid, uitrol en meer.",
         "promptLabel": "Beschrijf specifieke zorgen rond beveiliging of architectuur",
-        "placeholder": "bijv. Auditchecklist voor beveiliging, configuratie, betrouwbaarheid, gegevens, observeerbaarheid en uitrolgereedheid...",
-        "preparing": "Mooi — we bereiden uw productiereview voor. Meld u aan en laten we aan de slag gaan.",
-        "required": "Zorgen rond beveiliging of architectuur zijn verplicht."
+        "preparing": "Mooi — we bereiden uw productiereview voor. Meld u aan en laten we aan de slag gaan."
       },
       "prototype": {
-        "eyebrow": "Idee → Werkend prototype",
         "title": "Snel prototype",
-        "description": "Beschrijf het idee en ontvang een werkend prototype rechtstreeks vanuit de ontwikkelkant. Production hardening en dieper ontwerp kunnen later volgen.",
         "promptLabel": "Wat moet het prototype doen?",
-        "placeholder": "Een gewoontetracker met dagelijkse reeksen en een weekoverzicht",
-        "preparing": "Mooi — we bereiden uw prototype voor. Meld u aan en laten we bouwen.",
-        "required": "Het veld voor wat het prototype moet doen is verplicht."
+        "preparing": "Mooi — we bereiden uw prototype voor. Meld u aan en laten we bouwen."
+      }
+    }
+  },
+  "homeCustomers": {
+    "title": "Teams die ontwerpen voordat ze bouwen",
+    "storyLabel": "Klantverhaal van {name}",
+    "link": "Bekijk klantverhalen"
+  },
+  "homeWhy": {
+    "eyebrow": "Waarom Think4Ever",
+    "titleA": "De",
+    "titleB": "AI-appbouwer",
+    "titleC": "die eerst ontwerpt en op specificaties draait.",
+    "lede": "De meeste AI-appbouwers racen van een prompt rechtstreeks naar code. Think4Ever ontwerpt eerst: je ziet en keurt de specificatie en de architectuur goed voordat er iets wordt gebouwd. Niet de snelste weg naar een demo. Vibe coding, maar dan goed gedaan.",
+    "caption": "Gangbare AI-appbouwers vergeleken met Think4Ever",
+    "area": "Onderdeel",
+    "typical": "Gangbare AI-appbouwers",
+    "ours": "Think4Ever",
+    "rows": {
+      "start": {
+        "label": "Startpunt",
+        "typical": "Een prompt gaat rechtstreeks naar code.",
+        "ours": "Een prompt wordt een ontwerp dat je eerst beoordeelt."
+      },
+      "spec": {
+        "label": "De specificatie",
+        "typical": "Ergens kwijt in de chatgeschiedenis.",
+        "ours": "Een geschreven specificatie van eisen, regels en flows die je kunt lezen en bewerken."
+      },
+      "architecture": {
+        "label": "Architectuur",
+        "typical": "Wat het model kiest, verborgen in de code.",
+        "ours": "Bewust ontworpen, zichtbaar en jouw keuze."
+      },
+      "transparency": {
+        "label": "Transparantie",
+        "typical": "Een black box: je ziet de uitkomst, niet de redenen.",
+        "ours": "Elke beslissing is zichtbaar en herleidbaar tot de specificatie."
+      },
+      "agents": {
+        "label": "Coding-agents",
+        "typical": "Elke agent begint met zijn eigen stukje van een chat.",
+        "ours": "Claude Code, Cursor en Codex werken allemaal vanuit hetzelfde goedgekeurde ontwerp, als levende context."
+      },
+      "changes": {
+        "label": "Wijzigingen",
+        "typical": "Een fix op de ene plek breekt ongemerkt iets op een andere.",
+        "ours": "Elke wijziging wordt vóór het bouwen getoetst aan wat je hebt goedgekeurd."
+      }
+    }
+  },
+  "homeHow": {
+    "eyebrow": "Zo werkt het",
+    "titleA": "Eerst ontwerpen.",
+    "titleB": "Dan bouwen.",
+    "lede": "Specificatiegestuurd vanaf de eerste prompt, en elke stap is zichtbaar. Niets is een black box.",
+    "steps": {
+      "design": {
+        "title": "Ontwerpen",
+        "text": "Beschrijf een idee of breng je code mee. Think4Ever stelt de specificatie en de architectuur op als één levende blueprint: een altijd actueel beeld van hoe je app werkt."
+      },
+      "review": {
+        "title": "Beoordelen",
+        "text": "Je keurt het ontwerp goed voordat er code bestaat. Think4Ever toetst elk verzoek aan de regels die je hebt goedgekeurd en meldt conflicten."
+      },
+      "build": {
+        "title": "Bouwen",
+        "text": "Code wordt gebouwd op basis van de goedgekeurde specificatie, in Think4Ever of door je eigen coding-agent. Elke wijziging laat eerst zien wat ze raakt."
       }
     },
+    "map": {
+      "center": "Blueprint",
+      "requirements": "Eisen",
+      "rules": "Bedrijfsregels",
+      "workflows": "Workflows",
+      "architecture": "Architectuur",
+      "screens": "Schermen"
+    },
+    "check": {
+      "label": "Coherentiecontrole: conflict",
+      "conflict": "“Terugbetaling binnen 60 dagen” botst met een goedgekeurde regel.",
+      "ruleLabel": "Goedgekeurde regel:",
+      "rule": "terugbetalingen alleen binnen 30 dagen na aankoop.",
+      "edit": "Verzoek bewerken",
+      "update": "Regel bijwerken"
+    },
+    "impact": {
+      "refund": "Terugbetalingsbeleid",
+      "refundType": "Regel",
+      "payments": "Betalings-API",
+      "paymentsType": "Service",
+      "ui": "Klant-UI",
+      "uiType": "Scherm",
+      "tests": "Acceptatietests",
+      "testsType": "Tests",
+      "mcpClients": "MCP-clients"
+    },
+    "existing": {
+      "label": "Al code?",
+      "legacy": {
+        "title": "Legacy-code, zonder ontwerp",
+        "text": "Genereer de ontbrekende blueprint uit de code zelf."
+      },
+      "migrate": {
+        "title": "Naar een nieuwe stack verhuizen",
+        "text": "Reverse-engineer het ontwerp en bouw het opnieuw op moderne technologie."
+      },
+      "harden": {
+        "title": "AI-gebouwde apps verharden",
+        "text": "Negen controles naast beveiliging: betrouwbaarheid, prestaties, testen en meer."
+      }
+    },
+    "context": {
+      "titleA": "Je ontwerp wordt",
+      "titleB": "levende context",
+      "titleC": "voor je coding-agents.",
+      "text": "Koppel Claude Code, Cursor of Codex aan je project via de Think4Ever MCP-server. Elke agent leest dezelfde goedgekeurde specificatie in plaats van te gokken, en zijn code komt terug in je Think4Ever-werkruimte.",
+      "step1A": "Maak een token aan in",
+      "step1Menu": "MCP & Tools",
+      "step1B": ", en voeg dan de server",
+      "step1C": "toe aan je agent",
+      "step2": "Je agent leest het project, het concept, de taken en de bestanden",
+      "step3": "Code stroomt terug en een nieuwe scan houdt het ontwerp gelijk met de code"
+    },
+    "videos": {
+      "label": "Zie hoe het werkt",
+      "codeToDesign": "Code → Ontwerp",
+      "designToCode": "Ontwerp → Code",
+      "hardening": "Production Hardening",
+      "more": "Meer productvideo's"
+    }
+  },
+  "homeBlueprint": {
+    "eyebrow": "Wat zit er in een Think4Ever-ontwerp",
+    "titleA": "AI maakte code goedkoop.",
+    "titleB": "Niet juist.",
+    "lede": "Een Think4Ever-ontwerp is een levende blueprint: de goedgekeurde vastlegging van wat je app moet doen, niet alleen een beschrijving van wat de code al doet.",
+    "groups": {
+      "intent": {
+        "title": "Intentie",
+        "items": ["Eisen", "Conceptkaart", "Functionele architectuur"]
+      },
+      "behavior": {
+        "title": "Gedrag",
+        "items": ["Bedrijfsflows", "Bedrijfsregels", "Rollen en rechten"]
+      },
+      "structure": {
+        "title": "Structuur",
+        "items": ["Dataobjecten", "Integraties en API's", "Technische architectuur"]
+      },
+      "experience": {
+        "title": "Ervaring",
+        "items": ["UI-ontwerpen"]
+      },
+      "delivery": {
+        "title": "Oplevering",
+        "items": ["Eisendocumenten", "Roadmap en bouwplan", "Rapport over productiegereedheid"]
+      }
+    },
+    "props": ["Goedgekeurd, niet alleen gegenereerd", "Verbonden, zodat je eerst de impact ziet", "Levend in beide richtingen: vanuit intentie of vanuit code"],
+    "link": "Lees: De levende blueprint als bron van waarheid"
+  },
+  "homeBuilt": {
+    "eyebrow": "Gebouwd met Think4Ever",
+    "title": "Echte apps, ontworpen voordat ze werden gebouwd.",
+    "link": "Bekijk de showcase",
+    "imageAlt": "Screenshot van de app {name}",
+    "apps": {
+      "luden": {
+        "meta": "Onderwijs · Latijns-Amerika",
+        "text": "Fotografeer het whiteboard en krijg een leerrace met vier niveaus, met een AI-tutor die hints geeft, nooit het antwoord."
+      },
+      "plazo": {
+        "meta": "Gezondheid · Colombia",
+        "text": "Laat patiënten zien of hun zorgverzekeraar nog binnen de wettelijke termijn zit en helpt de klacht op te stellen als die verstreken is."
+      },
+      "ruta-del-tramite": {
+        "meta": "Gezondheid · Colombia",
+        "text": "Begeleidt mensen bij wie een zorgprocedure vastzit: waar het staat, de volgende officiële stap en hulp bij het opstellen van het verzoek."
+      }
+    }
+  },
+  "homeClosing": {
+    "title": "Upload de codebase waar je bang voor bent.",
+    "text": "Gratis abonnement met 500 credits. Geen creditcard.",
+    "button": "Gratis starten"
+  },
+  "homeHero": {
+    "titleA": "Wat wil je",
+    "titleB": "ontwerpen en bouwen",
+    "titleC": "?",
+    "lede": "Beschrijf een idee of breng je code mee. Think4Ever brengt in kaart hoe het moet werken, zodat je team en je AI-agents het juiste bouwen.",
+    "ideaLabel": "Beschrijf je idee of plak een GitHub-link",
+    "chipsLabel": "Kies waar je begint",
+    "required": "Vertel ons eerst kort iets: één zin is genoeg.",
+    "freePlan": "Gratis abonnement met 500 credits",
     "noCard": "Geen creditcard",
-    "seoH1": "Think4Ever zet uw idee of uw code om in een levende blueprint.",
-    "seeHowItWorks": "Bekijk hoe het werkt",
-    "proofPre": "Teams bij",
-    "proofAnd": "en",
-    "proofPost": "ontwerpen met Think4Ever voordat ze bouwen.",
-    "proofLink": "Lees hun verhalen"
+    "haveAccount": "Al een account?",
+    "signIn": "Inloggen",
+    "campaignLine": "Kom je van Lovable of Emergent? Vraag je gratis gereedheidsrapport aan",
+    "lovable": "Lovable-app",
+    "emergent": "Emergent-app",
+    "modes": {
+      "design": {
+        "chip": "Ontwerpen vanuit intentie",
+        "chipShort": "Ontwerpen vanuit intentie",
+        "button": "Beginnen met bouwen",
+        "placeholder": "Een buitendienst-app waarin technici klussen ontvangen, onderdelen registreren en werkorders afsluiten"
+      },
+      "analyze": {
+        "chip": "Bestaande code analyseren",
+        "chipShort": "Code analyseren",
+        "button": "Mijn code analyseren",
+        "placeholder": "Plak een openbare GitHub-link, bijv. https://github.com/your-org/your-app"
+      },
+      "harden": {
+        "chip": "Production Hardening",
+        "chipShort": "Code verharden",
+        "button": "Mijn code controleren",
+        "placeholder": "Plak een GitHub-link en vertel wat productieklaar moet zijn"
+      },
+      "prototype": {
+        "chip": "Snel prototype",
+        "chipShort": "Snel prototype",
+        "button": "Een prototype bouwen",
+        "placeholder": "Een boekingspagina voor een yogastudio met lessen, agenda en betalingen"
+      }
+    }
   },
   "nav": {
     "productionHardeningShort": "AI-gegenereerde code auditen en herstellen",
@@ -196,187 +375,12 @@
     },
     "apps": "Apps",
     "whatsNew": "Nieuw",
-    "whatsNewDesc": "Elke nieuwe functie, maand voor maand."
+    "whatsNewDesc": "Elke nieuwe functie, maand voor maand.",
+    "docsDesc": "Handleidingen voor elk onderdeel van Think4Ever.",
+    "showcaseDesc": "Echte apps gebouwd met Think4Ever."
   },
   "hero": {
-    "eyebrow": "Verouderde code of door AI gegenereerde code schept blinde vlekken die niemand ziet.",
-    "titlePrefix": "Begrijp het systeem. ",
-    "titleHighlight": "Wijzig met vertrouwen.",
-    "subtitle": "Specificatiegedreven ontwikkeling vanuit een levende blueprint: zet een codebase in enkele minuten om in een gedeelde, beoordeelbare systeemkaart, en houd elke wijziging in lijn met het bedrijfsdoel.",
-    "intro": "Een levende blueprint is het architectuurdiagram en de specificatie van uw software op één plek. Uw team beoordeelt hem en uw coding-agents bouwen erop voort. Dat is specificatiegedreven ontwikkeling: eerst afspreken wat het systeem moet doen en dan pas de code schrijven.",
-    "ctaPrimary": "Project analyseren →",
-    "ctaSecondary": "Demo bekijken ↗",
-    "micro": "Geen creditcard · Behoud uw huidige codeertools",
-    "cardOneBadge": "CODE → DESIGN",
-    "cardOneTitle": "Begrijp en visualiseer uw systeem.",
-    "cardOneRepoTag": "BESTAAND PROJECT",
-    "cardOneRepoName": "appointment-platform",
-    "cardOneBlueprintTag": "LEVENDE BLUEPRINT",
-    "cardOneBlueprintName": "Het verbonden systeem",
-    "cardTwoBadge": "DESIGN → CODE",
-    "cardTwoTitle": "Specificatiegedreven ontwikkeling, trouw aan de bedrijfsintentie.",
-    "cardTwoIntentTag": "GOEDGEKEURD DOEL",
-    "cardTwoIntentName": "Terugbetalingen blijven controleerbaar en zichtbaar voor de klant.",
-    "cardTwoImplTag": "IMPLEMENTATIE",
-    "cardTwoImplName": "Regel, workflow en acceptatiecriteria",
-    "cardTwoStatus": "✓ doel behouden",
-    "tabOne": "CODE → DESIGN",
-    "tabTwo": "DESIGN → CODE",
-    "cardOneFooter": "Levende repositorykaart in realtime gesynchroniseerd",
-    "cardTwoFooter": "Goedgekeurd doel afgedwongen vóór code-uitvoering",
-    "nodeBooking": "Boeking",
-    "nodePayments": "Betalingen",
-    "nodeRefundRule": "Terugbetalingsregel",
-    "nodeUI": "UI",
-    "watchDemo": "Demo bekijken"
-  },
-  "problem": {
-    "layerCode": "Code",
-    "layerWorkflows": "Workflows",
-    "layerDecisions": "Beslissingen",
-    "eyebrow": "De contextkloof",
-    "title": "AI schrijft sneller code dan uw team kan bijbenen. Met elke sprint",
-    "card1Tag": "Context vervalt",
-    "card1Title": "Elke taak begint vanuit losse fragmenten",
-    "card1Desc": "Elke agentsessie reconstrueert slechts een deel van het systeem.",
-    "card2Tag": "Teams zien verschillende beelden",
-    "card2Title": "Kennis leeft verspreid over verschillende plekken",
-    "card2Desc": "Code, workflows en bedrijfsbesluiten groeien uit elkaar.",
-    "card3Tag": "Impact blijkt pas laat",
-    "card3Title": "Een lokale wijziging wordt een systeemwijziging",
-    "card3Desc": "Eén besluit kan API's, gegevens, workflows, UI en tests raken.",
-    "titleHighlight": "groeit de kloof."
-  },
-  "productModel": {
-    "eyebrow": "De levende blueprint",
-    "title": "Eén systeem.",
-    "subtitle": "Architectuur voor engineering. Workflows voor operatie. Bedrijfsregels voor product. Eén verbonden model eronder.",
-    "persp1Tag": "ENGINEERING",
-    "persp1Title": "Architectuur en afhankelijkheden",
-    "persp2Tag": "PRODUCT",
-    "persp2Title": "Klantreizen en bedrijfsregels",
-    "persp3Tag": "OPERATIE",
-    "persp3Title": "Workflows en uitzonderingen",
-    "persp4Tag": "ARCHITECTUUR & DATA",
-    "persp4Title": "Services, API's en informatiestromen",
-    "centerTag": "LEVENDE BLUEPRINT",
-    "centerTitle": "Gedeelde context die bij het systeem blijft.",
-    "titleHighlight": "Elk perspectief.",
-    "carousel": [
-      {
-        "title": "Schermen en navigatie",
-        "description": "Alle schermen van uw applicatie op één visuele kaart, met de navigatiepaden ertussen. Klik later op een scherm om het te verfijnen of de interface te ontwerpen."
-      },
-      {
-        "title": "Bedrijfsprocessen",
-        "description": "Stapsgewijze processen die laten zien hoe werk door uw app stroomt — boekingen, goedkeuringen, escalaties — zodat iedereen het eens is over het proces voordat het wordt gebouwd."
-      },
-      {
-        "title": "Gegevensobjecten",
-        "description": "Uw complete datamodel: elke entiteit met zijn velden en de relaties tussen objecten. Dit wordt later de echte database."
-      },
-      {
-        "title": "Rollen en rechten",
-        "description": "Wie wat mag zien en doen — elke gebruikersrol met toegangsrechten, gekoppeld aan schermen en acties."
-      },
-      {
-        "title": "Bedrijfsregels",
-        "description": "Het beleid en de beperkingen die uw applicatie automatisch afdwingt — validaties, limieten, berekeningen en voorwaarden."
-      },
-      {
-        "title": "Integraties",
-        "description": "De externe systemen waarmee uw app communiceert — betalingen, e-mail, berichten, API's van derden — en waar ze aansluiten."
-      },
-      {
-        "title": "Functionele architectuur",
-        "description": "Een overzichtsdocument op één poster van de hele oplossing, automatisch opgebouwd direct na uw concept — klaar om met uw team te delen."
-      },
-      {
-        "title": "API-endpoints",
-        "description": "Het servicecontract: elk API-endpoint met methode, pad, request en response — de brug tussen uw schermen en uw gegevens."
-      },
-      {
-        "title": "Status en levenscyclus",
-        "description": "Hoe belangrijke objecten van status wisselen — een boeking van aangevraagd naar bevestigd naar afgerond — met de overgangen en wie ze kan activeren."
-      },
-      {
-        "title": "Events en taken",
-        "description": "De machinerie op de achtergrond: geplande taken, meldingen en gebeurtenisgestuurde reacties die de app draaiende houden zonder dat iemand hoeft te klikken."
-      },
-      {
-        "title": "Requirements",
-        "description": "Definieer de functies van uw MVP (Minimum Viable Product) en gebruikersrollen."
-      },
-      {
-        "title": "Concept",
-        "description": "Splitst uw requirements op in afzonderlijke conceptblokken."
-      },
-      {
-        "title": "UI-ontwerpen",
-        "description": "Bekijk gegenereerde UI-ontwerpen voor uw concepten en werk er interactief mee."
-      },
-      {
-        "title": "Conceptoverzicht",
-        "description": "Overzicht op hoog niveau van het systeem"
-      },
-      {
-        "title": "Omgeving en configuratie",
-        "description": "Omgevings- en configuratieparameters van het systeem"
-      },
-      {
-        "title": "Softwaredocumentatie",
-        "description": "Beheer de requirementsdocumentatie van uw project."
-      },
-      {
-        "title": "MCP Connect en tools",
-        "description": "Verbind AI-clients met dit platform via het Model Context Protocol"
-      },
-      {
-        "title": "MCP — Tools en test",
-        "description": "Verbind AI-clients met dit platform via het Model Context Protocol"
-      },
-      {
-        "title": "Projectstructuurkaart",
-        "description": "Totaalbeeld van het hele project"
-      }
-    ]
-  },
-  "values": {
-    "card1Tag": "Duidelijkheid",
-    "card1Title": "Zie hoe het hele systeem werkt.",
-    "card1Desc": "Geef elke rol precies het overzicht dat zij nodig heeft, verbonden met dezelfde bron van begrip.",
-    "card2Tag": "Coherentie",
-    "card2Title": "Houd elke wijziging trouw aan het doel.",
-    "card2Desc": "Vergelijk voorgestelde implementatie met goedgekeurde bedrijfsregels en bekijk de impact op het hele systeem.",
-    "card3Tag": "Controle",
-    "card3Title": "Kies hoe het werk wordt uitgevoerd.",
-    "card3Desc": "Houd beoordeelde context consistent over codeertools, modellen en uitvoeringsomgevingen heen.",
-    "compatTitle": "Behoud uw eigen codeertools.",
-    "compatDesc": "Deel dezelfde beoordeelde context met Claude Code, Codex, Cursor, Windsurf en andere MCP-clients."
-  },
-  "coherence": {
-    "eyebrow": "Coherentie in actie",
-    "titlePrefix": "Keur het doel goed. ",
-    "titleHighlight": "Zie de impact vóór uitvoering.",
-    "subtitle": "Zie wanneer een voorgestelde wijziging botst met een goedgekeurde regel — en wat het nog meer raakt.",
-    "approvedTag": "GOEDGEKEURD BEDRIJFSDOEL",
-    "approvedTitle": "Verzend bestellingen pas nadat de betaling is bevestigd.",
-    "approvedDesc": "",
-    "proposedTag": "VOORGESTELDE IMPLEMENTATIE",
-    "proposedTitle": "Geef bestellingen direct na het afrekenen vrij voor verzending.",
-    "proposedDesc": "",
-    "alertTag": "COHERENTIECONTROLE",
-    "alertTitle": "Deze wijziging botst met het goedgekeurde doel.",
-    "alertDesc": "Neem het besluit vóór uitvoering.",
-    "impactTag": "WIJZIGINGSIMPACT",
-    "impactTitle": "Geraakt door deze wijziging",
-    "nodes": [
-      "Terugbetalingsbeleid",
-      "Betalingen-API",
-      "Klant-UI",
-      "Meldingen",
-      "Acceptatietests"
-    ]
+    "intro": "Een levende blueprint is het architectuurdiagram en de specificatie van uw software op één plek. Uw team beoordeelt hem en uw coding-agents bouwen erop voort. Dat is specificatiegedreven ontwikkeling: eerst afspreken wat het systeem moet doen en dan pas de code schrijven."
   },
   "persistent": {
     "eyebrow": "Blijvende context voor mensen en agents",
@@ -397,14 +401,6 @@
     "step3Desc": "Bouw in Think4Ever of neem goedgekeurde context mee naar uw coding-agent.",
     "titleHighlight": "wijzigen."
   },
-  "demo": {
-    "eyebrow": "Bekijk het product",
-    "title": "Zie Think4Ever werken in",
-    "subtitle": "Zie hoe een bestaand project een controleerbaar systeemmodel wordt en hoe beoordeeld bedrijfsdoel de implementatie stuurt.",
-    "btnCodeToDesign": "Code → Design",
-    "btnDesignToCode": "Design → Code",
-    "titleHighlight": "beide richtingen."
-  },
   "cta": {
     "title": "Upload de codebase die u niet durft aan te raken.",
     "subtitle": "Binnen enkele minuten ziet u hoe hij echt werkt — en wat elke wijziging zou raken.",
@@ -417,7 +413,9 @@
     "contact": "Contact",
     "faq": "FAQ",
     "trust": "Vertrouwen & beveiliging",
-    "copyright": "© 2026 Think4Ever™"
+    "copyright": "© 2026 Think4Ever™",
+    "tagline": "Ontwerp het goed voordat je het bouwt.",
+    "trademark": "Lovable en Emergent zijn handelsmerken van hun respectieve eigenaren. Think4Ever is niet gelieerd aan, goedgekeurd door of gesponsord door hen."
   },
   "howItWorksPage": {
     "heroEyebrow": "Hoe het werkt",
@@ -1870,42 +1868,6 @@
       }
     }
   },
-  "contextGap": {
-    "eyebrow": "De contextkloof",
-    "titleBefore": "AI schrijft sneller code dan uw team kan",
-    "titleHighlight": "begrijpen",
-    "titleAfter": ".",
-    "caption": "Werken zonder gedeelde systeemkaart vergeleken met werken in Think4Ever",
-    "area": "Gebied",
-    "withoutTitle": "Zonder gedeelde kaart",
-    "withTitle": "Met Think4Ever",
-    "compareShow": "Vergelijk met werken zonder gedeelde kaart",
-    "compareHide": "Vergelijking verbergen",
-    "rows": {
-      "context": {
-        "label": "Context",
-        "without": "Elke taak begint vanuit fragmenten. Elke agent krijgt slechts een ander stukje van het systeem.",
-        "with": "Elke coding-agent krijgt dezelfde beoordeelde systeemcontext."
-      },
-      "knowledge": {
-        "label": "Kennis",
-        "without": "Code, workflows en bedrijfsbesluiten staan op verschillende plekken en groeien uit elkaar.",
-        "with": "Eén samenhangend model van vereisten, regels, stromen en architectuur."
-      },
-      "changes": {
-        "label": "Wijzigingen",
-        "without": "Een lokale aanpassing wordt ongemerkt een systeemwijziging.",
-        "with": "Zie de impact voordat er ook maar iets wordt uitgevoerd."
-      },
-      "tools": {
-        "label": "Tools",
-        "without": "U legt het product telkens opnieuw uit aan elke agent en elke nieuwe collega.",
-        "with": "Behoud uw codeertools. Claude Code, Cursor, Codex en anderen lezen dezelfde blueprint."
-      }
-    },
-    "cta": "Gratis starten",
-    "note": "Gratis abonnement met 500 credits. Geen creditcard."
-  },
   "whatsNewPage": {
     "metaTitle": "Nieuw in Think4Ever | Overzicht van functies | Think4Ever",
     "metaDesc": "Alles wat Think4Ever sinds september 2025 heeft geleerd, maand voor maand: 202 nieuwe functies voor het plannen, ontwerpen, bouwen en delen van AI-software.",
@@ -1951,6 +1913,16 @@
     "ariaLabel": "Laatste nieuws van Think4Ever",
     "items": [
       {
+        "tag": "Gratis",
+        "text": "Gebouwd met **Lovable**? Vraag een gratis rapport over productiegereedheid aan",
+        "campaign": "lovable"
+      },
+      {
+        "tag": "Gratis",
+        "text": "Gebouwd met **Emergent**? Vraag een gratis rapport over productiegereedheid aan",
+        "campaign": "emergent"
+      },
+      {
         "tag": "Migreren",
         "text": "Think4Ever ondersteunt nu eenvoudige migratie van **Anything**-apps",
         "link": "/tutorials/move-your-anything-app-to-think4ever/"
@@ -1982,29 +1954,7 @@
     ]
   },
   "reviewedHandoff": {
-    "customersLink": "Zie hoe YogiFi en Insignian Homes bouwden vanuit een goedgekeurd ontwerp",
-    "eyebrow": "Welkom bij Think4Ever",
-    "title": "Wat moet u begrijpen",
-    "titleHighlight": "of wijzigen?",
-    "subtitle": "Kies het snelste pad naar een bruikbaar systeemoverzicht. U kunt later van pad wisselen.",
-    "recommended": "Aanbevolen",
-    "steps": [
-      {
-        "category": "CODE → BEGRIP",
-        "title": "Bestaande code analyseren",
-        "desc": "Zet een project om in een visuele, beoordeelbare kaart van het systeem."
-      },
-      {
-        "category": "CODE → PRODUCTIEKLAAR",
-        "title": "Production hardening",
-        "desc": "Importeer uw codebase, breng het systeem in kaart en laat review-agents het doorlichten op een checklist voor productiegereedheid: beveiliging, configuratie, betrouwbaarheid, gegevens, observeerbaarheid, uitrol en meer."
-      },
-      {
-        "category": "DOEL → SYSTEEMONTWERP",
-        "title": "Ontwerpen vanuit doel",
-        "desc": "Leg vast wat moet kloppen en beoordeel het systeem vóór implementatie."
-      }
-    ]
+    "customersLink": "Zie hoe YogiFi en Insignian Homes bouwden vanuit een goedgekeurd ontwerp"
   },
   "marketplace": {
     "hero": {

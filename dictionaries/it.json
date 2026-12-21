@@ -1,79 +1,258 @@
 {
   "portalStart": {
-    "startHere": "INIZIA QUI",
-    "titleA": "Cosa vuole",
-    "titleB": "creare?",
-    "subMobile": "Lo descriva. Noi lo progettiamo, poi lo realizziamo.",
-    "subDesktop": "Scelga un percorso, ci dica qualcosa in più e si registri: il suo workspace si apre già su quel passaggio, pronto all'uso.",
-    "signup": "Continuare e registrarsi",
-    "haveAccount": "Ho già un account",
-    "haveAccountShort": "Ha già un account?",
-    "signIn": "Accedere",
     "installApp": "Oppure installi l'app",
-    "send": "Creare il mio blueprint",
-    "orSignUp": "oppure si registri gratis con",
-    "google": "Google",
-    "email": "Email",
     "finePre": "Proseguendo accetta i",
     "terms": "Termini",
     "finePost": "e l'",
     "privacy": "Informativa sulla privacy",
-    "perk": "Piano gratuito con 500 crediti",
-    "compactLine": "Piano gratuito con 500 crediti · Nessuna carta di credito · Scelto da EY, YogiFi e Insignian Homes",
-    "phrases": {
-      "p1": "Progetti il suo sistema",
-      "p2": "Generi la sua UX/UI",
-      "p3": "Mappi il suo codice",
-      "p4": "Living blueprint",
-      "p5": "Costruisca con la sua IA",
-      "p6": "Verifichi il suo codice"
-    },
-    "modeLabel": "Modalità di sviluppo",
     "modes": {
       "design": {
-        "eyebrow": "Intento → Progettazione del sistema",
         "title": "Progettare a partire dall'intento",
-        "description": "Descriva ciò che vuole realizzare. Think4Ever lo trasforma in un blueprint verificabile di ruoli, flussi di lavoro, regole e criteri di accettazione, per poi realizzarlo.",
         "promptLabel": "Cosa vuole realizzare?",
-        "placeholder": "Un'app per l'assistenza sul campo in cui i tecnici ricevono gli interventi, registrano i ricambi e chiudono gli ordini di lavoro",
-        "preparing": "Perfetto: stiamo preparando il suo blueprint. Si registri e iniziamo a costruirlo.",
-        "required": "Indichi cosa vuole realizzare."
+        "preparing": "Perfetto: stiamo preparando il suo blueprint. Si registri e iniziamo a costruirlo."
       },
       "analyze": {
-        "eyebrow": "Codice → Comprensione",
         "title": "Analizzare il codice esistente",
-        "description": "Porti un progetto reale: ora un URL pubblico di GitHub, oppure un ZIP o un repository collegato una volta dentro. Lo importiamo e mappiamo il sistema in una vista visiva e verificabile.",
         "promptLabel": "Descriva le aree di interesse del progetto o l'URL del repository",
-        "placeholder": "es. https://github.com/owner/repository oppure descriva le parti del codebase che vuole comprendere e visualizzare...",
-        "preparing": "Perfetto: stiamo mappando il suo repository. Si registri e iniziamo a costruirlo.",
-        "required": "Indichi le aree di interesse del progetto o l'URL del repository."
+        "preparing": "Perfetto: stiamo mappando il suo repository. Si registri e iniziamo a costruirlo."
       },
       "harden": {
-        "eyebrow": "Codice → Pronto per la produzione",
         "title": "Hardening per la produzione",
-        "description": "Importi il suo codebase e mappi il sistema: gli agenti revisori lo verificano poi rispetto a una checklist di prontezza per la produzione: sicurezza, configurazione, affidabilità, dati, osservabilità, deploy e altro.",
         "promptLabel": "Descriva eventuali dubbi specifici su sicurezza o architettura",
-        "placeholder": "es. Checklist di verifica per sicurezza, configurazione, affidabilità, dati, osservabilità e prontezza al deploy...",
-        "preparing": "Perfetto: stiamo preparando la sua revisione per la produzione. Si registri e iniziamo a costruirla.",
-        "required": "Indichi i dubbi su sicurezza o architettura."
+        "preparing": "Perfetto: stiamo preparando la sua revisione per la produzione. Si registri e iniziamo a costruirla."
       },
       "prototype": {
-        "eyebrow": "Idea → Prototipo funzionante",
         "title": "Prototipo rapido",
-        "description": "Descriva l'idea e otterrà un prototipo funzionante, realizzato direttamente dal lato sviluppo. L'hardening per la produzione e una progettazione più approfondita possono seguire in un secondo momento.",
         "promptLabel": "Cosa deve fare il prototipo?",
-        "placeholder": "Un habit tracker con serie giornaliere e una schermata di revisione settimanale",
-        "preparing": "Perfetto: stiamo preparando il suo prototipo. Si registri e iniziamo a costruirlo.",
-        "required": "Indichi cosa deve fare il prototipo."
+        "preparing": "Perfetto: stiamo preparando il suo prototipo. Si registri e iniziamo a costruirlo."
+      }
+    }
+  },
+  "homeCustomers": {
+    "title": "Team che progettano prima di costruire",
+    "storyLabel": "Storia del cliente {name}",
+    "link": "Vedi le storie dei clienti"
+  },
+  "homeWhy": {
+    "eyebrow": "Perché Think4Ever",
+    "titleA": "Il",
+    "titleB": "builder di app IA",
+    "titleC": "che parte dal design e si guida con le specifiche.",
+    "lede": "La maggior parte dei builder di app IA corre dal prompt direttamente al codice. Think4Ever progetta prima: vedi e approvi specifiche e architettura prima che venga costruito qualsiasi cosa. Non la via più rapida verso una demo. Vibe coding, fatto bene.",
+    "caption": "I tipici builder di app IA a confronto con Think4Ever",
+    "area": "Ambito",
+    "typical": "Tipici builder di app IA",
+    "ours": "Think4Ever",
+    "rows": {
+      "start": {
+        "label": "Punto di partenza",
+        "typical": "Un prompt va dritto al codice.",
+        "ours": "Un prompt diventa un progetto che rivedi per primo."
+      },
+      "spec": {
+        "label": "Le specifiche",
+        "typical": "Perse da qualche parte nella cronologia della chat.",
+        "ours": "Specifiche scritte di requisiti, regole e flussi che puoi leggere e modificare."
+      },
+      "architecture": {
+        "label": "Architettura",
+        "typical": "Quello che sceglie il modello, nascosto nel codice.",
+        "ours": "Progettata di proposito, visibile e decisa da te."
+      },
+      "transparency": {
+        "label": "Trasparenza",
+        "typical": "Una scatola nera: vedi il risultato, non i motivi.",
+        "ours": "Ogni decisione è visibile e riconducibile alle specifiche."
+      },
+      "agents": {
+        "label": "Agenti di codifica",
+        "typical": "Ogni agente parte da una propria porzione di chat.",
+        "ours": "Claude Code, Cursor e Codex lavorano tutti sullo stesso progetto approvato, come contesto vivo."
+      },
+      "changes": {
+        "label": "Modifiche",
+        "typical": "Una correzione in un punto ne rompe un altro senza farsi notare.",
+        "ours": "Ogni modifica viene verificata rispetto a ciò che hai approvato prima di essere costruita."
+      }
+    }
+  },
+  "homeHow": {
+    "eyebrow": "Come funziona",
+    "titleA": "Prima il design.",
+    "titleB": "Poi la costruzione.",
+    "lede": "Guidato dalle specifiche fin dal primo prompt, con ogni passaggio visibile. Niente è una scatola nera.",
+    "steps": {
+      "design": {
+        "title": "Progetta",
+        "text": "Descrivi un'idea o porta il tuo codice. Think4Ever redige specifiche e architettura come un unico blueprint vivo: un'immagine sempre aggiornata di come funziona la tua app."
+      },
+      "review": {
+        "title": "Rivedi",
+        "text": "Approvi il progetto prima che esista qualsiasi codice. Think4Ever controlla ogni richiesta rispetto alle regole che hai approvato e segnala i conflitti."
+      },
+      "build": {
+        "title": "Costruisci",
+        "text": "Il codice nasce dalle specifiche approvate, in Think4Ever o con il tuo agente di codifica. Ogni modifica mostra prima cosa tocca."
       }
     },
+    "map": {
+      "center": "Blueprint",
+      "requirements": "Requisiti",
+      "rules": "Regole di business",
+      "workflows": "Workflow",
+      "architecture": "Architettura",
+      "screens": "Schermate"
+    },
+    "check": {
+      "label": "Controllo di coerenza: conflitto",
+      "conflict": "«Rimborso entro 60 giorni» viola una regola approvata.",
+      "ruleLabel": "Regola approvata:",
+      "rule": "rimborsi solo entro 30 giorni dall'acquisto.",
+      "edit": "Modifica la richiesta",
+      "update": "Aggiorna la regola"
+    },
+    "impact": {
+      "refund": "Politica di rimborso",
+      "refundType": "Regola",
+      "payments": "API dei pagamenti",
+      "paymentsType": "Servizio",
+      "ui": "UI cliente",
+      "uiType": "Schermata",
+      "tests": "Test di accettazione",
+      "testsType": "Test",
+      "mcpClients": "Client MCP"
+    },
+    "existing": {
+      "label": "Hai già del codice?",
+      "legacy": {
+        "title": "Codice legacy, senza progetto",
+        "text": "Genera il blueprint mancante dal codice stesso."
+      },
+      "migrate": {
+        "title": "Passa a un nuovo stack",
+        "text": "Ricostruisci il progetto con il reverse engineering, poi rifallo con tecnologia moderna."
+      },
+      "harden": {
+        "title": "Rinforza le app create con l'IA",
+        "text": "Nove controlli oltre la sicurezza: affidabilità, prestazioni, test e altro."
+      }
+    },
+    "context": {
+      "titleA": "Il tuo progetto diventa",
+      "titleB": "contesto vivo",
+      "titleC": "per i tuoi agenti di codifica.",
+      "text": "Collega Claude Code, Cursor o Codex al tuo progetto tramite il server MCP di Think4Ever. Ogni agente legge le stesse specifiche approvate invece di tirare a indovinare, e il suo codice torna nel tuo workspace Think4Ever.",
+      "step1A": "Crea un token in",
+      "step1Menu": "MCP & Tools",
+      "step1B": ", poi aggiungi il server",
+      "step1C": "al tuo agente",
+      "step2": "Il tuo agente legge il progetto, il suo concept, le attività e i file",
+      "step3": "Il codice rientra e una nuova scansione mantiene il progetto allineato al codice"
+    },
+    "videos": {
+      "label": "Guarda come funziona",
+      "codeToDesign": "Codice → Design",
+      "designToCode": "Design → Codice",
+      "hardening": "Production Hardening",
+      "more": "Altri video del prodotto"
+    }
+  },
+  "homeBlueprint": {
+    "eyebrow": "Cosa c'è in un design Think4Ever",
+    "titleA": "L'IA ha reso il codice economico.",
+    "titleB": "Non lo ha reso giusto.",
+    "lede": "Un design Think4Ever è un blueprint vivo: il registro approvato di ciò che la tua app deve fare, non solo una descrizione di ciò che il codice fa già.",
+    "groups": {
+      "intent": {
+        "title": "Intento",
+        "items": ["Requisiti", "Mappa dei concetti", "Architettura funzionale"]
+      },
+      "behavior": {
+        "title": "Comportamento",
+        "items": ["Flussi di business", "Regole di business", "Ruoli e permessi"]
+      },
+      "structure": {
+        "title": "Struttura",
+        "items": ["Oggetti dati", "Integrazioni e API", "Architettura tecnica"]
+      },
+      "experience": {
+        "title": "Esperienza",
+        "items": ["Design dell'interfaccia"]
+      },
+      "delivery": {
+        "title": "Consegna",
+        "items": ["Documenti dei requisiti", "Roadmap e piano di costruzione", "Report di prontezza per la produzione"]
+      }
+    },
+    "props": ["Approvato, non solo generato", "Collegato, così vedi prima l'impatto", "Vivo in entrambe le direzioni: dall'intento o dal codice"],
+    "link": "Leggi: Il blueprint vivo come sistema di riferimento"
+  },
+  "homeBuilt": {
+    "eyebrow": "Creato con Think4Ever",
+    "title": "App reali, progettate prima di essere costruite.",
+    "link": "Vedi la vetrina",
+    "imageAlt": "Screenshot dell'app {name}",
+    "apps": {
+      "luden": {
+        "meta": "Istruzione · America Latina",
+        "text": "Fotografa la lavagna e ottieni una gara di apprendimento a quattro livelli, con un tutor IA che dà indizi, mai la risposta."
+      },
+      "plazo": {
+        "meta": "Salute · Colombia",
+        "text": "Mostra ai pazienti se la loro assicurazione sanitaria è ancora nei termini di legge e aiuta a scrivere il reclamo quando è in ritardo."
+      },
+      "ruta-del-tramite": {
+        "meta": "Salute · Colombia",
+        "text": "Guida chi ha una pratica sanitaria bloccata: a che punto è, il prossimo passo ufficiale e un aiuto per scrivere la richiesta."
+      }
+    }
+  },
+  "homeClosing": {
+    "title": "Carica il codice che ti fa paura.",
+    "text": "Piano gratuito con 500 crediti. Nessuna carta di credito.",
+    "button": "Inizia gratis"
+  },
+  "homeHero": {
+    "titleA": "Cosa vuoi",
+    "titleB": "progettare e costruire",
+    "titleC": "?",
+    "lede": "Descrivi un'idea o porta il tuo codice. Think4Ever mappa come dovrebbe funzionare, così il tuo team e i tuoi agenti IA costruiscono la cosa giusta.",
+    "ideaLabel": "Descrivi la tua idea o incolla un link GitHub",
+    "chipsLabel": "Scegli da dove iniziare",
+    "required": "Raccontaci prima qualcosa: basta una frase.",
+    "freePlan": "Piano gratuito con 500 crediti",
     "noCard": "Nessuna carta di credito",
-    "seoH1": "Think4Ever trasforma la sua idea o il suo codice in un living blueprint.",
-    "seeHowItWorks": "Scopra come funziona",
-    "proofPre": "I team di",
-    "proofAnd": "e",
-    "proofPost": "progettano prima di costruire con Think4Ever.",
-    "proofLink": "Legga le loro storie"
+    "haveAccount": "Hai un account?",
+    "signIn": "Accedi",
+    "campaignLine": "Vieni da Lovable o Emergent? Ottieni il tuo report di prontezza gratuito",
+    "lovable": "App Lovable",
+    "emergent": "App Emergent",
+    "modes": {
+      "design": {
+        "chip": "Progetta a partire dall'intento",
+        "chipShort": "Progetta a partire dall'intento",
+        "button": "Inizia a costruire",
+        "placeholder": "Un'app di assistenza sul campo in cui i tecnici ricevono interventi, registrano i ricambi e chiudono gli ordini di lavoro"
+      },
+      "analyze": {
+        "chip": "Analizza codice esistente",
+        "chipShort": "Analizza il codice",
+        "button": "Analizza il mio codice",
+        "placeholder": "Incolla un link GitHub pubblico, ad es. https://github.com/your-org/your-app"
+      },
+      "harden": {
+        "chip": "Production Hardening",
+        "chipShort": "Rinforza il codice",
+        "button": "Controlla il mio codice",
+        "placeholder": "Incolla un link GitHub e dicci cosa deve essere pronto per la produzione"
+      },
+      "prototype": {
+        "chip": "Prototipo rapido",
+        "chipShort": "Prototipo rapido",
+        "button": "Crea un prototipo",
+        "placeholder": "Una pagina di prenotazione per uno studio di yoga con corsi, calendario e pagamenti"
+      }
+    }
   },
   "nav": {
     "productionHardeningShort": "Verifica e correggi il codice generato dall'IA",
@@ -196,131 +375,12 @@
     },
     "apps": "App",
     "whatsNew": "Novità",
-    "whatsNewDesc": "Ogni nuova funzione, mese per mese."
+    "whatsNewDesc": "Ogni nuova funzione, mese per mese.",
+    "docsDesc": "Guide per ogni parte di Think4Ever.",
+    "showcaseDesc": "App reali create con Think4Ever."
   },
   "hero": {
-    "eyebrow": "Il codice legacy o generato dall'IA crea punti ciechi che nessuno riesce a vedere.",
-    "titlePrefix": "Comprenda il sistema. ",
-    "titleHighlight": "Lo modifichi con sicurezza.",
-    "subtitle": "Sviluppo guidato da specifiche con un blueprint vivo: trasformi un codebase in una mappa del sistema condivisa e verificabile in pochi minuti, poi mantenga ogni modifica allineata all'intento di business.",
-    "intro": "Un blueprint vivo è il diagramma di architettura e la specifica del suo software in un unico posto. Il suo team lo rivede e i suoi agenti di codifica costruiscono a partire da esso. Questo è lo sviluppo guidato da specifiche: concordare cosa deve fare il sistema, poi scrivere il codice.",
-    "ctaPrimary": "Analizzare un progetto →",
-    "ctaSecondary": "Guardare la demo ↗",
-    "micro": "Nessuna carta di credito · Mantenga i suoi strumenti di sviluppo",
-    "cardOneBadge": "CODICE → DESIGN",
-    "cardOneTitle": "Comprenda e visualizzi il suo sistema.",
-    "cardOneRepoTag": "PROGETTO ESISTENTE",
-    "cardOneRepoName": "appointment-platform",
-    "cardOneBlueprintTag": "LIVING BLUEPRINT",
-    "cardOneBlueprintName": "Il sistema connesso",
-    "cardTwoBadge": "DESIGN → CODICE",
-    "cardTwoTitle": "Sviluppo guidato da specifiche, fedele all'intento aziendale.",
-    "cardTwoIntentTag": "OBIETTIVO APPROVATO",
-    "cardTwoIntentName": "I rimborsi restano verificabili e visibili al cliente.",
-    "cardTwoImplTag": "IMPLEMENTAZIONE",
-    "cardTwoImplName": "Regola, flusso di lavoro e criteri di accettazione",
-    "cardTwoStatus": "✓ obiettivo preservato",
-    "tabOne": "CODICE → DESIGN",
-    "tabTwo": "DESIGN → CODICE",
-    "cardOneFooter": "Mappa del repository sempre aggiornata in tempo reale",
-    "cardTwoFooter": "Intento approvato e applicato prima dell'esecuzione del codice",
-    "nodeBooking": "Prenotazioni",
-    "nodePayments": "Pagamenti",
-    "nodeRefundRule": "Regola rimborsi",
-    "nodeUI": "UI",
-    "watchDemo": "Guardare la demo"
-  },
-  "problem": {
-    "layerCode": "Codice",
-    "layerWorkflows": "Workflow",
-    "layerDecisions": "Decisioni",
-    "eyebrow": "Il divario di contesto",
-    "title": "L'IA scrive codice più velocemente di quanto il suo team riesca a comprenderlo. Ad ogni sprint,",
-    "card1Tag": "Contesto azzerato",
-    "card1Title": "Ogni attività parte da frammenti",
-    "card1Desc": "Ogni sessione dell'agente ricostruisce solo una parte del sistema.",
-    "card2Tag": "Ognuno vede un quadro diverso",
-    "card2Title": "La conoscenza è sparsa in luoghi diversi",
-    "card2Desc": "Codice, flussi di lavoro e decisioni di business si allontanano tra loro.",
-    "card3Tag": "L'impatto emerge tardi",
-    "card3Title": "Una modifica locale diventa una modifica di sistema",
-    "card3Desc": "Una sola decisione può alterare API, dati, flussi di lavoro, UI e test.",
-    "titleHighlight": "il divario aumenta."
-  },
-  "productModel": {
-    "eyebrow": "Il living blueprint",
-    "title": "Un solo sistema.",
-    "subtitle": "Architettura per l'ingegneria. Flussi di lavoro per le operazioni. Regole di business per il prodotto. Un unico modello connesso alla base.",
-    "persp1Tag": "INGEGNERIA",
-    "persp1Title": "Architettura e dipendenze",
-    "persp2Tag": "PRODOTTO",
-    "persp2Title": "Percorsi e regole di business",
-    "persp3Tag": "OPERAZIONI",
-    "persp3Title": "Flussi di lavoro ed eccezioni",
-    "persp4Tag": "ARCHITETTURA E DATI",
-    "persp4Title": "Servizi, API e flussi di informazioni",
-    "centerTag": "LIVING BLUEPRINT",
-    "centerTitle": "Un contesto condiviso che resta con il sistema.",
-    "titleHighlight": "Ogni prospettiva."
-,
-    "carousel": [
-      { "title": "Schermate e navigazione", "description": "Tutte le schermate della tua applicazione su un'unica mappa visiva, con i percorsi di navigazione tra di esse. Fai clic su una schermata più avanti per perfezionarla o progettarne l'interfaccia." },
-      { "title": "Flussi di business", "description": "Flussi passo dopo passo che mostrano come il lavoro si muove nella tua app (prenotazioni, approvazioni, escalation), così tutti concordano sul processo prima che venga costruito." },
-      { "title": "Oggetti dati", "description": "Il tuo modello dati completo: ogni entità con i suoi campi e le relazioni tra gli oggetti. In seguito diventa il database reale." },
-      { "title": "Ruoli e permessi", "description": "Chi può vedere e fare cosa: ogni ruolo utente con i suoi diritti di accesso, associato a schermate e azioni." },
-      { "title": "Regole di business", "description": "Le politiche e i vincoli che la tua applicazione applica automaticamente: convalide, limiti, calcoli e condizioni." },
-      { "title": "Integrazioni", "description": "I sistemi esterni con cui comunica la tua app (pagamenti, e-mail, messaggistica, API di terze parti) e dove si collega ciascuno." },
-      { "title": "Architettura funzionale", "description": "Un documento panoramico di una pagina sull'intera soluzione, creato automaticamente subito dopo il tuo concept e pronto da condividere con il team." },
-      { "title": "Endpoint API", "description": "Il contratto di servizio: ogni endpoint API con metodo, percorso, richiesta e risposta, il ponte tra le tue schermate e i tuoi dati." },
-      { "title": "Stati e ciclo di vita", "description": "Come gli oggetti chiave passano da uno stato all'altro (una prenotazione da richiesta a confermata a completata), con le transizioni e chi può attivarle." },
-      { "title": "Eventi e job", "description": "Il meccanismo in background: job pianificati, notifiche e reazioni guidate dagli eventi che mantengono l'app attiva senza che nessuno debba fare clic." },
-      { "title": "Requisiti", "description": "Definisci le funzionalità del tuo MVP (Minimum Viable Product) e i ruoli utente." },
-      { "title": "Concept", "description": "Scompone i tuoi requisiti in singoli blocchi di concept." },
-      { "title": "Design dell'interfaccia", "description": "Visualizza e interagisci con i design dell'interfaccia generati per i tuoi concept." },
-      { "title": "Riepilogo del concept", "description": "Vista d'insieme del sistema" },
-      { "title": "Ambiente e configurazione", "description": "Parametri di ambiente e configurazione del sistema" },
-      { "title": "Documentazione del software", "description": "Gestisci la documentazione dei requisiti per il tuo progetto." },
-      { "title": "MCP: connessione e strumenti", "description": "Collega i client IA a questa piattaforma tramite il Model Context Protocol" },
-      { "title": "MCP: strumenti e test", "description": "Collega i client IA a questa piattaforma tramite il Model Context Protocol" },
-      { "title": "Mappa della struttura del progetto", "description": "Vista olistica dell'intero progetto" }
-    ]
-  },
-  "values": {
-    "card1Tag": "Chiarezza",
-    "card1Title": "Veda come funziona l'intero sistema.",
-    "card1Desc": "Offra a ogni ruolo la vista di cui ha bisogno, collegata alla stessa fonte di conoscenza.",
-    "card2Tag": "Coerenza",
-    "card2Title": "Mantenga ogni modifica fedele all'intento.",
-    "card2Desc": "Confronti l'implementazione proposta con le regole di business approvate e ne veda l'impatto su tutto il sistema.",
-    "card3Tag": "Controllo",
-    "card3Title": "Scelga come viene svolto il lavoro.",
-    "card3Desc": "Mantenga coerente il contesto verificato tra strumenti di sviluppo, modelli e ambienti di esecuzione.",
-    "compatTitle": "Mantenga i suoi strumenti di sviluppo.",
-    "compatDesc": "Condivida lo stesso contesto verificato con Claude Code, Codex, Cursor, Windsurf e altri client MCP."
-  },
-  "coherence": {
-    "eyebrow": "La coerenza in azione",
-    "titlePrefix": "Approvi l'intento. ",
-    "titleHighlight": "Veda l'impatto prima dell'esecuzione.",
-    "subtitle": "Veda quando una modifica proposta è in conflitto con una regola approvata e che cos'altro coinvolge.",
-    "approvedTag": "INTENTO DI BUSINESS APPROVATO",
-    "approvedTitle": "Spedire gli ordini solo dopo la conferma del pagamento.",
-    "approvedDesc": "",
-    "proposedTag": "IMPLEMENTAZIONE PROPOSTA",
-    "proposedTitle": "Rilasciare gli ordini per la spedizione non appena il checkout è completato.",
-    "proposedDesc": "",
-    "alertTag": "VERIFICA DI COERENZA",
-    "alertTitle": "Questa modifica è in conflitto con l'intento approvato.",
-    "alertDesc": "Risolva la questione prima dell'esecuzione.",
-    "impactTag": "IMPATTO DELLA MODIFICA",
-    "impactTitle": "Coinvolto da questa modifica",
-    "nodes": [
-      "Politica di rimborso",
-      "API dei pagamenti",
-      "UI del cliente",
-      "Notifiche",
-      "Test di accettazione"
-    ]
+    "intro": "Un blueprint vivo è il diagramma di architettura e la specifica del suo software in un unico posto. Il suo team lo rivede e i suoi agenti di codifica costruiscono a partire da esso. Questo è lo sviluppo guidato da specifiche: concordare cosa deve fare il sistema, poi scrivere il codice."
   },
   "persistent": {
     "eyebrow": "Contesto persistente per persone e agenti",
@@ -341,14 +401,6 @@
     "step3Desc": "Costruisca in Think4Ever oppure porti il contesto approvato nel suo agente di codifica.",
     "titleHighlight": "modificare."
   },
-  "demo": {
-    "eyebrow": "Scopra il prodotto",
-    "title": "Guardi Think4Ever al lavoro in",
-    "subtitle": "Veda un progetto esistente diventare un modello di sistema ispezionabile, poi veda l'intento di sistema verificato guidare l'implementazione.",
-    "btnCodeToDesign": "Codice → Design",
-    "btnDesignToCode": "Design → Codice",
-    "titleHighlight": "entrambe le direzioni."
-  },
   "cta": {
     "title": "Carichi il codebase che la preoccupa.",
     "subtitle": "In pochi minuti vedrà come funziona davvero e che cosa toccherebbe ogni modifica.",
@@ -361,7 +413,9 @@
     "contact": "Contatti",
     "faq": "FAQ",
     "trust": "Fiducia e sicurezza",
-    "copyright": "© 2026 Think4Ever™"
+    "copyright": "© 2026 Think4Ever™",
+    "tagline": "Progettalo bene prima di costruirlo.",
+    "trademark": "Lovable ed Emergent sono marchi dei rispettivi proprietari. Think4Ever non è affiliata a loro, né approvata o sponsorizzata da loro."
   },
   "howItWorksPage": {
     "heroEyebrow": "Come funziona",
@@ -1814,42 +1868,6 @@
       }
     }
   },
-  "contextGap": {
-    "eyebrow": "Il divario di contesto",
-    "titleBefore": "L'IA scrive codice più velocemente di quanto il suo team riesca a",
-    "titleHighlight": "comprenderlo",
-    "titleAfter": ".",
-    "caption": "Lavorare senza una mappa di sistema condivisa rispetto a lavorare in Think4Ever",
-    "area": "Ambito",
-    "withoutTitle": "Senza una mappa condivisa",
-    "withTitle": "Con Think4Ever",
-    "compareShow": "Confrontare con il lavoro senza una mappa condivisa",
-    "compareHide": "Nascondere il confronto",
-    "rows": {
-      "context": {
-        "label": "Contesto",
-        "without": "Ogni attività parte da frammenti. Ogni agente riceve una porzione diversa del sistema.",
-        "with": "Ogni agente di codifica riceve lo stesso contesto di sistema verificato."
-      },
-      "knowledge": {
-        "label": "Conoscenza",
-        "without": "Codice, flussi di lavoro e decisioni di business stanno in luoghi diversi e si allontanano tra loro.",
-        "with": "Un unico modello connesso di requisiti, regole, flussi e architettura."
-      },
-      "changes": {
-        "label": "Modifiche",
-        "without": "Una modifica locale diventa silenziosamente una modifica di sistema.",
-        "with": "Veda l'impatto prima che venga eseguito qualsiasi intervento."
-      },
-      "tools": {
-        "label": "Strumenti",
-        "without": "Deve rispiegare il prodotto a ogni agente e a ogni nuovo collega.",
-        "with": "Mantenga i suoi strumenti di sviluppo. Claude Code, Cursor, Codex e altri leggono lo stesso blueprint."
-      }
-    },
-    "cta": "Iniziare gratis",
-    "note": "Piano gratuito con 500 crediti. Nessuna carta di credito."
-  },
   "whatsNewPage": {
     "metaTitle": "Novità di Think4Ever | Think4Ever",
     "metaDesc": "Tutte le novità di Think4Ever da settembre 2025, mese per mese: 202 nuove funzioni per pianificare, progettare, costruire e condividere software con l'IA.",
@@ -1895,6 +1913,16 @@
     "ariaLabel": "Ultime novità da Think4Ever",
     "items": [
       {
+        "tag": "Gratis",
+        "text": "Hai creato la tua app con **Lovable**? Ottieni un report gratuito di prontezza per la produzione",
+        "campaign": "lovable"
+      },
+      {
+        "tag": "Gratis",
+        "text": "Hai creato la tua app con **Emergent**? Ottieni un report gratuito di prontezza per la produzione",
+        "campaign": "emergent"
+      },
+      {
         "tag": "Migrazione",
         "text": "Think4Ever ora supporta la migrazione semplice delle app **Anything**",
         "link": "/tutorials/move-your-anything-app-to-think4ever/"
@@ -1926,29 +1954,7 @@
     ]
   },
   "reviewedHandoff": {
-    "customersLink": "Scopri come YogiFi e Insignian Homes hanno costruito a partire da un design approvato",
-    "eyebrow": "Benvenuto in Think4Ever",
-    "title": "Che cosa deve comprendere",
-    "titleHighlight": "o modificare?",
-    "subtitle": "Scelga il percorso più rapido verso una vista utile del sistema. Potrà cambiare percorso in seguito.",
-    "recommended": "Consigliato",
-    "steps": [
-      {
-        "category": "CODICE → COMPRENSIONE",
-        "title": "Analizzare il codice esistente",
-        "desc": "Trasformi un progetto in una mappa visiva e verificabile del sistema."
-      },
-      {
-        "category": "CODICE → PRONTO PER LA PRODUZIONE",
-        "title": "Hardening per la produzione",
-        "desc": "Importi il suo codebase, mappi il sistema, poi lasci che gli agenti revisori lo verifichino rispetto a una checklist di prontezza per la produzione: sicurezza, configurazione, affidabilità, dati, osservabilità, deploy e altro."
-      },
-      {
-        "category": "INTENTO → PROGETTAZIONE DEL SISTEMA",
-        "title": "Progettare a partire dall'intento",
-        "desc": "Definisca ciò che deve essere vero e riveda il sistema prima dell'implementazione."
-      }
-    ]
+    "customersLink": "Scopri come YogiFi e Insignian Homes hanno costruito a partire da un design approvato"
   },
   "marketplace": {
     "hero": {

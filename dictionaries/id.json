@@ -1,79 +1,258 @@
 {
   "portalStart": {
-    "startHere": "MULAI DI SINI",
-    "titleA": "Apa yang ingin Anda",
-    "titleB": "bangun?",
-    "subMobile": "Jelaskan. Kami rancang, lalu bangun.",
-    "subDesktop": "Pilih alur, ceritakan sedikit, lalu daftar — workspace Anda langsung terbuka di langkah itu, siap digunakan.",
-    "signup": "Lanjutkan & daftar",
-    "haveAccount": "Saya sudah punya akun",
-    "haveAccountShort": "Sudah punya akun?",
-    "signIn": "Masuk",
     "installApp": "Atau pasang aplikasi",
-    "send": "Buat blueprint saya",
-    "orSignUp": "atau daftar gratis dengan",
-    "google": "Google",
-    "email": "Email",
     "finePre": "Dengan melanjutkan, Anda menyetujui",
     "terms": "Ketentuan",
     "finePost": "dan",
     "privacy": "Kebijakan Privasi",
-    "perk": "Paket gratis dengan 500 kredit",
-    "compactLine": "Paket gratis 500 kredit · Tanpa kartu kredit · Digunakan oleh EY, YogiFi, dan Insignian Homes",
-    "phrases": {
-      "p1": "Rancang sistem Anda",
-      "p2": "Hasilkan UX/UI Anda",
-      "p3": "Petakan kode Anda",
-      "p4": "Blueprint hidup",
-      "p5": "Bangun dengan AI Anda",
-      "p6": "Audit kode Anda"
-    },
-    "modeLabel": "Mode build",
     "modes": {
       "design": {
-        "eyebrow": "Niat → Desain sistem",
         "title": "Rancang dari niat",
-        "description": "Jelaskan apa yang ingin Anda bangun. Think4Ever mengubahnya menjadi blueprint berisi peran, alur kerja, aturan, dan kriteria penerimaan yang dapat ditinjau — lalu membangunnya.",
         "promptLabel": "Apa yang ingin Anda bangun?",
-        "placeholder": "Aplikasi layanan lapangan tempat teknisi menerima tugas, mencatat suku cadang, dan menutup perintah kerja",
-        "preparing": "Bagus — kami sedang menyiapkan blueprint Anda. Daftar dan mari bangun bersama.",
-        "required": "Deskripsi hal yang ingin Anda bangun wajib diisi."
+        "preparing": "Bagus — kami sedang menyiapkan blueprint Anda. Daftar dan mari bangun bersama."
       },
       "analyze": {
-        "eyebrow": "Kode → Pemahaman",
         "title": "Analisis kode yang ada",
-        "description": "Bawa proyek nyata — URL GitHub publik sekarang, atau ZIP / repositori terhubung setelah Anda masuk. Kami mengimpornya dan memetakan sistem ke tampilan visual yang mudah ditinjau.",
         "promptLabel": "Jelaskan area fokus proyek atau URL repositori",
-        "placeholder": "mis. https://github.com/owner/repository atau jelaskan bagian basis kode yang ingin Anda pahami dan visualisasikan...",
-        "preparing": "Bagus — kami sedang memetakan repositori Anda. Daftar dan mari bangun bersama.",
-        "required": "Area fokus proyek atau URL repositori wajib diisi."
+        "preparing": "Bagus — kami sedang memetakan repositori Anda. Daftar dan mari bangun bersama."
       },
       "harden": {
-        "eyebrow": "Kode → Siap produksi",
         "title": "Penguatan (hardening) produksi",
-        "description": "Impor basis kode Anda, petakan sistemnya, lalu agen peninjau mengauditnya terhadap daftar periksa kesiapan produksi: keamanan, konfigurasi, keandalan, data, observabilitas, deployment, dan lainnya.",
         "promptLabel": "Jelaskan kekhawatiran keamanan atau arsitektur secara spesifik",
-        "placeholder": "mis. Daftar periksa audit untuk keamanan, konfigurasi, keandalan, data, observabilitas, dan kesiapan deploy...",
-        "preparing": "Bagus — kami sedang menyiapkan tinjauan produksi Anda. Daftar dan mari bangun bersama.",
-        "required": "Kekhawatiran keamanan atau arsitektur wajib diisi."
+        "preparing": "Bagus — kami sedang menyiapkan tinjauan produksi Anda. Daftar dan mari bangun bersama."
       },
       "prototype": {
-        "eyebrow": "Ide → Prototipe berfungsi",
         "title": "Prototipe cepat",
-        "description": "Jelaskan idenya dan dapatkan prototipe yang berjalan langsung dari sisi pengembangan. Penguatan (hardening) produksi dan desain mendalam dapat menyusul.",
         "promptLabel": "Apa yang harus dilakukan prototipe ini?",
-        "placeholder": "Pelacak kebiasaan dengan rekor harian dan layar tinjauan mingguan",
-        "preparing": "Bagus — kami sedang menyiapkan prototipe Anda. Daftar dan mari bangun bersama.",
-        "required": "Fungsi prototipe wajib diisi."
+        "preparing": "Bagus — kami sedang menyiapkan prototipe Anda. Daftar dan mari bangun bersama."
+      }
+    }
+  },
+  "homeCustomers": {
+    "title": "Tim yang merancang sebelum membangun",
+    "storyLabel": "Kisah pelanggan {name}",
+    "link": "Lihat kisah pelanggan"
+  },
+  "homeWhy": {
+    "eyebrow": "Mengapa Think4Ever",
+    "titleA": "Pembuat aplikasi AI",
+    "titleB": "yang merancang lebih dulu dan berbasis spesifikasi",
+    "titleC": ".",
+    "lede": "Kebanyakan pembuat aplikasi AI melaju dari prompt langsung ke kode. Think4Ever merancang lebih dulu: Anda melihat dan menyetujui spesifikasi serta arsitektur sebelum apa pun dibangun. Bukan jalur tercepat menuju demo. Vibe coding, dilakukan dengan benar.",
+    "caption": "Pembuat aplikasi AI pada umumnya dibandingkan dengan Think4Ever",
+    "area": "Aspek",
+    "typical": "Pembuat aplikasi AI pada umumnya",
+    "ours": "Think4Ever",
+    "rows": {
+      "start": {
+        "label": "Titik awal",
+        "typical": "Prompt langsung menjadi kode.",
+        "ours": "Prompt menjadi rancangan yang Anda tinjau lebih dulu."
+      },
+      "spec": {
+        "label": "Spesifikasi",
+        "typical": "Hilang entah di mana dalam riwayat obrolan.",
+        "ours": "Spesifikasi tertulis berisi kebutuhan, aturan, dan alur yang dapat Anda baca dan edit."
+      },
+      "architecture": {
+        "label": "Arsitektur",
+        "typical": "Apa pun yang dipilih model, tersembunyi di dalam kode.",
+        "ours": "Dirancang dengan sengaja, terlihat, dan Anda yang memutuskan."
+      },
+      "transparency": {
+        "label": "Transparansi",
+        "typical": "Kotak hitam: Anda melihat hasilnya, bukan alasannya.",
+        "ours": "Setiap keputusan terlihat dan dapat ditelusuri ke spesifikasi."
+      },
+      "agents": {
+        "label": "Agen koding",
+        "typical": "Setiap agen memulai dari potongan obrolannya sendiri.",
+        "ours": "Claude Code, Cursor, dan Codex semuanya bekerja dari rancangan yang sama dan telah disetujui, sebagai konteks hidup."
+      },
+      "changes": {
+        "label": "Perubahan",
+        "typical": "Perbaikan di satu tempat diam-diam merusak yang lain.",
+        "ours": "Setiap perubahan diperiksa terhadap apa yang Anda setujui sebelum dibangun."
+      }
+    }
+  },
+  "homeHow": {
+    "eyebrow": "Cara kerjanya",
+    "titleA": "Rancang dulu.",
+    "titleB": "Baru bangun.",
+    "lede": "Berbasis spesifikasi sejak prompt pertama, dan setiap langkah terlihat. Tidak ada kotak hitam.",
+    "steps": {
+      "design": {
+        "title": "Rancang",
+        "text": "Jelaskan ide atau bawa kode Anda. Think4Ever menyusun spesifikasi dan arsitektur sebagai satu blueprint hidup: gambaran yang selalu terbaru tentang cara kerja aplikasi Anda."
+      },
+      "review": {
+        "title": "Tinjau",
+        "text": "Anda menyetujui rancangan sebelum ada kode. Think4Ever memeriksa setiap permintaan terhadap aturan yang telah Anda setujui dan menandai konflik."
+      },
+      "build": {
+        "title": "Bangun",
+        "text": "Kode dibangun dari spesifikasi yang disetujui, di Think4Ever atau oleh agen koding Anda sendiri. Setiap perubahan menunjukkan lebih dulu apa yang disentuhnya."
       }
     },
+    "map": {
+      "center": "Blueprint",
+      "requirements": "Kebutuhan",
+      "rules": "Aturan bisnis",
+      "workflows": "Alur kerja",
+      "architecture": "Arsitektur",
+      "screens": "Layar"
+    },
+    "check": {
+      "label": "Pemeriksaan koherensi: konflik",
+      "conflict": "“Pengembalian dana dalam 60 hari” melanggar aturan yang telah disetujui.",
+      "ruleLabel": "Aturan yang disetujui:",
+      "rule": "pengembalian dana hanya dalam 30 hari sejak pembelian.",
+      "edit": "Edit permintaan",
+      "update": "Perbarui aturan"
+    },
+    "impact": {
+      "refund": "Kebijakan pengembalian dana",
+      "refundType": "Aturan",
+      "payments": "API pembayaran",
+      "paymentsType": "Layanan",
+      "ui": "UI pelanggan",
+      "uiType": "Layar",
+      "tests": "Uji penerimaan",
+      "testsType": "Pengujian",
+      "mcpClients": "Klien MCP"
+    },
+    "existing": {
+      "label": "Sudah punya kode?",
+      "legacy": {
+        "title": "Kode lama, tanpa rancangan",
+        "text": "Hasilkan blueprint yang hilang dari kode itu sendiri."
+      },
+      "migrate": {
+        "title": "Pindah ke stack baru",
+        "text": "Rekayasa balik rancangannya, lalu bangun ulang dengan teknologi modern."
+      },
+      "harden": {
+        "title": "Perkuat aplikasi buatan AI",
+        "text": "Sembilan pemeriksaan di luar keamanan: keandalan, performa, pengujian, dan lainnya."
+      }
+    },
+    "context": {
+      "titleA": "Rancangan Anda menjadi",
+      "titleB": "konteks hidup",
+      "titleC": "bagi agen koding Anda.",
+      "text": "Hubungkan Claude Code, Cursor, atau Codex ke proyek Anda melalui server MCP Think4Ever. Setiap agen membaca spesifikasi yang sama dan telah disetujui, bukan menebak-nebak, dan kodenya kembali ke workspace Think4Ever Anda.",
+      "step1A": "Buat token di",
+      "step1Menu": "MCP & Tools",
+      "step1B": ", lalu tambahkan server",
+      "step1C": "ke agen Anda",
+      "step2": "Agen Anda membaca proyek, konsep, tugas, dan file-nya",
+      "step3": "Kode mengalir kembali, dan pemindaian baru menjaga rancangan tetap selaras dengan kode"
+    },
+    "videos": {
+      "label": "Lihat cara kerjanya",
+      "codeToDesign": "Kode → Rancangan",
+      "designToCode": "Rancangan → Kode",
+      "hardening": "Production Hardening",
+      "more": "Video produk lainnya"
+    }
+  },
+  "homeBlueprint": {
+    "eyebrow": "Isi sebuah rancangan Think4Ever",
+    "titleA": "AI membuat kode jadi murah.",
+    "titleB": "Tapi tidak membuatnya benar.",
+    "lede": "Rancangan Think4Ever adalah blueprint hidup: catatan resmi tentang apa yang seharusnya dilakukan aplikasi Anda, bukan sekadar deskripsi tentang apa yang sudah dilakukan kode.",
+    "groups": {
+      "intent": {
+        "title": "Maksud",
+        "items": ["Kebutuhan", "Peta konsep", "Arsitektur fungsional"]
+      },
+      "behavior": {
+        "title": "Perilaku",
+        "items": ["Alur bisnis", "Aturan bisnis", "Peran dan izin"]
+      },
+      "structure": {
+        "title": "Struktur",
+        "items": ["Objek data", "Integrasi dan API", "Arsitektur teknis"]
+      },
+      "experience": {
+        "title": "Pengalaman",
+        "items": ["Desain UI"]
+      },
+      "delivery": {
+        "title": "Pengiriman",
+        "items": ["Dokumen kebutuhan", "Roadmap dan rencana pembangunan", "Laporan kesiapan produksi"]
+      }
+    },
+    "props": ["Disetujui, bukan sekadar dihasilkan", "Terhubung, sehingga dampaknya terlihat lebih dulu", "Hidup di dua arah: dari maksud atau dari kode"],
+    "link": "Baca: Blueprint Hidup sebagai sumber kebenaran"
+  },
+  "homeBuilt": {
+    "eyebrow": "Dibangun dengan Think4Ever",
+    "title": "Aplikasi nyata, dirancang sebelum dibangun.",
+    "link": "Lihat showcase",
+    "imageAlt": "Tangkapan layar aplikasi {name}",
+    "apps": {
+      "luden": {
+        "meta": "Pendidikan · Amerika Latin",
+        "text": "Foto papan tulis dan dapatkan perlombaan belajar empat tingkat, dengan tutor AI yang memberi petunjuk, bukan jawaban."
+      },
+      "plazo": {
+        "meta": "Kesehatan · Kolombia",
+        "text": "Menunjukkan kepada pasien apakah perusahaan asuransi kesehatan mereka masih dalam batas waktu hukum, dan membantu menulis keluhan saat sudah terlambat."
+      },
+      "ruta-del-tramite": {
+        "meta": "Kesehatan · Kolombia",
+        "text": "Memandu orang yang urusan kesehatannya tersendat: sudah sampai mana, langkah resmi berikutnya, dan bantuan menulis permohonan."
+      }
+    }
+  },
+  "homeClosing": {
+    "title": "Unggah basis kode yang Anda takuti.",
+    "text": "Paket gratis dengan 500 kredit. Tanpa kartu kredit.",
+    "button": "Mulai gratis"
+  },
+  "homeHero": {
+    "titleA": "Apa yang ingin Anda",
+    "titleB": "rancang dan bangun",
+    "titleC": "?",
+    "lede": "Jelaskan ide atau bawa kode Anda. Think4Ever memetakan bagaimana seharusnya cara kerjanya, agar tim dan agen AI Anda membangun hal yang tepat.",
+    "ideaLabel": "Jelaskan ide Anda, atau tempel tautan GitHub",
+    "chipsLabel": "Pilih dari mana Anda mulai",
+    "required": "Ceritakan sedikit dulu: satu kalimat sudah cukup.",
+    "freePlan": "Paket gratis dengan 500 kredit",
     "noCard": "Tanpa kartu kredit",
-    "seoH1": "Think4Ever mengubah ide atau kode Anda menjadi blueprint hidup.",
-    "seeHowItWorks": "Lihat cara kerjanya",
-    "proofPre": "Tim di",
-    "proofAnd": "dan",
-    "proofPost": "merancang sebelum membangun bersama Think4Ever.",
-    "proofLink": "Baca kisah mereka"
+    "haveAccount": "Sudah punya akun?",
+    "signIn": "Masuk",
+    "campaignLine": "Datang dari Lovable atau Emergent? Dapatkan laporan kesiapan gratis Anda",
+    "lovable": "Aplikasi Lovable",
+    "emergent": "Aplikasi Emergent",
+    "modes": {
+      "design": {
+        "chip": "Rancang dari maksud",
+        "chipShort": "Rancang dari maksud",
+        "button": "Mulai membangun",
+        "placeholder": "Aplikasi layanan lapangan tempat teknisi menerima pekerjaan, mencatat suku cadang, dan menutup perintah kerja"
+      },
+      "analyze": {
+        "chip": "Analisis kode yang ada",
+        "chipShort": "Analisis kode",
+        "button": "Analisis kode saya",
+        "placeholder": "Tempel tautan GitHub publik, mis. https://github.com/your-org/your-app"
+      },
+      "harden": {
+        "chip": "Production Hardening",
+        "chipShort": "Perkuat kode",
+        "button": "Periksa kode saya",
+        "placeholder": "Tempel tautan GitHub dan beri tahu kami apa yang harus siap produksi"
+      },
+      "prototype": {
+        "chip": "Prototipe cepat",
+        "chipShort": "Prototipe cepat",
+        "button": "Bangun prototipe",
+        "placeholder": "Halaman pemesanan untuk studio yoga dengan kelas, kalender, dan pembayaran"
+      }
+    }
   },
   "nav": {
     "productionHardeningShort": "Audit dan perbaiki kode buatan AI",
@@ -196,131 +375,12 @@
     },
     "apps": "Aplikasi",
     "whatsNew": "Yang Baru",
-    "whatsNewDesc": "Setiap fitur baru, bulan demi bulan."
+    "whatsNewDesc": "Setiap fitur baru, bulan demi bulan.",
+    "docsDesc": "Panduan untuk setiap bagian Think4Ever.",
+    "showcaseDesc": "Aplikasi nyata yang dibangun dengan Think4Ever."
   },
   "hero": {
-    "eyebrow": "Kode warisan atau kode buatan AI menciptakan titik buta yang tidak terlihat siapa pun.",
-    "titlePrefix": "Pahami sistemnya. ",
-    "titleHighlight": "Ubah dengan penuh keyakinan.",
-    "subtitle": "Pengembangan berbasis spesifikasi dari blueprint hidup: ubah basis kode menjadi peta sistem bersama yang dapat ditinjau dalam hitungan menit, lalu jaga setiap perubahan tetap selaras dengan niat bisnis.",
-    "intro": "Blueprint hidup adalah diagram arsitektur dan spesifikasi perangkat lunak Anda di satu tempat. Tim Anda meninjaunya, dan agen koding Anda membangun darinya. Itulah pengembangan berbasis spesifikasi: sepakati apa yang harus dilakukan sistem, lalu tulis kodenya.",
-    "ctaPrimary": "Analisis proyek →",
-    "ctaSecondary": "Tonton demo ↗",
-    "micro": "Tanpa kartu kredit · Tetap gunakan alat koding Anda",
-    "cardOneBadge": "KODE → DESAIN",
-    "cardOneTitle": "Pahami dan visualisasikan sistem Anda.",
-    "cardOneRepoTag": "PROYEK YANG ADA",
-    "cardOneRepoName": "appointment-platform",
-    "cardOneBlueprintTag": "BLUEPRINT HIDUP",
-    "cardOneBlueprintName": "Sistem yang terhubung",
-    "cardTwoBadge": "DESAIN → KODE",
-    "cardTwoTitle": "Pengembangan berbasis spesifikasi, setia pada maksud bisnis.",
-    "cardTwoIntentTag": "TUJUAN YANG DISETUJUI",
-    "cardTwoIntentName": "Pengembalian dana tetap dapat ditinjau dan terlihat oleh pelanggan.",
-    "cardTwoImplTag": "IMPLEMENTASI",
-    "cardTwoImplName": "Aturan, alur kerja, dan kriteria penerimaan",
-    "cardTwoStatus": "✓ tujuan terjaga",
-    "tabOne": "KODE → DESAIN",
-    "tabTwo": "DESAIN → KODE",
-    "cardOneFooter": "Peta repositori hidup yang disinkronkan secara real-time",
-    "cardTwoFooter": "Niat yang disetujui ditegakkan sebelum eksekusi kode",
-    "nodeBooking": "Pemesanan",
-    "nodePayments": "Pembayaran",
-    "nodeRefundRule": "Aturan refund",
-    "nodeUI": "UI",
-    "watchDemo": "Tonton Demo"
-  },
-  "problem": {
-    "layerCode": "Kode",
-    "layerWorkflows": "Alur kerja",
-    "layerDecisions": "Keputusan",
-    "eyebrow": "Celah konteks",
-    "title": "AI menulis kode lebih cepat daripada kemampuan tim Anda memahaminya. Di setiap sprint,",
-    "card1Tag": "Konteks tereset",
-    "card1Title": "Setiap tugas dimulai dari potongan informasi",
-    "card1Desc": "Setiap sesi agen hanya merekonstruksi sebagian dari sistem.",
-    "card2Tag": "Tim melihat gambaran berbeda",
-    "card2Title": "Pengetahuan tersebar di berbagai tempat",
-    "card2Desc": "Kode, alur kerja, dan keputusan bisnis perlahan saling menjauh.",
-    "card3Tag": "Dampak muncul terlambat",
-    "card3Title": "Perubahan lokal menjadi perubahan sistem",
-    "card3Desc": "Satu keputusan dapat mengubah API, data, alur kerja, UI, dan pengujian.",
-    "titleHighlight": "celahnya makin melebar."
-  },
-  "productModel": {
-    "eyebrow": "Blueprint hidup",
-    "title": "Satu sistem.",
-    "subtitle": "Arsitektur untuk rekayasa. Alur kerja untuk operasional. Aturan bisnis untuk produk. Satu model terhubung di baliknya.",
-    "persp1Tag": "REKAYASA",
-    "persp1Title": "Arsitektur dan dependensi",
-    "persp2Tag": "PRODUK",
-    "persp2Title": "Alur pengguna dan aturan bisnis",
-    "persp3Tag": "OPERASIONAL",
-    "persp3Title": "Alur kerja dan pengecualian",
-    "persp4Tag": "ARSITEKTUR & DATA",
-    "persp4Title": "Layanan, API, dan aliran informasi",
-    "centerTag": "BLUEPRINT HIDUP",
-    "centerTitle": "Konteks bersama yang terus melekat pada sistem.",
-    "titleHighlight": "Setiap perspektif."
-,
-    "carousel": [
-      { "title": "Layar & navigasi", "description": "Setiap layar aplikasi Anda dalam satu peta visual, lengkap dengan jalur navigasi di antaranya. Klik layar mana pun nanti untuk menyempurnakannya atau merancang UI-nya." },
-      { "title": "Alur bisnis", "description": "Alur langkah demi langkah yang menunjukkan bagaimana pekerjaan bergerak di aplikasi Anda (pemesanan, persetujuan, eskalasi), sehingga semua orang sepakat soal prosesnya sebelum dibangun." },
-      { "title": "Objek data", "description": "Model data lengkap Anda: setiap entitas beserta field dan relasi antarobjek. Nantinya ini menjadi database yang sebenarnya." },
-      { "title": "Peran & izin", "description": "Siapa yang dapat melihat dan melakukan apa: setiap peran pengguna dengan hak aksesnya, dipetakan ke layar dan aksi." },
-      { "title": "Aturan bisnis", "description": "Kebijakan dan batasan yang diterapkan aplikasi Anda secara otomatis: validasi, batas, perhitungan, dan kondisi." },
-      { "title": "Integrasi", "description": "Sistem eksternal yang terhubung dengan aplikasi Anda (pembayaran, email, pesan, API pihak ketiga) dan di mana masing-masing terhubung." },
-      { "title": "Arsitektur fungsional", "description": "Dokumen ikhtisar satu poster untuk seluruh solusi, dibuat otomatis tepat setelah konsep Anda dan siap dibagikan ke tim." },
-      { "title": "Endpoint API", "description": "Kontrak layanan: setiap endpoint API beserta metode, path, request, dan response, jembatan antara layar dan data Anda." },
-      { "title": "Status & siklus hidup", "description": "Bagaimana objek penting berpindah antarstatus (pemesanan dari diminta, dikonfirmasi, hingga selesai), lengkap dengan transisi dan siapa yang dapat memicunya." },
-      { "title": "Event & job", "description": "Mesin di balik layar: job terjadwal, notifikasi, dan reaksi berbasis event yang menjaga aplikasi tetap berjalan tanpa perlu ada yang mengklik." },
-      { "title": "Persyaratan", "description": "Tentukan fitur MVP (Minimum Viable Product) dan peran pengguna Anda." },
-      { "title": "Konsep", "description": "Memecah persyaratan Anda menjadi Blok Konsep individual." },
-      { "title": "Desain UI", "description": "Lihat dan berinteraksi dengan desain UI yang dihasilkan untuk konsep Anda." },
-      { "title": "Ringkasan konsep", "description": "Gambaran tingkat tinggi sistem" },
-      { "title": "Lingkungan & konfigurasi", "description": "Parameter lingkungan dan konfigurasi sistem" },
-      { "title": "Dokumentasi perangkat lunak", "description": "Kelola dokumentasi persyaratan untuk proyek Anda." },
-      { "title": "MCP: koneksi & tools", "description": "Hubungkan klien AI ke platform ini melalui Model Context Protocol" },
-      { "title": "MCP: tools & pengujian", "description": "Hubungkan klien AI ke platform ini melalui Model Context Protocol" },
-      { "title": "Peta struktur proyek", "description": "Gambaran menyeluruh seluruh proyek" }
-    ]
-  },
-  "values": {
-    "card1Tag": "Kejelasan",
-    "card1Title": "Lihat cara kerja seluruh sistem.",
-    "card1Desc": "Berikan setiap peran tampilan yang dibutuhkannya, terhubung ke sumber pemahaman yang sama.",
-    "card2Tag": "Koherensi",
-    "card2Title": "Jaga setiap perubahan tetap sesuai niat.",
-    "card2Desc": "Bandingkan implementasi yang diusulkan dengan aturan bisnis yang disetujui dan lihat dampaknya di seluruh sistem.",
-    "card3Tag": "Kendali",
-    "card3Title": "Pilih bagaimana pekerjaan diselesaikan.",
-    "card3Desc": "Jaga konteks yang telah ditinjau tetap konsisten di berbagai alat koding, model, dan lingkungan eksekusi.",
-    "compatTitle": "Tetap gunakan alat koding Anda.",
-    "compatDesc": "Bagikan konteks yang sama dan telah ditinjau ke Claude Code, Codex, Cursor, Windsurf, dan klien MCP lainnya."
-  },
-  "coherence": {
-    "eyebrow": "Koherensi dalam aksi",
-    "titlePrefix": "Setujui niat. ",
-    "titleHighlight": "Lihat dampaknya sebelum eksekusi.",
-    "subtitle": "Lihat saat perubahan yang diusulkan bertentangan dengan aturan yang disetujui—serta bagian lain yang terdampak.",
-    "approvedTag": "NIAT BISNIS YANG DISETUJUI",
-    "approvedTitle": "Kirim pesanan hanya setelah pembayaran dikonfirmasi.",
-    "approvedDesc": "",
-    "proposedTag": "IMPLEMENTASI YANG DIUSULKAN",
-    "proposedTitle": "Lepas pesanan untuk pengiriman segera setelah checkout selesai.",
-    "proposedDesc": "",
-    "alertTag": "PEMERIKSAAN KOHERENSI",
-    "alertTitle": "Perubahan ini bertentangan dengan niat yang disetujui.",
-    "alertDesc": "Selesaikan keputusan sebelum eksekusi.",
-    "impactTag": "DAMPAK PERUBAHAN",
-    "impactTitle": "Terdampak oleh perubahan ini",
-    "nodes": [
-      "Kebijakan pengembalian",
-      "Payments API",
-      "UI Pelanggan",
-      "Notifikasi",
-      "Uji penerimaan"
-    ]
+    "intro": "Blueprint hidup adalah diagram arsitektur dan spesifikasi perangkat lunak Anda di satu tempat. Tim Anda meninjaunya, dan agen koding Anda membangun darinya. Itulah pengembangan berbasis spesifikasi: sepakati apa yang harus dilakukan sistem, lalu tulis kodenya."
   },
   "persistent": {
     "eyebrow": "Konteks persisten untuk tim dan agen",
@@ -341,14 +401,6 @@
     "step3Desc": "Bangun di Think4Ever atau bawa konteks yang disetujui ke agen koding Anda.",
     "titleHighlight": "ubah."
   },
-  "demo": {
-    "eyebrow": "Lihat produknya",
-    "title": "Saksikan Think4Ever bekerja ke",
-    "subtitle": "Lihat proyek yang ada berubah menjadi model sistem yang dapat diperiksa, lalu lihat niat sistem yang ditinjau memandu implementasi.",
-    "btnCodeToDesign": "Kode → Desain",
-    "btnDesignToCode": "Desain → Kode",
-    "titleHighlight": "dua arah."
-  },
   "cta": {
     "title": "Unggah basis kode yang membuat Anda khawatir.",
     "subtitle": "Dalam hitungan menit Anda akan melihat cara kerja sebenarnya—dan apa saja yang tersentuh setiap perubahan.",
@@ -361,7 +413,9 @@
     "contact": "Kontak",
     "faq": "FAQ",
     "trust": "Kepercayaan & Keamanan",
-    "copyright": "© 2026 Think4Ever™"
+    "copyright": "© 2026 Think4Ever™",
+    "tagline": "Rancang dengan benar sebelum membangun.",
+    "trademark": "Lovable dan Emergent adalah merek dagang milik pemiliknya masing-masing. Think4Ever tidak berafiliasi dengan, didukung oleh, atau disponsori oleh mereka."
   },
   "howItWorksPage": {
     "heroEyebrow": "Cara kerja",
@@ -1814,42 +1868,6 @@
       }
     }
   },
-  "contextGap": {
-    "eyebrow": "Celah konteks",
-    "titleBefore": "AI menulis kode lebih cepat daripada kemampuan tim Anda",
-    "titleHighlight": "memahaminya",
-    "titleAfter": ".",
-    "caption": "Bekerja tanpa peta sistem bersama dibandingkan dengan bekerja di Think4Ever",
-    "area": "Area",
-    "withoutTitle": "Tanpa peta bersama",
-    "withTitle": "Dengan Think4Ever",
-    "compareShow": "Bandingkan dengan bekerja tanpa peta bersama",
-    "compareHide": "Sembunyikan perbandingan",
-    "rows": {
-      "context": {
-        "label": "Konteks",
-        "without": "Setiap tugas dimulai dari potongan informasi. Tiap agen hanya mendapat bagian sistem yang berbeda.",
-        "with": "Setiap agen koding memperoleh konteks sistem yang sama dan telah ditinjau."
-      },
-      "knowledge": {
-        "label": "Pengetahuan",
-        "without": "Kode, alur kerja, dan keputusan bisnis berada di tempat berbeda dan saling menjauh.",
-        "with": "Satu model terhubung berisi persyaratan, aturan, alur, dan arsitektur."
-      },
-      "changes": {
-        "label": "Perubahan",
-        "without": "Perubahan lokal diam-diam menjadi perubahan seluruh sistem.",
-        "with": "Lihat dampaknya sebelum apa pun dijalankan."
-      },
-      "tools": {
-        "label": "Alat",
-        "without": "Anda menjelaskan ulang produk ke setiap agen dan setiap rekan tim baru.",
-        "with": "Pertahankan alat koding Anda. Claude Code, Cursor, Codex, dan lainnya membaca blueprint yang sama."
-      }
-    },
-    "cta": "Mulai gratis",
-    "note": "Paket gratis dengan 500 kredit. Tanpa kartu kredit."
-  },
   "whatsNewPage": {
     "metaTitle": "Yang Baru di Think4Ever | Think4Ever",
     "metaDesc": "Semua yang dipelajari Think4Ever sejak September 2025, bulan ke bulan: 202 fitur baru untuk merancang, membangun, dan berbagi aplikasi AI.",
@@ -1895,6 +1913,16 @@
     "ariaLabel": "Terbaru dari Think4Ever",
     "items": [
       {
+        "tag": "Gratis",
+        "text": "Dibangun dengan **Lovable**? Dapatkan laporan kesiapan produksi gratis",
+        "campaign": "lovable"
+      },
+      {
+        "tag": "Gratis",
+        "text": "Dibangun dengan **Emergent**? Dapatkan laporan kesiapan produksi gratis",
+        "campaign": "emergent"
+      },
+      {
         "tag": "Migrasi",
         "text": "Think4Ever kini mendukung migrasi mudah untuk aplikasi **Anything**",
         "link": "/tutorials/move-your-anything-app-to-think4ever/"
@@ -1926,29 +1954,7 @@
     ]
   },
   "reviewedHandoff": {
-    "customersLink": "Lihat bagaimana YogiFi dan Insignian Homes membangun dari desain yang disetujui",
-    "eyebrow": "Selamat datang di Think4Ever",
-    "title": "Apa yang perlu Anda pahami",
-    "titleHighlight": "atau ubah?",
-    "subtitle": "Pilih jalur tercepat menuju tampilan sistem yang bermanfaat. Anda bisa mengganti jalur nanti.",
-    "recommended": "Direkomendasikan",
-    "steps": [
-      {
-        "category": "KODE → PEMAHAMAN",
-        "title": "Analisis kode yang ada",
-        "desc": "Ubah proyek menjadi peta visual sistem yang dapat ditinjau."
-      },
-      {
-        "category": "KODE → SIAP PRODUKSI",
-        "title": "Penguatan (hardening) produksi",
-        "desc": "Impor basis kode Anda, petakan sistemnya, lalu biarkan agen peninjau mengauditnya terhadap daftar periksa kesiapan produksi: keamanan, konfigurasi, keandalan, data, observabilitas, deployment, dan lainnya."
-      },
-      {
-        "category": "NIAT → DESAIN SISTEM",
-        "title": "Rancang dari niat",
-        "desc": "Tentukan apa yang harus selalu benar dan tinjau sistem sebelum implementasi."
-      }
-    ]
+    "customersLink": "Lihat bagaimana YogiFi dan Insignian Homes membangun dari desain yang disetujui"
   },
   "marketplace": {
     "hero": {

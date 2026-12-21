@@ -1,79 +1,258 @@
 {
   "portalStart": {
-    "startHere": "ALOITA TÄSTÄ",
-    "titleA": "Mitä halutaan",
-    "titleB": "rakentaa?",
-    "subMobile": "Kuvaus riittää. Me suunnittelemme ja rakennamme sen.",
-    "subDesktop": "Valitse polku, kerro lyhyesti tarpeesta ja rekisteröidy — työtila avautuu suoraan tähän vaiheeseen, valmiina käyttöön.",
-    "signup": "Jatka ja rekisteröidy",
-    "haveAccount": "Tili on jo olemassa",
-    "haveAccountShort": "Onko tili jo olemassa?",
-    "signIn": "Kirjaudu sisään",
     "installApp": "Tai asenna sovellus",
-    "send": "Luo blueprint",
-    "orSignUp": "tai rekisteröidy maksutta:",
-    "google": "Google",
-    "email": "Sähköposti",
     "finePre": "Jatkamalla hyväksyt",
     "terms": "käyttöehdot",
     "finePost": "ja",
     "privacy": "tietosuojakäytännön",
-    "perk": "Maksuton paketti 500 krediitillä",
-    "compactLine": "Maksuton paketti 500 krediitillä · Ei luottokorttia · Käytössä yrityksillä EY, YogiFi ja Insignian Homes",
-    "phrases": {
-      "p1": "Suunnittele järjestelmä",
-      "p2": "Luo UX/UI-suunnitelma",
-      "p3": "Kartoita koodi",
-      "p4": "Elävä blueprint",
-      "p5": "Rakenna omalla tekoälyllä",
-      "p6": "Tarkasta koodi"
-    },
-    "modeLabel": "Rakennustila",
     "modes": {
       "design": {
-        "eyebrow": "Tavoite → Järjestelmäsuunnittelu",
         "title": "Suunnittele tavoitteesta",
-        "description": "Kuvaa mitä halutaan rakentaa. Think4Ever muuntaa sen tarkasteltavaksi blueprintiksi rooleista, työnkuluista, säännöistä ja hyväksymiskriteereistä — ja rakentaa sen.",
         "promptLabel": "Mitä halutaan rakentaa?",
-        "placeholder": "Kenttähuoltosovellus, jossa teknikot ottavat vastaan töitä, kirjaavat varaosia ja sulkevat työtilauksia",
-        "preparing": "Hienoa — blueprintiä valmistellaan. Rekisteröidy ja aloitetaan rakentaminen.",
-        "required": "Kuvaus rakennettavasta sovelluksesta vaaditaan."
+        "preparing": "Hienoa — blueprintiä valmistellaan. Rekisteröidy ja aloitetaan rakentaminen."
       },
       "analyze": {
-        "eyebrow": "Koodi → Ymmärrys",
         "title": "Analysoi olemassa oleva koodi",
-        "description": "Tuo todellinen projekti — julkinen GitHub-URL nyt tai ZIP / yhdistetty tietovarasto sisäänkirjautumisen jälkeen. Tuomme sen sisään ja kartoitamme järjestelmän visuaaliseksi, tarkasteltavaksi näkymäksi.",
         "promptLabel": "Kuvaa projektin painopistealueet tai tietovaraston URL",
-        "placeholder": "esim. https://github.com/owner/repository tai kuvaa koodikannan osat, jotka halutaan ymmärtää ja visualisoida...",
-        "preparing": "Hienoa — tietovarastoa kartoitetaan. Rekisteröidy ja aloitetaan rakentaminen.",
-        "required": "Projektin painopistealueet tai tietovaraston URL vaaditaan."
+        "preparing": "Hienoa — tietovarastoa kartoitetaan. Rekisteröidy ja aloitetaan rakentaminen."
       },
       "harden": {
-        "eyebrow": "Koodi → Tuotantovalmis",
         "title": "Tuotannon koventaminen",
-        "description": "Tuo koodikanta sisään, kartoita järjestelmä ja anna tarkastusagenttien auditoida se tuotantovalmiuden tarkistuslistaa vasten: tietoturva, konfiguraatio, luotettavuus, data, havainnoitavuus, käyttöönotto ja paljon muuta.",
         "promptLabel": "Kuvaa erityiset tietoturva- tai arkkitehtuurihuolenaiheet",
-        "placeholder": "esim. Tarkistuslista tietoturvan, konfiguraation, luotettavuuden, datan, havainnoitavuuden ja julkaisuvalmiuden auditointiin...",
-        "preparing": "Hienoa — tuotantotarkastusta valmistellaan. Rekisteröidy ja aloitetaan.",
-        "required": "Tietoturva- tai arkkitehtuurihuolenaiheet vaaditaan."
+        "preparing": "Hienoa — tuotantotarkastusta valmistellaan. Rekisteröidy ja aloitetaan."
       },
       "prototype": {
-        "eyebrow": "Idea → Toimiva prototyyppi",
         "title": "Nopea prototyyppi",
-        "description": "Kuvaa idea ja saat toimivan prototyypin suoraan kehitysnäkymästä. Tuotannon koventaminen ja syvempi suunnittelu voivat seurata myöhemmin.",
         "promptLabel": "Mitä prototyypin tulisi tehdä?",
-        "placeholder": "Tapaseuranta päivittäisillä putkilla ja viikoittaisella katsausnäkymällä",
-        "preparing": "Hienoa — prototyyppiä valmistellaan. Rekisteröidy ja rakennetaan se.",
-        "required": "Kuvaus prototyypin toiminnasta vaaditaan."
+        "preparing": "Hienoa — prototyyppiä valmistellaan. Rekisteröidy ja rakennetaan se."
+      }
+    }
+  },
+  "homeCustomers": {
+    "title": "Tiimit, jotka suunnittelevat ennen rakentamista",
+    "storyLabel": "Asiakastarina: {name}",
+    "link": "Katso asiakastarinat"
+  },
+  "homeWhy": {
+    "eyebrow": "Miksi Think4Ever",
+    "titleA": "Suunnittelu edellä etenevä, määrittelylähtöinen",
+    "titleB": "tekoälysovellusten rakennustyökalu",
+    "titleC": ".",
+    "lede": "Useimmat tekoälysovellusten rakennustyökalut kiitävät kehotteesta suoraan koodiin. Think4Ever suunnittelee ensin: näet ja hyväksyt määrittelyn ja arkkitehtuurin ennen kuin mitään rakennetaan. Ei nopein tie demoon. Vibe codingia, kunnolla tehtynä.",
+    "caption": "Tyypilliset tekoälysovellusten rakennustyökalut verrattuna Think4Everiin",
+    "area": "Alue",
+    "typical": "Tyypilliset tekoälysovellusten rakennustyökalut",
+    "ours": "Think4Ever",
+    "rows": {
+      "start": {
+        "label": "Lähtökohta",
+        "typical": "Kehote muuttuu suoraan koodiksi.",
+        "ours": "Kehotteesta tulee suunnitelma, jonka tarkistat ensin."
+      },
+      "spec": {
+        "label": "Määrittely",
+        "typical": "Hukassa jossain keskusteluhistoriassa.",
+        "ours": "Kirjallinen määrittely vaatimuksista, säännöistä ja työnkuluista, jonka voit lukea ja muokata."
+      },
+      "architecture": {
+        "label": "Arkkitehtuuri",
+        "typical": "Mitä malli sattuu valitsemaan, piilossa koodissa.",
+        "ours": "Suunniteltu tarkoituksella, näkyvä ja sinun päätettävissäsi."
+      },
+      "transparency": {
+        "label": "Läpinäkyvyys",
+        "typical": "Musta laatikko: näet tuloksen, et syitä.",
+        "ours": "Jokainen päätös on näkyvissä ja jäljitettävissä määrittelyyn."
+      },
+      "agents": {
+        "label": "Koodausagentit",
+        "typical": "Jokainen agentti aloittaa oman keskustelunpätkänsä pohjalta.",
+        "ours": "Claude Code, Cursor ja Codex työskentelevät kaikki saman hyväksytyn suunnitelman pohjalta elävänä kontekstina."
+      },
+      "changes": {
+        "label": "Muutokset",
+        "typical": "Korjaus yhdessä paikassa rikkoo hiljaa toisen.",
+        "ours": "Jokainen muutos tarkistetaan hyväksymääsi vasten ennen kuin se rakennetaan."
+      }
+    }
+  },
+  "homeHow": {
+    "eyebrow": "Näin se toimii",
+    "titleA": "Ensin suunnittelu.",
+    "titleB": "Sitten rakentaminen.",
+    "lede": "Määrittelylähtöinen ensimmäisestä kehotteesta alkaen, ja jokainen vaihe näkyy. Mikään ei ole musta laatikko.",
+    "steps": {
+      "design": {
+        "title": "Suunnittele",
+        "text": "Kuvaile idea tai tuo koodisi. Think4Ever laatii määrittelyn ja arkkitehtuurin yhtenä elävänä blueprintinä: aina ajan tasalla olevana kuvana siitä, miten sovelluksesi toimii."
+      },
+      "review": {
+        "title": "Tarkista",
+        "text": "Hyväksyt suunnitelman ennen kuin koodia on olemassa. Think4Ever tarkistaa jokaisen pyynnön hyväksymiäsi sääntöjä vasten ja merkitsee ristiriidat."
+      },
+      "build": {
+        "title": "Rakenna",
+        "text": "Koodi rakennetaan hyväksytystä määrittelystä, Think4Everissa tai omalla koodausagentillasi. Jokainen muutos näyttää ensin, mihin se koskee."
       }
     },
+    "map": {
+      "center": "Blueprint",
+      "requirements": "Vaatimukset",
+      "rules": "Liiketoimintasäännöt",
+      "workflows": "Työnkulut",
+      "architecture": "Arkkitehtuuri",
+      "screens": "Näkymät"
+    },
+    "check": {
+      "label": "Johdonmukaisuustarkistus: ristiriita",
+      "conflict": "”Hyvitys 60 päivän sisällä” rikkoo hyväksytyn säännön.",
+      "ruleLabel": "Hyväksytty sääntö:",
+      "rule": "hyvitykset vain 30 päivän sisällä ostosta.",
+      "edit": "Muokkaa pyyntöä",
+      "update": "Päivitä sääntö"
+    },
+    "impact": {
+      "refund": "Hyvityskäytäntö",
+      "refundType": "Sääntö",
+      "payments": "Maksujen API",
+      "paymentsType": "Palvelu",
+      "ui": "Asiakkaan käyttöliittymä",
+      "uiType": "Näkymä",
+      "tests": "Hyväksymistestit",
+      "testsType": "Testit",
+      "mcpClients": "MCP-asiakkaat"
+    },
+    "existing": {
+      "label": "Onko koodia jo?",
+      "legacy": {
+        "title": "Vanhaa koodia, ei suunnitelmaa",
+        "text": "Luo puuttuva blueprint itse koodista."
+      },
+      "migrate": {
+        "title": "Siirry uuteen teknologiapinoon",
+        "text": "Pura suunnitelma takaisin koodista ja rakenna se uudelleen modernilla teknologialla."
+      },
+      "harden": {
+        "title": "Koventaminen tekoälyllä rakennetuille sovelluksille",
+        "text": "Yhdeksän tarkistusta tietoturvan lisäksi: luotettavuus, suorituskyky, testaus ja muuta."
+      }
+    },
+    "context": {
+      "titleA": "Suunnitelmastasi tulee",
+      "titleB": "elävä konteksti",
+      "titleC": "koodausagenteillesi.",
+      "text": "Yhdistä Claude Code, Cursor tai Codex projektiisi Think4Everin MCP-palvelimen kautta. Jokainen agentti lukee saman hyväksytyn määrittelyn arvaamisen sijaan, ja sen koodi palaa Think4Ever-työtilaasi.",
+      "step1A": "Luo tunnus kohdassa",
+      "step1Menu": "MCP & Tools",
+      "step1B": ", ja lisää sitten palvelin",
+      "step1C": "agenttiisi",
+      "step2": "Agenttisi lukee projektin, sen konseptin, tehtävät ja tiedostot",
+      "step3": "Koodi virtaa takaisin, ja uusi skannaus pitää suunnitelman koodin tahdissa"
+    },
+    "videos": {
+      "label": "Katso, miten se toimii",
+      "codeToDesign": "Koodi → Suunnitelma",
+      "designToCode": "Suunnitelma → Koodi",
+      "hardening": "Production Hardening",
+      "more": "Lisää tuotevideoita"
+    }
+  },
+  "homeBlueprint": {
+    "eyebrow": "Mitä Think4Ever-suunnitelma sisältää",
+    "titleA": "Tekoäly teki koodista halpaa.",
+    "titleB": "Se ei tehnyt siitä oikeaa.",
+    "lede": "Think4Ever-suunnitelma on elävä blueprint: hyväksytty kirjaus siitä, mitä sovelluksesi pitää tehdä, ei pelkkä kuvaus siitä, mitä koodi jo tekee.",
+    "groups": {
+      "intent": {
+        "title": "Tarkoitus",
+        "items": ["Vaatimukset", "Käsitekartta", "Toiminnallinen arkkitehtuuri"]
+      },
+      "behavior": {
+        "title": "Käyttäytyminen",
+        "items": ["Liiketoimintaprosessit", "Liiketoimintasäännöt", "Roolit ja oikeudet"]
+      },
+      "structure": {
+        "title": "Rakenne",
+        "items": ["Tietoobjektit", "Integraatiot ja API:t", "Tekninen arkkitehtuuri"]
+      },
+      "experience": {
+        "title": "Kokemus",
+        "items": ["Käyttöliittymäsuunnitelmat"]
+      },
+      "delivery": {
+        "title": "Toimitus",
+        "items": ["Vaatimusdokumentit", "Tiekartta ja rakennussuunnitelma", "Tuotantovalmiusraportti"]
+      }
+    },
+    "props": ["Hyväksytty, ei vain generoitu", "Yhdistetty, joten näet vaikutukset ensin", "Elävä molempiin suuntiin: tarkoituksesta tai koodista"],
+    "link": "Lue: Elävä blueprint tietojen kiistattomana lähteenä"
+  },
+  "homeBuilt": {
+    "eyebrow": "Rakennettu Think4Everilla",
+    "title": "Oikeita sovelluksia, suunniteltu ennen rakentamista.",
+    "link": "Katso esittelykokoelma",
+    "imageAlt": "Sovelluksen {name} näyttökuva",
+    "apps": {
+      "luden": {
+        "meta": "Koulutus · Latinalainen Amerikka",
+        "text": "Ota kuva taulusta ja saat nelitasoisen oppimiskisan, jossa tekoälyohjaaja antaa vihjeitä mutta ei koskaan vastausta."
+      },
+      "plazo": {
+        "meta": "Terveys · Kolumbia",
+        "text": "Näyttää potilaille, onko terveysvakuuttaja vielä lakisääteisessä määräajassa, ja auttaa kirjoittamaan valituksen, kun määräaika on ylitetty."
+      },
+      "ruta-del-tramite": {
+        "meta": "Terveys · Kolumbia",
+        "text": "Opastaa ihmisiä, joiden terveysasia on jumissa: missä vaiheessa se on, seuraava virallinen askel ja apua hakemuksen kirjoittamiseen."
+      }
+    }
+  },
+  "homeClosing": {
+    "title": "Lataa koodikanta, jota pelkäät.",
+    "text": "Ilmainen paketti 500 krediitillä. Ei luottokorttia.",
+    "button": "Aloita ilmaiseksi"
+  },
+  "homeHero": {
+    "titleA": "Mitä haluat",
+    "titleB": "suunnitella ja rakentaa",
+    "titleC": "?",
+    "lede": "Kuvaile idea tai tuo koodisi. Think4Ever kartoittaa, miten sen pitäisi toimia, jotta tiimisi ja tekoälyagenttisi rakentavat oikean asian.",
+    "ideaLabel": "Kuvaile ideasi tai liitä GitHub-linkki",
+    "chipsLabel": "Valitse, mistä aloitat",
+    "required": "Kerro ensin vähän siitä: yksi lause riittää.",
+    "freePlan": "Ilmainen paketti 500 krediitillä",
     "noCard": "Ei luottokorttia",
-    "seoH1": "Think4Ever muuntaa idean tai koodin eläväksi blueprintiksi.",
-    "seeHowItWorks": "Katso miten se toimii",
-    "proofPre": "Tiimit yrityksissä",
-    "proofAnd": "ja",
-    "proofPost": "suunnittelevat ennen rakentamista Think4Everin avulla.",
-    "proofLink": "Lue tarinat"
+    "haveAccount": "Onko sinulla tili?",
+    "signIn": "Kirjaudu sisään",
+    "campaignLine": "Tuletko Lovablesta tai Emergentistä? Hae ilmainen valmiusraporttisi",
+    "lovable": "Lovable-sovellus",
+    "emergent": "Emergent-sovellus",
+    "modes": {
+      "design": {
+        "chip": "Suunnittele tarkoituksesta",
+        "chipShort": "Suunnittele tarkoituksesta",
+        "button": "Aloita rakentaminen",
+        "placeholder": "Kenttähuoltosovellus, jossa teknikot saavat työt, kirjaavat osat ja sulkevat työtilaukset"
+      },
+      "analyze": {
+        "chip": "Analysoi olemassa olevaa koodia",
+        "chipShort": "Analysoi koodi",
+        "button": "Analysoi koodini",
+        "placeholder": "Liitä julkinen GitHub-linkki, esim. https://github.com/your-org/your-app"
+      },
+      "harden": {
+        "chip": "Production Hardening",
+        "chipShort": "Koventaminen",
+        "button": "Tarkista koodini",
+        "placeholder": "Liitä GitHub-linkki ja kerro, minkä pitää olla tuotantovalmista"
+      },
+      "prototype": {
+        "chip": "Nopea prototyyppi",
+        "chipShort": "Nopea prototyyppi",
+        "button": "Rakenna prototyyppi",
+        "placeholder": "Joogastudion varaussivu, jossa on tunnit, kalenteri ja maksut"
+      }
+    }
   },
   "nav": {
     "productionHardeningShort": "Tarkista ja korjaa tekoälyn tuottama koodi",
@@ -196,131 +375,12 @@
     },
     "apps": "Sovellukset",
     "whatsNew": "Uutta",
-    "whatsNewDesc": "Kaikki uudet ominaisuudet kuukausi kuukaudelta."
+    "whatsNewDesc": "Kaikki uudet ominaisuudet kuukausi kuukaudelta.",
+    "docsDesc": "Oppaita jokaiseen Think4Everin osaan.",
+    "showcaseDesc": "Oikeita sovelluksia, rakennettu Think4Everilla."
   },
   "hero": {
-    "eyebrow": "Perinnekoodi tai tekoälyn luoma koodi luo sokeita pisteitä, joita kukaan ei näe.",
-    "titlePrefix": "Ymmärrä järjestelmä. ",
-    "titleHighlight": "Muuta sitä luottavaisin mielin.",
-    "subtitle": "Määrittelylähtöistä kehitystä elävästä blueprintistä: muunna koodikanta jaetuksi, tarkasteltavaksi järjestelmäkartaksi minuuteissa, ja pidä jokainen muutos linjassa liiketoimintatavoitteen kanssa.",
-    "intro": "Elävä blueprint on ohjelmistosi arkkitehtuurikaavio ja määrittely yhdessä paikassa. Tiimisi tarkastaa sen, ja koodausagenttisi rakentavat sen pohjalta. Se on määrittelylähtöistä kehitystä: sovitaan ensin, mitä järjestelmän pitää tehdä, ja kirjoitetaan koodi vasta sitten.",
-    "ctaPrimary": "Analysoi projekti →",
-    "ctaSecondary": "Katso demo ↗",
-    "micro": "Ei luottokorttia · Pidä nykyiset koodaustyökalut",
-    "cardOneBadge": "KOODI → SUUNNITTELU",
-    "cardOneTitle": "Ymmärrä ja visualisoi järjestelmäsi.",
-    "cardOneRepoTag": "OLEMASSA OLEVA PROJEKTI",
-    "cardOneRepoName": "appointment-platform",
-    "cardOneBlueprintTag": "ELÄVÄ BLUEPRINT",
-    "cardOneBlueprintName": "Yhdistetty järjestelmä",
-    "cardTwoBadge": "SUUNNITTELU → KOODI",
-    "cardTwoTitle": "Määrittelylähtöinen kehitys, uskollinen liiketoiminnan tavoitteelle.",
-    "cardTwoIntentTag": "HYVÄKSYTTY TAVOITE",
-    "cardTwoIntentName": "Hyvitykset pysyvät tarkasteltavina ja asiakkaalle näkyvinä.",
-    "cardTwoImplTag": "TOTEUTUS",
-    "cardTwoImplName": "Sääntö, työnkulku ja hyväksymiskriteerit",
-    "cardTwoStatus": "✓ tavoite säilytetty",
-    "tabOne": "KOODI → SUUNNITTELU",
-    "tabTwo": "SUUNNITTELU → KOODI",
-    "cardOneFooter": "Reaaliajassa synkronoitu elävä tietovarastokartta",
-    "cardTwoFooter": "Hyväksytty tavoite varmistettu ennen koodin suoritusta",
-    "nodeBooking": "Varaus",
-    "nodePayments": "Maksut",
-    "nodeRefundRule": "Hyvityssääntö",
-    "nodeUI": "Käyttöliittymä",
-    "watchDemo": "Katso demo"
-  },
-  "problem": {
-    "layerCode": "Koodi",
-    "layerWorkflows": "Työnkulut",
-    "layerDecisions": "Päätökset",
-    "eyebrow": "Kontekstivaje",
-    "title": "Tekoäly kirjoittaa koodia nopeammin kuin tiimi ehtii ymmärtää. Jokaisessa sprintissä",
-    "card1Tag": "Konteksti nollautuu",
-    "card1Title": "Jokainen tehtävä alkaa palasista",
-    "card1Desc": "Kukin agentti-istunto rakentaa uudelleen vain osan järjestelmästä.",
-    "card2Tag": "Tiimit näkevät eri kuvan",
-    "card2Title": "Tieto asuu eri paikoissa",
-    "card2Desc": "Koodi, työnkulut ja liiketoimintapäätökset ajautuvat erilleen.",
-    "card3Tag": "Vaikutus näkyy liian myöhään",
-    "card3Title": "Paikallisesta muutoksesta tulee järjestelmämuutos",
-    "card3Desc": "Yksi päätös voi muuttaa API:ja, dataa, työnkulkuja, käyttöliittymää ja testejä.",
-    "titleHighlight": "kuilu kasvaa."
-  },
-  "productModel": {
-    "eyebrow": "Elävä blueprint",
-    "title": "Yksi järjestelmä.",
-    "subtitle": "Arkkitehtuuria kehitykselle. Työnkulkuja operatiiviselle toiminnalle. Liiketoimintasääntöjä tuotteelle. Taustalla yksi yhdistetty malli.",
-    "persp1Tag": "KEHITYS",
-    "persp1Title": "Arkkitehtuuri ja riippuvuudet",
-    "persp2Tag": "TUOTE",
-    "persp2Title": "Käyttäjäpolut ja liiketoimintasäännöt",
-    "persp3Tag": "OPERAATIOT",
-    "persp3Title": "Työnkulut ja poikkeukset",
-    "persp4Tag": "ARKKITEHTUURI & DATA",
-    "persp4Title": "Palvelut, API:t ja tietovirrat",
-    "centerTag": "ELÄVÄ BLUEPRINT",
-    "centerTitle": "Jaettu konteksti, joka pysyy järjestelmän mukana.",
-    "titleHighlight": "Kaikki näkökulmat."
-,
-    "carousel": [
-      { "title": "Näkymät ja navigointi", "description": "Sovelluksen kaikki näkymät yhdellä visuaalisella kartalla, niiden väliset navigointipolut mukaan lukien. Voit myöhemmin napsauttaa mitä tahansa näkymää hioaksesi sitä tai suunnitellaksesi sen käyttöliittymän." },
-      { "title": "Liiketoimintavirrat", "description": "Vaihe vaiheelta etenevät virrat, jotka näyttävät, miten työ kulkee sovelluksessa (varaukset, hyväksynnät, eskaloinnit), jotta kaikki ovat yhtä mieltä prosessista ennen rakentamista." },
-      { "title": "Tietoobjektit", "description": "Täydellinen tietomalli: jokainen entiteetti kenttineen ja objektien väliset suhteet. Siitä tulee myöhemmin varsinainen tietokanta." },
-      { "title": "Roolit ja käyttöoikeudet", "description": "Kuka voi nähdä ja tehdä mitäkin: jokainen käyttäjärooli oikeuksineen, yhdistettynä näkymiin ja toimintoihin." },
-      { "title": "Liiketoimintasäännöt", "description": "Käytännöt ja rajoitteet, joita sovellus noudattaa automaattisesti: validoinnit, rajat, laskennat ja ehdot." },
-      { "title": "Integraatiot", "description": "Ulkoiset järjestelmät, joiden kanssa sovellus kommunikoi (maksut, sähköposti, viestintä, kolmansien osapuolten rajapinnat), ja kunkin liitäntäkohta." },
-      { "title": "Toiminnallinen arkkitehtuuri", "description": "Koko ratkaisun yleiskatsaus yhdellä julisteella, joka luodaan automaattisesti heti konseptin jälkeen ja on valmis jaettavaksi tiimille." },
-      { "title": "API-päätepisteet", "description": "Palvelusopimus: jokainen API-päätepiste menetelmineen, polkuineen, pyyntöineen ja vastauksineen; silta näkymien ja tietojen välillä." },
-      { "title": "Tilat ja elinkaari", "description": "Miten keskeiset objektit siirtyvät tilasta toiseen (varaus pyydetystä vahvistettuun ja valmiiksi), siirtymineen ja niiden käynnistäjineen." },
-      { "title": "Tapahtumat ja ajastetut työt", "description": "Taustalla toimiva koneisto: ajastetut työt, ilmoitukset ja tapahtumapohjaiset reaktiot, jotka pitävät sovelluksen käynnissä ilman napsautuksia." },
-      { "title": "Vaatimukset", "description": "MVP:n (Minimum Viable Product) ominaisuuksien ja käyttäjäroolien määrittely." },
-      { "title": "Konsepti", "description": "Pilkkoo vaatimukset yksittäisiksi konseptilohkoiksi." },
-      { "title": "Käyttöliittymäsuunnitelmat", "description": "Konseptien pohjalta luotujen käyttöliittymäsuunnitelmien tarkastelu ja kokeilu." },
-      { "title": "Konseptin yhteenveto", "description": "Järjestelmän yleiskuva" },
-      { "title": "Ympäristö ja konfiguraatio", "description": "Järjestelmän ympäristö- ja konfiguraatioparametrit" },
-      { "title": "Ohjelmistodokumentaatio", "description": "Projektin vaatimusdokumentaation hallinta." },
-      { "title": "MCP: yhteys ja työkalut", "description": "Tekoälyasiakasohjelmien liittäminen tähän alustaan Model Context Protocolin kautta" },
-      { "title": "MCP: työkalut ja testaus", "description": "Tekoälyasiakasohjelmien liittäminen tähän alustaan Model Context Protocolin kautta" },
-      { "title": "Projektin rakennekartta", "description": "Kokonaisvaltainen näkymä koko projektiin" }
-    ]
-  },
-  "values": {
-    "card1Tag": "Selkeys",
-    "card1Title": "Näe, miten koko järjestelmä toimii.",
-    "card1Desc": "Anna jokaiselle roolille sen tarvitsema näkymä, yhdistettynä samaan ymmärryksen lähteeseen.",
-    "card2Tag": "Johdonmukaisuus",
-    "card2Title": "Pidä jokainen muutos uskollisena tavoitteelle.",
-    "card2Desc": "Vertaa ehdotettua toteutusta hyväksyttyihin liiketoimintasääntöihin ja näe sen järjestelmänlaajuinen vaikutus.",
-    "card3Tag": "Hallinta",
-    "card3Title": "Valitse, miten työ tehdään.",
-    "card3Desc": "Pidä tarkastettu konteksti yhdenmukaisena eri koodaustyökalujen, mallien ja suoritusympäristöjen välillä.",
-    "compatTitle": "Pidä omat koodaustyökalut.",
-    "compatDesc": "Jaa sama tarkastettu konteksti Claude Coden, Codexin, Cursorin, Windsurfin ja muiden MCP-asiakkaiden kanssa."
-  },
-  "coherence": {
-    "eyebrow": "Johdonmukaisuus käytännössä",
-    "titlePrefix": "Hyväksy tavoite. ",
-    "titleHighlight": "Näe vaikutus ennen suoritusta.",
-    "subtitle": "Näe milloin ehdotettu muutos on ristiriidassa hyväksytyn säännön kanssa — ja mihin muuhun se vaikuttaa.",
-    "approvedTag": "HYVÄKSYTTY LIIKETOIMINTATAVOITE",
-    "approvedTitle": "Toimita tilaukset vasta maksun vahvistuttua.",
-    "approvedDesc": "",
-    "proposedTag": "EHDOTETTU TOTEUTUS",
-    "proposedTitle": "Vapauta tilaukset toimitukseen heti kassaprosessin päätyttyä.",
-    "proposedDesc": "",
-    "alertTag": "JOHDONMUKAISUUSTARKISTUS",
-    "alertTitle": "Tämä muutos on ristiriidassa hyväksytyn tavoitteen kanssa.",
-    "alertDesc": "Ratkaise päätös ennen suoritusta.",
-    "impactTag": "MUUTOSVAIKUTUS",
-    "impactTitle": "Muutoksen vaikutuksen kohteena",
-    "nodes": [
-      "Hyvityskäytäntö",
-      "Maksujen API",
-      "Asiakaskäyttöliittymä",
-      "Ilmoitukset",
-      "Hyväksymistestit"
-    ]
+    "intro": "Elävä blueprint on ohjelmistosi arkkitehtuurikaavio ja määrittely yhdessä paikassa. Tiimisi tarkastaa sen, ja koodausagenttisi rakentavat sen pohjalta. Se on määrittelylähtöistä kehitystä: sovitaan ensin, mitä järjestelmän pitää tehdä, ja kirjoitetaan koodi vasta sitten."
   },
   "persistent": {
     "eyebrow": "Pysyvä konteksti ihmisille ja agenteille",
@@ -341,14 +401,6 @@
     "step3Desc": "Rakenna Think4Everissä tai tuo hyväksytty konteksti koodausagenttiisi.",
     "titleHighlight": "muuta."
   },
-  "demo": {
-    "eyebrow": "Tutustu tuotteeseen",
-    "title": "Katso Think4Everin toimintaa",
-    "subtitle": "Katso, miten olemassa olevasta projektista tulee tarkasteltava järjestelmämalli, ja miten tarkastettu järjestelmätavoite ohjaa toteutusta.",
-    "btnCodeToDesign": "Koodi → Suunnittelu",
-    "btnDesignToCode": "Suunnittelu → Koodi",
-    "titleHighlight": "molempiin suuntiin."
-  },
   "cta": {
     "title": "Lataa koodikanta, johon ei uskalla koskea.",
     "subtitle": "Minuuteissa nähdään, miten se todella toimii — ja mihin jokainen muutos koskisi.",
@@ -361,7 +413,9 @@
     "contact": "Yhteystiedot",
     "faq": "UKK",
     "trust": "Luottamus ja tietoturva",
-    "copyright": "© 2026 Think4Ever™"
+    "copyright": "© 2026 Think4Ever™",
+    "tagline": "Suunnittele se oikein, ennen kuin rakennat.",
+    "trademark": "Lovable ja Emergent ovat omistajiensa tavaramerkkejä. Think4Ever ei ole niiden sidosryhmä, eivätkä ne ole hyväksyneet tai sponsoroineet sitä."
   },
   "howItWorksPage": {
     "heroEyebrow": "Miten se toimii",
@@ -1538,42 +1592,6 @@
       }
     }
   },
-  "contextGap": {
-    "eyebrow": "Kontekstivaje",
-    "titleBefore": "Tekoäly kirjoittaa koodia nopeammin kuin tiimi ehtii",
-    "titleHighlight": "ymmärtää sitä",
-    "titleAfter": ".",
-    "caption": "Työskentely ilman jaettua järjestelmäkarttaa verrattuna työskentelyyn Think4Everissä",
-    "area": "Alue",
-    "withoutTitle": "Ilman jaettua karttaa",
-    "withTitle": "Think4Everillä",
-    "compareShow": "Vertaa työskentelyyn ilman jaettua karttaa",
-    "compareHide": "Piilota vertailu",
-    "rows": {
-      "context": {
-        "label": "Konteksti",
-        "without": "Jokainen tehtävä alkaa palasista. Kukin agentti saa eri siivun järjestelmästä.",
-        "with": "Jokainen koodausagentti saa saman tarkastetun järjestelmäkontekstin."
-      },
-      "knowledge": {
-        "label": "Tieto",
-        "without": "Koodi, työnkulut ja liiketoimintapäätökset asuvat eri paikoissa ja ajautuvat erilleen.",
-        "with": "Yksi yhdistetty malli vaatimuksista, säännöistä, työnkuluista ja arkkitehtuurista."
-      },
-      "changes": {
-        "label": "Muutokset",
-        "without": "Paikallisesta muutoksesta tulee huomaamatta järjestelmämuutos.",
-        "with": "Näe vaikutus ennen kuin mitään suoritetaan."
-      },
-      "tools": {
-        "label": "Työkalut",
-        "without": "Tuote joudutaan selittämään uudelleen jokaiselle agentille ja uudelle tiimin jäsenelle.",
-        "with": "Pidä omat koodaustyökalut. Claude Code, Cursor, Codex ja muut lukevat saman blueprintin."
-      }
-    },
-    "cta": "Aloita ilmaiseksi",
-    "note": "Maksuton paketti 500 krediitillä. Ei luottokorttia."
-  },
   "whatsNewPage": {
     "metaTitle": "Mitä uutta Think4Everissä | Think4Ever",
     "metaDesc": "Kaikki mitä Think4Ever on oppinut syyskuusta 2025 lähtien kuukausittain: 202 uutta ominaisuutta ohjelmistojen suunnitteluun, rakentamiseen ja jakamiseen.",
@@ -1619,6 +1637,16 @@
     "ariaLabel": "Viimeisimmät Think4Everiltä",
     "items": [
       {
+        "tag": "Ilmainen",
+        "text": "Rakennettu **Lovablella**? Hae ilmainen tuotantovalmiusraportti",
+        "campaign": "lovable"
+      },
+      {
+        "tag": "Ilmainen",
+        "text": "Rakennettu **Emergentillä**? Hae ilmainen tuotantovalmiusraportti",
+        "campaign": "emergent"
+      },
+      {
         "tag": "Siirrä",
         "text": "Think4Ever tukee nyt **Anything**-sovellusten helppoa siirtoa",
         "link": "/tutorials/move-your-anything-app-to-think4ever/"
@@ -1650,29 +1678,7 @@
     ]
   },
   "reviewedHandoff": {
-    "customersLink": "Katso, miten YogiFi ja Insignian Homes rakensivat hyväksytystä suunnitelmasta",
-    "eyebrow": "Tervetuloa Think4Everiin",
-    "title": "Mitä halutaan ymmärtää",
-    "titleHighlight": "tai muuttaa?",
-    "subtitle": "Valitse nopein polku hyödylliseen järjestelmänäkymään. Polkua voi vaihtaa myöhemmin.",
-    "recommended": "Suositeltu",
-    "steps": [
-      {
-        "category": "KOODI → YMMÄRRYS",
-        "title": "Analysoi olemassa oleva koodi",
-        "desc": "Muunna projekti visuaaliseksi, tarkasteltavaksi järjestelmäkartaksi."
-      },
-      {
-        "category": "KOODI → TUOTANTOVALMIS",
-        "title": "Tuotannon koventaminen",
-        "desc": "Tuo koodikanta sisään, kartoita järjestelmä ja anna tarkastusagenttien auditoida se tuotantovalmiuden tarkistuslistaa vasten: tietoturva, konfiguraatio, luotettavuus, data, havainnoitavuus, käyttöönotto ja paljon muuta."
-      },
-      {
-        "category": "TAVOITE → JÄRJESTELMÄSUUNNITTELU",
-        "title": "Suunnittele tavoitteesta",
-        "desc": "Määrittele, minkä on pysyttävä totena, ja tarkasta järjestelmä ennen toteutusta."
-      }
-    ]
+    "customersLink": "Katso, miten YogiFi ja Insignian Homes rakensivat hyväksytystä suunnitelmasta"
   },
   "marketplace": {
     "hero": {
