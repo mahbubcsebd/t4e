@@ -53,7 +53,7 @@ export default function ContextGapSection() {
             </th>
             <th
               scope="col"
-              className="px-[18px] py-4 text-[13px] font-bold uppercase tracking-[0.04em] text-[#9A3D00]"
+              className="px-[18px] py-4 text-[13px] font-bold uppercase tracking-[0.04em] text-[#FF7A1A]"
             >
               {withoutLabel}
             </th>
@@ -78,7 +78,7 @@ export default function ContextGapSection() {
                 <span className="flex items-start gap-2">
                   <X className="mt-[3px] h-[18px] w-[18px] shrink-0 text-[#FF7A1A]" strokeWidth={2.4} aria-hidden="true" />
                   <span>
-                    <b className="font-bold text-[#9A3D00] md:hidden">{withoutLabel}: </b>
+                    <b className="font-bold text-[#FF7A1A] md:hidden">{withoutLabel}: </b>
                     {t(`contextGap.rows.${key}.without`)}
                   </span>
                 </span>

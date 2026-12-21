@@ -214,7 +214,7 @@ export default function PortalStartSection() {
         <p className="sr-only">{t("hero.intro")}</p>
         <p className="mt-0 text-balance text-[clamp(25px,min(8vw,5.8svh),52px)] font-extrabold leading-[1.08] tracking-[-0.03em] text-[#0f172a] md:text-[clamp(34px,5vw,54px)]">
           {t("portalStart.titleA")}{" "}
-          <em className="whitespace-nowrap not-italic text-[#f97316]">
+          <em className="whitespace-nowrap not-italic text-[#FF7A1A]">
             {t("portalStart.titleB")}
           </em>
         </p>
@@ -224,7 +224,7 @@ export default function PortalStartSection() {
           className="mt-0.5 flex h-[26px] items-center max-md:hidden justify-center whitespace-nowrap text-[clamp(16px,2.5svh,22px)] font-medium text-[#2563eb] md:mt-2 md:h-9 md:text-2xl"
         >
           <span>{typedText}</span>
-          <span className="hero-motion ms-[3px] h-[18px] w-0.5 bg-[#f97316] animate-[hero-caret-blink_1s_steps(1)_infinite] md:h-[26px]" />
+          <span className="hero-motion ms-[3px] h-[18px] w-0.5 bg-[#FF7A1A] animate-[hero-caret-blink_1s_steps(1)_infinite] md:h-[26px]" />
         </p>
         <p className="mt-2 max-w-[320px] text-balance text-base leading-snug text-slate-600 md:sr-only">
           {t("portalStart.subMobile")}
@@ -274,7 +274,7 @@ export default function PortalStartSection() {
             {promptError && (
               <p
                 role="alert"
-                className="px-4 pb-2.5 text-[13px] text-[#b84e00]"
+                className="px-4 pb-2.5 text-[13px] text-[#FF7A1A]"
               >
                 {promptError}
               </p>

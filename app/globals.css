@@ -165,11 +165,10 @@ button:focus-visible,
   outline-offset: 2px !important;
 }
 
-/* WCAG AA: brand orange (#FF7A1A) fails contrast as text on light surfaces (2.4-2.6:1).
-   Text on light surfaces uses a darker orange (>= 4.88:1 on white, #fafafa, #fbf6ec);
-   buttons, fills and text on dark surfaces keep brand orange (decision 2026-12-21). */
+/* Brand orange (#FF7A1A) is used for all orange text on every surface (decision 2026-12-21:
+   one consistent orange over the WCAG AA text contrast of a darker shade; 2.4-2.6:1 on light bg). */
 :root {
-  --primary-text: #b9480a;
+  --primary-text: #FF7A1A;
 }
 .dark {
   --primary-text: #FF7A1A;
