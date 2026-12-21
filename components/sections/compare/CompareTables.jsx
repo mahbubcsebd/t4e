@@ -42,7 +42,7 @@ function TableSection({ id, title, intro, children, note }) {
 
 export function CapabilityTable({ ui, products, rows }) {
   const link = (
-    <a className="text-primary underline underline-offset-2" href={TECHCRUNCH_URL}>{ui.rocketLinkLabel}</a>
+    <a className="text-primary font-semibold underline underline-offset-2" href={TECHCRUNCH_URL}>{ui.rocketLinkLabel}</a>
   );
   return (
     <TableSection

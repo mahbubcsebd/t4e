@@ -274,7 +274,7 @@ export default function PortalStartSection() {
             {promptError && (
               <p
                 role="alert"
-                className="px-4 pb-2.5 text-[13px] text-[#FF7A1A]"
+                className="px-4 pb-2.5 text-[13px] font-semibold text-[#FF7A1A]"
               >
                 {promptError}
               </p>

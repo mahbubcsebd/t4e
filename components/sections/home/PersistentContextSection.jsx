@@ -27,7 +27,7 @@ export default function PersistentContextSection({ lang = "en" }) {
                       {i === 0 ? (
                         <span>{sentence}. </span>
                       ) : (
-                        <span className="text-primary">{sentence}</span>
+                        <span className="text-primary font-semibold">{sentence}</span>
                       )}
                     </React.Fragment>
                   ))}

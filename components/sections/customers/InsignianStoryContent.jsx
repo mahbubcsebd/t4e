@@ -416,7 +416,7 @@ export default function InsignianStoryContent({ copy }) {
                           href={`https://${t.factsWebsiteVal}`}
                           target="_blank"
                           rel="noopener noreferrer"
-                          className="text-primary hover:underline"
+                          className="text-primary font-semibold hover:underline"
                         >
                           {t.factsWebsiteVal}
                         </a>

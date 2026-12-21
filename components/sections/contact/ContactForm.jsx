@@ -537,7 +537,7 @@ export default function ContactForm() {
               {t("contact.agreementPrefix")}{" "}
               <Link
                 href={language === 'en' ? "/privacy-policy/" : `/${language}/privacy-policy/`}
-                className="text-primary hover:text-[#093cad] underline decoration-transparent hover:decoration-[#093cad] transition-all"
+                className="text-primary font-semibold hover:text-[#093cad] underline decoration-transparent hover:decoration-[#093cad] transition-all"
               >
                 {t("contact.privacyPolicy")}
               </Link>{" "}

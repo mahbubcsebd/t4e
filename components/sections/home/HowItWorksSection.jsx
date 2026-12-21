@@ -186,7 +186,7 @@ export default function HowItWorksSection({ lang = "en" }) {
                       </div>
                       <div className="p-4">
                         <div className="bg-muted border border-border rounded-lg p-2.5 mb-3 relative">
-                          <span className="text-[11px] text-primary font-medium leading-relaxed block">
+                          <span className="text-[11px] text-primary font-semibold leading-relaxed block">
                             &ldquo;Implement checkout based on the validated map.&rdquo;
                           </span>
                         </div>

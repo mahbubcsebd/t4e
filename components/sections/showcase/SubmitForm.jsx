@@ -242,7 +242,7 @@ export default function SubmitForm({ ui }) {
           {t.permissionNote}{" "}
           <a
             href={localePath(language, "/privacy-policy/")}
-            className="text-[#FF7A1A] hover:underline"
+            className="text-[#FF7A1A] font-semibold hover:underline"
           >
             {t.privacy}
           </a>

@@ -842,7 +842,7 @@ export default function AuthModal({
                     "text-xs font-semibold transition-colors cursor-pointer",
                     resendCooldown > 0
                       ? "text-foreground/45 cursor-not-allowed"
-                      : "text-primary hover:underline",
+                      : "text-primary font-semibold hover:underline",
                   ].join(" ")}
                 >
                   {resendCooldown > 0

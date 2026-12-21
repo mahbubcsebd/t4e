@@ -109,7 +109,7 @@ export default function FaqAccordion() {
                               {" "}
                               <Link
                                 href={localizeHref(item.href)}
-                                className="font-medium text-primary underline-offset-4 hover:underline"
+                                className="font-semibold text-primary underline-offset-4 hover:underline"
                               >
                                 {item.linkText}
                               </Link>

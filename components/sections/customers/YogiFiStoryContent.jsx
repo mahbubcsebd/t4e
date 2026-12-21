@@ -358,7 +358,7 @@ export default function YogiFiStoryContent({ copy }) {
                           href={`https://${t.factsWebsite}`}
                           target="_blank"
                           rel="noopener noreferrer"
-                          className="text-primary hover:underline font-medium inline-flex items-center gap-1"
+                          className="text-primary hover:underline font-semibold inline-flex items-center gap-1"
                         >
                           {t.factsWebsite}
                           <ExternalLink className="w-3 h-3" />
