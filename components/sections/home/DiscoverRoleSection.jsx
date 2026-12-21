@@ -9,6 +9,7 @@ import { ArrowRight, Paperclip } from 'lucide-react';
 import Image from 'next/image';
 import Link from '@/components/ui/AppLink';
 import { useRef, useState } from 'react';
+import { focusHeroIdea } from '@/lib/heroFocus';
 
 const IMAGE_DIR = '/images/roles';
 const PANEL_IMAGE = `${IMAGE_DIR}/roles-panel.jpg`;
@@ -16,6 +17,12 @@ const GUIDE_PATH = '/tutorials/design-artifacts-guide/';
 const GUIDE_PERSONAS_PATH = `${GUIDE_PATH}#personas`;
 
 // Same order as the `discoverRole.roles` array in the dictionaries.
+// Hero start path per role, in role order (PM, Dev, Architect, Business,
+// Consulting, QA), as in the approved reference.
+const ROLE_START_MODES = ['design', 'analyze', 'analyze', 'design', 'analyze', 'harden'];
+// Wait for the dialog's close animation before focusing the hero box.
+const DIALOG_CLOSE_MS = 250;
+
 const ROLE_IMAGES = [
   `${IMAGE_DIR}/role-product-managers.jpg`,
   `${IMAGE_DIR}/role-developers.jpg`,
@@ -397,13 +404,18 @@ export default function DiscoverRoleSection() {
     if (!isOpen) setActiveIndex(null);
   };
 
+  // Closes the pop-up, picks the role's start path and goes to the hero box.
   const handleStart = () => {
+    const modeKey = ROLE_START_MODES[activeIndex];
     setActiveIndex(null);
-    openAuthModal('signup');
+    // Let the dialog close (and return focus) before moving focus to the box.
+    setTimeout(() => {
+      if (!focusHeroIdea(modeKey)) openAuthModal('signup');
+    }, DIALOG_CLOSE_MS);
   };
 
   return (
-    <section className="py-6 md:py-8 lg:py-12" id="roles">
+    <section className="pb-[clamp(56px,7vw,96px)]" id="roles">
       <SectionCard>
         <div className="bg-card rounded-xl p-5 sm:p-8 md:p-10 border border-border/50 relative z-10">
           <SectionHeading

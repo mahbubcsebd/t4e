@@ -75,6 +75,232 @@
     "proofPost": "design before they build with Think4Ever.",
     "proofLink": "Read their stories"
   },
+  "homeCustomers": {
+    "title": "Teams that design before they build",
+    "storyLabel": "{name} customer story",
+    "link": "See customer stories"
+  },
+  "homeWhy": {
+    "eyebrow": "Why Think4Ever",
+    "titleA": "The",
+    "titleB": "design-first, spec-driven",
+    "titleC": "AI app builder.",
+    "lede": "Most AI app builders race from a prompt to code. Think4Ever designs first: you see and approve the spec and the architecture before anything is built. Not the fastest path to a demo. Vibe coding, done properly.",
+    "caption": "Typical AI app builders compared with Think4Ever",
+    "area": "Area",
+    "typical": "Typical AI app builders",
+    "ours": "Think4Ever",
+    "rows": {
+      "start": {
+        "label": "Starting point",
+        "typical": "A prompt goes straight to code.",
+        "ours": "A prompt becomes a design you review first."
+      },
+      "spec": {
+        "label": "The spec",
+        "typical": "Lost somewhere in the chat history.",
+        "ours": "A written spec of requirements, rules and flows that you can read and edit."
+      },
+      "architecture": {
+        "label": "Architecture",
+        "typical": "Whatever the model picks, hidden in the code.",
+        "ours": "Designed on purpose, visible, and yours to decide."
+      },
+      "transparency": {
+        "label": "Transparency",
+        "typical": "A black box: you see the output, not the reasons.",
+        "ours": "Every decision is visible and traceable to the spec."
+      },
+      "agents": {
+        "label": "Coding agents",
+        "typical": "Every agent starts from its own slice of a chat.",
+        "ours": "Claude Code, Cursor and Codex all work from the same approved design, as living context."
+      },
+      "changes": {
+        "label": "Changes",
+        "typical": "A fix in one place quietly breaks another.",
+        "ours": "Each change is checked against what you approved before it is built."
+      }
+    }
+  },
+  "homeHow": {
+    "eyebrow": "How it works",
+    "titleA": "Design first.",
+    "titleB": "Then build.",
+    "lede": "Spec-driven from the first prompt, and every step is visible. Nothing is a black box.",
+    "steps": {
+      "design": {
+        "title": "Design",
+        "text": "Describe an idea or bring your code. Think4Ever drafts the spec and the architecture as one living blueprint: a single, always up-to-date picture of how your app works."
+      },
+      "review": {
+        "title": "Review",
+        "text": "You approve the design before any code exists. Think4Ever checks every request against the rules you approved and flags conflicts."
+      },
+      "build": {
+        "title": "Build",
+        "text": "Code is built from the approved spec, in Think4Ever or by your own coding agent. Every change shows what it touches first."
+      }
+    },
+    "map": {
+      "center": "Blueprint",
+      "requirements": "Requirements",
+      "rules": "Business rules",
+      "workflows": "Workflows",
+      "architecture": "Architecture",
+      "screens": "Screens"
+    },
+    "check": {
+      "label": "Coherence check: conflict",
+      "conflict": "“Refund within 60 days” breaks an approved rule.",
+      "ruleLabel": "Approved rule:",
+      "rule": "refunds only within 30 days of purchase.",
+      "edit": "Edit request",
+      "update": "Update rule"
+    },
+    "impact": {
+      "refund": "Refund policy",
+      "refundType": "Rule",
+      "payments": "Payments API",
+      "paymentsType": "Service",
+      "ui": "Customer UI",
+      "uiType": "Screen",
+      "tests": "Acceptance tests",
+      "testsType": "Tests",
+      "mcpClients": "MCP clients"
+    },
+    "existing": {
+      "label": "Already have code?",
+      "legacy": {
+        "title": "Legacy code, no design",
+        "text": "Generate the missing blueprint from the code itself."
+      },
+      "migrate": {
+        "title": "Move to a new stack",
+        "text": "Reverse engineer the design, then rebuild it on modern technology."
+      },
+      "harden": {
+        "title": "Harden AI-built apps",
+        "text": "Nine checks beyond security: reliability, performance, testing and more."
+      }
+    },
+    "context": {
+      "titleA": "Your design becomes",
+      "titleB": "living context",
+      "titleC": "for your coding agents.",
+      "text": "Connect Claude Code, Cursor or Codex to your project through the Think4Ever MCP server. Every agent reads the same approved spec instead of guessing, and its code lands back in your Think4Ever workspace.",
+      "step1A": "Create a token in",
+      "step1Menu": "MCP & Tools",
+      "step1B": ", then add the",
+      "step1C": "server to your agent",
+      "step2": "Your agent reads the project, its concept, tasks and files",
+      "step3": "Code flows back in, and a fresh scan keeps the design in step with the code"
+    },
+    "videos": {
+      "label": "See how it works",
+      "codeToDesign": "Code → Design",
+      "designToCode": "Design → Code",
+      "hardening": "Production hardening",
+      "more": "More product videos"
+    }
+  },
+  "homeBlueprint": {
+    "eyebrow": "What’s in a Think4Ever design",
+    "titleA": "AI made code cheap.",
+    "titleB": "It did not make code right.",
+    "lede": "A Think4Ever design is a living blueprint: the approved record of what your app should do, not just a description of what the code already does.",
+    "groups": {
+      "intent": {
+        "title": "Intent",
+        "items": ["Requirements", "Concept map", "Functional architecture"]
+      },
+      "behavior": {
+        "title": "Behavior",
+        "items": ["Business flows", "Business rules", "Roles and permissions"]
+      },
+      "structure": {
+        "title": "Structure",
+        "items": ["Data objects", "Integrations and APIs", "Technical architecture"]
+      },
+      "experience": {
+        "title": "Experience",
+        "items": ["UI designs"]
+      },
+      "delivery": {
+        "title": "Delivery",
+        "items": ["Requirements docs", "Roadmap and build plan", "Production readiness report"]
+      }
+    },
+    "props": ["Approved, not just generated", "Connected, so you see impact first", "Live in both directions: from intent or from code"],
+    "link": "Read: The Living Blueprint as a system of record"
+  },
+  "homeBuilt": {
+    "eyebrow": "Built with Think4Ever",
+    "title": "Real apps, designed before they were built.",
+    "link": "See the showcase",
+    "imageAlt": "{name} app screenshot",
+    "apps": {
+      "luden": {
+        "meta": "Education · Latin America",
+        "text": "Snap the whiteboard and get a four-level learning race, with an AI tutor that gives hints, never the answer."
+      },
+      "plazo": {
+        "meta": "Health · Colombia",
+        "text": "Shows patients whether their health insurer is still within its legal deadline, and helps write the complaint when it is late."
+      },
+      "ruta-del-tramite": {
+        "meta": "Health · Colombia",
+        "text": "Guides people whose health procedure is stuck: where it stands, the next official step, and help writing the request."
+      }
+    }
+  },
+  "homeClosing": {
+    "title": "Upload the codebase you’re afraid of.",
+    "text": "Free plan with 500 credits. No credit card.",
+    "button": "Start free"
+  },
+  "homeHero": {
+    "titleA": "What do you want to",
+    "titleB": "design and build",
+    "titleC": "?",
+    "lede": "Describe an idea or bring your code. Think4Ever maps how it should work, so your team and your AI agents build the right thing.",
+    "ideaLabel": "Describe your idea, or paste a GitHub link",
+    "chipsLabel": "Choose where to start",
+    "required": "Tell us a little about it first: one sentence is enough.",
+    "freePlan": "Free plan with 500 credits",
+    "noCard": "No credit card",
+    "haveAccount": "Have an account?",
+    "signIn": "Sign in",
+    "campaignLine": "Coming from Lovable or Emergent? Get your free readiness report",
+    "lovable": "Lovable app",
+    "emergent": "Emergent app",
+    "modes": {
+      "design": {
+        "chip": "Design from intent",
+        "chipShort": "Design from intent",
+        "button": "Start building",
+        "placeholder": "A field service app where technicians get jobs, log parts and close work orders"
+      },
+      "analyze": {
+        "chip": "Analyze existing code",
+        "chipShort": "Analyze code",
+        "button": "Analyze my code",
+        "placeholder": "Paste a public GitHub link, e.g. https://github.com/your-org/your-app"
+      },
+      "harden": {
+        "chip": "Production hardening",
+        "chipShort": "Harden code",
+        "button": "Check my code",
+        "placeholder": "Paste a GitHub link and tell us what has to be production ready"
+      },
+      "prototype": {
+        "chip": "Fast prototype",
+        "chipShort": "Fast prototype",
+        "button": "Build a prototype",
+        "placeholder": "A booking page for a yoga studio with classes, a calendar and payments"
+      }
+    }
+  },
   "nav": {
     "productionHardeningShort": "Audit & fix AI-generated code",
     "language": "Language",
@@ -196,7 +422,9 @@
     },
     "apps": "Apps",
     "whatsNew": "What's new",
-    "whatsNewDesc": "Every new feature, month by month."
+    "whatsNewDesc": "Every new feature, month by month.",
+    "docsDesc": "Guides for every part of Think4Ever.",
+    "showcaseDesc": "Real apps built with Think4Ever."
   },
   "hero": {
     "eyebrow": "Legacy code or AI Generated code creates blind spots no one can see.",
@@ -361,7 +589,9 @@
     "contact": "Contact",
     "faq": "FAQ",
     "trust": "Trust & Security",
-    "copyright": "© 2026 Think4Ever™"
+    "copyright": "© 2026 Think4Ever™",
+    "tagline": "Design it right before you build it.",
+    "trademark": "Lovable and Emergent are trademarks of their respective owners. Think4Ever is not affiliated with, endorsed by or sponsored by them."
   },
   "howItWorksPage": {
     "heroEyebrow": "How it works",
@@ -1894,6 +2124,16 @@
     "dismiss": "Dismiss news",
     "ariaLabel": "Latest from Think4Ever",
     "items": [
+      {
+        "tag": "Free",
+        "text": "Built on **Lovable**? Get a free production readiness report",
+        "campaign": "lovable"
+      },
+      {
+        "tag": "Free",
+        "text": "Built on **Emergent**? Get a free production readiness report",
+        "campaign": "emergent"
+      },
       {
         "tag": "Migrate",
         "text": "Think4Ever now supports easy migration of **Anything** apps",

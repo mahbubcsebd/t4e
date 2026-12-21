@@ -6,20 +6,15 @@ import { getDictionary } from '@/lib/i18n/dictionaries';
 import Footer from '@/components/layout/Footer';
 import LangBanner from '@/components/layout/LangBanner';
 import Header from '@/components/layout/Header';
-import CoherenceSection from '@/components/sections/home/CoherenceSection';
-import ContextGapSection from '@/components/sections/home/ContextGapSection';
-import CtaSection from '@/components/sections/home/CtaSection';
+import CustomerStrip from '@/components/sections/home/CustomerStrip';
 import DiscoverRoleSection from '@/components/sections/home/DiscoverRoleSection';
-import HeroSection from '@/components/sections/home/HeroSection';
-import HowItWorksSection from '@/components/sections/home/HowItWorksSection';
-import PersistentContextSection from '@/components/sections/home/PersistentContextSection';
 import PortalStartSection from '@/components/sections/home/PortalStartSection';
-import ProblemSection from '@/components/sections/home/ProblemSection';
-import ProductDemoSection from '@/components/sections/home/ProductDemoSection';
-import ProductModelSection from '@/components/sections/home/ProductModelSection';
 import StickyStartBar from '@/components/sections/home/StickyStartBar';
-import ReviewedHandoffSection from '@/components/sections/home/ReviewedHandoffSection';
-import ValueSection from '@/components/sections/home/ValueSection';
+import WhySection from '@/components/sections/home/WhySection';
+import HomeHowSection from '@/components/sections/home/HomeHowSection';
+import BlueprintSection from '@/components/sections/home/BlueprintSection';
+import BuiltWithSection from '@/components/sections/home/BuiltWithSection';
+import HomeClosingSection from '@/components/sections/home/HomeClosingSection';
 
 // Also rendered by app/[lang]/page.js, which passes params.lang.
 export default async function Home({ params }) {
@@ -28,24 +23,15 @@ export default async function Home({ params }) {
     <div className="min-h-screen flex flex-col bg-background">
       <JsonLd data={buildHomeLd({ description: getDictionary(lang).layout?.metaDesc })} />
       <Header />
-      <main className="home-clean flex-grow">
+      <main className="home-clean flex-grow bg-[#FAFBFD]">
         <PortalStartSection />
-        <ContextGapSection />
+        <CustomerStrip lang={lang} />
+        <WhySection lang={lang} />
         <DiscoverRoleSection />
-        <HeroSection />
-        {/* Same message as the comparison table above; phones skip the repeat */}
-        <div className="max-md:hidden">
-          <ProblemSection lang={lang} />
-        </div>
-        <ProductModelSection lang={lang} />
-        <ValueSection lang={lang} />
-        <CoherenceSection lang={lang} />
-        <PersistentContextSection lang={lang} />
-        <HowItWorksSection lang={lang} />
-        <ReviewedHandoffSection />
-        <ProductDemoSection />
-        {/* <CustomersQuoteBand /> */}
-        <CtaSection />
+        <HomeHowSection lang={lang} />
+        <BlueprintSection lang={lang} />
+        <BuiltWithSection lang={lang} />
+        <HomeClosingSection lang={lang} />
       </main>
       <Footer />
       <StickyStartBar />

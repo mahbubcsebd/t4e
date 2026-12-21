@@ -14,6 +14,7 @@ import {
   NEWS_PIXELS_PER_SECOND,
   NEWS_TICKER_STORAGE_KEY,
 } from "@/lib/newsTicker";
+import { readyCampaignUrl } from "@/lib/readyCampaign";
 
 const MIN_COPIES = 2;
 
@@ -64,9 +65,17 @@ function localizeLink(href, language) {
   return language === "en" ? href : `/${language}${href}`;
 }
 
+// Campaign items ({ campaign: "lovable" }) link to the tracked readiness report.
+function itemLink(item, language) {
+  if (item.campaign) {
+    return readyCampaignUrl(item.campaign, "home-banner", language);
+  }
+  return localizeLink(item.link, language);
+}
+
 // Plain <a> (full page load), as for all blog and tutorial links.
 function NewsItem({ item, language, isHidden }) {
-  const link = localizeLink(item.link, language);
+  const link = itemLink(item, language);
   const content = <span className="news-text">{renderText(item.text)}</span>;
   if (!link) {
     return (
@@ -161,7 +170,7 @@ export default function NewsTicker() {
     >
       <div className="news-label">
         <span className="news-dot" />
-        <span className="max-[480px]:hidden">
+        <span className="max-sm:hidden">
           {t("newsTicker.label", "Latest")}
         </span>
       </div>

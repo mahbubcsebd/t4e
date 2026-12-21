@@ -1,30 +1,17 @@
 "use client";
 
-import { useEffect, useMemo, useRef, useState } from "react";
+import { useEffect, useState } from "react";
 import Link from "@/components/ui/AppLink";
 import { useLanguage } from "@/context/LanguageContext";
-import { Button } from "@/components/ui/button";
-import VideoModal from "@/components/ui/VideoModal";
 import { useAuthModal } from "@/context/AuthModalContext";
 import { callPortalApi } from "@/lib/portalApi";
-import PortalModes from "@/components/sections/home/portal/PortalModes";
-import ModeSelect from "@/components/sections/home/portal/ModeSelect";
-import {
-  usePrefersReducedMotion,
-  useTypedPhrases,
-} from "@/components/sections/home/portal/useTypedPhrases";
-import {
-  GitFork,
-  Code2,
-  ShieldCheck,
-  Zap,
-  Check,
-  ArrowRight,
-  Loader2,
-  Play,
-} from "lucide-react";
+import ModeChips from "@/components/sections/home/portal/ModeChips";
+import CampaignPills from "@/components/sections/home/portal/CampaignPills";
+import { HERO_IDEA_ID, HERO_SECTION_ID, SELECT_MODE_EVENT } from "@/lib/heroFocus";
+import { GitFork, Code2, ShieldCheck, Zap, ArrowRight, Loader2 } from "lucide-react";
 
-// 4 modes; copy lives in dictionaries (portalStart.modes.*)
+// 4 start paths. Chip/button/placeholder copy: homeHero.modes.*;
+// sign-up copy handed to the auth modal: portalStart.modes.*
 const MODE_ICONS = {
   design: GitFork,
   analyze: Code2,
@@ -32,23 +19,10 @@ const MODE_ICONS = {
   prototype: Zap,
 };
 const MODE_KEYS = Object.keys(MODE_ICONS);
-const PHRASE_KEYS = ["p1", "p2", "p3", "p4", "p5", "p6"];
-const UTM_KEYS = [
-  "utm_source",
-  "utm_medium",
-  "utm_campaign",
-  "utm_term",
-  "utm_content",
-];
-const DEMO_VIDEOS = [
-  { key: "codeToDesign", id: "FY68DuwOf4Q", labelKey: "demo.btnCodeToDesign" },
-  { key: "designToCode", id: "Lq-vza9_CzI", labelKey: "demo.btnDesignToCode" },
-];
-const TYPING_IDLE_MS = 130;
+const UTM_KEYS = ["utm_source", "utm_medium", "utm_campaign", "utm_term", "utm_content"];
 const PROMPT_MAX_LENGTH = 4000;
 
-const localizeHref = (language, path) =>
-  language === "en" ? path : `/${language}${path}`;
+const localizeHref = (language, path) => (language === "en" ? path : `/${language}${path}`);
 
 function readPageParams() {
   if (typeof window === "undefined") return {};
@@ -62,94 +36,67 @@ function readPageParams() {
   return params;
 }
 
+function buildModes(t) {
+  return MODE_KEYS.map((key) => ({
+    key,
+    icon: MODE_ICONS[key],
+    chip: t(`homeHero.modes.${key}.chip`),
+    chipShort: t(`homeHero.modes.${key}.chipShort`),
+    button: t(`homeHero.modes.${key}.button`),
+    placeholder: t(`homeHero.modes.${key}.placeholder`),
+    title: t(`portalStart.modes.${key}.title`),
+    prompt_label: t(`portalStart.modes.${key}.promptLabel`),
+    preparing_message: t(`portalStart.modes.${key}.preparing`),
+  }));
+}
+
 export default function PortalStartSection() {
   const { language, t } = useLanguage();
   const { openAuthModal } = useAuthModal();
-
-  const modes = MODE_KEYS.map((key) => ({
-    key,
-    icon: MODE_ICONS[key],
-    eyebrow: t(`portalStart.modes.${key}.eyebrow`),
-    title: t(`portalStart.modes.${key}.title`),
-    description: t(`portalStart.modes.${key}.description`),
-    prompt_label: t(`portalStart.modes.${key}.promptLabel`),
-    placeholder: t(`portalStart.modes.${key}.placeholder`),
-    preparing_message: t(`portalStart.modes.${key}.preparing`),
-  }));
-  const phrases = PHRASE_KEYS.map((k) => t(`portalStart.phrases.${k}`));
+  const modes = buildModes(t);
 
   const [selectedModeKey, setSelectedModeKey] = useState("design");
   const [projectPrompt, setProjectPrompt] = useState("");
   const [intentToken, setIntentToken] = useState(null);
   const [preparingMsg, setPreparingMsg] = useState("");
-  const [loadingAction, setLoadingAction] = useState(null);
+  const [isLoading, setIsLoading] = useState(false);
   const [promptError, setPromptError] = useState("");
   const [isShaking, setIsShaking] = useState(false);
-  const [isFocused, setIsFocused] = useState(false);
-  const [isTyping, setIsTyping] = useState(false);
-  const [videoId, setVideoId] = useState("");
   const [pageParams] = useState(readPageParams);
-  const typingTimer = useRef(null);
 
-  const isReducedMotion = usePrefersReducedMotion();
+  const currentMode = modes.find((m) => m.key === selectedModeKey) || modes[0];
 
-  useEffect(() => () => clearTimeout(typingTimer.current), []);
-
-  const { text: typedText, phraseIndex } = useTypedPhrases(phrases, {
-    isReducedMotion,
-  });
-
-  const currentMode = useMemo(
-    () => modes.find((m) => m.key === selectedModeKey) || modes[0],
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-    [selectedModeKey, language],
-  );
-  const isLoading = loadingAction !== null;
+  // Role cards and other "Start free" buttons can pick a path (lib/heroFocus.js).
+  useEffect(() => {
+    const handleSelect = (e) => {
+      if (MODE_KEYS.includes(e.detail)) setSelectedModeKey(e.detail);
+    };
+    window.addEventListener(SELECT_MODE_EVENT, handleSelect);
+    return () => window.removeEventListener(SELECT_MODE_EVENT, handleSelect);
+  }, []);
 
   const handleSelectMode = (key) => {
     setSelectedModeKey(key);
     setPromptError("");
   };
 
-  const handlePromptChange = (e) => {
-    setProjectPrompt(e.target.value);
-    setPromptError("");
-    setIsTyping(true);
-    clearTimeout(typingTimer.current);
-    typingTimer.current = setTimeout(() => setIsTyping(false), TYPING_IDLE_MS);
-  };
-
-  // Saves the chosen path + idea as a signup intent. Returns the token/message
-  // to hand to the auth modal.
-  const prepareIntent = async () => {
-    const text = projectPrompt.trim();
-    if (!text)
-      return {
-        token: intentToken,
-        prepMsg: preparingMsg || currentMode.preparing_message,
-      };
-
+  // Saves the chosen path + idea as a signup intent; returns what the auth modal needs.
+  const prepareIntent = async (text) => {
+    const fallback = { token: intentToken, prepMsg: preparingMsg || currentMode.preparing_message };
     const isGitUrl = /^(https?:\/\/|github\.com\/)/.test(text);
-    const payload = {
-      build_mode: currentMode.key,
-      prompt: text,
-      project_prompt: text,
-      ...(isGitUrl ? { import_source: "github", import_url: text } : {}),
-      ...pageParams,
-    };
     const res = await callPortalApi(
       "POST",
       "/auth/signup-intent",
-      payload,
+      {
+        build_mode: currentMode.key,
+        prompt: text,
+        project_prompt: text,
+        ...(isGitUrl ? { import_source: "github", import_url: text } : {}),
+        ...pageParams,
+      },
       language,
     );
-
-    if (!res.ok || !res.data) {
-      return {
-        token: intentToken,
-        prepMsg: preparingMsg || currentMode.preparing_message,
-      };
-    }
+    if (!res.ok || !res.data) return fallback;
     const token = res.data.intent_token || intentToken;
     const prepMsg = res.data.preparing_message || currentMode.preparing_message;
     setIntentToken(token);
@@ -157,36 +104,35 @@ export default function PortalStartSection() {
     return { token, prepMsg };
   };
 
-  // action: "send" (needs an idea) | "send" | "signin"
-  const handleAction = async (action) => {
+  const handleSignIn = () => {
     if (isLoading) return;
-    setPromptError("");
+    openAuthModal({
+      tab: "signin",
+      mode: currentMode,
+      prompt: projectPrompt.trim(),
+      intentToken,
+      preparingMsg,
+    });
+  };
 
-    if (action === "send" && !projectPrompt.trim()) {
-      setPromptError(t(`portalStart.modes.${currentMode.key}.required`));
+  const handleSubmit = async (e) => {
+    e?.preventDefault();
+    if (isLoading) return;
+    const text = projectPrompt.trim();
+    if (!text) {
+      setPromptError(t("homeHero.required"));
       setIsShaking(true);
+      document.getElementById(HERO_IDEA_ID)?.focus();
       return;
     }
-
-    if (action === "signin") {
-      openAuthModal({
-        tab: "signin",
-        mode: currentMode,
-        prompt: projectPrompt.trim(),
-        intentToken,
-        preparingMsg,
-      });
-      return;
-    }
-
-    setLoadingAction(action);
-    const { token, prepMsg } = await prepareIntent();
-    setLoadingAction(null);
-
+    setPromptError("");
+    setIsLoading(true);
+    const { token, prepMsg } = await prepareIntent(text);
+    setIsLoading(false);
     openAuthModal({
       tab: "signup",
       mode: currentMode,
-      prompt: projectPrompt.trim(),
+      prompt: text,
       intentToken: token,
       preparingMsg: prepMsg,
     });
@@ -194,223 +140,120 @@ export default function PortalStartSection() {
 
   return (
     <section
-      id="home-hero"
-      className="relative isolate flex flex-col overflow-x-clip bg-[#f8fafc] max-md:pb-0!"
+      id={HERO_SECTION_ID}
+      aria-labelledby="hero-title"
+      className="relative isolate overflow-x-clip bg-[#FAFBFD] px-4 pb-14 pt-8 text-center sm:px-7 sm:pt-10 md:pb-20 md:pt-[clamp(40px,4.5vw,64px)]"
     >
-      {/* Backdrop */}
+      {/* Live soft blue (left) and orange (right) glow */}
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute inset-x-0 top-0 -z-10 h-[900px]"
-        style={{
-          background:
-            "radial-gradient(60% 46% at 12% 4%, rgba(147,197,253,.75), transparent 70%), radial-gradient(52% 40% at 96% 14%, rgba(249,115,22,.13), transparent 70%), radial-gradient(70% 50% at 50% 62%, rgba(37,99,235,.1), transparent 72%), linear-gradient(#fff, #f8fafc)",
-        }}
+        className="pointer-events-none absolute -inset-x-[10%] -top-[20%] -z-10 h-[620px] bg-[radial-gradient(45%_55%_at_22%_30%,#D6E4FF_0%,rgba(214,228,255,0)_70%),radial-gradient(40%_50%_at_85%_35%,#FFE7D4_0%,rgba(255,231,212,0)_70%)]"
       />
 
-      <div className="mx-auto flex w-full max-w-[1100px] flex-1 flex-col items-center px-4 pb-0 pt-7 text-center sm:px-7 md:pb-10 md:pt-14">
-        {/* SEO heading, hidden until the visible headline is approved */}
-        <h1 className="sr-only">{t("portalStart.seoH1")}</h1>
-        {/* Defines "living blueprint" at its first use on the page (SEO task H10) */}
-        <p className="sr-only">{t("hero.intro")}</p>
-        <p className="mt-0 text-balance text-[clamp(25px,min(8vw,5.8svh),52px)] font-extrabold leading-[1.08] tracking-[-0.03em] text-[#0f172a] md:text-[clamp(34px,5vw,54px)]">
-          {t("portalStart.titleA")}{" "}
-          <em className="whitespace-nowrap not-italic text-[#FF7A1A]">
-            {t("portalStart.titleB")}
-          </em>
-        </p>
+      <h1
+        id="hero-title"
+        className="mx-auto max-w-[13em] text-balance text-[34px] font-bold leading-[1.08] tracking-[-0.025em] text-[#0B1B3A] sm:text-[clamp(38px,5vw,60px)]"
+      >
+        {t("homeHero.titleA")}{" "}
+        <em className="not-italic text-[#FF7A1A]">{t("homeHero.titleB")}</em>
+        {t("homeHero.titleC")}
+      </h1>
+      {/* Defines "living blueprint" for search (SEO task H10) */}
+      <p className="sr-only">{t("hero.intro")}</p>
+      <p className="mx-auto mt-4 max-w-[36em] text-balance text-[17px] leading-relaxed text-slate-600 sm:mt-5 sm:text-[clamp(18px,1.6vw,20px)]">
+        {t("homeHero.lede")}
+      </p>
 
-        <p
-          aria-hidden="true"
-          className="mt-0.5 flex h-[26px] items-center max-md:hidden justify-center whitespace-nowrap text-[clamp(16px,2.5svh,22px)] font-medium text-[#2563eb] md:mt-2 md:h-9 md:text-2xl"
-        >
-          <span>{typedText}</span>
-          <span className="hero-motion ms-[3px] h-[18px] w-0.5 bg-[#FF7A1A] animate-[hero-caret-blink_1s_steps(1)_infinite] md:h-[26px]" />
-        </p>
-        <p className="mt-2 max-w-[320px] text-balance text-base leading-snug text-slate-600 md:sr-only">
-          {t("portalStart.subMobile")}
-        </p>
-
-        <div className="w-full max-w-[680px] md:max-w-[760px]">
-          {/* Idea box */}
-          <div
-            onAnimationEnd={() => setIsShaking(false)}
-            className={[
-              "mt-2 rounded-2xl border-[1.5px] bg-white text-start shadow-[0_10px_15px_-3px_rgba(0,0,0,.08),0_4px_6px_-4px_rgba(0,0,0,.05)] transition-[border-color,box-shadow] duration-200 md:mt-3",
-              promptError ? "border-rose-400" : "border-slate-200",
-              isShaking ? "hero-motion animate-[hero-shake_.35s]" : "",
-            ].join(" ")}
-          >
-            <textarea
-              id="portal-idea"
-              value={projectPrompt}
-              maxLength={PROMPT_MAX_LENGTH}
-              onChange={handlePromptChange}
-              onFocus={() => setIsFocused(true)}
-              onBlur={() => setIsFocused(false)}
-              onKeyDown={(e) => {
-                if (
-                  e.key === "Enter" &&
-                  !e.shiftKey &&
-                  !e.nativeEvent.isComposing
-                ) {
-                  e.preventDefault();
-                  handleAction("send");
-                }
-              }}
-              rows={2}
-              aria-label={currentMode.prompt_label}
-              aria-invalid={Boolean(promptError)}
-              placeholder={currentMode.placeholder}
-              className="block w-full resize-none rounded-2xl bg-transparent min-h-[96px] px-4 pb-2.5 pt-3 text-base leading-snug text-[#0f172a] outline-none placeholder:text-slate-400 md:min-h-[112px] md:pt-4"
-            />
-            <div className="flex items-center px-3 pb-3 md:hidden">
-              <ModeSelect
-                modes={modes}
-                selectedKey={selectedModeKey}
-                onSelect={handleSelectMode}
-                label={t("portalStart.modeLabel")}
-              />
-            </div>
-            {promptError && (
-              <p
-                role="alert"
-                className="px-4 pb-2.5 text-[13px] font-semibold text-[#FF7A1A]"
-              >
-                {promptError}
-              </p>
-            )}
-          </div>
-
-          <PortalModes
+      <form
+        noValidate
+        onSubmit={handleSubmit}
+        onAnimationEnd={() => setIsShaking(false)}
+        className={[
+          "mx-auto mt-6 max-w-[760px] rounded-[20px] border bg-white p-2.5 text-start shadow-[0_24px_60px_rgba(11,27,58,.10),0_2px_6px_rgba(11,27,58,.05)] transition-[border-color,box-shadow] duration-200 sm:mt-10 sm:rounded-3xl",
+          "focus-within:border-[#B9C9EE] focus-within:shadow-[0_24px_60px_rgba(11,75,214,.14),0_0_0_4px_rgba(11,75,214,.08)]",
+          promptError ? "border-rose-400" : "border-[#E3E8F2]",
+          isShaking ? "hero-motion animate-[hero-shake_.35s]" : "",
+        ].join(" ")}
+      >
+        <label className="sr-only" htmlFor={HERO_IDEA_ID}>
+          {t("homeHero.ideaLabel")}
+        </label>
+        <textarea
+          id={HERO_IDEA_ID}
+          value={projectPrompt}
+          maxLength={PROMPT_MAX_LENGTH}
+          onChange={(e) => {
+            setProjectPrompt(e.target.value);
+            setPromptError("");
+          }}
+          onKeyDown={(e) => {
+            if (e.key === "Enter" && !e.shiftKey && !e.nativeEvent.isComposing) handleSubmit(e);
+          }}
+          rows={3}
+          aria-invalid={Boolean(promptError)}
+          aria-describedby={promptError ? "hero-idea-error" : undefined}
+          placeholder={currentMode.placeholder}
+          className="block min-h-[84px] w-full resize-none bg-transparent px-3 pb-1 pt-3 text-base text-[#0B1B3A] outline-none placeholder:text-slate-400 sm:min-h-24 sm:px-4 sm:pt-3.5 sm:text-[17px]"
+        />
+        {promptError && (
+          <p id="hero-idea-error" role="alert" className="px-3 pb-2 text-[13px] font-semibold text-[#B84E00] sm:px-4">
+            {promptError}
+          </p>
+        )}
+        <div className="flex flex-col gap-3 px-0 pb-0 pt-1.5 sm:flex-row sm:items-center sm:justify-between sm:px-1.5 sm:pb-1 sm:ps-2">
+          <ModeChips
             modes={modes}
             selectedKey={selectedModeKey}
             onSelect={handleSelectMode}
-            label={t("portalStart.modeLabel")}
+            label={t("homeHero.chipsLabel")}
           />
-
-          {/* Below the chatbox: sign-in, cost, proof, legal */}
-          <div className="mt-3 flex flex-col items-center gap-2 md:mt-5 md:gap-3">
-            {/* Tiles only pick the path, so one constant button continues to sign-up */}
-            <div className="flex w-full flex-col items-center gap-2 md:w-auto md:flex-row md:gap-3">
-              <Button
-                size="lg"
-                disabled={isLoading}
-                onClick={() => handleAction("send")}
-                className="min-h-12 w-full cursor-pointer gap-2 text-base md:w-auto md:min-w-[240px]"
-              >
-                {isLoading ? (
-                  <Loader2
-                    className="h-4 w-4 animate-spin"
-                    aria-hidden="true"
-                  />
-                ) : null}
-                {t("portalStart.signup")}
-                {isLoading ? null : (
-                  <ArrowRight className="h-4 w-4 rtl:rotate-180" aria-hidden="true" />
-                )}
-              </Button>
-              <Button
-                variant="outline"
-                size="lg"
-                disabled={isLoading}
-                onClick={() => handleAction("signin")}
-                className="min-h-12 max-md:hidden"
-              >
-                {t("portalStart.haveAccount")}
-              </Button>
-            </div>
-            {/* Phones: quiet sign-in link + one merged proof line */}
-            <p className="text-sm text-slate-600 md:hidden">
-              {t("portalStart.haveAccountShort")}{" "}
-              <button
-                type="button"
-                disabled={isLoading}
-                onClick={() => handleAction("signin")}
-                className="inline-flex min-h-11 items-center px-1 font-semibold text-[#2563eb] underline underline-offset-2"
-              >
-                {t("portalStart.signIn")}
-              </button>
-            </p>
-            <p className="max-w-[320px] text-balance text-xs leading-snug text-slate-500 md:hidden">
-              {t("portalStart.compactLine")}
-            </p>
-            <p className="flex flex-wrap items-center justify-center gap-x-4 gap-y-1 text-[13px] font-medium text-[#0f172a] max-md:hidden md:text-sm">
-              {["perk", "noCard"].map((key) => (
-                <span key={key} className="inline-flex items-center gap-1.5">
-                  <Check
-                    className="h-4 w-4 text-[#0B4BD6]"
-                    strokeWidth={2.6}
-                    aria-hidden="true"
-                  />
-                  {t(`portalStart.${key}`)}
-                </span>
-              ))}
-            </p>
-            {/* Product videos, opened in the same modal as the demo section */}
-            <div className="flex flex-wrap items-center justify-center gap-2">
-              <span className="w-full text-center text-[13px] font-semibold text-slate-600 md:w-auto">
-                {t("portalStart.seeHowItWorks")}
-              </span>
-              {DEMO_VIDEOS.map(({ key, id, labelKey }) => (
-                <button
-                  key={key}
-                  type="button"
-                  onClick={() => setVideoId(id)}
-                  className="inline-flex min-h-11 cursor-pointer md:min-h-9 items-center gap-1.5 rounded-full border border-slate-200 bg-white px-3.5 text-[13px] font-semibold text-[#0f172a] shadow-sm transition-colors hover:border-[#2563eb] hover:text-[#2563eb] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#2563eb]"
-                >
-                  <Play
-                    className="h-3.5 w-3.5 fill-current text-[#2563eb]"
-                    aria-hidden="true"
-                  />
-                  {t(labelKey)}
-                </button>
-              ))}
-            </div>
-            <p className="max-w-[520px] text-[13px] leading-snug text-slate-600 max-md:hidden">
-              {t("portalStart.proofPre")}{" "}
-              <b className="font-bold text-[#0f172a]">EY</b>,{" "}
-              <b className="font-bold text-[#0f172a]">YogiFi</b>{" "}
-              {t("portalStart.proofAnd")}{" "}
-              <b className="font-bold text-[#0f172a]">Insignian Homes</b>{" "}
-              {t("portalStart.proofPost")}{" "}
-              <Link
-                href={localizeHref(language, "/customers/")}
-                className="whitespace-nowrap font-semibold text-[#2563eb] hover:underline"
-              >
-                {t("portalStart.proofLink")} &rarr;
-              </Link>
-            </p>
-            {/* On phones the legal line only appears once the visitor has typed */}
-            <p
-              className={`text-xs leading-snug text-slate-500 ${
-                projectPrompt.trim() ? "" : "max-md:hidden"
-              }`}
-            >
-              {t("portalStart.finePre")}{" "}
-              <Link
-                href={localizeHref(language, "/terms-and-conditions/")}
-                className="underline"
-              >
-                {t("portalStart.terms")}
-              </Link>{" "}
-              {t("portalStart.finePost")}{" "}
-              <Link
-                href={localizeHref(language, "/privacy-policy/")}
-                className="underline"
-              >
-                {t("portalStart.privacy")}
-              </Link>
-              .
-            </p>
-          </div>
+          <button
+            type="submit"
+            disabled={isLoading}
+            className="inline-flex h-[50px] shrink-0 cursor-pointer items-center justify-center gap-2 rounded-full bg-[#093CAD] px-5 text-[15px] font-bold text-white shadow-[0_4px_12px_rgba(9,60,173,.2)] transition-colors hover:bg-[#0B4BD6] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#2563eb] disabled:opacity-70 sm:h-11"
+          >
+            {isLoading && <Loader2 className="h-4 w-4 animate-spin" aria-hidden="true" />}
+            {currentMode.button}
+            {!isLoading && <ArrowRight className="h-4 w-4 rtl:rotate-180" strokeWidth={2.6} aria-hidden="true" />}
+          </button>
         </div>
-      </div>
+      </form>
 
-      <VideoModal
-        isOpen={Boolean(videoId)}
-        onClose={() => setVideoId("")}
-        videoId={videoId}
-      />
+      <p className="mt-[18px] flex flex-wrap items-center justify-center gap-x-[18px] gap-y-1.5 text-sm text-slate-600">
+        <span>{t("homeHero.freePlan")}</span>
+        <span aria-hidden="true">&middot;</span>
+        <span>{t("homeHero.noCard")}</span>
+        <span aria-hidden="true" className="max-sm:hidden">
+          &middot;
+        </span>
+        <span>
+          {t("homeHero.haveAccount")}{" "}
+          <button
+            type="button"
+            onClick={handleSignIn}
+            className="cursor-pointer font-bold text-[#0B1B3A] hover:underline focus-visible:underline"
+          >
+            {t("homeHero.signIn")}
+          </button>
+        </span>
+      </p>
+
+      <CampaignPills t={t} language={language} />
+
+      {/* Legal line appears once the visitor has typed */}
+      {projectPrompt.trim() && (
+        <p className="mt-3 text-xs leading-snug text-slate-500">
+          {t("portalStart.finePre")}{" "}
+          <Link href={localizeHref(language, "/terms-and-conditions/")} className="underline">
+            {t("portalStart.terms")}
+          </Link>{" "}
+          {t("portalStart.finePost")}{" "}
+          <Link href={localizeHref(language, "/privacy-policy/")} className="underline">
+            {t("portalStart.privacy")}
+          </Link>
+          .
+        </p>
+      )}
     </section>
   );
 }

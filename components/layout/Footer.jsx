@@ -4,7 +4,7 @@ import { useLanguage } from '@/context/LanguageContext';
 import Image from 'next/image';
 import Link from '@/components/ui/AppLink';
 import { FaLinkedinIn, FaYoutube } from 'react-icons/fa';
-import StoreButtons from '@/components/sections/apps/StoreButtons';
+import FooterAppBadges from '@/components/layout/FooterAppBadges';
 
 export default function Footer() {
   const { t, language } = useLanguage();
@@ -45,8 +45,8 @@ export default function Footer() {
                 className="h-10 w-auto object-contain"
               />
             </Link>
-            <p className="text-foreground/70 dark:text-foreground/80 text-sm leading-relaxed max-w-sm max-md:hidden">
-              {t('hero.subtitle')}
+            <p className="text-foreground/70 dark:text-foreground/80 text-sm leading-relaxed max-w-sm">
+              {t('footer.tagline')}
             </p>
             {/* Social icons */}
             <div className="flex items-center gap-3 mt-1">
@@ -70,12 +70,12 @@ export default function Footer() {
               </Link>
             </div>
 
-            {/* Phones: app badges live here instead of the hero */}
-            <div className="mt-2 w-full max-w-[460px] md:hidden">
+            {/* App badges live here instead of the hero (all screen sizes) */}
+            <div className="mt-2 w-full">
               <p className="mb-3 text-xs font-semibold text-foreground/70">
                 {t('portalStart.installApp')}
               </p>
-              <StoreButtons variant="blue" />
+              <FooterAppBadges t={t} />
             </div>
           </div>
 
@@ -103,6 +103,18 @@ export default function Footer() {
                 className="text-foreground/70 dark:text-foreground/80 hover:text-primary transition-colors duration-200"
               >
                 {t('nav.designToCode')}
+              </Link>
+              <Link
+                href="https://think4ever.com/docs/production_hardening/"
+                className="text-foreground/70 dark:text-foreground/80 hover:text-primary transition-colors duration-200"
+              >
+                {t('nav.docsMenu.productionHardeningTitle')}
+              </Link>
+              <Link
+                href={localizeHref('/marketplaces')}
+                className="text-foreground/70 dark:text-foreground/80 hover:text-primary transition-colors duration-200"
+              >
+                {t('nav.marketplace')}
               </Link>
               <Link
                 href={localizeHref('/integrations')}
@@ -218,9 +230,11 @@ export default function Footer() {
 
         {/* Bottom Footer */}
         <div className="mt-16 max-md:mt-8 pt-8 max-md:pt-6 border-t border-border flex flex-col md:flex-row items-center justify-between gap-4">
-          <p className="text-xs text-foreground/85 font-medium">
-            {t('footer.copyright')}
-          </p>
+          <div className="text-xs text-foreground/85 max-md:text-center">
+            <p className="font-medium">{t('footer.copyright')}</p>
+            {/* Campaign trademark notice (Lovable / Emergent links on the home page) */}
+            <p className="mt-1 text-foreground/70">{t('footer.trademark')}</p>
+          </div>
           {/* Gradient badge */}
           <div className="flex items-center gap-2 px-4 py-2 rounded-full bg-muted border border-border">
             <span className="shrink-0 w-1.5 h-1.5 rounded-full bg-primary animate-pulse" />

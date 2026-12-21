@@ -11,8 +11,6 @@ import {
   Briefcase,
   ChevronDown,
   Code,
-  FolderPlus,
-  GitBranch,
   Globe,
   Menu,
   Palette,
@@ -20,7 +18,6 @@ import {
   Puzzle,
   Rocket,
   Scale,
-  ScanSearch,
   Settings,
   Shield,
   Store,
@@ -30,45 +27,36 @@ import {
 } from 'lucide-react';
 import Image from 'next/image';
 import Link from '@/components/ui/AppLink';
-import { usePathname, useRouter } from 'next/navigation';
-import { useEffect, useRef, useState } from 'react';
+import { usePathname } from 'next/navigation';
+import { useEffect, useState } from 'react';
+import { focusHeroIdea } from '@/lib/heroFocus';
 
-const HIGHLIGHT_COLOR = '#E8541A';
 // Comparison page: English only, so it never gets a language prefix.
 const COMPARE_HREF = '/resources/compare-ai-app-builders/';
-
-function HighlightedTitle({ title, word }) {
-  const index = word ? title.indexOf(word) : -1;
-  if (index === -1) return title;
-  return (
-    <>
-      {title.slice(0, index)}
-      <span style={{ color: HIGHLIGHT_COLOR }}>{word}</span>
-      {title.slice(index + word.length)}
-    </>
-  );
-}
+// Docs live in a separate site (no language prefix).
+const DOCS_HREF = 'https://think4ever.com/docs/';
+const HARDENING_HREF = 'https://think4ever.com/docs/production_hardening/';
+// Moved into the Product menu (home page simplification, Sunil 21 Dec 2026).
+const PRODUCT_EXTRA_LINKS = [
+  ['/marketplaces', 'nav.marketplace', Store],
+  ['/integrations', 'nav.integrations', Puzzle],
+  ['/apps', 'nav.apps', Terminal],
+];
 
 export default function Header() {
   const { t, language, setLanguage, availableLanguages, getLocalizedPathname } =
     useLanguage();
   const { openAuthModal } = useAuthModal();
-  const router = useRouter();
   const pathname = usePathname();
 
   const handleLanguageChange = (newLangCode) => {
     setLanguage(newLangCode);
   };
 
-  const scrollToHandoff = (closeMenu) => {
-    if (closeMenu) closeMenu();
-    const isHome = pathname === '/' || pathname === `/${language}`;
-    if (isHome) {
-      const el = document.getElementById('reviewed-handoff');
-      if (el) el.scrollIntoView({ behavior: 'smooth' });
-    } else {
-      router.push('/#reviewed-handoff');
-    }
+  // Home: scroll to the hero idea box; elsewhere: open sign-up.
+  const handleStartFree = () => {
+    setMobileMenuOpen(false);
+    if (!focusHeroIdea()) openAuthModal('signup');
   };
 
   const localizeHref = (href) => {
@@ -88,13 +76,9 @@ export default function Header() {
 
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const [resourcesOpen, setResourcesOpen] = useState(false);
-  const [docsOpen, setDocsOpen] = useState(false);
   const [howItWorksOpen, setHowItWorksOpen] = useState(false);
   const [mobileHowItWorksOpen, setMobileHowItWorksOpen] = useState(false);
   const [mobileResourcesOpen, setMobileResourcesOpen] = useState(false);
-  const [mobileDocsOpen, setMobileDocsOpen] = useState(false);
-  const [tutorialsOpen, setTutorialsOpen] = useState(false);
-  const [mobileTutorialsOpen, setMobileTutorialsOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
 
   useEffect(() => {
@@ -119,6 +103,18 @@ export default function Header() {
       icon: <Users className="w-4 h-4 text-foreground" />,
     },
     {
+      title: t('nav.docs', 'Docs'),
+      desc: t('nav.docsDesc', 'Guides for every part of Think4Ever.'),
+      href: DOCS_HREF,
+      icon: <BookOpen className="w-4 h-4 text-foreground" />,
+    },
+    {
+      title: t('nav.showcase', 'Showcase'),
+      desc: t('nav.showcaseDesc', 'Real apps built with Think4Ever.'),
+      href: localizeHref('/showcase/'),
+      icon: <Briefcase className="w-4 h-4 text-foreground" />,
+    },
+    {
       title: t('nav.blog', 'Blog'),
       desc: t('nav.blogDesc', 'Read the latest news and articles.'),
       href: localizeHref('/blog'),
@@ -141,274 +137,6 @@ export default function Header() {
       desc: t('nav.faqDesc', 'Frequently asked questions.'),
       href: localizeHref('/faq'),
       icon: <Settings className="w-4 h-4 text-foreground" />,
-    },
-  ];
-
-  const docsLinks = [
-    {
-      title: t('nav.docsMenu.onboardingTitle', 'Customer Onboarding'),
-      desc: t(
-        'nav.docsMenu.onboardingDesc',
-        '1 - Get Started with Think4Ever.',
-      ),
-      href: 'https://think4ever.com/docs/onboarding/',
-      icon: <Rocket className="w-4 h-4 text-foreground" />,
-    },
-    {
-      title: t('nav.docsMenu.designerTitle', 'Think4Ever Designer'),
-      desc: t('nav.docsMenu.designerDesc', '7 - Learn how to map systems.'),
-      href: 'https://think4ever.com/docs/introduction/',
-      icon: <Palette className="w-4 h-4 text-foreground" />,
-    },
-    {
-      title: t('nav.docsMenu.workspaceTitle', 'Customer Workspace'),
-      desc: t('nav.docsMenu.workspaceDesc', '2 - Managing your Workspace'),
-      href: 'https://think4ever.com/docs/portal/workspace/',
-      icon: <Briefcase className="w-4 h-4 text-foreground" />,
-    },
-    {
-      title: t('nav.docsMenu.developerTitle', 'Think4Ever Developer'),
-      desc: t(
-        'nav.docsMenu.developerDesc',
-        '8 - Technical guide for developers.',
-      ),
-      href: 'https://think4ever.com/docs/dev/developer_mode/',
-      icon: <Code className="w-4 h-4 text-foreground" />,
-    },
-    {
-      title: t('nav.docsMenu.createProjectTitle', 'Build a New Project'),
-      desc: t('nav.docsMenu.createProjectDesc', '3 - Create your new project.'),
-      href: 'https://think4ever.com/docs/create_project/',
-      icon: <FolderPlus className="w-4 h-4 text-foreground" />,
-    },
-    {
-      title: t('nav.docsMenu.mcpTitle', 'Think MCP'),
-      desc: t('nav.docsMenu.mcpDesc', '9 - Claude, Codex and Cursor.'),
-      href: 'https://think4ever.com/docs/think_mcp/',
-      icon: <Puzzle className="w-4 h-4 text-foreground" />,
-    },
-    {
-      title: t(
-        'nav.docsMenu.reverseEngTitle',
-        'Reverse Engineering an existing Project',
-      ),
-      desc: t(
-        'nav.docsMenu.reverseEngDesc',
-        '4 - Import your existing codebase.',
-      ),
-      href: 'https://think4ever.com/docs/analyze_code/',
-      icon: <Settings className="w-4 h-4 text-foreground" />,
-    },
-    {
-      title: t('nav.docsMenu.gapAnalysisTitle', 'Gap Analysis'),
-      desc: t(
-        'nav.docsMenu.gapAnalysisDesc',
-        '10 - See what is built and what is missing.',
-      ),
-      href: 'https://think4ever.com/docs/gap_analysis/',
-      icon: <ScanSearch className="w-4 h-4 text-foreground" />,
-    },
-    {
-      title: t('nav.docsMenu.productionHardeningTitle', 'Production Hardening'),
-      desc: t(
-        'nav.docsMenu.productionHardeningDesc',
-        "5 - Assess your project's production readiness.",
-      ),
-      href: 'https://think4ever.com/docs/production_hardening/',
-      icon: <Shield className="w-4 h-4 text-foreground" />,
-    },
-    {
-      title: t('nav.docsMenu.apiTitle', 'Think API'),
-      desc: t('nav.docsMenu.apiDesc', '11 - Programmatically manage tokens.'),
-      href: 'https://think4ever.com/docs/think_api/',
-      icon: <Terminal className="w-4 h-4 text-foreground" />,
-    },
-    {
-      title: t('nav.docsMenu.marketplaceTitle', 'Marketplace'),
-      desc: t(
-        'nav.docsMenu.marketplaceDesc',
-        '6 - Find freelancers, hire, or get hired.',
-      ),
-      href: 'https://think4ever.com/docs/portal/marketplace/',
-      icon: <Store className="w-4 h-4 text-foreground" />,
-    },
-    {
-      title: t('nav.docsMenu.portalTitle', 'Think4Ever Portal'),
-      desc: t('nav.docsMenu.portalDesc', '12 - Manage your team dashboard'),
-      href: 'https://think4ever.com/docs/portal/dashboard/',
-      icon: <Users className="w-4 h-4 text-foreground" />,
-    },
-    {
-      title: t('nav.docsMenu.vscodeTitle', 'VS Code Plugin'),
-      desc: t('nav.docsMenu.vscodeDesc', '13 - Access T4E inside VS Code.'),
-      href: 'https://think4ever.com/docs/dev/vs_code_integration/',
-      icon: <Code className="w-4 h-4 text-foreground" />,
-    },
-    {
-      title: t('nav.docsMenu.versionControlTitle', 'Version Control'),
-      desc: t(
-        'nav.docsMenu.versionControlDesc',
-        '14 - Connect a repository and work with branches.',
-      ),
-      href: 'https://think4ever.com/docs/version_control/',
-      icon: <GitBranch className="w-4 h-4 text-foreground" />,
-    },
-  ];
-
-  const tutorialsLinks = [
-    // {
-    //   title: t('nav.tutorialsMenu.howToUseMarketplace.title', 'How to use the Marketplace'),
-    //   desc: t('nav.tutorialsMenu.howToUseMarketplace.desc', 'Hire freelancers or find work'),
-    //   href: '/tutorials/how-to-use-the-marketplace',
-    //   icon: <BookOpen className="w-4 h-4 text-foreground" />,
-    // },
-    {
-      title: t(
-        'nav.tutorialsMenu.designInThink.title',
-        'Design in Think, Code in Claude',
-      ),
-      desc: t(
-        'nav.tutorialsMenu.designInThink.desc',
-        'Connect Claude Code and build your project',
-      ),
-      href: '/tutorials/how-to-design-in-think/',
-      icon: <Code className="w-4 h-4 text-foreground" />,
-    },
-    {
-      title: t(
-        'nav.tutorialsMenu.designInThinkCodex.title',
-        'Design in Think, Code in Codex',
-      ),
-      desc: t(
-        'nav.tutorialsMenu.designInThinkCodex.desc',
-        'Connect OpenAI Codex and build your project',
-      ),
-      href: '/tutorials/design-in-think-code-in-codex/',
-      icon: <Code className="w-4 h-4 text-foreground" />,
-    },
-    {
-      title: t(
-        'nav.tutorialsMenu.vibeCodedProductionReady.title',
-        'Make Vibe-Coded Apps Production Ready',
-      ),
-      desc: t(
-        'nav.tutorialsMenu.vibeCodedProductionReady.desc',
-        'Harden and audit AI-generated code for enterprise',
-      ),
-      href: '/tutorials/make-vibe-coded-applications-production-ready/',
-      icon: <Shield className="w-4 h-4 text-foreground" />,
-    },
-    {
-      title: t(
-        'nav.tutorialsMenu.addCoDevelopers.title',
-        'Add Co-developers and Collaborators',
-      ),
-      desc: t(
-        'nav.tutorialsMenu.addCoDevelopers.desc',
-        'Add team members as company users',
-      ),
-      href: '/tutorials/add-co-developers-and-collaborators/',
-      icon: <Users className="w-4 h-4 text-foreground" />,
-    },
-    {
-      title: t(
-        'nav.tutorialsMenu.turnExistingCode.title',
-        'Turn Existing Code into a Living Blueprint',
-      ),
-      desc: t(
-        'nav.tutorialsMenu.turnExistingCode.desc',
-        'Analyze your repository and create design artifacts',
-      ),
-      href: '/tutorials/turn-existing-code-into-a-living-blueprint/',
-      icon: <BookOpen className="w-4 h-4 text-foreground" />,
-    },
-    {
-      title: t(
-        'nav.tutorialsMenu.buildFromIntent.title',
-        'Build an Application from Intent',
-      ),
-      desc: t(
-        'nav.tutorialsMenu.buildFromIntent.desc',
-        'Start from a business outcome to build an app',
-      ),
-      href: '/tutorials/build-an-application-from-intent-in-think4ever/',
-      icon: <Puzzle className="w-4 h-4 text-foreground" />,
-    },
-    {
-      title: t(
-        'nav.tutorialsMenu.designArtifactsGuide.title',
-        'Put the Blueprint to Work',
-      ),
-      desc: t(
-        'nav.tutorialsMenu.designArtifactsGuide.desc',
-        'How to use Think4Ever design artifacts across the SDLC',
-      ),
-      href: '/tutorials/design-artifacts-guide/',
-      icon: <BookOpen className="w-4 h-4 text-foreground" />,
-    },
-    {
-      title: t(
-        'nav.tutorialsMenu.moveRocketApp.title',
-        'Move Your Rocket App to Think4Ever',
-      ),
-      desc: t(
-        'nav.tutorialsMenu.moveRocketApp.desc',
-        'Bring your Rocket code and publish it by 2026-12-31',
-      ),
-      highlightWord: 'Rocket',
-      href: '/tutorials/move-your-rocket-app-to-think4ever/',
-      icon: <Code className="w-4 h-4 text-foreground" />,
-    },
-    {
-      title: t(
-        'nav.tutorialsMenu.moveEmergentApp.title',
-        'Move Your Emergent App to Think4Ever and generate a Production Hardening report',
-      ),
-      desc: t(
-        'nav.tutorialsMenu.moveEmergentApp.desc',
-        'Bring your Emergent code into the Think4Ever Platform',
-      ),
-      highlightWord: 'Emergent',
-      href: '/tutorials/move-your-emergent-app-to-think4ever/',
-      icon: <Code className="w-4 h-4 text-foreground" />,
-    },
-    {
-      title: t(
-        'nav.tutorialsMenu.moveAnythingApp.title',
-        'Move Your Anything App to Think4Ever',
-      ),
-      desc: t(
-        'nav.tutorialsMenu.moveAnythingApp.desc',
-        'Bring your Anything app and its Postgres records over by 2027-01-04',
-      ),
-      highlightWord: 'Anything',
-      href: '/tutorials/move-your-anything-app-to-think4ever/',
-      icon: <Code className="w-4 h-4 text-foreground" />,
-    },
-    {
-      title: t(
-        'nav.tutorialsMenu.postQuantumMigration.title',
-        'Post-Quantum Security Migration',
-      ),
-      desc: t(
-        'nav.tutorialsMenu.postQuantumMigration.desc',
-        'Find and replace quantum-vulnerable cryptography',
-      ),
-      href: '/tutorials/post-quantum-security-migration/',
-      icon: <Shield className="w-4 h-4 text-foreground" />,
-    },
-    {
-      title: t(
-        'nav.tutorialsMenu.moveLovableApp.title',
-        'Move Your Lovable App to Think4Ever and generate a Production Hardening report',
-      ),
-      desc: t(
-        'nav.tutorialsMenu.moveLovableApp.desc',
-        'Bring your Lovable project over, hosting included',
-      ),
-      highlightWord: 'Lovable',
-      href: '/tutorials/move-your-lovable-app-to-think4ever/',
-      icon: <Code className="w-4 h-4 text-foreground" />,
     },
   ];
 
@@ -522,11 +250,8 @@ export default function Header() {
                 </div>
               </Link>
               <Link
-                href="/#reviewed-handoff"
-                onClick={(e) => {
-                  e.preventDefault();
-                  scrollToHandoff(() => setHowItWorksOpen(false));
-                }}
+                href={HARDENING_HREF}
+                onClick={() => setHowItWorksOpen(false)}
                 className="flex items-start gap-3 px-4 py-3 hover:bg-muted group/item transition-colors cursor-pointer"
               >
                 <div className="p-1.5 rounded-lg bg-muted border border-border group-hover/item:bg-card shrink-0">
@@ -541,26 +266,20 @@ export default function Header() {
                   </p>
                 </div>
               </Link>
+              {PRODUCT_EXTRA_LINKS.map(([href, labelKey, Icon]) => (
+                <Link
+                  key={href}
+                  href={localizeHref(href)}
+                  className="flex items-center gap-3 px-4 py-3 hover:bg-muted group/item transition-colors"
+                >
+                  <div className="p-1.5 rounded-lg bg-muted border border-border group-hover/item:bg-card shrink-0">
+                    <Icon className="w-4 h-4 text-foreground" />
+                  </div>
+                  <div className="text-xs font-bold text-foreground group-hover/item:text-primary">{t(labelKey)}</div>
+                </Link>
+              ))}
             </div>
           </div>
-          <Link
-            href={localizeHref('/marketplaces')}
-            className="hover:text-white transition-colors whitespace-nowrap"
-          >
-            {t('nav.marketplace', 'Marketplace')}
-          </Link>
-          <Link
-            href={localizeHref('/integrations')}
-            className="hidden min-[1700px]:inline hover:text-white transition-colors whitespace-nowrap"
-          >
-            {t('nav.integrations')}
-          </Link>
-          <Link
-            href={localizeHref('/apps')}
-            className="hidden min-[1700px]:inline hover:text-white transition-colors whitespace-nowrap"
-          >
-            {t('nav.apps', 'Apps')}
-          </Link>
           {/* Resources Dropdown with chevron */}
           <div
             className="relative group"
@@ -604,138 +323,18 @@ export default function Header() {
             </div>
           </div>
 
-          {/* Docs Dropdown */}
-          <div
-            className="relative group"
-            onMouseLeave={() => setDocsOpen(false)}
+          <Link
+            href={localizeHref('/customers')}
+            className="hover:text-white transition-colors whitespace-nowrap"
           >
-            <button
-              onClick={() => setDocsOpen(!docsOpen)}
-              onMouseEnter={() => setDocsOpen(true)}
-              className="flex items-center gap-1 hover:text-white transition-colors py-2 whitespace-nowrap"
-              aria-label={t('uiLabels.toggleMenu').replace('{menu}', t('nav.docs', 'Docs'))}
-            >
-              <span>{t('nav.docs', 'Docs')}</span>
-              <ChevronDown className="w-3.5 h-3.5 xl:w-4 xl:h-4 text-white/80 group-hover:text-white group-hover:rotate-180 transition-transform" />
-            </button>
-            <div
-              className={`absolute top-full -end-24 xl:left-1/2 xl:-translate-x-1/2 xl:end-auto w-[520px] xl:w-[580px] 2xl:w-[590px] bg-card rounded-2xl shadow-2xl border border-border p-3 transition-all duration-200 z-50 grid grid-cols-2 gap-2 ${
-                docsOpen
-                  ? 'opacity-100 visible translate-y-0'
-                  : 'opacity-0 invisible -translate-y-2'
-              }`}
-            >
-              {docsLinks.map((doc, idx) => (
-                <Link
-                  key={idx}
-                  href={doc.href}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="flex items-start gap-2.5 p-2 rounded-xl hover:bg-muted group/item transition-colors"
-                >
-                  <div className="p-1.5 rounded-lg bg-muted border border-border/50 group-hover/item:bg-popover shrink-0 mt-0.5">
-                    {doc.icon}
-                  </div>
-                  <div>
-                    <div className="text-xs font-bold text-foreground group-hover/item:text-primary flex items-center gap-1">
-                      <span>{doc.title}</span>
-                    </div>
-                    <p className="text-[10px] text-muted-foreground leading-snug mt-0.5">
-                      {doc.desc}
-                    </p>
-                  </div>
-                </Link>
-              ))}
-            </div>
-          </div>
-
-          {/* Tutorials Dropdown */}
-          <div
-            className="relative group"
-            onMouseLeave={() => setTutorialsOpen(false)}
-          >
-            <button
-              onClick={() => setTutorialsOpen(!tutorialsOpen)}
-              onMouseEnter={() => setTutorialsOpen(true)}
-              className="flex items-center gap-1 hover:text-white transition-colors py-2 whitespace-nowrap"
-              aria-label={t('uiLabels.toggleMenu').replace('{menu}', t('nav.tutorialsMenu.title', 'Tutorials'))}
-            >
-              <span>{t('nav.tutorialsMenu.title', 'Tutorials')}</span>
-              <ChevronDown className="w-3.5 h-3.5 xl:w-4 xl:h-4 text-white/80 group-hover:text-white group-hover:rotate-180 transition-transform" />
-            </button>
-            <div
-              className={`absolute top-full end-0 xl:end-[-60px] 2xl:left-1/2 2xl:-translate-x-1/2 2xl:end-auto w-[520px] xl:w-[580px] 2xl:w-[590px] bg-card rounded-2xl shadow-2xl border border-border p-3 transition-all duration-200 z-50 grid grid-cols-2 gap-2 ${
-                tutorialsOpen
-                  ? 'opacity-100 visible translate-y-0'
-                  : 'opacity-0 invisible -translate-y-2'
-              }`}
-            >
-              {tutorialsLinks.map((tut, idx) => (
-                <a
-                  key={idx}
-                  href={localizeHref(tut.href)}
-                  className="flex items-start gap-2.5 p-2 rounded-xl hover:bg-muted group/item transition-colors"
-                >
-                  <div className="p-1.5 rounded-lg bg-muted border border-border/50 group-hover/item:bg-popover shrink-0 mt-0.5">
-                    {tut.icon}
-                  </div>
-                  <div>
-                    <div className="text-xs font-bold text-foreground group-hover/item:text-primary flex items-center gap-1">
-                      <span><HighlightedTitle title={tut.title} word={tut.highlightWord} /></span>
-                    </div>
-                    <p className="text-[10px] text-muted-foreground leading-snug mt-0.5">
-                      {tut.desc}
-                    </p>
-                  </div>
-                </a>
-              ))}
-            </div>
-          </div>
-
+            {t('nav.customers', 'Customers')}
+          </Link>
           <Link
             href={localizeHref('/price')}
             className="hover:text-white transition-colors whitespace-nowrap"
           >
             {t('nav.pricing')}
           </Link>
-          <Link
-            href={localizeHref('/customers')}
-            className="hidden min-[1700px]:inline hover:text-white transition-colors whitespace-nowrap"
-          >
-            {t('nav.customers', 'Customers')}
-          </Link>
-          <Link
-            href={localizeHref('/showcase')}
-            className="hidden min-[1700px]:inline hover:text-white transition-colors whitespace-nowrap"
-          >
-            {t('nav.showcase', 'Showcase')}
-          </Link>
-          {/* More dropdown (below 1700px) */}
-          <div className="relative group min-[1700px]:hidden">
-            <button
-              className="flex items-center gap-1 hover:text-white transition-colors py-2 whitespace-nowrap"
-              aria-haspopup="true"
-            >
-              <span>{t('nav.more', 'More')}</span>
-              <ChevronDown className="w-3.5 h-3.5 xl:w-4 xl:h-4 text-white/80 group-hover:text-white group-hover:rotate-180 transition-transform" />
-            </button>
-            <div className="absolute top-full end-0 w-[200px] bg-card rounded-2xl shadow-2xl border border-border p-2 z-50 flex flex-col opacity-0 invisible -translate-y-2 group-hover:opacity-100 group-hover:visible group-hover:translate-y-0 group-focus-within:opacity-100 group-focus-within:visible group-focus-within:translate-y-0 transition-all duration-200">
-              {[
-                ['/integrations', t('nav.integrations')],
-                ['/apps', t('nav.apps', 'Apps')],
-                ['/customers', t('nav.customers', 'Customers')],
-                ['/showcase', t('nav.showcase', 'Showcase')],
-              ].map(([href, label]) => (
-                <Link
-                  key={href}
-                  href={localizeHref(href)}
-                  className="px-3 py-2 rounded-xl text-sm font-semibold text-[#09090d] hover:bg-muted hover:text-primary transition-colors"
-                >
-                  {label}
-                </Link>
-              ))}
-            </div>
-          </div>
         </nav>
 
         {/* Right Action Items */}
@@ -764,18 +363,25 @@ export default function Header() {
 
           {/* Start free button */}
           <Button
-            onClick={() => openAuthModal('signup')}
+            onClick={handleStartFree}
             className="bg-white text-[#093cad] hover:bg-gray-100 shadow-none font-bold px-3 xl:px-5 py-2 text-xs xl:text-sm h-8 xl:h-9 cursor-pointer"
           >
             {t('nav.startFree')}
           </Button>
         </div>
 
-        {/* Mobile: Start free always visible; language + Sign in live in the menu */}
-        <div className="flex items-center gap-1.5 sm:gap-3 lg:hidden">
+        {/* Mobile: Sign in + Start free on one line; language lives in the menu */}
+        <div className="flex items-center gap-1 sm:gap-3 lg:hidden">
+          <button
+            type="button"
+            onClick={() => openAuthModal('signin')}
+            className="h-11 whitespace-nowrap px-2 text-sm font-medium text-white hover:text-white/80 cursor-pointer"
+          >
+            {t('nav.signIn')}
+          </button>
           <Button
-            onClick={() => openAuthModal('signup')}
-            className="bg-white text-[#093cad] hover:bg-gray-100 shadow-none font-bold px-4 h-11 text-sm cursor-pointer"
+            onClick={handleStartFree}
+            className="bg-white text-[#093cad] hover:bg-gray-100 shadow-none font-bold px-3.5 sm:px-4 h-11 text-sm whitespace-nowrap cursor-pointer"
           >
             {t('nav.startFree')}
           </Button>
@@ -833,53 +439,24 @@ export default function Header() {
                         {t('nav.designToCode')}
                       </Link>
                       <Link
-                        href="/#reviewed-handoff"
-                        onClick={(e) => {
-                          e.preventDefault();
-                          const isHome =
-                            pathname === '/' || pathname === `/${language}`;
-                          if (isHome) {
-                            setMobileMenuOpen(false);
-                            setTimeout(() => {
-                              const el =
-                                document.getElementById('reviewed-handoff');
-                              if (el) el.scrollIntoView({ behavior: 'smooth' });
-                            }, 300);
-                          } else {
-                            setMobileMenuOpen(false);
-                            router.push('/#reviewed-handoff');
-                          }
-                        }}
+                        href={HARDENING_HREF}
+                        onClick={() => setMobileMenuOpen(false)}
                         className="text-[13px] font-medium text-muted-foreground hover:text-primary transition-colors cursor-pointer"
                       >
                         {t('nav.docsMenu.productionHardeningTitle')}
                       </Link>
+                      {PRODUCT_EXTRA_LINKS.map(([href, labelKey]) => (
+                        <Link
+                          key={href}
+                          href={localizeHref(href)}
+                          onClick={() => setMobileMenuOpen(false)}
+                          className="text-[13px] font-medium text-muted-foreground hover:text-primary transition-colors"
+                        >
+                          {t(labelKey)}
+                        </Link>
+                      ))}
                     </div>
 </Collapse>
-            </div>
-
-            <div className="py-1">
-              <Link
-                href={localizeHref('/marketplaces')}
-                onClick={() => setMobileMenuOpen(false)}
-                className="text-[15px] font-semibold text-[#314865] hover:text-primary transition-colors block py-1.5"
-              >
-                {t('nav.marketplace', 'Marketplace')}
-              </Link>
-              <Link
-                href={localizeHref('/integrations')}
-                onClick={() => setMobileMenuOpen(false)}
-                className="text-[15px] font-semibold text-[#314865] hover:text-primary transition-colors block py-1.5"
-              >
-                {t('nav.integrations')}
-              </Link>
-              <Link
-                href={localizeHref('/apps')}
-                onClick={() => setMobileMenuOpen(false)}
-                className="text-[15px] font-semibold text-[#314865] hover:text-primary transition-colors block py-1.5"
-              >
-                {t('nav.apps', 'Apps')}
-              </Link>
             </div>
 
             <div className="flex flex-col gap-0">
@@ -895,96 +472,14 @@ export default function Header() {
               </button>
               <Collapse open={mobileResourcesOpen}>
                     <div className="flex flex-col gap-3 ps-4 border-s-2 border-border/50 ms-1 pb-2 pt-1">
-                      {/* Resource Library link removed per request */}
-                      <Link
-                        href={localizeHref('/customers')}
-                        onClick={() => setMobileMenuOpen(false)}
-                        className="text-[13px] font-medium text-muted-foreground hover:text-primary transition-colors"
-                      >
-                        Customer stories
-                      </Link>
-                      <a
-                        href={localizeHref('/blog/')}
-                        onClick={() => setMobileMenuOpen(false)}
-                        className="text-[13px] font-medium text-muted-foreground hover:text-primary transition-colors"
-                      >
-                        {t('nav.blog')}
-                      </a>
-                      <a
-                        href={localizeHref(COMPARE_HREF)}
-                        onClick={() => setMobileMenuOpen(false)}
-                        className="text-[13px] font-medium text-muted-foreground hover:text-primary transition-colors"
-                      >
-                        {t('nav.compare')}
-                      </a>
-                      <Link
-                        href={localizeHref('/whats-new/')}
-                        onClick={() => setMobileMenuOpen(false)}
-                        className="text-[13px] font-medium text-muted-foreground hover:text-primary transition-colors"
-                      >
-                        {t('nav.whatsNew', "What's new")}
-                      </Link>
-                      <Link
-                        href={localizeHref('/faq/')}
-                        onClick={() => setMobileMenuOpen(false)}
-                        className="text-[13px] font-medium text-muted-foreground hover:text-primary transition-colors"
-                      >
-                        FAQ
-                      </Link>
-                    </div>
-</Collapse>
-            </div>
-
-            <div className="flex flex-col gap-0">
-              <button
-                onClick={() => setMobileDocsOpen(!mobileDocsOpen)}
-                className="flex items-center justify-between text-[15px] font-semibold text-[#314865] w-full text-start py-2.5"
-                aria-label={t('uiLabels.toggleMobileMenu').replace('{menu}', t('nav.docs', 'Docs'))}
-              >
-                <span>{t('nav.docs')}</span>
-                <div className={`transition-transform duration-200 ${mobileDocsOpen ? 'rotate-180' : ''}`}>
-                  <ChevronDown className="w-4 h-4" />
-</div>
-              </button>
-              <Collapse open={mobileDocsOpen}>
-                    <div className="flex flex-col gap-3 ps-4 border-s-2 border-border/50 ms-1 pb-2 pt-1">
-                      {docsLinks.map((doc, idx) => (
-                        <Link
-                          key={idx}
-                          href={doc.href}
-                          target="_blank"
-                          rel="noopener noreferrer"
-                          onClick={() => setMobileMenuOpen(false)}
-                          className="flex items-center justify-between text-[13px] font-medium text-muted-foreground hover:text-primary transition-colors"
-                        >
-                          <span>{doc.title}</span>
-                        </Link>
-                      ))}
-                    </div>
-</Collapse>
-            </div>
-
-            <div className="flex flex-col gap-0">
-              <button
-                onClick={() => setMobileTutorialsOpen(!mobileTutorialsOpen)}
-                className="flex items-center justify-between text-[15px] font-semibold text-[#314865] w-full text-start py-2.5"
-                aria-label={t('uiLabels.toggleMobileMenu').replace('{menu}', t('nav.tutorialsMenu.title', 'Tutorials'))}
-              >
-                <span>{t('nav.tutorialsMenu.title', 'Tutorials')}</span>
-                <div className={`transition-transform duration-200 ${mobileTutorialsOpen ? 'rotate-180' : ''}`}>
-                  <ChevronDown className="w-4 h-4" />
-</div>
-              </button>
-              <Collapse open={mobileTutorialsOpen}>
-                    <div className="flex flex-col gap-3 ps-4 border-s-2 border-border/50 ms-1 pb-2 pt-1">
-                      {tutorialsLinks.map((tut, idx) => (
+                      {resourcesLinks.map((res) => (
                         <a
-                          key={idx}
-                          href={localizeHref(tut.href)}
+                          key={res.href}
+                          href={res.href}
                           onClick={() => setMobileMenuOpen(false)}
-                          className="flex items-center justify-between text-[13px] font-medium text-muted-foreground hover:text-primary transition-colors"
+                          className="text-[13px] font-medium text-muted-foreground hover:text-primary transition-colors"
                         >
-                          <span><HighlightedTitle title={tut.title} word={tut.highlightWord} /></span>
+                          {res.title}
                         </a>
                       ))}
                     </div>
@@ -993,37 +488,20 @@ export default function Header() {
 
             <div className="py-1 mb-2">
               <Link
+                href={localizeHref('/customers')}
+                onClick={() => setMobileMenuOpen(false)}
+                className="text-[15px] font-semibold text-[#314865] hover:text-primary transition-colors block py-1.5"
+              >
+                {t('nav.customers', 'Customers')}
+              </Link>
+              <Link
                 href={localizeHref('/price')}
                 onClick={() => setMobileMenuOpen(false)}
                 className="text-[15px] font-semibold text-[#314865] hover:text-primary transition-colors block py-1.5"
               >
                 {t('nav.pricing')}
               </Link>
-              <Link
-                href={localizeHref('/customers')}
-                onClick={() => setMobileMenuOpen(false)}
-                className="text-[15px] font-semibold text-[#314865] hover:text-primary transition-colors block py-1.5"
-              >
-                Customers
-              </Link>
-              <Link
-                href={localizeHref('/showcase')}
-                onClick={() => setMobileMenuOpen(false)}
-                className="text-[15px] font-semibold text-[#314865] hover:text-primary transition-colors block py-1.5"
-              >
-                {t('nav.showcase', 'Showcase')}
-              </Link>
             </div>
-
-            {/* <div className="py-1 mb-2">
-              <Link
-                href={localizeHref('/marketplaces')}
-                onClick={() => setMobileMenuOpen(false)}
-                className="text-[15px] font-semibold text-[#314865] hover:text-primary transition-colors block py-1.5"
-              >
-                {t('nav.marketplace', 'Marketplace')}
-              </Link>
-            </div> */}
 
             <div className="border-t border-border pt-3">
               <p className="mb-2 flex items-center gap-1.5 text-[13px] font-semibold text-[#314865]">

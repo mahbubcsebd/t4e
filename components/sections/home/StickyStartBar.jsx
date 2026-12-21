@@ -4,8 +4,7 @@ import { useEffect, useState } from "react";
 import { Button } from "@/components/ui/button";
 import { useLanguage } from "@/context/LanguageContext";
 import { useAuthModal } from "@/context/AuthModalContext";
-
-const HERO_ID = "home-hero";
+import { focusHeroIdea, HERO_SECTION_ID } from "@/lib/heroFocus";
 
 // Phones only: appears once the hero (and its prompt box) has scrolled away,
 // so "Start free" is always one tap away on the long page.
@@ -15,7 +14,7 @@ export default function StickyStartBar() {
   const [isVisible, setIsVisible] = useState(false);
 
   useEffect(() => {
-    const hero = document.getElementById(HERO_ID);
+    const hero = document.getElementById(HERO_SECTION_ID);
     if (!hero || typeof IntersectionObserver === "undefined") return undefined;
 
     const observer = new IntersectionObserver(
@@ -37,7 +36,9 @@ export default function StickyStartBar() {
       <Button
         size="lg"
         tabIndex={isVisible ? 0 : -1}
-        onClick={() => openAuthModal("signup")}
+        onClick={() => {
+          if (!focusHeroIdea()) openAuthModal("signup");
+        }}
         className="w-full min-h-11 cursor-pointer"
       >
         {t("nav.startFree")}
