@@ -149,13 +149,13 @@ export default function Header() {
       title: t('nav.docsMenu.onboardingTitle', 'Customer Onboarding'),
       desc: t(
         'nav.docsMenu.onboardingDesc',
-        '1 - Get Started with Think4ever.',
+        '1 - Get Started with Think4Ever.',
       ),
       href: 'https://think4ever.com/docs/onboarding/',
       icon: <Rocket className="w-4 h-4 text-foreground" />,
     },
     {
-      title: t('nav.docsMenu.designerTitle', 'Think4ever Designer'),
+      title: t('nav.docsMenu.designerTitle', 'Think4Ever Designer'),
       desc: t('nav.docsMenu.designerDesc', '7 - Learn how to map systems.'),
       href: 'https://think4ever.com/docs/introduction/',
       icon: <Palette className="w-4 h-4 text-foreground" />,
@@ -167,7 +167,7 @@ export default function Header() {
       icon: <Briefcase className="w-4 h-4 text-foreground" />,
     },
     {
-      title: t('nav.docsMenu.developerTitle', 'Think4ever Developer'),
+      title: t('nav.docsMenu.developerTitle', 'Think4Ever Developer'),
       desc: t(
         'nav.docsMenu.developerDesc',
         '8 - Technical guide for developers.',
@@ -233,7 +233,7 @@ export default function Header() {
       icon: <Store className="w-4 h-4 text-foreground" />,
     },
     {
-      title: t('nav.docsMenu.portalTitle', 'Think4ever Portal'),
+      title: t('nav.docsMenu.portalTitle', 'Think4Ever Portal'),
       desc: t('nav.docsMenu.portalDesc', '12 - Manage your team dashboard'),
       href: 'https://think4ever.com/docs/portal/dashboard/',
       icon: <Users className="w-4 h-4 text-foreground" />,

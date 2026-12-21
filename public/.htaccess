@@ -15,6 +15,12 @@ ErrorDocument 404 /404.html
   RewriteCond %{HTTP_HOST} ^www\.think4ever\.com$ [NC]
   RewriteRule ^(.*)$ https://think4ever.com/$1 [R=301,L]
 
+  # 0b. http -> https. Sucuri sits in front, so also trust its X-Forwarded-Proto
+  # (otherwise an https visit proxied over http would loop).
+  RewriteCond %{HTTPS} !=on
+  RewriteCond %{HTTP:X-Forwarded-Proto} !=https [NC]
+  RewriteRule ^(.*)$ https://think4ever.com/$1 [R=301,L]
+
   # 1. Disable proxy / passenger response buffering
   <IfModule mod_headers.c>
     Header set X-Accel-Buffering "no"

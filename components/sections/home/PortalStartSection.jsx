@@ -210,6 +210,8 @@ export default function PortalStartSection() {
       <div className="mx-auto flex w-full max-w-[1100px] flex-1 flex-col items-center px-4 pb-0 pt-7 text-center sm:px-7 md:pb-10 md:pt-14">
         {/* SEO heading, hidden until the visible headline is approved */}
         <h1 className="sr-only">{t("portalStart.seoH1")}</h1>
+        {/* Defines "living blueprint" at its first use on the page (SEO task H10) */}
+        <p className="sr-only">{t("hero.intro")}</p>
         <p className="mt-0 text-balance text-[clamp(25px,min(8vw,5.8svh),52px)] font-extrabold leading-[1.08] tracking-[-0.03em] text-[#0f172a] md:text-[clamp(34px,5vw,54px)]">
           {t("portalStart.titleA")}{" "}
           <em className="whitespace-nowrap not-italic text-[#f97316]">

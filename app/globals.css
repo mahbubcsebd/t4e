@@ -165,9 +165,13 @@ button:focus-visible,
   outline-offset: 2px !important;
 }
 
-/* WCAG AA: brand orange (#FF7A1A) fails contrast as text on light surfaces.
-   Product decision: use brand orange everywhere, including on light surfaces. */
+/* WCAG AA: brand orange (#FF7A1A) fails contrast as text on light surfaces (2.4-2.6:1).
+   Text on light surfaces uses a darker orange (>= 4.88:1 on white, #fafafa, #fbf6ec);
+   buttons, fills and text on dark surfaces keep brand orange (decision 2026-12-21). */
 :root {
+  --primary-text: #b9480a;
+}
+.dark {
   --primary-text: #FF7A1A;
 }
 .text-primary {
@@ -428,6 +432,9 @@ mark {
   100% { transform: scale(1.7); opacity: 0; }
 }
 .news-close {
+  /* Above the scrolling links, so they never cover the tap area (Lighthouse target-size) */
+  position: relative;
+  z-index: 1;
   display: grid;
   flex: none;
   width: 34px;
