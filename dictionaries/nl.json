@@ -1410,7 +1410,7 @@
     "sec2Title": "2. Beschrijving van de diensten en reikwijdte",
     "sec2Text": "Think4Ever biedt geavanceerde agentische AI-platformen die zijn ontworpen om de Software Development Life Cycle (SDLC) te versnellen en engineeringworkflows te verbeteren. Het platform is uitsluitend ontwikkeld voor autonome softwareontwikkeling en SDLC-beheer.",
     "sec3Title": "3. Infrastructuur en kwaliteit van de dienstverlening",
-    "sec3Text": "Think4Ever streeft naar constante kwaliteit in onze autonome uitkomsten. Ons operationele model steunt op toonaangevende Large Language Models (LLM's). Wij schakelen niet terug tussen verschillende LLM-niveaus om kosten te besparen.",
+    "sec3Text": "Think4Ever streeft naar constante kwaliteit in onze autonome uitkomsten. Ons operationele model steunt op toonaangevende Large Language Models (LLM's). Wij schakelen tussen verschillende LLM-niveaus om kosten te besparen.",
     "sec4Title": "4. Verplichtingen en toegestaan gebruik",
     "sec4Text": "U stemt ermee in de Diensten uitsluitend voor rechtmatige doeleinden te gebruiken. U mag geen kwaadaardige code genereren, proberen agentische architecturen te reverse-engineeren of onversleutelde gevoelige persoonsgegevens invoeren zonder passende enterprise-overeenkomsten.",
     "sec5Title": "5. Intellectueel eigendom en eigenaarschap van code",
@@ -2281,5 +2281,9 @@
     "text": "Think4Ever is beschikbaar in het Nederlands.",
     "action": "In het Nederlands bekijken",
     "dismiss": "Sluiten"
+  },
+  "goGuide": {
+    "text": "Liever de korte versie? Onze beknopte gids zet alles op één pagina.",
+    "cta": "Open de beknopte gids"
   }
 }

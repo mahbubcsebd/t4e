@@ -5,6 +5,7 @@ import { TutorialDetailNav } from "@/components/sections/tutorials/TutorialDetai
 import { TutorialArticle } from "@/components/sections/tutorials/TutorialArticle";
 import TutorialMarkdown from "@/components/sections/tutorials/TutorialMarkdown";
 import { TutorialRecommendations } from "@/components/sections/tutorials/TutorialRecommendations";
+import GoGuideCard from "@/components/sections/tutorials/GoGuideCard";
 import Header from "@/components/layout/Header";
 import Footer from "@/components/layout/Footer";
 import SectionCard from "@/components/layout/SectionCard";
@@ -90,6 +91,7 @@ export default async function TutorialDetailPage(props) {
             <TutorialArticle tutorial={{ ...tutorial, content: undefined }}>
               <TutorialMarkdown content={tutorial.content} currentLang="en" />
             </TutorialArticle>
+            <GoGuideCard slug={slug} lang="en" />
             <TutorialRecommendations tutorials={allTutorials} currentTutorialId={tutorial.id} />
           </Container>
         </SectionCard>

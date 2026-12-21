@@ -1354,7 +1354,7 @@
     "sec2Title": "2. Opis usluga i opseg",
     "sec2Text": "Think4Ever pruža napredne agentne AI platforme osmišljene za ubrzavanje životnog ciklusa razvoja softvera (SDLC) i unapređenje inženjerskih tijekova rada. Platforma je izrađena isključivo za autonomni razvoj softvera i upravljanje SDLC-om.",
     "sec3Title": "3. Infrastruktura i kvaliteta usluge",
-    "sec3Text": "Think4Ever je predan pružanju kvalitete u našim autonomnim rezultatima. Naš operativni model oslanja se na vrhunske velike jezične modele (LLM). Ne prelazimo između različitih razina LLM-ova radi uštede operativnih troškova.",
+    "sec3Text": "Think4Ever je predan pružanju kvalitete u našim autonomnim rezultatima. Naš operativni model oslanja se na vrhunske velike jezične modele (LLM). Prelazimo između različitih razina LLM-ova radi uštede operativnih troškova.",
     "sec4Title": "4. Obveze korisnika i dopuštena upotreba",
     "sec4Text": "Pristajete koristiti Usluge samo u zakonite svrhe. Ne smijete generirati zlonamjerni kod, pokušavati obrnutim inženjeringom otkriti agentne arhitekture niti unositi osjetljive nešifrirane osobne podatke bez odgovarajućih ugovora za poduzeća.",
     "sec5Title": "5. Intelektualno vlasništvo i vlasništvo nad kodom",
@@ -2225,5 +2225,9 @@
     "text": "Think4Ever je dostupan na hrvatskom.",
     "action": "Pogledajte na hrvatskom",
     "dismiss": "Zatvori"
+  },
+  "goGuide": {
+    "text": "Želite kraću verziju? Naš brzi vodič sažima sve na jednoj stranici.",
+    "cta": "Otvorite brzi vodič"
   }
 }

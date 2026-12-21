@@ -1354,7 +1354,7 @@
     "sec2Title": "2. Descrizione dei servizi e ambito",
     "sec2Text": "Think4Ever fornisce piattaforme di IA agentica avanzate, progettate per accelerare il ciclo di vita dello sviluppo software (SDLC) e potenziare i flussi di lavoro di ingegneria. La piattaforma è progettata esclusivamente per lo sviluppo software autonomo e la gestione dell'SDLC.",
     "sec3Title": "3. Infrastruttura e qualità del servizio",
-    "sec3Text": "Think4Ever si impegna a garantire la qualità dei propri risultati autonomi. Il nostro modello operativo si basa su Large Language Model (LLM) di massimo livello. Non passiamo da un livello di LLM all'altro per ridurre i costi operativi.",
+    "sec3Text": "Think4Ever si impegna a garantire la qualità dei propri risultati autonomi. Il nostro modello operativo si basa su Large Language Model (LLM) di massimo livello. Passiamo da un livello di LLM all'altro per ridurre i costi operativi.",
     "sec4Title": "4. Obblighi dell'utente e uso consentito",
     "sec4Text": "Accetta di utilizzare i Servizi solo per scopi leciti. Non deve generare codice dannoso, tentare di effettuare il reverse engineering delle architetture agentiche né inserire dati personali sensibili non crittografati senza adeguati accordi enterprise.",
     "sec5Title": "5. Proprietà intellettuale e titolarità del codice",
@@ -2225,5 +2225,9 @@
     "text": "Think4Ever è disponibile in italiano.",
     "action": "Vedere in italiano",
     "dismiss": "Chiudere"
+  },
+  "goGuide": {
+    "text": "Preferisce la versione breve? La nostra guida rapida riassume tutto in una pagina.",
+    "cta": "Apri la guida rapida"
   }
 }

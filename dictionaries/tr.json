@@ -1354,7 +1354,7 @@
     "sec2Title": "2. Hizmetlerin Tanımı ve Kapsamı",
     "sec2Text": "Think4Ever, Yazılım Geliştirme Yaşam Döngüsünü (SDLC) hızlandırmak ve mühendislik iş akışlarını geliştirmek için tasarlanmış gelişmiş ajan tabanlı yapay zekâ platformları sunar. Platform yalnızca otonom yazılım geliştirme ve SDLC yönetimi için tasarlanmıştır.",
     "sec3Title": "3. Altyapı ve Hizmet Kalitesi",
-    "sec3Text": "Think4Ever, otonom çıktılarımızda kaliteyi sağlamayı taahhüt eder. İşletme modelimiz, üst düzey Büyük Dil Modellerine (LLM) dayanır. İşletme maliyetinden tasarruf etmek için farklı LLM katmanları arasında geçiş yapmayız.",
+    "sec3Text": "Think4Ever, otonom çıktılarımızda kaliteyi sağlamayı taahhüt eder. İşletme modelimiz, üst düzey Büyük Dil Modellerine (LLM) dayanır. İşletme maliyetinden tasarruf etmek için farklı LLM katmanları arasında geçiş yaparız.",
     "sec4Title": "4. Kullanıcı Yükümlülükleri ve İzin Verilen Kullanım",
     "sec4Text": "Hizmetleri yalnızca yasal amaçlarla kullanmayı kabul edersiniz. Kötü amaçlı kod üretmeyecek, ajan tabanlı mimarileri tersine mühendislikle çözmeye çalışmayacak veya uygun kurumsal sözleşmeler olmadan hassas, şifrelenmemiş kişisel verileri girmeyeceksiniz.",
     "sec5Title": "5. Fikri Mülkiyet ve Kod Sahipliği",
@@ -2225,5 +2225,9 @@
     "text": "Think4Ever Türkçe olarak kullanılabilir.",
     "action": "Türkçe görüntüleyin",
     "dismiss": "Kapat"
+  },
+  "goGuide": {
+    "text": "Kısa versiyonunu mu istiyorsunuz? Hızlı rehberimiz her şeyi tek sayfada özetliyor.",
+    "cta": "Hızlı rehberi açın"
   }
 }

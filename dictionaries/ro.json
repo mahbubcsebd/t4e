@@ -1410,7 +1410,7 @@
     "sec2Title": "2. Descrierea și domeniul serviciilor",
     "sec2Text": "Think4Ever oferă platforme AI agentice avansate, concepute să accelereze Ciclul de viață al dezvoltării software (SDLC) și să îmbunătățească fluxurile de lucru de inginerie. Platforma este concepută exclusiv pentru dezvoltarea autonomă de software și gestionarea SDLC.",
     "sec3Title": "3. Infrastructura și calitatea serviciului",
-    "sec3Text": "Think4Ever se angajează să ofere calitate în rezultatele sale autonome. Modelul nostru operațional se bazează pe modele lingvistice de mari dimensiuni (LLM) de cel mai înalt nivel. Nu trecem de la un nivel de LLM la altul pentru a reduce costurile operaționale.",
+    "sec3Text": "Think4Ever se angajează să ofere calitate în rezultatele sale autonome. Modelul nostru operațional se bazează pe modele lingvistice de mari dimensiuni (LLM) de cel mai înalt nivel. Trecem de la un nivel de LLM la altul pentru a reduce costurile operaționale.",
     "sec4Title": "4. Obligațiile utilizatorului și utilizarea permisă",
     "sec4Text": "Sunteți de acord să folosiți Serviciile numai în scopuri legale. Nu aveți voie să generați cod malițios, să încercați să faceți inginerie inversă arhitecturilor agentice sau să introduceți date personale sensibile necriptate fără acorduri enterprise adecvate.",
     "sec5Title": "5. Proprietate intelectuală și proprietatea asupra codului",
@@ -2281,5 +2281,9 @@
     "text": "Think4Ever este disponibil în română.",
     "action": "Vedeți în română",
     "dismiss": "Închideți"
+  },
+  "goGuide": {
+    "text": "Vreți varianta scurtă? Ghidul nostru rapid rezumă totul pe o singură pagină.",
+    "cta": "Deschideți ghidul rapid"
   }
 }

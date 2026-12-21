@@ -1354,7 +1354,7 @@
     "sec2Title": "2. Beskrivning av tjänster och omfattning",
     "sec2Text": "Think4Ever tillhandahåller avancerade agentiska AI-plattformar utformade för att påskynda livscykeln för mjukvaruutveckling (SDLC) och stärka ingenjörsarbetsflöden. Plattformen är exklusivt utformad för autonom mjukvaruutveckling och SDLC-hantering.",
     "sec3Title": "3. Infrastruktur och tjänstekvalitet",
-    "sec3Text": "Think4Ever förbinder sig att leverera hög kvalitet i sina autonoma resultat. Vår driftsmodell bygger på ledande stora språkmodeller (LLM). Vi växlar inte ned mellan olika LLM-nivåer för att spara driftskostnader.",
+    "sec3Text": "Think4Ever förbinder sig att leverera hög kvalitet i sina autonoma resultat. Vår driftsmodell bygger på ledande stora språkmodeller (LLM). Vi växlar mellan olika LLM-nivåer för att spara driftskostnader.",
     "sec4Title": "4. Användarens skyldigheter och tillåten användning",
     "sec4Text": "Du förbinder dig att använda Tjänsterna endast för lagliga ändamål. Du får inte generera skadlig kod, försöka baklängeskonstruera agentiska arkitekturer eller mata in känsliga okrypterade personuppgifter utan lämpliga företagsavtal.",
     "sec5Title": "5. Immateriella rättigheter & kodägande",
@@ -2225,5 +2225,9 @@
     "text": "Think4Ever finns på svenska.",
     "action": "Visa på svenska",
     "dismiss": "Stäng"
+  },
+  "goGuide": {
+    "text": "Vill du ha den korta versionen? Vår snabbguide samlar allt på en sida.",
+    "cta": "Öppna snabbguiden"
   }
 }

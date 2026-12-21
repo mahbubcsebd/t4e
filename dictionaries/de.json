@@ -1354,7 +1354,7 @@
     "sec2Title": "2. Beschreibung der Dienste und Leistungsumfang",
     "sec2Text": "Think4Ever bietet fortschrittliche agentische KI-Plattformen zur Beschleunigung des Software Development Life Cycle (SDLC) und zur Verbesserung von Entwicklungs-Workflows. Die Plattform ist ausschließlich auf autonome Softwareentwicklung und SDLC-Management ausgelegt.",
     "sec3Title": "3. Infrastruktur und Servicequalität",
-    "sec3Text": "Think4Ever verpflichtet sich zu hoher Qualität bei autonomen Ergebnissen. Unser Betriebsmodell basiert auf führenden Large Language Models (LLMs). Wir wechseln nicht zwischen unterschiedlichen LLM-Stufen, um Betriebskosten zu senken.",
+    "sec3Text": "Think4Ever verpflichtet sich zu hoher Qualität bei autonomen Ergebnissen. Unser Betriebsmodell basiert auf führenden Large Language Models (LLMs). Wir wechseln zwischen unterschiedlichen LLM-Stufen, um Betriebskosten zu senken.",
     "sec4Title": "4. Nutzerpflichten und zulässige Nutzung",
     "sec4Text": "Sie verpflichten sich, die Dienste ausschließlich zu rechtmäßigen Zwecken zu nutzen. Sie dürfen keinen Schadcode erzeugen, keine agentischen Architekturen per Reverse Engineering analysieren und keine sensiblen unverschlüsselten personenbezogenen Daten ohne entsprechende Enterprise-Vereinbarungen eingeben.",
     "sec5Title": "5. Geistiges Eigentum & Code-Eigentümerschaft",
@@ -2225,5 +2225,9 @@
     "text": "Think4Ever ist auf Deutsch verfügbar.",
     "action": "Auf Deutsch ansehen",
     "dismiss": "Schließen"
+  },
+  "goGuide": {
+    "text": "Sie möchten die Kurzfassung? Unser Kurzleitfaden fasst alles auf einer Seite zusammen.",
+    "cta": "Kurzleitfaden öffnen"
   }
 }

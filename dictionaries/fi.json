@@ -1212,7 +1212,7 @@
     "sec2Title": "2. Palvelujen kuvaus ja laajuus",
     "sec2Text": "Think4Ever tarjoaa edistyneitä agenttipohjaisia tekoälyalustoja, jotka nopeuttavat ohjelmistokehityksen elinkaarta (SDLC) ja tehostavat kehityksen työnkulkuja. Alusta on suunniteltu yksinomaan autonomiseen ohjelmistokehitykseen ja SDLC-hallintaan.",
     "sec3Title": "3. Infrastruktuuri ja palvelun laatu",
-    "sec3Text": "Think4Ever on sitoutunut tarjoamaan korkeaa laatua autonomisissa tuotoksissa. Toimintamallimme perustuu huipputason suuriin kielimalleihin (LLM). Emme alenna mallitasoja toimintakustannusten säästämiseksi.",
+    "sec3Text": "Think4Ever on sitoutunut tarjoamaan korkeaa laatua autonomisissa tuotoksissa. Toimintamallimme perustuu huipputason suuriin kielimalleihin (LLM). Vaihdamme eri LLM-tasojen välillä toimintakustannusten säästämiseksi.",
     "sec4Title": "4. Käyttäjän velvollisuudet ja sallittu käyttö",
     "sec4Text": "Palveluja saa käyttää vain laillisiin tarkoituksiin. Haitallisen koodin tuottaminen, agenttiarkkitehtuurien takaisinmallinnusyritykset tai arkaluonteisten salaamattomien henkilötietojen syöttäminen ilman asianmukaisia yrityssopimuksia on kielletty.",
     "sec5Title": "5. Immateriaalioikeudet ja koodin omistajuus",
@@ -1949,5 +1949,9 @@
     "text": "Think4Ever on saatavilla suomeksi.",
     "action": "Näytä suomeksi",
     "dismiss": "Sulje"
+  },
+  "goGuide": {
+    "text": "Lyhyt versio riittää? Pikaopas kokoaa kaiken yhdelle sivulle.",
+    "cta": "Avaa pikaopas"
   }
 }

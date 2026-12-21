@@ -1410,7 +1410,7 @@
     "sec2Title": "2. A szolgáltatások leírása és hatóköre",
     "sec2Text": "A Think4Ever fejlett, ügynökalapú AI-platformokat kínál, amelyek a szoftverfejlesztési életciklus (SDLC) felgyorsítására és a mérnöki munkafolyamatok javítására készültek. A platformot kizárólag az autonóm szoftverfejlesztésre és az SDLC kezelésére fejlesztették.",
     "sec3Title": "3. Infrastruktúra és szolgáltatásminőség",
-    "sec3Text": "A Think4Ever elkötelezett az autonóm kimeneteink minősége mellett. Működési modellünk csúcskategóriás nagy nyelvi modellekre (LLM-ekre) épül. Nem váltunk különböző LLM-szintek között az üzemeltetési költségek csökkentése érdekében.",
+    "sec3Text": "A Think4Ever elkötelezett az autonóm kimeneteink minősége mellett. Működési modellünk csúcskategóriás nagy nyelvi modellekre (LLM-ekre) épül. Különböző LLM-szintek között váltunk az üzemeltetési költségek csökkentése érdekében.",
     "sec4Title": "4. Felhasználói kötelezettségek és megengedett használat",
     "sec4Text": "Ön vállalja, hogy a Szolgáltatásokat kizárólag jogszerű célokra használja. Nem generálhat rosszindulatú kódot, nem kísérelheti meg az ügynökalapú architektúrák visszafejtését, és megfelelő vállalati megállapodások nélkül nem adhat meg érzékeny, titkosítatlan személyes adatokat.",
     "sec5Title": "5. Szellemi tulajdon és kódtulajdon",
@@ -2281,5 +2281,9 @@
     "text": "A Think4Ever magyarul is elérhető.",
     "action": "Megtekintés magyarul",
     "dismiss": "Bezárás"
+  },
+  "goGuide": {
+    "text": "Elég a rövid változat? Gyorsútmutatónk mindent egy oldalon összefoglal.",
+    "cta": "Gyorsútmutató megnyitása"
   }
 }

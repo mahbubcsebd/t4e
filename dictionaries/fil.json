@@ -1410,7 +1410,7 @@
     "sec2Title": "2. Paglalarawan at Saklaw ng mga Serbisyo",
     "sec2Text": "Nagbibigay ang Think4Ever ng mga advanced na agentic AI platform na idinisenyo para pabilisin ang Software Development Life Cycle (SDLC) at pagandahin ang mga workflow sa engineering. Ang platform ay binuo para lang sa autonomous na software development at pamamahala ng SDLC.",
     "sec3Title": "3. Imprastraktura at Kalidad ng Serbisyo",
-    "sec3Text": "Nakatuon ang Think4Ever na magbigay ng kalidad sa aming mga autonomous na output. Nakabatay ang aming operating model sa mga top-tier na Large Language Model (LLM). Hindi kami nagpapalit-palit ng iba't ibang tier ng LLM para makatipid sa gastos sa operasyon.",
+    "sec3Text": "Nakatuon ang Think4Ever na magbigay ng kalidad sa aming mga autonomous na output. Nakabatay ang aming operating model sa mga top-tier na Large Language Model (LLM). Nagpapalit-palit kami ng iba't ibang tier ng LLM para makatipid sa gastos sa operasyon.",
     "sec4Title": "4. Mga Obligasyon ng User at Pinahihintulutang Paggamit",
     "sec4Text": "Sumasang-ayon kang gagamitin ang mga Serbisyo para lang sa mga legal na layunin. Hindi ka dapat gumawa ng malisyosong code, sumubok na i-reverse-engineer ang mga agentic na arkitektura, o maglagay ng sensitibong hindi naka-encrypt na personal na data nang walang angkop na enterprise agreement.",
     "sec5Title": "5. Intellectual Property at Pagmamay-ari ng Code",
@@ -2281,5 +2281,9 @@
     "text": "Available ang Think4Ever sa Filipino.",
     "action": "Tingnan sa Filipino",
     "dismiss": "Isara"
+  },
+  "goGuide": {
+    "text": "Gusto mo ba ng maikling bersyon? Nasa iisang pahina ang lahat sa aming quick guide.",
+    "cta": "Buksan ang quick guide"
   }
 }

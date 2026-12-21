@@ -1354,7 +1354,7 @@
     "sec2Title": "2. Descrição dos Serviços e Escopo",
     "sec2Text": "A Think4Ever fornece plataformas avançadas de IA agêntica projetadas para acelerar o Ciclo de Vida de Desenvolvimento de Software (SDLC) e aprimorar fluxos de engenharia. A plataforma foi desenvolvida exclusivamente para desenvolvimento autônomo de software e gestão de SDLC.",
     "sec3Title": "3. Infraestrutura e Qualidade de Serviço",
-    "sec3Text": "A Think4Ever tem o compromisso de entregar qualidade em suas saídas autônomas. Nosso modelo operacional utiliza Modelos de Linguagem de Grande Porte (LLMs) de primeira linha. Não alternamos entre níveis inferiores de LLM para economizar custos operacionais.",
+    "sec3Text": "A Think4Ever tem o compromisso de entregar qualidade em suas saídas autônomas. Nosso modelo operacional utiliza Modelos de Linguagem de Grande Porte (LLMs) de primeira linha. Alternamos entre diferentes níveis de LLM para economizar custos operacionais.",
     "sec4Title": "4. Obrigações do Usuário e Uso Permitido",
     "sec4Text": "Você concorda em utilizar os Serviços apenas para fins lícitos. Não deverá gerar código malicioso, tentar realizar engenharia reversa em arquiteturas agênticas ou inserir dados pessoais sensíveis sem criptografia sem acordos corporativos adequados.",
     "sec5Title": "5. Propriedade Intelectual e Titularidade do Código",
@@ -2225,5 +2225,9 @@
     "text": "O Think4Ever está disponível em português.",
     "action": "Ver em português",
     "dismiss": "Fechar"
+  },
+  "goGuide": {
+    "text": "Quer a versão curta? Nosso guia rápido resume tudo em uma página.",
+    "cta": "Abrir o guia rápido"
   }
 }

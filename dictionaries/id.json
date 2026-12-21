@@ -1354,7 +1354,7 @@
     "sec2Title": "2. Deskripsi Layanan dan Cakupan",
     "sec2Text": "Think4Ever menyediakan platform AI agentic tingkat lanjut yang dirancang untuk mempercepat Software Development Life Cycle (SDLC) dan meningkatkan alur kerja rekayasa. Platform ini dirancang khusus untuk pengembangan perangkat lunak otonom dan manajemen SDLC.",
     "sec3Title": "3. Infrastruktur dan Kualitas Layanan",
-    "sec3Text": "Think4Ever berkomitmen menjaga kualitas hasil otonom kami. Model operasional kami mengandalkan Large Language Models (LLM) papan atas. Kami tidak berpindah ke tingkat LLM yang lebih rendah demi menghemat biaya operasional.",
+    "sec3Text": "Think4Ever berkomitmen menjaga kualitas hasil otonom kami. Model operasional kami mengandalkan Large Language Models (LLM) papan atas. Kami berpindah antar tingkat LLM yang berbeda demi menghemat biaya operasional.",
     "sec4Title": "4. Kewajiban Pengguna dan Penggunaan yang Diizinkan",
     "sec4Text": "Anda setuju untuk menggunakan Layanan hanya untuk tujuan yang sah. Anda tidak boleh menghasilkan kode berbahaya, mencoba merekayasa balik arsitektur agentic, atau memasukkan data pribadi sensitif tanpa enkripsi tanpa perjanjian enterprise yang sesuai.",
     "sec5Title": "5. Kekayaan Intelektual & Kepemilikan Kode",
@@ -2225,5 +2225,9 @@
     "text": "Think4Ever tersedia dalam Bahasa Indonesia.",
     "action": "Lihat dalam Bahasa Indonesia",
     "dismiss": "Tutup"
+  },
+  "goGuide": {
+    "text": "Ingin versi singkatnya? Panduan cepat kami merangkum semuanya dalam satu halaman.",
+    "cta": "Buka panduan cepat"
   }
 }

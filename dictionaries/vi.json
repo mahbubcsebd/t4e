@@ -1354,7 +1354,7 @@
     "sec2Title": "2. Mô tả dịch vụ và phạm vi",
     "sec2Text": "Think4Ever cung cấp các nền tảng AI tự chủ tiên tiến được thiết kế để tăng tốc Vòng đời Phát triển Phần mềm (SDLC) và nâng cao quy trình kỹ thuật. Nền tảng được xây dựng chuyên biệt cho phát triển phần mềm tự chủ và quản lý SDLC.",
     "sec3Title": "3. Hạ tầng và chất lượng dịch vụ",
-    "sec3Text": "Think4Ever cam kết bảo đảm chất lượng cho các kết quả đầu ra tự chủ. Mô hình vận hành của chúng tôi dựa trên các Mô hình Ngôn ngữ Lớn (LLM) hàng đầu. Chúng tôi không chuyển đổi qua lại giữa các hạng LLM khác nhau nhằm cắt giảm chi phí vận hành.",
+    "sec3Text": "Think4Ever cam kết bảo đảm chất lượng cho các kết quả đầu ra tự chủ. Mô hình vận hành của chúng tôi dựa trên các Mô hình Ngôn ngữ Lớn (LLM) hàng đầu. Chúng tôi chuyển đổi qua lại giữa các hạng LLM khác nhau nhằm cắt giảm chi phí vận hành.",
     "sec4Title": "4. Nghĩa vụ người dùng và mục đích sử dụng hợp lệ",
     "sec4Text": "Quý vị đồng ý chỉ sử dụng Dịch vụ cho các mục đích hợp pháp. Quý vị không được tạo mã độc hại, tìm cách dịch ngược kiến trúc agent, hoặc đưa dữ liệu cá nhân nhạy cảm chưa mã hóa vào hệ thống khi chưa có thỏa thuận doanh nghiệp phù hợp.",
     "sec5Title": "5. Sở hữu trí tuệ & quyền sở hữu mã nguồn",
@@ -2225,5 +2225,9 @@
     "text": "Think4Ever có phiên bản tiếng Việt.",
     "action": "Xem bằng tiếng Việt",
     "dismiss": "Đóng"
+  },
+  "goGuide": {
+    "text": "Cần bản tóm tắt? Hướng dẫn nhanh của chúng tôi gói gọn mọi thứ trong một trang.",
+    "cta": "Mở hướng dẫn nhanh"
   }
 }

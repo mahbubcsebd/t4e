@@ -1410,7 +1410,7 @@
     "sec2Title": "2. Perihalan Perkhidmatan dan Skop",
     "sec2Text": "Think4Ever menyediakan platform AI agentik termaju yang direka untuk mempercepat Kitaran Hayat Pembangunan Perisian (SDLC) dan meningkatkan aliran kerja kejuruteraan. Platform ini direka secara eksklusif untuk pembangunan perisian autonomi dan pengurusan SDLC.",
     "sec3Title": "3. Infrastruktur dan Kualiti Perkhidmatan",
-    "sec3Text": "Think4Ever komited untuk menyediakan kualiti dalam output autonomi kami. Model operasi kami bergantung pada Model Bahasa Besar (LLM) peringkat teratas. Kami tidak bertukar antara peringkat LLM yang berbeza untuk menjimatkan kos operasi.",
+    "sec3Text": "Think4Ever komited untuk menyediakan kualiti dalam output autonomi kami. Model operasi kami bergantung pada Model Bahasa Besar (LLM) peringkat teratas. Kami bertukar antara peringkat LLM yang berbeza untuk menjimatkan kos operasi.",
     "sec4Title": "4. Kewajipan Pengguna dan Penggunaan yang Dibenarkan",
     "sec4Text": "Anda bersetuju untuk menggunakan Perkhidmatan hanya untuk tujuan yang sah. Anda tidak boleh menjana kod berniat jahat, cuba melakukan kejuruteraan songsang terhadap seni bina agentik, atau memasukkan data peribadi sensitif yang tidak disulitkan tanpa perjanjian perusahaan yang sewajarnya.",
     "sec5Title": "5. Harta Intelek & Pemilikan Kod",
@@ -2281,5 +2281,9 @@
     "text": "Think4Ever tersedia dalam Bahasa Melayu.",
     "action": "Lihat dalam Bahasa Melayu",
     "dismiss": "Tutup"
+  },
+  "goGuide": {
+    "text": "Mahukan versi ringkas? Panduan pantas kami merumuskan semuanya dalam satu halaman.",
+    "cta": "Buka panduan pantas"
   }
 }
