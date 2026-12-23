@@ -68,8 +68,8 @@ function checkRegistries(lang) {
     .filter((rel) => !importLine.test(read(rel)))
     .map((rel) => `${rel}: no import for ${lang}`);
   if (!exists(`context/lang/${lang}.jsx`)) issues.push(`missing file context/lang/${lang}.jsx`);
-  if (!new RegExp(`\\b${lang}:`).test(read("lib/i18n/providers.js"))) {
-    issues.push(`lib/i18n/providers.js: ${lang} not in LANG_PROVIDERS`);
+  if (!new RegExp(`\\b${lang}:`).test(read("lib/i18n/providers.jsx"))) {
+    issues.push(`lib/i18n/providers.jsx: ${lang} not in LANG_PROVIDER_LOADERS`);
   }
   return issues;
 }
