@@ -74,7 +74,7 @@ hideThumbnail: true
 </figure>
 <figure class="my-8">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-5.jpg" alt="Skærmen Data Sources som designet i think4ever." class="w-full h-auto" />
+<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-5.jpg" alt="Skærmen Data Sources som designet i Think4Ever." class="w-full h-auto" />
 </div>
 <figcaption class="mt-4 text-center text-sm italic text-gray-500">Skærmen Data Sources som designet i Think4Ever.</figcaption>
 </figure>
@@ -84,7 +84,7 @@ hideThumbnail: true
 <section>
 <h2 class="text-2xl font-bold text-gray-900 mb-4">Trin 2: Giv designet videre til Cursor</h2>
 <p>Med designet godkendt lod vi Cursor skrive koden. Cursor læser designet direkte fra Think4Ever over MCP, så intet går tabt i en copy-paste-specifikation. Vores <a href="https://think4ever.com/docs/think_mcp/" target="_blank" rel="noopener noreferrer" class="text-[#1b30a7] hover:underline font-medium">Think MCP-dokumentation</a> forklarer, hvordan man forbinder Claude, Codex og Cursor.</p>
-<p class="mt-4"><strong>Forbind Cursor én gang.</strong> Åbn MCP &amp; Tools i projektet og opret et adgangstoken. Tilføj think4ever-serveren til Cursors MCP-indstillinger, genstart Cursor og tjek, at think4ever-værktøjerne indlæses. Trinene er de samme som i vores vejledning <a href="/da/tutorials/design-in-think-code-in-codex/" class="text-[#1b30a7] hover:underline font-medium">Design i Think, kod i Codex</a>.</p>
+<p class="mt-4"><strong>Forbind Cursor én gang.</strong> Åbn MCP &amp; Tools i projektet og opret et adgangstoken. Tilføj Think4Ever-serveren til Cursors MCP-indstillinger, genstart Cursor og tjek, at Think4Ever-værktøjerne indlæses. Trinene er de samme som i vores vejledning <a href="/da/tutorials/design-in-think-code-in-codex/" class="text-[#1b30a7] hover:underline font-medium">Design i Think, kod i Codex</a>.</p>
 <figure class="my-8">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
 <img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-6.jpg" alt="Think4Ever giver dig opsætningskoden til Cursor. Dit token vises kun én gang." class="w-full h-auto" />
@@ -99,15 +99,15 @@ hideThumbnail: true
 </figure>
 <p class="mt-4"><strong>Kopiér byggeinstruksen.</strong> Klik på Build UI i UI Designs og kopiér instruksen. Den beder agenten hente konceptet, de tekniske krav og skærmdesignene, før den skriver nogen kode.</p>
 <p class="mt-4"><strong>Start i en tom mappe.</strong> Vi åbnede en ny mappe i Cursor, indsatte instruksen og lod Cursor hente designet.</p>
-<p class="mt-4">Derfra byggede Cursor en Node.js- og Express-app med en MySQL-database og en almindelig JavaScript-frontend. Den koblede datakilderne sammen og byggede hver skærm ud fra de godkendte design. Byggeriet kører i Cursor, så det bruger ingen think4ever-credits.</p>
+<p class="mt-4">Derfra byggede Cursor en Node.js- og Express-app med en MySQL-database og en almindelig JavaScript-frontend. Den koblede datakilderne sammen og byggede hver skærm ud fra de godkendte design. Byggeriet kører i Cursor, så det bruger ingen Think4Ever-credits.</p>
 <figure class="my-8">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-8.jpg" alt="Cursor bygger dashboardet ud fra designet i think4ever." class="w-full h-auto" />
+<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-8.jpg" alt="Cursor bygger dashboardet ud fra designet i Think4Ever." class="w-full h-auto" />
 </div>
 <figcaption class="mt-4 text-center text-sm italic text-gray-500">Cursor bygger dashboardet ud fra designet i Think4Ever.</figcaption>
 </figure>
 <h3 class="text-xl font-bold text-gray-900 mb-3 mt-6">At bringe koden tilbage</h3>
-<p>For at holde design og kode i takt forbandt vi projektet til GitHub gennem think4evers versionsstyring. Ét push fra Cursor og ét pull i Think4Ever, og Think4Ever læste koden og kortlagde det, Cursor havde bygget.</p>
+<p>For at holde design og kode i takt forbandt vi projektet til GitHub gennem Think4Evers versionsstyring. Ét push fra Cursor og ét pull i Think4Ever, og Think4Ever læste koden og kortlagde det, Cursor havde bygget.</p>
 <figure class="my-8">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
 <img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-9.jpg" alt="Dashboardets kode på GitHub." class="w-full h-auto" />

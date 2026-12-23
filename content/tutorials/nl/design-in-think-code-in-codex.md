@@ -155,8 +155,8 @@ args = [
 </div>
 
 <ol class="list-decimal pl-6 mt-4 space-y-4" start="4">
-<li>Sla het bestand op en herstart Codex. De think4ever-tools worden geladen in de nieuwe sessie.</li>
-<li>Controleer de verbinding: vraag Codex om zijn think4ever-tools op te sommen of uw actieve project te noemen.</li>
+<li>Sla het bestand op en herstart Codex. De Think4Ever-tools worden geladen in de nieuwe sessie.</li>
+<li>Controleer de verbinding: vraag Codex om zijn Think4Ever-tools op te sommen of uw actieve project te noemen.</li>
 </ol>
 
 <figure class="my-10">
@@ -243,7 +243,7 @@ args = [
 <section>
 <h2 class="text-2xl font-bold text-gray-900 mb-4">Probleemoplossing</h2>
 
-<p class="mt-4"><strong>Codex ziet de think4ever-tools niet.</strong> Herstart Codex nadat u <code>config.toml</code> hebt aangepast. Als de bridge niet wil starten, controleer dan of Node.js en npx zijn geïnstalleerd.</p>
+<p class="mt-4"><strong>Codex ziet de Think4Ever-tools niet.</strong> Herstart Codex nadat u <code>config.toml</code> hebt aangepast. Als de bridge niet wil starten, controleer dan of Node.js en npx zijn geïnstalleerd.</p>
 
 <p class="mt-4"><strong>Authenticatiefouten.</strong> Maak een nieuw token aan in Think4Ever, vervang het oude token in <code>config.toml</code> en herstart Codex. Trek elk blootgesteld token in.</p>
 

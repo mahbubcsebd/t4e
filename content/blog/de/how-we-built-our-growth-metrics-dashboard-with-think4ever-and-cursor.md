@@ -85,7 +85,7 @@ hideThumbnail: true
 <section>
 <h2 class="text-2xl font-bold text-gray-900 mb-4">Schritt 2: Das Design an Cursor übergeben</h2>
 <p>Sobald das Design freigegeben war, ließen wir Cursor den Code schreiben. Cursor liest den Entwurf direkt über MCP aus Think4Ever, sodass bei einer kopierten Spezifikation nichts verloren geht. Unsere <a href="https://think4ever.com/docs/think_mcp/" target="_blank" rel="noopener noreferrer" class="text-[#1b30a7] hover:underline font-medium">Think MCP-Dokumentation</a> erklärt, wie Claude, Codex und Cursor angebunden werden.</p>
-<p class="mt-4"><strong>Cursor einmalig verbinden.</strong> Öffnen Sie im Projekt MCP &amp; Tools und erstellen Sie ein Zugangstoken. Fügen Sie den think4ever-Server zu den MCP-Einstellungen von Cursor hinzu, starten Sie Cursor neu und prüfen Sie, ob die think4ever-Tools geladen sind. Die Schritte entsprechen exakt unserem Tutorial <a href="/de/tutorials/design-in-think-code-in-codex/" class="text-[#1b30a7] hover:underline font-medium">Entwerfen in Think, coden in Codex</a>.</p>
+<p class="mt-4"><strong>Cursor einmalig verbinden.</strong> Öffnen Sie im Projekt MCP &amp; Tools und erstellen Sie ein Zugangstoken. Fügen Sie den Think4Ever-Server zu den MCP-Einstellungen von Cursor hinzu, starten Sie Cursor neu und prüfen Sie, ob die Think4Ever-Tools geladen sind. Die Schritte entsprechen exakt unserem Tutorial <a href="/de/tutorials/design-in-think-code-in-codex/" class="text-[#1b30a7] hover:underline font-medium">Entwerfen in Think, coden in Codex</a>.</p>
 <figure class="my-8">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
 <img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-6.jpg" alt="Think4Ever liefert das Setup-Snippet für Cursor. Ihr Token wird nur einmal angezeigt." class="w-full h-auto" />
@@ -100,12 +100,12 @@ hideThumbnail: true
 </figure>
 <p class="mt-4"><strong>Build-Brief kopieren.</strong> Klicken Sie unter UI Designs auf Build UI und kopieren Sie den Brief. Er weist den Agenten an, vor der ersten Codezeile Konzept, technische Anforderungen und Bildschirmentwürfe zu laden.</p>
 <p class="mt-4"><strong>In einem leeren Ordner starten.</strong> Wir öffneten einen frischen Ordner in Cursor, fügten den Brief ein und ließen Cursor das Design abrufen.</p>
-<p class="mt-4">Daraufhin baute Cursor eine Anwendung mit Node.js und Express, MySQL-Datenbank und schlichtem JavaScript-Frontend. Es band die Datenquellen an und setzte jeden Bildschirm entlang des genehmigten Designs um. Der Build läuft in Cursor und verbraucht daher keine think4ever-Credits.</p>
+<p class="mt-4">Daraufhin baute Cursor eine Anwendung mit Node.js und Express, MySQL-Datenbank und schlichtem JavaScript-Frontend. Es band die Datenquellen an und setzte jeden Bildschirm entlang des genehmigten Designs um. Der Build läuft in Cursor und verbraucht daher keine Think4Ever-Credits.</p>
 <figure class="my-8">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-8.jpg" alt="Cursor baut das Dashboard anhand des think4ever-Entwurfs." class="w-full h-auto" />
+<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-8.jpg" alt="Cursor baut das Dashboard anhand des Think4Ever-Entwurfs." class="w-full h-auto" />
 </div>
-<figcaption class="mt-4 text-center text-sm italic text-gray-500">Cursor baut das Dashboard anhand des think4ever-Entwurfs.</figcaption>
+<figcaption class="mt-4 text-center text-sm italic text-gray-500">Cursor baut das Dashboard anhand des Think4Ever-Entwurfs.</figcaption>
 </figure>
 <h3 class="text-xl font-bold text-gray-900 mb-3 mt-6">Den Code zurückholen</h3>
 <p>Um Design und Code im Gleichschritt zu halten, verbanden wir das Projekt über die Versionskontrolle von Think4Ever mit GitHub. Ein Push aus Cursor und ein Pull in Think4Ever genügten, damit Think4Ever den Code las und abbildete, was Cursor gebaut hatte.</p>

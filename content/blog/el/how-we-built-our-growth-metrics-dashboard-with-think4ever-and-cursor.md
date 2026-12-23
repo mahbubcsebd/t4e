@@ -76,7 +76,7 @@ hideThumbnail: true
 </figure>
 <figure class="my-8">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-5.jpg" alt="Η οθόνη Data Sources όπως σχεδιάστηκε στο think4ever." class="w-full h-auto" />
+<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-5.jpg" alt="Η οθόνη Data Sources όπως σχεδιάστηκε στο Think4Ever." class="w-full h-auto" />
 </div>
 <figcaption class="mt-4 text-center text-sm italic text-gray-500">Η οθόνη Data Sources όπως σχεδιάστηκε στο Think4Ever.</figcaption>
 </figure>
@@ -104,7 +104,7 @@ hideThumbnail: true
 <p class="mt-4">Από εκεί, το Cursor έχτισε μια εφαρμογή Node.js και Express με βάση δεδομένων MySQL και απλό JavaScript frontend. Συνέδεσε τις πηγές δεδομένων και έχτισε κάθε οθόνη με βάση τους εγκεκριμένους σχεδιασμούς. Η κατασκευή τρέχει στο Cursor, οπότε δεν καταναλώνει credits του Think4Ever.</p>
 <figure class="my-8">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-8.jpg" alt="Το Cursor χτίζει το dashboard από τον σχεδιασμό του think4ever." class="w-full h-auto" />
+<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-8.jpg" alt="Το Cursor χτίζει το dashboard από τον σχεδιασμό του Think4Ever." class="w-full h-auto" />
 </div>
 <figcaption class="mt-4 text-center text-sm italic text-gray-500">Το Cursor χτίζει το dashboard από τον σχεδιασμό του Think4Ever.</figcaption>
 </figure>

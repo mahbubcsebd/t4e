@@ -78,7 +78,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 <p>Coding-Agenten sind vollständig durch ihr Kontextfenster begrenzt. Think4Ever speichert den Produktbauplan als dauerhafte, maschinenlesbare Struktur – inklusive Konzepten, Designverträgen, Nutzerflüssen, benannten Geschäftsregeln, ERDs, API-Verträgen, UI-Designs und Rollen-/Zugriffsmatrizen. Da sich jedes Tool in der Umgebung über MCP mit exakt dieser Spezifikation verbindet, gibt es keinen Tool-Lock-in mehr.</p>
 <div class="bg-blue-50/50 border-l-4 border-primary p-4 rounded-r-xl my-4">
 <span class="block text-[10px] font-bold text-primary uppercase tracking-wider mb-1">Standard-Prompt-Muster für Client-Interoperabilität</span>
-<p class="text-sm italic text-gray-700">„Lies zuerst das aktive think4ever-Konzept, bevor du irgendetwas anderes tust, und behandle es als Quelle der Wahrheit für diese Sitzung.“</p>
+<p class="text-sm italic text-gray-700">„Lies zuerst das aktive Think4Ever-Konzept, bevor du irgendetwas anderes tust, und behandle es als Quelle der Wahrheit für diese Sitzung.“</p>
 </div>
 </div>
 
@@ -96,7 +96,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 <p>Der Aufgabenlebenszyklus ist über alle Tools hinweg durchgängig verfügbar. Subagenten können Projektaufgaben nativ aus jeder verbundenen Oberfläche heraus auflisten, übernehmen, aktualisieren und abschließen – so bleibt der Teamstatus exakt synchron, ob ein Entwickler im Terminal oder in einer visuellen IDE arbeitet.</p>
 <div class="bg-blue-50/50 border-l-4 border-primary p-4 rounded-r-xl my-4">
 <span class="block text-[10px] font-bold text-primary uppercase tracking-wider mb-1">Standard-Prompt-Muster für Client-Interoperabilität</span>
-<p class="text-sm italic text-gray-700">„Liste meine offenen think4ever-Aufgaben auf und beginne mit der Aufgabe höchster Priorität.“</p>
+<p class="text-sm italic text-gray-700">„Liste meine offenen Think4Ever-Aufgaben auf und beginne mit der Aufgabe höchster Priorität.“</p>
 </div>
 </div>
 
@@ -105,7 +105,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 <p>Schlagen lokale Test-Suites fehl oder treten während einer Sitzung Laufzeitfehler auf, kontaktiert der ausführende Agent direkt das MCP-Gateway, um einen Issue-Eintrag samt vollständigem Architekturkontext anzulegen. So verpuffen Debugging-Protokolle nicht mehr, sobald der Chat endet.</p>
 <div class="bg-blue-50/50 border-l-4 border-primary p-4 rounded-r-xl my-4">
 <span class="block text-[10px] font-bold text-primary uppercase tracking-wider mb-1">Standard-Prompt-Muster für Client-Interoperabilität</span>
-<p class="text-sm italic text-gray-700">„Erstelle ein think4ever-Issue für diesen fehlgeschlagenen Test mit dem Stack-Trace und deiner Ursachenanalyse.“</p>
+<p class="text-sm italic text-gray-700">„Erstelle ein Think4Ever-Issue für diesen fehlgeschlagenen Test mit dem Stack-Trace und deiner Ursachenanalyse.“</p>
 </div>
 </div>
 
@@ -114,7 +114,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 <p>Führt ein Entwickler ein strukturelles Refactoring durch, aktualisiert der Agent nicht nur lokale Dateien – er aktualisiert auch die zugrunde liegenden Baupläne in Think4Ever. Dokumentation folgt Codeänderungen damit automatisch und dynamisch.</p>
 <div class="bg-blue-50/50 border-l-4 border-primary p-4 rounded-r-xl my-4">
 <span class="block text-[10px] font-bold text-primary uppercase tracking-wider mb-1">Standard-Prompt-Muster für Client-Interoperabilität</span>
-<p class="text-sm italic text-gray-700">„Ich habe das Abrechnungsmodul in zwei Teile aufgeteilt – aktualisiere das think4ever-Konzept und die Anforderungen entsprechend.“</p>
+<p class="text-sm italic text-gray-700">„Ich habe das Abrechnungsmodul in zwei Teile aufgeteilt – aktualisiere das Think4Ever-Konzept und die Anforderungen entsprechend.“</p>
 </div>
 </div>
 

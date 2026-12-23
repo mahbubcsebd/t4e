@@ -86,7 +86,7 @@ hideThumbnail: true
 </figure>
 
 <ol class="list-decimal pl-6 mt-4 space-y-4" start="5">
-<li>Fügen Sie den Befehl in Ihr Terminal oder in Claude Code ein und lassen Sie ihn ausführen. Claude Code bestätigt, dass der think4ever-MCP-Server hinzugefügt und verbunden ist.</li>
+<li>Fügen Sie den Befehl in Ihr Terminal oder in Claude Code ein und lassen Sie ihn ausführen. Claude Code bestätigt, dass der Think4Ever-MCP-Server hinzugefügt und verbunden ist.</li>
 </ol>
 
 <figure class="my-10">

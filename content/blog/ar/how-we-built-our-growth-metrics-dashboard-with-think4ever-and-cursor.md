@@ -74,7 +74,7 @@ hideThumbnail: true
 </figure>
 <figure class="my-8">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-5.jpg" alt="شاشة مصادر البيانات كما صُمّمت في think4ever." class="w-full h-auto" />
+<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-5.jpg" alt="شاشة مصادر البيانات كما صُمّمت في Think4Ever." class="w-full h-auto" />
 </div>
 <figcaption class="mt-4 text-center text-sm italic text-gray-500">شاشة مصادر البيانات كما صُمّمت في Think4Ever.</figcaption>
 </figure>
@@ -102,7 +102,7 @@ hideThumbnail: true
 <p class="mt-4">ومن هناك، بنى Cursor تطبيق Node.js وExpress مع قاعدة بيانات MySQL وواجهة أمامية بـ JavaScript الخالصة. وربط مصادر البيانات وبنى كل شاشة وفق التصاميم المعتمدة. ونظرًا لأن البناء يجري داخل Cursor، فإنه لا يستهلك أي رصيد من Think4Ever.</p>
 <figure class="my-8">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-8.jpg" alt="Cursor يبني لوحة التحكم انطلاقًا من تصميم think4ever." class="w-full h-auto" />
+<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-8.jpg" alt="Cursor يبني لوحة التحكم انطلاقًا من تصميم Think4Ever." class="w-full h-auto" />
 </div>
 <figcaption class="mt-4 text-center text-sm italic text-gray-500">Cursor يبني لوحة التحكم انطلاقًا من تصميم Think4Ever.</figcaption>
 </figure>

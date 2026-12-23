@@ -76,7 +76,7 @@ hideThumbnail: true
 </figure>
 <figure class="my-8">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-5.jpg" alt="Skrin Data Sources seperti yang direka dalam think4ever." class="w-full h-auto" />
+<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-5.jpg" alt="Skrin Data Sources seperti yang direka dalam Think4Ever." class="w-full h-auto" />
 </div>
 <figcaption class="mt-4 text-center text-sm italic text-gray-500">Skrin Data Sources seperti yang direka dalam Think4Ever.</figcaption>
 </figure>
@@ -104,7 +104,7 @@ hideThumbnail: true
 <p class="mt-4">Dari situ, Cursor membina aplikasi Node.js dan Express dengan pangkalan data MySQL dan frontend JavaScript biasa. Ia menyambungkan sumber data dan membina setiap skrin berdasarkan reka bentuk yang diluluskan. Pembinaan berjalan dalam Cursor, jadi ia tidak menggunakan kredit Think4Ever.</p>
 <figure class="my-8">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-8.jpg" alt="Cursor membina papan pemuka daripada reka bentuk think4ever." class="w-full h-auto" />
+<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-8.jpg" alt="Cursor membina papan pemuka daripada reka bentuk Think4Ever." class="w-full h-auto" />
 </div>
 <figcaption class="mt-4 text-center text-sm italic text-gray-500">Cursor membina papan pemuka daripada reka bentuk Think4Ever.</figcaption>
 </figure>

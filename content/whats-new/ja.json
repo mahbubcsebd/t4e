@@ -321,12 +321,12 @@
       "year": 2026,
       "count": 13,
       "title": "お使いのツールに開かれたプラットフォーム",
-      "summary": "AIコーディングツールからthink4everクラウド上でアプリを構築・実行できるようになり、デスクトップアプリはWeb版とほぼ同等の機能を網羅、レポートも整ったビジネス文書品質になりました。",
+      "summary": "AIコーディングツールからThink4Everクラウド上でアプリを構築・実行できるようになり、デスクトップアプリはWeb版とほぼ同等の機能を網羅、レポートも整ったビジネス文書品質になりました。",
       "features": [
         {
           "category": "Connect",
           "title": "コーディングツールから構築と実行",
-          "description": "Claude Code、Cursor、またはCodexからファイルの書き込み、パッケージのインストール、アプリの起動、ログの確認、think4everクラウドへの公開まで行えます。",
+          "description": "Claude Code、Cursor、またはCodexからファイルの書き込み、パッケージのインストール、アプリの起動、ログの確認、Think4Everクラウドへの公開まで行えます。",
           "links": [
             "mcp",
             "tClaude",
@@ -447,7 +447,7 @@
         {
           "category": "Build",
           "title": "ワンクリックで検出事項を修正",
-          "description": "指摘事項をthink4everエージェントに任せるか、Claude Code、Cursor、Codex向けの修正依頼をコピーできます。レビューのPDFダウンロードにも対応します。",
+          "description": "指摘事項をThink4Everエージェントに任せるか、Claude Code、Cursor、Codex向けの修正依頼をコピーできます。レビューのPDFダウンロードにも対応します。",
           "links": [
             "hard"
           ]
@@ -639,7 +639,7 @@
         {
           "category": "Build",
           "title": "Think4Everまたはお好みのツールで構築",
-          "description": "Buildボタンを押して、think4everエージェントか、設計を直接読み取るClaude Code、Cursor、Codexなど他6つのツールを選べます。",
+          "description": "Buildボタンを押して、Think4Everエージェントか、設計を直接読み取るClaude Code、Cursor、Codexなど他6つのツールを選べます。",
           "links": [
             "mcp",
             "bOneSpec"
@@ -756,7 +756,7 @@
         },
         {
           "category": "App",
-          "title": "Windows・Android向けthink4everアプリ",
+          "title": "Windows・Android向けThink4Everアプリ",
           "description": "プロジェクト、コンセプトキャンバス、要件、UIプレビュー、Sidekick、開発者ワークスペースをネイティブアプリで提供します。",
           "links": [
             "apps"

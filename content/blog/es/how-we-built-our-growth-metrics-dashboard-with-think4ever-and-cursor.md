@@ -75,7 +75,7 @@ hideThumbnail: true
 </figure>
 <figure class="my-8">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-5.jpg" alt="La pantalla Data Sources tal como se diseñó en think4ever." class="w-full h-auto" />
+<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-5.jpg" alt="La pantalla Data Sources tal como se diseñó en Think4Ever." class="w-full h-auto" />
 </div>
 <figcaption class="mt-4 text-center text-sm italic text-gray-500">La pantalla Data Sources tal como se diseñó en Think4Ever.</figcaption>
 </figure>
@@ -103,7 +103,7 @@ hideThumbnail: true
 <p class="mt-4">A partir de ahí, Cursor construyó una aplicación Node.js y Express con una base de datos MySQL y un frontend en JavaScript puro. Conectó las fuentes de datos y construyó cada pantalla según los diseños aprobados. La construcción se ejecuta en Cursor, por lo que no consume créditos de Think4Ever.</p>
 <figure class="my-8">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-8.jpg" alt="Cursor construyendo el panel a partir del diseño de think4ever." class="w-full h-auto" />
+<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-8.jpg" alt="Cursor construyendo el panel a partir del diseño de Think4Ever." class="w-full h-auto" />
 </div>
 <figcaption class="mt-4 text-center text-sm italic text-gray-500">Cursor construyendo el panel a partir del diseño de Think4Ever.</figcaption>
 </figure>

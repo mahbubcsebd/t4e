@@ -155,8 +155,8 @@ args = [
 </div>
 
 <ol class="list-decimal pl-6 mt-4 space-y-4" start="4">
-<li>Tallentakaa tiedosto ja käynnistäkää Codex uudelleen. think4ever-työkalut latautuvat uudessa istunnossa.</li>
-<li>Tarkistakaa yhteys: pyytäkää Codexia listaamaan think4ever-työkalunsa tai nimeämään aktiivisen projektinne.</li>
+<li>Tallentakaa tiedosto ja käynnistäkää Codex uudelleen. Think4Ever-työkalut latautuvat uudessa istunnossa.</li>
+<li>Tarkistakaa yhteys: pyytäkää Codexia listaamaan Think4Ever-työkalunsa tai nimeämään aktiivisen projektinne.</li>
 </ol>
 
 <figure class="my-10">
@@ -243,7 +243,7 @@ args = [
 <section>
 <h2 class="text-2xl font-bold text-gray-900 mb-4">Vianmääritys</h2>
 
-<p class="mt-4"><strong>Codex ei näe think4ever-työkaluja.</strong> Käynnistäkää Codex uudelleen <code>config.toml</code>-tiedoston muokkaamisen jälkeen. Jos silta ei käynnisty, tarkistakaa että Node.js ja npx on asennettu.</p>
+<p class="mt-4"><strong>Codex ei näe Think4Ever-työkaluja.</strong> Käynnistäkää Codex uudelleen <code>config.toml</code>-tiedoston muokkaamisen jälkeen. Jos silta ei käynnisty, tarkistakaa että Node.js ja npx on asennettu.</p>
 
 <p class="mt-4"><strong>Todennusvirheet.</strong> Luokaa uusi tunniste Think4Everissä, korvatkaa vanha <code>config.toml</code>-tiedostossa ja käynnistäkää Codex uudelleen. Kumotkaa kaikki paljastuneet tunnisteet.</p>
 

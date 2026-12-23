@@ -42,7 +42,7 @@ hideThumbnail: true
 <section>
 <h2 class="text-2xl font-bold text-gray-900 mb-4">Dizajn je harness</h2>
 <p>To je najjači argument za prvo dizajniranje. Bez dizajna agentno kodiranje je ad hoc: agent izmišlja ekrane, podatke i tijekove usput i nitko ne može reći što nedostaje, jer ništa ne definira što bi trebalo biti tu.</p>
-<p class="mt-4">S dizajnom u think4everu „gotovo” ima definiciju. No predaja dizajna agentu daje mu samo kontekst. Harnessu treba i povratna petlja koja mjeri kod prema dizajnu i vraća praznine natrag. To dodaje Gap Analysis.</p>
+<p class="mt-4">S dizajnom u Think4Everu „gotovo” ima definiciju. No predaja dizajna agentu daje mu samo kontekst. Harnessu treba i povratna petlja koja mjeri kod prema dizajnu i vraća praznine natrag. To dodaje Gap Analysis.</p>
 </section>
 
 <section>
@@ -60,7 +60,7 @@ hideThumbnail: true
 <h2 class="text-2xl font-bold text-gray-900 mb-4">Zatvorena petlja</h2>
 <p class="rounded-xl bg-[#eaf1ff] px-5 py-4 text-center text-sm font-bold text-[#1b30a7] md:text-base">Dizajn &rarr; Izrada &rarr; Povratak koda &rarr; Gap Analysis &rarr; Zadaci &rarr; Popravak &rarr; Ponovna provjera</p>
 <ol class="list-decimal pl-6 mt-6 space-y-3">
-<li><strong>Dizajn u think4everu:</strong> koncept, tijekovi, podaci, pravila i UI ekrani.</li>
+<li><strong>Dizajn u Think4Everu:</strong> koncept, tijekovi, podaci, pravila i UI ekrani.</li>
 <li><strong>Izrada</strong> uz Claude Code putem MCP-a ili uz Cursor, Codex ili Think4Ever agente.</li>
 <li><strong>Vratite kod</strong> u Think4Ever i pokrenite Gap Analysis prema dizajnu.</li>
 <li><strong>Izradite popis zadataka</strong> iz nalaza.</li>
@@ -72,7 +72,7 @@ hideThumbnail: true
 
 <section>
 <h2 class="text-2xl font-bold text-gray-900 mb-4">U praksi: stvaran projekt kroz ciklus</h2>
-<p>Ekrani u nastavku potječu iz stvarnog korisničkog projekta, ERP-a za proizvodnju osmišljenog u think4everu i kodiranog Claude Codeom putem MCP-a, koji prolazi kroz ovaj ciklus. Podaci po kojima se može prepoznati su zamućeni.</p>
+<p>Ekrani u nastavku potječu iz stvarnog korisničkog projekta, ERP-a za proizvodnju osmišljenog u Think4Everu i kodiranog Claude Codeom putem MCP-a, koji prolazi kroz ovaj ciklus. Podaci po kojima se može prepoznati su zamućeni.</p>
 <div class="overflow-x-auto my-8">
 <table class="w-full text-sm text-left border border-gray-200 rounded-lg shadow-sm">
 <thead class="bg-[#eaf1ff] text-[#1b30a7]"><tr><th class="py-3 px-4 font-bold border-b border-gray-200">Faza</th><th class="py-3 px-4 font-bold border-b border-gray-200">Prva analiza</th><th class="py-3 px-4 font-bold border-b border-gray-200">Nakon zatvaranja praznina</th></tr></thead>
@@ -84,7 +84,7 @@ hideThumbnail: true
 </div>
 <figure class="my-8">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/blog/the-silent-failure-of-agentic-coding/the-silent-failure-of-agentic-coding-1.jpg" alt="Gap Analysis u think4everu: svaka analiza čuva se po datumu i fazi, s ocjenom za svaki dio dizajna." class="w-full h-auto" />
+<img src="/images/blog/the-silent-failure-of-agentic-coding/the-silent-failure-of-agentic-coding-1.jpg" alt="Gap Analysis u Think4Everu: svaka analiza čuva se po datumu i fazi, s ocjenom za svaki dio dizajna." class="w-full h-auto" />
 </div>
 <figcaption class="mt-4 text-center text-sm italic text-gray-500">Svaka analiza čuva se po datumu i fazi: Faza 3 prešla je s 8 % na 87 % pa na 95 %, a Faza 2 sa 72 % na 94 %.</figcaption>
 </figure>

@@ -43,7 +43,7 @@ hideThumbnail: true
 <section>
 <h2 class="text-2xl font-bold text-gray-900 mb-4">Դիզայնը հարմարանքն է</h2>
 <p>Սա նախ նախագծելու ամենաուժեղ փաստարկն է։ Առանց դիզայնի գործակալային կոդավորումը ժամանակավոր է. գործակալը ճանապարհին հորինում է էկրաններ, տվյալներ և հոսքեր, և ոչ ոք չի կարող ասել, թե ինչ է պակասում, քանի որ ոչինչ չի սահմանում, թե ինչ պետք է լինի այնտեղ։</p>
-<p class="mt-4">think4ever-ում դիզայնի դեպքում «ավարտված»-ն ունի սահմանում։ Բայց դիզայնը գործակալին հանձնելը նրան միայն կոնտեքստ է տալիս։ Հարմարանքին պետք է նաև հետադարձ կապի օղակ, որը չափում է կոդը դիզայնի դեմ և ուղարկում է բացերը հետ։ Դա է, ինչ ավելացնում է Gap Analysis-ը։</p>
+<p class="mt-4">Think4Ever-ում դիզայնի դեպքում «ավարտված»-ն ունի սահմանում։ Բայց դիզայնը գործակալին հանձնելը նրան միայն կոնտեքստ է տալիս։ Հարմարանքին պետք է նաև հետադարձ կապի օղակ, որը չափում է կոդը դիզայնի դեմ և ուղարկում է բացերը հետ։ Դա է, ինչ ավելացնում է Gap Analysis-ը։</p>
 </section>
 
 <section>
@@ -61,7 +61,7 @@ hideThumbnail: true
 <h2 class="text-2xl font-bold text-gray-900 mb-4">Փակ օղակը</h2>
 <p class="rounded-xl bg-[#eaf1ff] px-5 py-4 text-center text-sm font-bold text-[#1b30a7] md:text-base">Դիզայն &rarr; Կառուցում &rarr; Կոդը հետ բերել &rarr; Gap Analysis &rarr; Առաջադրանքներ &rarr; Ուղղում &rarr; Նորից ստուգել</p>
 <ol class="list-decimal pl-6 mt-6 space-y-3">
-<li><strong>Նախագծեք think4ever-ում.</strong> concept, հոսքեր, տվյալներ, կանոններ և UI էկրաններ։</li>
+<li><strong>Նախագծեք Think4Ever-ում.</strong> concept, հոսքեր, տվյալներ, կանոններ և UI էկրաններ։</li>
 <li><strong>Կառուցեք</strong> Claude Code-ով՝ MCP-ի վրա, կամ Cursor-ով, Codex-ով կամ Think4Ever գործակալներով։</li>
 <li><strong>Կոդը հետ բերեք</strong> Think4Ever և գործարկեք Gap Analysis-ը դիզայնի դեմ։</li>
 <li><strong>Ստեղծեք առաջադրանքների ցանկը</strong> գտածոներից։</li>
@@ -73,7 +73,7 @@ hideThumbnail: true
 
 <section>
 <h2 class="text-2xl font-bold text-gray-900 mb-4">Գործնականում. իրական նախագիծ՝ ցիկլի միջով</h2>
-<p>Ստորև էկրանները վերցված են իրական հաճախորդային նախագծից՝ արտադրական ERP, նախագծված think4ever-ում և կոդավորված Claude Code-ով MCP-ի վրա, որն անցնում է այս ցիկլը։ Նույնացնող տվյալները լղոզված են։</p>
+<p>Ստորև էկրանները վերցված են իրական հաճախորդային նախագծից՝ արտադրական ERP, նախագծված Think4Ever-ում և կոդավորված Claude Code-ով MCP-ի վրա, որն անցնում է այս ցիկլը։ Նույնացնող տվյալները լղոզված են։</p>
 <div class="overflow-x-auto my-8">
 <table class="w-full text-sm text-left border border-gray-200 rounded-lg shadow-sm">
 <thead class="bg-[#eaf1ff] text-[#1b30a7]"><tr><th class="py-3 px-4 font-bold border-b border-gray-200">Փուլ</th><th class="py-3 px-4 font-bold border-b border-gray-200">Առաջին վերլուծություն</th><th class="py-3 px-4 font-bold border-b border-gray-200">Բացերը փակելուց հետո</th></tr></thead>
@@ -85,7 +85,7 @@ hideThumbnail: true
 </div>
 <figure class="my-8">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/blog/the-silent-failure-of-agentic-coding/the-silent-failure-of-agentic-coding-1.jpg" alt="Gap Analysis think4ever-ում. յուրաքանչյուր վերլուծություն պահվում է ըստ ամսաթվի և փուլի՝ դիզայնի յուրաքանչյուր մասի գնահատականով։" class="w-full h-auto" />
+<img src="/images/blog/the-silent-failure-of-agentic-coding/the-silent-failure-of-agentic-coding-1.jpg" alt="Gap Analysis Think4Ever-ում. յուրաքանչյուր վերլուծություն պահվում է ըստ ամսաթվի և փուլի՝ դիզայնի յուրաքանչյուր մասի գնահատականով։" class="w-full h-auto" />
 </div>
 <figcaption class="mt-4 text-center text-sm italic text-gray-500">Յուրաքանչյուր վերլուծություն պահվում է ըստ ամսաթվի և փուլի. Փուլ 3-ը 8%-ից դարձավ 87%, ապա 95%, իսկ Փուլ 2-ը՝ 72%-ից 94%։</figcaption>
 </figure>
@@ -119,7 +119,7 @@ hideThumbnail: true
 <li><a href="/hy/tutorials/how-to-design-in-think/" class="text-[#1b30a7] hover:underline font-medium">Ուսումնական նյութ. նախագծեք Think-ում, կոդավորեք Claude-ով</a>. միացրեք Claude Code-ը Ձեր Think4Ever դիզայնին MCP-ով</li>
 <li><a href="https://think4ever.com/docs/mcp_claude_code/" target="_blank" rel="noopener noreferrer" class="text-[#1b30a7] hover:underline font-medium">Think MCP Claude Code-ի հետ</a>. կարգավորում և գործիքներ</li>
 <li><a href="/hy/blog/white-paper-think-design-redefining-the-ai-coding-harness-for-enterprise-software-development/" class="text-[#1b30a7] hover:underline font-medium">White paper. Think Design, AI կոդավորման հարմարանքի վերաիմաստավորում</a>. ինչու է դիզայնը հարմարանքը</li>
-<li><a href="/hy/blog/architecture-first-agentic-development-with-think4ever/" class="text-[#1b30a7] hover:underline font-medium">Ճարտարապետությունը առաջին տեղում՝ գործակալային մշակում think4ever-ով</a></li>
+<li><a href="/hy/blog/architecture-first-agentic-development-with-think4ever/" class="text-[#1b30a7] hover:underline font-medium">Ճարտարապետությունը առաջին տեղում՝ գործակալային մշակում Think4Ever-ով</a></li>
 <li><a href="/hy/tutorials/design-artifacts-guide/" class="text-[#1b30a7] hover:underline font-medium">Blueprint-ը գործի դրեք</a>. Think4Ever դիզայնի արտեֆակտների օգտագործումը SDLC-ի ողջ ընթացքում</li>
 </ul>
 </section>

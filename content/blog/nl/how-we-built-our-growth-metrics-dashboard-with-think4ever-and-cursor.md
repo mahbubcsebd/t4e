@@ -74,7 +74,7 @@ hideThumbnail: true
 </figure>
 <figure class="my-8">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-5.jpg" alt="Het scherm Data Sources zoals ontworpen in think4ever." class="w-full h-auto" />
+<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-5.jpg" alt="Het scherm Data Sources zoals ontworpen in Think4Ever." class="w-full h-auto" />
 </div>
 <figcaption class="mt-4 text-center text-sm italic text-gray-500">Het scherm Data Sources zoals ontworpen in Think4Ever.</figcaption>
 </figure>
@@ -84,7 +84,7 @@ hideThumbnail: true
 <section>
 <h2 class="text-2xl font-bold text-gray-900 mb-4">Stap 2: Geef het ontwerp aan Cursor</h2>
 <p>Met het ontwerp goedgekeurd lieten we Cursor de code schrijven. Cursor leest het ontwerp rechtstreeks uit Think4Ever via MCP, zodat niets verloren gaat in gekopieerde specificaties. Onze <a href="https://think4ever.com/docs/think_mcp/" target="_blank" rel="noopener noreferrer" class="text-[#1b30a7] hover:underline font-medium">Think MCP-documentatie</a> legt uit hoe u Claude, Codex en Cursor koppelt.</p>
-<p class="mt-4"><strong>Koppel Cursor één keer.</strong> Open in het project MCP &amp; Tools en maak een toegangstoken aan. Voeg de think4ever-server toe aan de MCP-instellingen van Cursor, herstart Cursor en controleer of de think4ever-tools zijn geladen. De stappen zijn identiek aan onze handleiding <a href="/nl/tutorials/design-in-think-code-in-codex/" class="text-[#1b30a7] hover:underline font-medium">Ontwerpen in Think, coderen in Codex</a>.</p>
+<p class="mt-4"><strong>Koppel Cursor één keer.</strong> Open in het project MCP &amp; Tools en maak een toegangstoken aan. Voeg de Think4Ever-server toe aan de MCP-instellingen van Cursor, herstart Cursor en controleer of de Think4Ever-tools zijn geladen. De stappen zijn identiek aan onze handleiding <a href="/nl/tutorials/design-in-think-code-in-codex/" class="text-[#1b30a7] hover:underline font-medium">Ontwerpen in Think, coderen in Codex</a>.</p>
 <figure class="my-8">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
 <img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-6.jpg" alt="Think4Ever levert het installatiefragment voor Cursor. Uw token wordt maar één keer getoond." class="w-full h-auto" />
@@ -99,12 +99,12 @@ hideThumbnail: true
 </figure>
 <p class="mt-4"><strong>Kopieer de bouwopdracht.</strong> Klik in UI Designs op Build UI en kopieer de opdracht. Die instrueert de agent om concept, technische eisen en schermontwerpen op te halen voordat hij code schrijft.</p>
 <p class="mt-4"><strong>Begin in een lege map.</strong> We openden een schone map in Cursor, plakten de bouwopdracht en lieten Cursor het ontwerp ophalen.</p>
-<p class="mt-4">Vervolgens bouwde Cursor een Node.js- en Express-app met een MySQL-database en een frontend in reguliere JavaScript. Het koppelde de databronnen en bouwde elk scherm volgens de goedgekeurde ontwerpen. Omdat Cursor lokaal bouwt, verbruikt dit geen think4ever-credits.</p>
+<p class="mt-4">Vervolgens bouwde Cursor een Node.js- en Express-app met een MySQL-database en een frontend in reguliere JavaScript. Het koppelde de databronnen en bouwde elk scherm volgens de goedgekeurde ontwerpen. Omdat Cursor lokaal bouwt, verbruikt dit geen Think4Ever-credits.</p>
 <figure class="my-8">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-8.jpg" alt="Cursor bouwt het dashboard vanuit het think4ever-ontwerp." class="w-full h-auto" />
+<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-8.jpg" alt="Cursor bouwt het dashboard vanuit het Think4Ever-ontwerp." class="w-full h-auto" />
 </div>
-<figcaption class="mt-4 text-center text-sm italic text-gray-500">Cursor bouwt het dashboard vanuit het think4ever-ontwerp.</figcaption>
+<figcaption class="mt-4 text-center text-sm italic text-gray-500">Cursor bouwt het dashboard vanuit het Think4Ever-ontwerp.</figcaption>
 </figure>
 <h3 class="text-xl font-bold text-gray-900 mb-3 mt-6">De code terugbrengen</h3>
 <p>Om ontwerp en code op één lijn te houden, koppelden we het project via het versiebeheer van Think4Ever aan GitHub. Eén push vanuit Cursor en één pull in Think4Ever, waarna Think4Ever de code las en in kaart bracht wat Cursor had gebouwd.</p>

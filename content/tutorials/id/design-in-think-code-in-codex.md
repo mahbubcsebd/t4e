@@ -156,7 +156,7 @@ args = [
 
 <ol class="list-decimal pl-6 mt-4 space-y-4" start="4">
 <li>Simpan berkas dan mulai ulang Codex. Alat Think4Ever akan dimuat pada sesi baru.</li>
-<li>Periksa koneksinya: minta Codex mencantumkan alat think4ever-nya, atau menyebutkan nama proyek aktif Anda.</li>
+<li>Periksa koneksinya: minta Codex mencantumkan alat Think4Ever-nya, atau menyebutkan nama proyek aktif Anda.</li>
 </ol>
 
 <figure class="my-10">

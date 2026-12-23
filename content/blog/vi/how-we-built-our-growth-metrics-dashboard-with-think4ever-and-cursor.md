@@ -74,7 +74,7 @@ hideThumbnail: true
 </figure>
 <figure class="my-8">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-5.jpg" alt="Màn hình Data Sources (Nguồn dữ liệu) như đã thiết kế trong think4ever." class="w-full h-auto" />
+<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-5.jpg" alt="Màn hình Data Sources (Nguồn dữ liệu) như đã thiết kế trong Think4Ever." class="w-full h-auto" />
 </div>
 <figcaption class="mt-4 text-center text-sm italic text-gray-500">Màn hình Data Sources (Nguồn dữ liệu) như đã thiết kế trong Think4Ever.</figcaption>
 </figure>
@@ -102,7 +102,7 @@ hideThumbnail: true
 <p class="mt-4">Từ đó, Cursor xây dựng ứng dụng Node.js và Express với cơ sở dữ liệu MySQL cùng giao diện front-end bằng JavaScript thuần. Nó kết nối đầy đủ các nguồn dữ liệu và dựng từng màn hình bám sát các thiết kế đã phê duyệt. Quá trình xây dựng chạy trong Cursor nên không tiêu tốn credit Think4Ever nào.</p>
 <figure class="my-8">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-8.jpg" alt="Cursor đang xây dựng bảng điều khiển từ bản thiết kế think4ever." class="w-full h-auto" />
+<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-8.jpg" alt="Cursor đang xây dựng bảng điều khiển từ bản thiết kế Think4Ever." class="w-full h-auto" />
 </div>
 <figcaption class="mt-4 text-center text-sm italic text-gray-500">Cursor đang xây dựng bảng điều khiển từ bản thiết kế Think4Ever.</figcaption>
 </figure>

@@ -155,8 +155,8 @@ args = [
 </div>
 
 <ol class="list-decimal pl-6 mt-4 space-y-4" start="4">
-<li>Spara filen och starta om Codex. think4ever-verktygen läses in i den nya sessionen.</li>
-<li>Kontrollera anslutningen: be Codex att lista sina think4ever-verktyg eller att ange namnet på ditt aktiva projekt.</li>
+<li>Spara filen och starta om Codex. Think4Ever-verktygen läses in i den nya sessionen.</li>
+<li>Kontrollera anslutningen: be Codex att lista sina Think4Ever-verktyg eller att ange namnet på ditt aktiva projekt.</li>
 </ol>
 
 <figure class="my-10">
@@ -243,7 +243,7 @@ args = [
 <section>
 <h2 class="text-2xl font-bold text-gray-900 mb-4">Felsökning</h2>
 
-<p class="mt-4"><strong>Codex ser inte think4ever-verktygen.</strong> Starta om Codex efter att du har ändrat <code>config.toml</code>. Om bryggan inte startar kontrollerar du att Node.js och npx är installerade.</p>
+<p class="mt-4"><strong>Codex ser inte Think4Ever-verktygen.</strong> Starta om Codex efter att du har ändrat <code>config.toml</code>. Om bryggan inte startar kontrollerar du att Node.js och npx är installerade.</p>
 
 <p class="mt-4"><strong>Autentiseringsfel.</strong> Skapa ett nytt token i Think4Ever, byt ut det gamla i <code>config.toml</code> och starta om Codex. Återkalla alla token som kan ha exponerats.</p>
 

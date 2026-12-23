@@ -1,8 +1,8 @@
 ---
 title: "Think4Ever ও Cursor দিয়ে আমরা কীভাবে আমাদের গ্রোথ মেট্রিক্স ড্যাশবোর্ড তৈরি করলাম"
 seoTitle: 'Think4Ever ও Cursor দিয়ে আমাদের গ্রোথ ড্যাশবোর্ড'
-description: "think4ever-এ সিস্টেম ডিজাইন করুন, Cursor-কে একটি বিল্ড ব্রিফ দিন এবং ফলাফল ডিজাইনের সঙ্গে মিলিয়ে দেখুন। দুই দিনে আমাদের অভ্যন্তরীণ গ্রোথ মেট্রিক্স ড্যাশবোর্ড এভাবেই তৈরি হয়েছে।"
-seoDescription: 'think4ever-এ সিস্টেম ডিজাইন করুন, Cursor-কে বিল্ড ব্রিফ দিন, ফলাফল ডিজাইনের সঙ্গে মেলান। দুই দিনে আমাদের গ্রোথ মেট্রিক্স ড্যাশবোর্ড এভাবেই তৈরি।'
+description: "Think4Ever-এ সিস্টেম ডিজাইন করুন, Cursor-কে একটি বিল্ড ব্রিফ দিন এবং ফলাফল ডিজাইনের সঙ্গে মিলিয়ে দেখুন। দুই দিনে আমাদের অভ্যন্তরীণ গ্রোথ মেট্রিক্স ড্যাশবোর্ড এভাবেই তৈরি হয়েছে।"
+seoDescription: 'Think4Ever-এ সিস্টেম ডিজাইন করুন, Cursor-কে বিল্ড ব্রিফ দিন, ফলাফল ডিজাইনের সঙ্গে মেলান। দুই দিনে আমাদের গ্রোথ মেট্রিক্স ড্যাশবোর্ড এভাবেই তৈরি।'
 date: "17 নভেম্বর, 2026"
 readTime: "8 মিনিটের পড়া"
 category: "প্রোডাক্ট"
@@ -13,7 +13,7 @@ hideThumbnail: true
 
 <div class="space-y-8 text-gray-600">
 <section>
-<p>think4ever-এর প্রতিটি অভ্যন্তরীণ টুল শুরু হয় think4ever-এ একটি ডিজাইন হিসেবে এবং শেষ হয় একটি AI কোডিং এজেন্টের লেখা কোড হিসেবে। আমরা think4ever-এ সিস্টেম ডিজাইন করি, তারপর কাজের উপযোগী এজেন্টকে একটি বিল্ড ব্রিফ দিই: Codex, Claude, অথবা এই লেখায়, Cursor।</p>
+<p>Think4Ever-এর প্রতিটি অভ্যন্তরীণ টুল শুরু হয় Think4Ever-এ একটি ডিজাইন হিসেবে এবং শেষ হয় একটি AI কোডিং এজেন্টের লেখা কোড হিসেবে। আমরা Think4Ever-এ সিস্টেম ডিজাইন করি, তারপর কাজের উপযোগী এজেন্টকে একটি বিল্ড ব্রিফ দিই: Codex, Claude, অথবা এই লেখায়, Cursor।</p>
 <p class="mt-4">এখানে একটি বাস্তব উদাহরণ: আমাদের লিডারশিপ টিম Think4Ever কীভাবে বাড়ছে তা দেখতে যে ড্যাশবোর্ড ব্যবহার করে। এটি আমাদের <a href="/bn/tutorials/design-in-think-code-in-codex/" class="text-[#1b30a7] hover:underline font-medium">Think-এ ডিজাইন, Codex-এ কোড</a> টিউটোরিয়ালের একই প্যাটার্ন অনুসরণ করে, শুধু কোড লিখেছে Cursor।</p>
 <figure class="my-8">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
@@ -47,8 +47,8 @@ hideThumbnail: true
 </section>
 
 <section>
-<h2 class="text-2xl font-bold text-gray-900 mb-4">ধাপ 1: think4ever-এ ডিজাইন করুন</h2>
-<p>আমরা কোড এডিটরে শুরু করিনি। শুরু করেছি think4ever-এ, Design from intent দিয়ে।</p>
+<h2 class="text-2xl font-bold text-gray-900 mb-4">ধাপ 1: Think4Ever-এ ডিজাইন করুন</h2>
+<p>আমরা কোড এডিটরে শুরু করিনি। শুরু করেছি Think4Ever-এ, Design from intent দিয়ে।</p>
 <ol class="list-decimal pl-6 mt-4 space-y-3">
 <li><strong>লক্ষ্য বর্ণনা করুন।</strong> আমরা যে মেট্রিক চাই, সেগুলোকে কীভাবে সেকশনে ভাগ করব, কারা ড্যাশবোর্ড ব্যবহার করবে এবং "সম্পন্ন" দেখতে কেমন, তা লিখে রেখেছি।</li>
 <li><strong>বড় সিদ্ধান্তগুলো আগে ঠিক করুন।</strong> Think4Ever শুরুতেই খোলা প্রশ্নগুলো তুলেছে: ডেটা কত ঘন ঘন রিফ্রেশ হবে, কোন ডাটাবেস ব্যবহার করব, অ্যাক্টিভ ইউজার কীভাবে সংজ্ঞায়িত হবে এবং প্রতিটি ডেটা সোর্স কীভাবে যুক্ত হবে।</li>
@@ -64,9 +64,9 @@ hideThumbnail: true
 </figure>
 <figure class="my-8">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-3.jpg" alt="think4ever-এ ব্লুপ্রিন্ট: ড্যাশবোর্ডের প্রতিটি স্ক্রিন ও ব্লক।" class="w-full h-auto" />
+<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-3.jpg" alt="Think4Ever-এ ব্লুপ্রিন্ট: ড্যাশবোর্ডের প্রতিটি স্ক্রিন ও ব্লক।" class="w-full h-auto" />
 </div>
-<figcaption class="mt-4 text-center text-sm italic text-gray-500">think4ever-এ ব্লুপ্রিন্ট: ড্যাশবোর্ডের প্রতিটি স্ক্রিন ও ব্লক।</figcaption>
+<figcaption class="mt-4 text-center text-sm italic text-gray-500">Think4Ever-এ ব্লুপ্রিন্ট: ড্যাশবোর্ডের প্রতিটি স্ক্রিন ও ব্লক।</figcaption>
 </figure>
 <figure class="my-8">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
@@ -76,9 +76,9 @@ hideThumbnail: true
 </figure>
 <figure class="my-8">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-5.jpg" alt="think4ever-এ ডিজাইন করা Data Sources স্ক্রিন।" class="w-full h-auto" />
+<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-5.jpg" alt="Think4Ever-এ ডিজাইন করা Data Sources স্ক্রিন।" class="w-full h-auto" />
 </div>
-<figcaption class="mt-4 text-center text-sm italic text-gray-500">think4ever-এ ডিজাইন করা Data Sources স্ক্রিন।</figcaption>
+<figcaption class="mt-4 text-center text-sm italic text-gray-500">Think4Ever-এ ডিজাইন করা Data Sources স্ক্রিন।</figcaption>
 </figure>
 <p class="mt-4">ফল ছিল একটি একক সত্যের উৎস: প্রতিটি মেট্রিক সংজ্ঞায়িত এবং প্রতিটি স্ক্রিন সম্মত। এটিই পরের ধাপকে দ্রুত করেছে।</p>
 </section>
@@ -109,7 +109,7 @@ hideThumbnail: true
 <figcaption class="mt-4 text-center text-sm italic text-gray-500">Think4Ever ডিজাইন থেকে ড্যাশবোর্ড তৈরি করছে Cursor।</figcaption>
 </figure>
 <h3 class="text-xl font-bold text-gray-900 mb-3 mt-6">কোড ফিরিয়ে আনা</h3>
-<p>ডিজাইন ও কোড তালমিলিয়ে রাখতে আমরা think4ever-এর ভার্সন কন্ট্রোলের মাধ্যমে প্রজেক্টকে GitHub-এর সঙ্গে যুক্ত করেছি। Cursor থেকে একটি push এবং think4ever-এ একটি pull, আর Think4Ever কোড পড়ে Cursor যা তৈরি করেছে তা ম্যাপ করেছে।</p>
+<p>ডিজাইন ও কোড তালমিলিয়ে রাখতে আমরা Think4Ever-এর ভার্সন কন্ট্রোলের মাধ্যমে প্রজেক্টকে GitHub-এর সঙ্গে যুক্ত করেছি। Cursor থেকে একটি push এবং Think4Ever-এ একটি pull, আর Think4Ever কোড পড়ে Cursor যা তৈরি করেছে তা ম্যাপ করেছে।</p>
 <figure class="my-8">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
 <img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-9.jpg" alt="GitHub-এ ড্যাশবোর্ডের কোড।" class="w-full h-auto" />
@@ -133,7 +133,7 @@ hideThumbnail: true
 
 <section>
 <h2 class="text-2xl font-bold text-gray-900 mb-4">ধাপ 3: ডিজাইনের বিপরীতে যাচাই করুন</h2>
-<p>যেহেতু ডিজাইন think4ever-এ থাকে, "কাজ কি শেষ?"-এর একটি স্পষ্ট উত্তর আছে। আমরা Cursor-কে তার কাজ ব্লুপ্রিন্টের বিপরীতে যাচাই করতে বলেছি:</p>
+<p>যেহেতু ডিজাইন Think4Ever-এ থাকে, "কাজ কি শেষ?"-এর একটি স্পষ্ট উত্তর আছে। আমরা Cursor-কে তার কাজ ব্লুপ্রিন্টের বিপরীতে যাচাই করতে বলেছি:</p>
 <ul class="list-disc pl-6 mt-4 space-y-2">
 <li>ডিজাইনের প্রতিটি স্ক্রিনের একটি পেজ আছে</li>
 <li>কোডের মেট্রিক সংজ্ঞাগুলো আমাদের সম্মত সংজ্ঞার সঙ্গে মেলে</li>
@@ -147,13 +147,13 @@ hideThumbnail: true
 
 <section>
 <h2 class="text-2xl font-bold text-gray-900 mb-4">একটি ডিজাইন, অনেক কোডিং এজেন্ট</h2>
-<p>ড্যাশবোর্ড একবারের কাজ নয়। আমাদের তৈরি প্রতিটি অভ্যন্তরীণ টুল একই লুপ অনুসরণ করে: think4ever-এ ডিজাইন, কাজের উপযোগী যেকোনো AI কোডিং এজেন্ট দিয়ে বিল্ড, এবং ফলাফল ডিজাইনের বিপরীতে যাচাই।</p>
+<p>ড্যাশবোর্ড একবারের কাজ নয়। আমাদের তৈরি প্রতিটি অভ্যন্তরীণ টুল একই লুপ অনুসরণ করে: Think4Ever-এ ডিজাইন, কাজের উপযোগী যেকোনো AI কোডিং এজেন্ট দিয়ে বিল্ড, এবং ফলাফল ডিজাইনের বিপরীতে যাচাই।</p>
 <p class="mt-4">এতে আমরা কাজের ধরন না বদলেই প্রজেক্ট অনুযায়ী এজেন্ট বেছে নিতে পারি: এডিটরে থাকতে চাইলে Cursor, দীর্ঘ স্বয়ংক্রিয় রানের জন্য Codex, আর একটি টুল রিভিউ করে তার লজিকের ফাঁক খুঁজতে Claude। বিল্ডার হিসেবে Claude Code ব্যবহার করতে আমাদের <a href="/bn/tutorials/how-to-design-in-think/" class="text-[#1b30a7] hover:underline font-medium">Think-এ ডিজাইন, Claude-এ কোড</a> টিউটোরিয়াল দেখুন। ডিজাইন, রুল ও চেকলিস্ট একই থাকে।</p>
 <figure class="my-8">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-12.jpg" alt="think4ever-এর একটি ডিজাইন প্রতিটি কোডিং এজেন্টকে খাবার জোগায়।" class="w-full h-auto" />
+<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-12.jpg" alt="Think4Ever-এর একটি ডিজাইন প্রতিটি কোডিং এজেন্টকে খাবার জোগায়।" class="w-full h-auto" />
 </div>
-<figcaption class="mt-4 text-center text-sm italic text-gray-500">think4ever-এর একটি ডিজাইন প্রতিটি কোডিং এজেন্টকে খাবার জোগায়।</figcaption>
+<figcaption class="mt-4 text-center text-sm italic text-gray-500">Think4Ever-এর একটি ডিজাইন প্রতিটি কোডিং এজেন্টকে খাবার জোগায়।</figcaption>
 </figure>
 <p class="mt-4">এভাবে তৈরি আমাদের অন্য টুলের মধ্যে আছে আমাদের আর্লি বিল্ডার প্রোগ্রামের একটি টুল এবং Research Hub, যা ট্র্যাক করে আমরা কী করেছি আর কী এখনও বাকি।</p>
 </section>
@@ -161,7 +161,7 @@ hideThumbnail: true
 <section>
 <h2 class="text-2xl font-bold text-gray-900 mb-4">আমরা কী শিখলাম</h2>
 <p><strong>কোডের আগে মেট্রিক সংজ্ঞায়িত করুন।</strong> ড্যাশবোর্ডের বেশিরভাগ বাগ সংজ্ঞার বাগ। রিকোয়ারমেন্টের সময় অ্যাক্টিভ ইউজার কাকে বলে তা ঠিক করায় আমাদের রিওয়ার্ক বেঁচেছে।</p>
-<p class="mt-4"><strong>প্রম্পট নয়, ডিজাইন বদলান।</strong> কিছু বদলাতে হলে think4ever-এ হালনাগাদ করে আবার বিল্ড করুন। ডিজাইনই সত্যের উৎস থাকে।</p>
+<p class="mt-4"><strong>প্রম্পট নয়, ডিজাইন বদলান।</strong> কিছু বদলাতে হলে Think4Ever-এ হালনাগাদ করে আবার বিল্ড করুন। ডিজাইনই সত্যের উৎস থাকে।</p>
 <p class="mt-4"><strong>ব্রিফ তাজা রাখুন।</strong> ডিজাইন বদলালে বা প্রজেক্ট পাল্টালে আবার কপি করুন, নইলে এজেন্ট পুরোনো ভার্সন থেকে কাজ করে।</p>
 <p class="mt-4"><strong>টোকেনকে পাসওয়ার্ডের মতো দেখুন।</strong> সেগুলো কোড ও স্ক্রিনশটের বাইরে রাখুন, আর যেটি ফাঁস হয় তা বাতিল করুন।</p>
 <p class="mt-4"><strong>প্রতিটি টুল তার সেরা কাজে ব্যবহার করুন।</strong> আগের চেয়ে বেশি AI এজেন্ট আছে। কাজ হলো জানা কোনটি কোন কাজের জন্য উপযুক্ত এবং সেগুলোকে যুক্ত করা। Think4Ever সেই সংযোগ সহজ করে এবং কনটেক্সট হারিয়ে যাওয়া ঠেকায়।</p>
@@ -169,7 +169,7 @@ hideThumbnail: true
 
 <section>
 <h2 class="text-2xl font-bold text-gray-900 mb-4">নিজে চেষ্টা করুন</h2>
-<p>যে অভ্যন্তরীণ টুলটি আপনি পিছিয়ে রেখেছেন, তাদের একটি বেছে নিন। think4ever-এ ডিজাইন করুন, আপনার প্রিয় কোডিং এজেন্ট যুক্ত করুন এবং ব্রিফ থেকে তাকে তৈরি করতে দিন। আপনি 500 ক্রেডিটসহ <a href="https://portal.think4ever.com/" target="_blank" rel="noopener noreferrer" class="text-[#1b30a7] hover:underline font-medium">বিনামূল্যে শুরু</a> করতে পারেন।</p>
+<p>যে অভ্যন্তরীণ টুলটি আপনি পিছিয়ে রেখেছেন, তাদের একটি বেছে নিন। Think4Ever-এ ডিজাইন করুন, আপনার প্রিয় কোডিং এজেন্ট যুক্ত করুন এবং ব্রিফ থেকে তাকে তৈরি করতে দিন। আপনি 500 ক্রেডিটসহ <a href="https://portal.think4ever.com/" target="_blank" rel="noopener noreferrer" class="text-[#1b30a7] hover:underline font-medium">বিনামূল্যে শুরু</a> করতে পারেন।</p>
 <p class="mt-4">ধাপে ধাপে সেটআপ চান? আমাদের টিউটোরিয়াল দেখুন, <a href="/bn/tutorials/design-in-think-code-in-codex/" class="text-[#1b30a7] hover:underline font-medium">Think-এ ডিজাইন, Codex-এ কোড</a>। একই ধাপ Cursor-এর জন্যও কাজ করে।</p>
 </section>
 </div>

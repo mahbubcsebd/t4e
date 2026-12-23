@@ -239,7 +239,7 @@ hideThumbnail: true
 <div class="overflow-x-auto mt-6 mb-8 border border-gray-200 rounded-lg">
 <table class="w-full text-left border-collapse">
 <thead>
-<tr class="bg-gray-50 border-b border-gray-200"><th class="py-3 px-4 font-semibold text-gray-900"></th><th class="py-3 px-4 font-semibold text-gray-900">think4ever-agenter (DEV-tilstand)</th><th class="py-3 px-4 font-semibold text-gray-900">Dit eget kodeværktøj via MCP</th></tr>
+<tr class="bg-gray-50 border-b border-gray-200"><th class="py-3 px-4 font-semibold text-gray-900"></th><th class="py-3 px-4 font-semibold text-gray-900">Think4Ever-agenter (DEV-tilstand)</th><th class="py-3 px-4 font-semibold text-gray-900">Dit eget kodeværktøj via MCP</th></tr>
 </thead>
 <tbody class="divide-y divide-gray-200">
 <tr>
@@ -268,9 +268,9 @@ hideThumbnail: true
 
 <figure class="my-10">
 <div class="w-full md:max-w-[560px] mx-auto overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/hardening/choose-fixer.png" width="787" height="811" alt="Hvordan vil du rette det: Claude Code, Cursor, Codex eller think4ever-agenter i DEV-tilstand" class="w-full h-auto" />
+<img src="/images/tutorials/hardening/choose-fixer.png" width="787" height="811" alt="Hvordan vil du rette det: Claude Code, Cursor, Codex eller Think4Ever-agenter i DEV-tilstand" class="w-full h-auto" />
 </div>
-<figcaption class="mt-3 text-sm text-center text-gray-500">Vælg dit eget værktøj eller think4ever-agenterne.</figcaption>
+<figcaption class="mt-3 text-sm text-center text-gray-500">Vælg dit eget værktøj eller Think4Ever-agenterne.</figcaption>
 </figure>
 
 <figure class="my-10">

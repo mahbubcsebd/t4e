@@ -124,7 +124,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 <p>প্রোডাক্ট জ্ঞান বিচ্ছিন্ন ভেন্ডর চ্যাট ইতিহাসের লগে ছড়িয়ে না থেকে Think4Ever-এর ভেতরেই থাকে। ইঞ্জিনিয়ারিং টিম প্রজেক্টের মাঝপথে কনটেক্সটের গতি না হারিয়েই তাদের এজেন্ট স্ট্যাক বদলাতে পারে।</p>
 <div class="bg-blue-50/50 border-l-4 border-primary p-4 rounded-r-xl my-4">
 <span class="block text-[10px] font-bold text-primary uppercase tracking-wider mb-1">আদর্শ ক্লায়েন্ট ইন্টারঅপারেশন প্রম্পট প্যাটার্ন</span>
-<p class="text-sm italic text-gray-700">"তুমি এই প্রজেক্টে নতুন — think4ever-এ সবকিছু পড়ো এবং আগের এজেন্ট যেখানে থেমেছিল সেখান থেকে চালিয়ে যাও।"</p>
+<p class="text-sm italic text-gray-700">"তুমি এই প্রজেক্টে নতুন — Think4Ever-এ সবকিছু পড়ো এবং আগের এজেন্ট যেখানে থেমেছিল সেখান থেকে চালিয়ে যাও।"</p>
 </div>
 </div>
 </div>

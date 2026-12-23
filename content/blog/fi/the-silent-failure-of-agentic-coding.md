@@ -42,12 +42,12 @@ hideThumbnail: true
 <section>
 <h2 class="text-2xl font-bold text-gray-900 mb-4">Suunnittelu on valjaat</h2>
 <p>Tämä on vahvin peruste suunnitella ensin. Ilman suunnitelmaa agenttinen koodaus on sattumanvaraista: agentti keksii näkymiä, dataa ja polkuja edetessään, eikä kukaan pysty sanomaan, mikä puuttuu, koska mikään ei määrittele, mitä siellä pitäisi olla.</p>
-<p class="mt-4">Kun suunnitelma on think4everissä, ”valmiilla” on määritelmä. Suunnitelman antaminen agentille antaa sille kuitenkin vain kontekstin. Valjaat tarvitsevat myös palautesilmukan, joka mittaa koodia suunnitelmaa vasten ja lähettää puutteet takaisin. Juuri sen Gap Analysis lisää.</p>
+<p class="mt-4">Kun suunnitelma on Think4Everissä, ”valmiilla” on määritelmä. Suunnitelman antaminen agentille antaa sille kuitenkin vain kontekstin. Valjaat tarvitsevat myös palautesilmukan, joka mittaa koodia suunnitelmaa vasten ja lähettää puutteet takaisin. Juuri sen Gap Analysis lisää.</p>
 </section>
 
 <section>
 <h2 class="text-2xl font-bold text-gray-900 mb-4">Esittelyssä Think4Ever Gap Analysis</h2>
-<p>Gap Analysis on uusin think4ever-toimintomme. Se näyttää, mikä on rakennettu ja mikä puuttuu yhä: se vertaa think4ever-suunnitelmaanne projektin koodiin ja laskee prosenttiosuuden jokaiselle sen osalle.</p>
+<p>Gap Analysis on uusin Think4Ever-toimintomme. Se näyttää, mikä on rakennettu ja mikä puuttuu yhä: se vertaa Think4Ever-suunnitelmaanne projektin koodiin ja laskee prosenttiosuuden jokaiselle sen osalle.</p>
 <ul class="list-disc pl-6 mt-4 space-y-2">
 <li><strong>Jokainen suunnitelman osa pisteytetään:</strong> näkymät aina jokaista kenttää ja painiketta myöten, liiketoimintaprosessit vaihe vaiheelta, tieto-objektit, liiketoimintasäännöt, API-rajapintapisteet, roolit ja paljon muuta. Punainen tarkoittaa enimmäkseen puuttuvaa, oranssi osittain rakennettua ja vihreä rakennettua.</li>
 <li><strong>Jokaisella pistemäärällä on syy:</strong> mitä löytyi, mikä puuttuu ja itse koodi aukko merkittynä.</li>
@@ -60,9 +60,9 @@ hideThumbnail: true
 <h2 class="text-2xl font-bold text-gray-900 mb-4">Suljettu silmukka</h2>
 <p class="rounded-xl bg-[#eaf1ff] px-5 py-4 text-center text-sm font-bold text-[#1b30a7] md:text-base">Suunnittelu &rarr; Rakentaminen &rarr; Tuo koodi takaisin &rarr; Gap Analysis &rarr; Tehtävät &rarr; Korjaa &rarr; Tarkista uudelleen</p>
 <ol class="list-decimal pl-6 mt-6 space-y-3">
-<li><strong>Suunnittele think4everissä:</strong> konsepti, polut, data, säännöt ja käyttöliittymänäkymät.</li>
-<li><strong>Rakenna</strong> Claude Codella MCP:n kautta tai Cursorilla, Codexilla tai think4ever-agenteilla.</li>
-<li><strong>Tuo koodi takaisin</strong> think4everiin ja suorita Gap Analysis suunnitelmaa vasten.</li>
+<li><strong>Suunnittele Think4Everissä:</strong> konsepti, polut, data, säännöt ja käyttöliittymänäkymät.</li>
+<li><strong>Rakenna</strong> Claude Codella MCP:n kautta tai Cursorilla, Codexilla tai Think4Ever-agenteilla.</li>
+<li><strong>Tuo koodi takaisin</strong> Think4Everiin ja suorita Gap Analysis suunnitelmaa vasten.</li>
 <li><strong>Luo tehtävälista</strong> havainnoista.</li>
 <li><strong>Anna tehtävät Claude Codelle</strong> korjattavaksi ja tuo korjattu koodi takaisin.</li>
 <li><strong>Tarkista uudelleen</strong> ja toista, kunnes tärkeät osat ovat vihreitä.</li>
@@ -72,7 +72,7 @@ hideThumbnail: true
 
 <section>
 <h2 class="text-2xl font-bold text-gray-900 mb-4">Käytännössä: todellinen projekti syklin läpi</h2>
-<p>Alla olevat näkymät ovat todellisesta asiakasprojektista, think4everissä suunnitellusta ja Claude Coden MCP:n kautta koodaamasta tuotannon ERP-järjestelmästä tämän syklin läpi kulkiessaan. Tunnistetiedot on sumennettu.</p>
+<p>Alla olevat näkymät ovat todellisesta asiakasprojektista, Think4Everissä suunnitellusta ja Claude Coden MCP:n kautta koodaamasta tuotannon ERP-järjestelmästä tämän syklin läpi kulkiessaan. Tunnistetiedot on sumennettu.</p>
 <div class="overflow-x-auto my-8">
 <table class="w-full text-sm text-left border border-gray-200 rounded-lg shadow-sm">
 <thead class="bg-[#eaf1ff] text-[#1b30a7]"><tr><th class="py-3 px-4 font-bold border-b border-gray-200">Vaihe</th><th class="py-3 px-4 font-bold border-b border-gray-200">Ensimmäinen analyysi</th><th class="py-3 px-4 font-bold border-b border-gray-200">Aukkojen sulkemisen jälkeen</th></tr></thead>
@@ -84,7 +84,7 @@ hideThumbnail: true
 </div>
 <figure class="my-8">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/blog/the-silent-failure-of-agentic-coding/the-silent-failure-of-agentic-coding-1.jpg" alt="Gap Analysis think4everissä: jokainen analyysi tallennettuna päivämäärän ja vaiheen mukaan suunnitelman kunkin osan pistemäärän kera." class="w-full h-auto" />
+<img src="/images/blog/the-silent-failure-of-agentic-coding/the-silent-failure-of-agentic-coding-1.jpg" alt="Gap Analysis Think4Everissä: jokainen analyysi tallennettuna päivämäärän ja vaiheen mukaan suunnitelman kunkin osan pistemäärän kera." class="w-full h-auto" />
 </div>
 <figcaption class="mt-4 text-center text-sm italic text-gray-500">Jokainen analyysi tallennetaan päivämäärän ja vaiheen mukaan: Vaihe 3 nousi 8 %:sta 87 %:iin ja 95 %:iin, ja Vaihe 2 nousi 72 %:sta 94 %:iin.</figcaption>
 </figure>
@@ -115,11 +115,11 @@ hideThumbnail: true
 <h2 class="text-2xl font-bold text-gray-900 mb-4">Lue lisää</h2>
 <ul class="list-disc pl-6 space-y-2">
 <li><a href="https://think4ever.com/docs/gap_analysis/" target="_blank" rel="noopener noreferrer" class="text-[#1b30a7] hover:underline font-medium">Gap Analysis -dokumentaatio</a>: miten analyysi ajetaan, tuloksia luetaan ja aukkoja suljetaan</li>
-<li><a href="/fi/tutorials/how-to-design-in-think/" class="text-[#1b30a7] hover:underline font-medium">Opas: Suunnittele Thinkissä, koodaa Claudessa</a>: yhdistäkää Claude Code think4ever-suunnitelmaan MCP:n kautta</li>
+<li><a href="/fi/tutorials/how-to-design-in-think/" class="text-[#1b30a7] hover:underline font-medium">Opas: Suunnittele Thinkissä, koodaa Claudessa</a>: yhdistäkää Claude Code Think4Ever-suunnitelmaan MCP:n kautta</li>
 <li><a href="https://think4ever.com/docs/mcp_claude_code/" target="_blank" rel="noopener noreferrer" class="text-[#1b30a7] hover:underline font-medium">Think MCP ja Claude Code</a>: käyttöönotto ja työkalut</li>
 <li><a href="/fi/blog/white-paper-think-design-redefining-the-ai-coding-harness-for-enterprise-software-development/" class="text-[#1b30a7] hover:underline font-medium">White paper: Think Design – tekoälykoodauksen valjaiden uudelleenmäärittely</a>: miksi suunnittelu on valjaat</li>
-<li><a href="/fi/blog/architecture-first-agentic-development-with-think4ever/" class="text-[#1b30a7] hover:underline font-medium">Arkkitehtuurilähtöinen agenttinen kehitys think4everin avulla</a></li>
-<li><a href="/fi/tutorials/design-artifacts-guide/" class="text-[#1b30a7] hover:underline font-medium">Vie blueprint käytäntöön</a>: think4everin suunnitteluartefaktien hyödyntäminen koko SDLC:ssä</li>
+<li><a href="/fi/blog/architecture-first-agentic-development-with-think4ever/" class="text-[#1b30a7] hover:underline font-medium">Arkkitehtuurilähtöinen agenttinen kehitys Think4Everin avulla</a></li>
+<li><a href="/fi/tutorials/design-artifacts-guide/" class="text-[#1b30a7] hover:underline font-medium">Vie blueprint käytäntöön</a>: Think4Everin suunnitteluartefaktien hyödyntäminen koko SDLC:ssä</li>
 </ul>
 </section>
 </div>

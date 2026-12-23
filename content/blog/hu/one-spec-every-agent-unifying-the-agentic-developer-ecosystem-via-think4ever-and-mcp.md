@@ -88,7 +88,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 <p>A fejlesztők már nem égetik el minden kódolási munkamenet első 20 percét azzal, hogy újra leírják az adatmodelleket, végpontokat vagy tervezési szabályokat a csevegőasszisztenseiknek. A kliens indításkor programozottan lekéri ezeket a paramétereket.</p>
 <div class="bg-blue-50/50 border-l-4 border-primary p-4 rounded-r-xl my-4">
 <span class="block text-[10px] font-bold text-primary uppercase tracking-wider mb-1">Szokásos kliens-együttműködési promptminta</span>
-<p class="text-sm italic text-gray-700">„Töltsd be a projektkontextusomat a think4everből – koncepció, adatobjektumok, API-szerződések és tervezési szabályok –, ahelyett, hogy megkérnél, hogy leírjam.”</p>
+<p class="text-sm italic text-gray-700">„Töltsd be a projektkontextusomat a Think4Everből – koncepció, adatobjektumok, API-szerződések és tervezési szabályok –, ahelyett, hogy megkérnél, hogy leírjam.”</p>
 </div>
 </div>
 
@@ -124,7 +124,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 <p>A termékismeret a Think4Everen belül marad, ahelyett hogy széttöredezne különálló szolgáltatói csevegési naplókban. A mérnöki csapatok a projekt közben lecserélhetik az ügynökstackjüket a kontextuslendület elvesztése nélkül.</p>
 <div class="bg-blue-50/50 border-l-4 border-primary p-4 rounded-r-xl my-4">
 <span class="block text-[10px] font-bold text-primary uppercase tracking-wider mb-1">Szokásos kliens-együttműködési promptminta</span>
-<p class="text-sm italic text-gray-700">„Új vagy ebben a projektben – olvass el mindent a think4everben, és folytasd ott, ahol az előző ügynök abbahagyta.”</p>
+<p class="text-sm italic text-gray-700">„Új vagy ebben a projektben – olvass el mindent a Think4Everben, és folytasd ott, ahol az előző ügynök abbahagyta.”</p>
 </div>
 </div>
 </div>

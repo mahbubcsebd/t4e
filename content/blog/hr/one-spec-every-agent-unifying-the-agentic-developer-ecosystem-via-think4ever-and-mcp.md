@@ -87,7 +87,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 <p>Programeri više ne troše prvih 20 minuta svake sesije kodiranja na ponovno opisivanje podatkovnih modela, krajnjih točaka ili dizajnerskih pravila svojim asistentima. Klijent te parametre programatski dohvaća pri pokretanju.</p>
 <div class="bg-blue-50/50 border-l-4 border-primary p-4 rounded-r-xl my-4">
 <span class="block text-[10px] font-bold text-primary uppercase tracking-wider mb-1">Standardni obrazac upita za interoperabilnost klijenta</span>
-<p class="text-sm italic text-gray-700">„Učitaj kontekst mog projekta iz think4evera – koncept, podatkovne objekte, api ugovore i dizajnerska pravila – umjesto da tražiš da ti ga opišem.”</p>
+<p class="text-sm italic text-gray-700">„Učitaj kontekst mog projekta iz Think4Evera – koncept, podatkovne objekte, api ugovore i dizajnerska pravila – umjesto da tražiš da ti ga opišem.”</p>
 </div>
 </div>
 
@@ -123,7 +123,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 <p>Znanje o proizvodu ostaje na jednom mjestu unutar Think4Evera umjesto da bude razasuto po nepovezanim zapisima razgovora kod pojedinih dobavljača. Inženjerski timovi mogu usred projekta zamijeniti svoj stack agenata bez gubitka zamaha konteksta.</p>
 <div class="bg-blue-50/50 border-l-4 border-primary p-4 rounded-r-xl my-4">
 <span class="block text-[10px] font-bold text-primary uppercase tracking-wider mb-1">Standardni obrazac upita za interoperabilnost klijenta</span>
-<p class="text-sm italic text-gray-700">„Novi si na ovom projektu – pročitaj sve u think4everu i nastavi tamo gdje je prethodni agent stao.”</p>
+<p class="text-sm italic text-gray-700">„Novi si na ovom projektu – pročitaj sve u Think4Everu i nastavi tamo gdje je prethodni agent stao.”</p>
 </div>
 </div>
 </div>

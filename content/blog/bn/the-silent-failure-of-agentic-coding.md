@@ -42,7 +42,7 @@ hideThumbnail: true
 <section>
 <h2 class="text-2xl font-bold text-gray-900 mb-4">ডিজাইনই হারনেস</h2>
 <p>আগে ডিজাইন করার পক্ষে এটিই সবচেয়ে জোরালো যুক্তি। ডিজাইন ছাড়া এজেন্টিক কোডিং অ্যাড হক: এজেন্ট চলতে চলতে স্ক্রিন, ডেটা ও ফ্লো উদ্ভাবন করে, আর কী অনুপস্থিত তা কেউ বলতে পারে না, কারণ কী থাকা উচিত তা কিছুই নির্ধারণ করে না।</p>
-<p class="mt-4">think4ever-এ ডিজাইন থাকলে "সম্পন্ন"-র একটি সংজ্ঞা থাকে। কিন্তু ডিজাইন এজেন্টকে হাতে তুলে দিলে সে শুধু কনটেক্সট পায়। একটি হারনেসের আরও দরকার একটি ফিডব্যাক লুপ, যা ডিজাইনের বিপরীতে কোড মাপে এবং ফাঁকগুলো ফেরত পাঠায়। Gap Analysis ঠিক এটাই যোগ করে।</p>
+<p class="mt-4">Think4Ever-এ ডিজাইন থাকলে "সম্পন্ন"-র একটি সংজ্ঞা থাকে। কিন্তু ডিজাইন এজেন্টকে হাতে তুলে দিলে সে শুধু কনটেক্সট পায়। একটি হারনেসের আরও দরকার একটি ফিডব্যাক লুপ, যা ডিজাইনের বিপরীতে কোড মাপে এবং ফাঁকগুলো ফেরত পাঠায়। Gap Analysis ঠিক এটাই যোগ করে।</p>
 </section>
 
 <section>
@@ -60,9 +60,9 @@ hideThumbnail: true
 <h2 class="text-2xl font-bold text-gray-900 mb-4">বদ্ধ লুপ</h2>
 <p class="rounded-xl bg-[#eaf1ff] px-5 py-4 text-center text-sm font-bold text-[#1b30a7] md:text-base">ডিজাইন &rarr; তৈরি &rarr; কোড ফিরিয়ে আনা &rarr; Gap Analysis &rarr; টাস্ক &rarr; ঠিক করা &rarr; আবার যাচাই</p>
 <ol class="list-decimal pl-6 mt-6 space-y-3">
-<li><strong>think4ever-এ ডিজাইন করুন:</strong> কনসেপ্ট, ফ্লো, ডেটা, রুল ও UI স্ক্রিন।</li>
+<li><strong>Think4Ever-এ ডিজাইন করুন:</strong> কনসেপ্ট, ফ্লো, ডেটা, রুল ও UI স্ক্রিন।</li>
 <li><strong>তৈরি করুন</strong> MCP-র মাধ্যমে Claude Code দিয়ে, অথবা Cursor, Codex বা Think4Ever এজেন্ট দিয়ে।</li>
-<li><strong>কোড ফিরিয়ে আনুন</strong> think4ever-এ এবং ডিজাইনের বিপরীতে Gap Analysis চালান।</li>
+<li><strong>কোড ফিরিয়ে আনুন</strong> Think4Ever-এ এবং ডিজাইনের বিপরীতে Gap Analysis চালান।</li>
 <li><strong>টাস্ক তালিকা তৈরি করুন</strong> ফাইন্ডিং থেকে।</li>
 <li><strong>টাস্কগুলো Claude Code-কে দিন</strong> ঠিক করতে, তারপর ঠিক করা কোড ফিরিয়ে আনুন।</li>
 <li><strong>আবার যাচাই করুন</strong> এবং যে অংশগুলো গুরুত্বপূর্ণ সেগুলো সবুজ না হওয়া পর্যন্ত পুনরাবৃত্তি করুন।</li>
@@ -72,7 +72,7 @@ hideThumbnail: true
 
 <section>
 <h2 class="text-2xl font-bold text-gray-900 mb-4">বাস্তবে: একটি আসল প্রজেক্টের পুরো চক্র</h2>
-<p>নিচের স্ক্রিনগুলো একটি বাস্তব গ্রাহক প্রজেক্ট থেকে নেওয়া, একটি ম্যানুফ্যাকচারিং ERP যা think4ever-এ ডিজাইন করা এবং MCP-র মাধ্যমে Claude Code দিয়ে কোড করা, এই চক্রের মধ্য দিয়ে যাচ্ছে। শনাক্তকারী তথ্য ঝাপসা করা হয়েছে।</p>
+<p>নিচের স্ক্রিনগুলো একটি বাস্তব গ্রাহক প্রজেক্ট থেকে নেওয়া, একটি ম্যানুফ্যাকচারিং ERP যা Think4Ever-এ ডিজাইন করা এবং MCP-র মাধ্যমে Claude Code দিয়ে কোড করা, এই চক্রের মধ্য দিয়ে যাচ্ছে। শনাক্তকারী তথ্য ঝাপসা করা হয়েছে।</p>
 <div class="overflow-x-auto my-8">
 <table class="w-full text-sm text-left border border-gray-200 rounded-lg shadow-sm">
 <thead class="bg-[#eaf1ff] text-[#1b30a7]"><tr><th class="py-3 px-4 font-bold border-b border-gray-200">ধাপ</th><th class="py-3 px-4 font-bold border-b border-gray-200">প্রথম বিশ্লেষণ</th><th class="py-3 px-4 font-bold border-b border-gray-200">ফাঁক বন্ধ করার পর</th></tr></thead>
@@ -84,7 +84,7 @@ hideThumbnail: true
 </div>
 <figure class="my-8">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/blog/the-silent-failure-of-agentic-coding/the-silent-failure-of-agentic-coding-1.jpg" alt="think4ever-এ Gap Analysis: প্রতিটি বিশ্লেষণ তারিখ ও ধাপ অনুযায়ী সংরক্ষিত, ডিজাইনের প্রতিটি অংশের স্কোরসহ।" class="w-full h-auto" />
+<img src="/images/blog/the-silent-failure-of-agentic-coding/the-silent-failure-of-agentic-coding-1.jpg" alt="Think4Ever-এ Gap Analysis: প্রতিটি বিশ্লেষণ তারিখ ও ধাপ অনুযায়ী সংরক্ষিত, ডিজাইনের প্রতিটি অংশের স্কোরসহ।" class="w-full h-auto" />
 </div>
 <figcaption class="mt-4 text-center text-sm italic text-gray-500">প্রতিটি বিশ্লেষণ তারিখ ও ধাপ অনুযায়ী সংরক্ষিত: ধাপ 3 গেছে 8% থেকে 87% এবং 95%-এ, আর ধাপ 2 গেছে 72% থেকে 94%-এ।</figcaption>
 </figure>
@@ -118,7 +118,7 @@ hideThumbnail: true
 <li><a href="/bn/tutorials/how-to-design-in-think/" class="text-[#1b30a7] hover:underline font-medium">টিউটোরিয়াল: Think-এ ডিজাইন, Claude-এ কোড</a>: MCP-র মাধ্যমে Claude Code-কে আপনার Think4Ever ডিজাইনের সঙ্গে যুক্ত করুন</li>
 <li><a href="https://think4ever.com/docs/mcp_claude_code/" target="_blank" rel="noopener noreferrer" class="text-[#1b30a7] hover:underline font-medium">Claude Code-এর সঙ্গে Think MCP</a>: সেটআপ ও টুল</li>
 <li><a href="/bn/blog/white-paper-think-design-redefining-the-ai-coding-harness-for-enterprise-software-development/" class="text-[#1b30a7] hover:underline font-medium">হোয়াইট পেপার: Think Design, AI কোডিং হারনেসের নতুন সংজ্ঞা</a>: কেন ডিজাইনই হারনেস</li>
-<li><a href="/bn/blog/architecture-first-agentic-development-with-think4ever/" class="text-[#1b30a7] hover:underline font-medium">think4ever-এর সঙ্গে আর্কিটেকচার-ফার্স্ট এজেন্টিক ডেভেলপমেন্ট</a></li>
+<li><a href="/bn/blog/architecture-first-agentic-development-with-think4ever/" class="text-[#1b30a7] hover:underline font-medium">Think4Ever-এর সঙ্গে আর্কিটেকচার-ফার্স্ট এজেন্টিক ডেভেলপমেন্ট</a></li>
 <li><a href="/bn/tutorials/design-artifacts-guide/" class="text-[#1b30a7] hover:underline font-medium">ব্লুপ্রিন্টকে কাজে লাগান</a>: SDLC জুড়ে Think4Ever ডিজাইন আর্টিফ্যাক্ট ব্যবহার</li>
 </ul>
 </section>

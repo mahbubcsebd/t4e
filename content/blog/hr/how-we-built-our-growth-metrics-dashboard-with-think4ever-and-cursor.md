@@ -1,8 +1,8 @@
 ---
 title: "Kako smo izgradili nadzornu ploču metrika rasta uz Think4Ever i Cursor"
 seoTitle: 'Kako smo uz Think4Ever i Cursor izgradili growth dashboard'
-description: "Osmislite sustav u think4everu, predajte Cursoru brief za izradu i provjerite rezultat prema dizajnu. Evo kako smo u dva dana izgradili internu nadzornu ploču metrika rasta."
-seoDescription: 'Osmislite sustav u think4everu, predajte Cursoru brief za izradu i provjerite rezultat prema dizajnu. Tako smo u dva dana izgradili internu ploču metrika rasta.'
+description: "Osmislite sustav u Think4Everu, predajte Cursoru brief za izradu i provjerite rezultat prema dizajnu. Evo kako smo u dva dana izgradili internu nadzornu ploču metrika rasta."
+seoDescription: 'Osmislite sustav u Think4Everu, predajte Cursoru brief za izradu i provjerite rezultat prema dizajnu. Tako smo u dva dana izgradili internu ploču metrika rasta.'
 date: "17. studenoga 2026."
 readTime: "8 min čitanja"
 category: "Proizvod"
@@ -13,7 +13,7 @@ hideThumbnail: true
 
 <div class="space-y-8 text-gray-600">
 <section>
-<p>Svaki interni alat u think4everu počinje kao dizajn u think4everu, a završava kao kod koji piše AI agent za kodiranje. Sustav osmislimo u think4everu, a zatim brief za izradu predamo agentu koji odgovara poslu: Codexu, Claudeu ili, u ovom članku, Cursoru.</p>
+<p>Svaki interni alat u Think4Everu počinje kao dizajn u Think4Everu, a završava kao kod koji piše AI agent za kodiranje. Sustav osmislimo u Think4Everu, a zatim brief za izradu predamo agentu koji odgovara poslu: Codexu, Claudeu ili, u ovom članku, Cursoru.</p>
 <p class="mt-4">Evo jednog stvarnog primjera: nadzorna ploča koju naš menadžment koristi da vidi kako Think4Ever raste. Slijedi isti obrazac kao naš vodič <a href="/hr/tutorials/design-in-think-code-in-codex/" class="text-[#1b30a7] hover:underline font-medium">Dizajn u Thinku, kod u Codexu</a>, uz Cursor koji piše kod.</p>
 <figure class="my-8">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
@@ -47,8 +47,8 @@ hideThumbnail: true
 </section>
 
 <section>
-<h2 class="text-2xl font-bold text-gray-900 mb-4">Korak 1: osmislite u think4everu</h2>
-<p>Nismo krenuli u uređivaču koda. Krenuli smo u think4everu, uz Design from intent.</p>
+<h2 class="text-2xl font-bold text-gray-900 mb-4">Korak 1: osmislite u Think4Everu</h2>
+<p>Nismo krenuli u uređivaču koda. Krenuli smo u Think4Everu, uz Design from intent.</p>
 <ol class="list-decimal pl-6 mt-4 space-y-3">
 <li><strong>Opišite cilj.</strong> Zapisali smo metrike koje želimo, kako ih podijeliti u odjeljke, tko će koristiti nadzornu ploču i kako izgleda „gotovo”.</li>
 <li><strong>Prvo riješite velike odluke.</strong> Think4Ever je unaprijed postavio otvorena pitanja: koliko se često podaci osvježavaju, koju bazu podataka koristiti, kako definirati aktivnog korisnika i kako povezati svaki izvor podataka.</li>
@@ -64,9 +64,9 @@ hideThumbnail: true
 </figure>
 <figure class="my-8">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-3.jpg" alt="Nacrt u think4everu: svaki ekran i blok nadzorne ploče." class="w-full h-auto" />
+<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-3.jpg" alt="Nacrt u Think4Everu: svaki ekran i blok nadzorne ploče." class="w-full h-auto" />
 </div>
-<figcaption class="mt-4 text-center text-sm italic text-gray-500">Nacrt u think4everu: svaki ekran i blok nadzorne ploče.</figcaption>
+<figcaption class="mt-4 text-center text-sm italic text-gray-500">Nacrt u Think4Everu: svaki ekran i blok nadzorne ploče.</figcaption>
 </figure>
 <figure class="my-8">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
@@ -76,16 +76,16 @@ hideThumbnail: true
 </figure>
 <figure class="my-8">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-5.jpg" alt="Ekran Data Sources kako je osmišljen u think4everu." class="w-full h-auto" />
+<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-5.jpg" alt="Ekran Data Sources kako je osmišljen u Think4Everu." class="w-full h-auto" />
 </div>
-<figcaption class="mt-4 text-center text-sm italic text-gray-500">Ekran Data Sources kako je osmišljen u think4everu.</figcaption>
+<figcaption class="mt-4 text-center text-sm italic text-gray-500">Ekran Data Sources kako je osmišljen u Think4Everu.</figcaption>
 </figure>
 <p class="mt-4">Rezultat je bio jedan izvor istine: svaka metrika definirana i svaki ekran dogovoren. Zbog toga je sljedeći korak bio brz.</p>
 </section>
 
 <section>
 <h2 class="text-2xl font-bold text-gray-900 mb-4">Korak 2: predajte dizajn Cursoru</h2>
-<p>Kad je dizajn bio odobren, prepustili smo Cursoru pisanje koda. Cursor čita dizajn izravno iz think4evera putem MCP-a, pa se ništa ne gubi u specifikaciji kopiranoj i zalijepljenoj. Naša <a href="https://think4ever.com/docs/think_mcp/" target="_blank" rel="noopener noreferrer" class="text-[#1b30a7] hover:underline font-medium">Think MCP dokumentacija</a> objašnjava kako povezati Claude, Codex i Cursor.</p>
+<p>Kad je dizajn bio odobren, prepustili smo Cursoru pisanje koda. Cursor čita dizajn izravno iz Think4Evera putem MCP-a, pa se ništa ne gubi u specifikaciji kopiranoj i zalijepljenoj. Naša <a href="https://think4ever.com/docs/think_mcp/" target="_blank" rel="noopener noreferrer" class="text-[#1b30a7] hover:underline font-medium">Think MCP dokumentacija</a> objašnjava kako povezati Claude, Codex i Cursor.</p>
 <p class="mt-4"><strong>Povežite Cursor jednom.</strong> U projektu otvorite MCP &amp; Tools i izradite pristupni token. Dodajte Think4Ever poslužitelj u MCP postavke Cursora, ponovno pokrenite Cursor i provjerite učitavaju li se Think4Ever alati. Koraci su isti kao u našem vodiču <a href="/hr/tutorials/design-in-think-code-in-codex/" class="text-[#1b30a7] hover:underline font-medium">Dizajn u Thinku, kod u Codexu</a>.</p>
 <figure class="my-8">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
@@ -109,7 +109,7 @@ hideThumbnail: true
 <figcaption class="mt-4 text-center text-sm italic text-gray-500">Cursor gradi nadzornu ploču iz Think4Ever dizajna.</figcaption>
 </figure>
 <h3 class="text-xl font-bold text-gray-900 mb-3 mt-6">Vraćanje koda</h3>
-<p>Kako bismo dizajn i kod držali usklađenima, povezali smo projekt s GitHubom putem Think4Ever kontrole verzija. Jedan push iz Cursora i jedan pull u think4everu, i Think4Ever je pročitao kod i mapirao što je Cursor izgradio.</p>
+<p>Kako bismo dizajn i kod držali usklađenima, povezali smo projekt s GitHubom putem Think4Ever kontrole verzija. Jedan push iz Cursora i jedan pull u Think4Everu, i Think4Ever je pročitao kod i mapirao što je Cursor izgradio.</p>
 <figure class="my-8">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
 <img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-9.jpg" alt="Kod nadzorne ploče na GitHubu." class="w-full h-auto" />
@@ -133,7 +133,7 @@ hideThumbnail: true
 
 <section>
 <h2 class="text-2xl font-bold text-gray-900 mb-4">Korak 3: provjerite prema dizajnu</h2>
-<p>Budući da dizajn živi u think4everu, „je li gotovo?” ima jasan odgovor. Zatražili smo od Cursora da provjeri svoj rad prema nacrtu:</p>
+<p>Budući da dizajn živi u Think4Everu, „je li gotovo?” ima jasan odgovor. Zatražili smo od Cursora da provjeri svoj rad prema nacrtu:</p>
 <ul class="list-disc pl-6 mt-4 space-y-2">
 <li>Svaki ekran u dizajnima ima stranicu</li>
 <li>Definicije metrika u kodu odgovaraju onima o kojima smo se dogovorili</li>
@@ -141,19 +141,19 @@ hideThumbnail: true
 <li>Svaki grafikon ima stanja prazno, učitavanje i pogreška</li>
 <li>Testovi i izrada prolaze iz čistog checkouta</li>
 </ul>
-<p class="mt-4">Kad je kod odstupio, nismo se prepirali s agentom. Rekli smo mu da ponovno učita relevantne ekrane i pravila iz think4evera i popravi prazninu. Kad smo željeli promjenu, napravili smo je prvo u dizajnu, a zatim smo Cursoru dali da ponovno izgradi iz ažuriranog briefa.</p>
+<p class="mt-4">Kad je kod odstupio, nismo se prepirali s agentom. Rekli smo mu da ponovno učita relevantne ekrane i pravila iz Think4Evera i popravi prazninu. Kad smo željeli promjenu, napravili smo je prvo u dizajnu, a zatim smo Cursoru dali da ponovno izgradi iz ažuriranog briefa.</p>
 <p class="mt-4">Od prvog prompta do nadzorne ploče koju tim koristi svaki dan prošla su dva dana, uključujući promjene koje su članovi tima radili paralelno.</p>
 </section>
 
 <section>
 <h2 class="text-2xl font-bold text-gray-900 mb-4">Jedan dizajn, mnogo agenata za kodiranje</h2>
-<p>Nadzorna ploča nije jednokratan slučaj. Svaki interni alat koji gradimo slijedi istu petlju: dizajn u think4everu, izrada s bilo kojim AI agentom za kodiranje koji odgovara poslu i provjera rezultata prema dizajnu.</p>
+<p>Nadzorna ploča nije jednokratan slučaj. Svaki interni alat koji gradimo slijedi istu petlju: dizajn u Think4Everu, izrada s bilo kojim AI agentom za kodiranje koji odgovara poslu i provjera rezultata prema dizajnu.</p>
 <p class="mt-4">To nam omogućuje da agenta biramo po projektu bez promjene načina rada: Cursor kad želimo ostati u uređivaču, Codex za duga autonomna izvršavanja, a Claude za pregled alata i pronalaženje praznina u njegovoj logici. Za Claude Code kao graditelja pogledajte naš vodič <a href="/hr/tutorials/how-to-design-in-think/" class="text-[#1b30a7] hover:underline font-medium">Dizajn u Thinku, kod u Claudeu</a>. Dizajn, pravila i kontrolni popis ostaju isti.</p>
 <figure class="my-8">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-12.jpg" alt="Jedan dizajn u think4everu hrani svakog agenta za kodiranje." class="w-full h-auto" />
+<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-12.jpg" alt="Jedan dizajn u Think4Everu hrani svakog agenta za kodiranje." class="w-full h-auto" />
 </div>
-<figcaption class="mt-4 text-center text-sm italic text-gray-500">Jedan dizajn u think4everu hrani svakog agenta za kodiranje.</figcaption>
+<figcaption class="mt-4 text-center text-sm italic text-gray-500">Jedan dizajn u Think4Everu hrani svakog agenta za kodiranje.</figcaption>
 </figure>
 <p class="mt-4">Drugi alati koje smo izgradili na ovaj način uključuju alat za naš program ranih graditelja i Research Hub, koji prati što smo napravili, a što još nedostaje.</p>
 </section>
@@ -161,7 +161,7 @@ hideThumbnail: true
 <section>
 <h2 class="text-2xl font-bold text-gray-900 mb-4">Što smo naučili</h2>
 <p><strong>Definirajte metrike prije koda.</strong> Većina bugova na nadzornim pločama su bugovi definicija. Utvrđivanje što se računa kao aktivan korisnik tijekom zahtjeva uštedjelo nam je preradu.</p>
-<p class="mt-4"><strong>Mijenjajte dizajn, a ne prompt.</strong> Kad nešto treba promijeniti, ažurirajte to u think4everu i ponovno izgradite. Dizajn ostaje izvor istine.</p>
+<p class="mt-4"><strong>Mijenjajte dizajn, a ne prompt.</strong> Kad nešto treba promijeniti, ažurirajte to u Think4Everu i ponovno izgradite. Dizajn ostaje izvor istine.</p>
 <p class="mt-4"><strong>Držite brief svježim.</strong> Kopirajte ga ponovno kad god promijenite dizajn ili projekt, inače agent radi iz stare verzije.</p>
 <p class="mt-4"><strong>Tokene tretirajte kao lozinke.</strong> Držite ih izvan koda i snimki zaslona i opozovite one koji procure.</p>
 <p class="mt-4"><strong>Svaki alat koristite za ono što radi najbolje.</strong> AI agenata ima više nego ikad. Posao je znati koji odgovara kojem zadatku i povezati ih. Think4Ever tu vezu čini jednostavnom i sprječava gubitak konteksta.</p>
@@ -169,7 +169,7 @@ hideThumbnail: true
 
 <section>
 <h2 class="text-2xl font-bold text-gray-900 mb-4">Isprobajte sami</h2>
-<p>Odaberite jedan interni alat koji već dugo odgađate. Osmislite ga u think4everu, povežite svog omiljenog agenta za kodiranje i pustite ga da gradi iz briefa. Možete <a href="https://portal.think4ever.com/" target="_blank" rel="noopener noreferrer" class="text-[#1b30a7] hover:underline font-medium">početi besplatno</a>, s 500 kredita.</p>
+<p>Odaberite jedan interni alat koji već dugo odgađate. Osmislite ga u Think4Everu, povežite svog omiljenog agenta za kodiranje i pustite ga da gradi iz briefa. Možete <a href="https://portal.think4ever.com/" target="_blank" rel="noopener noreferrer" class="text-[#1b30a7] hover:underline font-medium">početi besplatno</a>, s 500 kredita.</p>
 <p class="mt-4">Želite postavljanje korak po korak? Pogledajte naš vodič <a href="/hr/tutorials/design-in-think-code-in-codex/" class="text-[#1b30a7] hover:underline font-medium">Dizajn u Thinku, kod u Codexu</a>. Isti koraci vrijede i za Cursor.</p>
 </section>
 </div>

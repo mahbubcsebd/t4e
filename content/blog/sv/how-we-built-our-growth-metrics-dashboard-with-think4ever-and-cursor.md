@@ -74,7 +74,7 @@ hideThumbnail: true
 </figure>
 <figure class="my-8">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-5.jpg" alt="Skärmen Data Sources så som den designades i think4ever." class="w-full h-auto" />
+<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-5.jpg" alt="Skärmen Data Sources så som den designades i Think4Ever." class="w-full h-auto" />
 </div>
 <figcaption class="mt-4 text-center text-sm italic text-gray-500">Skärmen Data Sources så som den designades i Think4Ever.</figcaption>
 </figure>
@@ -84,7 +84,7 @@ hideThumbnail: true
 <section>
 <h2 class="text-2xl font-bold text-gray-900 mb-4">Steg 2: Lämna över designen till Cursor</h2>
 <p>Med designen godkänd lät vi Cursor skriva koden. Cursor läser designen rakt från Think4Ever via MCP så att inget går förlorat i en inklistrad specifikation. Vår <a href="https://think4ever.com/docs/think_mcp/" target="_blank" rel="noopener noreferrer" class="text-[#1b30a7] hover:underline font-medium">Think MCP-dokumentation</a> förklarar hur du ansluter Claude, Codex och Cursor.</p>
-<p class="mt-4"><strong>Anslut Cursor en gång.</strong> I projektet öppnar du MCP &amp; Tools och skapar en åtkomsttoken. Lägg till think4ever-servern i Cursors MCP-inställningar, starta om Cursor och kontrollera att think4ever-verktygen läses in. Stegen är desamma som i vår guide <a href="/sv/tutorials/design-in-think-code-in-codex/" class="text-[#1b30a7] hover:underline font-medium">Designa i Think, koda i Codex</a>.</p>
+<p class="mt-4"><strong>Anslut Cursor en gång.</strong> I projektet öppnar du MCP &amp; Tools och skapar en åtkomsttoken. Lägg till Think4Ever-servern i Cursors MCP-inställningar, starta om Cursor och kontrollera att Think4Ever-verktygen läses in. Stegen är desamma som i vår guide <a href="/sv/tutorials/design-in-think-code-in-codex/" class="text-[#1b30a7] hover:underline font-medium">Designa i Think, koda i Codex</a>.</p>
 <figure class="my-8">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
 <img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-6.jpg" alt="Think4Ever ger dig konfigurationssnutten för Cursor. Din token visas bara en gång." class="w-full h-auto" />
@@ -99,15 +99,15 @@ hideThumbnail: true
 </figure>
 <p class="mt-4"><strong>Kopiera byggunderlaget.</strong> Under UI Designs klickar du på Build UI och kopierar underlaget. Det säger åt agenten att läsa in koncept, tekniska krav och skärmdesigner innan den skriver någon kod.</p>
 <p class="mt-4"><strong>Börja i en tom mapp.</strong> Vi öppnade en ny mapp i Cursor, klistrade in underlaget och lät Cursor hämta designen.</p>
-<p class="mt-4">Därifrån byggde Cursor en Node.js- och Express-app med en MySQL-databas och en ren JavaScript-frontend. Den kopplade upp datakällorna och byggde varje skärm mot de godkända designerna. Bygget körs i Cursor, så det använder inga think4ever-credits.</p>
+<p class="mt-4">Därifrån byggde Cursor en Node.js- och Express-app med en MySQL-databas och en ren JavaScript-frontend. Den kopplade upp datakällorna och byggde varje skärm mot de godkända designerna. Bygget körs i Cursor, så det använder inga Think4Ever-credits.</p>
 <figure class="my-8">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-8.jpg" alt="Cursor bygger översikten utifrån think4ever-designen." class="w-full h-auto" />
+<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-8.jpg" alt="Cursor bygger översikten utifrån Think4Ever-designen." class="w-full h-auto" />
 </div>
-<figcaption class="mt-4 text-center text-sm italic text-gray-500">Cursor bygger översikten utifrån think4ever-designen.</figcaption>
+<figcaption class="mt-4 text-center text-sm italic text-gray-500">Cursor bygger översikten utifrån Think4Ever-designen.</figcaption>
 </figure>
 <h3 class="text-xl font-bold text-gray-900 mb-3 mt-6">Ta tillbaka koden</h3>
-<p>För att hålla design och kod i takt kopplade vi projektet till GitHub via think4evers versionshantering. En push från Cursor och en pull i Think4Ever, så läste Think4Ever in koden och kartlade vad Cursor hade byggt.</p>
+<p>För att hålla design och kod i takt kopplade vi projektet till GitHub via Think4Evers versionshantering. En push från Cursor och en pull i Think4Ever, så läste Think4Ever in koden och kartlade vad Cursor hade byggt.</p>
 <figure class="my-8">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
 <img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-9.jpg" alt="Översiktens kod på GitHub." class="w-full h-auto" />

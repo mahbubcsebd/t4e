@@ -47,7 +47,7 @@ hideThumbnail: true
 
 <section>
 <h2 class="text-2xl font-bold text-gray-900 mb-4">Introduktion til Think4Ever Gap Analysis</h2>
-<p>Gap Analysis er vores nyeste think4ever-funktion. Den viser, hvad der er bygget, og hvad der stadig mangler: den sammenligner dit think4ever-design med koden i dit projekt og sætter en procentdel på hver eneste del.</p>
+<p>Gap Analysis er vores nyeste Think4Ever-funktion. Den viser, hvad der er bygget, og hvad der stadig mangler: den sammenligner dit Think4Ever-design med koden i dit projekt og sætter en procentdel på hver eneste del.</p>
 <ul class="list-disc pl-6 mt-4 space-y-2">
 <li><strong>Hver del af designet bliver scoret:</strong> skærme helt ned til hvert felt og hver knap, forretningsflows trin for trin, dataobjekter, forretningsregler, API-endpoints, roller og mere. Rød betyder stort set manglende, orange betyder delvist bygget, grøn betyder bygget.</li>
 <li><strong>Hver score har en begrundelse:</strong> hvad der blev fundet, hvad der mangler, og selve koden med hullet markeret.</li>
@@ -61,7 +61,7 @@ hideThumbnail: true
 <p class="rounded-xl bg-[#eaf1ff] px-5 py-4 text-center text-sm font-bold text-[#1b30a7] md:text-base">Design &rarr; Byg &rarr; Bring koden tilbage &rarr; Gap Analysis &rarr; Opgaver &rarr; Ret &rarr; Tjek igen</p>
 <ol class="list-decimal pl-6 mt-6 space-y-3">
 <li><strong>Design i Think4Ever:</strong> koncept, flows, data, regler og UI-skærme.</li>
-<li><strong>Byg</strong> med Claude Code over MCP, eller Cursor, Codex eller think4ever-agenterne.</li>
+<li><strong>Byg</strong> med Claude Code over MCP, eller Cursor, Codex eller Think4Ever-agenterne.</li>
 <li><strong>Bring koden tilbage</strong> i Think4Ever og kør Gap Analysis mod designet.</li>
 <li><strong>Opret opgavelisten</strong> ud fra fundene.</li>
 <li><strong>Giv opgaverne til Claude Code</strong> til udbedring, og bring derefter den rettede kode tilbage.</li>
@@ -115,11 +115,11 @@ hideThumbnail: true
 <h2 class="text-2xl font-bold text-gray-900 mb-4">Lær mere</h2>
 <ul class="list-disc pl-6 space-y-2">
 <li><a href="https://think4ever.com/docs/gap_analysis/" target="_blank" rel="noopener noreferrer" class="text-[#1b30a7] hover:underline font-medium">Dokumentation for Gap Analysis</a>: sådan kører du en analyse, læser resultaterne og lukker hullerne</li>
-<li><a href="/da/tutorials/how-to-design-in-think/" class="text-[#1b30a7] hover:underline font-medium">Vejledning: Design i Think, kod i Claude</a>: forbind Claude Code til dit think4ever-design over MCP</li>
+<li><a href="/da/tutorials/how-to-design-in-think/" class="text-[#1b30a7] hover:underline font-medium">Vejledning: Design i Think, kod i Claude</a>: forbind Claude Code til dit Think4Ever-design over MCP</li>
 <li><a href="https://think4ever.com/docs/mcp_claude_code/" target="_blank" rel="noopener noreferrer" class="text-[#1b30a7] hover:underline font-medium">Think MCP med Claude Code</a>: opsætning og værktøjer</li>
 <li><a href="/da/blog/white-paper-think-design-redefining-the-ai-coding-harness-for-enterprise-software-development/" class="text-[#1b30a7] hover:underline font-medium">Whitepaper: Think Design, Redefinering af AI-kodningsharnesset</a>: hvorfor design er harnesset</li>
 <li><a href="/da/blog/architecture-first-agentic-development-with-think4ever/" class="text-[#1b30a7] hover:underline font-medium">Arkitektur-først agentisk udvikling med Think4Ever</a></li>
-<li><a href="/da/tutorials/design-artifacts-guide/" class="text-[#1b30a7] hover:underline font-medium">Sæt blueprintet i arbejde</a>: brug af think4ever-designartefakter i hele SDLC</li>
+<li><a href="/da/tutorials/design-artifacts-guide/" class="text-[#1b30a7] hover:underline font-medium">Sæt blueprintet i arbejde</a>: brug af Think4Ever-designartefakter i hele SDLC</li>
 </ul>
 </section>
 </div>

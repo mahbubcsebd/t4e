@@ -321,12 +321,12 @@
       "year": 2026,
       "count": 13,
       "title": "Åben for dine værktøjer",
-      "summary": "Dit AI-kodningsværktøj kan bygge og køre en app i think4ever-skyen, appen dækker næsten alt det samme som webversionen, og rapporter læses som færdige forretningsdokumenter.",
+      "summary": "Dit AI-kodningsværktøj kan bygge og køre en app i Think4Ever-skyen, appen dækker næsten alt det samme som webversionen, og rapporter læses som færdige forretningsdokumenter.",
       "features": [
         {
           "category": "Connect",
           "title": "Byg og kør fra dit kodningsværktøj",
-          "description": "Claude Code, Cursor eller Codex kan skrive filer, installere pakker, starte appen, læse dens logfiler og udgive den i think4ever-skyen.",
+          "description": "Claude Code, Cursor eller Codex kan skrive filer, installere pakker, starte appen, læse dens logfiler og udgive den i Think4Ever-skyen.",
           "links": [
             "mcp",
             "tClaude",
@@ -447,7 +447,7 @@
         {
           "category": "Build",
           "title": "Ret fundene med ét klik",
-          "description": "Send fundene til think4ever-agenter, eller kopiér en klar retteanmodning til Claude Code, Cursor eller Codex. Download gennemgangen som PDF.",
+          "description": "Send fundene til Think4Ever-agenter, eller kopiér en klar retteanmodning til Claude Code, Cursor eller Codex. Download gennemgangen som PDF.",
           "links": [
             "hard"
           ]
@@ -639,7 +639,7 @@
         {
           "category": "Build",
           "title": "Byg med os eller med dit eget værktøj",
-          "description": "Tryk på Byg og vælg: think4ever-agenter, eller Claude Code, Cursor, Codex og seks andre værktøjer, der læser dit design direkte.",
+          "description": "Tryk på Byg og vælg: Think4Ever-agenter, eller Claude Code, Cursor, Codex og seks andre værktøjer, der læser dit design direkte.",
           "links": [
             "mcp",
             "bOneSpec"
@@ -756,7 +756,7 @@
         },
         {
           "category": "App",
-          "title": "think4ever-app til Windows og Android",
+          "title": "Think4Ever-app til Windows og Android",
           "description": "Projekter, konceptlærredet, krav, UI-forhåndsvisninger, Sidekick og et udviklerarbejdsområde i én native app.",
           "links": [
             "apps"
