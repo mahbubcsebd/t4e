@@ -86,7 +86,7 @@ hideThumbnail: true
 </div>
 <figure class="my-8">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/blog/the-silent-failure-of-agentic-coding/the-silent-failure-of-agentic-coding-1.jpg" alt="Gap Analysis en think4ever: cada análisis se conserva por fecha y fase, con la puntuación de cada parte del diseño." class="w-full h-auto" />
+<img src="/images/blog/the-silent-failure-of-agentic-coding/the-silent-failure-of-agentic-coding-1.jpg" alt="Gap Analysis en Think4Ever: cada análisis se conserva por fecha y fase, con la puntuación de cada parte del diseño." class="w-full h-auto" />
 </div>
 <figcaption class="mt-4 text-center text-sm italic text-gray-500">Cada análisis se conserva por fecha y fase: la Fase 3 pasó del 8% al 87% y al 95%, y la Fase 2 del 72% al 94%.</figcaption>
 </figure>

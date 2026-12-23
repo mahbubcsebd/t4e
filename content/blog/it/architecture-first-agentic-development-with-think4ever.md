@@ -69,7 +69,7 @@ image: "/images/blog/architecture-first-agentic-development-thumbnail.jpg"
 <ol class="list-decimal pl-5 space-y-3 mt-4">
 <li><strong>Fase di discovery:</strong> l'utente fornisce l'intento di alto livello. Think4Ever genera design completi che comprendono concetti, specifiche funzionali e tecniche, progettazione del database, ERD, flussi di lavoro, personas e mappe di integrazione.</li>
 <li><strong>Revisione e blocco:</strong> il responsabile umano rivede e «blocca» l'architettura.</li>
-<li><strong>Esecuzione mirata:</strong> i sotto-agenti realizzano i singoli componenti in base a «regole del mondo» predefinite, ottenendo codice coerente e privo di bug.</li>
+<li><strong>Esecuzione mirata:</strong> I sub-agenti costruiscono i singoli componenti a partire da «regole del mondo» predefinite, producendo codice coerente che segue il blueprint.</li>
 <li><strong>Verifica:</strong> i test automatici garantiscono che l'implementazione corrisponda rigorosamente al contratto architetturale.</li>
 </ol>
 </section>

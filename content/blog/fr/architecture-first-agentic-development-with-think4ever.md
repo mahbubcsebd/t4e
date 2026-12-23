@@ -69,7 +69,7 @@ image: "/images/blog/architecture-first-agentic-development-thumbnail.jpg"
 <ol class="list-decimal pl-5 space-y-3 mt-4">
 <li><strong>Phase de découverte :</strong> l'utilisateur formule son intention à haut niveau. Think4Ever génère une conception complète incluant concepts, spécifications fonctionnelles et techniques, modèle de base de données, ERD, flux de travail, personas et cartes d'intégration.</li>
 <li><strong>Revue et verrouillage :</strong> le responsable humain examine et « verrouille » l'architecture.</li>
-<li><strong>Exécution ciblée :</strong> des sous-agents construisent chaque composant selon des « règles du monde » prédéfinies, produisant un code cohérent et fiable.</li>
+<li><strong>Exécution ciblée :</strong> Les sous-agents construisent chaque composant à partir de « règles du monde » prédéfinies, ce qui produit un code cohérent qui suit le plan.</li>
 <li><strong>Vérification :</strong> des tests automatisés garantissent que l'implémentation respecte strictement le contrat architectural.</li>
 </ol>
 </section>

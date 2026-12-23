@@ -89,13 +89,13 @@ hideThumbnail: true
 <p class="mt-4"><strong>Csatlakoztassa a Cursort egyszer.</strong> A projektben nyissa meg az MCP és eszközök menüpontot, és hozzon létre hozzáférési tokent. Adja hozzá a Think4Ever szervert a Cursor MCP-beállításaihoz, indítsa újra a Cursort, és ellenőrizze, hogy a Think4Ever eszközei betöltődnek. A lépések megegyeznek a <a href="/hu/tutorials/design-in-think-code-in-codex/" class="text-[#1b30a7] hover:underline font-medium">Tervezés a Thinkben, kódolás a Codexben</a> oktatóanyagunkban leírtakkal.</p>
 <figure class="my-8">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-6.jpg" alt="A think4ever megadja a Cursor beállítási kódrészletét. A tokenje csak egyszer jelenik meg." class="w-full h-auto" />
+<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-6.jpg" alt="A Think4Ever megadja a Cursor beállítási kódrészletét. A tokenje csak egyszer jelenik meg." class="w-full h-auto" />
 </div>
 <figcaption class="mt-4 text-center text-sm italic text-gray-500">A Think4Ever megadja a Cursor beállítási kódrészletét. A tokenje csak egyszer jelenik meg.</figcaption>
 </figure>
 <figure class="my-8">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-7.jpg" alt="A think4ever csatlakoztatva a Cursorban." class="w-full h-auto" />
+<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-7.jpg" alt="A Think4Ever csatlakoztatva a Cursorban." class="w-full h-auto" />
 </div>
 <figcaption class="mt-4 text-center text-sm italic text-gray-500">A Think4Ever csatlakoztatva a Cursorban.</figcaption>
 </figure>
@@ -118,7 +118,7 @@ hideThumbnail: true
 </figure>
 <figure class="my-8">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-10.jpg" alt="A think4ever visszaolvassa a kódot, és hozzárendeli a tervhez." class="w-full h-auto" />
+<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-10.jpg" alt="A Think4Ever visszaolvassa a kódot, és hozzárendeli a tervhez." class="w-full h-auto" />
 </div>
 <figcaption class="mt-4 text-center text-sm italic text-gray-500">A Think4Ever visszaolvassa a kódot, és hozzárendeli a tervhez.</figcaption>
 </figure>

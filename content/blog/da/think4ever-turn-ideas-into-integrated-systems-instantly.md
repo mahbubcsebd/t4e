@@ -42,7 +42,7 @@ image: "/images/blog/ideas-integrated-systems-thumbnail.jpg"
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/blog/blog-1-img-2.jpg" alt="Konceptoversigt" class="w-full h-auto" />
+<img src="/images/blog/blog-1-img-2-v2.jpg" alt="Konceptoversigt" class="w-full h-auto" />
 </div>
 <figcaption class="text-center text-sm text-gray-400 mt-3 italic">Fig. 2: Konceptoversigt</figcaption>
 </figure>
@@ -91,8 +91,8 @@ image: "/images/blog/ideas-integrated-systems-thumbnail.jpg"
 <h2 class="text-2xl font-bold text-gray-900 mb-4">5. Løsning af enterprise-krisen</h2>
 <p>Store virksomheder bremses af teknisk gæld og mangel på ressourcer. Think4Ever løser disse komplekse problemer:</p>
 <ul class="list-disc pl-5 space-y-3 mt-4">
-<li><strong>Systemsammenhæng:</strong> Fungerer som et sammenhængslag, der sikrer, at koden forbliver korrekt, når kravene ændrer sig, og adresserer de 60% af projektforsinkelser, Gartner kobler til omarbejde.</li>
-<li><strong>Styret autonomi:</strong> Lukker hullet for de 74% af virksomheder, der angiver governance som en barriere, ved at automatisere dataafstamning og levere transparente revisionsspor.</li>
+<li><strong>Systemsammenhæng:</strong> Fungerer som et sammenhængslag, der hjælper med at holde koden på linje med designet, når kravene ændrer sig, og mindsker omarbejde.</li>
+<li><strong>Styret autonomi:</strong> Hjælper med at imødekomme bekymringer om governance ved at automatisere dataafstamning og levere gennemsigtige revisionsspor.</li>
 <li><strong>Legacy-refaktorering:</strong> Indlæser "sort boks"-legacykode for at reverse-engineere dokumentation og udføre sikker refaktorering til moderne arkitekturer.</li>
 <li><strong>Digital forstærkning:</strong> Afvikler 18–24 måneders efterslæb ved at lade medarbejdere gå fra "kodere" til "orkestratorer", der leder en flåde af agenter.</li>
 <li><strong>Sikkerhed & compliance:</strong> Behandler sikkerhed som et centralt arkitekturlag, genererer automatisk sikkerhedsdiagrammer og validerer kode gennem automatiserede testscripts.</li>

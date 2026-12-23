@@ -84,7 +84,7 @@ hideThumbnail: true
 </div>
 <figure class="my-8">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/blog/the-silent-failure-of-agentic-coding/the-silent-failure-of-agentic-coding-1.jpg" alt="Анализ пробелов в think4ever: каждый анализ сохраняется по дате и этапу, с оценкой для каждой части дизайна." class="w-full h-auto" />
+<img src="/images/blog/the-silent-failure-of-agentic-coding/the-silent-failure-of-agentic-coding-1.jpg" alt="Анализ пробелов в Think4Ever: каждый анализ сохраняется по дате и этапу, с оценкой для каждой части дизайна." class="w-full h-auto" />
 </div>
 <figcaption class="mt-4 text-center text-sm italic text-gray-500">Каждый анализ сохраняется по дате и этапу: этап 3 вырос с 8% до 87% и 95%, а этап 2 — с 72% до 94%.</figcaption>
 </figure>

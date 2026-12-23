@@ -68,7 +68,7 @@ image: "/images/blog/architecture-first-agentic-development-thumbnail.jpg"
 <ol class="list-decimal pl-5 space-y-3 mt-4">
 <li><strong>探索阶段：</strong>用户提供高层次的意图。Think4Ever 生成全面的设计，包括概念、功能/技术规格、数据库设计、ERD、工作流、用户画像和集成图。</li>
 <li><strong>审阅与锁定：</strong>人类负责人审阅并“锁定”架构。</li>
-<li><strong>定向执行：</strong>子智能体基于预先定义的“世界规则”构建各个组件，从而产出一致、无缺陷的代码。</li>
+<li><strong>定向执行：</strong>子代理根据预先定义的“世界规则”构建各个组件，生成遵循蓝图、保持一致的代码。</li>
 <li><strong>验证：</strong>自动化测试确保实现严格符合架构契约。</li>
 </ol>
 </section>

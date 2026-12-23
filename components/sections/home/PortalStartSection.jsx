@@ -161,7 +161,7 @@ export default function PortalStartSection() {
       {/* Defines "living blueprint" for search (SEO task H10) */}
       <p className="sr-only">{t("hero.intro")}</p>
       <p className="mx-auto mt-4 max-w-[36em] text-balance text-[17px] leading-relaxed text-slate-600 sm:mt-5 sm:text-[clamp(18px,1.6vw,20px)]">
-        {t("homeHero.lede")}
+        {t("brand.whatIs")} {t("homeHero.lede")}
       </p>
 
       <form

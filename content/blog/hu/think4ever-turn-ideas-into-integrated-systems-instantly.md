@@ -44,7 +44,7 @@ image: "/images/blog/ideas-integrated-systems-thumbnail.jpg"
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/blog/blog-1-img-2.jpg" alt="Koncepció-áttekintés" class="w-full h-auto" />
+<img src="/images/blog/blog-1-img-2-v2.jpg" alt="Koncepció-áttekintés" class="w-full h-auto" />
 </div>
 <figcaption class="text-center text-sm text-gray-400 mt-3 italic">2. ábra: Koncepció-áttekintés</figcaption>
 </figure>
@@ -93,8 +93,8 @@ image: "/images/blog/ideas-integrated-systems-thumbnail.jpg"
 <h2 class="text-2xl font-bold text-gray-900 mb-4">5. A vállalati válság megoldása</h2>
 <p>A nagyvállalatokat a technikai adósság és az erőforráshiány béklyózza. A Think4Ever ezeket a „gonosz” problémákat oldja meg:</p>
 <ul class="list-disc pl-5 space-y-3 mt-4">
-<li><strong>Rendszerösszhang:</strong> Összhangrétegként működik, amely biztosítja, hogy a kód helyes maradjon a követelmények változásával is, kezelve a Gartner által az utómunkához kötött projektkésések 60%-át.</li>
-<li><strong>Irányított autonómia:</strong> Áthidalja a szakadékot azon vállalatok 74%-a számára, amelyek az irányítást akadályként említik, az adatok eredetének automatizálásával és átlátható auditnyomvonalak biztosításával.</li>
+<li><strong>Rendszerösszhang:</strong> Koherenciaréteg, amely a követelmények változásakor segít a kódot a tervvel összhangban tartani, és csökkenti az újramunkát.</li>
+<li><strong>Irányított autonómia:</strong> Segít kezelni az irányítással kapcsolatos aggályokat az adatok eredetének automatizálásával és átlátható auditnaplók biztosításával.</li>
 <li><strong>Örökölt kód refaktorálása:</strong> Beolvassa a „fekete doboz” örökölt kódot, hogy visszafejtse a dokumentációt, és biztonságos refaktorálást végezzen modern architektúrákká.</li>
 <li><strong>Digitális kiegészítés:</strong> Feloldja a 18–24 hónapos lemaradásokat azzal, hogy a munkatársak „kódolókból” ügynökflottát vezető „vezénylőkké” válhatnak.</li>
 <li><strong>Biztonság és megfelelőség:</strong> A biztonságot alapvető architekturális rétegként kezeli, automatikusan biztonsági diagramokat generál, és automatizált tesztszkriptekkel érvényesíti a kódot.</li>

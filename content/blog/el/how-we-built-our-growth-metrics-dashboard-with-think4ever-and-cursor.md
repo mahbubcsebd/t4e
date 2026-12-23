@@ -64,7 +64,7 @@ hideThumbnail: true
 </figure>
 <figure class="my-8">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-3.jpg" alt="Το σχέδιο στο think4ever: κάθε οθόνη και block του dashboard." class="w-full h-auto" />
+<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-3.jpg" alt="Το σχέδιο στο Think4Ever: κάθε οθόνη και block του dashboard." class="w-full h-auto" />
 </div>
 <figcaption class="mt-4 text-center text-sm italic text-gray-500">Το σχέδιο στο Think4Ever: κάθε οθόνη και block του dashboard.</figcaption>
 </figure>
@@ -89,13 +89,13 @@ hideThumbnail: true
 <p class="mt-4"><strong>Συνδέστε το Cursor μία φορά.</strong> Στο έργο, ανοίξτε το MCP &amp; Tools και δημιουργήστε ένα access token. Προσθέστε τον server του Think4Ever στις ρυθμίσεις MCP του Cursor, επανεκκινήστε το Cursor και ελέγξτε ότι φορτώνουν τα εργαλεία του Think4Ever. Τα βήματα είναι τα ίδια με τον οδηγό μας <a href="/el/tutorials/design-in-think-code-in-codex/" class="text-[#1b30a7] hover:underline font-medium">Σχεδιάστε στο Think, κωδικοποιήστε στο Codex</a>.</p>
 <figure class="my-8">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-6.jpg" alt="Το think4ever σας δίνει το απόσπασμα ρύθμισης για το Cursor. Το token σας εμφανίζεται μόνο μία φορά." class="w-full h-auto" />
+<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-6.jpg" alt="Το Think4Ever σας δίνει το απόσπασμα ρύθμισης για το Cursor. Το token σας εμφανίζεται μόνο μία φορά." class="w-full h-auto" />
 </div>
 <figcaption class="mt-4 text-center text-sm italic text-gray-500">Το Think4Ever σας δίνει το απόσπασμα ρύθμισης για το Cursor. Το token σας εμφανίζεται μόνο μία φορά.</figcaption>
 </figure>
 <figure class="my-8">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-7.jpg" alt="Το think4ever συνδεδεμένο στο Cursor." class="w-full h-auto" />
+<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-7.jpg" alt="Το Think4Ever συνδεδεμένο στο Cursor." class="w-full h-auto" />
 </div>
 <figcaption class="mt-4 text-center text-sm italic text-gray-500">Το Think4Ever συνδεδεμένο στο Cursor.</figcaption>
 </figure>
@@ -118,7 +118,7 @@ hideThumbnail: true
 </figure>
 <figure class="my-8">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-10.jpg" alt="Το think4ever διαβάζει πίσω τον κώδικα και τον αντιστοιχίζει με τον σχεδιασμό." class="w-full h-auto" />
+<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-10.jpg" alt="Το Think4Ever διαβάζει πίσω τον κώδικα και τον αντιστοιχίζει με τον σχεδιασμό." class="w-full h-auto" />
 </div>
 <figcaption class="mt-4 text-center text-sm italic text-gray-500">Το Think4Ever διαβάζει πίσω τον κώδικα και τον αντιστοιχίζει με τον σχεδιασμό.</figcaption>
 </figure>
@@ -151,7 +151,7 @@ hideThumbnail: true
 <p class="mt-4">Αυτό μας επιτρέπει να επιλέγουμε πράκτορα ανά έργο χωρίς να αλλάζει ο τρόπος εργασίας μας: το Cursor όταν θέλουμε να μείνουμε στον editor, το Codex για μακριές αυτόνομες εκτελέσεις και το Claude για να αξιολογήσει ένα εργαλείο και να βρει κενά στη λογική του. Για να χρησιμοποιήσετε το Claude Code ως builder, δείτε τον οδηγό μας <a href="/el/tutorials/how-to-design-in-think/" class="text-[#1b30a7] hover:underline font-medium">Σχεδιάστε στο Think, κωδικοποιήστε στο Claude</a>. Ο σχεδιασμός, οι κανόνες και η λίστα ελέγχου παραμένουν ίδια.</p>
 <figure class="my-8">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-12.jpg" alt="Ένας σχεδιασμός στο think4ever τροφοδοτεί κάθε πράκτορα κώδικα." class="w-full h-auto" />
+<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-12.jpg" alt="Ένας σχεδιασμός στο Think4Ever τροφοδοτεί κάθε πράκτορα κώδικα." class="w-full h-auto" />
 </div>
 <figcaption class="mt-4 text-center text-sm italic text-gray-500">Ένας σχεδιασμός στο Think4Ever τροφοδοτεί κάθε πράκτορα κώδικα.</figcaption>
 </figure>

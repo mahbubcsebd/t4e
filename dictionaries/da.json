@@ -220,7 +220,7 @@
     "ideaLabel": "Beskriv din idé, eller indsæt et GitHub-link",
     "chipsLabel": "Vælg, hvor du vil starte",
     "required": "Fortæl os lidt om den først: én sætning er nok.",
-    "freePlan": "Gratis plan med 500 credits",
+    "freePlan": "Gratis plan med 500 credits (medbring din egen AI-nøgle)",
     "noCard": "Intet kreditkort",
     "haveAccount": "Har du en konto?",
     "signIn": "Log ind",
@@ -378,6 +378,9 @@
     "whatsNewDesc": "Alle nye funktioner, måned for måned.",
     "docsDesc": "Guides til alle dele af Think4Ever.",
     "showcaseDesc": "Rigtige apps bygget med Think4Ever."
+  },
+  "brand": {
+    "whatIs": "Think4Ever er en AI-platform, der gør en idé eller en eksisterende kodebase til et levende blueprint over, hvordan din software skal fungere."
   },
   "hero": {
     "intro": "Et levende blueprint er din softwares arkitekturdiagram og specifikation samlet ét sted. Dit team gennemgår det, og dine kodningsagenter bygger ud fra det. Det er specifikationsdrevet udvikling: aftal, hvad systemet skal kunne, og skriv derefter koden."
@@ -760,7 +763,7 @@
       "Dit første projekt er gratis",
       "Byg nyt, udvid nuværende, moderniser legacy",
       "Forbind Claude Code, Cursor eller Codex over MCP",
-      "BYOK (medbring din egen model)",
+      "BYOK (medbring din egen AI-nøgle)",
       "Opgrader, når du vokser fra de gratis grænser"
     ],
     "plan1Btn": "Start gratis",
@@ -1512,7 +1515,7 @@
   },
   "layout": {
     "metaTitle": "Think4Ever: Spec-drevet AI-udvikling og systemkort",
-    "metaDesc": "Omdan din idé eller kode til et levende blueprint: arkitektur, flows og regler, dine AI-agenter følger. Virker med Claude Code, Codex og Cursor. Start gratis.",
+    "metaDesc": "Beskriv en idé, eller medbring din kode. Think4Ever er AI-appbyggeren, hvor design kommer først og specifikationen styrer. Gratis plan, uden kort.",
     "breadcrumbHome": "Forside"
   },
   "notFoundPage": {
@@ -1593,7 +1596,7 @@
         "features": [
           "Native Android-app til telefoner og tablets",
           "Samme muligheder som webplatformen",
-          "Play Store datasikkerhed: ingen data indsamles eller deles med tredjeparter"
+          "Datasikkerhed i Play Butik: IP-adresse og enhedsoplysninger indsamles, som privatlivspolitikken beskriver. Dine data sælges aldrig."
         ]
       },
       "ios": {

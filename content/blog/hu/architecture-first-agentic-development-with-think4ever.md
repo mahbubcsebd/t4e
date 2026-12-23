@@ -69,7 +69,7 @@ image: "/images/blog/architecture-first-agentic-development-thumbnail.jpg"
 <ol class="list-decimal pl-5 space-y-3 mt-4">
 <li><strong>Feltárási fázis:</strong> A felhasználó magas szintű szándékot ad meg. A Think4Ever átfogó terveket generál, köztük koncepciókat, funkcionális/műszaki specifikációkat, adatbázis-tervet, ER-diagramokat, munkafolyamatokat, perszónákat és integrációs térképeket.</li>
 <li><strong>Felülvizsgálat és zárolás:</strong> Az emberi vezető felülvizsgálja és „zárolja” az architektúrát.</li>
-<li><strong>Célzott végrehajtás:</strong> Az alügynökök az előre meghatározott „világszabályok” alapján építik az egyes komponenseket, következetes, hibamentes kódot eredményezve.</li>
+<li><strong>Célzott végrehajtás:</strong> Az alügynökök előre meghatározott „világszabályok” alapján építik fel az egyes komponenseket, így a terv szerinti, következetes kód születik.</li>
 <li><strong>Ellenőrzés:</strong> Az automatizált tesztelés biztosítja, hogy a megvalósítás szigorúan megfeleljen az architekturális szerződésnek.</li>
 </ol>
 </section>

@@ -269,7 +269,7 @@ hideThumbnail: true
 
 <figure class="my-10">
 <div class="w-full md:max-w-[560px] mx-auto overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/hardening/choose-fixer.png" width="787" height="811" alt="Ինչպես եք ուզում ուղղել՝ Claude Code, Cursor, Codex կամ think4ever գործակալներ DEV ռեժիմում" class="w-full h-auto" />
+<img src="/images/tutorials/hardening/choose-fixer.png" width="787" height="811" alt="Ինչպես եք ուզում ուղղել՝ Claude Code, Cursor, Codex կամ Think4Ever գործակալներ DEV ռեժիմում" class="w-full h-auto" />
 </div>
 <figcaption class="mt-3 text-sm text-center text-gray-500">Ընտրեք Ձեր գործիքը կամ Think4Ever գործակալներին։</figcaption>
 </figure>

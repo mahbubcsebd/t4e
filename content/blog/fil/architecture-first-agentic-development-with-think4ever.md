@@ -70,7 +70,7 @@ image: "/images/blog/architecture-first-agentic-development-thumbnail.jpg"
 <ol class="list-decimal pl-5 space-y-3 mt-4">
 <li><strong>Discovery Phase:</strong> Nagbibigay ang user ng mataas-na-antas na intent. Gumagawa ang Think4Ever ng komprehensibong design kabilang ang mga concept, functional/technical spec, DB design, ERD, workflow, persona at mga integration map.</li>
 <li><strong>Review at Locking:</strong> Sinusuri at "ni-lo-lock" ng human lead ang arkitektura.</li>
-<li><strong>Naka-target na Pagpapatupad:</strong> Bumubuo ang mga sub-agent ng mga indibidwal na component batay sa mga paunang natukoy na "patakaran ng mundo," na nagreresulta sa pare-pareho at walang-bug na code.</li>
+<li><strong>Naka-target na Pagpapatupad:</strong> Ang mga sub-agent ay bumubuo ng bawat component batay sa mga paunang itinakdang “patakaran ng mundo,” kaya nagkakaroon ng pare-parehong code na sumusunod sa blueprint.</li>
 <li><strong>Verification:</strong> Tinitiyak ng automated testing na mahigpit na tumutugma ang implementasyon sa architectural contract.</li>
 </ol>
 </section>

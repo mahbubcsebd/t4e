@@ -231,7 +231,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 </div>
 <div class="flex flex-col gap-0.5">
 <span class="text-[9px] font-bold text-[#093cad] uppercase tracking-wider font-semibold">Design-First резултат</span>
-<p class="text-[13px] font-medium leading-relaxed"><span class="text-gradient font-semibold">Гарантирано чрез автоматизирана проверка спрямо машинно четими JSON спецификации.</span></p>
+<p class="text-[13px] font-medium leading-relaxed"><span class="text-gradient font-semibold">Проверява се автоматично с линтери спрямо машинночетими JSON спецификации.</span></p>
 </div>
 </div>
 
@@ -290,7 +290,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 <tr class="hover:bg-gray-50/50 transition-colors">
 <td class="p-3 md:p-5 font-bold text-gray-900 bg-gray-50/30">Налагане на архитектурата</td>
 <td class="p-3 md:p-5 text-gray-500 whitespace-normal">Уязвимо на халюцинации; агентите пишат правдоподобен код, който нарушава глобалните системи.</td>
-<td class="p-3 md:p-5 font-medium whitespace-normal"><span class="text-gradient font-semibold">Гарантирано чрез автоматизирана проверка спрямо машинно четими JSON спецификации.</span></td>
+<td class="p-3 md:p-5 font-medium whitespace-normal"><span class="text-gradient font-semibold">Проверява се автоматично с линтери спрямо машинночетими JSON спецификации.</span></td>
 </tr>
 <tr class="hover:bg-gray-50/50 transition-colors">
 <td class="p-3 md:p-5 font-bold text-gray-900 bg-gray-50/30">Ефективност на токените</td>

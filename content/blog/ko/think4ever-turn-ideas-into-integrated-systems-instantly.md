@@ -42,7 +42,7 @@ image: "/images/blog/ideas-integrated-systems-thumbnail.jpg"
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/blog/blog-1-img-2.jpg" alt="콘셉트 개요" class="w-full h-auto" />
+<img src="/images/blog/blog-1-img-2-v2.jpg" alt="콘셉트 개요" class="w-full h-auto" />
 </div>
 <figcaption class="text-center text-sm text-gray-400 mt-3 italic">그림 2: 콘셉트 개요</figcaption>
 </figure>
@@ -91,8 +91,8 @@ image: "/images/blog/ideas-integrated-systems-thumbnail.jpg"
 <h2 class="text-2xl font-bold text-gray-900 mb-4">5. 엔터프라이즈의 위기 해결</h2>
 <p>대규모 엔터프라이즈는 기술 부채와 인력 부족으로 발목이 잡혀 있습니다. Think4Ever는 이 난제들을 다음과 같이 해결합니다:</p>
 <ul class="list-disc pl-5 space-y-3 mt-4">
-<li><strong>시스템 일관성:</strong> 요구사항이 변해도 코드가 올바른 상태를 유지하도록 일관성 계층으로 작동하여, Gartner가 재작업과 연관 지은 프로젝트 지연의 60%에 대응합니다.</li>
-<li><strong>거버넌스된 자율성:</strong> 데이터 계보를 자동화하고 투명한 감사 추적을 제공함으로써, 거버넌스를 도입 장벽으로 꼽은 74%의 엔터프라이즈가 겪는 격차를 해소합니다.</li>
+<li><strong>시스템 일관성:</strong> 요구 사항이 바뀌어도 코드가 설계와 일치하도록 돕는 일관성 계층으로, 재작업을 줄여 줍니다.</li>
+<li><strong>거버넌스된 자율성:</strong> 데이터 리니지를 자동화하고 투명한 감사 추적을 제공하여 거버넌스 우려를 해소하는 데 도움을 줍니다.</li>
 <li><strong>레거시 리팩토링:</strong> "블랙박스" 레거시 코드를 수집해 문서를 리버스 엔지니어링하고 현대적 아키텍처로 안전하게 리팩토링합니다.</li>
 <li><strong>디지털 역량 증강:</strong> 구성원이 단순 "코더"에서 에이전트 함대를 지휘하는 "오케스트레이터"로 전환해 18–24개월 치 백로그를 해소할 수 있게 합니다.</li>
 <li><strong>보안 및 규정 준수:</strong> 보안을 핵심 아키텍처 계층으로 다루며 보안 다이어그램을 자동 생성하고 자동화된 테스트 스크립트로 코드를 검증합니다.</li>

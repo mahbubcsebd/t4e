@@ -63,7 +63,7 @@ hideThumbnail: true
 </figure>
 <figure class="my-8">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-3.jpg" alt="Der Bauplan in think4ever: jeder Bildschirm und jeder Block des Dashboards." class="w-full h-auto" />
+<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-3.jpg" alt="Der Bauplan in Think4Ever: jeder Bildschirm und jeder Block des Dashboards." class="w-full h-auto" />
 </div>
 <figcaption class="mt-4 text-center text-sm italic text-gray-500">Der Bauplan in Think4Ever: jeder Bildschirm und jeder Block des Dashboards.</figcaption>
 </figure>
@@ -75,7 +75,7 @@ hideThumbnail: true
 </figure>
 <figure class="my-8">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-5.jpg" alt="Die Ansicht Data Sources wie in think4ever entworfen." class="w-full h-auto" />
+<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-5.jpg" alt="Die Ansicht Data Sources wie in Think4Ever entworfen." class="w-full h-auto" />
 </div>
 <figcaption class="mt-4 text-center text-sm italic text-gray-500">Die Ansicht Data Sources wie in Think4Ever entworfen.</figcaption>
 </figure>
@@ -88,13 +88,13 @@ hideThumbnail: true
 <p class="mt-4"><strong>Cursor einmalig verbinden.</strong> Öffnen Sie im Projekt MCP &amp; Tools und erstellen Sie ein Zugangstoken. Fügen Sie den think4ever-Server zu den MCP-Einstellungen von Cursor hinzu, starten Sie Cursor neu und prüfen Sie, ob die think4ever-Tools geladen sind. Die Schritte entsprechen exakt unserem Tutorial <a href="/de/tutorials/design-in-think-code-in-codex/" class="text-[#1b30a7] hover:underline font-medium">Entwerfen in Think, coden in Codex</a>.</p>
 <figure class="my-8">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-6.jpg" alt="think4ever liefert das Setup-Snippet für Cursor. Ihr Token wird nur einmal angezeigt." class="w-full h-auto" />
+<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-6.jpg" alt="Think4Ever liefert das Setup-Snippet für Cursor. Ihr Token wird nur einmal angezeigt." class="w-full h-auto" />
 </div>
 <figcaption class="mt-4 text-center text-sm italic text-gray-500">Think4Ever liefert das Setup-Snippet für Cursor. Ihr Token wird nur einmal angezeigt.</figcaption>
 </figure>
 <figure class="my-8">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-7.jpg" alt="think4ever in Cursor verbunden." class="w-full h-auto" />
+<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-7.jpg" alt="Think4Ever in Cursor verbunden." class="w-full h-auto" />
 </div>
 <figcaption class="mt-4 text-center text-sm italic text-gray-500">Think4Ever in Cursor verbunden.</figcaption>
 </figure>
@@ -117,7 +117,7 @@ hideThumbnail: true
 </figure>
 <figure class="my-8">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-10.jpg" alt="think4ever liest den Code wieder ein und verknüpft ihn mit dem Entwurf." class="w-full h-auto" />
+<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-10.jpg" alt="Think4Ever liest den Code wieder ein und verknüpft ihn mit dem Entwurf." class="w-full h-auto" />
 </div>
 <figcaption class="mt-4 text-center text-sm italic text-gray-500">Think4Ever liest den Code wieder ein und verknüpft ihn mit dem Entwurf.</figcaption>
 </figure>
@@ -150,7 +150,7 @@ hideThumbnail: true
 <p class="mt-4">So wählen wir den Agenten passend zum Projekt, ohne unsere Arbeitsweise zu ändern: Cursor, wenn wir im Editor bleiben wollen, Codex für längere autonome Läufe und Claude zum Prüfen und Aufdecken von Logiklücken. Wie Claude Code als Builder eingerichtet wird, zeigt unser Tutorial <a href="/de/tutorials/how-to-design-in-think/" class="text-[#1b30a7] hover:underline font-medium">Entwerfen in Think, coden in Claude</a>. Design, Regeln und Checkliste bleiben identisch.</p>
 <figure class="my-8">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-12.jpg" alt="Ein Design in think4ever speist jeden Coding-Agenten." class="w-full h-auto" />
+<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-12.jpg" alt="Ein Design in Think4Ever speist jeden Coding-Agenten." class="w-full h-auto" />
 </div>
 <figcaption class="mt-4 text-center text-sm italic text-gray-500">Ein Design in Think4Ever speist jeden Coding-Agenten.</figcaption>
 </figure>

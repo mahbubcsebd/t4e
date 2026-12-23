@@ -63,7 +63,7 @@ hideThumbnail: true
 </figure>
 <figure class="my-8">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-3.jpg" alt="Le plan dans think4ever : chaque écran et bloc du tableau de bord." class="w-full h-auto" />
+<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-3.jpg" alt="Le plan dans Think4Ever : chaque écran et bloc du tableau de bord." class="w-full h-auto" />
 </div>
 <figcaption class="mt-4 text-center text-sm italic text-gray-500">Le plan dans Think4Ever : chaque écran et bloc du tableau de bord.</figcaption>
 </figure>
@@ -88,13 +88,13 @@ hideThumbnail: true
 <p class="mt-4"><strong>Connecter Cursor une seule fois.</strong> Dans le projet, ouvrez MCP &amp; Tools et créez un jeton d'accès. Ajoutez le serveur Think4Ever dans les paramètres MCP de Cursor, redémarrez Cursor et vérifiez que les outils Think4Ever se chargent. Les étapes sont identiques à celles de notre tutoriel <a href="/fr/tutorials/design-in-think-code-in-codex/" class="text-[#1b30a7] hover:underline font-medium">Concevoir dans Think, coder dans Codex</a>.</p>
 <figure class="my-8">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-6.jpg" alt="think4ever fournit l'extrait de configuration Cursor. Votre jeton n'est affiché qu'une fois." class="w-full h-auto" />
+<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-6.jpg" alt="Think4Ever fournit l'extrait de configuration Cursor. Votre jeton n'est affiché qu'une fois." class="w-full h-auto" />
 </div>
 <figcaption class="mt-4 text-center text-sm italic text-gray-500">Think4Ever fournit l'extrait de configuration Cursor. Votre jeton n'est affiché qu'une fois.</figcaption>
 </figure>
 <figure class="my-8">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-7.jpg" alt="think4ever connecté dans Cursor." class="w-full h-auto" />
+<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-7.jpg" alt="Think4Ever connecté dans Cursor." class="w-full h-auto" />
 </div>
 <figcaption class="mt-4 text-center text-sm italic text-gray-500">Think4Ever connecté dans Cursor.</figcaption>
 </figure>
@@ -117,7 +117,7 @@ hideThumbnail: true
 </figure>
 <figure class="my-8">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-10.jpg" alt="think4ever relit le code et le relie à la conception." class="w-full h-auto" />
+<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-10.jpg" alt="Think4Ever relit le code et le relie à la conception." class="w-full h-auto" />
 </div>
 <figcaption class="mt-4 text-center text-sm italic text-gray-500">Think4Ever relit le code et le relie à la conception.</figcaption>
 </figure>
@@ -150,7 +150,7 @@ hideThumbnail: true
 <p class="mt-4">Cela nous permet de choisir l'agent selon le projet sans changer de méthode de travail : Cursor quand nous voulons rester dans l'éditeur, Codex pour de longues exécutions autonomes, et Claude pour passer un outil en revue et déceler les failles logiques. Pour utiliser Claude Code comme constructeur, consultez notre tutoriel <a href="/fr/tutorials/how-to-design-in-think/" class="text-[#1b30a7] hover:underline font-medium">Concevoir dans Think, coder dans Claude</a>. La conception, les règles et la liste de contrôle restent identiques.</p>
 <figure class="my-8">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-12.jpg" alt="Une même conception dans think4ever alimente chaque agent de codage." class="w-full h-auto" />
+<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-12.jpg" alt="Une même conception dans Think4Ever alimente chaque agent de codage." class="w-full h-auto" />
 </div>
 <figcaption class="mt-4 text-center text-sm italic text-gray-500">Une même conception dans Think4Ever alimente chaque agent de codage.</figcaption>
 </figure>

@@ -62,7 +62,7 @@ hideThumbnail: true
 </figure>
 <figure class="my-8">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-3.jpg" alt="Blueprintet i think4ever: hver skærm og blok i dashboardet." class="w-full h-auto" />
+<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-3.jpg" alt="Blueprintet i Think4Ever: hver skærm og blok i dashboardet." class="w-full h-auto" />
 </div>
 <figcaption class="mt-4 text-center text-sm italic text-gray-500">Blueprintet i Think4Ever: hver skærm og blok i dashboardet.</figcaption>
 </figure>
@@ -87,13 +87,13 @@ hideThumbnail: true
 <p class="mt-4"><strong>Forbind Cursor én gang.</strong> Åbn MCP &amp; Tools i projektet og opret et adgangstoken. Tilføj think4ever-serveren til Cursors MCP-indstillinger, genstart Cursor og tjek, at think4ever-værktøjerne indlæses. Trinene er de samme som i vores vejledning <a href="/da/tutorials/design-in-think-code-in-codex/" class="text-[#1b30a7] hover:underline font-medium">Design i Think, kod i Codex</a>.</p>
 <figure class="my-8">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-6.jpg" alt="think4ever giver dig opsætningskoden til Cursor. Dit token vises kun én gang." class="w-full h-auto" />
+<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-6.jpg" alt="Think4Ever giver dig opsætningskoden til Cursor. Dit token vises kun én gang." class="w-full h-auto" />
 </div>
 <figcaption class="mt-4 text-center text-sm italic text-gray-500">Think4Ever giver dig opsætningskoden til Cursor. Dit token vises kun én gang.</figcaption>
 </figure>
 <figure class="my-8">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-7.jpg" alt="think4ever forbundet i Cursor." class="w-full h-auto" />
+<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-7.jpg" alt="Think4Ever forbundet i Cursor." class="w-full h-auto" />
 </div>
 <figcaption class="mt-4 text-center text-sm italic text-gray-500">Think4Ever forbundet i Cursor.</figcaption>
 </figure>
@@ -116,7 +116,7 @@ hideThumbnail: true
 </figure>
 <figure class="my-8">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-10.jpg" alt="think4ever læser koden tilbage og kortlægger den mod designet." class="w-full h-auto" />
+<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-10.jpg" alt="Think4Ever læser koden tilbage og kortlægger den mod designet." class="w-full h-auto" />
 </div>
 <figcaption class="mt-4 text-center text-sm italic text-gray-500">Think4Ever læser koden tilbage og kortlægger den mod designet.</figcaption>
 </figure>
@@ -149,7 +149,7 @@ hideThumbnail: true
 <p class="mt-4">Det lader os vælge agent pr. projekt uden at ændre måden, vi arbejder på: Cursor når vi vil blive i editoren, Codex til lange autonome kørsler, og Claude til at gennemgå et værktøj og finde huller i dets logik. For at bruge Claude Code som bygger i stedet, se vores vejledning <a href="/da/tutorials/how-to-design-in-think/" class="text-[#1b30a7] hover:underline font-medium">Design i Think, kod i Claude</a>. Designet, reglerne og tjeklisten forbliver de samme.</p>
 <figure class="my-8">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-12.jpg" alt="Ét design i think4ever fodrer enhver kodningsagent." class="w-full h-auto" />
+<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-12.jpg" alt="Ét design i Think4Ever fodrer enhver kodningsagent." class="w-full h-auto" />
 </div>
 <figcaption class="mt-4 text-center text-sm italic text-gray-500">Ét design i Think4Ever fodrer enhver kodningsagent.</figcaption>
 </figure>

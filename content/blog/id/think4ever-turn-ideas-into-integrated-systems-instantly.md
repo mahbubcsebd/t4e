@@ -43,7 +43,7 @@ image: "/images/blog/ideas-integrated-systems-thumbnail.jpg"
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/blog/blog-1-img-2.jpg" alt="Ikhtisar Konsep" class="w-full h-auto" />
+<img src="/images/blog/blog-1-img-2-v2.jpg" alt="Ikhtisar Konsep" class="w-full h-auto" />
 </div>
 <figcaption class="text-center text-sm text-gray-400 mt-3 italic">Gambar 2: Ikhtisar Konsep</figcaption>
 </figure>
@@ -92,8 +92,8 @@ image: "/images/blog/ideas-integrated-systems-thumbnail.jpg"
 <h2 class="text-2xl font-bold text-gray-900 mb-4">5. Mengatasi Krisis Perusahaan</h2>
 <p>Perusahaan besar terhambat oleh utang teknis dan kelangkaan sumber daya. Think4Ever menyelesaikan masalah pelik tersebut:</p>
 <ul class="list-disc pl-5 space-y-3 mt-4">
-<li><strong>Koherensi Sistem:</strong> Berperan sebagai lapisan koherensi agar kode tetap benar saat kebutuhan berubah, mengatasi 60% penundaan proyek yang oleh Gartner dikaitkan dengan pengerjaan ulang.</li>
-<li><strong>Otonomi Terkelola:</strong> Menutup kesenjangan bagi 74% perusahaan yang menyebut tata kelola sebagai hambatan melalui otomatisasi silsilah data dan jejak audit transparan.</li>
+<li><strong>Koherensi Sistem:</strong> Berfungsi sebagai lapisan koherensi yang membantu menjaga kode tetap selaras dengan desain saat kebutuhan berubah, sehingga mengurangi pengerjaan ulang.</li>
+<li><strong>Otonomi Terkelola:</strong> Membantu mengatasi kekhawatiran tata kelola dengan mengotomatiskan silsilah data dan menyediakan jejak audit yang transparan.</li>
 <li><strong>Refactoring Sistem Warisan:</strong> Menyerap kode warisan "kotak hitam" untuk merekayasa balik dokumentasi dan menjalankan refactoring aman ke arsitektur modern.</li>
 <li><strong>Augmentasi Digital:</strong> Mengurai backlog 18–24 bulan dengan memungkinkan staf beralih dari "penulis kode" menjadi "orkestrator" yang memimpin armada agen.</li>
 <li><strong>Keamanan &amp; Kepatuhan:</strong> Memperlakukan keamanan sebagai lapisan arsitektur inti, menghasilkan diagram keamanan otomatis dan memvalidasi kode lewat skrip uji otomatis.</li>

@@ -220,7 +220,7 @@
     "ideaLabel": "Descrivi la tua idea o incolla un link GitHub",
     "chipsLabel": "Scegli da dove iniziare",
     "required": "Raccontaci prima qualcosa: basta una frase.",
-    "freePlan": "Piano gratuito con 500 crediti",
+    "freePlan": "Piano gratuito con 500 crediti (porta la tua chiave IA)",
     "noCard": "Nessuna carta di credito",
     "haveAccount": "Hai un account?",
     "signIn": "Accedi",
@@ -378,6 +378,9 @@
     "whatsNewDesc": "Ogni nuova funzione, mese per mese.",
     "docsDesc": "Guide per ogni parte di Think4Ever.",
     "showcaseDesc": "App reali create con Think4Ever."
+  },
+  "brand": {
+    "whatIs": "Think4Ever è una piattaforma di IA che trasforma un’idea o una base di codice esistente in un blueprint vivo di come deve funzionare il tuo software."
   },
   "hero": {
     "intro": "Un blueprint vivo è il diagramma di architettura e la specifica del suo software in un unico posto. Il suo team lo rivede e i suoi agenti di codifica costruiscono a partire da esso. Questo è lo sviluppo guidato da specifiche: concordare cosa deve fare il sistema, poi scrivere il codice."
@@ -760,7 +763,7 @@
       "Il suo primo progetto è gratuito",
       "Costruire da zero, estendere l'esistente, modernizzare il legacy",
       "Collegare Claude Code, Cursor o Codex tramite MCP",
-      "BYOK (usi il suo modello)",
+      "BYOK (porta la tua chiave IA)",
       "Passi a un piano superiore quando i limiti gratuiti non bastano più"
     ],
     "plan1Btn": "Iniziare gratis",
@@ -1512,7 +1515,7 @@
   },
   "layout": {
     "metaTitle": "Think4Ever: sviluppo con l'IA guidato dalle specifiche",
-    "metaDesc": "Trasformi la sua idea o il codice in un living blueprint: architettura, flussi e regole seguiti dai suoi agenti di codifica. Con Claude Code, Codex e Cursor.",
+    "metaDesc": "Descrivi un'idea o porta il tuo codice. Think4Ever è il builder di app IA che parte dal design e si guida con le specifiche: vibe coding, fatto bene.",
     "breadcrumbHome": "Home"
   },
   "notFoundPage": {
@@ -1593,7 +1596,7 @@
         "features": [
           "App Android nativa per telefoni e tablet",
           "Le stesse funzionalità della piattaforma web",
-          "Sicurezza dei dati su Play Store: nessun dato raccolto o condiviso con terze parti"
+          "Sicurezza dei dati sul Play Store: vengono raccolti indirizzo IP e informazioni sul dispositivo, come descritto nell’informativa sulla privacy. I tuoi dati non vengono mai venduti."
         ]
       },
       "ios": {

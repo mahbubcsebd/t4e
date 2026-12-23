@@ -220,7 +220,7 @@
     "ideaLabel": "Beschrijf je idee of plak een GitHub-link",
     "chipsLabel": "Kies waar je begint",
     "required": "Vertel ons eerst kort iets: één zin is genoeg.",
-    "freePlan": "Gratis abonnement met 500 credits",
+    "freePlan": "Gratis abonnement met 500 credits (eigen AI-sleutel)",
     "noCard": "Geen creditcard",
     "haveAccount": "Al een account?",
     "signIn": "Inloggen",
@@ -378,6 +378,9 @@
     "whatsNewDesc": "Elke nieuwe functie, maand voor maand.",
     "docsDesc": "Handleidingen voor elk onderdeel van Think4Ever.",
     "showcaseDesc": "Echte apps gebouwd met Think4Ever."
+  },
+  "brand": {
+    "whatIs": "Think4Ever is een AI-platform dat een idee of bestaande code omzet in een levende blauwdruk van hoe je software moet werken."
   },
   "hero": {
     "intro": "Een levende blueprint is het architectuurdiagram en de specificatie van uw software op één plek. Uw team beoordeelt hem en uw coding-agents bouwen erop voort. Dat is specificatiegedreven ontwikkeling: eerst afspreken wat het systeem moet doen en dan pas de code schrijven."
@@ -760,7 +763,7 @@
       "Uw 1 project is gratis",
       "Nieuw bouwen, uitbreiden of legacy moderniseren",
       "Koppel Claude Code, Cursor of Codex via MCP",
-      "BYOK (breng uw eigen model mee)",
+      "BYOK (eigen AI-sleutel)",
       "Upgrade zodra u de gratis limieten ontgroeit"
     ],
     "plan1Btn": "Gratis starten",
@@ -1512,7 +1515,7 @@
   },
   "layout": {
     "metaTitle": "Think4Ever: Spec-Driven AI Development en Blueprints",
-    "metaDesc": "Zet uw idee of code om in een levende blueprint: architectuur, workflows en regels die AI coding-agents volgen. Werkt met Claude Code, Codex en Cursor.",
+    "metaDesc": "Beschrijf een idee of breng je code mee. Think4Ever is de AI-appbouwer die eerst ontwerpt en op specificaties draait: vibe coding, maar dan goed.",
     "breadcrumbHome": "Start"
   },
   "notFoundPage": {
@@ -1593,7 +1596,7 @@
         "features": [
           "Native Android-app voor telefoons en tablets",
           "Dezelfde mogelijkheden als het webplatform",
-          "Play Store-gegevensveiligheid: geen gegevens verzameld of gedeeld met derden"
+          "Gegevensbeveiliging in de Play Store: IP-adres en apparaatgegevens worden verzameld, zoals het privacybeleid beschrijft. Je gegevens worden nooit verkocht."
         ]
       },
       "ios": {

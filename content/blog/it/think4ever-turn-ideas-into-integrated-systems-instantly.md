@@ -43,7 +43,7 @@ image: "/images/blog/ideas-integrated-systems-thumbnail.jpg"
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/blog/blog-1-img-2.jpg" alt="Panoramica del concetto" class="w-full h-auto" />
+<img src="/images/blog/blog-1-img-2-v2.jpg" alt="Panoramica del concetto" class="w-full h-auto" />
 </div>
 <figcaption class="text-center text-sm text-gray-400 mt-3 italic">Fig. 2: panoramica del concetto</figcaption>
 </figure>
@@ -92,8 +92,8 @@ image: "/images/blog/ideas-integrated-systems-thumbnail.jpg"
 <h2 class="text-2xl font-bold text-gray-900 mb-4">5. Risolvere la crisi delle grandi aziende</h2>
 <p>Le grandi aziende sono frenate da debito tecnico e scarsità di risorse. Think4Ever risolve questi problemi «ostici»:</p>
 <ul class="list-disc pl-5 space-y-3 mt-4">
-<li><strong>Coerenza del sistema:</strong> funge da livello di coerenza per garantire che il codice resti corretto al cambiare dei requisiti, affrontando il 60% dei ritardi di progetto che Gartner attribuisce ai rifacimenti.</li>
-<li><strong>Autonomia governata:</strong> colma il divario per il 74% delle aziende che indicano la governance come ostacolo, automatizzando la data lineage e fornendo tracce di audit trasparenti.</li>
+<li><strong>Coerenza del sistema:</strong> Funziona da livello di coerenza che aiuta a mantenere il codice allineato al progetto quando i requisiti cambiano, riducendo le rilavorazioni.</li>
+<li><strong>Autonomia governata:</strong> Aiuta ad affrontare le preoccupazioni di governance automatizzando la data lineage e fornendo audit trail trasparenti.</li>
 <li><strong>Refactoring del legacy:</strong> acquisisce codice legacy «a scatola nera» per ricostruirne la documentazione tramite reverse engineering ed eseguire un refactoring sicuro verso architetture moderne.</li>
 <li><strong>Potenziamento digitale:</strong> smaltisce backlog di 18–24 mesi permettendo al personale di passare da «programmatori» a «orchestratori» alla guida di una flotta di agenti.</li>
 <li><strong>Sicurezza e conformità:</strong> tratta la sicurezza come un livello architetturale fondamentale, generando automaticamente diagrammi di sicurezza e convalidando il codice con script di test automatici.</li>

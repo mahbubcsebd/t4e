@@ -268,7 +268,7 @@ hideThumbnail: true
 
 <figure class="my-10">
 <div class="w-full md:max-w-[560px] mx-auto overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/hardening/choose-fixer.png" width="787" height="811" alt="How do you want to fix it: Claude Code, Cursor, Codex or think4ever Agents in DEV mode" class="w-full h-auto" />
+<img src="/images/tutorials/hardening/choose-fixer.png" width="787" height="811" alt="How do you want to fix it: Claude Code, Cursor, Codex or Think4Ever Agents in DEV mode" class="w-full h-auto" />
 </div>
 <figcaption class="mt-3 text-sm text-center text-gray-500">Pick your own tool or the Think4Ever Agents.</figcaption>
 </figure>

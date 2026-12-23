@@ -89,13 +89,13 @@ hideThumbnail: true
 <p class="mt-4"><strong>Povežite Cursor jednom.</strong> U projektu otvorite MCP &amp; Tools i izradite pristupni token. Dodajte Think4Ever poslužitelj u MCP postavke Cursora, ponovno pokrenite Cursor i provjerite učitavaju li se Think4Ever alati. Koraci su isti kao u našem vodiču <a href="/hr/tutorials/design-in-think-code-in-codex/" class="text-[#1b30a7] hover:underline font-medium">Dizajn u Thinku, kod u Codexu</a>.</p>
 <figure class="my-8">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-6.jpg" alt="think4ever vam daje isječak za postavljanje Cursora. Vaš token prikazuje se samo jednom." class="w-full h-auto" />
+<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-6.jpg" alt="Think4Ever vam daje isječak za postavljanje Cursora. Vaš token prikazuje se samo jednom." class="w-full h-auto" />
 </div>
 <figcaption class="mt-4 text-center text-sm italic text-gray-500">Think4Ever vam daje isječak za postavljanje Cursora. Vaš token prikazuje se samo jednom.</figcaption>
 </figure>
 <figure class="my-8">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-7.jpg" alt="think4ever povezan u Cursoru." class="w-full h-auto" />
+<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-7.jpg" alt="Think4Ever povezan u Cursoru." class="w-full h-auto" />
 </div>
 <figcaption class="mt-4 text-center text-sm italic text-gray-500">Think4Ever povezan u Cursoru.</figcaption>
 </figure>
@@ -104,7 +104,7 @@ hideThumbnail: true
 <p class="mt-4">Odatle je Cursor izgradio Node.js i Express aplikaciju s MySQL bazom podataka i frontendom u običnom JavaScriptu. Povezao je izvore podataka i izgradio svaki ekran prema odobrenim dizajnima. Izrada se odvija u Cursoru, pa ne troši Think4Ever kredite.</p>
 <figure class="my-8">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-8.jpg" alt="Cursor gradi nadzornu ploču iz think4ever dizajna." class="w-full h-auto" />
+<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-8.jpg" alt="Cursor gradi nadzornu ploču iz Think4Ever dizajna." class="w-full h-auto" />
 </div>
 <figcaption class="mt-4 text-center text-sm italic text-gray-500">Cursor gradi nadzornu ploču iz Think4Ever dizajna.</figcaption>
 </figure>
@@ -118,7 +118,7 @@ hideThumbnail: true
 </figure>
 <figure class="my-8">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-10.jpg" alt="think4ever čita kod natrag i mapira ga na dizajn." class="w-full h-auto" />
+<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-10.jpg" alt="Think4Ever čita kod natrag i mapira ga na dizajn." class="w-full h-auto" />
 </div>
 <figcaption class="mt-4 text-center text-sm italic text-gray-500">Think4Ever čita kod natrag i mapira ga na dizajn.</figcaption>
 </figure>

@@ -63,7 +63,7 @@ hideThumbnail: true
 </figure>
 <figure class="my-8">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-3.jpg" alt="Blueprint di think4ever: setiap layar dan blok dasbor." class="w-full h-auto" />
+<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-3.jpg" alt="Blueprint di Think4Ever: setiap layar dan blok dasbor." class="w-full h-auto" />
 </div>
 <figcaption class="mt-4 text-center text-sm italic text-gray-500">Blueprint di Think4Ever: setiap layar dan blok dasbor.</figcaption>
 </figure>
@@ -88,13 +88,13 @@ hideThumbnail: true
 <p class="mt-4"><strong>Hubungkan Cursor sekali saja.</strong> Di proyek, buka MCP &amp; Tools dan buat token akses. Tambahkan server Think4Ever ke pengaturan MCP Cursor, mulai ulang Cursor, lalu pastikan alat Think4Ever termuat. Langkahnya sama seperti di tutorial <a href="/id/tutorials/design-in-think-code-in-codex/" class="text-[#1b30a7] hover:underline font-medium">Rancang di Think, Tulis Kode di Codex</a> kami.</p>
 <figure class="my-8">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-6.jpg" alt="think4ever memberi Anda cuplikan penyiapan Cursor. Token Anda hanya ditampilkan satu kali." class="w-full h-auto" />
+<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-6.jpg" alt="Think4Ever memberi Anda cuplikan penyiapan Cursor. Token Anda hanya ditampilkan satu kali." class="w-full h-auto" />
 </div>
 <figcaption class="mt-4 text-center text-sm italic text-gray-500">Think4Ever memberi Anda cuplikan penyiapan Cursor. Token Anda hanya ditampilkan satu kali.</figcaption>
 </figure>
 <figure class="my-8">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-7.jpg" alt="think4ever terhubung di Cursor." class="w-full h-auto" />
+<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-7.jpg" alt="Think4Ever terhubung di Cursor." class="w-full h-auto" />
 </div>
 <figcaption class="mt-4 text-center text-sm italic text-gray-500">Think4Ever terhubung di Cursor.</figcaption>
 </figure>
@@ -117,7 +117,7 @@ hideThumbnail: true
 </figure>
 <figure class="my-8">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-10.jpg" alt="think4ever membaca ulang kode dan memetakannya ke desain." class="w-full h-auto" />
+<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-10.jpg" alt="Think4Ever membaca ulang kode dan memetakannya ke desain." class="w-full h-auto" />
 </div>
 <figcaption class="mt-4 text-center text-sm italic text-gray-500">Think4Ever membaca ulang kode dan memetakannya ke desain.</figcaption>
 </figure>
@@ -150,7 +150,7 @@ hideThumbnail: true
 <p class="mt-4">Dengan begitu kami dapat memilih agen per proyek tanpa mengubah cara kerja: Cursor saat ingin tetap di editor, Codex untuk eksekusi otonom berdurasi panjang, dan Claude untuk meninjau alat serta menemukan celah logika. Untuk menggunakan Claude Code sebagai pembangunnya, lihat tutorial <a href="/id/tutorials/how-to-design-in-think/" class="text-[#1b30a7] hover:underline font-medium">Rancang di Think, Tulis Kode di Claude</a> kami. Desain, aturan, dan daftar periksanya tetap sama.</p>
 <figure class="my-8">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-12.jpg" alt="Satu desain di think4ever memberi umpan ke setiap agen koding." class="w-full h-auto" />
+<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-12.jpg" alt="Satu desain di Think4Ever memberi umpan ke setiap agen koding." class="w-full h-auto" />
 </div>
 <figcaption class="mt-4 text-center text-sm italic text-gray-500">Satu desain di Think4Ever memberi umpan ke setiap agen koding.</figcaption>
 </figure>

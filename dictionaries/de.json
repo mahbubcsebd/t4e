@@ -220,7 +220,7 @@
     "ideaLabel": "Beschreiben Sie Ihre Idee oder fügen Sie einen GitHub-Link ein",
     "chipsLabel": "Wählen Sie, wo Sie anfangen",
     "required": "Erzählen Sie uns zuerst kurz etwas dazu: ein Satz genügt.",
-    "freePlan": "Kostenloser Tarif mit 500 Credits",
+    "freePlan": "Kostenloser Tarif mit 500 Credits (eigener KI-Schlüssel)",
     "noCard": "Keine Kreditkarte",
     "haveAccount": "Schon ein Konto?",
     "signIn": "Anmelden",
@@ -378,6 +378,9 @@
     "whatsNewDesc": "Alle neuen Funktionen, Monat für Monat.",
     "docsDesc": "Anleitungen für jeden Teil von Think4Ever.",
     "showcaseDesc": "Echte Apps, gebaut mit Think4Ever."
+  },
+  "brand": {
+    "whatIs": "Think4Ever ist eine KI-Plattform, die eine Idee oder eine bestehende Codebasis in einen lebendigen Blueprint verwandelt, der beschreibt, wie Ihre Software funktionieren soll."
   },
   "hero": {
     "intro": "Ein lebendiger Bauplan ist das Architekturdiagramm und die Spezifikation Ihrer Software an einem Ort. Ihr Team prüft ihn, und Ihre Coding-Agenten bauen darauf auf. Das ist Spec-Driven Development: Erst festlegen, was das System leisten muss, dann den Code schreiben."
@@ -760,7 +763,7 @@
       "Ihr erstes Projekt ist kostenlos",
       "Neu bauen, Bestehendes erweitern, Legacy modernisieren",
       "Claude Code, Cursor oder Codex über MCP verbinden",
-      "BYOK (eigenes Modell mitbringen)",
+      "BYOK (eigener KI-Schlüssel)",
       "Upgraden, sobald Sie über das Gratis-Kontingent hinauswachsen"
     ],
     "plan1Btn": "Jetzt starten",
@@ -1512,7 +1515,7 @@
   },
   "layout": {
     "metaTitle": "Think4Ever: Spec-Driven KI-Entwicklung & Codebasis-Karten",
-    "metaDesc": "Machen Sie Ideen oder bestehenden Code zu einem lebendigen Bauplan: Architektur, Abläufe und Regeln für Claude Code, Codex und Cursor. Kostenlos starten.",
+    "metaDesc": "Beschreiben Sie eine Idee oder bringen Sie Ihren Code mit. Think4Ever ist der KI-App-Builder mit Design zuerst: Vibe Coding, richtig gemacht.",
     "breadcrumbHome": "Startseite"
   },
   "notFoundPage": {
@@ -1593,7 +1596,7 @@
         "features": [
           "Native Android-App für Smartphones und Tablets",
           "Gleicher Funktionsumfang wie auf der Web-Plattform",
-          "Datensicherheit laut Play Store: Keine Datenerhebung oder Weitergabe an Dritte"
+          "Datensicherheit im Play Store: IP-Adresse und Geräteinformationen werden erfasst, wie in der Datenschutzerklärung beschrieben. Ihre Daten werden nie verkauft."
         ]
       },
       "ios": {

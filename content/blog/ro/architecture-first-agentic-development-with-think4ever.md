@@ -69,7 +69,7 @@ image: "/images/blog/architecture-first-agentic-development-thumbnail.jpg"
 <ol class="list-decimal pl-5 space-y-3 mt-4">
 <li><strong>Faza de descoperire:</strong> utilizatorul oferă intenția la nivel înalt. Think4Ever generează designuri complete, inclusiv concepte, specificații funcționale/tehnice, designul bazei de date, ERD-uri, fluxuri de lucru, persona și hărți de integrare.</li>
 <li><strong>Revizuire și blocare:</strong> liderul uman revizuiește și „blochează” arhitectura.</li>
-<li><strong>Execuție țintită:</strong> subagenții construiesc componente individuale pe baza unor „reguli ale lumii” predefinite, rezultând cod consecvent și fără bug-uri.</li>
+<li><strong>Execuție țintită:</strong> Subagenții construiesc componentele individuale pe baza unor „reguli ale lumii” predefinite, obținând cod consecvent care urmează planul.</li>
 <li><strong>Verificare:</strong> testarea automată se asigură că implementarea respectă strict contractul arhitectural.</li>
 </ol>
 </section>

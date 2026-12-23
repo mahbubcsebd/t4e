@@ -232,7 +232,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 </div>
 <div class="flex flex-col gap-0.5">
 <span class="text-[9px] font-bold text-[#093cad] uppercase tracking-wider font-semibold">ডিজাইন-ফার্স্ট ফলাফল</span>
-<p class="text-[13px] font-medium leading-relaxed"><span class="text-gradient font-semibold">মেশিন-পাঠযোগ্য JSON স্পেসিফিকেশনের বিপরীতে স্বয়ংক্রিয় লিন্টিংয়ের মাধ্যমে নিশ্চিত।</span></p>
+<p class="text-[13px] font-medium leading-relaxed"><span class="text-gradient font-semibold">মেশিন-পাঠযোগ্য JSON স্পেসিফিকেশনের বিপরীতে লিন্টার দিয়ে স্বয়ংক্রিয়ভাবে যাচাই করা হয়।</span></p>
 </div>
 </div>
 
@@ -291,7 +291,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 <tr class="hover:bg-gray-50/50 transition-colors">
 <td class="p-3 md:p-5 font-bold text-gray-900 bg-gray-50/30">আর্কিটেকচারাল প্রয়োগ</td>
 <td class="p-3 md:p-5 text-gray-500 whitespace-normal">হ্যালুসিনেশনপ্রবণ; এজেন্টরা বিশ্বাসযোগ্য কিন্তু বৈশ্বিক সিস্টেম লঙ্ঘনকারী কোড লেখে।</td>
-<td class="p-3 md:p-5 font-medium whitespace-normal"><span class="text-gradient font-semibold">মেশিন-পাঠযোগ্য JSON স্পেসিফিকেশনের বিপরীতে স্বয়ংক্রিয় লিন্টিংয়ের মাধ্যমে নিশ্চিত।</span></td>
+<td class="p-3 md:p-5 font-medium whitespace-normal"><span class="text-gradient font-semibold">মেশিন-পাঠযোগ্য JSON স্পেসিফিকেশনের বিপরীতে লিন্টার দিয়ে স্বয়ংক্রিয়ভাবে যাচাই করা হয়।</span></td>
 </tr>
 <tr class="hover:bg-gray-50/50 transition-colors">
 <td class="p-3 md:p-5 font-bold text-gray-900 bg-gray-50/30">টোকেন ব্যবহারের দক্ষতা</td>

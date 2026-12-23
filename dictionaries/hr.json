@@ -151,6 +151,9 @@
     "whatsNew": "Što je novo",
     "whatsNewDesc": "Svaka nova značajka, mjesec po mjesec."
   },
+  "brand": {
+    "whatIs": "Think4Ever je AI platforma koja ideju ili postojeću bazu koda pretvara u živi nacrt kako bi vaš softver trebao raditi."
+  },
   "hero": {
     "intro": "Živi nacrt je arhitektonski dijagram i specifikacija vašeg softvera na jednom mjestu. Vaš tim ga pregledava, a agenti za kodiranje grade na temelju njega. To je razvoj vođen specifikacijama: dogovorite što sustav mora raditi, pa tek onda napišite kod."
   },
@@ -530,7 +533,7 @@
       "Vaš 1 projekt je besplatan",
       "Izgradite novo, proširite postojeće, modernizirajte naslijeđeno",
       "Povežite Claude Code, Cursor ili Codex putem MCP-a",
-      "BYOK (donesite vlastiti model)",
+      "BYOK (vlastiti AI ključ)",
       "Nadogradite kada prerastete besplatna ograničenja"
     ],
     "plan1Btn": "Počnite besplatno",
@@ -1363,7 +1366,7 @@
         "features": [
           "Izvorna Android aplikacija za telefone i tablete",
           "Iste mogućnosti kao web-platforma",
-          "Sigurnost podataka na Play Storeu: nikakvi se podaci ne prikupljaju niti dijele s trećim stranama"
+          "Sigurnost podataka u trgovini Play: prikupljaju se IP adresa i podaci o uređaju, kako opisuje pravilnik o privatnosti. Vaši se podaci nikada ne prodaju."
         ]
       },
       "ios": {

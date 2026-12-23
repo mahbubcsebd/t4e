@@ -85,7 +85,7 @@ hideThumbnail: true
 </div>
 <figure class="my-8">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/blog/the-silent-failure-of-agentic-coding/the-silent-failure-of-agentic-coding-1.jpg" alt="think4ever'da Boşluk Analizi: her analiz tarihe ve aşamaya göre saklanır, tasarımın her bölümü için puanla birlikte." class="w-full h-auto" />
+<img src="/images/blog/the-silent-failure-of-agentic-coding/the-silent-failure-of-agentic-coding-1.jpg" alt="Think4Ever'da Boşluk Analizi: her analiz tarihe ve aşamaya göre saklanır, tasarımın her bölümü için puanla birlikte." class="w-full h-auto" />
 </div>
 <figcaption class="mt-4 text-center text-sm italic text-gray-500">Her analiz tarihe ve aşamaya göre saklanır: Aşama 3, %8'den %87'ye ve %95'e; Aşama 2 ise %72'den %94'e çıktı.</figcaption>
 </figure>

@@ -121,7 +121,7 @@ image: "/images/blog/think4ever-approach-vs-vibe-coding-thumbnail.jpg"
 </div>
 <div class="flex flex-col gap-0.5">
 <span class="text-[9px] font-bold text-[#093cad] uppercase tracking-wider font-semibold">Abordarea autonomă Think4Ever</span>
-<p class="text-[13px] font-medium leading-relaxed"><span class="text-gradient">Scară verticală nelimitată prin păstrarea contextului între sesiuni și urmărirea stării pe bază de graf.</span></p>
+<p class="text-[13px] font-medium leading-relaxed"><span class="text-gradient">Păstrarea contextului între sesiuni și urmărirea stării pe bază de grafuri mențin coerente proiectele de lungă durată.</span></p>
 </div>
 </div>
 
@@ -180,7 +180,7 @@ image: "/images/blog/think4ever-approach-vs-vibe-coding-thumbnail.jpg"
 <tr class="hover:bg-gray-50/50 transition-colors">
 <td class="p-3 md:p-5 font-bold text-gray-900 bg-gray-50/30">Limita de scalabilitate</td>
 <td class="p-3 md:p-5 text-gray-500 whitespace-normal">Se lovește de un zid când complexitatea codebase-ului depășește fereastra de context a LLM-ului.</td>
-<td class="p-3 md:p-5 font-medium whitespace-normal"><span class="text-gradient">Scară verticală nelimitată prin păstrarea contextului între sesiuni și urmărirea stării pe bază de graf.</span></td>
+<td class="p-3 md:p-5 font-medium whitespace-normal"><span class="text-gradient">Păstrarea contextului între sesiuni și urmărirea stării pe bază de grafuri mențin coerente proiectele de lungă durată.</span></td>
 </tr>
 <tr class="hover:bg-gray-50/50 transition-colors">
 <td class="p-3 md:p-5 font-bold text-gray-900 bg-gray-50/30">Eficiența resurselor</td>
@@ -202,7 +202,7 @@ image: "/images/blog/think4ever-approach-vs-vibe-coding-thumbnail.jpg"
 
 <section>
 <h2 class="text-2xl font-bold text-gray-900 mb-4">Concluzie</h2>
-<p><strong>Realitatea structurală:</strong> instrumentele tradiționale de programare AI sunt create pentru a-i ajuta pe ingineri să-și gestioneze obiceiurile vechi de dezvoltare ceva mai repede. Think4Ever este arhetipul de platformă câștigător — construit de la zero pentru o eră în care AI-ul nu doar vă ajută să scrieți codul, ci se ocupă de arhitectura, execuția, păstrarea contextului și securitatea întregului ecosistem software enterprise.</p>
+<p><strong>Realitatea structurală:</strong> Instrumentele tradiționale de programare cu AI îi ajută pe ingineri să gestioneze ceva mai repede obiceiurile moștenite de dezvoltare. Think4Ever este construit de la zero pentru o epocă în care AI-ul nu doar ajută la scrierea codului, ci pornește de la arhitectura, contextul de execuție și regulile de securitate ale întregului sistem.</p>
 
 <div class="mt-8 p-6 bg-gray-50 rounded-xl border border-gray-100">
   <p class="text-gray-900 font-medium m-0">

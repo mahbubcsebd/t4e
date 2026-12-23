@@ -41,7 +41,7 @@ export default function FaqAccordion() {
           </h1>
 
           <p className="text-base sm:text-lg text-muted-foreground max-w-2xl mx-auto mb-8 leading-relaxed">
-            {t("faqPage.heroSubtitle")}
+            {t("brand.whatIs")} {t("faqPage.heroSubtitle")}
           </p>
 
           <div className="flex justify-center gap-4">

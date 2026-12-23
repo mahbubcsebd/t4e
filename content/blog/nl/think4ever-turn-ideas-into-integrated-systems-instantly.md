@@ -42,7 +42,7 @@ image: "/images/blog/ideas-integrated-systems-thumbnail.jpg"
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/blog/blog-1-img-2.jpg" alt="Conceptoverzicht" class="w-full h-auto" />
+<img src="/images/blog/blog-1-img-2-v2.jpg" alt="Conceptoverzicht" class="w-full h-auto" />
 </div>
 <figcaption class="text-center text-sm text-gray-400 mt-3 italic">Fig. 2: Conceptoverzicht</figcaption>
 </figure>
@@ -91,8 +91,8 @@ image: "/images/blog/ideas-integrated-systems-thumbnail.jpg"
 <h2 class="text-2xl font-bold text-gray-900 mb-4">5. De enterprise-crisis oplossen</h2>
 <p>Grote ondernemingen worden geremd door technische schuld en schaarste aan specialisten. Think4Ever pakt deze hardnekkige knelpunten aan:</p>
 <ul class="list-disc pl-5 space-y-3 mt-4">
-<li><strong>Systeemcoherentie:</strong> Fungeert als coherentielaag die code kloppend houdt wanneer vereisten veranderen, gericht op de 60% van projectvertragingen die Gartner toeschrijft aan herstelwerk.</li>
-<li><strong>Beheerde autonomie:</strong> Dicht de kloof voor de 74% van ondernemingen die governance als drempel noemen door datatracering en transparante auditsporen te automatiseren.</li>
+<li><strong>Systeemcoherentie:</strong> Werkt als samenhanglaag die helpt de code in lijn met het ontwerp te houden als eisen veranderen, en vermindert herwerk.</li>
+<li><strong>Beheerde autonomie:</strong> Helpt governancezorgen weg te nemen door datalineage te automatiseren en transparante audittrails te bieden.</li>
 <li><strong>Legacy-refactoring:</strong> Leest "black box"-legacycode in om documentatie te reconstrueren en veilig naar moderne architecturen te refactoren.</li>
 <li><strong>Digitale versterking:</strong> Werkt achterstanden van 18–24 maanden weg doordat medewerkers van "codeurs" naar "orkestrators" van een vloot agents doorgroeien.</li>
 <li><strong>Beveiliging &amp; compliance:</strong> Behandelt beveiliging als een architecturale kernlaag, genereert automatisch beveiligingsdiagrammen en valideert code met geautomatiseerde testscripts.</li>

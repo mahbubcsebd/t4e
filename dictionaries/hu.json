@@ -220,7 +220,7 @@
     "ideaLabel": "Írd le az ötletedet, vagy illessz be egy GitHub-hivatkozást",
     "chipsLabel": "Válaszd ki, hol kezdesz",
     "required": "Mesélj róla röviden: egy mondat elég.",
-    "freePlan": "Ingyenes csomag 500 kredittel",
+    "freePlan": "Ingyenes csomag 500 kredittel (saját AI-kulcs)",
     "noCard": "Bankkártya nélkül",
     "haveAccount": "Van fiókod?",
     "signIn": "Bejelentkezés",
@@ -378,6 +378,9 @@
     "whatsNewDesc": "Minden új funkció, hónapról hónapra.",
     "docsDesc": "Útmutatók a Think4Ever minden részéhez.",
     "showcaseDesc": "Valódi alkalmazások, a Think4Everrel építve."
+  },
+  "brand": {
+    "whatIs": "A Think4Ever egy MI-platform, amely egy ötletből vagy meglévő kódbázisból élő tervrajzot készít arról, hogyan kell működnie a szoftverednek."
   },
   "hero": {
     "intro": "Az élő blueprint a szoftver architektúradiagramja és specifikációja egy helyen. A csapat átnézi, a kódolóügynökök pedig ebből építkeznek. Ez a specifikációvezérelt fejlesztés: először megállapodnak abban, mit kell tennie a rendszernek, és csak utána írják meg a kódot."
@@ -760,7 +763,7 @@
       "Az 1 projektje ingyenes",
       "Új építése, meglévő bővítése, örökölt rendszer modernizálása",
       "Claude Code, Cursor vagy Codex csatlakoztatása MCP-n keresztül",
-      "BYOK (saját modell használata)",
+      "BYOK (saját AI-kulcs)",
       "Váltson magasabb csomagra, ha kinövi az ingyenes korlátokat"
     ],
     "plan1Btn": "Ingyenes indulás",
@@ -1512,7 +1515,7 @@
   },
   "layout": {
     "metaTitle": "Think4Ever: specifikációvezérelt AI-fejlesztés",
-    "metaDesc": "Alakítsa ötletét vagy kódját élő blueprintté, amelyet AI-kódolóügynökei követnek. Claude Code, Codex és Cursor támogatás. Ingyenes indulás.",
+    "metaDesc": "Írj le egy ötletet, vagy hozd a kódodat. A Think4Ever a tervezéssel induló, specifikációvezérelt MI-alkalmazásépítő: vibe coding, rendesen.",
     "breadcrumbHome": "Főoldal"
   },
   "notFoundPage": {
@@ -1593,7 +1596,7 @@
         "features": [
           "Natív Android-alkalmazás telefonokra és táblagépekre",
           "Ugyanazok a képességek, mint a webes platformon",
-          "Play Áruház adatbiztonság: nem gyűjtünk és nem osztunk meg adatokat harmadik felekkel"
+          "Play Áruházi adatbiztonság: az IP-cím és az eszközinformációk gyűjtése az adatvédelmi szabályzatban leírtak szerint történik. Adataidat soha nem adjuk el."
         ]
       },
       "ios": {

@@ -42,7 +42,7 @@ image: "/images/blog/ideas-integrated-systems-thumbnail.jpg"
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/blog/blog-1-img-2.jpg" alt="Vue d'ensemble du concept" class="w-full h-auto" />
+<img src="/images/blog/blog-1-img-2-v2.jpg" alt="Vue d'ensemble du concept" class="w-full h-auto" />
 </div>
 <figcaption class="text-center text-sm text-gray-400 mt-3 italic">Fig. 2 : Vue d'ensemble du concept</figcaption>
 </figure>
@@ -91,8 +91,8 @@ image: "/images/blog/ideas-integrated-systems-thumbnail.jpg"
 <h2 class="text-2xl font-bold text-gray-900 mb-4">5. Résoudre la crise des grandes entreprises</h2>
 <p>Les grandes entreprises sont freinées par la dette technique et la pénurie de ressources. Think4Ever résout ces problèmes complexes :</p>
 <ul class="list-disc pl-5 space-y-3 mt-4">
-<li><strong>Cohérence système :</strong> agit comme couche de cohérence pour garantir que le code reste exact lorsque les exigences évoluent, répondant aux 60 % de retards de projets que Gartner relie aux reprises.</li>
-<li><strong>Autonomie gouvernée :</strong> répond aux 74 % d'entreprises citant la gouvernance comme frein en automatisant le lignage des données et en offrant des pistes d'audit transparentes.</li>
+<li><strong>Cohérence système :</strong> Sert de couche de cohérence qui aide à garder le code aligné sur la conception lorsque les exigences changent, et réduit les reprises.</li>
+<li><strong>Autonomie gouvernée :</strong> Aide à répondre aux préoccupations de gouvernance en automatisant la traçabilité des données et en fournissant des pistes d’audit transparentes.</li>
 <li><strong>Refactoring d'existant :</strong> ingère du code historique « boîte noire » pour en extraire la documentation par rétro-ingénierie et exécuter une refonte sûre vers des architectures modernes.</li>
 <li><strong>Augmentation numérique :</strong> résorbe des arriérés de 18 à 24 mois en permettant aux équipes de passer de « codeurs » à « orchestrateurs » pilotant une flotte d'agents.</li>
 <li><strong>Sécurité et conformité :</strong> traite la sécurité comme une couche architecturale centrale, générant automatiquement des diagrammes de sécurité et validant le code par des scripts de test automatisés.</li>

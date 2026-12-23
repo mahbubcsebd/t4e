@@ -84,7 +84,7 @@ hideThumbnail: true
 </div>
 <figure class="my-8">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/blog/the-silent-failure-of-agentic-coding/the-silent-failure-of-agentic-coding-1.jpg" alt="Gap Analysis στο think4ever: κάθε ανάλυση διατηρείται ανά ημερομηνία και φάση, με τη βαθμολογία για κάθε μέρος του σχεδίου." class="w-full h-auto" />
+<img src="/images/blog/the-silent-failure-of-agentic-coding/the-silent-failure-of-agentic-coding-1.jpg" alt="Gap Analysis στο Think4Ever: κάθε ανάλυση διατηρείται ανά ημερομηνία και φάση, με τη βαθμολογία για κάθε μέρος του σχεδίου." class="w-full h-auto" />
 </div>
 <figcaption class="mt-4 text-center text-sm italic text-gray-500">Κάθε ανάλυση διατηρείται ανά ημερομηνία και φάση: η Φάση 3 πήγε από 8% σε 87% και 95% και η Φάση 2 από 72% σε 94%.</figcaption>
 </figure>

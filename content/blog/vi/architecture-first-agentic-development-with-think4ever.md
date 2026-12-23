@@ -68,7 +68,7 @@ image: "/images/blog/architecture-first-agentic-development-thumbnail.jpg"
 <ol class="list-decimal pl-5 space-y-3 mt-4">
 <li><strong>Giai đoạn khám phá:</strong> Người dùng cung cấp ý định ở mức tổng quan. Think4Ever tạo ra bộ thiết kế toàn diện bao gồm khái niệm, đặc tả chức năng/kỹ thuật, thiết kế cơ sở dữ liệu, ERD, quy trình làm việc, chân dung người dùng và bản đồ tích hợp.</li>
 <li><strong>Rà soát & Khóa thiết kế:</strong> Trưởng nhóm kỹ thuật rà soát và “khóa” kiến trúc.</li>
-<li><strong>Thực thi có mục tiêu:</strong> Các agent con xây dựng từng thành phần dựa trên “quy tắc của thế giới” đã định trước, tạo ra mã nguồn nhất quán và ít lỗi.</li>
+<li><strong>Thực thi có mục tiêu:</strong> Các tác nhân phụ xây dựng từng thành phần dựa trên những “quy tắc của thế giới” được định sẵn, cho ra mã nhất quán bám theo bản thiết kế.</li>
 <li><strong>Xác minh:</strong> Kiểm thử tự động bảo đảm phần triển khai khớp chặt chẽ với hợp đồng kiến trúc.</li>
 </ol>
 </section>

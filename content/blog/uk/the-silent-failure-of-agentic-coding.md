@@ -84,7 +84,7 @@ hideThumbnail: true
 </div>
 <figure class="my-8">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/blog/the-silent-failure-of-agentic-coding/the-silent-failure-of-agentic-coding-1.jpg" alt="Аналіз прогалин у think4ever: кожен аналіз зберігається за датою та фазою з оцінкою для кожної частини дизайну." class="w-full h-auto" />
+<img src="/images/blog/the-silent-failure-of-agentic-coding/the-silent-failure-of-agentic-coding-1.jpg" alt="Аналіз прогалин у Think4Ever: кожен аналіз зберігається за датою та фазою з оцінкою для кожної частини дизайну." class="w-full h-auto" />
 </div>
 <figcaption class="mt-4 text-center text-sm italic text-gray-500">Кожен аналіз зберігається за датою та фазою: Фаза 3 пройшла шлях від 8% до 87% і 95%, а Фаза 2 — від 72% до 94%.</figcaption>
 </figure>

@@ -263,7 +263,7 @@ hideThumbnail: true
 
 <figure class="my-10">
 <div class="w-full md:max-w-[560px] mx-auto overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/hardening/choose-fixer.png" width="787" height="811" alt="Bagaimana Anda ingin memperbaikinya: Claude Code, Cursor, Codex, atau agen think4ever dalam mode DEV" class="w-full h-auto" />
+<img src="/images/tutorials/hardening/choose-fixer.png" width="787" height="811" alt="Bagaimana Anda ingin memperbaikinya: Claude Code, Cursor, Codex, atau agen Think4Ever dalam mode DEV" class="w-full h-auto" />
 </div>
 <figcaption class="mt-3 text-sm text-center text-gray-500">Pilih alat Anda sendiri atau agen Think4Ever.</figcaption>
 </figure>

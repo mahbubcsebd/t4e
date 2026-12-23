@@ -62,7 +62,7 @@ hideThumbnail: true
 </figure>
 <figure class="my-8">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-3.jpg" alt="المخطط في think4ever: كل شاشة وكتلة في لوحة التحكم." class="w-full h-auto" />
+<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-3.jpg" alt="المخطط في Think4Ever: كل شاشة وكتلة في لوحة التحكم." class="w-full h-auto" />
 </div>
 <figcaption class="mt-4 text-center text-sm italic text-gray-500">المخطط في Think4Ever: كل شاشة وكتلة في لوحة التحكم.</figcaption>
 </figure>
@@ -87,13 +87,13 @@ hideThumbnail: true
 <p class="mt-4"><strong>اربط Cursor مرة واحدة.</strong> داخل المشروع افتح MCP &amp; Tools وأنشئ رمز وصول. أضف خادم Think4Ever إلى إعدادات MCP في Cursor، وأعد تشغيل Cursor، وتأكد من تحميل أدوات Think4Ever. والخطوات هي نفسها في دليلنا التعليمي <a href="/ar/tutorials/design-in-think-code-in-codex/" class="text-[#1b30a7] hover:underline font-medium">التصميم في Think والبرمجة في Codex</a>.</p>
 <figure class="my-8">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-6.jpg" alt="يمنحك think4ever مقتطف إعداد Cursor. يظهر الرمز مرة واحدة فقط." class="w-full h-auto" />
+<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-6.jpg" alt="يمنحك Think4Ever مقتطف إعداد Cursor. يظهر الرمز مرة واحدة فقط." class="w-full h-auto" />
 </div>
 <figcaption class="mt-4 text-center text-sm italic text-gray-500">يمنحك Think4Ever مقتطف إعداد Cursor. يظهر الرمز مرة واحدة فقط.</figcaption>
 </figure>
 <figure class="my-8">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-7.jpg" alt="think4ever متصلًا داخل Cursor." class="w-full h-auto" />
+<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-7.jpg" alt="Think4Ever متصلًا داخل Cursor." class="w-full h-auto" />
 </div>
 <figcaption class="mt-4 text-center text-sm italic text-gray-500">Think4Ever متصلًا داخل Cursor.</figcaption>
 </figure>
@@ -116,7 +116,7 @@ hideThumbnail: true
 </figure>
 <figure class="my-8">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-10.jpg" alt="يعيد think4ever قراءة الشيفرة ويربطها بالتصميم." class="w-full h-auto" />
+<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-10.jpg" alt="يعيد Think4Ever قراءة الشيفرة ويربطها بالتصميم." class="w-full h-auto" />
 </div>
 <figcaption class="mt-4 text-center text-sm italic text-gray-500">يعيد Think4Ever قراءة الشيفرة ويربطها بالتصميم.</figcaption>
 </figure>
@@ -149,7 +149,7 @@ hideThumbnail: true
 <p class="mt-4">ويتيح لنا ذلك اختيار الوكيل لكل مشروع دون تغيير طريقة عملنا: Cursor عندما نرغب في البقاء داخل المحرر، وCodex للتشغيلات المستقلة الطويلة، وClaude لمراجعة الأداة واكتشاف الفجوات في منطقها. ولاستخدام Claude Code كبانٍ بدلًا منه، راجع دليلنا التعليمي <a href="/ar/tutorials/how-to-design-in-think/" class="text-[#1b30a7] hover:underline font-medium">التصميم في Think والبرمجة في Claude</a>. فالتصميم والقواعد وقائمة التحقق تبقى كما هي.</p>
 <figure class="my-8">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-12.jpg" alt="تصميم واحد في think4ever يغذّي كل وكيل برمجة." class="w-full h-auto" />
+<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-12.jpg" alt="تصميم واحد في Think4Ever يغذّي كل وكيل برمجة." class="w-full h-auto" />
 </div>
 <figcaption class="mt-4 text-center text-sm italic text-gray-500">تصميم واحد في Think4Ever يغذّي كل وكيل برمجة.</figcaption>
 </figure>

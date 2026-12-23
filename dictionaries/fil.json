@@ -220,7 +220,7 @@
     "ideaLabel": "Ilarawan ang ideya mo, o i-paste ang GitHub link",
     "chipsLabel": "Piliin kung saan magsisimula",
     "required": "Magkuwento muna nang kaunti: sapat na ang isang pangungusap.",
-    "freePlan": "Libreng plan na may 500 credit",
+    "freePlan": "Libreng plan na may 500 credit (dalhin ang sarili mong AI key)",
     "noCard": "Walang credit card",
     "haveAccount": "May account ka na?",
     "signIn": "Mag-sign in",
@@ -378,6 +378,9 @@
     "whatsNewDesc": "Bawat bagong feature, buwan-buwan.",
     "docsDesc": "Mga gabay para sa bawat bahagi ng Think4Ever.",
     "showcaseDesc": "Totoong mga app na binuo gamit ang Think4Ever."
+  },
+  "brand": {
+    "whatIs": "Ang Think4Ever ay isang AI platform na ginagawang living blueprint ang isang ideya o kasalukuyang codebase kung paano dapat gumana ang iyong software."
   },
   "hero": {
     "intro": "Ang living blueprint ay ang architecture diagram at specification ng software mo sa iisang lugar. Nire-review ito ng team mo, at doon bumubuo ang mga coding agent mo. Iyan ang spec-driven development: pagkasunduan muna kung ano ang dapat gawin ng system, saka isulat ang code."
@@ -760,7 +763,7 @@
       "Libre ang 1 proyekto mo",
       "Bumuo ng bago, palawakin ang kasalukuyan, i-modernize ang legacy",
       "Ikonekta ang Claude Code, Cursor o Codex sa pamamagitan ng MCP",
-      "BYOK (dalhin ang sarili mong model)",
+      "BYOK (dalhin ang sarili mong AI key)",
       "Mag-upgrade kapag lampas na sa libreng limitasyon"
     ],
     "plan1Btn": "Magsimula nang libre",
@@ -1512,7 +1515,7 @@
   },
   "layout": {
     "metaTitle": "Think4Ever: Spec-Driven AI Development at Code Map",
-    "metaDesc": "Gawing living blueprint ang ideya o code mo na sinusunod ng mga AI coding agent. Gumagana sa Claude Code, Codex at Cursor. Magsimula nang libre.",
+    "metaDesc": "Ilarawan ang ideya o dalhin ang code mo. Ang Think4Ever ay AI app builder na disenyo muna at spec-driven: vibe coding, nang tama. Libreng plan.",
     "breadcrumbHome": "Home"
   },
   "notFoundPage": {
@@ -1593,7 +1596,7 @@
         "features": [
           "Native na Android app para sa mga phone at tablet",
           "Parehong kakayahan ng web platform",
-          "Data safety sa Play Store: walang kinokolektang data o ibinabahagi sa mga third party"
+          "Data safety sa Play Store: kinokolekta ang IP address at impormasyon ng device, ayon sa privacy policy. Hindi kailanman ibinebenta ang iyong data."
         ]
       },
       "ios": {

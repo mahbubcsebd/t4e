@@ -64,7 +64,7 @@ hideThumbnail: true
 </figure>
 <figure class="my-8">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-3.jpg" alt="Blueprintul în think4ever: fiecare ecran și bloc al panoului." class="w-full h-auto" />
+<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-3.jpg" alt="Blueprintul în Think4Ever: fiecare ecran și bloc al panoului." class="w-full h-auto" />
 </div>
 <figcaption class="mt-4 text-center text-sm italic text-gray-500">Blueprintul în Think4Ever: fiecare ecran și bloc al panoului.</figcaption>
 </figure>
@@ -89,13 +89,13 @@ hideThumbnail: true
 <p class="mt-4"><strong>Conectați Cursor o singură dată.</strong> În proiect, deschideți MCP &amp; Tools și creați un token de acces. Adăugați serverul Think4Ever în setările MCP ale Cursor, reporniți Cursor și verificați că instrumentele Think4Ever se încarcă. Pașii sunt aceiași ca în tutorialul nostru <a href="/ro/tutorials/design-in-think-code-in-codex/" class="text-[#1b30a7] hover:underline font-medium">Proiectați în Think, programați în Codex</a>.</p>
 <figure class="my-8">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-6.jpg" alt="think4ever vă oferă fragmentul de configurare pentru Cursor. Token-ul dumneavoastră este afișat o singură dată." class="w-full h-auto" />
+<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-6.jpg" alt="Think4Ever vă oferă fragmentul de configurare pentru Cursor. Token-ul dumneavoastră este afișat o singură dată." class="w-full h-auto" />
 </div>
 <figcaption class="mt-4 text-center text-sm italic text-gray-500">Think4Ever vă oferă fragmentul de configurare pentru Cursor. Token-ul dumneavoastră este afișat o singură dată.</figcaption>
 </figure>
 <figure class="my-8">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-7.jpg" alt="think4ever conectat în Cursor." class="w-full h-auto" />
+<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-7.jpg" alt="Think4Ever conectat în Cursor." class="w-full h-auto" />
 </div>
 <figcaption class="mt-4 text-center text-sm italic text-gray-500">Think4Ever conectat în Cursor.</figcaption>
 </figure>
@@ -118,7 +118,7 @@ hideThumbnail: true
 </figure>
 <figure class="my-8">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-10.jpg" alt="think4ever citește codul înapoi și îl asociază cu designul." class="w-full h-auto" />
+<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-10.jpg" alt="Think4Ever citește codul înapoi și îl asociază cu designul." class="w-full h-auto" />
 </div>
 <figcaption class="mt-4 text-center text-sm italic text-gray-500">Think4Ever citește codul înapoi și îl asociază cu designul.</figcaption>
 </figure>
@@ -151,7 +151,7 @@ hideThumbnail: true
 <p class="mt-4">Asta ne permite să alegem agentul pentru fiecare proiect fără a ne schimba modul de lucru: Cursor când vrem să rămânem în editor, Codex pentru rulări autonome lungi și Claude pentru a revizui un instrument și a găsi lacune în logica lui. Pentru a folosi Claude Code drept constructor, consultați tutorialul nostru <a href="/ro/tutorials/how-to-design-in-think/" class="text-[#1b30a7] hover:underline font-medium">Proiectați în Think, programați în Claude</a>. Designul, regulile și lista de verificare rămân aceleași.</p>
 <figure class="my-8">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-12.jpg" alt="Un singur design în think4ever alimentează fiecare agent de programare." class="w-full h-auto" />
+<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-12.jpg" alt="Un singur design în Think4Ever alimentează fiecare agent de programare." class="w-full h-auto" />
 </div>
 <figcaption class="mt-4 text-center text-sm italic text-gray-500">Un singur design în Think4Ever alimentează fiecare agent de programare.</figcaption>
 </figure>

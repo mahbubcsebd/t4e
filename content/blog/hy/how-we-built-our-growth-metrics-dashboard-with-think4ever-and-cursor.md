@@ -104,7 +104,7 @@ hideThumbnail: true
 <p class="mt-4">Այնտեղից Cursor-ը կառուցեց Node.js և Express հավելված՝ MySQL տվյալների բազայով և պարզ JavaScript frontend-ով։ Այն միացրեց տվյալների աղբյուրները և կառուցեց յուրաքանչյուր էկրան՝ հաստատված դիզայններին համապատասխան։ Կառուցումը աշխատում է Cursor-ում, ուստի Think4Ever կրեդիտներ չի օգտագործում։</p>
 <figure class="my-8">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-8.jpg" alt="Cursor-ը կառուցում է dashboard-ը think4ever դիզայնից։" class="w-full h-auto" />
+<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-8.jpg" alt="Cursor-ը կառուցում է dashboard-ը Think4Ever դիզայնից։" class="w-full h-auto" />
 </div>
 <figcaption class="mt-4 text-center text-sm italic text-gray-500">Cursor-ը կառուցում է dashboard-ը Think4Ever դիզայնից։</figcaption>
 </figure>

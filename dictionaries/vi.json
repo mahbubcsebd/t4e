@@ -220,7 +220,7 @@
     "ideaLabel": "Mô tả ý tưởng của bạn, hoặc dán liên kết GitHub",
     "chipsLabel": "Chọn nơi bắt đầu",
     "required": "Hãy kể sơ qua trước: một câu là đủ.",
-    "freePlan": "Gói miễn phí với 500 tín dụng",
+    "freePlan": "Gói miễn phí với 500 tín dụng (tự mang khóa AI của bạn)",
     "noCard": "Không cần thẻ tín dụng",
     "haveAccount": "Đã có tài khoản?",
     "signIn": "Đăng nhập",
@@ -378,6 +378,9 @@
     "whatsNewDesc": "Mọi tính năng mới, theo từng tháng.",
     "docsDesc": "Hướng dẫn cho mọi phần của Think4Ever.",
     "showcaseDesc": "Ứng dụng thật được xây dựng với Think4Ever."
+  },
+  "brand": {
+    "whatIs": "Think4Ever là nền tảng AI biến một ý tưởng hoặc một codebase hiện có thành bản thiết kế sống về cách phần mềm của bạn cần hoạt động."
   },
   "hero": {
     "intro": "Bản thiết kế sống là sơ đồ kiến trúc và đặc tả phần mềm của quý vị ở cùng một nơi. Nhóm của quý vị xem xét nó, và các agent lập trình xây dựng dựa trên nó. Đó là phát triển theo đặc tả: thống nhất hệ thống phải làm gì, rồi mới viết mã."
@@ -760,7 +763,7 @@
       "Miễn phí 1 dự án của quý vị",
       "Xây dựng mới, mở rộng hiện tại, hiện đại hóa hệ thống kế thừa",
       "Kết nối Claude Code, Cursor hoặc Codex qua MCP",
-      "BYOK (tự mang theo mô hình riêng)",
+      "BYOK (tự mang khóa AI của bạn)",
       "Nâng cấp khi vượt quá giới hạn miễn phí"
     ],
     "plan1Btn": "Bắt đầu miễn phí",
@@ -1512,7 +1515,7 @@
   },
   "layout": {
     "metaTitle": "Think4Ever: Phát triển AI theo đặc tả & Bản đồ Codebase",
-    "metaDesc": "Biến ý tưởng hoặc mã nguồn thành bản thiết kế sống: kiến trúc, quy trình và quy tắc cho agent lập trình. Tương thích Claude Code, Codex, Cursor.",
+    "metaDesc": "Mô tả một ý tưởng hoặc mang code của bạn đến. Think4Ever là công cụ tạo ứng dụng AI thiết kế trước, dẫn dắt bởi đặc tả: vibe coding, làm cho đúng. Gói miễn phí.",
     "breadcrumbHome": "Trang chủ"
   },
   "notFoundPage": {
@@ -1593,7 +1596,7 @@
         "features": [
           "Ứng dụng Android gốc cho điện thoại và máy tính bảng",
           "Đầy đủ tính năng như nền tảng web",
-          "An toàn dữ liệu trên Play Store: không thu thập hay chia sẻ dữ liệu với bên thứ ba"
+          "An toàn dữ liệu trên Play Store: địa chỉ IP và thông tin thiết bị được thu thập, như chính sách quyền riêng tư mô tả. Dữ liệu của bạn không bao giờ bị bán."
         ]
       },
       "ios": {

@@ -70,7 +70,7 @@ image: "/images/blog/architecture-first-agentic-development-thumbnail.jpg"
 <ol class="list-decimal pl-5 space-y-3 mt-4">
 <li><strong>Fasa Penemuan:</strong> Pengguna memberikan hasrat peringkat tinggi. Think4Ever menjana reka bentuk menyeluruh termasuk konsep, spesifikasi fungsian/teknikal, reka bentuk DB, ERD, aliran kerja, persona dan peta integrasi.</li>
 <li><strong>Semakan & Penguncian:</strong> Ketua manusia menyemak dan “mengunci” seni bina.</li>
-<li><strong>Pelaksanaan Bersasar:</strong> Sub-ejen membina komponen individu berdasarkan “peraturan dunia” yang telah ditetapkan, menghasilkan kod yang konsisten dan bebas pepijat.</li>
+<li><strong>Pelaksanaan Bersasar:</strong> Sub-ejen membina setiap komponen berdasarkan “peraturan dunia” yang telah ditetapkan, menghasilkan kod yang konsisten dan mengikut pelan tindakan.</li>
 <li><strong>Pengesahan:</strong> Ujian automatik memastikan pelaksanaan sepadan dengan kontrak seni bina secara ketat.</li>
 </ol>
 </section>

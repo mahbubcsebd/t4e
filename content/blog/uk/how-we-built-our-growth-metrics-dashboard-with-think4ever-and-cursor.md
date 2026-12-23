@@ -63,7 +63,7 @@ hideThumbnail: true
 </figure>
 <figure class="my-8">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-3.jpg" alt="План у think4ever: кожен екран і блок панелі." class="w-full h-auto" />
+<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-3.jpg" alt="План у Think4Ever: кожен екран і блок панелі." class="w-full h-auto" />
 </div>
 <figcaption class="mt-4 text-center text-sm italic text-gray-500">План у Think4Ever: кожен екран і блок панелі.</figcaption>
 </figure>
@@ -88,13 +88,13 @@ hideThumbnail: true
 <p class="mt-4"><strong>Підключіть Cursor один раз.</strong> У проєкті відкрийте «MCP та інструменти» й створіть токен доступу. Додайте сервер Think4Ever до налаштувань MCP у Cursor, перезапустіть Cursor і перевірте, що інструменти Think4Ever завантажилися. Кроки ті самі, що й у нашому посібнику <a href="/uk/tutorials/design-in-think-code-in-codex/" class="text-[#1b30a7] hover:underline font-medium">Проєктуйте в Think, програмуйте в Codex</a>.</p>
 <figure class="my-8">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-6.jpg" alt="think4ever дає фрагмент для налаштування Cursor. Ваш токен показується лише один раз." class="w-full h-auto" />
+<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-6.jpg" alt="Think4Ever дає фрагмент для налаштування Cursor. Ваш токен показується лише один раз." class="w-full h-auto" />
 </div>
 <figcaption class="mt-4 text-center text-sm italic text-gray-500">Think4Ever дає фрагмент для налаштування Cursor. Ваш токен показується лише один раз.</figcaption>
 </figure>
 <figure class="my-8">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-7.jpg" alt="think4ever, підключений у Cursor." class="w-full h-auto" />
+<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-7.jpg" alt="Think4Ever, підключений у Cursor." class="w-full h-auto" />
 </div>
 <figcaption class="mt-4 text-center text-sm italic text-gray-500">Think4Ever, підключений у Cursor.</figcaption>
 </figure>
@@ -117,7 +117,7 @@ hideThumbnail: true
 </figure>
 <figure class="my-8">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-10.jpg" alt="think4ever зчитує код назад і зіставляє його з дизайном." class="w-full h-auto" />
+<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-10.jpg" alt="Think4Ever зчитує код назад і зіставляє його з дизайном." class="w-full h-auto" />
 </div>
 <figcaption class="mt-4 text-center text-sm italic text-gray-500">Think4Ever зчитує код назад і зіставляє його з дизайном.</figcaption>
 </figure>
@@ -150,7 +150,7 @@ hideThumbnail: true
 <p class="mt-4">Це дає змогу обирати агента для кожного проєкту, не змінюючи того, як ми працюємо: Cursor, коли хочемо залишитися в редакторі, Codex для довгих автономних запусків і Claude, щоб переглянути інструмент і знайти прогалини в його логіці. Щоб натомість використати Claude Code як виконавця, дивіться наш посібник <a href="/uk/tutorials/how-to-design-in-think/" class="text-[#1b30a7] hover:underline font-medium">Проєктуйте в Think, програмуйте в Claude</a>. Дизайн, правила та контрольний список залишаються тими самими.</p>
 <figure class="my-8">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-12.jpg" alt="Один дизайн у think4ever живить кожного агента програмування." class="w-full h-auto" />
+<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-12.jpg" alt="Один дизайн у Think4Ever живить кожного агента програмування." class="w-full h-auto" />
 </div>
 <figcaption class="mt-4 text-center text-sm italic text-gray-500">Один дизайн у Think4Ever живить кожного агента програмування.</figcaption>
 </figure>

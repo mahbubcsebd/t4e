@@ -84,7 +84,7 @@ hideThumbnail: true
 </div>
 <figure class="my-8">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/blog/the-silent-failure-of-agentic-coding/the-silent-failure-of-agentic-coding-1.jpg" alt="think4ever 中的差距分析：每次分析按日期和阶段保存，并附有设计各部分的得分。" class="w-full h-auto" />
+<img src="/images/blog/the-silent-failure-of-agentic-coding/the-silent-failure-of-agentic-coding-1.jpg" alt="Think4Ever 中的差距分析：每次分析按日期和阶段保存，并附有设计各部分的得分。" class="w-full h-auto" />
 </div>
 <figcaption class="mt-4 text-center text-sm italic text-gray-500">每次分析都会按日期和阶段保存：第 3 阶段从 8% 提升到 87%，再到 95%，第 2 阶段从 72% 提升到 94%。</figcaption>
 </figure>

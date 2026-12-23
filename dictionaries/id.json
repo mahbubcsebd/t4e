@@ -220,7 +220,7 @@
     "ideaLabel": "Jelaskan ide Anda, atau tempel tautan GitHub",
     "chipsLabel": "Pilih dari mana Anda mulai",
     "required": "Ceritakan sedikit dulu: satu kalimat sudah cukup.",
-    "freePlan": "Paket gratis dengan 500 kredit",
+    "freePlan": "Paket gratis dengan 500 kredit (bawa kunci AI Anda sendiri)",
     "noCard": "Tanpa kartu kredit",
     "haveAccount": "Sudah punya akun?",
     "signIn": "Masuk",
@@ -378,6 +378,9 @@
     "whatsNewDesc": "Setiap fitur baru, bulan demi bulan.",
     "docsDesc": "Panduan untuk setiap bagian Think4Ever.",
     "showcaseDesc": "Aplikasi nyata yang dibangun dengan Think4Ever."
+  },
+  "brand": {
+    "whatIs": "Think4Ever adalah platform AI yang mengubah ide atau basis kode yang ada menjadi cetak biru hidup tentang bagaimana perangkat lunak Anda seharusnya bekerja."
   },
   "hero": {
     "intro": "Blueprint hidup adalah diagram arsitektur dan spesifikasi perangkat lunak Anda di satu tempat. Tim Anda meninjaunya, dan agen koding Anda membangun darinya. Itulah pengembangan berbasis spesifikasi: sepakati apa yang harus dilakukan sistem, lalu tulis kodenya."
@@ -760,7 +763,7 @@
       "1 proyek Anda gratis",
       "Bangun baru, perluas yang ada, modernisasi warisan",
       "Hubungkan Claude Code, Cursor, atau Codex lewat MCP",
-      "BYOK (bawa model Anda sendiri)",
+      "BYOK (bawa kunci AI Anda sendiri)",
       "Tingkatkan paket saat melebihi batas gratis"
     ],
     "plan1Btn": "Mulai gratis",
@@ -1512,7 +1515,7 @@
   },
   "layout": {
     "metaTitle": "Think4Ever: Pengembangan AI Spec-Driven & Peta Basis Kode",
-    "metaDesc": "Ubah ide atau kode Anda menjadi blueprint hidup yang diikuti agen koding Anda. Mendukung Claude Code, Codex, dan Cursor. Mulai gratis.",
+    "metaDesc": "Jelaskan ide atau bawa kode Anda. Think4Ever adalah pembuat aplikasi AI yang merancang lebih dulu dan berbasis spesifikasi. Paket gratis, tanpa kartu.",
     "breadcrumbHome": "Beranda"
   },
   "notFoundPage": {
@@ -1593,7 +1596,7 @@
         "features": [
           "Aplikasi Android native untuk ponsel dan tablet",
           "Kemampuan yang sama dengan platform web",
-          "Keamanan data Play Store: tidak ada data yang dikumpulkan atau dibagikan ke pihak ketiga"
+          "Keamanan data di Play Store: alamat IP dan informasi perangkat dikumpulkan, seperti dijelaskan dalam kebijakan privasi. Data Anda tidak pernah dijual."
         ]
       },
       "ios": {

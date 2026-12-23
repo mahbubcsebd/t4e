@@ -84,7 +84,7 @@ hideThumbnail: true
 </div>
 <figure class="my-8">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/blog/the-silent-failure-of-agentic-coding/the-silent-failure-of-agentic-coding-1.jpg" alt="Gap Analysis sa think4ever: bawat analysis ay itinatabi ayon sa petsa at phase, kasama ang score ng bawat bahagi ng design." class="w-full h-auto" />
+<img src="/images/blog/the-silent-failure-of-agentic-coding/the-silent-failure-of-agentic-coding-1.jpg" alt="Gap Analysis sa Think4Ever: bawat analysis ay itinatabi ayon sa petsa at phase, kasama ang score ng bawat bahagi ng design." class="w-full h-auto" />
 </div>
 <figcaption class="mt-4 text-center text-sm italic text-gray-500">Bawat analysis ay itinatabi ayon sa petsa at phase: ang Phase 3 ay mula 8% hanggang 87% hanggang 95%, at ang Phase 2 mula 72% hanggang 94%.</figcaption>
 </figure>

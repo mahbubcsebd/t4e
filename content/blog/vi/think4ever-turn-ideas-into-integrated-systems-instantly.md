@@ -42,7 +42,7 @@ image: "/images/blog/ideas-integrated-systems-thumbnail.jpg"
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/blog/blog-1-img-2.jpg" alt="Tổng quan khái niệm" class="w-full h-auto" />
+<img src="/images/blog/blog-1-img-2-v2.jpg" alt="Tổng quan khái niệm" class="w-full h-auto" />
 </div>
 <figcaption class="text-center text-sm text-gray-400 mt-3 italic">Hình 2: Tổng quan khái niệm</figcaption>
 </figure>
@@ -91,8 +91,8 @@ image: "/images/blog/ideas-integrated-systems-thumbnail.jpg"
 <h2 class="text-2xl font-bold text-gray-900 mb-4">5. Giải quyết khủng hoảng trong doanh nghiệp</h2>
 <p>Các doanh nghiệp lớn thường bị kìm chân bởi nợ kỹ thuật và sự khan hiếm nhân lực. Think4Ever xử lý triệt để những bài toán “nan giải” này:</p>
 <ul class="list-disc pl-5 space-y-3 mt-4">
-<li><strong>Tính nhất quán hệ thống:</strong> Đóng vai trò lớp giữ nhất quán giúp mã nguồn luôn đúng khi yêu cầu thay đổi, xử lý nguyên nhân gây ra 60% tình trạng trễ dự án mà Gartner chỉ ra xuất phát từ việc phải làm lại.</li>
-<li><strong>Tự chủ có quản trị:</strong> Thu hẹp khoảng trống cho 74% doanh nghiệp coi quản trị là rào cản bằng cách tự động hóa truy vết dòng đời dữ liệu và cung cấp nhật ký kiểm toán minh bạch.</li>
+<li><strong>Tính nhất quán hệ thống:</strong> Đóng vai trò lớp nhất quán, giúp mã luôn khớp với thiết kế khi yêu cầu thay đổi và giảm việc làm lại.</li>
+<li><strong>Tự chủ có quản trị:</strong> Giúp giải quyết mối lo về quản trị bằng cách tự động hóa dòng dõi dữ liệu và cung cấp nhật ký kiểm toán minh bạch.</li>
 <li><strong>Tái cấu trúc hệ thống kế thừa:</strong> Tiếp nhận mã kế thừa dạng “hộp đen” để dịch ngược tài liệu và thực hiện tái cấu trúc an toàn sang kiến trúc hiện đại.</li>
 <li><strong>Tăng cường năng lực số:</strong> Giải phóng lượng công việc tồn đọng 18–24 tháng bằng cách giúp nhân sự chuyển từ “người gõ mã” thành “người điều phối” dẫn dắt một đội ngũ agent.</li>
 <li><strong>Bảo mật &amp; Tuân thủ:</strong> Coi bảo mật là một lớp kiến trúc cốt lõi, tự động sinh sơ đồ bảo mật và xác thực mã nguồn qua các kịch bản kiểm thử tự động.</li>

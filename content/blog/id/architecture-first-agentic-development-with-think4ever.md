@@ -69,7 +69,7 @@ image: "/images/blog/architecture-first-agentic-development-thumbnail.jpg"
 <ol class="list-decimal pl-5 space-y-3 mt-4">
 <li><strong>Fase Penemuan:</strong> Pengguna memberikan niat tingkat tinggi. Think4Ever menghasilkan desain menyeluruh mencakup konsep, spesifikasi fungsional/teknis, desain database, ERD, alur kerja, persona, dan peta integrasi.</li>
 <li><strong>Tinjauan &amp; Penguncian:</strong> Pemimpin manusia meninjau dan "mengunci" arsitektur.</li>
-<li><strong>Eksekusi Terarah:</strong> Sub-agen membangun komponen individual berdasarkan "aturan sistem" yang telah ditetapkan, menghasilkan kode yang konsisten dan bebas bug.</li>
+<li><strong>Eksekusi Terarah:</strong> Sub-agen membangun tiap komponen berdasarkan “aturan dunia” yang sudah ditetapkan, sehingga menghasilkan kode konsisten yang mengikuti cetak biru.</li>
 <li><strong>Verifikasi:</strong> Pengujian otomatis memastikan implementasi sesuai secara ketat dengan kontrak arsitektur.</li>
 </ol>
 </section>

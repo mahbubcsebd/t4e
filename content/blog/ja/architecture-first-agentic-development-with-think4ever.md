@@ -68,7 +68,7 @@ image: "/images/blog/architecture-first-agentic-development-thumbnail.jpg"
 <ol class="list-decimal pl-5 space-y-3 mt-4">
 <li><strong>ディスカバリーフェーズ：</strong>ユーザーが高レベルな意図を提示します。Think4Everはコンセプト、機能・技術仕様、DB設計、ERD、ワークフロー、ペルソナ、連携マップを含む包括的な設計を生成します。</li>
 <li><strong>レビューとロック：</strong>人間のリードがアーキテクチャをレビューし、「ロック」します。</li>
-<li><strong>ターゲット実行：</strong>サブエージェントが事前に定義された「世界のルール」に基づいて個々のコンポーネントを構築し、一貫性のあるバグの少ないコードを生み出します。</li>
+<li><strong>ターゲット実行：</strong>サブエージェントが、あらかじめ定義された「世界のルール」に基づいて個々のコンポーネントを構築し、ブループリントに沿った一貫したコードを生み出します。</li>
 <li><strong>検証：</strong>自動テストにより、実装がアーキテクチャコントラクトに厳密に準拠していることを保証します。</li>
 </ol>
 </section>

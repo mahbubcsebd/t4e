@@ -68,7 +68,7 @@ image: "/images/blog/architecture-first-agentic-development-thumbnail.jpg"
 <ol class="list-decimal pl-5 space-y-3 mt-4">
 <li><strong>Kartoitusvaihe:</strong> Käyttäjä antaa ylätason tavoitteen. Think4Ever tuottaa kattavat suunnitelmat mukaan lukien konseptit, toiminnalliset ja tekniset määrittelyt, tietokantasuunnittelun, ER-kaaviot, työnkulut, persoonat ja integraatiokartat.</li>
 <li><strong>Tarkastus ja lukitseminen:</strong> Ihmisvetäjä tarkastaa ja ”lukitsee” arkkitehtuurin.</li>
-<li><strong>Kohdennettu toteutus:</strong> Aliagentit rakentavat yksittäisiä komponentteja ennalta määritettyjen ”maailman sääntöjen” perusteella, mikä tuottaa johdonmukaista ja virheetöntä koodia.</li>
+<li><strong>Kohdennettu toteutus:</strong> Aliagentit rakentavat yksittäiset komponentit ennalta määriteltyjen ”maailman sääntöjen” pohjalta, ja tuloksena on johdonmukaista koodia, joka noudattaa suunnitelmaa.</li>
 <li><strong>Todentaminen:</strong> Automaattinen testaus varmistaa, että toteutus vastaa tarkasti arkkitehtuurisopimusta.</li>
 </ol>
 </section>

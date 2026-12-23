@@ -68,7 +68,7 @@ image: "/images/blog/architecture-first-agentic-development-thumbnail.jpg"
 <ol class="list-decimal pl-5 space-y-3 mt-4">
 <li><strong>Kartläggningsfas:</strong> Användaren anger övergripande intent. Think4Ever genererar kompletta designer inklusive koncept, funktionella och tekniska specifikationer, databasdesign, ERD:er, arbetsflöden, personas och integrationskartor.</li>
 <li><strong>Granskning & låsning:</strong> Den ansvarige ledaren granskar och "låser" arkitekturen.</li>
-<li><strong>Riktad körning:</strong> Delagenter bygger enskilda komponenter utifrån fördefinierade "spelregler", vilket ger konsekvent, buggfri kod.</li>
+<li><strong>Riktad körning:</strong> Underagenter bygger enskilda komponenter utifrån fördefinierade ”världsregler” och ger därmed konsekvent kod som följer ritningen.</li>
 <li><strong>Verifiering:</strong> Automatiserade tester säkerställer att implementeringen exakt matchar det arkitektoniska kontraktet.</li>
 </ol>
 </section>

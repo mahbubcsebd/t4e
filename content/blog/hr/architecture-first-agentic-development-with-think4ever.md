@@ -69,7 +69,7 @@ image: "/images/blog/architecture-first-agentic-development-thumbnail.jpg"
 <ol class="list-decimal pl-5 space-y-3 mt-4">
 <li><strong>Faza otkrivanja:</strong> Korisnik daje namjeru na visokoj razini. Think4Ever generira sveobuhvatne dizajne, uključujući koncepte, funkcionalne i tehničke specifikacije, dizajn baze podataka, ERD-ove, tijekove rada, persone i karte integracija.</li>
 <li><strong>Pregled i zaključavanje:</strong> Ljudski voditelj pregledava i „zaključava” arhitekturu.</li>
-<li><strong>Ciljano izvršavanje:</strong> Pod-agenti grade pojedinačne komponente prema unaprijed definiranim „pravilima svijeta”, što daje dosljedan kod bez bugova.</li>
+<li><strong>Ciljano izvršavanje:</strong> Podagenti grade pojedinačne komponente na temelju unaprijed definiranih „pravila svijeta”, što daje dosljedan kod koji slijedi nacrt.</li>
 <li><strong>Provjera:</strong> Automatizirano testiranje osigurava da implementacija strogo odgovara arhitekturnom ugovoru.</li>
 </ol>
 </section>

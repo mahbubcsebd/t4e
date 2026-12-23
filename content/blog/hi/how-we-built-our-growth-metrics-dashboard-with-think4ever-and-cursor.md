@@ -62,7 +62,7 @@ hideThumbnail: true
 </figure>
 <figure class="my-8">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-3.jpg" alt="think4ever में ब्लूप्रिंट: डैशबोर्ड की हर स्क्रीन और ब्लॉक।" class="w-full h-auto" />
+<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-3.jpg" alt="Think4Ever में ब्लूप्रिंट: डैशबोर्ड की हर स्क्रीन और ब्लॉक।" class="w-full h-auto" />
 </div>
 <figcaption class="mt-4 text-center text-sm italic text-gray-500">Think4Ever में ब्लूप्रिंट: डैशबोर्ड की हर स्क्रीन और ब्लॉक।</figcaption>
 </figure>
@@ -74,7 +74,7 @@ hideThumbnail: true
 </figure>
 <figure class="my-8">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-5.jpg" alt="think4ever में डिज़ाइन की गई डेटा स्रोत स्क्रीन।" class="w-full h-auto" />
+<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-5.jpg" alt="Think4Ever में डिज़ाइन की गई डेटा स्रोत स्क्रीन।" class="w-full h-auto" />
 </div>
 <figcaption class="mt-4 text-center text-sm italic text-gray-500">Think4Ever में डिज़ाइन की गई डेटा स्रोत स्क्रीन।</figcaption>
 </figure>
@@ -87,13 +87,13 @@ hideThumbnail: true
 <p class="mt-4"><strong>Cursor को एक बार कनेक्ट करें।</strong> प्रोजेक्ट में MCP &amp; Tools खोलें और एक एक्सेस टोकन बनाएँ। Cursor की MCP सेटिंग्स में Think4Ever सर्वर जोड़ें, Cursor को रीस्टार्ट करें और जांचें कि Think4Ever टूल्स लोड हो रहे हैं। चरण हमारे <a href="/hi/tutorials/design-in-think-code-in-codex/" class="text-[#1b30a7] hover:underline font-medium">Think में डिज़ाइन करें, Codex में कोड करें</a> ट्यूटोरियल के समान हैं।</p>
 <figure class="my-8">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-6.jpg" alt="think4ever आपको Cursor सेटअप स्निपेट देता है। आपका टोकन केवल एक बार दिखाया जाता है।" class="w-full h-auto" />
+<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-6.jpg" alt="Think4Ever आपको Cursor सेटअप स्निपेट देता है। आपका टोकन केवल एक बार दिखाया जाता है।" class="w-full h-auto" />
 </div>
 <figcaption class="mt-4 text-center text-sm italic text-gray-500">Think4Ever आपको Cursor सेटअप स्निपेट देता है। आपका टोकन केवल एक बार दिखाया जाता है।</figcaption>
 </figure>
 <figure class="my-8">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-7.jpg" alt="Cursor में कनेक्टेड think4ever।" class="w-full h-auto" />
+<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-7.jpg" alt="Cursor में कनेक्टेड Think4Ever।" class="w-full h-auto" />
 </div>
 <figcaption class="mt-4 text-center text-sm italic text-gray-500">Cursor में कनेक्टेड Think4Ever।</figcaption>
 </figure>
@@ -102,7 +102,7 @@ hideThumbnail: true
 <p class="mt-4">वहाँ से, Cursor ने MySQL डेटाबेस और साधारण JavaScript फ्रंटएंड के साथ एक Node.js और Express ऐप बनाया। इसने डेटा स्रोतों को जोड़ा और स्वीकृत डिज़ाइनों के अनुसार प्रत्येक स्क्रीन का निर्माण किया। बिल्ड Cursor में चलता है, इसलिए इसमें कोई Think4Ever क्रेडिट खर्च नहीं होता।</p>
 <figure class="my-8">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-8.jpg" alt="think4ever डिज़ाइन से डैशबोर्ड बनाता हुआ Cursor।" class="w-full h-auto" />
+<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-8.jpg" alt="Think4Ever डिज़ाइन से डैशबोर्ड बनाता हुआ Cursor।" class="w-full h-auto" />
 </div>
 <figcaption class="mt-4 text-center text-sm italic text-gray-500">Think4Ever डिज़ाइन से डैशबोर्ड बनाता हुआ Cursor।</figcaption>
 </figure>
@@ -116,7 +116,7 @@ hideThumbnail: true
 </figure>
 <figure class="my-8">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-10.jpg" alt="think4ever कोड को वापस पढ़ता है और उसे डिज़ाइन से मैप करता है।" class="w-full h-auto" />
+<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-10.jpg" alt="Think4Ever कोड को वापस पढ़ता है और उसे डिज़ाइन से मैप करता है।" class="w-full h-auto" />
 </div>
 <figcaption class="mt-4 text-center text-sm italic text-gray-500">Think4Ever कोड को वापस पढ़ता है और उसे डिज़ाइन से मैप करता है।</figcaption>
 </figure>
@@ -149,7 +149,7 @@ hideThumbnail: true
 <p class="mt-4">इससे हम अपने काम करने के तरीके को बदले बिना प्रति प्रोजेक्ट एजेंट चुन सकते हैं: जब हम एडिटर में रहना चाहते हैं तो Cursor, लंबे स्वायत्त रन के लिए Codex, और किसी टूल की समीक्षा करने व उसके तर्क में कमियाँ खोजने के लिए Claude। इसके बजाय बिल्डर के रूप में Claude Code का उपयोग करने के लिए, हमारा <a href="/hi/tutorials/how-to-design-in-think/" class="text-[#1b30a7] hover:underline font-medium">Think में डिज़ाइन करें, Claude में कोड करें</a> ट्यूटोरियल देखें। डिज़ाइन, नियम और चेकलिस्ट वही रहते हैं।</p>
 <figure class="my-8">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-12.jpg" alt="think4ever में एक डिज़ाइन हर कोडिंग एजेंट को फ़ीड करता है।" class="w-full h-auto" />
+<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-12.jpg" alt="Think4Ever में एक डिज़ाइन हर कोडिंग एजेंट को फ़ीड करता है।" class="w-full h-auto" />
 </div>
 <figcaption class="mt-4 text-center text-sm italic text-gray-500">Think4Ever में एक डिज़ाइन हर कोडिंग एजेंट को फ़ीड करता है।</figcaption>
 </figure>

@@ -85,7 +85,7 @@ hideThumbnail: true
 </div>
 <figure class="my-8">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/blog/the-silent-failure-of-agentic-coding/the-silent-failure-of-agentic-coding-1.jpg" alt="Gap Analysis dalam think4ever: setiap analisis disimpan mengikut tarikh dan fasa, dengan skor bagi setiap bahagian reka bentuk." class="w-full h-auto" />
+<img src="/images/blog/the-silent-failure-of-agentic-coding/the-silent-failure-of-agentic-coding-1.jpg" alt="Gap Analysis dalam Think4Ever: setiap analisis disimpan mengikut tarikh dan fasa, dengan skor bagi setiap bahagian reka bentuk." class="w-full h-auto" />
 </div>
 <figcaption class="mt-4 text-center text-sm italic text-gray-500">Setiap analisis disimpan mengikut tarikh dan fasa: Fasa 3 meningkat daripada 8% kepada 87% kepada 95%, dan Fasa 2 daripada 72% kepada 94%.</figcaption>
 </figure>

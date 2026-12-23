@@ -220,7 +220,7 @@
     "ideaLabel": "描述你的想法，或粘贴 GitHub 链接",
     "chipsLabel": "选择从哪里开始",
     "required": "先简单说一说：一句话就够了。",
-    "freePlan": "免费方案，含 500 点数",
+    "freePlan": "免费方案，含 500 点数 (自备 AI 密钥)",
     "noCard": "无需信用卡",
     "haveAccount": "已有账号？",
     "signIn": "登录",
@@ -378,6 +378,9 @@
     "whatsNewDesc": "每月新增的全部功能。",
     "docsDesc": "涵盖 Think4Ever 各个部分的指南。",
     "showcaseDesc": "使用 Think4Ever 构建的真实应用。"
+  },
+  "brand": {
+    "whatIs": "Think4Ever 是一个 AI 平台，能把一个想法或现有代码库变成一份说明软件应如何运行的活蓝图。"
   },
   "hero": {
     "intro": "活蓝图就是把您软件的架构图和规范放在同一个地方。团队对其进行评审，编码智能体据此构建。这就是规范驱动开发：先约定系统必须做什么，再编写代码。"
@@ -760,7 +763,7 @@
       "您的 1 个项目免费",
       "构建新项目、扩展现有项目、现代化遗留系统",
       "通过 MCP 连接 Claude Code、Cursor 或 Codex",
-      "BYOK（自带模型）",
+      "BYOK (自备 AI 密钥)",
       "超出免费额度时随时升级"
     ],
     "plan1Btn": "免费开始",
@@ -1512,7 +1515,7 @@
   },
   "layout": {
     "metaTitle": "Think4Ever：规范驱动的 AI 开发与活的代码库图",
-    "metaDesc": "将您的创意或现有代码转化为活蓝图：让您的 AI 编码智能体遵循的架构、工作流和规则。适用于 Claude Code、Codex 和 Cursor。免费开始。",
+    "metaDesc": "描述一个想法，或带上你的代码。Think4Ever 是设计优先、规范驱动的 AI 应用构建工具：把 vibe coding 做对。免费方案，无需信用卡。",
     "breadcrumbHome": "首页"
   },
   "notFoundPage": {
@@ -1593,7 +1596,7 @@
         "features": [
           "适用于手机和平板的原生 Android 应用",
           "功能与网页平台相同",
-          "Google Play 数据安全：不收集数据，也不与第三方共享"
+          "Google Play 数据安全：按隐私政策所述，会收集 IP 地址和设备信息。您的数据绝不会被出售。"
         ]
       },
       "ios": {

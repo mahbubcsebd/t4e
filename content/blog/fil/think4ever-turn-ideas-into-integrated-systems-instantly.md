@@ -43,7 +43,7 @@ image: "/images/blog/ideas-integrated-systems-thumbnail.jpg"
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/blog/blog-1-img-2.jpg" alt="Pangkalahatang-tanaw ng Concept" class="w-full h-auto" />
+<img src="/images/blog/blog-1-img-2-v2.jpg" alt="Pangkalahatang-tanaw ng Concept" class="w-full h-auto" />
 </div>
 <figcaption class="text-center text-sm text-gray-400 mt-3 italic">Fig 2: Pangkalahatang-tanaw ng Concept</figcaption>
 </figure>
@@ -92,8 +92,8 @@ image: "/images/blog/ideas-integrated-systems-thumbnail.jpg"
 <h2 class="text-2xl font-bold text-gray-900 mb-4">5. Paglutas sa Krisis ng Enterprise</h2>
 <p>Nahihirapan ang malalaking enterprise dahil sa technical debt at kakulangan ng resources. Nilulutas ng Think4Ever ang mga "wicked" na problemang ito:</p>
 <ul class="list-disc pl-5 space-y-3 mt-4">
-<li><strong>Pagkakaugnay ng System:</strong> Gumaganap bilang coherence layer para tiyaking nananatiling tama ang code habang nagbabago ang mga requirement, na tumutugon sa 60% ng mga pagkaantala ng proyekto na iniuugnay ng Gartner sa rework.</li>
-<li><strong>Governed na Awtonomiya:</strong> Isinasara ang agwat para sa 74% ng mga enterprise na nagsasabing hadlang ang governance, sa pamamagitan ng pag-automate ng data lineage at pagbibigay ng malinaw na audit trail.</li>
+<li><strong>Pagkakaugnay ng System:</strong> Gumagana bilang coherence layer na tumutulong panatilihing nakaayon ang code sa disenyo kapag nagbabago ang mga requirement, at binabawasan ang rework.</li>
+<li><strong>Governed na Awtonomiya:</strong> Tumutulong tugunan ang mga alalahanin sa governance sa pamamagitan ng pag-automate ng data lineage at pagbibigay ng malinaw na audit trail.</li>
 <li><strong>Legacy Refactoring:</strong> Kinukuha ang "black box" na legacy code para i-reverse-engineer ang dokumentasyon at isagawa ang ligtas na refactoring tungo sa mga modernong arkitektura.</li>
 <li><strong>Digital Augmentation:</strong> Inaalis ang mga backlog na 18–24 buwan sa pamamagitan ng pagpapahintulot sa mga tauhan na lumipat mula "coder" tungong "orchestrator" na namumuno sa isang fleet ng mga agent.</li>
 <li><strong>Seguridad at Compliance:</strong> Itinuturing ang seguridad bilang pangunahing layer ng arkitektura, awtomatikong gumagawa ng mga security diagram at nagva-validate ng code sa pamamagitan ng mga automated na test script.</li>

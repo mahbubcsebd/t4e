@@ -68,7 +68,7 @@ image: "/images/blog/architecture-first-agentic-development-thumbnail.jpg"
 <ol class="list-decimal pl-5 space-y-3 mt-4">
 <li><strong>탐색 단계:</strong> 사용자가 상위 수준의 의도를 제시하면 Think4Ever가 콘셉트, 기능·기술 명세, DB 설계, ERD, 워크플로우, 페르소나 및 연동 지도를 포함한 포괄적인 설계를 생성합니다.</li>
 <li><strong>검토 및 잠금:</strong> 인간 리더가 아키텍처를 검토하고 "잠금(lock)" 처리합니다.</li>
-<li><strong>표적 실행:</strong> 하위 에이전트가 사전 정의된 "시스템의 규칙"에 따라 개별 컴포넌트를 구축하므로 일관되고 버그 없는 코드가 완성됩니다.</li>
+<li><strong>표적 실행:</strong> 하위 에이전트가 미리 정의된 “세계의 규칙”에 따라 개별 컴포넌트를 구축하여, 블루프린트를 따르는 일관된 코드를 만들어 냅니다.</li>
 <li><strong>검증:</strong> 자동화된 테스트가 구현 내용이 아키텍처 계약을 엄격히 준수하는지 확인합니다.</li>
 </ol>
 </section>

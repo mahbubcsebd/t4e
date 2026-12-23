@@ -68,7 +68,7 @@ image: "/images/blog/architecture-first-agentic-development-thumbnail.jpg"
 <ol class="list-decimal pl-5 space-y-3 mt-4">
 <li><strong>Afdækningsfase:</strong> Brugeren angiver overordnet hensigt. Think4Ever genererer komplette design, herunder koncepter, funktionelle/tekniske specifikationer, databasedesign, ERD'er, arbejdsgange, personaer og integrationskort.</li>
 <li><strong>Gennemgang & låsning:</strong> Den menneskelige ansvarlige gennemgår og "låser" arkitekturen.</li>
-<li><strong>Målrettet udførelse:</strong> Underagenter bygger de enkelte komponenter baseret på foruddefinerede "spilleregler", hvilket giver ensartet kode uden fejl.</li>
+<li><strong>Målrettet udførelse:</strong> Underagenter bygger de enkelte komponenter ud fra foruddefinerede »verdensregler« og giver dermed konsistent kode, der følger blueprintet.</li>
 <li><strong>Verifikation:</strong> Automatiserede tests sikrer, at implementeringen nøje matcher arkitekturkontrakten.</li>
 </ol>
 </section>

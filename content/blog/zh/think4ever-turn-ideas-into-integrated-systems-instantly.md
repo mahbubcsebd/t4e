@@ -42,7 +42,7 @@ image: "/images/blog/ideas-integrated-systems-thumbnail.jpg"
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/blog/blog-1-img-2.jpg" alt="概念概览" class="w-full h-auto" />
+<img src="/images/blog/blog-1-img-2-v2.jpg" alt="概念概览" class="w-full h-auto" />
 </div>
 <figcaption class="text-center text-sm text-gray-400 mt-3 italic">图 2：概念概览</figcaption>
 </figure>
@@ -91,8 +91,8 @@ image: "/images/blog/ideas-integrated-systems-thumbnail.jpg"
 <h2 class="text-2xl font-bold text-gray-900 mb-4">5. 化解企业危机</h2>
 <p>大型企业被技术债务和资源稀缺所束缚。Think4Ever 化解了这些“棘手”的难题：</p>
 <ul class="list-disc pl-5 space-y-3 mt-4">
-<li><strong>系统一致性：</strong>充当一致性层，确保代码在需求变化时依然保持正确，应对 Gartner 认为由返工导致的 60% 的项目延误。</li>
-<li><strong>受管的自主性：</strong>通过自动化数据血缘并提供透明的审计线索，弥补了 74% 将治理视为障碍的企业所面临的差距。</li>
+<li><strong>系统一致性：</strong>作为一致性层，帮助在需求变化时让代码与设计保持一致，减少返工。</li>
+<li><strong>受管的自主性：</strong>通过自动化数据血缘并提供透明的审计追踪，帮助解决治理方面的顾虑。</li>
 <li><strong>遗留系统重构：</strong>读取“黑盒”遗留代码，逆向还原文档，并安全地将其重构为现代架构。</li>
 <li><strong>数字化增强：</strong>让员工从“编码者”转变为带领智能体团队的“编排者”，清理长达 18–24 个月的积压工作。</li>
 <li><strong>安全与合规：</strong>将安全视为核心架构层，自动生成安全图，并通过自动化测试脚本验证代码。</li>

@@ -42,7 +42,7 @@ image: "/images/blog/ideas-integrated-systems-thumbnail.jpg"
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/blog/blog-1-img-2.jpg" alt="Konseptin yleiskatsaus" class="w-full h-auto" />
+<img src="/images/blog/blog-1-img-2-v2.jpg" alt="Konseptin yleiskatsaus" class="w-full h-auto" />
 </div>
 <figcaption class="text-center text-sm text-gray-400 mt-3 italic">Kuva 2: Konseptin yleiskatsaus</figcaption>
 </figure>
@@ -91,8 +91,8 @@ image: "/images/blog/ideas-integrated-systems-thumbnail.jpg"
 <h2 class="text-2xl font-bold text-gray-900 mb-4">5. Yrityskriisin ratkaiseminen</h2>
 <p>Suuret yritykset kärsivät teknisestä velasta ja resurssipulasta. Think4Ever ratkaisee nämä viheliäiset ongelmat:</p>
 <ul class="list-disc pl-5 space-y-3 mt-4">
-<li><strong>Järjestelmän johdonmukaisuus:</strong> Toimii johdonmukaisuuskerroksena varmistaen, että koodi pysyy oikeana vaatimusten muuttuessa ja ratkaisten Gartnerin korjaustyöhön yhdistämät 60 % projektiviiveistä.</li>
-<li><strong>Hallittu autonomia:</strong> Kuree umpeen aukon niille 74 % yrityksistä, jotka mainitsevat hallinnan esteeksi, automatisoimalla datan alkuperäketjun ja tarjoamalla läpinäkyvät kirjausketjut.</li>
+<li><strong>Järjestelmän johdonmukaisuus:</strong> Toimii yhtenäisyyskerroksena, joka auttaa pitämään koodin suunnitelman mukaisena vaatimusten muuttuessa ja vähentää uudelleentyötä.</li>
+<li><strong>Hallittu autonomia:</strong> Auttaa vastaamaan hallintoon liittyviin huoliin automatisoimalla datan alkuperän seurannan ja tarjoamalla läpinäkyvät auditointijäljet.</li>
 <li><strong>Perinnäiskoodin refaktorointi:</strong> Lukee ”mustan laatikon” perinnäiskoodin, takaisinmallintaa dokumentaation ja toteuttaa turvallisen refaktoroinnin nykyaikaisiin arkkitehtuureihin.</li>
 <li><strong>Digitaalinen vahvistus:</strong> Purkaa 18–24 kuukauden työjonot antamalla henkilöstön siirtyä ”koodaajista” ”orkestroijiksi”, jotka johtavat agenttijoukkoa.</li>
 <li><strong>Tietoturva ja vaatimustenmukaisuus:</strong> Kohtelee tietoturvaa keskeisenä arkkitehtuurikerroksena tuottaen automaattisesti tietoturvakaaviot ja validoiden koodin automaattisilla testiskripteillä.</li>

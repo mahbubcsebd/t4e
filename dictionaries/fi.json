@@ -220,7 +220,7 @@
     "ideaLabel": "Kuvaile ideasi tai liitä GitHub-linkki",
     "chipsLabel": "Valitse, mistä aloitat",
     "required": "Kerro ensin vähän siitä: yksi lause riittää.",
-    "freePlan": "Ilmainen paketti 500 krediitillä",
+    "freePlan": "Ilmainen paketti 500 krediitillä (oma tekoälyavain)",
     "noCard": "Ei luottokorttia",
     "haveAccount": "Onko sinulla tili?",
     "signIn": "Kirjaudu sisään",
@@ -378,6 +378,9 @@
     "whatsNewDesc": "Kaikki uudet ominaisuudet kuukausi kuukaudelta.",
     "docsDesc": "Oppaita jokaiseen Think4Everin osaan.",
     "showcaseDesc": "Oikeita sovelluksia, rakennettu Think4Everilla."
+  },
+  "brand": {
+    "whatIs": "Think4Ever on tekoälyalusta, joka muuttaa idean tai olemassa olevan koodikannan elävksi suunnitelmaksi siitä, miten ohjelmistosi pitäisi toimia."
   },
   "hero": {
     "intro": "Elävä blueprint on ohjelmistosi arkkitehtuurikaavio ja määrittely yhdessä paikassa. Tiimisi tarkastaa sen, ja koodausagenttisi rakentavat sen pohjalta. Se on määrittelylähtöistä kehitystä: sovitaan ensin, mitä järjestelmän pitää tehdä, ja kirjoitetaan koodi vasta sitten."
@@ -751,7 +754,7 @@
       "1 projekti on maksuton",
       "Rakenna uutta, laajenna nykyistä, modernisoi vanhaa",
       "Yhdistä Claude Code, Cursor tai Codex MCP:n kautta",
-      "BYOK (tuo oma malli)",
+      "BYOK (oma tekoälyavain)",
       "Päivitä, kun maksuttomat rajat ylittyvät"
     ],
     "plan1Btn": "Aloita ilmaiseksi",
@@ -1370,7 +1373,7 @@
   },
   "layout": {
     "metaTitle": "Think4Ever: Suunnitelmalähtöinen tekoälykehitys",
-    "metaDesc": "Muunna idea tai koodi eläväksi blueprintiksi: arkkitehtuuri, työnkulut ja säännöt. Toimii Claude Codella, Codexilla ja Cursorilla. Aloita ilmaiseksi.",
+    "metaDesc": "Kuvaile idea tai tuo koodisi. Think4Ever on suunnittelu edellä etenevä, määrittelylähtöinen tekoälysovellusten rakennustyökalu. Ilmainen suunnitelma.",
     "breadcrumbHome": "Etusivu"
   },
   "notFoundPage": {
@@ -1451,7 +1454,7 @@
         "features": [
           "Natiivi Android-sovellus puhelimille ja tableteille",
           "Samat ominaisuudet kuin verkkoalustalla",
-          "Play Storen tietoturva: tietoja ei kerätä tai jaeta kolmansille osapuolille"
+          "Play Kaupan tietoturva: IP-osoite ja laitetiedot kerätään tietosuojakäytännössä kuvatulla tavalla. Tietojasi ei koskaan myydä."
         ]
       },
       "ios": {

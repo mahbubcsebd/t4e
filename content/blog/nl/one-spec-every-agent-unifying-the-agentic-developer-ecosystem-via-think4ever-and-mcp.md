@@ -231,7 +231,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 </div>
 <div class="flex flex-col gap-0.5">
 <span class="text-[9px] font-bold text-[#093cad] uppercase tracking-wider font-semibold">Design-First-resultaat</span>
-<p class="text-[13px] font-medium leading-relaxed"><span class="text-gradient font-semibold">Gewaarborgd via geautomatiseerde linting tegen machineleesbare JSON-specificaties.</span></p>
+<p class="text-[13px] font-medium leading-relaxed"><span class="text-gradient font-semibold">Automatisch gecontroleerd met linters tegen machineleesbare JSON-specificaties.</span></p>
 </div>
 </div>
 
@@ -290,7 +290,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 <tr class="hover:bg-gray-50/50 transition-colors">
 <td class="p-3 md:p-5 font-bold text-gray-900 bg-gray-50/30">Architecturale handhaving</td>
 <td class="p-3 md:p-5 text-gray-500 whitespace-normal">Kwetsbaar voor hallucinaties; agents schrijven aannemelijke code die globale regels schendt.</td>
-<td class="p-3 md:p-5 font-medium whitespace-normal"><span class="text-gradient font-semibold">Gewaarborgd via geautomatiseerde linting tegen machineleesbare JSON-specificaties.</span></td>
+<td class="p-3 md:p-5 font-medium whitespace-normal"><span class="text-gradient font-semibold">Automatisch gecontroleerd met linters tegen machineleesbare JSON-specificaties.</span></td>
 </tr>
 <tr class="hover:bg-gray-50/50 transition-colors">
 <td class="p-3 md:p-5 font-bold text-gray-900 bg-gray-50/30">Efficiëntie van tokenverbruik</td>

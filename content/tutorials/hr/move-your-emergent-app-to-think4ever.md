@@ -264,7 +264,7 @@ hideThumbnail: true
 
 <figure class="my-10">
 <div class="w-full md:max-w-[560px] mx-auto overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/hardening/choose-fixer.png" width="787" height="811" alt="Kako želite popraviti: Claude Code, Cursor, Codex ili think4ever Agents u DEV načinu" class="w-full h-auto" />
+<img src="/images/tutorials/hardening/choose-fixer.png" width="787" height="811" alt="Kako želite popraviti: Claude Code, Cursor, Codex ili Think4Ever Agents u DEV načinu" class="w-full h-auto" />
 </div>
 <figcaption class="mt-3 text-sm text-center text-gray-500">Odaberite vlastiti alat ili Think4Ever Agents.</figcaption>
 </figure>

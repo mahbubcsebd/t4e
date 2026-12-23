@@ -62,7 +62,7 @@ hideThumbnail: true
 </figure>
 <figure class="my-8">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-3.jpg" alt="Bản thiết kế trong think4ever: từng màn hình và từng khối của bảng điều khiển." class="w-full h-auto" />
+<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-3.jpg" alt="Bản thiết kế trong Think4Ever: từng màn hình và từng khối của bảng điều khiển." class="w-full h-auto" />
 </div>
 <figcaption class="mt-4 text-center text-sm italic text-gray-500">Bản thiết kế trong Think4Ever: từng màn hình và từng khối của bảng điều khiển.</figcaption>
 </figure>
@@ -87,13 +87,13 @@ hideThumbnail: true
 <p class="mt-4"><strong>Kết nối Cursor một lần duy nhất.</strong> Trong dự án, mở MCP &amp; Tools và tạo một access token. Thêm máy chủ Think4Ever vào phần cài đặt MCP của Cursor, khởi động lại Cursor và kiểm tra xem các công cụ Think4Ever đã tải lên chưa. Các bước giống hệt như trong hướng dẫn <a href="/vi/tutorials/design-in-think-code-in-codex/" class="text-[#1b30a7] hover:underline font-medium">Thiết kế trên Think, lập trình trên Codex</a>.</p>
 <figure class="my-8">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-6.jpg" alt="think4ever cung cấp sẵn đoạn cấu hình cho Cursor. Token của quý vị chỉ hiển thị một lần." class="w-full h-auto" />
+<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-6.jpg" alt="Think4Ever cung cấp sẵn đoạn cấu hình cho Cursor. Token của quý vị chỉ hiển thị một lần." class="w-full h-auto" />
 </div>
 <figcaption class="mt-4 text-center text-sm italic text-gray-500">Think4Ever cung cấp sẵn đoạn cấu hình cho Cursor. Token của quý vị chỉ hiển thị một lần.</figcaption>
 </figure>
 <figure class="my-8">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-7.jpg" alt="think4ever đã kết nối trong Cursor." class="w-full h-auto" />
+<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-7.jpg" alt="Think4Ever đã kết nối trong Cursor." class="w-full h-auto" />
 </div>
 <figcaption class="mt-4 text-center text-sm italic text-gray-500">Think4Ever đã kết nối trong Cursor.</figcaption>
 </figure>
@@ -116,7 +116,7 @@ hideThumbnail: true
 </figure>
 <figure class="my-8">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-10.jpg" alt="think4ever đọc lại mã nguồn và ánh xạ về bản thiết kế." class="w-full h-auto" />
+<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-10.jpg" alt="Think4Ever đọc lại mã nguồn và ánh xạ về bản thiết kế." class="w-full h-auto" />
 </div>
 <figcaption class="mt-4 text-center text-sm italic text-gray-500">Think4Ever đọc lại mã nguồn và ánh xạ về bản thiết kế.</figcaption>
 </figure>
@@ -149,7 +149,7 @@ hideThumbnail: true
 <p class="mt-4">Cách làm này cho phép chúng tôi chọn agent theo từng dự án mà không phải thay đổi quy trình làm việc: dùng Cursor khi muốn ở nguyên trong trình soạn thảo, Codex cho các phiên chạy tự động kéo dài, và Claude để rà soát công cụ nhằm tìm lỗ hổng logic. Để dùng Claude Code làm công cụ xây dựng thay thế, hãy xem hướng dẫn <a href="/vi/tutorials/how-to-design-in-think/" class="text-[#1b30a7] hover:underline font-medium">Thiết kế trên Think, lập trình trên Claude</a>. Bản thiết kế, các quy tắc và danh mục kiểm tra vẫn giữ nguyên.</p>
 <figure class="my-8">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-12.jpg" alt="Một bản thiết kế duy nhất trong think4ever nuôi dữ liệu cho mọi agent lập trình." class="w-full h-auto" />
+<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-12.jpg" alt="Một bản thiết kế duy nhất trong Think4Ever nuôi dữ liệu cho mọi agent lập trình." class="w-full h-auto" />
 </div>
 <figcaption class="mt-4 text-center text-sm italic text-gray-500">Một bản thiết kế duy nhất trong Think4Ever nuôi dữ liệu cho mọi agent lập trình.</figcaption>
 </figure>

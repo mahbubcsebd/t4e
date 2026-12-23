@@ -42,7 +42,7 @@ image: "/images/blog/ideas-integrated-systems-thumbnail.jpg"
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/blog/blog-1-img-2.jpg" alt="Konzeptübersicht" class="w-full h-auto" />
+<img src="/images/blog/blog-1-img-2-v2.jpg" alt="Konzeptübersicht" class="w-full h-auto" />
 </div>
 <figcaption class="text-center text-sm text-gray-400 mt-3 italic">Abb. 2: Konzeptübersicht</figcaption>
 </figure>
@@ -91,8 +91,8 @@ image: "/images/blog/ideas-integrated-systems-thumbnail.jpg"
 <h2 class="text-2xl font-bold text-gray-900 mb-4">5. Lösung der Enterprise-Krise</h2>
 <p>Große Unternehmen werden durch technische Schulden und Ressourcenknappheit gebremst. Think4Ever löst diese tiefgreifenden Herausforderungen:</p>
 <ul class="list-disc pl-5 space-y-3 mt-4">
-<li><strong>Systemkohärenz:</strong> Dient als Kohärenzschicht, die dafür sorgt, dass Code bei sich ändernden Anforderungen korrekt bleibt – und adressiert damit die 60 % Projektverzögerungen, die Gartner auf Nacharbeit zurückführt.</li>
-<li><strong>Gesteuerte Autonomie:</strong> Schließt die Lücke für jene 74 % der Unternehmen, die Governance als Hürde nennen, durch automatische Datenherkunft und transparente Audit-Trails.</li>
+<li><strong>Systemkohärenz:</strong> Dient als Kohärenzschicht, die hilft, den Code bei sich ändernden Anforderungen am Design auszurichten und Nacharbeit zu verringern.</li>
+<li><strong>Gesteuerte Autonomie:</strong> Hilft, Governance-Bedenken auszuräumen, indem Datenherkunft automatisiert und transparente Audit-Trails bereitgestellt werden.</li>
 <li><strong>Legacy-Refactoring:</strong> Liest intransparenten Bestandscode ein, rekonstruiert die Dokumentation per Reverse Engineering und überführt ihn sicher in moderne Architekturen.</li>
 <li><strong>Digitale Verstärkung:</strong> Baut 18 bis 24 Monate lange Backlogs ab, indem Mitarbeitende von „Codern“ zu „Orchestratoren“ werden, die eine Flotte von Agenten führen.</li>
 <li><strong>Sicherheit &amp; Compliance:</strong> Behandelt Sicherheit als zentrale Architekturebene, erstellt automatisch Sicherheitsdiagramme und validiert Code mithilfe automatisierter Testskripte.</li>

@@ -89,13 +89,13 @@ hideThumbnail: true
 <p class="mt-4"><strong>Cursor একবারই যুক্ত করুন।</strong> প্রজেক্টে MCP &amp; Tools খুলে একটি অ্যাক্সেস টোকেন তৈরি করুন। Cursor-এর MCP সেটিংসে Think4Ever সার্ভার যোগ করুন, Cursor রিস্টার্ট করুন এবং দেখুন Think4Ever টুলগুলো লোড হয়েছে কি না। ধাপগুলো আমাদের <a href="/bn/tutorials/design-in-think-code-in-codex/" class="text-[#1b30a7] hover:underline font-medium">Think-এ ডিজাইন, Codex-এ কোড</a> টিউটোরিয়ালের মতোই।</p>
 <figure class="my-8">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-6.jpg" alt="think4ever আপনাকে Cursor সেটআপ স্নিপেট দেয়। আপনার টোকেন শুধু একবারই দেখানো হয়।" class="w-full h-auto" />
+<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-6.jpg" alt="Think4Ever আপনাকে Cursor সেটআপ স্নিপেট দেয়। আপনার টোকেন শুধু একবারই দেখানো হয়।" class="w-full h-auto" />
 </div>
 <figcaption class="mt-4 text-center text-sm italic text-gray-500">Think4Ever আপনাকে Cursor সেটআপ স্নিপেট দেয়। আপনার টোকেন শুধু একবারই দেখানো হয়।</figcaption>
 </figure>
 <figure class="my-8">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-7.jpg" alt="Cursor-এ যুক্ত হওয়া think4ever।" class="w-full h-auto" />
+<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-7.jpg" alt="Cursor-এ যুক্ত হওয়া Think4Ever।" class="w-full h-auto" />
 </div>
 <figcaption class="mt-4 text-center text-sm italic text-gray-500">Cursor-এ যুক্ত হওয়া Think4Ever।</figcaption>
 </figure>
@@ -104,7 +104,7 @@ hideThumbnail: true
 <p class="mt-4">সেখান থেকে Cursor একটি Node.js ও Express অ্যাপ তৈরি করেছে, MySQL ডাটাবেস ও সাধারণ JavaScript ফ্রন্টএন্ডসহ। এটি ডেটা সোর্স যুক্ত করেছে এবং অনুমোদিত ডিজাইনের বিপরীতে প্রতিটি স্ক্রিন বানিয়েছে। বিল্ড Cursor-এ চলে, তাই Think4Ever ক্রেডিট ব্যবহার হয় না।</p>
 <figure class="my-8">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-8.jpg" alt="think4ever ডিজাইন থেকে ড্যাশবোর্ড তৈরি করছে Cursor।" class="w-full h-auto" />
+<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-8.jpg" alt="Think4Ever ডিজাইন থেকে ড্যাশবোর্ড তৈরি করছে Cursor।" class="w-full h-auto" />
 </div>
 <figcaption class="mt-4 text-center text-sm italic text-gray-500">Think4Ever ডিজাইন থেকে ড্যাশবোর্ড তৈরি করছে Cursor।</figcaption>
 </figure>
@@ -118,7 +118,7 @@ hideThumbnail: true
 </figure>
 <figure class="my-8">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-10.jpg" alt="think4ever কোড ফেরত পড়ে এবং ডিজাইনের সঙ্গে ম্যাপ করে।" class="w-full h-auto" />
+<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-10.jpg" alt="Think4Ever কোড ফেরত পড়ে এবং ডিজাইনের সঙ্গে ম্যাপ করে।" class="w-full h-auto" />
 </div>
 <figcaption class="mt-4 text-center text-sm italic text-gray-500">Think4Ever কোড ফেরত পড়ে এবং ডিজাইনের সঙ্গে ম্যাপ করে।</figcaption>
 </figure>

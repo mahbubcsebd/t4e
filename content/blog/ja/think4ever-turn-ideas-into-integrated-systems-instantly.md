@@ -42,7 +42,7 @@ image: "/images/blog/ideas-integrated-systems-thumbnail.jpg"
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/blog/blog-1-img-2.jpg" alt="コンセプト概要" class="w-full h-auto" />
+<img src="/images/blog/blog-1-img-2-v2.jpg" alt="コンセプト概要" class="w-full h-auto" />
 </div>
 <figcaption class="text-center text-sm text-gray-400 mt-3 italic">図2：コンセプト概要</figcaption>
 </figure>
@@ -91,8 +91,8 @@ image: "/images/blog/ideas-integrated-systems-thumbnail.jpg"
 <h2 class="text-2xl font-bold text-gray-900 mb-4">5. エンタープライズ企業が直面する危機の解決</h2>
 <p>大企業は技術的負債と開発リソース不足に苦しんでいます。Think4Everはこうした難題（ウィキッド・プロブレム）を解決します。</p>
 <ul class="list-disc pl-5 space-y-3 mt-4">
-<li><strong>システムの一貫性：</strong> 要件が変化してもコードが正しい状態を保てるよう整合性レイヤーとして機能し、Gartnerがプロジェクト遅延の60%の原因と指摘する手戻りを解消します。</li>
-<li><strong>統制された自律性：</strong> データリネージを自動化し透明性の高い監査証跡を提供することで、企業の74%が導入障壁として挙げるガバナンスの課題を埋めます。</li>
+<li><strong>システムの一貫性：</strong> 要件が変わってもコードを設計と揃えた状態に保つ一貫性レイヤーとして働き、手戻りを減らします。</li>
+<li><strong>統制された自律性：</strong> データリネージの自動化と透明性の高い監査証跡の提供により、ガバナンス上の懸念への対応を支援します。</li>
 <li><strong>レガシーリファクタリング：</strong> 「ブラックボックス」化したレガシーコードを取り込み、ドキュメントをリバースエンジニアリングしたうえでモダンなアーキテクチャへ安全に移行します。</li>
 <li><strong>デジタル拡張：</strong> 社員が「コーダー」からエージェント群を率いる「オーケストレーター」へと役割を移すことで、18〜24か月分の開発バックログを解消します。</li>
 <li><strong>セキュリティとコンプライアンス：</strong> セキュリティを中核的なアーキテクチャ層として扱い、セキュリティ図の自動生成と自動テストスクリプトによるコード検証を実行します。</li>

@@ -84,7 +84,7 @@ hideThumbnail: true
 </div>
 <figure class="my-8">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/blog/the-silent-failure-of-agentic-coding/the-silent-failure-of-agentic-coding-1.jpg" alt="Gapanalys i think4ever: varje analys sparad per datum och fas med poäng för varje del av designen." class="w-full h-auto" />
+<img src="/images/blog/the-silent-failure-of-agentic-coding/the-silent-failure-of-agentic-coding-1.jpg" alt="Gapanalys i Think4Ever: varje analys sparad per datum och fas med poäng för varje del av designen." class="w-full h-auto" />
 </div>
 <figcaption class="mt-4 text-center text-sm italic text-gray-500">Varje analys sparas per datum och fas: Fas 3 gick från 8 % till 87 % till 95 %, och Fas 2 från 72 % till 94 %.</figcaption>
 </figure>

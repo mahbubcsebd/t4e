@@ -232,7 +232,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 </div>
 <div class="flex flex-col gap-0.5">
 <span class="text-[9px] font-bold text-[#093cad] uppercase tracking-wider font-semibold">Hasil Design-First</span>
-<p class="text-[13px] font-medium leading-relaxed"><span class="text-gradient font-semibold">Dijamin melalui linting automatik berdasarkan spesifikasi JSON yang boleh dibaca mesin.</span></p>
+<p class="text-[13px] font-medium leading-relaxed"><span class="text-gradient font-semibold">Disemak secara automatik dengan linter terhadap spesifikasi JSON yang boleh dibaca mesin.</span></p>
 </div>
 </div>
 
@@ -291,7 +291,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 <tr class="hover:bg-gray-50/50 transition-colors">
 <td class="p-3 md:p-5 font-bold text-gray-900 bg-gray-50/30">Penguatkuasaan Seni Bina</td>
 <td class="p-3 md:p-5 text-gray-500 whitespace-normal">Terdedah kepada halusinasi; ejen menulis kod yang munasabah tetapi melanggar sistem global.</td>
-<td class="p-3 md:p-5 font-medium whitespace-normal"><span class="text-gradient font-semibold">Dijamin melalui linting automatik berdasarkan spesifikasi JSON yang boleh dibaca mesin.</span></td>
+<td class="p-3 md:p-5 font-medium whitespace-normal"><span class="text-gradient font-semibold">Disemak secara automatik dengan linter terhadap spesifikasi JSON yang boleh dibaca mesin.</span></td>
 </tr>
 <tr class="hover:bg-gray-50/50 transition-colors">
 <td class="p-3 md:p-5 font-bold text-gray-900 bg-gray-50/30">Kecekapan Penggunaan Token</td>

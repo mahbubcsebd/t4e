@@ -84,7 +84,7 @@ hideThumbnail: true
 </div>
 <figure class="my-8">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/blog/the-silent-failure-of-agentic-coding/the-silent-failure-of-agentic-coding-1.jpg" alt="Gap Analysis trong think4ever: mọi lần phân tích đều được lưu theo ngày và giai đoạn kèm điểm số cho từng phần thiết kế." class="w-full h-auto" />
+<img src="/images/blog/the-silent-failure-of-agentic-coding/the-silent-failure-of-agentic-coding-1.jpg" alt="Gap Analysis trong Think4Ever: mọi lần phân tích đều được lưu theo ngày và giai đoạn kèm điểm số cho từng phần thiết kế." class="w-full h-auto" />
 </div>
 <figcaption class="mt-4 text-center text-sm italic text-gray-500">Mọi lần phân tích đều được lưu theo ngày và giai đoạn: Giai đoạn 3 tăng từ 8% lên 87% rồi 95%, còn Giai đoạn 2 từ 72% lên 94%.</figcaption>
 </figure>

@@ -64,7 +64,7 @@ hideThumbnail: true
 </figure>
 <figure class="my-8">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-3.jpg" alt="think4ever'daki plan: panonun her ekranı ve bloğu." class="w-full h-auto" />
+<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-3.jpg" alt="Think4Ever'daki plan: panonun her ekranı ve bloğu." class="w-full h-auto" />
 </div>
 <figcaption class="mt-4 text-center text-sm italic text-gray-500">Think4Ever'daki plan: panonun her ekranı ve bloğu.</figcaption>
 </figure>
@@ -76,7 +76,7 @@ hideThumbnail: true
 </figure>
 <figure class="my-8">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-5.jpg" alt="think4ever'da tasarlandığı haliyle Veri Kaynakları ekranı." class="w-full h-auto" />
+<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-5.jpg" alt="Think4Ever'da tasarlandığı haliyle Veri Kaynakları ekranı." class="w-full h-auto" />
 </div>
 <figcaption class="mt-4 text-center text-sm italic text-gray-500">Think4Ever'da tasarlandığı haliyle Veri Kaynakları ekranı.</figcaption>
 </figure>
@@ -89,13 +89,13 @@ hideThumbnail: true
 <p class="mt-4"><strong>Cursor'ı bir kez bağlayın.</strong> Projede MCP &amp; Tools bölümünü açın ve bir erişim belirteci oluşturun. Think4Ever sunucusunu Cursor'ın MCP ayarlarına ekleyin, Cursor'ı yeniden başlatın ve Think4Ever araçlarının yüklendiğini kontrol edin. Adımlar <a href="/tr/tutorials/design-in-think-code-in-codex/" class="text-[#1b30a7] hover:underline font-medium">Think'te Tasarlayın, Codex'te Kodlayın</a> eğitimimizdekilerle aynıdır.</p>
 <figure class="my-8">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-6.jpg" alt="think4ever size Cursor kurulum parçacığını verir. Belirteciniz yalnızca bir kez gösterilir." class="w-full h-auto" />
+<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-6.jpg" alt="Think4Ever size Cursor kurulum parçacığını verir. Belirteciniz yalnızca bir kez gösterilir." class="w-full h-auto" />
 </div>
 <figcaption class="mt-4 text-center text-sm italic text-gray-500">Think4Ever size Cursor kurulum parçacığını verir. Belirteciniz yalnızca bir kez gösterilir.</figcaption>
 </figure>
 <figure class="my-8">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-7.jpg" alt="think4ever, Cursor'a bağlandı." class="w-full h-auto" />
+<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-7.jpg" alt="Think4Ever, Cursor'a bağlandı." class="w-full h-auto" />
 </div>
 <figcaption class="mt-4 text-center text-sm italic text-gray-500">Think4Ever, Cursor'a bağlandı.</figcaption>
 </figure>
@@ -104,7 +104,7 @@ hideThumbnail: true
 <p class="mt-4">Cursor buradan MySQL veritabanı ve sade JavaScript ön yüzü olan bir Node.js ve Express uygulaması oluşturdu. Veri kaynaklarını bağladı ve her ekranı onaylanmış tasarımlara göre geliştirdi. Geliştirme Cursor'da çalışır; bu nedenle hiçbir Think4Ever kredisi harcamaz.</p>
 <figure class="my-8">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-8.jpg" alt="Cursor, panoyu think4ever tasarımından oluşturuyor." class="w-full h-auto" />
+<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-8.jpg" alt="Cursor, panoyu Think4Ever tasarımından oluşturuyor." class="w-full h-auto" />
 </div>
 <figcaption class="mt-4 text-center text-sm italic text-gray-500">Cursor, panoyu Think4Ever tasarımından oluşturuyor.</figcaption>
 </figure>
@@ -118,7 +118,7 @@ hideThumbnail: true
 </figure>
 <figure class="my-8">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-10.jpg" alt="think4ever kodu geri okur ve tasarımla eşleştirir." class="w-full h-auto" />
+<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-10.jpg" alt="Think4Ever kodu geri okur ve tasarımla eşleştirir." class="w-full h-auto" />
 </div>
 <figcaption class="mt-4 text-center text-sm italic text-gray-500">Think4Ever kodu geri okur ve tasarımla eşleştirir.</figcaption>
 </figure>
@@ -151,7 +151,7 @@ hideThumbnail: true
 <p class="mt-4">Bu sayede çalışma biçimimizi değiştirmeden her proje için ajanı seçebiliyoruz: düzenleyicide kalmak istediğimizde Cursor, uzun otonom çalışmalar için Codex, bir aracı gözden geçirip mantığındaki boşlukları bulmak için Claude. Claude Code'u geliştirici olarak kullanmak isterseniz <a href="/tr/tutorials/how-to-design-in-think/" class="text-[#1b30a7] hover:underline font-medium">Think'te Tasarlayın, Claude'da Kodlayın</a> eğitimimize bakın. Tasarım, kurallar ve kontrol listesi aynı kalır.</p>
 <figure class="my-8">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-12.jpg" alt="think4ever'daki tek bir tasarım her kodlama ajanını besler." class="w-full h-auto" />
+<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-12.jpg" alt="Think4Ever'daki tek bir tasarım her kodlama ajanını besler." class="w-full h-auto" />
 </div>
 <figcaption class="mt-4 text-center text-sm italic text-gray-500">Think4Ever'daki tek bir tasarım her kodlama ajanını besler.</figcaption>
 </figure>

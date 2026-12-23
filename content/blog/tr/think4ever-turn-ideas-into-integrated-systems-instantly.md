@@ -42,7 +42,7 @@ image: "/images/blog/ideas-integrated-systems-thumbnail.jpg"
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/blog/blog-1-img-2.jpg" alt="Kavrama Genel Bakış" class="w-full h-auto" />
+<img src="/images/blog/blog-1-img-2-v2.jpg" alt="Kavrama Genel Bakış" class="w-full h-auto" />
 </div>
 <figcaption class="text-center text-sm text-gray-400 mt-3 italic">Şekil 2: Kavrama Genel Bakış</figcaption>
 </figure>
@@ -91,8 +91,8 @@ image: "/images/blog/ideas-integrated-systems-thumbnail.jpg"
 <h2 class="text-2xl font-bold text-gray-900 mb-4">5. Kurumsal Krizi Çözmek</h2>
 <p>Büyük kurumlar teknik borç ve kaynak kıtlığı nedeniyle elleri kolları bağlı. Think4Ever bu "çetrefilli" sorunları çözer:</p>
 <ul class="list-disc pl-5 space-y-3 mt-4">
-<li><strong>Sistem Tutarlılığı:</strong> Gereksinimler değiştikçe kodun doğru kalmasını sağlayan bir tutarlılık katmanı olarak çalışır; Gartner'ın proje gecikmelerinin %60'ıyla ilişkilendirdiği yeniden işi ele alır.</li>
-<li><strong>Yönetilen Özerklik:</strong> Veri soy ağacını otomatikleştirerek ve şeffaf denetim izleri sağlayarak, yönetişimi engel olarak gösteren kurumların %74'ü için boşluğu kapatır.</li>
+<li><strong>Sistem Tutarlılığı:</strong> Gereksinimler değiştiğinde kodu tasarımla uyumlu tutmaya yardımcı olan ve yeniden işi azaltan bir tutarlılık katmanı işlevi görür.</li>
+<li><strong>Yönetilen Özerklik:</strong> Veri soy ağacını otomatikleştirerek ve şeffaf denetim kayıtları sunarak yönetişim kaygılarını gidermeye yardımcı olur.</li>
 <li><strong>Eski Sistemlerin Yeniden Düzenlenmesi:</strong> "Kara kutu" eski kodu içe aktararak dokümantasyonu tersine mühendislikle çıkarır ve modern mimarilere güvenli yeniden düzenleme yürütür.</li>
 <li><strong>Dijital Güçlendirme:</strong> Personelin "kodlayıcı"dan bir ajan filosuna liderlik eden "orkestratör"e geçmesine izin vererek 18–24 aylık iş listelerini temizler.</li>
 <li><strong>Güvenlik ve Uyumluluk:</strong> Güvenliği temel bir mimari katman olarak ele alır, güvenlik diyagramlarını otomatik üretir ve kodu otomatik test betikleriyle doğrular.</li>

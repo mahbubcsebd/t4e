@@ -42,7 +42,7 @@ image: "/images/blog/ideas-integrated-systems-thumbnail.jpg"
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/blog/blog-1-img-2.jpg" alt="Visão Geral do Conceito" class="w-full h-auto" />
+<img src="/images/blog/blog-1-img-2-v2.jpg" alt="Visão Geral do Conceito" class="w-full h-auto" />
 </div>
 <figcaption class="text-center text-sm text-gray-400 mt-3 italic">Fig 2: Visão Geral do Conceito</figcaption>
 </figure>
@@ -91,8 +91,8 @@ image: "/images/blog/ideas-integrated-systems-thumbnail.jpg"
 <h2 class="text-2xl font-bold text-gray-900 mb-4">5. Resolvendo a crise corporativa</h2>
 <p>Grandes empresas ficam travadas por dívida técnica e escassez de recursos. A Think4Ever resolve esses problemas complexos:</p>
 <ul class="list-disc pl-5 space-y-3 mt-4">
-<li><strong>Coerência Sistêmica:</strong> atua como camada de coerência para garantir que o código continue correto quando os requisitos mudam, atacando os 60% de atrasos em projetos que o Gartner atribui ao retrabalho.</li>
-<li><strong>Autonomia Governada:</strong> fecha a lacuna para os 74% das empresas que citam governança como barreira ao automatizar a linhagem de dados e fornecer trilhas de auditoria transparentes.</li>
+<li><strong>Coerência Sistêmica:</strong> Funciona como uma camada de coerência que ajuda a manter o código alinhado com o design quando os requisitos mudam, reduzindo o retrabalho.</li>
+<li><strong>Autonomia Governada:</strong> Ajuda a resolver as preocupações de governança automatizando a linhagem de dados e fornecendo trilhas de auditoria transparentes.</li>
 <li><strong>Refatoração de Legado:</strong> analisa código legado em formato "caixa preta" para reconstruir documentação e executar refatorações seguras rumo a arquiteturas modernas.</li>
 <li><strong>Ampliação Digital:</strong> reduz backlogs de 18–24 meses ao permitir que profissionais passem de "codificadores" para "orquestradores" conduzindo uma frota de agentes.</li>
 <li><strong>Segurança e Conformidade:</strong> trata a segurança como camada arquitetural central, gerando automaticamente diagramas de segurança e validando código por scripts automatizados de teste.</li>

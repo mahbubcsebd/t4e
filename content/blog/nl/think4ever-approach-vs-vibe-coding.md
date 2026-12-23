@@ -120,7 +120,7 @@ image: "/images/blog/think4ever-approach-vs-vibe-coding-thumbnail.jpg"
 </div>
 <div class="flex flex-col gap-0.5">
 <span class="text-[9px] font-bold text-[#093cad] uppercase tracking-wider font-semibold">De autonome aanpak van Think4Ever</span>
-<p class="text-[13px] font-medium leading-relaxed"><span class="text-gradient">Vrijwel onbeperkte schaal via sessie-overstijgend contextbehoud en graafgebaseerde status.</span></p>
+<p class="text-[13px] font-medium leading-relaxed"><span class="text-gradient">Behoud van context over sessies heen en op grafen gebaseerde statusbewaking houden langlopende projecten samenhangend.</span></p>
 </div>
 </div>
 
@@ -179,7 +179,7 @@ image: "/images/blog/think4ever-approach-vs-vibe-coding-thumbnail.jpg"
 <tr class="hover:bg-gray-50/50 transition-colors">
 <td class="p-3 md:p-5 font-bold text-gray-900 bg-gray-50/30">Schaalbaarheidslimiet</td>
 <td class="p-3 md:p-5 text-gray-500 whitespace-normal">Loopt vast zodra de complexiteit het LLM-contextvenster ontgroeit.</td>
-<td class="p-3 md:p-5 font-medium whitespace-normal"><span class="text-gradient">Vrijwel onbeperkte schaal via sessie-overstijgend contextbehoud en graafgebaseerde status.</span></td>
+<td class="p-3 md:p-5 font-medium whitespace-normal"><span class="text-gradient">Behoud van context over sessies heen en op grafen gebaseerde statusbewaking houden langlopende projecten samenhangend.</span></td>
 </tr>
 <tr class="hover:bg-gray-50/50 transition-colors">
 <td class="p-3 md:p-5 font-bold text-gray-900 bg-gray-50/30">Middelenefficiëntie</td>
@@ -201,7 +201,7 @@ image: "/images/blog/think4ever-approach-vs-vibe-coding-thumbnail.jpg"
 
 <section>
 <h2 class="text-2xl font-bold text-gray-900 mb-4">Samenvatting</h2>
-<p><strong>De structurele realiteit:</strong> Traditionele AI-codeertools zijn gebouwd om engineers hun oude gewoonten net iets sneller te laten uitvoeren. Think4Ever vertegenwoordigt het volgende platformarchetype — vanaf de basis gebouwd voor een tijdperk waarin AI niet alleen helpt bij het typen van code, maar ook architectuur, uitvoering, contextbehoud en beveiliging van het hele softwaresysteem borgt.</p>
+<p><strong>De structurele realiteit:</strong> Traditionele AI-codeertools helpen engineers hun gewone ontwikkelgewoonten iets sneller te beheren. Think4Ever is van de grond af gebouwd voor een tijdperk waarin de AI niet alleen helpt bij het schrijven van code, maar uitgaat van de architectuur, de uitvoeringscontext en de beveiligingsregels van het hele systeem.</p>
 
 <div class="mt-8 p-6 bg-gray-50 rounded-xl border border-gray-100">
   <p class="text-gray-900 font-medium m-0">

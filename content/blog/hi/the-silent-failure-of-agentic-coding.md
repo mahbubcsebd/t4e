@@ -84,7 +84,7 @@ hideThumbnail: true
 </div>
 <figure class="my-8">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/blog/the-silent-failure-of-agentic-coding/the-silent-failure-of-agentic-coding-1.jpg" alt="think4ever में Gap Analysis: हर विश्लेषण तारीख और चरण के अनुसार सहेजा गया, डिज़ाइन के हर हिस्से के स्कोर के साथ।" class="w-full h-auto" />
+<img src="/images/blog/the-silent-failure-of-agentic-coding/the-silent-failure-of-agentic-coding-1.jpg" alt="Think4Ever में Gap Analysis: हर विश्लेषण तारीख और चरण के अनुसार सहेजा गया, डिज़ाइन के हर हिस्से के स्कोर के साथ।" class="w-full h-auto" />
 </div>
 <figcaption class="mt-4 text-center text-sm italic text-gray-500">हर विश्लेषण तारीख और चरण के अनुसार सहेजा जाता है: चरण 3 की प्रगति 8% से 87% और फिर 95% हुई, और चरण 2 की 72% से 94%।</figcaption>
 </figure>

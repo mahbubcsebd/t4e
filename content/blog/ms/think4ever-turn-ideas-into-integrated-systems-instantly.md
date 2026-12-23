@@ -43,7 +43,7 @@ image: "/images/blog/ideas-integrated-systems-thumbnail.jpg"
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/blog/blog-1-img-2.jpg" alt="Gambaran Keseluruhan Konsep" class="w-full h-auto" />
+<img src="/images/blog/blog-1-img-2-v2.jpg" alt="Gambaran Keseluruhan Konsep" class="w-full h-auto" />
 </div>
 <figcaption class="text-center text-sm text-gray-400 mt-3 italic">Rajah 2: Gambaran Keseluruhan Konsep</figcaption>
 </figure>
@@ -92,8 +92,8 @@ image: "/images/blog/ideas-integrated-systems-thumbnail.jpg"
 <h2 class="text-2xl font-bold text-gray-900 mb-4">5. Menyelesaikan Krisis Perusahaan</h2>
 <p>Perusahaan besar terbelenggu oleh hutang teknikal dan kekurangan sumber. Think4Ever menyelesaikan masalah "sukar" ini:</p>
 <ul class="list-disc pl-5 space-y-3 mt-4">
-<li><strong>Koheren Sistem:</strong> Bertindak sebagai lapisan koheren untuk memastikan kod kekal betul apabila keperluan berubah, menangani 60% kelewatan projek yang dikaitkan Gartner dengan kerja semula.</li>
-<li><strong>Autonomi Bertadbir:</strong> Merapatkan jurang bagi 74% perusahaan yang menyebut tadbir urus sebagai halangan dengan mengautomasikan salasilah data dan menyediakan jejak audit yang telus.</li>
+<li><strong>Koheren Sistem:</strong> Bertindak sebagai lapisan koheren yang membantu memastikan kod sejajar dengan reka bentuk apabila keperluan berubah, sekali gus mengurangkan kerja semula.</li>
+<li><strong>Autonomi Bertadbir:</strong> Membantu menangani kebimbangan tadbir urus dengan mengautomasikan salasilah data dan menyediakan jejak audit yang telus.</li>
 <li><strong>Pemfaktoran Semula Warisan:</strong> Menyerap kod warisan "kotak hitam" untuk merekayasa balik dokumentasi dan melaksanakan pemfaktoran semula yang selamat ke seni bina moden.</li>
 <li><strong>Penambahan Digital:</strong> Menghapuskan tunggakan kerja 18–24 bulan dengan membolehkan kakitangan beralih daripada "pengekod" kepada "penyelaras" yang mengetuai armada ejen.</li>
 <li><strong>Keselamatan & Pematuhan:</strong> Menganggap keselamatan sebagai lapisan seni bina teras, menjana rajah keselamatan secara automatik dan mengesahkan kod melalui skrip ujian automatik.</li>

@@ -42,7 +42,7 @@ image: "/images/blog/ideas-integrated-systems-thumbnail.jpg"
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/blog/blog-1-img-2.jpg" alt="Concept Overview" class="w-full h-auto" />
+<img src="/images/blog/blog-1-img-2-v2.jpg" alt="Concept Overview" class="w-full h-auto" />
 </div>
 <figcaption class="text-center text-sm text-gray-400 mt-3 italic">Fig 2: Concept Overview</figcaption>
 </figure>
@@ -91,8 +91,8 @@ image: "/images/blog/ideas-integrated-systems-thumbnail.jpg"
 <h2 class="text-2xl font-bold text-gray-900 mb-4">5. Solving the Enterprise Crisis</h2>
 <p>Large enterprises are hamstrung by technical debt and resource scarcity. Think4Ever resolves these "wicked" problems:</p>
 <ul class="list-disc pl-5 space-y-3 mt-4">
-<li><strong>System Coherence:</strong> Acts as a coherence layer to ensure code stays correct as requirements change, addressing the 60% of project delays Gartner links to rework.</li>
-<li><strong>Governed Autonomy:</strong> Closes the gap for the 74% of enterprises citing governance as a barrier by automating data lineage and providing transparent audit trails.</li>
+<li><strong>System Coherence:</strong> Acts as a coherence layer that helps keep code aligned with the design as requirements change, reducing rework.</li>
+<li><strong>Governed Autonomy:</strong> Helps address governance concerns by automating data lineage and providing transparent audit trails.</li>
 <li><strong>Legacy Refactoring:</strong> Ingests "black box" legacy code to reverse-engineer documentation and execute safe refactoring into modern architectures.</li>
 <li><strong>Digital Augmentation:</strong> Clears 18–24 month backlogs by allowing staff to move from "coders" to "orchestrators" leading a fleet of agents.</li>
 <li><strong>Security & Compliance:</strong> Treats security as a core architectural layer, automatically generating security diagrams and validating code through automated test scripts.</li>

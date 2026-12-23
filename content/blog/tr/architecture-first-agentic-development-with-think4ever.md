@@ -70,7 +70,7 @@ image: "/images/blog/architecture-first-agentic-development-thumbnail.jpg"
 <ol class="list-decimal pl-5 space-y-3 mt-4">
 <li><strong>Keşif Aşaması:</strong> Kullanıcı üst düzey niyeti sağlar. Think4Ever; kavramları, işlevsel/teknik spesifikasyonları, veritabanı tasarımını, ERD'leri, iş akışlarını, persona'ları ve entegrasyon haritalarını içeren kapsamlı tasarımlar üretir.</li>
 <li><strong>İnceleme ve Kilitleme:</strong> İnsan lider mimariyi gözden geçirir ve "kilitler".</li>
-<li><strong>Hedefli Yürütme:</strong> Alt ajanlar, önceden tanımlanmış "dünyanın kurallarına" dayanarak tek tek bileşenleri oluşturur; sonuç tutarlı, hatasız koddur.</li>
+<li><strong>Hedefli Yürütme:</strong> Alt ajanlar, önceden tanımlanmış “dünya kurallarına” göre tek tek bileşenleri oluşturur ve plana uyan tutarlı bir kod ortaya çıkarır.</li>
 <li><strong>Doğrulama:</strong> Otomatik test, uygulamanın mimari sözleşmeyle tam olarak örtüştüğünden emin olur.</li>
 </ol>
 </section>

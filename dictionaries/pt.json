@@ -220,7 +220,7 @@
     "ideaLabel": "Descreva sua ideia ou cole um link do GitHub",
     "chipsLabel": "Escolha por onde começar",
     "required": "Conte um pouco primeiro: uma frase basta.",
-    "freePlan": "Plano gratuito com 500 créditos",
+    "freePlan": "Plano gratuito com 500 créditos (traga a sua própria chave de IA)",
     "noCard": "Sem cartão de crédito",
     "haveAccount": "Já tem conta?",
     "signIn": "Entrar",
@@ -378,6 +378,9 @@
     "whatsNewDesc": "Cada novo recurso, mês a mês.",
     "docsDesc": "Guias para cada parte da Think4Ever.",
     "showcaseDesc": "Apps reais criados com a Think4Ever."
+  },
+  "brand": {
+    "whatIs": "O Think4Ever é uma plataforma de IA que transforma uma ideia ou uma base de código existente num blueprint vivo de como o seu software deve funcionar."
   },
   "hero": {
     "intro": "Um blueprint vivo é o diagrama de arquitetura e a especificação do seu software em um só lugar. Sua equipe o revisa e seus agentes de código constroem a partir dele. Isso é desenvolvimento orientado a especificações: combinar o que o sistema deve fazer e só então escrever o código."
@@ -760,7 +763,7 @@
       "Seu 1 projeto é gratuito",
       "Crie do zero, expanda o atual ou modernize legado",
       "Conecte Claude Code, Cursor ou Codex via MCP",
-      "BYOK (traga seu próprio modelo)",
+      "BYOK (traga a sua própria chave de IA)",
       "Faça upgrade quando ultrapassar os limites gratuitos"
     ],
     "plan1Btn": "Começar grátis",
@@ -1512,7 +1515,7 @@
   },
   "layout": {
     "metaTitle": "Think4Ever: Dev Orientado a Specs e Mapas de Código",
-    "metaDesc": "Transforme sua ideia ou código em um blueprint vivo: arquitetura, fluxos e regras para Claude Code, Codex e Cursor. Comece gratuitamente.",
+    "metaDesc": "Descreva uma ideia ou traga seu código. A Think4Ever é o criador de apps com IA com o design em primeiro lugar e guiado por especificações. Plano grátis.",
     "breadcrumbHome": "Início"
   },
   "notFoundPage": {
@@ -1593,7 +1596,7 @@
         "features": [
           "Aplicativo nativo Android para celulares e tablets",
           "Mesmos recursos da plataforma web",
-          "Segurança de dados da Play Store: nenhum dado coletado ou compartilhado com terceiros"
+          "Segurança dos dados na Play Store: são recolhidos o endereço IP e informações do dispositivo, conforme descrito na política de privacidade. Os seus dados nunca são vendidos."
         ]
       },
       "ios": {

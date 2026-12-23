@@ -64,7 +64,7 @@ hideThumbnail: true
 </figure>
 <figure class="my-8">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-3.jpg" alt="Il blueprint in think4ever: ogni schermata e blocco della dashboard." class="w-full h-auto" />
+<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-3.jpg" alt="Il blueprint in Think4Ever: ogni schermata e blocco della dashboard." class="w-full h-auto" />
 </div>
 <figcaption class="mt-4 text-center text-sm italic text-gray-500">Il blueprint in Think4Ever: ogni schermata e blocco della dashboard.</figcaption>
 </figure>
@@ -89,13 +89,13 @@ hideThumbnail: true
 <p class="mt-4"><strong>Collegare Cursor una sola volta.</strong> Nel progetto, apra MCP &amp; Tools e crei un token di accesso. Aggiunga il server Think4Ever alle impostazioni MCP di Cursor, riavvii Cursor e verifichi che gli strumenti di Think4Ever vengano caricati. I passaggi sono gli stessi del nostro tutorial <a href="/it/tutorials/design-in-think-code-in-codex/" class="text-[#1b30a7] hover:underline font-medium">Progettare in Think, programmare in Codex</a>.</p>
 <figure class="my-8">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-6.jpg" alt="think4ever fornisce lo snippet di configurazione per Cursor. Il token viene mostrato una sola volta." class="w-full h-auto" />
+<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-6.jpg" alt="Think4Ever fornisce lo snippet di configurazione per Cursor. Il token viene mostrato una sola volta." class="w-full h-auto" />
 </div>
 <figcaption class="mt-4 text-center text-sm italic text-gray-500">Think4Ever fornisce lo snippet di configurazione per Cursor. Il token viene mostrato una sola volta.</figcaption>
 </figure>
 <figure class="my-8">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-7.jpg" alt="think4ever collegato in Cursor." class="w-full h-auto" />
+<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-7.jpg" alt="Think4Ever collegato in Cursor." class="w-full h-auto" />
 </div>
 <figcaption class="mt-4 text-center text-sm italic text-gray-500">Think4Ever collegato in Cursor.</figcaption>
 </figure>
@@ -118,7 +118,7 @@ hideThumbnail: true
 </figure>
 <figure class="my-8">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-10.jpg" alt="think4ever rilegge il codice e lo mappa sul design." class="w-full h-auto" />
+<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-10.jpg" alt="Think4Ever rilegge il codice e lo mappa sul design." class="w-full h-auto" />
 </div>
 <figcaption class="mt-4 text-center text-sm italic text-gray-500">Think4Ever rilegge il codice e lo mappa sul design.</figcaption>
 </figure>
@@ -151,7 +151,7 @@ hideThumbnail: true
 <p class="mt-4">Questo ci permette di scegliere l'agente per ogni progetto senza cambiare il nostro modo di lavorare: Cursor quando vogliamo restare nell'editor, Codex per lunghe esecuzioni autonome e Claude per rivedere uno strumento e trovare lacune nella sua logica. Per usare invece Claude Code come sviluppatore, veda il nostro tutorial <a href="/it/tutorials/how-to-design-in-think/" class="text-[#1b30a7] hover:underline font-medium">Progettare in Think, programmare in Claude</a>. Il design, le regole e la checklist restano gli stessi.</p>
 <figure class="my-8">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-12.jpg" alt="Un unico design in think4ever alimenta ogni agente di codifica." class="w-full h-auto" />
+<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-12.jpg" alt="Un unico design in Think4Ever alimenta ogni agente di codifica." class="w-full h-auto" />
 </div>
 <figcaption class="mt-4 text-center text-sm italic text-gray-500">Un unico design in Think4Ever alimenta ogni agente di codifica.</figcaption>
 </figure>

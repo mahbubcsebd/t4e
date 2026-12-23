@@ -231,7 +231,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 </div>
 <div class="flex flex-col gap-0.5">
 <span class="text-[9px] font-bold text-[#093cad] uppercase tracking-wider font-semibold">설계 우선 결과</span>
-<p class="text-[13px] font-medium leading-relaxed"><span class="text-gradient font-semibold">기계 판독 가능한 JSON 명세를 기준으로 자동 린팅하여 보장합니다.</span></p>
+<p class="text-[13px] font-medium leading-relaxed"><span class="text-gradient font-semibold">기계가 읽을 수 있는 JSON 명세를 기준으로 린터가 자동으로 검사합니다.</span></p>
 </div>
 </div>
 
@@ -290,7 +290,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 <tr class="hover:bg-gray-50/50 transition-colors">
 <td class="p-3 md:p-5 font-bold text-gray-900 bg-gray-50/30">아키텍처 강제력</td>
 <td class="p-3 md:p-5 text-gray-500 whitespace-normal">환각에 취약: 에이전트가 전체 시스템을 위반하는 그럴듯한 코드를 작성합니다.</td>
-<td class="p-3 md:p-5 font-medium whitespace-normal"><span class="text-gradient font-semibold">기계 판독 가능한 JSON 명세를 기준으로 자동 린팅하여 보장합니다.</span></td>
+<td class="p-3 md:p-5 font-medium whitespace-normal"><span class="text-gradient font-semibold">기계가 읽을 수 있는 JSON 명세를 기준으로 린터가 자동으로 검사합니다.</span></td>
 </tr>
 <tr class="hover:bg-gray-50/50 transition-colors">
 <td class="p-3 md:p-5 font-bold text-gray-900 bg-gray-50/30">토큰 소비 효율</td>

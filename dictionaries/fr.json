@@ -220,7 +220,7 @@
     "ideaLabel": "Décrivez votre idée ou collez un lien GitHub",
     "chipsLabel": "Choisissez par où commencer",
     "required": "Dites-nous-en un peu plus d'abord : une phrase suffit.",
-    "freePlan": "Offre gratuite avec 500 crédits",
+    "freePlan": "Offre gratuite avec 500 crédits (apportez votre propre clé d’IA)",
     "noCard": "Sans carte bancaire",
     "haveAccount": "Vous avez un compte ?",
     "signIn": "Se connecter",
@@ -378,6 +378,9 @@
     "whatsNewDesc": "Chaque nouvelle fonctionnalité, mois par mois.",
     "docsDesc": "Des guides pour chaque partie de Think4Ever.",
     "showcaseDesc": "De vraies applications créées avec Think4Ever."
+  },
+  "brand": {
+    "whatIs": "Think4Ever est une plateforme d’IA qui transforme une idée ou une base de code existante en plan vivant de la façon dont votre logiciel doit fonctionner."
   },
   "hero": {
     "intro": "Un plan vivant, c'est le diagramme d'architecture et la spécification de votre logiciel au même endroit. Votre équipe le valide et vos agents de codage construisent à partir de lui. C'est le développement piloté par les spécifications : s'accorder sur ce que le système doit faire, puis écrire le code."
@@ -760,7 +763,7 @@
       "Votre premier projet est gratuit",
       "Créer, étendre ou moderniser un existant",
       "Connecter Claude Code, Cursor ou Codex via MCP",
-      "BYOK (apportez votre propre modèle)",
+      "BYOK (apportez votre propre clé d’IA)",
       "Évoluez lorsque vous dépassez les limites gratuites"
     ],
     "plan1Btn": "Commencer gratuitement",
@@ -1512,7 +1515,7 @@
   },
   "layout": {
     "metaTitle": "Think4Ever\u00A0: développement IA par spec et cartes vivantes",
-    "metaDesc": "Transformez votre idée ou votre code en un plan vivant\u00A0: architecture, flux et règles suivis par vos agents IA. Compatible Claude Code, Codex et Cursor.",
+    "metaDesc": "Décrivez une idée ou apportez votre code. Think4Ever est le créateur d'applications IA qui conçoit d'abord, piloté par les spécifications. Plan gratuit.",
     "breadcrumbHome": "Accueil"
   },
   "notFoundPage": {
@@ -1593,7 +1596,7 @@
         "features": [
           "Application Android native pour téléphones et tablettes",
           "Mêmes capacités que la plateforme web",
-          "Sécurité des données Play Store\u00A0: aucune donnée collectée ni partagée avec des tiers"
+          "Sécurité des données sur le Play Store : l’adresse IP et les informations sur l’appareil sont collectées, comme le décrit la politique de confidentialité. Vos données ne sont jamais vendues."
         ]
       },
       "ios": {

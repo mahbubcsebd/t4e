@@ -84,7 +84,7 @@ hideThumbnail: true
 </div>
 <figure class="my-8">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/blog/the-silent-failure-of-agentic-coding/the-silent-failure-of-agentic-coding-1.jpg" alt="تحليل الفجوات في think4ever: حفظ كل تحليل بالتاريخ والمرحلة مع الدرجة لكل جزء من التصميم." class="w-full h-auto" />
+<img src="/images/blog/the-silent-failure-of-agentic-coding/the-silent-failure-of-agentic-coding-1.jpg" alt="تحليل الفجوات في Think4Ever: حفظ كل تحليل بالتاريخ والمرحلة مع الدرجة لكل جزء من التصميم." class="w-full h-auto" />
 </div>
 <figcaption class="mt-4 text-center text-sm italic text-gray-500">يُحفظ كل تحليل بالتاريخ والمرحلة: انتقلت المرحلة 3 من 8% إلى 87% إلى 95%، والمرحلة 2 من 72% إلى 94%.</figcaption>
 </figure>

@@ -64,7 +64,7 @@ hideThumbnail: true
 </figure>
 <figure class="my-8">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-3.jpg" alt="Ang blueprint sa think4ever: bawat screen at block ng dashboard." class="w-full h-auto" />
+<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-3.jpg" alt="Ang blueprint sa Think4Ever: bawat screen at block ng dashboard." class="w-full h-auto" />
 </div>
 <figcaption class="mt-4 text-center text-sm italic text-gray-500">Ang blueprint sa Think4Ever: bawat screen at block ng dashboard.</figcaption>
 </figure>
@@ -89,13 +89,13 @@ hideThumbnail: true
 <p class="mt-4"><strong>Ikonekta ang Cursor nang minsan.</strong> Sa proyekto, buksan ang MCP &amp; Tools at gumawa ng access token. Idagdag ang Think4Ever server sa mga MCP setting ng Cursor, i-restart ang Cursor at tiyaking nalo-load ang mga tool ng Think4Ever. Pareho ang mga hakbang sa tutorial naming <a href="/fil/tutorials/design-in-think-code-in-codex/" class="text-[#1b30a7] hover:underline font-medium">Mag-design sa Think, Mag-code sa Codex</a>.</p>
 <figure class="my-8">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-6.jpg" alt="Ibinibigay sa iyo ng think4ever ang setup snippet para sa Cursor. Minsan lang ipinapakita ang token mo." class="w-full h-auto" />
+<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-6.jpg" alt="Ibinibigay sa iyo ng Think4Ever ang setup snippet para sa Cursor. Minsan lang ipinapakita ang token mo." class="w-full h-auto" />
 </div>
 <figcaption class="mt-4 text-center text-sm italic text-gray-500">Ibinibigay sa iyo ng Think4Ever ang setup snippet para sa Cursor. Minsan lang ipinapakita ang token mo.</figcaption>
 </figure>
 <figure class="my-8">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-7.jpg" alt="Nakakonekta ang think4ever sa Cursor." class="w-full h-auto" />
+<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-7.jpg" alt="Nakakonekta ang Think4Ever sa Cursor." class="w-full h-auto" />
 </div>
 <figcaption class="mt-4 text-center text-sm italic text-gray-500">Nakakonekta ang Think4Ever sa Cursor.</figcaption>
 </figure>
@@ -118,7 +118,7 @@ hideThumbnail: true
 </figure>
 <figure class="my-8">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-10.jpg" alt="Binabasa pabalik ng think4ever ang code at minamapa ito sa design." class="w-full h-auto" />
+<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-10.jpg" alt="Binabasa pabalik ng Think4Ever ang code at minamapa ito sa design." class="w-full h-auto" />
 </div>
 <figcaption class="mt-4 text-center text-sm italic text-gray-500">Binabasa pabalik ng Think4Ever ang code at minamapa ito sa design.</figcaption>
 </figure>
@@ -151,7 +151,7 @@ hideThumbnail: true
 <p class="mt-4">Nagagawa naming pumili ng agent kada proyekto nang hindi binabago ang paraan ng pagtatrabaho namin: Cursor kapag gusto naming manatili sa editor, Codex para sa mahahabang autonomous na takbo, at Claude para suriin ang tool at humanap ng mga agwat sa lohika nito. Para gamitin ang Claude Code bilang tagabuo, tingnan ang tutorial naming <a href="/fil/tutorials/how-to-design-in-think/" class="text-[#1b30a7] hover:underline font-medium">Mag-design sa Think, Mag-code sa Claude</a>. Pareho pa rin ang design, mga patakaran at checklist.</p>
 <figure class="my-8">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-12.jpg" alt="Isang design sa think4ever ang nagpapakain sa bawat coding agent." class="w-full h-auto" />
+<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-12.jpg" alt="Isang design sa Think4Ever ang nagpapakain sa bawat coding agent." class="w-full h-auto" />
 </div>
 <figcaption class="mt-4 text-center text-sm italic text-gray-500">Isang design sa Think4Ever ang nagpapakain sa bawat coding agent.</figcaption>
 </figure>

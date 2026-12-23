@@ -68,7 +68,7 @@ image: "/images/blog/architecture-first-agentic-development-thumbnail.jpg"
 <ol class="list-decimal pl-5 space-y-3 mt-4">
 <li><strong>Fase de Descoberta:</strong> o usuário fornece a intenção em alto nível. A Think4Ever gera designs abrangentes incluindo conceitos, especificações funcionais e técnicas, design de banco de dados, ERDs, fluxos de trabalho, personas e mapas de integração.</li>
 <li><strong>Revisão e Travamento:</strong> o responsável humano revisa e "trava" a arquitetura.</li>
-<li><strong>Execução Direcionada:</strong> subagentes constroem componentes individuais com base em "regras do mundo" predefinidas, resultando em código consistente e livre de bugs.</li>
+<li><strong>Execução Direcionada:</strong> Os subagentes constroem componentes individuais com base em «regras do mundo» predefinidas, resultando em código consistente que segue o blueprint.</li>
 <li><strong>Verificação:</strong> testes automatizados garantem que a implementação corresponda estritamente ao contrato arquitetural.</li>
 </ol>
 </section>

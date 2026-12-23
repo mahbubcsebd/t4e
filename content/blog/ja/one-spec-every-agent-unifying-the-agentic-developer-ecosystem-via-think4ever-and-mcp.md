@@ -78,7 +78,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 <p>コーディングエージェントはコンテキストウィンドウの制約を強く受けます。Think4Everはコンセプト、設計契約、ユーザーフロー、名前付きビジネスルール、ERD、APIコントラクト、UI設計、ロール・アクセスマトリクスを網羅したプロダクトブループリントを永続的かつ機械可読な構造として保存します。環境内のあらゆるツールがMCPを通じてまったく同じ仕様に接続するため、特定ツールへのロックインから解放されます。</p>
 <div class="bg-blue-50/50 border-l-4 border-primary p-4 rounded-r-xl my-4">
 <span class="block text-[10px] font-bold text-primary uppercase tracking-wider mb-1">標準クライアント連携プロンプトパターン</span>
-<p class="text-sm italic text-gray-700">"他の作業を始める前にアクティブなthink4everコンセプトを読み込み、このセッションにおける信頼できる唯一の情報源として扱ってください。"</p>
+<p class="text-sm italic text-gray-700">"他の作業を始める前にアクティブなThink4Everコンセプトを読み込み、このセッションにおける信頼できる唯一の情報源として扱ってください。"</p>
 </div>
 </div>
 
@@ -87,7 +87,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 <p>開発者は、コーディングセッションの最初の20分をチャットアシスタントへのデータモデル・エンドポイント・設計ルールの再説明に費やす必要がなくなります。クライアントは起動時にこれらのパラメータをプログラム的に取得します。</p>
 <div class="bg-blue-50/50 border-l-4 border-primary p-4 rounded-r-xl my-4">
 <span class="block text-[10px] font-bold text-primary uppercase tracking-wider mb-1">標準クライアント連携プロンプトパターン</span>
-<p class="text-sm italic text-gray-700">"私に説明を求める代わりに、think4everからコンセプト、データオブジェクト、APIコントラクト、設計ルールなどのプロジェクトコンテキストを読み込んでください。"</p>
+<p class="text-sm italic text-gray-700">"私に説明を求める代わりに、Think4Everからコンセプト、データオブジェクト、APIコントラクト、設計ルールなどのプロジェクトコンテキストを読み込んでください。"</p>
 </div>
 </div>
 
@@ -96,7 +96,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 <p>タスクのライフサイクルはツールをまたいで完全に共有されます。サブエージェントは接続されたどのインターフェースからでもプロジェクトタスクの一覧表示、着手、更新、完了をネイティブに実行できるため、開発者がターミナルで作業していようとビジュアルIDE上で作業していようと、チームのステータスは常に同期された状態を保ちます。</p>
 <div class="bg-blue-50/50 border-l-4 border-primary p-4 rounded-r-xl my-4">
 <span class="block text-[10px] font-bold text-primary uppercase tracking-wider mb-1">標準クライアント連携プロンプトパターン</span>
-<p class="text-sm italic text-gray-700">"未完了のthink4everタスクを一覧表示し、最優先のものから着手してください。"</p>
+<p class="text-sm italic text-gray-700">"未完了のThink4Everタスクを一覧表示し、最優先のものから着手してください。"</p>
 </div>
 </div>
 
@@ -105,7 +105,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 <p>セッション中にローカルのテストスイートが失敗したり実行時バグが発生したりすると、実行中のエージェントはMCPゲートウェイに直接アクセスし、完全なアーキテクチャコンテキスト付きのイシューブロックを起票します。これにより、チャット終了とともにデバッグログが失われるのを防げます。</p>
 <div class="bg-blue-50/50 border-l-4 border-primary p-4 rounded-r-xl my-4">
 <span class="block text-[10px] font-bold text-primary uppercase tracking-wider mb-1">標準クライアント連携プロンプトパターン</span>
-<p class="text-sm italic text-gray-700">"この失敗したテストについて、スタックトレースと根本原因分析を添えてthink4everのイシューを作成してください。"</p>
+<p class="text-sm italic text-gray-700">"この失敗したテストについて、スタックトレースと根本原因分析を添えてThink4Everのイシューを作成してください。"</p>
 </div>
 </div>
 
@@ -114,7 +114,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 <p>エンジニアが構造的なリファクタリングを実施した際、エージェントはローカルファイルだけでなくThink4Ever内部のブループリントも同時に更新します。これにより、ドキュメントはコード変更に合わせて動的に追従します。</p>
 <div class="bg-blue-50/50 border-l-4 border-primary p-4 rounded-r-xl my-4">
 <span class="block text-[10px] font-bold text-primary uppercase tracking-wider mb-1">標準クライアント連携プロンプトパターン</span>
-<p class="text-sm italic text-gray-700">"請求モジュールを2つに分割しました — それに合わせてthink4everのコンセプトと要件を更新してください。"</p>
+<p class="text-sm italic text-gray-700">"請求モジュールを2つに分割しました — それに合わせてThink4Everのコンセプトと要件を更新してください。"</p>
 </div>
 </div>
 
@@ -123,7 +123,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 <p>プロダクトに関する知識はベンダーごとのチャット履歴に散逸するのではなく、Think4Everの内部に保持されます。開発チームはコンテキストの勢いを失うことなく、プロジェクトの途中でエージェントスタックを切り替えることができます。</p>
 <div class="bg-blue-50/50 border-l-4 border-primary p-4 rounded-r-xl my-4">
 <span class="block text-[10px] font-bold text-primary uppercase tracking-wider mb-1">標準クライアント連携プロンプトパターン</span>
-<p class="text-sm italic text-gray-700">"あなたはこのプロジェクトに初めて参加します — think4everの情報をすべて読み込み、前のエージェントが止めた箇所から作業を続けてください。"</p>
+<p class="text-sm italic text-gray-700">"あなたはこのプロジェクトに初めて参加します — Think4Everの情報をすべて読み込み、前のエージェントが止めた箇所から作業を続けてください。"</p>
 </div>
 </div>
 </div>
@@ -231,7 +231,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 </div>
 <div class="flex flex-col gap-0.5">
 <span class="text-[9px] font-bold text-[#093cad] uppercase tracking-wider font-semibold">設計先行型の結果</span>
-<p class="text-[13px] font-medium leading-relaxed"><span class="text-gradient font-semibold">機械可読なJSON仕様に対する自動チェックにより構造遵守を保証。</span></p>
+<p class="text-[13px] font-medium leading-relaxed"><span class="text-gradient font-semibold">機械可読なJSON仕様に対して、リンターで自動的にチェックされます。</span></p>
 </div>
 </div>
 
@@ -290,7 +290,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 <tr class="hover:bg-gray-50/50 transition-colors">
 <td class="p-3 md:p-5 font-bold text-gray-900 bg-gray-50/30">アーキテクチャの強制力</td>
 <td class="p-3 md:p-5 text-gray-500 whitespace-normal">ハルシネーションに脆弱で、全体システムに違反するもっともらしいコードを書きがち。</td>
-<td class="p-3 md:p-5 font-medium whitespace-normal"><span class="text-gradient font-semibold">機械可読なJSON仕様に対する自動チェックにより構造遵守を保証。</span></td>
+<td class="p-3 md:p-5 font-medium whitespace-normal"><span class="text-gradient font-semibold">機械可読なJSON仕様に対して、リンターで自動的にチェックされます。</span></td>
 </tr>
 <tr class="hover:bg-gray-50/50 transition-colors">
 <td class="p-3 md:p-5 font-bold text-gray-900 bg-gray-50/30">トークン消費効率</td>

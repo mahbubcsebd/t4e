@@ -44,7 +44,7 @@ image: "/images/blog/ideas-integrated-systems-thumbnail.jpg"
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/blog/blog-1-img-2.jpg" alt="Prezentare generală a conceptului" class="w-full h-auto" />
+<img src="/images/blog/blog-1-img-2-v2.jpg" alt="Prezentare generală a conceptului" class="w-full h-auto" />
 </div>
 <figcaption class="text-center text-sm text-gray-400 mt-3 italic">Fig. 2: Prezentare generală a conceptului</figcaption>
 </figure>
@@ -93,8 +93,8 @@ image: "/images/blog/ideas-integrated-systems-thumbnail.jpg"
 <h2 class="text-2xl font-bold text-gray-900 mb-4">5. Rezolvarea crizei din mediul enterprise</h2>
 <p>Marile companii sunt încătușate de datoria tehnică și de lipsa resurselor. Think4Ever rezolvă aceste probleme „perverse”:</p>
 <ul class="list-disc pl-5 space-y-3 mt-4">
-<li><strong>Coerența sistemului:</strong> acționează ca strat de coerență pentru a se asigura că codul rămâne corect pe măsură ce se schimbă cerințele, abordând cele 60% dintre întârzierile de proiect pe care Gartner le leagă de refaceri.</li>
-<li><strong>Autonomie guvernată:</strong> reduce decalajul pentru cele 74% dintre companii care invocă guvernanța drept barieră, prin automatizarea liniei de proveniență a datelor și oferirea de jurnale de audit transparente.</li>
+<li><strong>Coerența sistemului:</strong> Funcționează ca un strat de coerență care ajută la menținerea codului aliniat cu designul când cerințele se schimbă și reduce refacerile.</li>
+<li><strong>Autonomie guvernată:</strong> Ajută la rezolvarea preocupărilor de guvernanță prin automatizarea liniei de proveniență a datelor și prin piste de audit transparente.</li>
 <li><strong>Refactorizarea sistemelor vechi:</strong> preia cod vechi de tip „cutie neagră”, îi reconstituie documentația prin inginerie inversă și execută refactorizări sigure către arhitecturi moderne.</li>
 <li><strong>Augmentare digitală:</strong> elimină backlog-uri de 18–24 de luni, permițând angajaților să treacă de la „programatori” la „orchestratori” care conduc o flotă de agenți.</li>
 <li><strong>Securitate și conformitate:</strong> tratează securitatea ca pe un strat arhitectural de bază, generând automat diagrame de securitate și validând codul prin scripturi de test automate.</li>

@@ -216,11 +216,11 @@
     "titleA": "What do you want to",
     "titleB": "design and build",
     "titleC": "?",
-    "lede": "Describe an idea or bring your code. Think4Ever maps how it should work, so your team and your AI agents build the right thing.",
+    "lede": "Describe an idea or bring your code, and your team and your AI agents build the right thing.",
     "ideaLabel": "Describe your idea, or paste a GitHub link",
     "chipsLabel": "Choose where to start",
     "required": "Tell us a little about it first: one sentence is enough.",
-    "freePlan": "Free plan with 500 credits",
+    "freePlan": "Free plan with 500 credits (bring your own AI key)",
     "noCard": "No credit card",
     "haveAccount": "Have an account?",
     "signIn": "Sign in",
@@ -378,6 +378,9 @@
     "whatsNewDesc": "Every new feature, month by month.",
     "docsDesc": "Guides for every part of Think4Ever.",
     "showcaseDesc": "Real apps built with Think4Ever."
+  },
+  "brand": {
+    "whatIs": "Think4Ever is an AI platform that turns an idea or an existing codebase into a living blueprint of how your software should work."
   },
   "hero": {
     "intro": "A living blueprint is your software's architecture diagram and specification in one place. Your team reviews it, and your coding agents build from it. That is spec-driven development: agree on what the system must do, then write the code."
@@ -760,7 +763,7 @@
       "Your 1 project is free",
       "Build new, extend current, modernize legacy",
       "Connect Claude Code, Cursor or Codex over MCP",
-      "BYOK (bring your own model)",
+      "BYOK (bring your own AI key)",
       "Upgrade when you outgrow the free limits"
     ],
     "plan1Btn": "Start free",
@@ -1512,7 +1515,7 @@
   },
   "layout": {
     "metaTitle": "Think4Ever: Spec-Driven AI Development, Living Codebase Maps",
-    "metaDesc": "Turn an idea or existing code into a living blueprint your AI coding agents follow. Works with Claude Code, Codex and Cursor. Start free.",
+    "metaDesc": "Describe an idea or bring your code. Think4Ever is the design-first, spec-driven AI app builder: vibe coding, done properly. Free plan, no credit card.",
     "breadcrumbHome": "Home"
   },
   "notFoundPage": {
@@ -1593,7 +1596,7 @@
         "features": [
           "Native Android app for phones and tablets",
           "Same capabilities as the web platform",
-          "Play Store data safety: no data collected or shared with third parties"
+          "Play Store data safety: IP address and device information are collected, as the privacy policy describes. Your data is never sold."
         ]
       },
       "ios": {

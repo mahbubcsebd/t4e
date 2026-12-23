@@ -87,13 +87,13 @@ hideThumbnail: true
 <p class="mt-4"><strong>Yhdistäkää Cursor kerran.</strong> Avatkaa projektissa MCP &amp; Tools ja luokaa käyttötunniste. Lisätkää think4ever-palvelin Cursorin MCP-asetuksiin, käynnistäkää Cursor uudelleen ja varmistakaa, että think4ever-työkalut latautuvat. Vaiheet ovat samat kuin <a href="/fi/tutorials/design-in-think-code-in-codex/" class="text-[#1b30a7] hover:underline font-medium">Suunnittele Thinkissä, koodaa Codexissa</a> -oppaassa.</p>
 <figure class="my-8">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-6.jpg" alt="think4ever antaa Cursorin asennuskatkelman. Tunniste näytetään vain kerran." class="w-full h-auto" />
+<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-6.jpg" alt="Think4Ever antaa Cursorin asennuskatkelman. Tunniste näytetään vain kerran." class="w-full h-auto" />
 </div>
 <figcaption class="mt-4 text-center text-sm italic text-gray-500">Think4Ever antaa Cursorin asennuskatkelman. Tunniste näytetään vain kerran.</figcaption>
 </figure>
 <figure class="my-8">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-7.jpg" alt="think4ever yhdistettynä Cursorissa." class="w-full h-auto" />
+<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-7.jpg" alt="Think4Ever yhdistettynä Cursorissa." class="w-full h-auto" />
 </div>
 <figcaption class="mt-4 text-center text-sm italic text-gray-500">Think4Ever yhdistettynä Cursorissa.</figcaption>
 </figure>
@@ -116,7 +116,7 @@ hideThumbnail: true
 </figure>
 <figure class="my-8">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-10.jpg" alt="think4ever lukee koodin takaisin ja kartoittaa sen suunnitelmaan." class="w-full h-auto" />
+<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-10.jpg" alt="Think4Ever lukee koodin takaisin ja kartoittaa sen suunnitelmaan." class="w-full h-auto" />
 </div>
 <figcaption class="mt-4 text-center text-sm italic text-gray-500">Think4Ever lukee koodin takaisin ja kartoittaa sen suunnitelmaan.</figcaption>
 </figure>

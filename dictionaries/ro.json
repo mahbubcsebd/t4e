@@ -220,7 +220,7 @@
     "ideaLabel": "Descrie-ți ideea sau lipește un link GitHub",
     "chipsLabel": "Alege de unde începi",
     "required": "Spune-ne întâi puțin despre ea: o propoziție e suficientă.",
-    "freePlan": "Plan gratuit cu 500 de credite",
+    "freePlan": "Plan gratuit cu 500 de credite (aduceți propria cheie AI)",
     "noCard": "Fără card de credit",
     "haveAccount": "Ai deja un cont?",
     "signIn": "Autentifică-te",
@@ -378,6 +378,9 @@
     "whatsNewDesc": "Fiecare funcție nouă, lună de lună.",
     "docsDesc": "Ghiduri pentru fiecare parte din Think4Ever.",
     "showcaseDesc": "Aplicații reale create cu Think4Ever."
+  },
+  "brand": {
+    "whatIs": "Think4Ever este o platformă de AI care transformă o idee sau o bază de cod existentă într-un blueprint viu despre cum trebuie să funcționeze software-ul dvs."
   },
   "hero": {
     "intro": "Un blueprint viu este diagrama de arhitectură și specificația software-ului dumneavoastră într-un singur loc. Echipa îl revizuiește, iar agenții de programare construiesc pornind de la el. Aceasta este dezvoltarea bazată pe specificații: stabiliți ce trebuie să facă sistemul, apoi scrieți codul."
@@ -760,7 +763,7 @@
       "Primul dumneavoastră proiect este gratuit",
       "Construiți de la zero, extindeți ce aveți, modernizați sisteme vechi",
       "Conectați Claude Code, Cursor sau Codex prin MCP",
-      "BYOK (aduceți-vă propriul model)",
+      "BYOK (aduceți propria cheie AI)",
       "Treceți la un plan superior când depășiți limitele gratuite"
     ],
     "plan1Btn": "Începeți gratuit",
@@ -1512,7 +1515,7 @@
   },
   "layout": {
     "metaTitle": "Think4Ever: dezvoltare AI bazată pe specificații",
-    "metaDesc": "Transformați ideea sau codul într-un blueprint viu pe care îl urmează agenții de programare. Cu Claude Code, Codex și Cursor. Începeți gratuit.",
+    "metaDesc": "Descrie o idee sau adu codul tău. Think4Ever este constructorul de aplicații cu AI care pornește de la design și se ghidează după specificații.",
     "breadcrumbHome": "Acasă"
   },
   "notFoundPage": {
@@ -1593,7 +1596,7 @@
         "features": [
           "Aplicație nativă Android pentru telefoane și tablete",
           "Aceleași capabilități ca platforma web",
-          "Siguranța datelor în Play Store: nu se colectează date și nu se partajează cu terți"
+          "Siguranța datelor în Play Store: se colectează adresa IP și informații despre dispozitiv, așa cum descrie politica de confidențialitate. Datele dvs. nu sunt vândute niciodată."
         ]
       },
       "ios": {

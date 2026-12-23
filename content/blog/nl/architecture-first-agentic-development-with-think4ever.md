@@ -68,7 +68,7 @@ image: "/images/blog/architecture-first-agentic-development-thumbnail.jpg"
 <ol class="list-decimal pl-5 space-y-3 mt-4">
 <li><strong>Verkenningsfase:</strong> De gebruiker geeft het doel op hoofdlijnen aan. Think4Ever genereert uitgebreide ontwerpen inclusief concepten, functionele/technische specificaties, databaseontwerp, ERD's, workflows, persona's en integratiekaarten.</li>
 <li><strong>Review &amp; vergrendeling:</strong> De menselijke lead beoordeelt en "vergrendelt" de architectuur.</li>
-<li><strong>Gerichte uitvoering:</strong> Sub-agents bouwen afzonderlijke componenten op basis van vastgestelde systeemregels, met consistente, foutarme code als resultaat.</li>
+<li><strong>Gerichte uitvoering:</strong> Subagenten bouwen afzonderlijke componenten op basis van vooraf vastgelegde „regels van de wereld”, wat consistente code oplevert die de blauwdruk volgt.</li>
 <li><strong>Verificatie:</strong> Geautomatiseerde tests borgen dat de implementatie strikt voldoet aan het architectuurcontract.</li>
 </ol>
 </section>

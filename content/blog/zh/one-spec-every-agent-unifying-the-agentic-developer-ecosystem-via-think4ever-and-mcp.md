@@ -231,7 +231,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 </div>
 <div class="flex flex-col gap-0.5">
 <span class="text-[9px] font-bold text-[#093cad] uppercase tracking-wider font-semibold">设计优先的结果</span>
-<p class="text-[13px] font-medium leading-relaxed"><span class="text-gradient font-semibold">通过对照机器可读的 JSON 规范进行自动化检查来保证。</span></p>
+<p class="text-[13px] font-medium leading-relaxed"><span class="text-gradient font-semibold">通过 linter 对照机器可读的 JSON 规范自动检查。</span></p>
 </div>
 </div>
 
@@ -290,7 +290,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 <tr class="hover:bg-gray-50/50 transition-colors">
 <td class="p-3 md:p-5 font-bold text-gray-900 bg-gray-50/30">架构的强制落实</td>
 <td class="p-3 md:p-5 text-gray-500 whitespace-normal">容易产生幻觉；智能体编写看似合理、却违反全局系统的代码。</td>
-<td class="p-3 md:p-5 font-medium whitespace-normal"><span class="text-gradient font-semibold">通过对照机器可读的 JSON 规范进行自动化检查来保证。</span></td>
+<td class="p-3 md:p-5 font-medium whitespace-normal"><span class="text-gradient font-semibold">通过 linter 对照机器可读的 JSON 规范自动检查。</span></td>
 </tr>
 <tr class="hover:bg-gray-50/50 transition-colors">
 <td class="p-3 md:p-5 font-bold text-gray-900 bg-gray-50/30">Token 消耗效率</td>

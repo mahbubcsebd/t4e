@@ -220,7 +220,7 @@
     "ideaLabel": "Beskriv din idé eller klistra in en GitHub-länk",
     "chipsLabel": "Välj var du vill börja",
     "required": "Berätta lite om den först: en mening räcker.",
-    "freePlan": "Gratisplan med 500 krediter",
+    "freePlan": "Gratisplan med 500 krediter (ta med din egen AI-nyckel)",
     "noCard": "Inget kreditkort",
     "haveAccount": "Har du ett konto?",
     "signIn": "Logga in",
@@ -378,6 +378,9 @@
     "whatsNewDesc": "Varje ny funktion, månad för månad.",
     "docsDesc": "Guider för varje del av Think4Ever.",
     "showcaseDesc": "Riktiga appar byggda med Think4Ever."
+  },
+  "brand": {
+    "whatIs": "Think4Ever är en AI-plattform som förvandlar en idé eller en befintlig kodbas till en levande ritning över hur din programvara ska fungera."
   },
   "hero": {
     "intro": "En levande blueprint är din programvaras arkitekturdiagram och specifikation på ett ställe. Ditt team granskar den, och dina kodningsagenter bygger utifrån den. Det är specifikationsdriven utveckling: bestäm vad systemet ska göra och skriv sedan koden."
@@ -760,7 +763,7 @@
       "Ditt första projekt är gratis",
       "Bygg nytt, bygg ut befintligt, modernisera äldre kod",
       "Anslut Claude Code, Cursor eller Codex via MCP",
-      "BYOK (ta med din egen modell)",
+      "BYOK (ta med din egen AI-nyckel)",
       "Uppgradera när du växer ur gratisgränserna"
     ],
     "plan1Btn": "Börja gratis",
@@ -1512,7 +1515,7 @@
   },
   "layout": {
     "metaTitle": "Think4Ever: Spec-driven AI-utveckling & kodbas-blueprints",
-    "metaDesc": "Förvandla din idé eller kod till en levande blueprint: arkitektur, flöden och regler som AI-agenter följer. Fungerar med Claude Code, Codex och Cursor.",
+    "metaDesc": "Beskriv en idé eller ta med din kod. Think4Ever är AI-appbyggaren där design kommer först och specifikationen styr: vibe coding, gjort rätt.",
     "breadcrumbHome": "Hem"
   },
   "notFoundPage": {
@@ -1593,7 +1596,7 @@
         "features": [
           "Inbyggd Android-app för telefoner och surfplattor",
           "Samma funktioner som webbplattformen",
-          "Play Stores datasäkerhet: ingen data samlas in eller delas med tredje part"
+          "Datasäkerhet i Play Butik: IP-adress och enhetsinformation samlas in, som integritetspolicyn beskriver. Dina data säljs aldrig."
         ]
       },
       "ios": {

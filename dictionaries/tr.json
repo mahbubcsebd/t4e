@@ -220,7 +220,7 @@
     "ideaLabel": "Fikrinizi anlatın ya da bir GitHub bağlantısı yapıştırın",
     "chipsLabel": "Nereden başlayacağınızı seçin",
     "required": "Önce biraz anlatın: bir cümle yeterli.",
-    "freePlan": "500 kredilik ücretsiz plan",
+    "freePlan": "500 kredilik ücretsiz plan (kendi yapay zekâ anahtarınızı getirin)",
     "noCard": "Kredi kartı yok",
     "haveAccount": "Hesabınız var mı?",
     "signIn": "Giriş yap",
@@ -378,6 +378,9 @@
     "whatsNewDesc": "Her yeni özellik, ay ay.",
     "docsDesc": "Think4Ever'ın her bölümü için rehberler.",
     "showcaseDesc": "Think4Ever ile kurulmuş gerçek uygulamalar."
+  },
+  "brand": {
+    "whatIs": "Think4Ever, bir fikri ya da mevcut bir kod tabanını yazılımınızın nasıl çalışması gerektiğini gösteren yaşayan bir plana dönüştüren yapay zekâ platformudur."
   },
   "hero": {
     "intro": "Canlı plan, yazılımınızın mimari diyagramı ve spesifikasyonunun tek bir yerde toplanmış halidir. Ekibiniz onu gözden geçirir, kodlama ajanlarınız onun üzerine inşa eder. Spesifikasyon odaklı geliştirme budur: önce sistemin ne yapması gerektiği üzerinde anlaşın, sonra kodu yazın."
@@ -760,7 +763,7 @@
       "1 projeniz ücretsiz",
       "Yeni oluşturun, mevcut olanı genişletin, eski sistemleri modernize edin",
       "Claude Code, Cursor veya Codex'i MCP üzerinden bağlayın",
-      "BYOK (kendi modelinizi getirin)",
+      "BYOK (kendi yapay zekâ anahtarınızı getirin)",
       "Ücretsiz sınırları aştığınızda yükseltin"
     ],
     "plan1Btn": "Ücretsiz başlayın",
@@ -1512,7 +1515,7 @@
   },
   "layout": {
     "metaTitle": "Think4Ever: Spesifikasyon Odaklı Yapay Zekâ Geliştirme",
-    "metaDesc": "Fikrinizi veya kodunuzu kodlama ajanlarınızın izlediği canlı plana dönüştürün. Claude Code, Codex ve Cursor ile çalışır. Ücretsiz başlayın.",
+    "metaDesc": "Bir fikri anlatın ya da kodunuzu getirin. Think4Ever, önce tasarlayan, spesifikasyon odaklı yapay zekâ uygulama oluşturucudur. Ücretsiz plan.",
     "breadcrumbHome": "Ana Sayfa"
   },
   "notFoundPage": {
@@ -1593,7 +1596,7 @@
         "features": [
           "Telefonlar ve tabletler için yerel Android uygulaması",
           "Web platformuyla aynı yetenekler",
-          "Play Store veri güvenliği: hiçbir veri toplanmaz veya üçüncü taraflarla paylaşılmaz"
+          "Play Store veri güvenliği: gizlilik politikasında açıklandığı gibi IP adresi ve cihaz bilgileri toplanır. Verileriniz asla satılmaz."
         ]
       },
       "ios": {

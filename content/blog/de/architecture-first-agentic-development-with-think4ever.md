@@ -68,7 +68,7 @@ image: "/images/blog/architecture-first-agentic-development-thumbnail.jpg"
 <ol class="list-decimal pl-5 space-y-3 mt-4">
 <li><strong>Discovery-Phase:</strong> Der Nutzer beschreibt die übergeordnete Intention. Think4Ever erzeugt umfassende Entwürfe inklusive Konzepten, funktionaler und technischer Spezifikationen, Datenbankdesign, ERDs, Abläufen, Personas und Integrationskarten.</li>
 <li><strong>Prüfung & Sperrung:</strong> Die menschliche Leitung prüft die Architektur und „sperrt“ sie.</li>
-<li><strong>Gezielte Ausführung:</strong> Sub-Agenten bauen einzelne Komponenten entlang definierter „Systemregeln“ — das Ergebnis ist konsistenter, fehlerfreier Code.</li>
+<li><strong>Gezielte Ausführung:</strong> Sub-Agenten bauen einzelne Komponenten auf Basis vordefinierter „Regeln der Welt“ und erzeugen so konsistenten Code, der dem Blueprint folgt.</li>
 <li><strong>Verifikation:</strong> Automatisierte Tests stellen sicher, dass die Implementierung strikt dem Architekturvertrag entspricht.</li>
 </ol>
 </section>

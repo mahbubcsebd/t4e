@@ -42,7 +42,7 @@ image: "/images/blog/ideas-integrated-systems-thumbnail.jpg"
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/blog/blog-1-img-2.jpg" alt="Konceptöversikt" class="w-full h-auto" />
+<img src="/images/blog/blog-1-img-2-v2.jpg" alt="Konceptöversikt" class="w-full h-auto" />
 </div>
 <figcaption class="text-center text-sm text-gray-400 mt-3 italic">Fig 2: Konceptöversikt</figcaption>
 </figure>
@@ -91,8 +91,8 @@ image: "/images/blog/ideas-integrated-systems-thumbnail.jpg"
 <h2 class="text-2xl font-bold text-gray-900 mb-4">5. Att lösa företagskrisen</h2>
 <p>Stora företag bromsas av teknisk skuld och resursbrist. Think4Ever löser dessa svårhanterliga problem:</p>
 <ul class="list-disc pl-5 space-y-3 mt-4">
-<li><strong>Systemkoherens:</strong> Fungerar som ett koherenslager som säkerställer att koden förblir korrekt när kraven förändras, och adresserar de 60 % av projektförseningar som Gartner kopplar till omarbete.</li>
-<li><strong>Styrd autonomi:</strong> Täpper till gapet för de 74 % av företag som anger styrning som ett hinder genom att automatisera datahärkomst och leverera transparenta granskningsloggar.</li>
+<li><strong>Systemkoherens:</strong> Fungerar som ett sammanhangslager som hjälper till att hålla koden i linje med designen när kraven ändras och minskar omarbete.</li>
+<li><strong>Styrd autonomi:</strong> Hjälper till att möta styrningsfrågor genom att automatisera datahärkomst och ge transparenta granskningsspår.</li>
 <li><strong>Refaktorering av äldre system:</strong> Läser in "black box"-kod från äldre system för att återskapa dokumentation och genomföra säker refaktorering till moderna arkitekturer.</li>
 <li><strong>Digital förstärkning:</strong> Betar av 18–24 månaders backlogs genom att låta personalen gå från att vara "kodare" till "orkestrerare" som leder en flotta av agenter.</li>
 <li><strong>Säkerhet & regelefterlevnad:</strong> Behandlar säkerhet som ett arkitekturellt kärnlager och genererar automatiskt säkerhetsdiagram samt validerar kod med automatiserade testskript.</li>

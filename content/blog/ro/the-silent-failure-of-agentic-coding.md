@@ -84,7 +84,7 @@ hideThumbnail: true
 </div>
 <figure class="my-8">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/blog/the-silent-failure-of-agentic-coding/the-silent-failure-of-agentic-coding-1.jpg" alt="Gap Analysis în think4ever: fiecare analiză păstrată pe dată și fază, cu scorul pentru fiecare parte a designului." class="w-full h-auto" />
+<img src="/images/blog/the-silent-failure-of-agentic-coding/the-silent-failure-of-agentic-coding-1.jpg" alt="Gap Analysis în Think4Ever: fiecare analiză păstrată pe dată și fază, cu scorul pentru fiecare parte a designului." class="w-full h-auto" />
 </div>
 <figcaption class="mt-4 text-center text-sm italic text-gray-500">Fiecare analiză este păstrată pe dată și fază: Faza 3 a trecut de la 8% la 87% și apoi la 95%, iar Faza 2 de la 72% la 94%.</figcaption>
 </figure>

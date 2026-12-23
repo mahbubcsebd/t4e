@@ -1,6 +1,6 @@
 import { SITE_URL } from "@/lib/authors";
 import { CUSTOMER_STORIES } from "@/lib/customerStories";
-import { DOCS_ROUTES } from "@/lib/docsRoutes";
+import { DOCS_LASTMOD, DOCS_ROUTES } from "@/lib/docsRoutes";
 import { toIsoDate } from "@/lib/jsonLd";
 import { getAllPosts } from "@/lib/markdown";
 import { getAllTutorials } from "@/lib/tutorials";
@@ -76,8 +76,8 @@ export default function sitemap() {
     entries.push({ url: `${SITE_URL}${localePath(lang, COMPARE_PATH)}`, lastModified: VERIFIED_ISO });
   }
 
-  // Docs dates are unknown here, so no lastModified.
-  for (const path of DOCS_ROUTES) entries.push({ url: `${SITE_URL}${path}` });
+  // Docs are built from another repo: they share the date of its last release (lib/docsRoutes.js).
+  for (const path of DOCS_ROUTES) entries.push({ url: `${SITE_URL}${path}`, lastModified: DOCS_LASTMOD });
 
   return entries;
 }

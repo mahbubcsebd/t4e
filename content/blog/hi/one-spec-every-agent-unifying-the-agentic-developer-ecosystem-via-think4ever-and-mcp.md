@@ -232,7 +232,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 </div>
 <div class="flex flex-col gap-0.5">
 <span class="text-[9px] font-bold text-[#093cad] uppercase tracking-wider font-semibold">डिज़ाइन-फ़र्स्ट का नतीजा</span>
-<p class="text-[13px] font-medium leading-relaxed"><span class="text-gradient font-semibold">मशीन-पठनीय JSON स्पेसिफ़िकेशन के विरुद्ध स्वचालित लिंटिंग से सुनिश्चित।</span></p>
+<p class="text-[13px] font-medium leading-relaxed"><span class="text-gradient font-semibold">मशीन-पठनीय JSON विनिर्देशों के विरुद्ध लिंटर से अपने-आप जाँचा जाता है।</span></p>
 </div>
 </div>
 
@@ -291,7 +291,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 <tr class="hover:bg-gray-50/50 transition-colors">
 <td class="p-3 md:p-5 font-bold text-gray-900 bg-gray-50/30">आर्किटेक्चरल प्रवर्तन</td>
 <td class="p-3 md:p-5 text-gray-500 whitespace-normal">हैलुसिनेशन के प्रति संवेदनशील; एजेंट सुनने में ठीक लगने वाला कोड लिखते हैं जो वैश्विक सिस्टम का उल्लंघन करता है।</td>
-<td class="p-3 md:p-5 font-medium whitespace-normal"><span class="text-gradient font-semibold">मशीन-पठनीय JSON स्पेसिफ़िकेशन के विरुद्ध स्वचालित लिंटिंग से सुनिश्चित।</span></td>
+<td class="p-3 md:p-5 font-medium whitespace-normal"><span class="text-gradient font-semibold">मशीन-पठनीय JSON विनिर्देशों के विरुद्ध लिंटर से अपने-आप जाँचा जाता है।</span></td>
 </tr>
 <tr class="hover:bg-gray-50/50 transition-colors">
 <td class="p-3 md:p-5 font-bold text-gray-900 bg-gray-50/30">टोकन खपत की दक्षता</td>

@@ -231,7 +231,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 </div>
 <div class="flex flex-col gap-0.5">
 <span class="text-[9px] font-bold text-[#093cad] uppercase tracking-wider font-semibold">Design-First-Ergebnis</span>
-<p class="text-[13px] font-medium leading-relaxed"><span class="text-gradient font-semibold">Garantiert durch automatisiertes Linting gegen maschinenlesbare JSON-Spezifikationen.</span></p>
+<p class="text-[13px] font-medium leading-relaxed"><span class="text-gradient font-semibold">Automatisch mit Lintern gegen maschinenlesbare JSON-Spezifikationen geprüft.</span></p>
 </div>
 </div>
 
@@ -290,7 +290,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 <tr class="hover:bg-gray-50/50 transition-colors">
 <td class="p-3 md:p-5 font-bold text-gray-900 bg-gray-50/30">Architektur-Durchsetzung</td>
 <td class="p-3 md:p-5 text-gray-500 whitespace-normal">Anfällig für Halluzinationen; Agenten schreiben plausiblen Code, der globale Systemregeln verletzt.</td>
-<td class="p-3 md:p-5 font-medium whitespace-normal"><span class="text-gradient font-semibold">Garantiert durch automatisiertes Linting gegen maschinenlesbare JSON-Spezifikationen.</span></td>
+<td class="p-3 md:p-5 font-medium whitespace-normal"><span class="text-gradient font-semibold">Automatisch mit Lintern gegen maschinenlesbare JSON-Spezifikationen geprüft.</span></td>
 </tr>
 <tr class="hover:bg-gray-50/50 transition-colors">
 <td class="p-3 md:p-5 font-bold text-gray-900 bg-gray-50/30">Effizienz beim Token-Verbrauch</td>

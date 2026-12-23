@@ -220,7 +220,7 @@
     "ideaLabel": "Describe tu idea o pega un enlace de GitHub",
     "chipsLabel": "Elige por dónde empezar",
     "required": "Cuéntanos un poco primero: con una frase basta.",
-    "freePlan": "Plan gratuito con 500 créditos",
+    "freePlan": "Plan gratuito con 500 créditos (trae tu propia clave de IA)",
     "noCard": "Sin tarjeta de crédito",
     "haveAccount": "¿Ya tienes cuenta?",
     "signIn": "Inicia sesión",
@@ -378,6 +378,9 @@
     "whatsNewDesc": "Cada novedad, mes a mes.",
     "docsDesc": "Guías para cada parte de Think4Ever.",
     "showcaseDesc": "Apps reales creadas con Think4Ever."
+  },
+  "brand": {
+    "whatIs": "Think4Ever es una plataforma de IA que convierte una idea o un código existente en un plano vivo de cómo debe funcionar tu software."
   },
   "hero": {
     "intro": "Un plano vivo es el diagrama de arquitectura y la especificación de tu software en un solo lugar. Tu equipo lo revisa y tus agentes de código construyen a partir de él. Eso es el desarrollo guiado por especificaciones: acordar qué debe hacer el sistema y después escribir el código."
@@ -760,7 +763,7 @@
       "Tu 1 proyecto es gratis",
       "Construye nuevo, amplía actual, moderniza legado",
       "Conecta Claude Code, Cursor o Codex a través de MCP",
-      "BYOK (trae tu propio modelo)",
+      "BYOK (trae tu propia clave de IA)",
       "Actualiza cuando superes los límites gratuitos"
     ],
     "plan1Btn": "Comenzar gratis",
@@ -1512,7 +1515,7 @@
   },
   "layout": {
     "metaTitle": "Convierte tu idea o código en un plano vivo | Think4Ever",
-    "metaDesc": "Convierte tu idea o tu código en un plano vivo que siguen tus agentes de código. Funciona con Claude Code, Codex y Cursor. Empieza gratis.",
+    "metaDesc": "Describe una idea o trae tu código. Think4Ever es el creador de apps con IA con el diseño primero y guiado por especificaciones: vibe coding, bien hecho.",
     "breadcrumbHome": "Inicio"
   },
   "notFoundPage": {
@@ -1794,7 +1797,7 @@
         "features": [
           "Aplicación nativa de Android para teléfonos y tabletas",
           "Mismas capacidades que la plataforma web",
-          "Seguridad de datos de Play Store: no se recopilan ni comparten datos con terceros"
+          "Seguridad de los datos en Play Store: se recogen la dirección IP y la información del dispositivo, como describe la política de privacidad. Tus datos nunca se venden."
         ]
       },
       "ios": {

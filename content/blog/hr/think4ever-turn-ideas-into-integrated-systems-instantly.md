@@ -44,7 +44,7 @@ image: "/images/blog/ideas-integrated-systems-thumbnail.jpg"
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/blog/blog-1-img-2.jpg" alt="Pregled koncepta" class="w-full h-auto" />
+<img src="/images/blog/blog-1-img-2-v2.jpg" alt="Pregled koncepta" class="w-full h-auto" />
 </div>
 <figcaption class="text-center text-sm text-gray-400 mt-3 italic">Sl. 2: Pregled koncepta</figcaption>
 </figure>
@@ -93,8 +93,8 @@ image: "/images/blog/ideas-integrated-systems-thumbnail.jpg"
 <h2 class="text-2xl font-bold text-gray-900 mb-4">5. Rješavanje krize u poduzećima</h2>
 <p>Velika poduzeća ometaju tehnički dug i oskudica resursa. Think4Ever rješava te „zlobne” probleme:</p>
 <ul class="list-disc pl-5 space-y-3 mt-4">
-<li><strong>Koherentnost sustava:</strong> Djeluje kao sloj koherentnosti koji osigurava da kod ostane ispravan dok se zahtjevi mijenjaju, čime se rješava 60 % kašnjenja projekata koje Gartner povezuje s preradom.</li>
-<li><strong>Upravljana autonomija:</strong> Zatvara jaz za 74 % poduzeća koja upravljanje navode kao prepreku automatizacijom podrijetla podataka i pružanjem transparentnih revizijskih tragova.</li>
+<li><strong>Koherentnost sustava:</strong> Djeluje kao sloj dosljednosti koji pomaže da kod ostane usklađen s dizajnom kad se zahtjevi mijenjaju te smanjuje ponovni rad.</li>
+<li><strong>Upravljana autonomija:</strong> Pomaže u rješavanju zabrinutosti oko upravljanja automatizacijom podrijetla podataka i transparentnim revizijskim tragovima.</li>
 <li><strong>Refaktoriranje naslijeđenog koda:</strong> Uvozi naslijeđeni kod „crne kutije” kako bi obrnutim inženjeringom izradio dokumentaciju i proveo sigurno refaktoriranje u moderne arhitekture.</li>
 <li><strong>Digitalno proširenje:</strong> Razrješava backlogove od 18 do 24 mjeseca omogućujući osoblju da prijeđe iz „kodera” u „orkestratore” koji vode flotu agenata.</li>
 <li><strong>Sigurnost i usklađenost:</strong> Sigurnost tretira kao ključni arhitekturni sloj, automatski generira sigurnosne dijagrame i provjerava kod automatiziranim testnim skriptama.</li>
