@@ -23,7 +23,7 @@ description: "تعلّم كيف تبدأ من نتيجة الأعمال وتدع
 
 <p class="mt-4">يتتبع هذا الدليل مثالًا حقيقيًا من البداية حتى النهاية: تطبيق تخطيط التقاعد بالذكاء الاصطناعي يعمل بأسلوب مصرفي استثماري محترف.</p>
 
-<p class="mt-4"><strong>شاهده أولًا:</strong> اطلع على المسار الكامل في فيديو <a href="https://www.youtube.com/watch?v=FY68DuwOf4Q" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">التصميم &rarr; الشيفرة</a> الذي تبلغ مدته دقيقتان، والمتوفر أيضًا على الصفحة الرئيسية لموقع <a href="/ar/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">think4ever.com</a>.</p>
+<p class="mt-4"><strong>شاهده أولًا:</strong> اطلع على المسار الكامل في فيديو <a href="https://www.youtube.com/watch?v=Lq-vza9_CzI" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">التصميم &rarr; الشيفرة</a> الذي تبلغ مدته دقيقتان، والمتوفر أيضًا على الصفحة الرئيسية لموقع <a href="/ar/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">think4ever.com</a>.</p>
 
 <h2 class="text-2xl font-bold text-gray-900 mb-4 mt-10">نظرة سريعة على الرحلة</h2>
 

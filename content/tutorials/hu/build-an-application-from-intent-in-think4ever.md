@@ -24,7 +24,7 @@ seoDescription: "Induljon üzleti eredményből, és a Think4Ever Living Bluepri
 
 <p class="mt-4">Ez az útmutató egy valós példát követ az elejétől a végéig: egy MI-s nyugdíjtervező alkalmazást, amely úgy működik, mint egy professzionális befektetési bankár.</p>
 
-<p class="mt-4"><strong>Nézze meg előbb:</strong> a teljes folyamatot megtekintheti a kétperces <a href="https://www.youtube.com/watch?v=FY68DuwOf4Q" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">Design &rarr; Code videóban</a>, amely a <a href="/hu/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">think4ever.com</a> főoldalán is megtalálható.</p>
+<p class="mt-4"><strong>Nézze meg előbb:</strong> a teljes folyamatot megtekintheti a kétperces <a href="https://www.youtube.com/watch?v=Lq-vza9_CzI" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">Design &rarr; Code videóban</a>, amely a <a href="/hu/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">think4ever.com</a> főoldalán is megtalálható.</p>
 
 <h2 class="text-2xl font-bold text-gray-900 mb-4 mt-10">Az út dióhéjban</h2>
 

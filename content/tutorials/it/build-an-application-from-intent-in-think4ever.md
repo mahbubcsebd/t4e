@@ -24,7 +24,7 @@ description: "Parta da un obiettivo di business e lasci che Think4Ever lo trasfo
 
 <p class="mt-4">Questa guida segue un esempio reale dall'inizio alla fine: un'app di pianificazione pensionistica basata sull'IA che opera come un professionista della finanza d'investimento.</p>
 
-<p class="mt-4"><strong>Lo guardi prima:</strong> veda l'intero flusso nel <a href="https://www.youtube.com/watch?v=FY68DuwOf4Q" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">video Design &rarr; Code</a> di due minuti, presente anche nella home page di <a href="/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">think4ever.com</a>.</p>
+<p class="mt-4"><strong>Lo guardi prima:</strong> veda l'intero flusso nel <a href="https://www.youtube.com/watch?v=Lq-vza9_CzI" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">video Design &rarr; Code</a> di due minuti, presente anche nella home page di <a href="/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">think4ever.com</a>.</p>
 
 <h2 class="text-2xl font-bold text-gray-900 mb-4 mt-10">Il percorso in sintesi</h2>
 

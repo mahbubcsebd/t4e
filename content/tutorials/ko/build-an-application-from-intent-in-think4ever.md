@@ -23,7 +23,7 @@ description: "비즈니스 성과와 의도에서 출발해 Think4Ever가 이를
 
 <p class="mt-4">이 가이드에서는 처음부터 끝까지 실제 예시 하나, 즉 전문 투자은행가처럼 조언하는 AI 은퇴 설계 앱을 따라갑니다.</p>
 
-<p class="mt-4"><strong>먼저 영상으로 확인하기:</strong> 2분 분량의 <a href="https://www.youtube.com/watch?v=FY68DuwOf4Q" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">Design &rarr; Code 영상</a>에서 전체 흐름을 확인하세요. <a href="/ko/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">think4ever.com</a> 홈페이지에서도 보실 수 있습니다.</p>
+<p class="mt-4"><strong>먼저 영상으로 확인하기:</strong> 2분 분량의 <a href="https://www.youtube.com/watch?v=Lq-vza9_CzI" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">Design &rarr; Code 영상</a>에서 전체 흐름을 확인하세요. <a href="/ko/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">think4ever.com</a> 홈페이지에서도 보실 수 있습니다.</p>
 
 <h2 class="text-2xl font-bold text-gray-900 mb-4 mt-10">여정 한눈에 보기</h2>
 

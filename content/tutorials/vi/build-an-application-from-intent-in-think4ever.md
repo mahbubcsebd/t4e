@@ -23,7 +23,7 @@ description: "Tìm hiểu cách bắt đầu từ mục tiêu nghiệp vụ đ�
 
 <p class="mt-4">Hướng dẫn này theo sát một ví dụ thực tế từ đầu đến cuối: một ứng dụng lập kế hoạch hưu trí bằng AI hoạt động như một chuyên gia ngân hàng đầu tư chuyên nghiệp.</p>
 
-<p class="mt-4"><strong>Xem trước quy trình:</strong> theo dõi toàn bộ luồng hoạt động trong <a href="https://www.youtube.com/watch?v=FY68DuwOf4Q" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">video Design &rarr; Code dài hai phút</a>, cũng có trên trang chủ <a href="/vi/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">think4ever.com</a>.</p>
+<p class="mt-4"><strong>Xem trước quy trình:</strong> theo dõi toàn bộ luồng hoạt động trong <a href="https://www.youtube.com/watch?v=Lq-vza9_CzI" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">video Design &rarr; Code dài hai phút</a>, cũng có trên trang chủ <a href="/vi/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">think4ever.com</a>.</p>
 
 <h2 class="text-2xl font-bold text-gray-900 mb-4 mt-10">Toàn cảnh hành trình</h2>
 

@@ -23,7 +23,7 @@ description: "Pelajari cara memulai dari hasil bisnis dan biarkan Think4Ever men
 
 <p class="mt-4">Panduan ini mengikuti contoh nyata dari awal hingga akhir: aplikasi perencanaan pensiun AI yang bekerja layaknya bankir investasi profesional.</p>
 
-<p class="mt-4"><strong>Tonton lebih dulu:</strong> lihat seluruh alurnya dalam video berdurasi dua menit <a href="https://www.youtube.com/watch?v=FY68DuwOf4Q" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">Design &rarr; Code video</a>, juga tersedia di beranda <a href="/id/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">think4ever.com</a>.</p>
+<p class="mt-4"><strong>Tonton lebih dulu:</strong> lihat seluruh alurnya dalam video berdurasi dua menit <a href="https://www.youtube.com/watch?v=Lq-vza9_CzI" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">Design &rarr; Code video</a>, juga tersedia di beranda <a href="/id/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">think4ever.com</a>.</p>
 
 <h2 class="text-2xl font-bold text-gray-900 mb-4 mt-10">Sekilas perjalanan</h2>
 

@@ -24,7 +24,7 @@ seoDescription: "Bir iş sonucundan başlayın; Think4Ever onu ekran tasarımlar
 
 <p class="mt-4">Bu kılavuz, baştan sona gerçek bir örneği izler: profesyonel bir yatırım bankacısı gibi çalışan, yapay zekâ destekli bir emeklilik planlama uygulaması.</p>
 
-<p class="mt-4"><strong>Önce izleyin:</strong> tüm akışı iki dakikalık <a href="https://www.youtube.com/watch?v=FY68DuwOf4Q" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">Design &rarr; Code videosunda</a>görün; ayrıca <a href="/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">think4ever.com</a> ana sayfasında da.</p>
+<p class="mt-4"><strong>Önce izleyin:</strong> tüm akışı iki dakikalık <a href="https://www.youtube.com/watch?v=Lq-vza9_CzI" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">Design &rarr; Code videosunda</a>görün; ayrıca <a href="/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">think4ever.com</a> ana sayfasında da.</p>
 
 <h2 class="text-2xl font-bold text-gray-900 mb-4 mt-10">Yolculuğa genel bakış</h2>
 

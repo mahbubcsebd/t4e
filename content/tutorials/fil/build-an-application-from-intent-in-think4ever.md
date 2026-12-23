@@ -24,7 +24,7 @@ seoDescription: "Magsimula sa business outcome at hayaan ang Think4Ever na gawin
 
 <p class="mt-4">Sinusundan ng gabay na ito ang totoong halimbawa mula simula hanggang katapusan: isang AI retirement planning app na gumagana tulad ng propesyonal na investment banker.</p>
 
-<p class="mt-4"><strong>Panoorin muna:</strong> makita ang buong flow sa dalawang-minutong <a href="https://www.youtube.com/watch?v=FY68DuwOf4Q" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">Design &rarr; Code video</a>, na nasa home page din ng <a href="/fil/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">think4ever.com</a>.</p>
+<p class="mt-4"><strong>Panoorin muna:</strong> makita ang buong flow sa dalawang-minutong <a href="https://www.youtube.com/watch?v=Lq-vza9_CzI" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">Design &rarr; Code video</a>, na nasa home page din ng <a href="/fil/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">think4ever.com</a>.</p>
 
 <h2 class="text-2xl font-bold text-gray-900 mb-4 mt-10">Ang paglalakbay sa isang sulyap</h2>
 

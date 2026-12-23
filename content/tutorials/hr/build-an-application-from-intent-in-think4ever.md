@@ -23,7 +23,7 @@ description: "Saznajte kako krenuti od poslovnog ishoda i pustiti Think4Ever da 
 
 <p class="mt-4">Ovaj vodič prati stvaran primjer od početka do kraja: AI aplikaciju za planiranje mirovine koja radi kao profesionalni investicijski bankar.</p>
 
-<p class="mt-4"><strong>Prvo pogledajte:</strong> cijeli tijek vidite u dvominutnom <a href="https://www.youtube.com/watch?v=FY68DuwOf4Q" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">videu Design &rarr; Code</a>, koji se nalazi i na početnoj stranici <a href="/hr/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">think4ever.com</a>.</p>
+<p class="mt-4"><strong>Prvo pogledajte:</strong> cijeli tijek vidite u dvominutnom <a href="https://www.youtube.com/watch?v=Lq-vza9_CzI" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">videu Design &rarr; Code</a>, koji se nalazi i na početnoj stranici <a href="/hr/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">think4ever.com</a>.</p>
 
 <h2 class="text-2xl font-bold text-gray-900 mb-4 mt-10">Put ukratko</h2>
 

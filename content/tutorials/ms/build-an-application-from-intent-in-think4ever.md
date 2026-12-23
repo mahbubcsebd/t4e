@@ -24,7 +24,7 @@ seoDescription: "Mulakan daripada hasil perniagaan dan biarkan Think4Ever menuka
 
 <p class="mt-4">Panduan ini mengikuti contoh sebenar dari awal hingga akhir: aplikasi perancangan persaraan AI yang berfungsi seperti seorang banker pelaburan profesional.</p>
 
-<p class="mt-4"><strong>Tonton dahulu:</strong> lihat keseluruhan aliran dalam <a href="https://www.youtube.com/watch?v=FY68DuwOf4Q" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">video Reka bentuk &rarr; Kod</a> dua minit, juga terdapat di halaman utama <a href="/ms/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">think4ever.com</a>.</p>
+<p class="mt-4"><strong>Tonton dahulu:</strong> lihat keseluruhan aliran dalam <a href="https://www.youtube.com/watch?v=Lq-vza9_CzI" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">video Reka bentuk &rarr; Kod</a> dua minit, juga terdapat di halaman utama <a href="/ms/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">think4ever.com</a>.</p>
 
 <h2 class="text-2xl font-bold text-gray-900 mb-4 mt-10">Perjalanan sekilas pandang</h2>
 

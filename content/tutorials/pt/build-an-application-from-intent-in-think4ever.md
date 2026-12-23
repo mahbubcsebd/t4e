@@ -23,7 +23,7 @@ description: "Saiba como partir de um resultado de negócio e transformá-lo em 
 
 <p class="mt-4">Este guia acompanha um exemplo real do começo ao fim: um aplicativo de planejamento de aposentadoria com IA que atua como um assessor financeiro profissional.</p>
 
-<p class="mt-4"><strong>Assista primeiro:</strong> veja o fluxo completo no <a href="https://www.youtube.com/watch?v=FY68DuwOf4Q" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">vídeo Design &rarr; Código</a> de dois minutos, disponível também na página inicial da <a href="/pt/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">think4ever.com</a>.</p>
+<p class="mt-4"><strong>Assista primeiro:</strong> veja o fluxo completo no <a href="https://www.youtube.com/watch?v=Lq-vza9_CzI" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">vídeo Design &rarr; Código</a> de dois minutos, disponível também na página inicial da <a href="/pt/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">think4ever.com</a>.</p>
 
 <h2 class="text-2xl font-bold text-gray-900 mb-4 mt-10">A jornada em resumo</h2>
 

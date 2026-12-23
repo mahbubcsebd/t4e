@@ -24,7 +24,7 @@ seoDescription: "Սկսեք բիզնես արդյունքից, և Think4Ever-ը 
 
 <p class="mt-4">Այս ուղեցույցը հետևում է իրական օրինակին սկզբից մինչև վերջ՝ AI թոշակային պլանավորման հավելված, որն աշխատում է որպես պրոֆեսիոնալ ներդրումային բանկիր։</p>
 
-<p class="mt-4"><strong>Նախ դիտեք.</strong> տեսեք ամբողջ հոսքը երկու րոպեանոց <a href="https://www.youtube.com/watch?v=FY68DuwOf4Q" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">Design &rarr; Code տեսանյութում</a>, որը նաև <a href="/hy/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">think4ever.com</a>-ի գլխավոր էջում է։</p>
+<p class="mt-4"><strong>Նախ դիտեք.</strong> տեսեք ամբողջ հոսքը երկու րոպեանոց <a href="https://www.youtube.com/watch?v=Lq-vza9_CzI" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">Design &rarr; Code տեսանյութում</a>, որը նաև <a href="/hy/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">think4ever.com</a>-ի գլխավոր էջում է։</p>
 
 <h2 class="text-2xl font-bold text-gray-900 mb-4 mt-10">Ճանապարհորդությունը մեկ հայացքով</h2>
 

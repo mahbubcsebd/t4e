@@ -25,7 +25,7 @@ seoDescription: "Empieza por un resultado de negocio y deja que Think4Ever lo co
 
 <p class="mt-4">Esta guía sigue un ejemplo real de principio a fin: una aplicación de planificación de jubilación de inteligencia artificial que funciona como un banquero de inversión profesional.</p>
 
-<p class="mt-4"><strong>Véalo primero:</strong> vea el flujo completo en el video de dos minutos <a href="https://www.youtube.com/watch?v=FY68DuwOf4Q" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">Design &rarr; Code video</a>, también en la página de inicio de <a href="/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">think4ever.com</a>.</p>
+<p class="mt-4"><strong>Véalo primero:</strong> vea el flujo completo en el video de dos minutos <a href="https://www.youtube.com/watch?v=Lq-vza9_CzI" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">Design &rarr; Code video</a>, también en la página de inicio de <a href="/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">think4ever.com</a>.</p>
 
 <h2 class="text-2xl font-bold text-gray-900 mb-4 mt-10">El viaje de un vistazo</h2>
 

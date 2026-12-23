@@ -24,7 +24,7 @@ seoDescription: "Почніть з бізнес-результату, і Think4E
 
 <p class="mt-4">Цей посібник проходить реальний приклад від початку до кінця: ШІ-застосунок для планування пенсії, що працює як професійний інвестиційний банкір.</p>
 
-<p class="mt-4"><strong>Спершу подивіться:</strong> побачте весь процес у двохвилинному <a href="https://www.youtube.com/watch?v=FY68DuwOf4Q" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">відео «Дизайн &rarr; Код»</a>, яке також є на головній сторінці <a href="/uk/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">think4ever.com</a>.</p>
+<p class="mt-4"><strong>Спершу подивіться:</strong> побачте весь процес у двохвилинному <a href="https://www.youtube.com/watch?v=Lq-vza9_CzI" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">відео «Дизайн &rarr; Код»</a>, яке також є на головній сторінці <a href="/uk/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">think4ever.com</a>.</p>
 
 <h2 class="text-2xl font-bold text-gray-900 mb-4 mt-10">Шлях коротко</h2>
 

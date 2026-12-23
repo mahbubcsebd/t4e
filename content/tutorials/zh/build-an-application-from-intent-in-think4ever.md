@@ -23,7 +23,7 @@ description: "了解如何从业务成果出发，让 Think4Ever 将其转化为
 
 <p class="mt-4">本指南从头到尾跟随一个真实的示例：一款像专业投资银行家那样工作的 AI 退休规划应用。</p>
 
-<p class="mt-4"><strong>先观看视频：</strong>请观看时长两分钟的 <a href="https://www.youtube.com/watch?v=FY68DuwOf4Q" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">Design &rarr; Code 视频</a>，了解完整流程，它也在 <a href="/zh/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">think4ever.com</a> 首页上。</p>
+<p class="mt-4"><strong>先观看视频：</strong>请观看时长两分钟的 <a href="https://www.youtube.com/watch?v=Lq-vza9_CzI" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">Design &rarr; Code 视频</a>，了解完整流程，它也在 <a href="/zh/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">think4ever.com</a> 首页上。</p>
 
 <h2 class="text-2xl font-bold text-gray-900 mb-4 mt-10">旅程概览</h2>
 

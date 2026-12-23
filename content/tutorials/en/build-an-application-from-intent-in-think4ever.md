@@ -23,7 +23,7 @@ description: "Learn how to start from a business outcome and let Think4Ever turn
 
 <p class="mt-4">This guide follows a real example from start to finish: an AI retirement planning app that works like a professional investment banker.</p>
 
-<p class="mt-4"><strong>Watch it first:</strong> see the whole flow in the two-minute <a href="https://www.youtube.com/watch?v=FY68DuwOf4Q" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">Design &rarr; Code video</a>, also on the <a href="/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">think4ever.com</a> home page.</p>
+<p class="mt-4"><strong>Watch it first:</strong> see the whole flow in the two-minute <a href="https://www.youtube.com/watch?v=Lq-vza9_CzI" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">Design &rarr; Code video</a>, also on the <a href="/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">think4ever.com</a> home page.</p>
 
 <h2 class="text-2xl font-bold text-gray-900 mb-4 mt-10">The journey at a glance</h2>
 

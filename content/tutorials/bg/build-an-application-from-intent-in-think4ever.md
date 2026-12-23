@@ -23,7 +23,7 @@ description: "Научете как да започнете от бизнес ц
 
 <p class="mt-4">Това ръководство проследява реален пример от начало до край: ИИ приложение за планиране на пенсиониране, което работи като професионален инвестиционен банкер.</p>
 
-<p class="mt-4"><strong>Гледайте го първо:</strong> вижте целия процес в двуминутното видео <a href="https://www.youtube.com/watch?v=FY68DuwOf4Q" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">Дизайн &rarr; Код</a>, налично и на началната страница на <a href="/bg/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">think4ever.com</a>.</p>
+<p class="mt-4"><strong>Гледайте го първо:</strong> вижте целия процес в двуминутното видео <a href="https://www.youtube.com/watch?v=Lq-vza9_CzI" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">Дизайн &rarr; Код</a>, налично и на началната страница на <a href="/bg/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">think4ever.com</a>.</p>
 
 <h2 class="text-2xl font-bold text-gray-900 mb-4 mt-10">Пътят накратко</h2>
 

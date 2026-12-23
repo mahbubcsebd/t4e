@@ -23,7 +23,7 @@ description: "बिज़नेस नतीजे से शुरुआत �
 
 <p class="mt-4">यह गाइड शुरू से अंत तक एक वास्तविक उदाहरण का अनुसरण करती है: एक AI रिटायरमेंट प्लानिंग ऐप, जो किसी पेशेवर इन्वेस्टमेंट बैंकर की तरह काम करता है।</p>
 
-<p class="mt-4"><strong>पहले देखें:</strong> पूरा फ़्लो दो मिनट के <a href="https://www.youtube.com/watch?v=FY68DuwOf4Q" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">Design &rarr; Code वीडियो</a> में देखें, जो <a href="/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">think4ever.com</a> के होम पेज पर भी है।</p>
+<p class="mt-4"><strong>पहले देखें:</strong> पूरा फ़्लो दो मिनट के <a href="https://www.youtube.com/watch?v=Lq-vza9_CzI" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">Design &rarr; Code वीडियो</a> में देखें, जो <a href="/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">think4ever.com</a> के होम पेज पर भी है।</p>
 
 <h2 class="text-2xl font-bold text-gray-900 mb-4 mt-10">पूरी यात्रा एक नज़र में</h2>
 

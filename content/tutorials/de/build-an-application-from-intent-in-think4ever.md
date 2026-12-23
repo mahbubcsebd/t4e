@@ -24,7 +24,7 @@ description: "Erfahren Sie, wie Sie mit einem Geschäftsziel starten und Think4E
 
 <p class="mt-4">Dieser Leitfaden folgt einem realen Beispiel von Anfang bis Ende: einer KI-App für die Altersvorsorgeplanung, die wie ein professioneller Investmentbanker berät.</p>
 
-<p class="mt-4"><strong>Zuerst ansehen:</strong> Sehen Sie den gesamten Ablauf im zweiminütigen Video <a href="https://www.youtube.com/watch?v=FY68DuwOf4Q" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">Design &rarr; Code</a>, ebenfalls auf der Startseite <a href="/de/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">think4ever.com</a>.</p>
+<p class="mt-4"><strong>Zuerst ansehen:</strong> Sehen Sie den gesamten Ablauf im zweiminütigen Video <a href="https://www.youtube.com/watch?v=Lq-vza9_CzI" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">Design &rarr; Code</a>, ebenfalls auf der Startseite <a href="/de/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">think4ever.com</a>.</p>
 
 <h2 class="text-2xl font-bold text-gray-900 mb-4 mt-10">Die Reise auf einen Blick</h2>
 

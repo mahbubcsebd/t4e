@@ -23,7 +23,7 @@ description: "Opitte aloittamaan liiketoiminnallisesta tavoitteesta ja muuttamaa
 
 <p class="mt-4">Tämä opas seuraa todellista esimerkkiä alusta loppuun: tekoälypohjaista eläkesuunnittelusovellusta, joka toimii kuin ammattimainen sijoituspankkiiri.</p>
 
-<p class="mt-4"><strong>Katsokaa ensin:</strong> näette koko kulun kahden minuutin <a href="https://www.youtube.com/watch?v=FY68DuwOf4Q" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">Suunnittelu &rarr; Koodi -videolta</a>, joka löytyy myös <a href="/fi/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">think4ever.com</a>-etusivulta.</p>
+<p class="mt-4"><strong>Katsokaa ensin:</strong> näette koko kulun kahden minuutin <a href="https://www.youtube.com/watch?v=Lq-vza9_CzI" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">Suunnittelu &rarr; Koodi -videolta</a>, joka löytyy myös <a href="/fi/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">think4ever.com</a>-etusivulta.</p>
 
 <h2 class="text-2xl font-bold text-gray-900 mb-4 mt-10">Matka yhdellä silmäyksellä</h2>
 

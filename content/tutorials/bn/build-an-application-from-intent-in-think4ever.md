@@ -25,7 +25,7 @@ seoDescription: 'জানুন কীভাবে ব্যবসায়ি�
 
 <p class="mt-4">এই গাইড শুরু থেকে শেষ পর্যন্ত একটি বাস্তব উদাহরণ অনুসরণ করে: একটি AI রিটায়ারমেন্ট প্ল্যানিং অ্যাপ যা পেশাদার ইনভেস্টমেন্ট ব্যাংকারের মতো কাজ করে।</p>
 
-<p class="mt-4"><strong>আগে দেখুন:</strong> দুই মিনিটের <a href="https://www.youtube.com/watch?v=FY68DuwOf4Q" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">Design &rarr; Code ভিডিওতে</a> পুরো ফ্লো দেখুন, যা <a href="/bn/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">think4ever.com</a>-এর হোম পেজেও আছে।</p>
+<p class="mt-4"><strong>আগে দেখুন:</strong> দুই মিনিটের <a href="https://www.youtube.com/watch?v=Lq-vza9_CzI" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">Design &rarr; Code ভিডিওতে</a> পুরো ফ্লো দেখুন, যা <a href="/bn/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">think4ever.com</a>-এর হোম পেজেও আছে।</p>
 
 <h2 class="text-2xl font-bold text-gray-900 mb-4 mt-10">এক নজরে যাত্রা</h2>
 

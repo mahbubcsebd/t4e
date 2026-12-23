@@ -24,7 +24,7 @@ description: "Apprenez à partir d'un objectif métier et laissez Think4Ever le 
 
 <p class="mt-4">Ce guide suit un exemple réel du début à la fin : une application IA de planification de retraite qui conseille comme un banquier d'affaires professionnel.</p>
 
-<p class="mt-4"><strong>Regardez d'abord :</strong> découvrez tout le parcours dans la vidéo de deux minutes <a href="https://www.youtube.com/watch?v=FY68DuwOf4Q" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">Design &rarr; Code</a>, également disponible sur la page d'accueil de <a href="/fr/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">think4ever.com</a>.</p>
+<p class="mt-4"><strong>Regardez d'abord :</strong> découvrez tout le parcours dans la vidéo de deux minutes <a href="https://www.youtube.com/watch?v=Lq-vza9_CzI" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">Design &rarr; Code</a>, également disponible sur la page d'accueil de <a href="/fr/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">think4ever.com</a>.</p>
 
 <h2 class="text-2xl font-bold text-gray-900 mb-4 mt-10">Le parcours en un coup d'œil</h2>
 

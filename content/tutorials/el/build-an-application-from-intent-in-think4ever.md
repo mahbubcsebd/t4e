@@ -24,7 +24,7 @@ seoDescription: 'Ξεκινήστε από επιχειρησιακό αποτέ
 
 <p class="mt-4">Αυτός ο οδηγός ακολουθεί ένα πραγματικό παράδειγμα από την αρχή ως το τέλος: μια εφαρμογή προγραμματισμού συνταξιοδότησης με AI που λειτουργεί σαν επαγγελματίας επενδυτικός τραπεζίτης.</p>
 
-<p class="mt-4"><strong>Δείτε το πρώτα:</strong> παρακολουθήστε ολόκληρη τη ροή στο δίλεπτο <a href="https://www.youtube.com/watch?v=FY68DuwOf4Q" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">βίντεο Design &rarr; Code</a>, που υπάρχει και στην αρχική σελίδα του <a href="/el/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">think4ever.com</a>.</p>
+<p class="mt-4"><strong>Δείτε το πρώτα:</strong> παρακολουθήστε ολόκληρη τη ροή στο δίλεπτο <a href="https://www.youtube.com/watch?v=Lq-vza9_CzI" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">βίντεο Design &rarr; Code</a>, που υπάρχει και στην αρχική σελίδα του <a href="/el/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">think4ever.com</a>.</p>
 
 <h2 class="text-2xl font-bold text-gray-900 mb-4 mt-10">Το ταξίδι με μια ματιά</h2>
 

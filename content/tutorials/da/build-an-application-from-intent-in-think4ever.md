@@ -23,7 +23,7 @@ description: "Lær at starte fra et forretningsmål og lade Think4Ever omdanne d
 
 <p class="mt-4">Denne vejledning følger et rigtigt eksempel fra start til slut: en AI-pensionsplanlægningsapp, der fungerer som en professionel investeringsrådgiver.</p>
 
-<p class="mt-4"><strong>Se den først:</strong> se hele forløbet i den to minutter lange <a href="https://www.youtube.com/watch?v=FY68DuwOf4Q" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">Design &rarr; Kode-video</a>, også på <a href="/da/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">think4ever.com</a>-forsiden.</p>
+<p class="mt-4"><strong>Se den først:</strong> se hele forløbet i den to minutter lange <a href="https://www.youtube.com/watch?v=Lq-vza9_CzI" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">Design &rarr; Kode-video</a>, også på <a href="/da/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">think4ever.com</a>-forsiden.</p>
 
 <h2 class="text-2xl font-bold text-gray-900 mb-4 mt-10">Rejsen i korte træk</h2>
 

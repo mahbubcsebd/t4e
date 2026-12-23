@@ -23,7 +23,7 @@ description: "Lär dig hur du börjar från ett affärsmål och låter Think4Eve
 
 <p class="mt-4">Den här guiden följer ett verkligt exempel från start till mål: en AI-app för pensionsplanering som arbetar som en professionell investeringsbankir.</p>
 
-<p class="mt-4"><strong>Se den först:</strong> se hela flödet i den två minuter långa <a href="https://www.youtube.com/watch?v=FY68DuwOf4Q" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">Design &rarr; Code-videon</a>, som även finns på startsidan för <a href="/sv/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">think4ever.com</a>.</p>
+<p class="mt-4"><strong>Se den först:</strong> se hela flödet i den två minuter långa <a href="https://www.youtube.com/watch?v=Lq-vza9_CzI" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">Design &rarr; Code-videon</a>, som även finns på startsidan för <a href="/sv/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">think4ever.com</a>.</p>
 
 <h2 class="text-2xl font-bold text-gray-900 mb-4 mt-10">Resan i korthet</h2>
 

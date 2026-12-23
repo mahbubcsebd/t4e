@@ -25,7 +25,7 @@ seoDescription: "Porniți de la un rezultat de business și lăsați Think4Ever 
 
 <p class="mt-4">Acest ghid urmărește un exemplu real de la început la sfârșit: o aplicație de planificare a pensionării cu AI, care funcționează ca un bancher de investiții profesionist.</p>
 
-<p class="mt-4"><strong>Vedeți-l mai întâi:</strong> urmăriți întregul flux în <a href="https://www.youtube.com/watch?v=FY68DuwOf4Q" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">videoclipul Design &rarr; Code</a> de două minute, disponibil și pe pagina principală <a href="/ro/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">think4ever.com</a>.</p>
+<p class="mt-4"><strong>Vedeți-l mai întâi:</strong> urmăriți întregul flux în <a href="https://www.youtube.com/watch?v=Lq-vza9_CzI" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">videoclipul Design &rarr; Code</a> de două minute, disponibil și pe pagina principală <a href="/ro/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">think4ever.com</a>.</p>
 
 <h2 class="text-2xl font-bold text-gray-900 mb-4 mt-10">Parcursul pe scurt</h2>
 

@@ -23,7 +23,7 @@ description: "ビジネス成果の説明から出発し、Think4Everがそれ�
 
 <p class="mt-4">本ガイドでは、プロの投資銀行家のように助言を行うAI退職設計プランナーアプリの実例を最初から最後まで追います。</p>
 
-<p class="mt-4"><strong>最初に動画で確認：</strong> 全体の流れを2分間の<a href="https://www.youtube.com/watch?v=FY68DuwOf4Q" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">Design &rarr; Code動画</a>（<a href="/ja/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">think4ever.com</a>トップページにも掲載）でご覧いただけます。</p>
+<p class="mt-4"><strong>最初に動画で確認：</strong> 全体の流れを2分間の<a href="https://www.youtube.com/watch?v=Lq-vza9_CzI" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">Design &rarr; Code動画</a>（<a href="/ja/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">think4ever.com</a>トップページにも掲載）でご覧いただけます。</p>
 
 <h2 class="text-2xl font-bold text-gray-900 mb-4 mt-10">全体の流れをひと目で確認</h2>
 

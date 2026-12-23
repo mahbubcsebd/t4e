@@ -23,7 +23,7 @@ description: "Leer hoe u start vanuit een bedrijfsdoel en Think4Ever dit laat om
 
 <p class="mt-4">Deze handleiding volgt van begin tot eind een praktijkvoorbeeld: een AI-app voor pensioenplanning die werkt als een professionele investeringsbankier.</p>
 
-<p class="mt-4"><strong>Bekijk eerst de video:</strong> zie de volledige flow in de twee minuten durende <a href="https://www.youtube.com/watch?v=FY68DuwOf4Q" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">Design &rarr; Code-video</a>, ook te zien op de homepage van <a href="/nl/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">think4ever.com</a>.</p>
+<p class="mt-4"><strong>Bekijk eerst de video:</strong> zie de volledige flow in de twee minuten durende <a href="https://www.youtube.com/watch?v=Lq-vza9_CzI" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">Design &rarr; Code-video</a>, ook te zien op de homepage van <a href="/nl/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">think4ever.com</a>.</p>
 
 <h2 class="text-2xl font-bold text-gray-900 mb-4 mt-10">De route in vogelvlucht</h2>
 
