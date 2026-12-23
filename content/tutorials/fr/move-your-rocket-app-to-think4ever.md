@@ -12,7 +12,7 @@ hideThumbnail: true
 <section>
 <h2 class="text-2xl font-bold text-gray-900 mb-4">Vue d'ensemble</h2>
 
-<p class="mt-4">Rocket.new ferme le 31 décembre 2026. La génération par IA s'y est arrêtée le 5 décembre, et les sites hébergés, y compris ceux dotés d'un domaine personnalisé, seront mis hors ligne à la fermeture de la plateforme. Jusqu'au 31 décembre, vous pouvez encore exporter votre code. Si vous avez créé une application sur Rocket, elle a besoin d'un nouvel hébergement avant cette échéance.</p>
+<p class="mt-4">Rocket.new ferme le 31 décembre 2026. Rocket a demandé à ses utilisateurs de télécharger leur code et leurs données avant cette date et ne vend plus de nouvelles offres (<a href="https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">TechCrunch</a>). Ne comptez pas sur le fait que votre application reste en ligne sur Rocket après le 31 décembre. Si vous avez créé une application sur Rocket, elle a besoin d'un nouvel hébergement avant cette échéance.</p>
 
 <p class="mt-4">Think4Ever reprend le code dont vous disposez déjà et le remet en ligne, généralement en une à deux minutes. Rien n'est régénéré de zéro : <strong>vous apportez votre code, cliquez sur Publish, et votre application tourne à sa nouvelle adresse en HTTPS</strong>. Si votre application conserve ses données dans Supabase, elles restent dans votre propre projet Supabase et continuent de fonctionner à l'identique.</p>
 
@@ -41,7 +41,7 @@ hideThumbnail: true
 <li><strong>Un dépôt GitHub</strong>, si vous avez activé la synchronisation GitHub dans Rocket. Un dépôt public comme un dépôt privé fonctionnent tous deux.</li>
 </ul>
 
-<p class="mt-4">Les deux options restent disponibles dans Rocket jusqu'au 31 décembre. Si possible, privilégiez la synchronisation GitHub : un ZIP issu de Rocket peut omettre une partie de la configuration de base de données, et le fichier importé doit obligatoirement être un .zip. Si quelque chose manque, Think4Ever vous indique quoi et, lorsque cela peut être corrigé, vous propose comment faire. Sur Rocket, le téléchargement du code et la synchronisation GitHub sont des fonctionnalités payantes. Si vous étiez sur l'offre gratuite de Rocket et ne pouvez pas exporter, suivez le <strong>Parcours 3</strong> et décrivez votre application à la place.</p>
+<p class="mt-4">Utilisez l'une ou l'autre avant le 31 décembre. Si possible, privilégiez la synchronisation GitHub : un ZIP issu de Rocket peut omettre une partie de la configuration de base de données, et le fichier importé doit obligatoirement être un .zip. Si quelque chose manque, Think4Ever vous indique quoi et, lorsque cela peut être corrigé, vous propose comment faire. Sur Rocket, le téléchargement du code et la synchronisation GitHub sont des fonctionnalités payantes. Si vous étiez sur l'offre gratuite de Rocket et ne pouvez pas exporter, suivez le <strong>Parcours 3</strong> et décrivez votre application à la place.</p>
 
 <p class="mt-4">Si votre application utilise Supabase, vous n'exportez rien depuis la base de données. La base, vos utilisateurs et vos fichiers se trouvent déjà dans votre propre projet Supabase, et l'application s'y reconnecte depuis Think4Ever.</p>
 
@@ -440,7 +440,7 @@ hideThumbnail: true
 </span>
 </summary>
 <div class="p-4 text-gray-600 border-t border-gray-100">
-<p>La génération par IA sur Rocket s'est arrêtée le 5 décembre, mais le téléchargement du code et la synchronisation GitHub restent ouverts jusqu'au 31 décembre. Récupérez votre code dès maintenant, même si vous effectuez la migration plus tard.</p>
+<p>Rocket a demandé à ses utilisateurs de télécharger leur code et leurs données avant le 31 décembre. Récupérez votre code dès maintenant, même si vous effectuez la migration plus tard.</p>
 </div>
 </details>
 
@@ -580,7 +580,7 @@ hideThumbnail: true
 </span>
 </summary>
 <div class="p-4 text-gray-600 border-t border-gray-100">
-<p>Rocket.new ferme le 31 décembre 2026. La création par IA s'est arrêtée le 5 décembre, et les sites hébergés, y compris ceux sur domaine personnalisé, passent hors ligne à la fermeture de la plateforme. Jusqu'au 31 décembre, vous pouvez encore exporter votre code.</p>
+<p>Rocket.new ferme le 31 décembre 2026. Rocket a demandé à ses utilisateurs de télécharger leur code et leurs données avant cette date et ne vend plus de nouvelles offres. Jusqu'au 31 décembre, vous pouvez encore exporter votre code, mais ne comptez pas sur le fait que votre application reste en ligne sur Rocket après cette date.</p>
 </div>
 </details>
 <details class="group border border-gray-200 rounded-lg bg-white overflow-hidden">

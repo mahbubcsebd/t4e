@@ -13,7 +13,7 @@ hideThumbnail: true
 <section>
 <h2 class="text-2xl font-bold text-gray-900 mb-4">Genel Bakış</h2>
 
-<p class="mt-4">Rocket.new 31 Aralık 2026'da kapanıyor. Yapay zekâ ile geliştirme 5 Aralık'ta sona erdi ve özel alan adlarındaki siteler dahil barındırılan siteler, platform kapandığında çevrimdışı olur. 31 Aralık'a kadar kodunuzu hâlâ dışa aktarabilirsiniz. Rocket'ta bir uygulama geliştirdiyseniz, ondan önce yeni bir yuvaya ihtiyacı var.</p>
+<p class="mt-4">Rocket.new 31 Aralık 2026'da kapanıyor. Kullanıcılarından kodlarını ve verilerini bu tarihten önce indirmelerini istedi ve artık yeni plan satmıyor (<a href="https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">TechCrunch</a>). Uygulamanızın 31 Aralık'tan sonra Rocket'ta çevrimiçi kalacağına güvenmeyin. Rocket'ta bir uygulama geliştirdiyseniz, ondan önce yeni bir yuvaya ihtiyacı var.</p>
 
 <p class="mt-4">Think4Ever zaten sahip olduğunuz kodu alır ve genellikle bir ila iki dakikada yeniden çevrimiçi yapar. Hiçbir şey sıfırdan yeniden üretilmez: <strong>kodunuzu getirirsiniz, Publish'e basarsınız ve uygulamanız yeni adresinde HTTPS ile çalışır</strong>. Uygulamanız verilerini Supabase'te tutuyorsa veriler kendi Supabase projenizde kalır ve aynı verilerle çalışmaya devam eder.</p>
 
@@ -42,7 +42,7 @@ hideThumbnail: true
 <li><strong>Bir GitHub deposu</strong>, Rocket'ta GitHub senkronizasyonunu açtıysanız. Herkese açık veya özel bir depo, ikisi de çalışır.</li>
 </ul>
 
-<p class="mt-4">İkisi de 31 Aralık'a kadar Rocket'ta kullanılabilir kalır. Mümkünse GitHub senkronizasyonunu kullanın: Rocket'tan alınan bir ZIP veritabanı kurulumunun bir kısmını atlayabilir ve yüklediğiniz dosya bir .zip olmalıdır. Bir şey eksikse Think4Ever size neyin eksik olduğunu söyler ve düzeltilebiliyorsa nasıl düzeltileceğini önerir. Rocket'ta kod indirme ve GitHub senkronizasyonu ücretli plan özellikleridir. Rocket'ın ücretsiz planındaysanız ve dışa aktaramıyorsanız şunu izleyin: <strong>Yol 3</strong> ve bunun yerine uygulamanızı anlatın.</p>
+<p class="mt-4">31 Aralık'tan önce bunlardan birini kullanın. Mümkünse GitHub senkronizasyonunu kullanın: Rocket'tan alınan bir ZIP veritabanı kurulumunun bir kısmını atlayabilir ve yüklediğiniz dosya bir .zip olmalıdır. Bir şey eksikse Think4Ever size neyin eksik olduğunu söyler ve düzeltilebiliyorsa nasıl düzeltileceğini önerir. Rocket'ta kod indirme ve GitHub senkronizasyonu ücretli plan özellikleridir. Rocket'ın ücretsiz planındaysanız ve dışa aktaramıyorsanız şunu izleyin: <strong>Yol 3</strong> ve bunun yerine uygulamanızı anlatın.</p>
 
 <p class="mt-4">Uygulamanız Supabase kullanıyorsa veritabanından hiçbir şey dışa aktarmazsınız. Veritabanı, kullanıcılarınız ve dosyalarınız zaten kendi Supabase projenizdedir ve uygulama Think4Ever'dan ona yeniden bağlanır.</p>
 
@@ -441,7 +441,7 @@ hideThumbnail: true
 </span>
 </summary>
 <div class="p-4 text-gray-600 border-t border-gray-100">
-<p>Rocket'ın yapay zekâ ile geliştirmesi 5 Aralık'ta sona erdi, ancak kod indirme ve GitHub senkronizasyonu 31 Aralık'a kadar açık kalır. Daha sonra taşısanız bile kodunuzu şimdi çıkarın.</p>
+<p>Rocket, kullanıcılarından kodlarını ve verilerini 31 Aralık'tan önce indirmelerini istedi. Daha sonra taşısanız bile kodunuzu şimdi çıkarın.</p>
 </div>
 </details>
 
@@ -581,7 +581,7 @@ hideThumbnail: true
 </span>
 </summary>
 <div class="p-4 text-gray-600 border-t border-gray-100">
-<p>Rocket.new 31 Aralık 2026'da kapanıyor. Yapay zekâyla oluşturma 5 Aralık'ta sona erdi; özel alan adlı siteler dahil barındırılan siteler platform kapanınca çevrimdışı olur. 31 Aralık'a kadar kodunuzu hâlâ dışa aktarabilirsiniz.</p>
+<p>Rocket.new 31 Aralık 2026'da kapanıyor. Kullanıcılarından kodlarını ve verilerini bu tarihten önce indirmelerini istedi ve artık yeni plan satmıyor. 31 Aralık'a kadar kodunuzu hâlâ dışa aktarabilirsiniz, ancak uygulamanızın bu tarihten sonra Rocket'ta çevrimiçi kalacağına güvenmeyin.</p>
 </div>
 </details>
 <details class="group border border-gray-200 rounded-lg bg-white overflow-hidden">

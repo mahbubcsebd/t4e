@@ -12,7 +12,7 @@ hideThumbnail: true
 <section>
 <h2 class="text-2xl font-bold text-gray-900 mb-4">Áttekintés</h2>
 
-<p class="mt-4">A Rocket.new 2026. december 31-én bezár. Az MI-s építése december 5-én megszűnt, a hosztolt oldalak, az egyéni domaineken lévőket is beleértve, offline lesznek, amikor a platform bezár. December 31-ig még exportálhatja a kódját. Ha alkalmazást épített a Rocketen, addig új otthont kell találnia neki.</p>
+<p class="mt-4">A Rocket.new 2026. december 31-én bezár. Arra kérte a felhasználóit, hogy addig töltsék le a kódjukat és az adataikat, és már nem árul új csomagokat (<a href="https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">TechCrunch</a>). Ne számítson arra, hogy az alkalmazása december 31. után is elérhető marad a Rocketen. Ha alkalmazást épített a Rocketen, addig új otthont kell találnia neki.</p>
 
 <p class="mt-4">A Think4Ever átveszi a már meglévő kódját, és újra online teszi, általában egy-két perc alatt. Semmi nem generálódik újra a nulláról: <strong>behozza a kódját, megnyomja a Publish gombot, és az alkalmazása HTTPS-sel fut az új címén</strong>. Ha az alkalmazása az adatait Supabase-ben tartja, azok a saját Supabase-projektjében maradnak, és ugyanazokkal az adatokkal működik tovább.</p>
 
@@ -41,7 +41,7 @@ hideThumbnail: true
 <li><strong>GitHub-tárház</strong>, ha bekapcsolta a GitHub-szinkront a Rocketben. A nyilvános és a privát tárház egyaránt működik.</li>
 </ul>
 
-<p class="mt-4">Mindkettő elérhető marad a Rocketben december 31-ig. Ha tudja, használja a GitHub-szinkront: a Rocket ZIP-je kihagyhatja az adatbázis-beállítás egy részét, és a feltöltött fájlnak .zip-nek kell lennie. Ha valami hiányzik, a Think4Ever megmondja, mi, és ha javítható, javaslatot tesz rá. A Rocketen a kódletöltés és a GitHub-szinkron fizetős csomagok funkciói. Ha a Rocket ingyenes csomagján volt, és nem tud exportálni, kövesse a <strong>3. utat</strong>, és írja le helyette az alkalmazását.</p>
+<p class="mt-4">Használja valamelyiket december 31. előtt. Ha tudja, használja a GitHub-szinkront: a Rocket ZIP-je kihagyhatja az adatbázis-beállítás egy részét, és a feltöltött fájlnak .zip-nek kell lennie. Ha valami hiányzik, a Think4Ever megmondja, mi, és ha javítható, javaslatot tesz rá. A Rocketen a kódletöltés és a GitHub-szinkron fizetős csomagok funkciói. Ha a Rocket ingyenes csomagján volt, és nem tud exportálni, kövesse a <strong>3. utat</strong>, és írja le helyette az alkalmazását.</p>
 
 <p class="mt-4">Ha az alkalmazása Supabase-t használ, az adatbázisból nem kell semmit exportálnia. Az adatbázis, a felhasználói és a fájljai már a saját Supabase-projektjében vannak, és az alkalmazás a Think4Ever-ből újra csatlakozik hozzá.</p>
 
@@ -440,7 +440,7 @@ hideThumbnail: true
 </span>
 </summary>
 <div class="p-4 text-gray-600 border-t border-gray-100">
-<p>A Rocket MI-s építése december 5-én megszűnt, de a kódletöltés és a GitHub-szinkron december 31-ig nyitva marad. Vigye ki a kódját most, még ha később költözteti is.</p>
+<p>A Rocket arra kérte a felhasználóit, hogy december 31. előtt töltsék le a kódjukat és az adataikat. Vigye ki a kódját most, még ha később költözteti is.</p>
 </div>
 </details>
 
@@ -580,7 +580,7 @@ hideThumbnail: true
 </span>
 </summary>
 <div class="p-4 text-gray-600 border-t border-gray-100">
-<p>A Rocket.new 2026. december 31-én bezár. Az MI-s építése december 5-én megszűnt, a hosztolt oldalak, az egyéni domaineken lévőket is beleértve, offline lesznek, amikor a platform bezár. December 31-ig még exportálhatja a kódját.</p>
+<p>A Rocket.new 2026. december 31-én bezár. Arra kérte a felhasználóit, hogy addig töltsék le a kódjukat és az adataikat, és már nem árul új csomagokat. December 31-ig még exportálhatja a kódját, de ne számítson arra, hogy az alkalmazása ezután is elérhető marad a Rocketen.</p>
 </div>
 </details>
 <details class="group border border-gray-200 rounded-lg bg-white overflow-hidden">

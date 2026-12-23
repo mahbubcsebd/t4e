@@ -12,7 +12,7 @@ hideThumbnail: true
 <section>
 <h2 class="text-2xl font-bold text-gray-900 mb-4">개요</h2>
 
-<p class="mt-4">Rocket.new가 2026년 12월 31일에 종료됩니다. AI 기반 구축 기능은 12월 5일에 종료되었으며, 커스텀 도메인을 포함한 호스팅 사이트들도 플랫폼 종료와 함께 오프라인으로 전환됩니다. 12월 31일까지는 여전히 코드를 내보낼 수 있습니다. Rocket으로 앱을 구축하셨다면 그전에 새로운 보금자리가 필요합니다.</p>
+<p class="mt-4">Rocket.new가 2026년 12월 31일에 종료됩니다. Rocket은 사용자들에게 그 전에 코드와 데이터를 내려받으라고 안내했으며, 새 요금제 판매도 중단했습니다(<a href="https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">TechCrunch</a>). 12월 31일 이후에도 앱이 Rocket에서 온라인 상태로 유지된다고 기대하지 마세요. Rocket으로 앱을 구축하셨다면 그전에 새로운 보금자리가 필요합니다.</p>
 
 <p class="mt-4">Think4Ever는 이미 보유하고 계신 코드를 받아 보통 1~2분 만에 다시 온라인으로 되돌려 놓습니다. 처음부터 다시 생성하는 것이 아닙니다. <strong>코드를 가져와 Publish를 누르기만 하면 HTTPS가 적용된 새 주소에서 앱이 즉시 실행됩니다.</strong> 앱이 데이터를 Supabase에 저장하고 있다면 기존 본인 Supabase 프로젝트에 그대로 유지되며 동일한 데이터로 계속 작동합니다.</p>
 
@@ -41,7 +41,7 @@ hideThumbnail: true
 <li>Rocket에서 GitHub 동기화를 켜 두었다면 <strong>GitHub 리포지토리</strong>. 공개 및 비공개 리포지토리 모두 지원됩니다.</li>
 </ul>
 
-<p class="mt-4">두 방법 모두 Rocket에서 12월 31일까지 사용할 수 있습니다. 가능하다면 GitHub 동기화를 이용하세요. Rocket에서 받은 ZIP 파일에는 데이터베이스 설정의 일부가 빠질 수 있으며 업로드하는 파일은 반드시 .zip 형식이어야 합니다. 누락된 부분이 있으면 Think4Ever가 무엇이 빠졌는지 알려 주고, 복구 가능할 경우 해결 방법까지 제안합니다. Rocket에서는 코드 다운로드와 GitHub 동기화가 유료 요금제 기능입니다. Rocket 무료 요금제라 내보낼 수 없다면 <strong>경로 3</strong>을 따라 앱을 설명해 새로 구축하세요.</p>
+<p class="mt-4">12월 31일 전에 두 방법 중 하나로 코드를 꺼내 두세요. 가능하다면 GitHub 동기화를 이용하세요. Rocket에서 받은 ZIP 파일에는 데이터베이스 설정의 일부가 빠질 수 있으며 업로드하는 파일은 반드시 .zip 형식이어야 합니다. 누락된 부분이 있으면 Think4Ever가 무엇이 빠졌는지 알려 주고, 복구 가능할 경우 해결 방법까지 제안합니다. Rocket에서는 코드 다운로드와 GitHub 동기화가 유료 요금제 기능입니다. Rocket 무료 요금제라 내보낼 수 없다면 <strong>경로 3</strong>을 따라 앱을 설명해 새로 구축하세요.</p>
 
 <p class="mt-4">앱이 Supabase를 사용한다면 데이터베이스에서는 아무것도 내보낼 필요가 없습니다. 데이터베이스, 사용자 및 파일은 이미 여러분 본인의 Supabase 프로젝트 안에 있으며, Think4Ever에서도 그 프로젝트에 다시 연결하면 됩니다.</p>
 
@@ -440,7 +440,7 @@ hideThumbnail: true
 </span>
 </summary>
 <div class="p-4 text-gray-600 border-t border-gray-100">
-<p>Rocket의 AI 구축 기능은 12월 5일에 종료되었지만 코드 다운로드와 GitHub 동기화는 12월 31일까지 열려 있습니다. 나중에 이전하더라도 지금 먼저 코드를 꺼내 두세요.</p>
+<p>Rocket은 사용자들에게 12월 31일 전에 코드와 데이터를 내려받으라고 안내했습니다. 나중에 이전하더라도 지금 먼저 코드를 꺼내 두세요.</p>
 </div>
 </details>
 
@@ -580,7 +580,7 @@ hideThumbnail: true
 </span>
 </summary>
 <div class="p-4 text-gray-600 border-t border-gray-100">
-<p>Rocket.new는 2026년 12월 31일에 종료됩니다. AI 구축 기능은 12월 5일에 종료되었으며 커스텀 도메인 사이트를 포함한 호스팅 사이트는 플랫폼 종료와 함께 오프라인으로 전환됩니다. 12월 31일까지는 여전히 코드를 내보낼 수 있습니다.</p>
+<p>Rocket.new는 2026년 12월 31일에 종료됩니다. Rocket은 사용자들에게 그 전에 코드와 데이터를 내려받으라고 안내했으며, 새 요금제 판매도 중단했습니다. 12월 31일까지는 여전히 코드를 내보낼 수 있지만, 그 이후에도 앱이 Rocket에서 온라인 상태로 유지된다고 기대하지 마세요.</p>
 </div>
 </details>
 <details class="group border border-gray-200 rounded-lg bg-white overflow-hidden">

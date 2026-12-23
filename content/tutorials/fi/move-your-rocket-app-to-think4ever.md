@@ -12,7 +12,7 @@ hideThumbnail: true
 <section>
 <h2 class="text-2xl font-bold text-gray-900 mb-4">Yleiskatsaus</h2>
 
-<p class="mt-4">Rocket.new sulkeutuu 31. joulukuuta 2026. Sen tekoälyrakentaminen päättyi 5. joulukuuta, ja isännöidyt sivustot – mukaan lukien omilla verkkotunnuksilla toimivat sivustot – poistuvat verkosta alustan sulkeutuessa. 31. joulukuuta asti voitte yhä viedä koodinne. Jos rakensitte sovelluksen Rocketilla, se tarvitsee uuden kodin ennen sitä.</p>
+<p class="mt-4">Rocket.new sulkeutuu 31. joulukuuta 2026. Rocket on pyytänyt käyttäjiään lataamaan koodinsa ja tietonsa ennen sitä eikä myy enää uusia paketteja (<a href="https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">TechCrunch</a>). Älkää luottako siihen, että sovelluksenne on yhä verkossa Rocketissa 31. joulukuuta jälkeen. Jos rakensitte sovelluksen Rocketilla, se tarvitsee uuden kodin ennen sitä.</p>
 
 <p class="mt-4">Think4Ever ottaa jo olemassa olevan koodinne ja vie sen takaisin verkkoon, tavallisesti yhdessä tai kahdessa minuutissa. Mitään ei generoida alusta alkaen uudelleen: <strong>tuotte koodinne, painatte Publish, ja sovelluksenne toimii uudessa osoitteessaan HTTPS-yhteydellä</strong>. Jos sovelluksenne säilyttää datansa Supabasessa, se pysyy omassa Supabase-projektissanne ja jatkaa toimintaa samalla datalla.</p>
 
@@ -41,7 +41,7 @@ hideThumbnail: true
 <li><strong>GitHub-tietovarasto</strong>, jos otitte GitHub-synkronoinnin käyttöön Rocketissa. Sekä julkinen että yksityinen tietovarasto toimivat.</li>
 </ul>
 
-<p class="mt-4">Molemmat pysyvät saatavilla Rocketissa 31. joulukuuta asti. Jos voitte, käyttäkää GitHub-synkronointia: Rocketista ladattu ZIP saattaa jättää osan tietokanta-asetuksista pois, ja ladattavan tiedoston on oltava .zip. Jos jotain puuttuu, Think4Ever kertoo mikä ja – kun se on korjattavissa – ehdottaa miten. Rocketissa koodin lataus ja GitHub-synkronointi ovat maksullisten pakettien ominaisuuksia. Jos olitte Rocketin ilmaisella paketilla ettekä voi viedä koodia, seuratkaa <strong>Polkua 3</strong> ja kuvailkaa sovelluksenne sen sijaan.</p>
+<p class="mt-4">Käyttäkää jompaakumpaa ennen 31. joulukuuta. Jos voitte, käyttäkää GitHub-synkronointia: Rocketista ladattu ZIP saattaa jättää osan tietokanta-asetuksista pois, ja ladattavan tiedoston on oltava .zip. Jos jotain puuttuu, Think4Ever kertoo mikä ja – kun se on korjattavissa – ehdottaa miten. Rocketissa koodin lataus ja GitHub-synkronointi ovat maksullisten pakettien ominaisuuksia. Jos olitte Rocketin ilmaisella paketilla ettekä voi viedä koodia, seuratkaa <strong>Polkua 3</strong> ja kuvailkaa sovelluksenne sen sijaan.</p>
 
 <p class="mt-4">Jos sovelluksenne käyttää Supabasea, ette vie mitään tietokannasta. Tietokanta, käyttäjänne ja tiedostonne ovat jo omassa Supabase-projektissanne, ja sovellus yhdistää siihen uudelleen Think4Everistä.</p>
 
@@ -440,7 +440,7 @@ hideThumbnail: true
 </span>
 </summary>
 <div class="p-4 text-gray-600 border-t border-gray-100">
-<p>Rocketin tekoälyrakentaminen päättyi 5. joulukuuta, mutta koodin lataus ja GitHub-synkronointi pysyvät auki 31. joulukuuta asti. Ottakaa koodinne ulos nyt, vaikka siirtäisitte sen myöhemmin.</p>
+<p>Rocket on pyytänyt käyttäjiään lataamaan koodinsa ja tietonsa ennen 31. joulukuuta. Ottakaa koodinne ulos nyt, vaikka siirtäisitte sen myöhemmin.</p>
 </div>
 </details>
 
@@ -580,7 +580,7 @@ hideThumbnail: true
 </span>
 </summary>
 <div class="p-4 text-gray-600 border-t border-gray-100">
-<p>Rocket.new sulkeutuu 31. joulukuuta 2026. Sen tekoälyrakentaminen päättyi 5. joulukuuta, ja isännöidyt sivustot – mukaan lukien omilla verkkotunnuksilla toimivat sivustot – poistuvat verkosta alustan sulkeutuessa. 31. joulukuuta asti voitte yhä viedä koodinne.</p>
+<p>Rocket.new sulkeutuu 31. joulukuuta 2026. Rocket on pyytänyt käyttäjiään lataamaan koodinsa ja tietonsa ennen sitä eikä myy enää uusia paketteja. 31. joulukuuta asti voitte yhä viedä koodinne, mutta älkää luottako siihen, että sovelluksenne on Rocketissa verkossa sen jälkeen.</p>
 </div>
 </details>
 <details class="group border border-gray-200 rounded-lg bg-white overflow-hidden">

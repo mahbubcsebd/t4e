@@ -12,7 +12,7 @@ hideThumbnail: true
 <section>
 <h2 class="text-2xl font-bold text-gray-900 mb-4">Visão geral</h2>
 
-<p class="mt-4">O Rocket.new encerrará suas atividades em 31 de dezembro de 2026. Sua construção por IA acabou em 5 de dezembro, e os sites hospedados — incluindo sites em domínios personalizados — sairão do ar quando a plataforma fechar. Até 31 de dezembro você ainda consegue exportar seu código. Se você construiu um app no Rocket, ele precisa de uma nova casa antes disso.</p>
+<p class="mt-4">O Rocket.new encerrará suas atividades em 31 de dezembro de 2026. O Rocket pediu aos usuários que baixem seu código e seus dados antes dessa data e não vende mais planos novos (<a href="https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">TechCrunch</a>). Não conte com seu app continuar no ar no Rocket depois de 31 de dezembro. Se você construiu um app no Rocket, ele precisa de uma nova casa antes disso.</p>
 
 <p class="mt-4">A Think4Ever recebe o código que você já possui e o coloca de volta no ar, geralmente em um a dois minutos. Nada é recriado do zero: <strong>você traz seu código, clica em Publish e seu app passa a rodar em seu novo endereço com HTTPS</strong>. Se o app guarda dados no Supabase, eles permanecem no seu próprio projeto Supabase e continuam funcionando com os mesmos dados.</p>
 
@@ -41,7 +41,7 @@ hideThumbnail: true
 <li><strong>Um repositório GitHub</strong>, caso você tenha ativado o GitHub sync no Rocket. Repositórios públicos ou privados funcionam igualmente.</li>
 </ul>
 
-<p class="mt-4">As duas opções ficam disponíveis no Rocket até 31 de dezembro. Se puder, use o GitHub sync: um ZIP do Rocket pode omitir parte da configuração do banco, e o arquivo enviado precisa estar em formato .zip. Se algo estiver faltando, a Think4Ever avisa o que é e, quando possível corrigir, sugere como. No Rocket, o download de código e o GitHub sync são recursos de planos pagos. Se você estava no plano gratuito do Rocket e não consegue exportar, siga o <strong>Caminho 3</strong> e descreva o seu app.</p>
+<p class="mt-4">Use uma das duas antes de 31 de dezembro. Se puder, use o GitHub sync: um ZIP do Rocket pode omitir parte da configuração do banco, e o arquivo enviado precisa estar em formato .zip. Se algo estiver faltando, a Think4Ever avisa o que é e, quando possível corrigir, sugere como. No Rocket, o download de código e o GitHub sync são recursos de planos pagos. Se você estava no plano gratuito do Rocket e não consegue exportar, siga o <strong>Caminho 3</strong> e descreva o seu app.</p>
 
 <p class="mt-4">Se o seu app usa Supabase, você não exporta nada do banco de dados. Banco, usuários e arquivos já estão no seu próprio projeto Supabase, e o app volta a se conectar a ele a partir da Think4Ever.</p>
 
@@ -440,7 +440,7 @@ hideThumbnail: true
 </span>
 </summary>
 <div class="p-4 text-gray-600 border-t border-gray-100">
-<p>A geração por IA do Rocket acabou em 5 de dezembro, mas o download de código e o GitHub sync continuam disponíveis até 31 de dezembro. Retire seu código agora, mesmo que faça a migração depois.</p>
+<p>O Rocket pediu aos usuários que baixem seu código e seus dados antes de 31 de dezembro. Retire seu código agora, mesmo que faça a migração depois.</p>
 </div>
 </details>
 
@@ -580,7 +580,7 @@ hideThumbnail: true
 </span>
 </summary>
 <div class="p-4 text-gray-600 border-t border-gray-100">
-<p>O Rocket.new fecha em 31 de dezembro de 2026. Sua construção por IA encerrou em 5 de dezembro, e sites hospedados — incluindo domínios personalizados — saem do ar quando a plataforma fecha. Até 31 de dezembro você ainda pode exportar seu código.</p>
+<p>O Rocket.new fecha em 31 de dezembro de 2026. O Rocket pediu aos usuários que baixem seu código e seus dados antes dessa data e não vende mais planos novos. Até 31 de dezembro você ainda pode exportar seu código, mas não conte com seu app continuar no ar no Rocket depois dessa data.</p>
 </div>
 </details>
 <details class="group border border-gray-200 rounded-lg bg-white overflow-hidden">

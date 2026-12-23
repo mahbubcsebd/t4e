@@ -12,7 +12,7 @@ hideThumbnail: true
 <section>
 <h2 class="text-2xl font-bold text-gray-900 mb-4">Overzicht</h2>
 
-<p class="mt-4">Rocket.new sluit op 31 december 2026. De AI-ontwikkeling stopte op 5 december en gehoste sites, inclusief sites op eigen domeinen, gaan offline zodra het platform sluit. Tot 31 december kunt u nog steeds uw code exporteren. Hebt u een app gebouwd op Rocket, dan heeft deze vóór die tijd een nieuw thuis nodig.</p>
+<p class="mt-4">Rocket.new sluit op 31 december 2026. Rocket heeft zijn gebruikers gevraagd hun code en data vóór die datum te downloaden en verkoopt geen nieuwe abonnementen meer (<a href="https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">TechCrunch</a>). Reken er niet op dat uw app na 31 december nog online is op Rocket. Hebt u een app gebouwd op Rocket, dan heeft deze vóór die tijd een nieuw thuis nodig.</p>
 
 <p class="mt-4">Think4Ever neemt de code over die u al hebt en zet die weer online, meestal binnen één tot twee minuten. Er wordt niets vanaf nul opnieuw gegenereerd: <strong>u levert uw code aan, drukt op Publish en uw app draait op zijn nieuwe adres met HTTPS</strong>. Slaat uw app gegevens op in Supabase, dan blijven die in uw eigen Supabase-project staan en blijft de app werken met dezelfde gegevens.</p>
 
@@ -41,7 +41,7 @@ hideThumbnail: true
 <li><strong>Een GitHub-repository</strong>, als u GitHub-synchronisatie in Rocket hebt ingeschakeld. Zowel een openbare als een privé-repository werkt.</li>
 </ul>
 
-<p class="mt-4">Beide blijven in Rocket beschikbaar tot 31 december. Gebruik indien mogelijk GitHub-synchronisatie: bij een ZIP uit Rocket kan een deel van de databaseconfiguratie ontbreken, en het geüploade bestand moet een .zip zijn. Ontbreekt er iets, dan meldt Think4Ever wat er mist en geeft suggesties als het te herstellen is. Bij Rocket horen code downloaden en GitHub-synchronisatie bij de betaalde abonnementen. Gebruikte u het gratis abonnement van Rocket en kunt u niet exporteren, volg dan <strong>Route 3</strong> en beschrijf uw app opnieuw.</p>
+<p class="mt-4">Gebruik een van beide vóór 31 december. Gebruik indien mogelijk GitHub-synchronisatie: bij een ZIP uit Rocket kan een deel van de databaseconfiguratie ontbreken, en het geüploade bestand moet een .zip zijn. Ontbreekt er iets, dan meldt Think4Ever wat er mist en geeft suggesties als het te herstellen is. Bij Rocket horen code downloaden en GitHub-synchronisatie bij de betaalde abonnementen. Gebruikte u het gratis abonnement van Rocket en kunt u niet exporteren, volg dan <strong>Route 3</strong> en beschrijf uw app opnieuw.</p>
 
 <p class="mt-4">Gebruikt uw app Supabase, dan exporteert u niets uit de database. De database, uw gebruikers en uw bestanden staan al in uw eigen Supabase-project en de app maakt daar vanuit Think4Ever opnieuw verbinding mee.</p>
 
@@ -440,7 +440,7 @@ hideThumbnail: true
 </span>
 </summary>
 <div class="p-4 text-gray-600 border-t border-gray-100">
-<p>De AI-ontwikkeling van Rocket eindigde op 5 december, maar het downloaden van code en GitHub-synchronisatie blijven open tot 31 december. Haal uw code er nu uit, ook al verhuist u pas later.</p>
+<p>Rocket heeft zijn gebruikers gevraagd hun code en data vóór 31 december te downloaden. Haal uw code er nu uit, ook al verhuist u pas later.</p>
 </div>
 </details>
 
@@ -580,7 +580,7 @@ hideThumbnail: true
 </span>
 </summary>
 <div class="p-4 text-gray-600 border-t border-gray-100">
-<p>Rocket.new sluit op 31 december 2026. De AI-ontwikkeling stopte op 5 december en gehoste sites, inclusief sites op eigen domeinen, gaan offline zodra het platform sluit. Tot 31 december kunt u nog steeds uw code exporteren.</p>
+<p>Rocket.new sluit op 31 december 2026. Rocket heeft zijn gebruikers gevraagd hun code en data vóór die datum te downloaden en verkoopt geen nieuwe abonnementen meer. Tot 31 december kunt u nog steeds uw code exporteren, maar reken er niet op dat uw app daarna nog online is op Rocket.</p>
 </div>
 </details>
 <details class="group border border-gray-200 rounded-lg bg-white overflow-hidden">

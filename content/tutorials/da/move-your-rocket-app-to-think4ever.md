@@ -12,7 +12,7 @@ hideThumbnail: true
 <section>
 <h2 class="text-2xl font-bold text-gray-900 mb-4">Overblik</h2>
 
-<p class="mt-4">Rocket.new lukker den 31. dec 2026. Dets AI-bygning sluttede den 5. dec, og hostede sider – herunder sider på egne domæner – går offline, når platformen lukker. Indtil 31. dec kan du stadig eksportere din kode. Hvis du har bygget en app på Rocket, skal den have et nyt hjem inden da.</p>
+<p class="mt-4">Rocket.new lukker den 31. dec 2026. Rocket har bedt sine brugere om at downloade deres kode og data inden da og sælger ikke længere nye planer (<a href="https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">TechCrunch</a>). Regn ikke med, at din app stadig er online på Rocket efter 31. dec. Hvis du har bygget en app på Rocket, skal den have et nyt hjem inden da.</p>
 
 <p class="mt-4">Think4Ever tager den kode, du allerede har, og lægger den online igen – som regel på et til to minutter. Intet regenereres fra bunden: <strong>du medbringer din kode, trykker på Publish, og din app kører på sin nye adresse med HTTPS</strong>. Hvis din app gemmer sine data i Supabase, bliver de i dit eget Supabase-projekt og fungerer videre med de samme data.</p>
 
@@ -41,7 +41,7 @@ hideThumbnail: true
 <li><strong>Et GitHub-repository</strong>, hvis du aktiverede GitHub-synkronisering i Rocket. Både offentlige og private repositories fungerer.</li>
 </ul>
 
-<p class="mt-4">Begge dele er tilgængelige i Rocket indtil 31. dec. Brug helst GitHub-synkronisering, hvis du kan: en ZIP fra Rocket kan mangle en del af databaseopsætningen, og filen, du uploader, skal være en .zip. Hvis noget mangler, fortæller Think4Ever hvad, og foreslår hvordan det kan rettes, når det er muligt. På Rocket er kode-download og GitHub-synkronisering funktioner på betalte planer. Hvis du var på Rockets gratisplan og ikke kan eksportere, skal du følge <strong>Vej 3</strong> og beskrive din app i stedet.</p>
+<p class="mt-4">Brug en af dem inden 31. dec. Brug helst GitHub-synkronisering, hvis du kan: en ZIP fra Rocket kan mangle en del af databaseopsætningen, og filen, du uploader, skal være en .zip. Hvis noget mangler, fortæller Think4Ever hvad, og foreslår hvordan det kan rettes, når det er muligt. På Rocket er kode-download og GitHub-synkronisering funktioner på betalte planer. Hvis du var på Rockets gratisplan og ikke kan eksportere, skal du følge <strong>Vej 3</strong> og beskrive din app i stedet.</p>
 
 <p class="mt-4">Hvis din app bruger Supabase, skal du ikke eksportere noget fra databasen. Databasen, dine brugere og dine filer er allerede i dit eget Supabase-projekt, og appen forbinder til det igen fra Think4Ever.</p>
 
@@ -440,7 +440,7 @@ hideThumbnail: true
 </span>
 </summary>
 <div class="p-4 text-gray-600 border-t border-gray-100">
-<p>Rockets AI-bygning sluttede den 5. dec, men kode-download og GitHub-synkronisering forbliver åbne indtil 31. dec. Hent din kode ud nu, også selvom du flytter den senere.</p>
+<p>Rocket har bedt sine brugere om at downloade deres kode og data inden 31. dec. Hent din kode ud nu, også selvom du flytter den senere.</p>
 </div>
 </details>
 
@@ -580,7 +580,7 @@ hideThumbnail: true
 </span>
 </summary>
 <div class="p-4 text-gray-600 border-t border-gray-100">
-<p>Rocket.new lukker den 31. dec 2026. Dets AI-bygning sluttede den 5. dec, og hostede sider, herunder sider på egne domæner, går offline når platformen lukker. Indtil 31. dec kan du stadig eksportere din kode.</p>
+<p>Rocket.new lukker den 31. dec 2026. Rocket har bedt sine brugere om at downloade deres kode og data inden da og sælger ikke længere nye planer. Indtil 31. dec kan du stadig eksportere din kode, men regn ikke med, at din app stadig er online på Rocket efter den dato.</p>
 </div>
 </details>
 <details class="group border border-gray-200 rounded-lg bg-white overflow-hidden">

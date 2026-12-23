@@ -12,7 +12,7 @@ hideThumbnail: true
 <section>
 <h2 class="text-2xl font-bold text-gray-900 mb-4">Tổng quan</h2>
 
-<p class="mt-4">Rocket.new sẽ đóng cửa vào ngày 31 tháng 12, 2026. Tính năng xây dựng bằng AI của nền tảng này đã ngừng từ ngày 5 tháng 12, và các trang web đang lưu trữ — kể cả trên tên miền riêng — sẽ ngừng hoạt động khi nền tảng đóng cửa. Cho đến hết ngày 31 tháng 12, quý vị vẫn có thể xuất mã nguồn của mình. Nếu quý vị đã xây dựng ứng dụng trên Rocket, ứng dụng đó cần một ngôi nhà mới trước thời điểm ấy.</p>
+<p class="mt-4">Rocket.new sẽ đóng cửa vào ngày 31 tháng 12, 2026. Rocket đã yêu cầu người dùng tải mã nguồn và dữ liệu của họ về trước ngày đó và không còn bán gói mới (<a href="https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">TechCrunch</a>). Quý vị đừng trông chờ ứng dụng của mình vẫn hoạt động trên Rocket sau ngày 31 tháng 12. Nếu quý vị đã xây dựng ứng dụng trên Rocket, ứng dụng đó cần một ngôi nhà mới trước thời điểm ấy.</p>
 
 <p class="mt-4">Think4Ever nhận mã nguồn quý vị đang có và đưa ứng dụng trở lại trực tuyến, thường chỉ trong một đến hai phút. Không có gì bị tạo lại từ đầu: <strong>quý vị chỉ cần mang mã nguồn tới, nhấn Publish, và ứng dụng chạy ngay tại địa chỉ mới có HTTPS</strong>. Nếu ứng dụng lưu dữ liệu trong Supabase, dữ liệu vẫn nằm nguyên trong dự án Supabase của riêng quý vị và tiếp tục vận hành với cùng dữ liệu đó.</p>
 
@@ -41,7 +41,7 @@ hideThumbnail: true
 <li><strong>Kho mã nguồn GitHub</strong>, nếu quý vị đã bật đồng bộ GitHub trong Rocket. Kho công khai hoặc riêng tư đều được hỗ trợ.</li>
 </ul>
 
-<p class="mt-4">Cả hai cách vẫn khả dụng trên Rocket đến hết ngày 31 tháng 12. Nếu có thể, hãy ưu tiên đồng bộ GitHub: tệp ZIP từ Rocket đôi khi có thể thiếu một phần cấu hình cơ sở dữ liệu, và tệp quý vị tải lên bắt buộc phải là .zip. Nếu có thành phần bị thiếu, Think4Ever sẽ báo rõ phần nào thiếu và gợi ý cách xử lý khi có thể sửa được. Trên Rocket, tải mã nguồn và đồng bộ GitHub là các tính năng thuộc gói trả phí. Nếu quý vị dùng gói miễn phí của Rocket và không thể xuất mã, hãy đi theo <strong>Lộ trình 3</strong> và mô tả lại ứng dụng của quý vị.</p>
+<p class="mt-4">Hãy dùng một trong hai cách trước ngày 31 tháng 12. Nếu có thể, hãy ưu tiên đồng bộ GitHub: tệp ZIP từ Rocket đôi khi có thể thiếu một phần cấu hình cơ sở dữ liệu, và tệp quý vị tải lên bắt buộc phải là .zip. Nếu có thành phần bị thiếu, Think4Ever sẽ báo rõ phần nào thiếu và gợi ý cách xử lý khi có thể sửa được. Trên Rocket, tải mã nguồn và đồng bộ GitHub là các tính năng thuộc gói trả phí. Nếu quý vị dùng gói miễn phí của Rocket và không thể xuất mã, hãy đi theo <strong>Lộ trình 3</strong> và mô tả lại ứng dụng của quý vị.</p>
 
 <p class="mt-4">Nếu ứng dụng của quý vị sử dụng Supabase, quý vị không cần xuất bất cứ thứ gì từ cơ sở dữ liệu. Cơ sở dữ liệu, người dùng và tệp tin đã nằm sẵn trong dự án Supabase của riêng quý vị, và ứng dụng sẽ kết nối lại tới đó từ Think4Ever.</p>
 
@@ -440,7 +440,7 @@ hideThumbnail: true
 </span>
 </summary>
 <div class="p-4 text-gray-600 border-t border-gray-100">
-<p>Tính năng xây dựng bằng AI của Rocket đã ngừng vào ngày 5 tháng 12, nhưng chức năng tải mã nguồn và đồng bộ GitHub vẫn mở cho đến ngày 31 tháng 12. Hãy lấy mã nguồn của quý vị ra ngay bây giờ, kể cả khi quý vị chuyển đổi sau.</p>
+<p>Rocket đã yêu cầu người dùng tải mã nguồn và dữ liệu của họ về trước ngày 31 tháng 12. Hãy lấy mã nguồn của quý vị ra ngay bây giờ, kể cả khi quý vị chuyển đổi sau.</p>
 </div>
 </details>
 
@@ -580,7 +580,7 @@ hideThumbnail: true
 </span>
 </summary>
 <div class="p-4 text-gray-600 border-t border-gray-100">
-<p>Rocket.new đóng cửa vào ngày 31 tháng 12, 2026. Tính năng xây dựng bằng AI đã ngừng từ ngày 5 tháng 12, và các trang web đang lưu trữ — kể cả trên tên miền riêng — sẽ ngừng hoạt động khi nền tảng đóng cửa. Cho đến hết ngày 31 tháng 12, quý vị vẫn có thể xuất mã nguồn của mình.</p>
+<p>Rocket.new đóng cửa vào ngày 31 tháng 12, 2026. Rocket đã yêu cầu người dùng tải mã nguồn và dữ liệu của họ về trước ngày đó và không còn bán gói mới. Cho đến hết ngày 31 tháng 12, quý vị vẫn có thể xuất mã nguồn của mình, nhưng đừng trông chờ ứng dụng vẫn hoạt động trên Rocket sau ngày đó.</p>
 </div>
 </details>
 <details class="group border border-gray-200 rounded-lg bg-white overflow-hidden">

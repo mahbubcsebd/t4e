@@ -13,7 +13,7 @@ hideThumbnail: true
 <section>
 <h2 class="text-2xl font-bold text-gray-900 mb-4">Pangkalahatang-tanaw</h2>
 
-<p class="mt-4">Magsasara ang Rocket.new sa Disyembre 31, 2026. Natapos ang AI building nito noong Disyembre 5, at ang mga naka-host na site, kasama ang mga site sa custom domain, ay mawawalan ng online kapag nagsara ang platform. Hanggang Disyembre 31, maaari mo pa ring i-export ang code mo. Kung gumawa ka ng app sa Rocket, kailangan nito ng bagong tahanan bago iyon.</p>
+<p class="mt-4">Magsasara ang Rocket.new sa Disyembre 31, 2026. Hiniling nito sa mga user na i-download ang kanilang code at data bago ang petsang iyon, at hindi na ito nagbebenta ng mga bagong plan (<a href="https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">TechCrunch</a>). Huwag umasa na mananatiling online ang app mo sa Rocket pagkalipas ng Disyembre 31. Kung gumawa ka ng app sa Rocket, kailangan nito ng bagong tahanan bago iyon.</p>
 
 <p class="mt-4">Kinukuha ng Think4Ever ang code na mayroon ka na at ibinabalik itong online, kadalasan sa loob ng isa hanggang dalawang minuto. Walang muling binubuo mula sa simula: <strong>dadalhin mo ang code mo, pipindutin ang Publish, at tatakbo ang app mo sa bago nitong address na may HTTPS</strong>. Kung nag-iimbak ng data ang app mo sa Supabase, mananatili ito sa sarili mong Supabase project at patuloy na gagana sa parehong data.</p>
 
@@ -42,7 +42,7 @@ hideThumbnail: true
 <li><strong>GitHub repository</strong>, kung binuksan mo ang GitHub sync sa Rocket. Gumagana ang pampubliko o pribadong repository.</li>
 </ul>
 
-<p class="mt-4">Parehong nananatiling available sa Rocket hanggang Disyembre 31. Kung kaya, gamitin ang GitHub sync: maaaring kulang ang ZIP mula sa Rocket sa bahagi ng database setup, at dapat .zip ang file na ia-upload mo. Kung may kulang, sasabihin ng Think4Ever kung ano at, kapag maaayos, magmumungkahi kung paano. Sa Rocket, mga feature ng bayad na plan ang pag-download ng code at GitHub sync. Kung nasa libreng plan ka ng Rocket at hindi makapag-export, sundan ang <strong>Path 3</strong> at ilarawan na lang ang app mo.</p>
+<p class="mt-4">Gamitin ang alinman sa dalawa bago mag-Disyembre 31. Kung kaya, gamitin ang GitHub sync: maaaring kulang ang ZIP mula sa Rocket sa bahagi ng database setup, at dapat .zip ang file na ia-upload mo. Kung may kulang, sasabihin ng Think4Ever kung ano at, kapag maaayos, magmumungkahi kung paano. Sa Rocket, mga feature ng bayad na plan ang pag-download ng code at GitHub sync. Kung nasa libreng plan ka ng Rocket at hindi makapag-export, sundan ang <strong>Path 3</strong> at ilarawan na lang ang app mo.</p>
 
 <p class="mt-4">Kung gumagamit ng Supabase ang app mo, wala kang ie-export mula sa database. Nasa sarili mo nang Supabase project ang database, mga user at mga file mo, at muling kumokonekta rito ang app mula sa Think4Ever.</p>
 
@@ -441,7 +441,7 @@ hideThumbnail: true
 </span>
 </summary>
 <div class="p-4 text-gray-600 border-t border-gray-100">
-<p>Natapos ang AI building ng Rocket noong Disyembre 5, pero bukas pa rin ang pag-download ng code at GitHub sync hanggang Disyembre 31. Ilabas na ang code mo ngayon, kahit ilipat mo ito mamaya.</p>
+<p>Hiniling ng Rocket sa mga user na i-download ang kanilang code at data bago mag-Disyembre 31. Ilabas na ang code mo ngayon, kahit ilipat mo ito mamaya.</p>
 </div>
 </details>
 
@@ -581,7 +581,7 @@ hideThumbnail: true
 </span>
 </summary>
 <div class="p-4 text-gray-600 border-t border-gray-100">
-<p>Magsasara ang Rocket.new sa Disyembre 31, 2026. Natapos ang AI building nito noong Disyembre 5, at ang mga naka-host na site, kasama ang mga site sa custom domain, ay mawawalan ng online kapag nagsara ang platform. Hanggang Disyembre 31, maaari mo pa ring i-export ang code mo.</p>
+<p>Magsasara ang Rocket.new sa Disyembre 31, 2026. Hiniling nito sa mga user na i-download ang kanilang code at data bago ang petsang iyon, at hindi na ito nagbebenta ng mga bagong plan. Hanggang Disyembre 31, maaari mo pa ring i-export ang code mo, pero huwag umasa na mananatiling online ang app mo sa Rocket pagkatapos noon.</p>
 </div>
 </details>
 <details class="group border border-gray-200 rounded-lg bg-white overflow-hidden">

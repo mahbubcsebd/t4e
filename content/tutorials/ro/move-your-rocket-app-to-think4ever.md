@@ -13,7 +13,7 @@ hideThumbnail: true
 <section>
 <h2 class="text-2xl font-bold text-gray-900 mb-4">Prezentare generală</h2>
 
-<p class="mt-4">Rocket.new se închide pe 31 decembrie 2026. Construirea cu AI s-a încheiat pe 5 decembrie, iar site-urile găzduite, inclusiv cele pe domenii proprii, se opresc la închiderea platformei. Până pe 31 decembrie vă puteți exporta în continuare codul. Dacă ați construit o aplicație pe Rocket, ea are nevoie de o nouă casă înainte de această dată.</p>
+<p class="mt-4">Rocket.new se închide pe 31 decembrie 2026. Rocket le-a cerut utilizatorilor să-și descarce codul și datele înainte de această dată și nu mai vinde planuri noi (<a href="https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">TechCrunch</a>). Nu contați pe faptul că aplicația dumneavoastră va rămâne online pe Rocket după 31 decembrie. Dacă ați construit o aplicație pe Rocket, ea are nevoie de o nouă casă înainte de această dată.</p>
 
 <p class="mt-4">Think4Ever preia codul pe care îl aveți deja și îl pune din nou online, de obicei în unu-două minute. Nimic nu se regenerează de la zero: <strong>aduceți codul, apăsați Publish, iar aplicația rulează la noua adresă, cu HTTPS</strong>. Dacă aplicația își ține datele în Supabase, acestea rămân în propriul proiect Supabase și continuă să funcționeze cu aceleași date.</p>
 
@@ -42,7 +42,7 @@ hideThumbnail: true
 <li><strong>Un depozit GitHub</strong>, dacă ați activat sincronizarea GitHub în Rocket. Funcționează atât un depozit public, cât și unul privat.</li>
 </ul>
 
-<p class="mt-4">Ambele rămân disponibile în Rocket până pe 31 decembrie. Dacă puteți, folosiți sincronizarea GitHub: un ZIP din Rocket poate omite o parte din configurarea bazei de date, iar fișierul încărcat trebuie să fie .zip. Dacă lipsește ceva, Think4Ever spune ce și, când se poate remedia, sugerează cum. În Rocket, descărcarea codului și sincronizarea GitHub sunt funcții ale planurilor plătite. Dacă ați fost în planul gratuit al Rocket și nu puteți exporta, urmați <strong>Calea 3</strong> și descrieți-vă aplicația.</p>
+<p class="mt-4">Folosiți una dintre ele înainte de 31 decembrie. Dacă puteți, folosiți sincronizarea GitHub: un ZIP din Rocket poate omite o parte din configurarea bazei de date, iar fișierul încărcat trebuie să fie .zip. Dacă lipsește ceva, Think4Ever spune ce și, când se poate remedia, sugerează cum. În Rocket, descărcarea codului și sincronizarea GitHub sunt funcții ale planurilor plătite. Dacă ați fost în planul gratuit al Rocket și nu puteți exporta, urmați <strong>Calea 3</strong> și descrieți-vă aplicația.</p>
 
 <p class="mt-4">Dacă aplicația folosește Supabase, nu exportați nimic din baza de date. Baza de date, utilizatorii și fișierele sunt deja în propriul proiect Supabase, iar aplicația se conectează din nou la ele din Think4Ever.</p>
 
@@ -441,7 +441,7 @@ hideThumbnail: true
 </span>
 </summary>
 <div class="p-4 text-gray-600 border-t border-gray-100">
-<p>Construirea cu AI din Rocket s-a încheiat pe 5 decembrie, dar descărcarea codului și sincronizarea GitHub rămân deschise până pe 31 decembrie. Scoateți-vă acum codul, chiar dacă îl mutați mai târziu.</p>
+<p>Rocket le-a cerut utilizatorilor să-și descarce codul și datele înainte de 31 decembrie. Scoateți-vă acum codul, chiar dacă îl mutați mai târziu.</p>
 </div>
 </details>
 
@@ -581,7 +581,7 @@ hideThumbnail: true
 </span>
 </summary>
 <div class="p-4 text-gray-600 border-t border-gray-100">
-<p>Rocket.new se închide pe 31 decembrie 2026. Construirea cu AI s-a încheiat pe 5 decembrie, iar site-urile găzduite, inclusiv cele pe domenii proprii, se opresc la închiderea platformei. Până pe 31 decembrie vă puteți exporta în continuare codul.</p>
+<p>Rocket.new se închide pe 31 decembrie 2026. Rocket le-a cerut utilizatorilor să-și descarce codul și datele înainte de această dată și nu mai vinde planuri noi. Până pe 31 decembrie vă puteți exporta în continuare codul, dar nu contați pe faptul că aplicația dumneavoastră va rămâne online pe Rocket după această dată.</p>
 </div>
 </details>
 <details class="group border border-gray-200 rounded-lg bg-white overflow-hidden">

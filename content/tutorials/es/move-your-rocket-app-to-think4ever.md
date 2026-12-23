@@ -13,7 +13,7 @@ hideThumbnail: true
 <section>
 <h2 class="text-2xl font-bold text-gray-900 mb-4">Visión general</h2>
 
-<p class="mt-4">Rocket cierra el 31 de diciembre de 2026. Su creación con IA terminó el 5 de diciembre, y los sitios alojados, incluidos los que usan dominios propios, dejan de estar en línea cuando la plataforma cierre. Hasta el 31 de diciembre todavía puedes exportar tu código. Si creaste una aplicación en Rocket, necesitas un nuevo hogar antes de esa fecha.</p>
+<p class="mt-4">Rocket cierra el 31 de diciembre de 2026. Ha pedido a sus usuarios que descarguen su código y sus datos antes de esa fecha y ya no vende planes nuevos (<a href="https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">TechCrunch</a>). No cuentes con que tu aplicación siga en línea en Rocket después del 31 de diciembre. Si creaste una aplicación en Rocket, necesitas un nuevo hogar antes de esa fecha.</p>
 
 <p class="mt-4">Think4Ever toma el código que ya tiene y lo vuelve a poner en línea, normalmente en uno o dos minutos. Nada se regenera desde cero: <strong>tú traes tu código, pulsas Publish y tu aplicación funciona en tu nueva dirección con HTTPS</strong>. Si tu aplicación guarda tus datos en Supabase, estos permanecen en tu propio proyecto de Supabase y la aplicación sigue funcionando con los mismos datos.</p>
 
@@ -42,7 +42,7 @@ hideThumbnail: true
 <li><strong>Un repositorio de GitHub</strong>, si activó la sincronización con GitHub en Rocket. Sirven tanto los repositorios públicos como los privados.</li>
 </ul>
 
-<p class="mt-4">Ambas opciones siguen disponibles en Rocket hasta el 31 de diciembre. Si puedes, usa la sincronización con GitHub: un ZIP de Rocket puede quedar sin parte de la configuración de la base de datos, y el archivo que subes debe ser un .zip. Si falta algo, Think4Ever te dice qué es y, cuando se puede arreglar, te sugiere cómo. En Rocket, la descarga de código y la sincronización con GitHub son funciones de los planes de pago. Si estabas en el plan gratuito de Rocket y no puedes exportar, sigue el <strong>Camino 3</strong> y describe tu aplicación.</p>
+<p class="mt-4">Usa cualquiera de las dos antes del 31 de diciembre. Si puedes, usa la sincronización con GitHub: un ZIP de Rocket puede quedar sin parte de la configuración de la base de datos, y el archivo que subes debe ser un .zip. Si falta algo, Think4Ever te dice qué es y, cuando se puede arreglar, te sugiere cómo. En Rocket, la descarga de código y la sincronización con GitHub son funciones de los planes de pago. Si estabas en el plan gratuito de Rocket y no puedes exportar, sigue el <strong>Camino 3</strong> y describe tu aplicación.</p>
 
 <p class="mt-4">Si tu aplicación usa Supabase, no tienes que exportar nada de la base de datos. La base de datos, tus usuarios y tus archivos ya están en tu propio proyecto de Supabase, y la aplicación vuelve a conectarse a él desde Think4Ever.</p>
 
@@ -441,7 +441,7 @@ hideThumbnail: true
 </span>
 </summary>
 <div class="p-4 text-gray-600 border-t border-gray-100">
-<p>La creación con IA de Rocket terminó el 5 de diciembre, pero la descarga de código y la sincronización con GitHub siguen abiertas hasta el 31 de diciembre. Saca tu código ya, aunque lo mueve más adelante.</p>
+<p>Rocket ha pedido a sus usuarios que descarguen su código y sus datos antes del 31 de diciembre. Saca tu código ya, aunque lo muevas más adelante.</p>
 </div>
 </details>
 
@@ -581,7 +581,7 @@ hideThumbnail: true
 </span>
 </summary>
 <div class="p-4 text-gray-600 border-t border-gray-100">
-<p>Rocket.new cierra el 31 de diciembre de 2026. Su creación con IA terminó el 5 de diciembre, y los sitios alojados, incluidos los de dominios propios, se apagan cuando la plataforma cierra. Hasta el 31 de diciembre todavía puedes exportar tu código.</p>
+<p>Rocket.new cierra el 31 de diciembre de 2026. Ha pedido a sus usuarios que descarguen su código y sus datos antes de esa fecha y ya no vende planes nuevos. Hasta el 31 de diciembre todavía puedes exportar tu código; no cuentes con que tu aplicación siga en línea en Rocket después de esa fecha.</p>
 </div>
 </details>
 <details class="group border border-gray-200 rounded-lg bg-white overflow-hidden">

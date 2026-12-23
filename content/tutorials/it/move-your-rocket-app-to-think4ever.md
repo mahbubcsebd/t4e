@@ -13,7 +13,7 @@ hideThumbnail: true
 <section>
 <h2 class="text-2xl font-bold text-gray-900 mb-4">Panoramica</h2>
 
-<p class="mt-4">Rocket.new chiude il 31 dicembre 2026. La sua creazione con l'IA si è conclusa il 5 dicembre, e i siti ospitati, compresi quelli con domini personalizzati, vanno offline alla chiusura della piattaforma. Fino al 31 dicembre può ancora esportare il suo codice. Se ha creato un'app con Rocket.new, deve trovarle una nuova casa prima di quella data.</p>
+<p class="mt-4">Rocket.new chiude il 31 dicembre 2026. Ha chiesto ai suoi utenti di scaricare codice e dati entro quella data e non vende più nuovi piani (<a href="https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">TechCrunch</a>). Non dia per scontato che la sua app resti online su Rocket.new dopo il 31 dicembre. Se ha creato un'app con Rocket.new, deve trovarle una nuova casa prima di quella data.</p>
 
 <p class="mt-4">Think4Ever prende il codice che ha già e lo rimette online, di solito in uno o due minuti. Nulla viene rigenerato da zero: <strong>lei porta il suo codice, preme Publish e la sua app funziona al nuovo indirizzo con HTTPS</strong>. Se la sua app conserva i dati in Supabase, restano nel suo progetto Supabase e continuano a funzionare con gli stessi dati.</p>
 
@@ -42,7 +42,7 @@ hideThumbnail: true
 <li><strong>Un repository GitHub</strong>, se in Rocket.new ha attivato la sincronizzazione con GitHub. Funziona sia un repository pubblico sia uno privato.</li>
 </ul>
 
-<p class="mt-4">Entrambi restano disponibili in Rocket.new fino al 31 dicembre. Se può, utilizzi la sincronizzazione con GitHub: uno ZIP di Rocket.new può non includere parte della configurazione del database, e il file caricato deve essere un .zip. Se manca qualcosa, Think4Ever le dice cosa e, quando è possibile rimediare, suggerisce come. Su Rocket.new, il download del codice e la sincronizzazione con GitHub sono funzioni dei piani a pagamento. Se utilizzava il piano gratuito di Rocket.new e non può esportare, segua il <strong>Percorso 3</strong> e descriva invece la sua app.</p>
+<p class="mt-4">Usi uno dei due entro il 31 dicembre. Se può, utilizzi la sincronizzazione con GitHub: uno ZIP di Rocket.new può non includere parte della configurazione del database, e il file caricato deve essere un .zip. Se manca qualcosa, Think4Ever le dice cosa e, quando è possibile rimediare, suggerisce come. Su Rocket.new, il download del codice e la sincronizzazione con GitHub sono funzioni dei piani a pagamento. Se utilizzava il piano gratuito di Rocket.new e non può esportare, segua il <strong>Percorso 3</strong> e descriva invece la sua app.</p>
 
 <p class="mt-4">Se la sua app utilizza Supabase, non deve esportare nulla dal database. Il database, i suoi utenti e i suoi file si trovano già nel suo progetto Supabase, e l'app vi si ricollega da Think4Ever.</p>
 
@@ -441,7 +441,7 @@ hideThumbnail: true
 </span>
 </summary>
 <div class="p-4 text-gray-600 border-t border-gray-100">
-<p>La creazione con l'IA di Rocket.new si è conclusa il 5 dicembre, ma il download del codice e la sincronizzazione con GitHub restano disponibili fino al 31 dicembre. Estragga subito il suo codice, anche se lo sposterà più tardi.</p>
+<p>Rocket.new ha chiesto ai suoi utenti di scaricare codice e dati entro il 31 dicembre. Estragga subito il suo codice, anche se lo sposterà più tardi.</p>
 </div>
 </details>
 
@@ -581,7 +581,7 @@ hideThumbnail: true
 </span>
 </summary>
 <div class="p-4 text-gray-600 border-t border-gray-100">
-<p>Rocket.new chiude il 31 dicembre 2026. La creazione con IA è terminata il 5 dicembre e i siti ospitati, compresi quelli su domini personalizzati, vanno offline alla chiusura della piattaforma. Fino al 31 dicembre può ancora esportare il suo codice.</p>
+<p>Rocket.new chiude il 31 dicembre 2026. Ha chiesto ai suoi utenti di scaricare codice e dati entro quella data e non vende più nuovi piani. Fino al 31 dicembre può ancora esportare il suo codice, ma non dia per scontato che la sua app resti online su Rocket.new dopo quella data.</p>
 </div>
 </details>
 <details class="group border border-gray-200 rounded-lg bg-white overflow-hidden">

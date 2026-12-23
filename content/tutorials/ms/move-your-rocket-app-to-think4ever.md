@@ -13,7 +13,7 @@ hideThumbnail: true
 <section>
 <h2 class="text-2xl font-bold text-gray-900 mb-4">Gambaran Keseluruhan</h2>
 
-<p class="mt-4">Rocket.new akan ditutup pada 31 Dis 2026. Pembinaan AInya tamat pada 5 Dis, dan laman yang dihoskan, termasuk laman pada domain tersuai, akan luar talian apabila platform ditutup. Sehingga 31 Dis Anda masih boleh mengeksport kod. Jika Anda membina aplikasi di Rocket, ia memerlukan rumah baharu sebelum itu.</p>
+<p class="mt-4">Rocket.new akan ditutup pada 31 Dis 2026. Rocket telah meminta penggunanya memuat turun kod dan data mereka sebelum tarikh itu dan tidak lagi menjual pelan baharu (<a href="https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">TechCrunch</a>). Jangan harap aplikasi Anda kekal dalam talian di Rocket selepas 31 Dis. Jika Anda membina aplikasi di Rocket, ia memerlukan rumah baharu sebelum itu.</p>
 
 <p class="mt-4">Think4Ever mengambil kod yang sudah Anda miliki dan meletakkannya kembali dalam talian, biasanya dalam satu hingga dua minit. Tiada apa dijana semula dari awal: <strong>Anda membawa kod, menekan Publish, dan aplikasi Anda berjalan pada alamat barunya dengan HTTPS</strong>. Jika aplikasi Anda menyimpan datanya dalam Supabase, ia kekal dalam projek Supabase milik Anda sendiri dan terus berfungsi dengan data yang sama.</p>
 
@@ -42,7 +42,7 @@ hideThumbnail: true
 <li><strong>Repositori GitHub</strong>, jika Anda menghidupkan penyegerakan GitHub dalam Rocket. Repositori awam atau peribadi kedua-duanya berfungsi.</li>
 </ul>
 
-<p class="mt-4">Kedua-duanya kekal tersedia dalam Rocket sehingga 31 Dis. Jika boleh, gunakan penyegerakan GitHub: ZIP daripada Rocket boleh terlepas sebahagian persediaan pangkalan data, dan fail yang Anda muat naik mesti .zip. Jika ada yang tiada, Think4Ever memberitahu apa dan, apabila boleh dibetulkan, mencadangkan caranya. Di Rocket, muat turun kod dan penyegerakan GitHub ialah ciri pelan berbayar. Jika Anda menggunakan pelan percuma Rocket dan tidak boleh mengeksport, ikut <strong>Laluan 3</strong> dan huraikan aplikasi Anda sebaliknya.</p>
+<p class="mt-4">Gunakan salah satunya sebelum 31 Dis. Jika boleh, gunakan penyegerakan GitHub: ZIP daripada Rocket boleh terlepas sebahagian persediaan pangkalan data, dan fail yang Anda muat naik mesti .zip. Jika ada yang tiada, Think4Ever memberitahu apa dan, apabila boleh dibetulkan, mencadangkan caranya. Di Rocket, muat turun kod dan penyegerakan GitHub ialah ciri pelan berbayar. Jika Anda menggunakan pelan percuma Rocket dan tidak boleh mengeksport, ikut <strong>Laluan 3</strong> dan huraikan aplikasi Anda sebaliknya.</p>
 
 <p class="mt-4">Jika aplikasi Anda menggunakan Supabase, Anda tidak mengeksport apa-apa daripada pangkalan data. Pangkalan data, pengguna dan fail Anda sudah berada dalam projek Supabase milik Anda sendiri, dan aplikasi menyambung kepadanya semula daripada Think4Ever.</p>
 
@@ -441,7 +441,7 @@ hideThumbnail: true
 </span>
 </summary>
 <div class="p-4 text-gray-600 border-t border-gray-100">
-<p>Pembinaan AI Rocket tamat pada 5 Dis, tetapi muat turun kod dan penyegerakan GitHub kekal terbuka sehingga 31 Dis. Keluarkan kod Anda sekarang, walaupun Anda memindahkannya kemudian.</p>
+<p>Rocket telah meminta penggunanya memuat turun kod dan data mereka sebelum 31 Dis. Keluarkan kod Anda sekarang, walaupun Anda memindahkannya kemudian.</p>
 </div>
 </details>
 
@@ -581,7 +581,7 @@ hideThumbnail: true
 </span>
 </summary>
 <div class="p-4 text-gray-600 border-t border-gray-100">
-<p>Rocket.new ditutup pada 31 Dis 2026. Pembinaan AInya tamat pada 5 Dis, dan laman yang dihoskan, termasuk laman pada domain tersuai, akan luar talian apabila platform ditutup. Sehingga 31 Dis Anda masih boleh mengeksport kod.</p>
+<p>Rocket.new ditutup pada 31 Dis 2026. Rocket telah meminta penggunanya memuat turun kod dan data mereka sebelum tarikh itu dan tidak lagi menjual pelan baharu. Sehingga 31 Dis Anda masih boleh mengeksport kod, tetapi jangan harap aplikasi Anda kekal dalam talian di Rocket selepas tarikh itu.</p>
 </div>
 </details>
 <details class="group border border-gray-200 rounded-lg bg-white overflow-hidden">

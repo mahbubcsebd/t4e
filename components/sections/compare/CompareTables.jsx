@@ -6,7 +6,7 @@ import { VERIFIED_ISO } from "@/lib/compare";
 import { fillDate } from "./fill";
 
 const TECHCRUNCH_URL =
-  "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/";
+  "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/";
 const CELL = "px-4 py-3 align-top text-sm leading-snug border-t border-border/60";
 const HEAD = "px-4 py-3 text-start text-xs font-bold uppercase tracking-wider";
 

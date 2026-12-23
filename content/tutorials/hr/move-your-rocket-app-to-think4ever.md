@@ -13,7 +13,7 @@ hideThumbnail: true
 <section>
 <h2 class="text-2xl font-bold text-gray-900 mb-4">Pregled</h2>
 
-<p class="mt-4">Rocket.new se zatvara 31. prosinca 2026. Njegova AI izgradnja završila je 5. prosinca, a hostirane stranice, uključujući one na vlastitim domenama, prestaju raditi kad se platforma zatvori. Do 31. prosinca još možete izvesti svoj kod. Ako ste aplikaciju izradili na Rocketu, prije toga treba joj novi dom.</p>
+<p class="mt-4">Rocket.new se zatvara 31. prosinca 2026. Zamolio je korisnike da prije tog datuma preuzmu svoj kod i podatke i više ne prodaje nove planove (<a href="https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">TechCrunch</a>). Ne računajte na to da će vaša aplikacija nakon 31. prosinca i dalje biti online na Rocketu. Ako ste aplikaciju izradili na Rocketu, prije toga treba joj novi dom.</p>
 
 <p class="mt-4">Think4Ever uzima kod koji već imate i vraća ga na mrežu, obično za jednu do dvije minute. Ništa se ne generira ispočetka: <strong>donesete kod, pritisnete Publish i vaša aplikacija radi na novoj adresi s HTTPS-om</strong>. Ako vaša aplikacija čuva podatke u Supabaseu, oni ostaju u vašem vlastitom Supabase projektu i aplikacija nastavlja raditi s istim podacima.</p>
 
@@ -42,7 +42,7 @@ hideThumbnail: true
 <li><strong>GitHub repozitorij</strong>, ako ste u Rocketu uključili GitHub sinkronizaciju. Radi i javni i privatni repozitorij.</li>
 </ul>
 
-<p class="mt-4">Oba ostaju dostupna u Rocketu do 31. prosinca. Ako možete, koristite GitHub sinkronizaciju: ZIP iz Rocketa može propustiti dio postavki baze podataka, a datoteka koju učitavate mora biti .zip. Ako nešto nedostaje, Think4Ever kaže što, a kad se može popraviti, predlaže kako. Na Rocketu su preuzimanje koda i GitHub sinkronizacija značajke plaćenih planova. Ako ste bili na Rocketovu besplatnom planu i ne možete izvesti, slijedite <strong>Put 3</strong> i opišite svoju aplikaciju.</p>
+<p class="mt-4">Iskoristite jedno od njih prije 31. prosinca. Ako možete, koristite GitHub sinkronizaciju: ZIP iz Rocketa može propustiti dio postavki baze podataka, a datoteka koju učitavate mora biti .zip. Ako nešto nedostaje, Think4Ever kaže što, a kad se može popraviti, predlaže kako. Na Rocketu su preuzimanje koda i GitHub sinkronizacija značajke plaćenih planova. Ako ste bili na Rocketovu besplatnom planu i ne možete izvesti, slijedite <strong>Put 3</strong> i opišite svoju aplikaciju.</p>
 
 <p class="mt-4">Ako vaša aplikacija koristi Supabase, iz baze podataka ne izvozite ništa. Baza podataka, vaši korisnici i vaše datoteke već su u vašem vlastitom Supabase projektu, a aplikacija se na njega ponovno povezuje s Think4Evera.</p>
 
@@ -441,7 +441,7 @@ hideThumbnail: true
 </span>
 </summary>
 <div class="p-4 text-gray-600 border-t border-gray-100">
-<p>Rocketova AI izgradnja završila je 5. prosinca, ali preuzimanje koda i GitHub sinkronizacija ostaju otvoreni do 31. prosinca. Izvadite svoj kod odmah, čak i ako ga preselite kasnije.</p>
+<p>Rocket je zamolio korisnike da prije 31. prosinca preuzmu svoj kod i podatke. Izvadite svoj kod odmah, čak i ako ga preselite kasnije.</p>
 </div>
 </details>
 
@@ -581,7 +581,7 @@ hideThumbnail: true
 </span>
 </summary>
 <div class="p-4 text-gray-600 border-t border-gray-100">
-<p>Rocket.new se zatvara 31. prosinca 2026. Njegova AI izgradnja završila je 5. prosinca, a hostirane stranice, uključujući one na vlastitim domenama, prestaju raditi kad se platforma zatvori. Do 31. prosinca još možete izvesti svoj kod.</p>
+<p>Rocket.new se zatvara 31. prosinca 2026. Zamolio je korisnike da prije tog datuma preuzmu svoj kod i podatke i više ne prodaje nove planove. Do 31. prosinca još možete izvesti svoj kod, ali ne računajte na to da će vaša aplikacija nakon toga i dalje biti online na Rocketu.</p>
 </div>
 </details>
 <details class="group border border-gray-200 rounded-lg bg-white overflow-hidden">

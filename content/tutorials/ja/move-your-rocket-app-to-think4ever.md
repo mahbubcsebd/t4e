@@ -12,7 +12,7 @@ hideThumbnail: true
 <section>
 <h2 class="text-2xl font-bold text-gray-900 mb-4">概要</h2>
 
-<p class="mt-4">Rocket.newは2026年12月31日にサービスを終了します。AIによる構築機能は12月5日に終了し、独自ドメインのサイトを含むホスティング中のすべてのサイトがプラットフォーム閉鎖とともにオフラインになります。12月31日まではコードのエクスポートが可能です。Rocket上でアプリを構築した場合は、それまでに新しい移行先が必要です。</p>
+<p class="mt-4">Rocket.newは2026年12月31日にサービスを終了します。Rocketはユーザーに対し、それまでにコードとデータをダウンロードするよう案内しており、新規プランの販売も停止しています（<a href="https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">TechCrunch</a>）。12月31日以降もRocket上でアプリが公開され続けるとは考えないでください。Rocket上でアプリを構築した場合は、それまでに新しい移行先が必要です。</p>
 
 <p class="mt-4">Think4Everはお手元の既存のコードをそのまま取り込み、通常1〜2分で再びオンライン公開できます。一から生成し直す必要はありません：<strong>コードを取り込んでPublishを押すだけで、HTTPS付きの新しいアドレスでアプリが稼働します。</strong> アプリのデータがSupabaseにある場合は、あなた自身のSupabaseプロジェクト内にデータを残したまま、そのまま同じデータで動作し続けます。</p>
 
@@ -41,7 +41,7 @@ hideThumbnail: true
 <li>RocketでGitHub連携をオンにしていた場合の<strong>GitHubリポジトリ</strong>（パブリック・プライベート両方に対応）</li>
 </ul>
 
-<p class="mt-4">いずれも12月31日までRocket側で利用可能です。可能であればGitHub連携をご利用ください。Rocketから出力したZIPにはデータベース設定の一部が欠けている場合があり、またアップロードできるファイル形式は.zipである必要があります。不足点がある場合はThink4Everが何が足りないかを知らせ、修正可能な場合は対処法も案内します。なおRocketでは、コードのダウンロードとGitHub連携は有料プランの機能です。Rocketの無料プランでエクスポートできない場合は、<strong>パス3</strong>に沿ってアプリの概要を説明してください。</p>
+<p class="mt-4">12月31日までに、いずれかの方法でコードを取り出してください。可能であればGitHub連携をご利用ください。Rocketから出力したZIPにはデータベース設定の一部が欠けている場合があり、またアップロードできるファイル形式は.zipである必要があります。不足点がある場合はThink4Everが何が足りないかを知らせ、修正可能な場合は対処法も案内します。なおRocketでは、コードのダウンロードとGitHub連携は有料プランの機能です。Rocketの無料プランでエクスポートできない場合は、<strong>パス3</strong>に沿ってアプリの概要を説明してください。</p>
 
 <p class="mt-4">アプリでSupabaseを利用している場合、データベースから何もエクスポートする必要はありません。データベース、ユーザー、ファイルはすでにあなた自身のSupabaseプロジェクト内に存在するため、Think4Everから再接続するだけでそのまま利用できます。</p>
 
@@ -440,7 +440,7 @@ hideThumbnail: true
 </span>
 </summary>
 <div class="p-4 text-gray-600 border-t border-gray-100">
-<p>RocketのAI構築機能は12月5日に終了しましたが、コードのダウンロードとGitHub連携は12月31日まで利用できます。実際の移行が後になっても、コードだけは今すぐ取り出しておきましょう。</p>
+<p>Rocketはユーザーに対し、12月31日までにコードとデータをダウンロードするよう案内しています。実際の移行が後になっても、コードだけは今すぐ取り出しておきましょう。</p>
 </div>
 </details>
 
@@ -580,7 +580,7 @@ hideThumbnail: true
 </span>
 </summary>
 <div class="p-4 text-gray-600 border-t border-gray-100">
-<p>Rocket.newは2026年12月31日に終了します。AI構築機能は12月5日に終了し、独自ドメインのサイトを含むホスティングサイトもプラットフォーム終了に伴いオフラインになります。12月31日まではコードのエクスポートが可能です。</p>
+<p>Rocket.newは2026年12月31日に終了します。Rocketはユーザーに対し、それまでにコードとデータをダウンロードするよう案内しており、新規プランの販売も停止しています。12月31日まではコードのエクスポートが可能ですが、それ以降もRocket上でアプリが公開され続けるとは考えないでください。</p>
 </div>
 </details>
 <details class="group border border-gray-200 rounded-lg bg-white overflow-hidden">

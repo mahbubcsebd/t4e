@@ -13,7 +13,7 @@ hideThumbnail: true
 <section>
 <h2 class="text-2xl font-bold text-gray-900 mb-4">Overview</h2>
 
-<p class="mt-4">Rocket.new is closing on Dec 31, 2026. Its AI building ended on Dec 5, and hosted sites, including sites on custom domains, go offline when the platform closes. Until Dec 31 you can still export your code. If you built an app on Rocket, it needs a new home before then.</p>
+<p class="mt-4">Rocket.new is closing on Dec 31, 2026. It has told its users to download their code and data before that date and has stopped selling new plans (<a href="https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">TechCrunch</a>). Don't count on your app staying online on Rocket after Dec 31. If you built an app on Rocket, it needs a new home before then.</p>
 
 <p class="mt-4">Think4Ever takes the code you already have and puts it back online, usually in one to two minutes. Nothing is regenerated from scratch: <strong>you bring your code, press Publish, and your app runs at its new address with HTTPS</strong>. If your app keeps its data in Supabase, it stays in your own Supabase project and keeps working with the same data.</p>
 
@@ -42,7 +42,7 @@ hideThumbnail: true
 <li><strong>A GitHub repository</strong>, if you turned on GitHub sync in Rocket. A public or a private repository both work.</li>
 </ul>
 
-<p class="mt-4">Both stay available in Rocket until Dec 31. If you can, use GitHub sync: a ZIP from Rocket can miss part of the database setup, and the file you upload must be a .zip. If something is missing, Think4Ever tells you what and, when it can be fixed, suggests how. On Rocket, code download and GitHub sync are paid-plan features. If you were on Rocket's free plan and cannot export, follow <strong>Path 3</strong> and describe your app instead.</p>
+<p class="mt-4">Use either one before Dec 31. If you can, use GitHub sync: a ZIP from Rocket can miss part of the database setup, and the file you upload must be a .zip. If something is missing, Think4Ever tells you what and, when it can be fixed, suggests how. On Rocket, code download and GitHub sync are paid-plan features. If you were on Rocket's free plan and cannot export, follow <strong>Path 3</strong> and describe your app instead.</p>
 
 <p class="mt-4">If your app uses Supabase, you don't export anything from the database. The database, your users and your files are already in your own Supabase project, and the app connects to it again from Think4Ever.</p>
 
@@ -441,7 +441,7 @@ hideThumbnail: true
 </span>
 </summary>
 <div class="p-4 text-gray-600 border-t border-gray-100">
-<p>Rocket's AI building ended on Dec 5, but code download and GitHub sync stay open until Dec 31. Get your code out now, even if you move it later.</p>
+<p>Rocket has asked its users to download their code and data before Dec 31. Get your code out now, even if you move it later.</p>
 </div>
 </details>
 
@@ -581,7 +581,7 @@ hideThumbnail: true
 </span>
 </summary>
 <div class="p-4 text-gray-600 border-t border-gray-100">
-<p>Rocket.new closes on Dec 31, 2026. Its AI building ended on Dec 5, and hosted sites, including sites on custom domains, go offline when the platform closes. Until Dec 31 you can still export your code.</p>
+<p>Rocket.new closes on Dec 31, 2026. It has told its users to download their code and data before that date and has stopped selling new plans. Until Dec 31 you can still export your code; don't count on your app staying online on Rocket after that date.</p>
 </div>
 </details>
 <details class="group border border-gray-200 rounded-lg bg-white overflow-hidden">

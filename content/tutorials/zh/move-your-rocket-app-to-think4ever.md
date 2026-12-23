@@ -12,7 +12,7 @@ hideThumbnail: true
 <section>
 <h2 class="text-2xl font-bold text-gray-900 mb-4">概述</h2>
 
-<p class="mt-4">Rocket.new 将于 2026 年 12 月 31 日关闭。它的 AI 构建功能已于 12 月 5 日终止，平台关闭时，托管的网站（包括使用自定义域名的网站）都将下线。在 12 月 31 日之前，您仍然可以导出代码。如果您在 Rocket 上构建了应用，就需要在那之前为它找一个新的归宿。</p>
+<p class="mt-4">Rocket.new 将于 2026 年 12 月 31 日关闭。它已要求用户在此日期前下载自己的代码和数据，并已停止销售新套餐（<a href="https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">TechCrunch</a>）。不要指望 12 月 31 日之后您的应用还能在 Rocket 上继续在线。如果您在 Rocket 上构建了应用，就需要在那之前为它找一个新的归宿。</p>
 
 <p class="mt-4">Think4Ever 接收您已有的代码，并让它重新上线，通常只需一到两分钟。没有任何内容是从头重新生成的：<strong>您带来代码，点击 Publish，您的应用就会在新的地址上以 HTTPS 运行</strong>。如果您的应用把数据保存在 Supabase，数据会继续留在您自己的 Supabase 项目中，并继续使用相同的数据运行。</p>
 
@@ -41,7 +41,7 @@ hideThumbnail: true
 <li><strong>GitHub 代码仓库</strong>，如果您在 Rocket 中开启了 GitHub 同步。公开或私有的代码仓库均可。</li>
 </ul>
 
-<p class="mt-4">两者在 12 月 31 日之前都可以在 Rocket 中使用。如有可能，请使用 GitHub 同步：来自 Rocket 的 ZIP 可能缺少部分数据库设置，并且您上传的文件必须是 .zip。如果有缺失，Think4Ever 会告诉您缺了什么，并在可以修复时建议如何修复。在 Rocket 上，代码下载和 GitHub 同步属于付费套餐功能。如果您使用的是 Rocket 的免费套餐而无法导出，请按照<strong>路径 3</strong>，改为描述您的应用。</p>
+<p class="mt-4">请在 12 月 31 日之前使用其中一种方式。如有可能，请使用 GitHub 同步：来自 Rocket 的 ZIP 可能缺少部分数据库设置，并且您上传的文件必须是 .zip。如果有缺失，Think4Ever 会告诉您缺了什么，并在可以修复时建议如何修复。在 Rocket 上，代码下载和 GitHub 同步属于付费套餐功能。如果您使用的是 Rocket 的免费套餐而无法导出，请按照<strong>路径 3</strong>，改为描述您的应用。</p>
 
 <p class="mt-4">如果您的应用使用 Supabase，您无需从数据库导出任何内容。数据库、您的用户和您的文件都已在您自己的 Supabase 项目中，应用会从 Think4Ever 重新连接到它。</p>
 
@@ -440,7 +440,7 @@ hideThumbnail: true
 </span>
 </summary>
 <div class="p-4 text-gray-600 border-t border-gray-100">
-<p>Rocket 的 AI 构建功能已于 12 月 5 日终止，但代码下载和 GitHub 同步在 12 月 31 日之前仍然开放。请现在就导出代码，即使您之后才迁移。</p>
+<p>Rocket 已要求用户在 12 月 31 日之前下载自己的代码和数据。请现在就导出代码，即使您之后才迁移。</p>
 </div>
 </details>
 
@@ -580,7 +580,7 @@ hideThumbnail: true
 </span>
 </summary>
 <div class="p-4 text-gray-600 border-t border-gray-100">
-<p>Rocket.new 将于 2026 年 12 月 31 日关闭。它的 AI 构建功能已于 12 月 5 日终止，平台关闭时，托管的网站（包括使用自定义域名的网站）都将下线。在 12 月 31 日之前，您仍然可以导出代码。</p>
+<p>Rocket.new 将于 2026 年 12 月 31 日关闭。它已要求用户在此日期前下载自己的代码和数据，并已停止销售新套餐。在 12 月 31 日之前，您仍然可以导出代码，但不要指望此后您的应用还能在 Rocket 上继续在线。</p>
 </div>
 </details>
 <details class="group border border-gray-200 rounded-lg bg-white overflow-hidden">
