@@ -1292,7 +1292,23 @@
     "reviewTitle": "Đưa các yêu cầu của quý vị tới đội ngũ chúng tôi.",
     "reviewDesc": "Trao đổi về quyền truy cập kho lưu trữ, nhà cung cấp mô hình, xử lý dữ liệu, cấu trúc triển khai và kỳ vọng hỗ trợ trước khi triển khai diện rộng.",
     "ctaTitle": "Cần đánh giá Think4Ever?",
-    "ctaSubtitle": "Hãy chia sẻ các yêu cầu về triển khai, mô hình và quản trị với đội ngũ của chúng tôi."
+    "ctaSubtitle": "Hãy chia sẻ các yêu cầu về triển khai, mô hình và quản trị với đội ngũ của chúng tôi.",
+    "dataEyebrow": "Xử lý dữ liệu",
+    "dataTitle": "Cách mã nguồn và dữ liệu của khách hàng được xử lý.",
+    "dataItems": [
+      {
+        "q": "Dữ liệu khách hàng được mã hóa như thế nào?",
+        "a": "Dữ liệu khách hàng được mã hóa. Vì lý do bảo mật, chúng tôi không công bố chi tiết cấu hình mã hóa của mình."
+      },
+      {
+        "q": "Mã nguồn và dữ liệu khách hàng được lưu trữ ở đâu?",
+        "a": "Mã nguồn và dữ liệu khách hàng được lưu trong các trung tâm dữ liệu của AWS, tại khu vực của máy chủ mà quý vị chọn. Think4Ever có máy chủ ở nhiều khu vực."
+      },
+      {
+        "q": "Mã nguồn của khách hàng có được dùng để huấn luyện mô hình AI không?",
+        "a": "Think4Ever không chia sẻ mã nguồn hay dữ liệu của khách hàng với bên thứ ba để huấn luyện AI. Để tạo mã, các câu lệnh và đoạn mã cần thiết được gửi đến nhà cung cấp mô hình AI mà quý vị sử dụng; cách nhà cung cấp đó xử lý chúng tuân theo điều khoản riêng của họ."
+      }
+    ]
   },
   "registerPage": {
     "metaTitle": "Tạo tài khoản của quý vị — Think4Ever",

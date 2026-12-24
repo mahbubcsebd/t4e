@@ -1292,7 +1292,23 @@
     "reviewTitle": "Bring your requirements to the team.",
     "reviewDesc": "Discuss repository access, model providers, data handling, deployment topology and support expectations before rollout.",
     "ctaTitle": "Need to evaluate Think4Ever?",
-    "ctaSubtitle": "Bring your deployment, model and governance requirements to the team."
+    "ctaSubtitle": "Bring your deployment, model and governance requirements to the team.",
+    "dataEyebrow": "Data handling",
+    "dataTitle": "How customer code and data are handled.",
+    "dataItems": [
+      {
+        "q": "How is customer data encrypted?",
+        "a": "Customer data is encrypted. For security reasons, we do not publish the details of our encryption setup."
+      },
+      {
+        "q": "Where are customer code and data hosted?",
+        "a": "Customer code and data are stored in AWS data centers, in the region of the server you select. Think4Ever has servers in several regions."
+      },
+      {
+        "q": "Is customer code used to train AI models?",
+        "a": "Think4Ever does not share customer code or data with third parties for AI training. To generate code, the relevant prompts and code are sent to the AI model provider you use; that provider's own terms govern how it handles them."
+      }
+    ]
   },
   "registerPage": {
     "metaTitle": "Create Your Account — Think4Ever",

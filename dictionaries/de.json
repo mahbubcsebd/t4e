@@ -1292,7 +1292,23 @@
     "reviewTitle": "Bringen Sie Ihre Anforderungen ins Teamgespräch.",
     "reviewDesc": "Besprechen Sie Repository-Zugriff, Modellanbieter, Datenverarbeitung, Deployment-Topologie und Support-Erwartungen vor dem Rollout.",
     "ctaTitle": "Möchten Sie Think4Ever evaluieren?",
-    "ctaSubtitle": "Sprechen Sie mit unserem Team über Ihre Deployment-, Modell- und Governance-Anforderungen."
+    "ctaSubtitle": "Sprechen Sie mit unserem Team über Ihre Deployment-, Modell- und Governance-Anforderungen.",
+    "dataEyebrow": "Umgang mit Daten",
+    "dataTitle": "So werden Code und Daten von Kunden behandelt.",
+    "dataItems": [
+      {
+        "q": "Wie werden Kundendaten verschlüsselt?",
+        "a": "Kundendaten werden verschlüsselt. Aus Sicherheitsgründen veröffentlichen wir keine Details zu unserer Verschlüsselung."
+      },
+      {
+        "q": "Wo werden Code und Daten von Kunden gehostet?",
+        "a": "Code und Daten von Kunden werden in AWS-Rechenzentren gespeichert, in der Region des Servers, den Sie wählen. Think4Ever hat Server in mehreren Regionen."
+      },
+      {
+        "q": "Wird Kundencode zum Training von KI-Modellen verwendet?",
+        "a": "Think4Ever gibt Code oder Daten von Kunden nicht zum KI-Training an Dritte weiter. Um Code zu erzeugen, werden die nötigen Prompts und der relevante Code an den Anbieter des KI-Modells gesendet, das Sie nutzen; wie dieser damit umgeht, regeln seine eigenen Bedingungen."
+      }
+    ]
   },
   "registerPage": {
     "metaTitle": "Konto erstellen — Think4Ever",

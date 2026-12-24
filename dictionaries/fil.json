@@ -1292,7 +1292,23 @@
     "reviewTitle": "Dalhin ang mga kinakailangan mo sa team.",
     "reviewDesc": "Pag-usapan ang access sa repository, mga model provider, paghawak ng data, topolohiya ng deployment at inaasahang suporta bago ang rollout.",
     "ctaTitle": "Kailangan mo bang suriin ang Think4Ever?",
-    "ctaSubtitle": "Dalhin sa team ang mga kinakailangan mo sa deployment, model at governance."
+    "ctaSubtitle": "Dalhin sa team ang mga kinakailangan mo sa deployment, model at governance.",
+    "dataEyebrow": "Pangangasiwa ng data",
+    "dataTitle": "Paano pinangangasiwaan ang code at data ng mga customer.",
+    "dataItems": [
+      {
+        "q": "Paano naka-encrypt ang data ng mga customer?",
+        "a": "Naka-encrypt ang data ng mga customer. Para sa seguridad, hindi namin inilalathala ang mga detalye ng aming encryption setup."
+      },
+      {
+        "q": "Saan naka-host ang code at data ng mga customer?",
+        "a": "Naka-store ang code at data ng mga customer sa mga data center ng AWS, sa rehiyon ng server na pipiliin mo. May mga server ang Think4Ever sa ilang rehiyon."
+      },
+      {
+        "q": "Ginagamit ba ang code ng mga customer para mag-train ng mga AI model?",
+        "a": "Hindi ibinabahagi ng Think4Ever ang code o data ng mga customer sa mga third party para sa AI training. Para gumawa ng code, ipinapadala ang mga kaugnay na prompt at code sa AI model provider na ginagamit mo; ang sariling mga tuntunin ng provider na iyon ang namamahala kung paano nito hinahawakan ang mga ito."
+      }
+    ]
   },
   "registerPage": {
     "metaTitle": "Gumawa ng Account Mo — Think4Ever",

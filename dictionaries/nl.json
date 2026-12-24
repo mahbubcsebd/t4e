@@ -1292,7 +1292,23 @@
     "reviewTitle": "Bespreek uw eisen met ons team.",
     "reviewDesc": "Bespreek toegang, modelaanbieders, gegevensverwerking, uitroltopologie en ondersteuning vóór invoering.",
     "ctaTitle": "Wilt u Think4Ever evalueren?",
-    "ctaSubtitle": "Leg uw eisen rond uitrol, modellen en governance voor aan ons team."
+    "ctaSubtitle": "Leg uw eisen rond uitrol, modellen en governance voor aan ons team.",
+    "dataEyebrow": "Omgang met gegevens",
+    "dataTitle": "Zo gaan we om met de code en gegevens van klanten.",
+    "dataItems": [
+      {
+        "q": "Hoe worden klantgegevens versleuteld?",
+        "a": "Klantgegevens zijn versleuteld. Om veiligheidsredenen publiceren we de details van onze versleuteling niet."
+      },
+      {
+        "q": "Waar worden de code en gegevens van klanten gehost?",
+        "a": "De code en gegevens van klanten worden opgeslagen in AWS-datacenters, in de regio van de server die u kiest. Think4Ever heeft servers in meerdere regio's."
+      },
+      {
+        "q": "Wordt klantcode gebruikt om AI-modellen te trainen?",
+        "a": "Think4Ever deelt de code of gegevens van klanten niet met derden voor AI-training. Om code te genereren worden de benodigde prompts en code naar de aanbieder van het AI-model dat u gebruikt gestuurd; hoe die ermee omgaat, valt onder de eigen voorwaarden van die aanbieder."
+      }
+    ]
   },
   "registerPage": {
     "metaTitle": "Account aanmaken — Think4Ever",

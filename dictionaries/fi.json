@@ -1150,7 +1150,23 @@
     "reviewTitle": "Tuo vaatimukset tiimin arvioitavaksi.",
     "reviewDesc": "Keskustele tietovarastopääsystä, mallitoimittajista, tietojen käsittelystä, käyttöönottotopologiasta ja tukiodotuksista ennen käyttöönottoa.",
     "ctaTitle": "Tarvitseeko Think4Everiä arvioida?",
-    "ctaSubtitle": "Tuo käyttöönotto-, malli- ja hallintavaatimuksenne tiimillemme."
+    "ctaSubtitle": "Tuo käyttöönotto-, malli- ja hallintavaatimuksenne tiimillemme.",
+    "dataEyebrow": "Tietojen käsittely",
+    "dataTitle": "Näin asiakkaiden koodia ja tietoja käsitellään.",
+    "dataItems": [
+      {
+        "q": "Miten asiakkaiden tiedot salataan?",
+        "a": "Asiakkaiden tiedot ovat salattuja. Turvallisuussyistä emme julkaise salausratkaisumme yksityiskohtia."
+      },
+      {
+        "q": "Missä asiakkaiden koodia ja tietoja säilytetään?",
+        "a": "Asiakkaiden koodi ja tiedot tallennetaan AWS:n datakeskuksiin sen palvelimen alueelle, jonka valitsette. Think4Everillä on palvelimia useilla alueilla."
+      },
+      {
+        "q": "Käytetäänkö asiakkaiden koodia tekoälymallien kouluttamiseen?",
+        "a": "Think4Ever ei jaa asiakkaiden koodia tai tietoja kolmansille osapuolille tekoälyn koulutusta varten. Koodin tuottamiseksi tarvittavat kehotteet ja koodi lähetetään käyttämänne tekoälymallin tarjoajalle; niiden käsittelyä säätelevät tarjoajan omat ehdot."
+      }
+    ]
   },
   "registerPage": {
     "metaTitle": "Luo tili — Think4Ever",

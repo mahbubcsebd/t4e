@@ -1292,7 +1292,23 @@
     "reviewTitle": "Bawa kebutuhan Anda kepada tim kami.",
     "reviewDesc": "Diskusikan akses repositori, penyedia model, pengelolaan data, topologi deployment, dan ekspektasi dukungan sebelum peluncuran.",
     "ctaTitle": "Perlu mengevaluasi Think4Ever?",
-    "ctaSubtitle": "Sampaikan kebutuhan deployment, model, dan tata kelola Anda kepada tim kami."
+    "ctaSubtitle": "Sampaikan kebutuhan deployment, model, dan tata kelola Anda kepada tim kami.",
+    "dataEyebrow": "Penanganan data",
+    "dataTitle": "Cara kode dan data pelanggan ditangani.",
+    "dataItems": [
+      {
+        "q": "Bagaimana data pelanggan dienkripsi?",
+        "a": "Data pelanggan dienkripsi. Demi keamanan, kami tidak memublikasikan detail pengaturan enkripsi kami."
+      },
+      {
+        "q": "Di mana kode dan data pelanggan di-hosting?",
+        "a": "Kode dan data pelanggan disimpan di pusat data AWS, di region server yang Anda pilih. Think4Ever memiliki server di beberapa region."
+      },
+      {
+        "q": "Apakah kode pelanggan digunakan untuk melatih model AI?",
+        "a": "Think4Ever tidak membagikan kode atau data pelanggan kepada pihak ketiga untuk pelatihan AI. Untuk menghasilkan kode, prompt dan kode yang relevan dikirim ke penyedia model AI yang Anda gunakan; cara penyedia itu menanganinya diatur oleh ketentuannya sendiri."
+      }
+    ]
   },
   "registerPage": {
     "metaTitle": "Buat Akun Anda — Think4Ever",

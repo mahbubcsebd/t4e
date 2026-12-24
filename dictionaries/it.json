@@ -1292,7 +1292,23 @@
     "reviewTitle": "Porti i suoi requisiti al team.",
     "reviewDesc": "Discuta accesso ai repository, fornitori di modelli, gestione dei dati, topologia di deploy e aspettative di supporto prima del rilascio.",
     "ctaTitle": "Deve valutare Think4Ever?",
-    "ctaSubtitle": "Porti al team i suoi requisiti di deploy, di modelli e di governance."
+    "ctaSubtitle": "Porti al team i suoi requisiti di deploy, di modelli e di governance.",
+    "dataEyebrow": "Gestione dei dati",
+    "dataTitle": "Come vengono gestiti il codice e i dati dei clienti.",
+    "dataItems": [
+      {
+        "q": "Come vengono cifrati i dati dei clienti?",
+        "a": "I dati dei clienti sono cifrati. Per motivi di sicurezza non pubblichiamo i dettagli della nostra configurazione di cifratura."
+      },
+      {
+        "q": "Dove sono ospitati il codice e i dati dei clienti?",
+        "a": "Il codice e i dati dei clienti sono conservati in data center AWS, nella regione del server che sceglie. Think4Ever dispone di server in diverse regioni."
+      },
+      {
+        "q": "Il codice dei clienti viene usato per addestrare modelli di IA?",
+        "a": "Think4Ever non condivide il codice né i dati dei clienti con terze parti per l'addestramento dell'IA. Per generare codice, i prompt e il codice necessari vengono inviati al fornitore del modello di IA che utilizza; il modo in cui li tratta è regolato dalle condizioni di quel fornitore."
+      }
+    ]
   },
   "registerPage": {
     "metaTitle": "Crei il suo account: Think4Ever",

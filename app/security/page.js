@@ -4,6 +4,7 @@ import Footer from "@/components/layout/Footer";
 import SecurityHero from "@/components/sections/security/SecurityHero";
 import OperatingPrinciples from "@/components/sections/security/OperatingPrinciples";
 import EnterpriseEvaluation from "@/components/sections/security/EnterpriseEvaluation";
+import DataHandling from "@/components/sections/security/DataHandling";
 import CtaSection from "@/components/sections/home/CtaSection";
 import JsonLd from "@/components/JsonLd";
 import { buildPageLd } from "@/lib/pageLd";
@@ -15,11 +16,12 @@ export default async function SecurityPage({ params }) {
   const { lang = "en" } = (await params) ?? {};
   return (
     <div className="min-h-screen flex flex-col bg-white">
-      <JsonLd data={buildPageLd({ lang, dictKey: "securityPage", path: "/security/" })} />
+      <JsonLd data={buildPageLd({ lang, dictKey: "securityPage", path: "/security/", faqPath: "securityPage.dataItems" })} />
       <Header />
       <main className="flex-grow">
         <SecurityHero />
         <OperatingPrinciples />
+        <DataHandling lang={lang} />
         <EnterpriseEvaluation />
         <CtaSection />
       </main>

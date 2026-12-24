@@ -1292,7 +1292,23 @@
     "reviewTitle": "Vigye el a követelményeit a csapathoz.",
     "reviewDesc": "Beszélje meg a tárolóhozzáférést, a modellszolgáltatókat, az adatkezelést, a telepítési topológiát és a támogatási elvárásokat a bevezetés előtt.",
     "ctaTitle": "Értékelné a Think4Evert?",
-    "ctaSubtitle": "Hozza el a telepítési, modell- és irányítási követelményeit a csapathoz."
+    "ctaSubtitle": "Hozza el a telepítési, modell- és irányítási követelményeit a csapathoz.",
+    "dataEyebrow": "Adatkezelés",
+    "dataTitle": "Így kezeljük az ügyfelek kódját és adatait.",
+    "dataItems": [
+      {
+        "q": "Hogyan titkosítják az ügyfelek adatait?",
+        "a": "Az ügyfelek adatai titkosítva vannak. Biztonsági okokból titkosítási megoldásunk részleteit nem tesszük közzé."
+      },
+      {
+        "q": "Hol tárolják az ügyfelek kódját és adatait?",
+        "a": "Az ügyfelek kódja és adatai AWS-adatközpontokban vannak, az Ön által választott szerver régiójában. A Think4Ever több régióban is rendelkezik szerverekkel."
+      },
+      {
+        "q": "Felhasználják az ügyfelek kódját MI-modellek tanítására?",
+        "a": "A Think4Ever nem osztja meg az ügyfelek kódját vagy adatait harmadik féllel MI-tanítás céljából. A kód előállításához a szükséges promptok és kód az Ön által használt MI-modell szolgáltatójához kerülnek; hogy ezeket hogyan kezeli, azt a szolgáltató saját feltételei szabályozzák."
+      }
+    ]
   },
   "registerPage": {
     "metaTitle": "Fiók létrehozása – Think4Ever",

@@ -1292,7 +1292,23 @@
     "reviewTitle": "Traga seus requisitos para a nossa equipe.",
     "reviewDesc": "Converse sobre acesso a repositórios, provedores de modelos, tratamento de dados, topologia de implantação e expectativas de suporte antes da adoção.",
     "ctaTitle": "Precisa avaliar a Think4Ever?",
-    "ctaSubtitle": "Traga seus requisitos de implantação, modelos e governança para a equipe."
+    "ctaSubtitle": "Traga seus requisitos de implantação, modelos e governança para a equipe.",
+    "dataEyebrow": "Tratamento de dados",
+    "dataTitle": "Como o código e os dados dos clientes são tratados.",
+    "dataItems": [
+      {
+        "q": "Como os dados dos clientes são criptografados?",
+        "a": "Os dados dos clientes são criptografados. Por motivos de segurança, não publicamos os detalhes da nossa configuração de criptografia."
+      },
+      {
+        "q": "Onde o código e os dados dos clientes ficam hospedados?",
+        "a": "O código e os dados dos clientes ficam armazenados em data centers da AWS, na região do servidor que você escolher. A Think4Ever tem servidores em várias regiões."
+      },
+      {
+        "q": "O código dos clientes é usado para treinar modelos de IA?",
+        "a": "A Think4Ever não compartilha o código nem os dados dos clientes com terceiros para treinamento de IA. Para gerar código, os prompts e o código necessários são enviados ao provedor do modelo de IA que você usa; a forma como ele os trata é regida pelos termos desse provedor."
+      }
+    ]
   },
   "registerPage": {
     "metaTitle": "Crie Sua Conta — Think4Ever",

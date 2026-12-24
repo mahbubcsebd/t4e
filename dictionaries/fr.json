@@ -1292,7 +1292,23 @@
     "reviewTitle": "Présentez vos exigences à l'équipe.",
     "reviewDesc": "Échangez sur l'accès aux dépôts, les fournisseurs de modèles, le traitement des données, la topologie de déploiement et le support avant le déploiement.",
     "ctaTitle": "Besoin d'évaluer Think4Ever\u00A0?",
-    "ctaSubtitle": "Présentez vos exigences de déploiement, de modèles et de gouvernance à notre équipe."
+    "ctaSubtitle": "Présentez vos exigences de déploiement, de modèles et de gouvernance à notre équipe.",
+    "dataEyebrow": "Traitement des données",
+    "dataTitle": "Comment le code et les données des clients sont traités.",
+    "dataItems": [
+      {
+        "q": "Comment les données des clients sont-elles chiffrées ?",
+        "a": "Les données des clients sont chiffrées. Pour des raisons de sécurité, nous ne publions pas le détail de notre dispositif de chiffrement."
+      },
+      {
+        "q": "Où le code et les données des clients sont-ils hébergés ?",
+        "a": "Le code et les données des clients sont stockés dans des centres de données AWS, dans la région du serveur que vous choisissez. Think4Ever dispose de serveurs dans plusieurs régions."
+      },
+      {
+        "q": "Le code des clients sert-il à entraîner des modèles d'IA ?",
+        "a": "Think4Ever ne partage pas le code ni les données des clients avec des tiers pour l'entraînement de l'IA. Pour générer du code, les instructions et le code nécessaires sont envoyés au fournisseur du modèle d'IA que vous utilisez ; la façon dont il les traite relève de ses propres conditions."
+      }
+    ]
   },
   "registerPage": {
     "metaTitle": "Créer votre compte — Think4Ever",

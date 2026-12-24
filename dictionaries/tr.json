@@ -1292,7 +1292,23 @@
     "reviewTitle": "Gereksinimlerinizi ekibe iletin.",
     "reviewDesc": "Kullanıma almadan önce depo erişimini, model sağlayıcılarını, veri işlemeyi, dağıtım topolojisini ve destek beklentilerini görüşün.",
     "ctaTitle": "Think4Ever'ı değerlendirmeniz mi gerekiyor?",
-    "ctaSubtitle": "Dağıtım, model ve yönetişim gereksinimlerinizi ekibe iletin."
+    "ctaSubtitle": "Dağıtım, model ve yönetişim gereksinimlerinizi ekibe iletin.",
+    "dataEyebrow": "Veri işleme",
+    "dataTitle": "Müşteri kodu ve verileri nasıl işlenir.",
+    "dataItems": [
+      {
+        "q": "Müşteri verileri nasıl şifrelenir?",
+        "a": "Müşteri verileri şifrelenir. Güvenlik nedeniyle şifreleme yapımızın ayrıntılarını yayımlamıyoruz."
+      },
+      {
+        "q": "Müşteri kodu ve verileri nerede barındırılır?",
+        "a": "Müşteri kodu ve verileri, seçtiğiniz sunucunun bölgesindeki AWS veri merkezlerinde saklanır. Think4Ever'ın birden fazla bölgede sunucusu vardır."
+      },
+      {
+        "q": "Müşteri kodu yapay zekâ modellerini eğitmek için kullanılıyor mu?",
+        "a": "Think4Ever, müşteri kodunu veya verilerini yapay zekâ eğitimi için üçüncü taraflarla paylaşmaz. Kod üretmek için gerekli istemler ve kod, kullandığınız yapay zekâ modeli sağlayıcısına gönderilir; sağlayıcının bunları nasıl işlediği kendi koşullarına tabidir."
+      }
+    ]
   },
   "registerPage": {
     "metaTitle": "Hesabınızı Oluşturun: Think4Ever",

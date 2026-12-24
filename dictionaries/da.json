@@ -1292,7 +1292,23 @@
     "reviewTitle": "Tag dine krav med til teamet.",
     "reviewDesc": "Drøft repository-adgang, modeludbydere, datahåndtering, udrulningstopologi og supportforventninger før udrulning.",
     "ctaTitle": "Har du brug for at vurdere Think4Ever?",
-    "ctaSubtitle": "Tag dine krav til udrulning, modeller og governance med til teamet."
+    "ctaSubtitle": "Tag dine krav til udrulning, modeller og governance med til teamet.",
+    "dataEyebrow": "Datahåndtering",
+    "dataTitle": "Sådan håndteres kunders kode og data.",
+    "dataItems": [
+      {
+        "q": "Hvordan krypteres kundedata?",
+        "a": "Kundedata er krypteret. Af sikkerhedshensyn offentliggør vi ikke detaljerne i vores krypteringsopsætning."
+      },
+      {
+        "q": "Hvor hostes kunders kode og data?",
+        "a": "Kunders kode og data gemmes i AWS-datacentre i regionen for den server, du vælger. Think4Ever har servere i flere regioner."
+      },
+      {
+        "q": "Bruges kunders kode til at træne AI-modeller?",
+        "a": "Think4Ever deler ikke kunders kode eller data med tredjeparter til AI-træning. For at generere kode sendes de relevante prompts og den relevante kode til den AI-modeludbyder, du bruger; udbyderens egne vilkår afgør, hvordan den håndterer dem."
+      }
+    ]
   },
   "registerPage": {
     "metaTitle": "Opret din konto — Think4Ever",

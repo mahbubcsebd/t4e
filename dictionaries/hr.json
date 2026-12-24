@@ -1062,7 +1062,23 @@
     "reviewTitle": "Iznesite svoje zahtjeve timu.",
     "reviewDesc": "Razgovarajte o pristupu repozitoriju, pružateljima modela, obradi podataka, topologiji implementacije i očekivanjima podrške prije uvođenja.",
     "ctaTitle": "Trebate procijeniti Think4Ever?",
-    "ctaSubtitle": "Iznesite svoje zahtjeve za implementaciju, modele i upravljanje timu."
+    "ctaSubtitle": "Iznesite svoje zahtjeve za implementaciju, modele i upravljanje timu.",
+    "dataEyebrow": "Rukovanje podacima",
+    "dataTitle": "Kako se postupa s kodom i podacima korisnika.",
+    "dataItems": [
+      {
+        "q": "Kako se šifriraju podaci korisnika?",
+        "a": "Podaci korisnika su šifrirani. Iz sigurnosnih razloga ne objavljujemo pojedinosti o našem načinu šifriranja."
+      },
+      {
+        "q": "Gdje se nalaze kod i podaci korisnika?",
+        "a": "Kod i podaci korisnika pohranjuju se u AWS podatkovnim centrima, u regiji poslužitelja koji odaberete. Think4Ever ima poslužitelje u više regija."
+      },
+      {
+        "q": "Koristi li se kod korisnika za treniranje AI modela?",
+        "a": "Think4Ever ne dijeli kod ni podatke korisnika s trećim stranama za treniranje umjetne inteligencije. Za generiranje koda potrebni upiti i kod šalju se pružatelju AI modela koji koristite; način na koji s njima postupa uređuju njegovi vlastiti uvjeti."
+      }
+    ]
   },
   "registerPage": {
     "metaTitle": "Izradite svoj račun – Think4Ever",

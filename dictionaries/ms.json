@@ -1292,7 +1292,23 @@
     "reviewTitle": "Bawa keperluan Anda kepada pasukan.",
     "reviewDesc": "Bincangkan akses repositori, pembekal model, pengendalian data, topologi penempatan dan jangkaan sokongan sebelum pelancaran.",
     "ctaTitle": "Perlu menilai Think4Ever?",
-    "ctaSubtitle": "Bawa keperluan penempatan, model dan tadbir urus Anda kepada pasukan."
+    "ctaSubtitle": "Bawa keperluan penempatan, model dan tadbir urus Anda kepada pasukan.",
+    "dataEyebrow": "Pengendalian data",
+    "dataTitle": "Cara kod dan data pelanggan dikendalikan.",
+    "dataItems": [
+      {
+        "q": "Bagaimanakah data pelanggan disulitkan?",
+        "a": "Data pelanggan disulitkan. Atas sebab keselamatan, kami tidak menerbitkan butiran persediaan penyulitan kami."
+      },
+      {
+        "q": "Di manakah kod dan data pelanggan dihoskan?",
+        "a": "Kod dan data pelanggan disimpan di pusat data AWS, di rantau pelayan yang Anda pilih. Think4Ever mempunyai pelayan di beberapa rantau."
+      },
+      {
+        "q": "Adakah kod pelanggan digunakan untuk melatih model AI?",
+        "a": "Think4Ever tidak berkongsi kod atau data pelanggan dengan pihak ketiga untuk latihan AI. Untuk menjana kod, prompt dan kod yang berkaitan dihantar kepada penyedia model AI yang Anda gunakan; cara penyedia itu mengendalikannya ditentukan oleh terma penyedia itu sendiri."
+      }
+    ]
   },
   "registerPage": {
     "metaTitle": "Cipta Akaun Anda — Think4Ever",

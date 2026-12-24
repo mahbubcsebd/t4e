@@ -1292,7 +1292,23 @@
     "reviewTitle": "Aduceți-vă cerințele în fața echipei.",
     "reviewDesc": "Discutați accesul la repository, furnizorii de modele, tratarea datelor, topologia implementării și așteptările de suport înainte de lansare.",
     "ctaTitle": "Trebuie să evaluați Think4Ever?",
-    "ctaSubtitle": "Aduceți cerințele de implementare, de modele și de guvernanță în fața echipei."
+    "ctaSubtitle": "Aduceți cerințele de implementare, de modele și de guvernanță în fața echipei.",
+    "dataEyebrow": "Gestionarea datelor",
+    "dataTitle": "Cum sunt gestionate codul și datele clienților.",
+    "dataItems": [
+      {
+        "q": "Cum sunt criptate datele clienților?",
+        "a": "Datele clienților sunt criptate. Din motive de securitate, nu publicăm detaliile configurării noastre de criptare."
+      },
+      {
+        "q": "Unde sunt găzduite codul și datele clienților?",
+        "a": "Codul și datele clienților sunt stocate în centre de date AWS, în regiunea serverului pe care îl alegeți. Think4Ever are servere în mai multe regiuni."
+      },
+      {
+        "q": "Este folosit codul clienților pentru antrenarea modelelor AI?",
+        "a": "Think4Ever nu partajează codul sau datele clienților cu terți pentru antrenarea AI. Pentru a genera cod, prompturile și codul necesare sunt trimise furnizorului modelului AI pe care îl folosiți; modul în care acesta le gestionează este reglementat de propriii săi termeni."
+      }
+    ]
   },
   "registerPage": {
     "metaTitle": "Creați-vă contul — Think4Ever",
