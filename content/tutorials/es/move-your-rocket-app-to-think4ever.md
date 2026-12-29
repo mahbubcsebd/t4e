@@ -2,7 +2,7 @@
 title: 'Cómo: Mover tu aplicación de Rocket.new a Think4Ever'
 seoTitle: "Rocket.new cierra: cómo mover tu app a Think4Ever"
 date: '2026-12-03'
-description: 'Rocket.new cierra el 31 de diciembre de 2026. Exporta tu código de Rocket.new, publícalo en Think4Ever con HTTPS, conserve tus datos de Supabase y sigue construyendo.'
+description: 'Rocket.new cierra el 31 de diciembre de 2026. Exporta tu código de Rocket.new, publícalo en Think4Ever con HTTPS, conserva tus datos de Supabase y sigue construyendo.'
 seoDescription: "Rocket.new cierra el 31 de diciembre de 2026. Exporta tu código, publícalo en Think4Ever con HTTPS, conserva tus datos de Supabase y sigue construyendo."
 author: 'Sunil'
 category: 'Migración'
@@ -13,9 +13,9 @@ hideThumbnail: true
 <section>
 <h2 class="text-2xl font-bold text-gray-900 mb-4">Visión general</h2>
 
-<p class="mt-4">Rocket cierra el 31 de diciembre de 2026. Ha pedido a sus usuarios que descarguen su código y sus datos antes de esa fecha y ya no vende planes nuevos (<a href="https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">TechCrunch</a>). No cuentes con que tu aplicación siga en línea en Rocket después del 31 de diciembre. Si creaste una aplicación en Rocket, necesitas un nuevo hogar antes de esa fecha.</p>
+<p class="mt-4">Rocket cierra el 31 de diciembre de 2026. Ha pedido a sus usuarios que descarguen su código y sus datos antes de esa fecha y ya no vende planes nuevos (<a href="https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">TechCrunch</a>). No cuentes con que tu aplicación siga en línea en Rocket después del 31 de diciembre. Si creaste una aplicación en Rocket, necesita un nuevo hogar antes de esa fecha.</p>
 
-<p class="mt-4">Think4Ever toma el código que ya tiene y lo vuelve a poner en línea, normalmente en uno o dos minutos. Nada se regenera desde cero: <strong>tú traes tu código, pulsas Publish y tu aplicación funciona en tu nueva dirección con HTTPS</strong>. Si tu aplicación guarda tus datos en Supabase, estos permanecen en tu propio proyecto de Supabase y la aplicación sigue funcionando con los mismos datos.</p>
+<p class="mt-4">Think4Ever toma el código que ya tienes y lo vuelve a poner en línea, normalmente en uno o dos minutos. Nada se regenera desde cero: <strong>tú traes tu código, pulsas Publish y tu aplicación funciona en tu nueva dirección con HTTPS</strong>. Si tu aplicación guarda tus datos en Supabase, estos permanecen en tu propio proyecto de Supabase y la aplicación sigue funcionando con los mismos datos.</p>
 
 <p class="mt-4">Una vez que tu aplicación está en línea, puedes seguir construyéndola pidiéndolo con tus propias palabras. El agente desarrollador cambia el código y actualiza la aplicación en vivo, el agente probador la revisa como lo haría un visitante, y Think4Ever puede convertir tu código en un <strong>Living Blueprint (Blueprint vivo)</strong>: un mapa de cada pantalla, flujo de negocio, regla y objeto de datos de tu aplicación.</p>
 
@@ -29,7 +29,7 @@ hideThumbnail: true
 
 <p class="mt-4">Los tres caminos terminan en el mismo lugar: una aplicación en línea que puedes cambiar, probar, detener e iniciar desde una sola ventana. Esa parte se describe una sola vez, después de los tres caminos.</p>
 
-<p class="mt-4"><strong>No espera a la última semana.</strong> Exporta ahora tu código de Rocket, aunque lo mueve más adelante. Think4Ever no está afiliado a Rocket; escribimos esta guía para ayudar a quienes construyen en Rocket a mantener tus aplicaciones en funcionamiento.</p>
+<p class="mt-4"><strong>No esperes a la última semana.</strong> Exporta ahora tu código de Rocket, aunque lo muevas más adelante. Think4Ever no está afiliado a Rocket; escribimos esta guía para ayudar a quienes construyen en Rocket a mantener sus aplicaciones en funcionamiento.</p>
 </section>
 
 <section>
@@ -167,9 +167,9 @@ hideThumbnail: true
 </div>
 </figure>
 
-<p class="mt-4">Elige la organización que tiene el proyecto de tu aplicación. Supabase da acceso a una organización cada vez. Si eligió otra, la ventana se lo indica y ofrece <strong>Connect again</strong>.</p>
+<p class="mt-4">Elige la organización que tiene el proyecto de tu aplicación. Supabase da acceso a una organización cada vez. Si elegiste otra, la ventana te lo indica y ofrece <strong>Connect again</strong>.</p>
 
-<p class="mt-4">La ventana muestra ahora tu proyecto de Supabase. Tu dirección y tu clave ya están rellenadas, y las tablas de la aplicación se encuentran en tu sitio. Si la organización tiene varios proyectos de Supabase, elige el que usa esta aplicación.</p>
+<p class="mt-4">La ventana muestra ahora tu proyecto de Supabase. Su dirección y su clave ya están rellenadas, y las tablas de la aplicación se encuentran en su sitio. Si la organización tiene varios proyectos de Supabase, elige el que usa esta aplicación.</p>
 
 <figure class="my-10">
 <div class="w-full md:max-w-[600px] mx-auto overflow-hidden rounded-xl border border-gray-100 shadow-sm">
@@ -209,7 +209,7 @@ hideThumbnail: true
 <section>
 <h2 class="text-2xl font-bold text-gray-900 mb-4 mt-10">Camino 3: empezar de nuevo desde una descripción</h2>
 
-<p class="mt-4">Para quienes construyen en Rocket y no tienen código que exportar, o prefieres reconstruir tu aplicación desde cero. Tú describes la aplicación; Think4Ever la diseña, la escribe sobre Next.js y Supabase, configura tu base de datos y la pone en línea. Este ejemplo es una página de inscripción para una jornada de talleres de una empresa.</p>
+<p class="mt-4">Este camino es para ti si construiste en Rocket y no tienes código que exportar, o si prefieres reconstruir tu aplicación desde cero. Tú describes la aplicación; Think4Ever la diseña, la escribe sobre Next.js y Supabase, configura tu base de datos y la pone en línea. Este ejemplo es una página de inscripción para una jornada de talleres de una empresa.</p>
 
 <p class="mt-4"><strong>Lo que necesitas:</strong> una cuenta de Supabase con un proyecto. Basta con una gratuita. Inicia sesión una sola vez; no hay nada que copiar de ella ni SQL que ejecutar.</p>
 
@@ -425,7 +425,7 @@ hideThumbnail: true
 </div>
 </figure>
 
-<h3 class="text-xl font-bold text-gray-900 mb-3 mt-8">Entienda tu aplicación</h3>
+<h3 class="text-xl font-bold text-gray-900 mb-3 mt-8">Entiende tu aplicación</h3>
 
 <p class="mt-4">Think4Ever puede leer el código que trajiste y construir a partir de él el <strong>Living Blueprint</strong> de la aplicación: sus pantallas, flujos de negocio, datos, roles y reglas. Abre el proyecto y pulsa <strong>Analyze my codebase</strong>. A partir del blueprint también puedes obtener el diseño de cada pantalla: abre <strong>UI Designs</strong> y pulsa <strong>Build UI screens</strong>. Consulta <a href="/tutorials/turn-existing-code-into-a-living-blueprint/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">Cómo: Convertir el código existente en un Blueprint vivo</a> para un recorrido completo.</p>
 </section>
@@ -477,7 +477,7 @@ hideThumbnail: true
 </span>
 </summary>
 <div class="p-4 text-gray-600 border-t border-gray-100">
-<p>No. Rocket anunció que cerrará el 31 de diciembre de 2026, y escribimos esta guía para ayudar a quienes construyen en Rocket a trasladar tus aplicaciones.</p>
+<p>No. Rocket anunció que cerrará el 31 de diciembre de 2026, y escribimos esta guía para ayudar a quienes construyen en Rocket a trasladar sus aplicaciones.</p>
 </div>
 </details>
 
@@ -537,7 +537,7 @@ hideThumbnail: true
 </span>
 </summary>
 <div class="p-4 text-gray-600 border-t border-gray-100">
-<p>Sí. Sigue el Camino 3: describa lo que hace tu aplicación, y Think4Ever la diseña y la construye de nuevo sobre Next.js y Supabase.</p>
+<p>Sí. Sigue el Camino 3: describe lo que hace tu aplicación, y Think4Ever la diseña y la construye de nuevo sobre Next.js y Supabase.</p>
 </div>
 </details>
 
