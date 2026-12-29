@@ -72,7 +72,7 @@ Recheck still shows these open only because the live site is old. After upload, 
 - [ ] **M35** [wait Product+Marketing] "Grok Build (formerly Cursor)" — start with home, /integrations/, /design-to-code/ (+ docs mcp_cursor) in all langs; 96 titles/descriptions mention Cursor
 - [x] **M36** DONE 29 Dec (commit 8fdc2f9) joined words in headings: 13 Russian pages + Vietnamese home (e.g. "проекта,к которому", "Как этоработает", "xây dựnggì?"). Not in dictionary text → likely heading title + highlight span rendered without a space. Check heading component.
 - [x] **M37** DONE 29 Dec (commit 97ff123) "More customer stories" cards English on all 4 customer pages in 25 langs → use translated text from `lib/i18n/customers/{lang}.js`
-- [~] **M38** es DONE 29 Dec (tú; the few usted slips fixed, rest of es already tú). it + ro still mixed (it home = tú, pricing/tutorials = Lei; ro mixed) [wait Marketing to pick the form]. Old note: one address form per lang (es tú/usted on 20 of 53 pages, it, ro). Start /es/price/ title "paga por lo que usas" + H1 "que teme tocar"
+- [x] **M38** DONE 29 Dec (es tú 51bb4a1, it Lei 2e578a8, ro dvs. 81e9ce8; native review wanted; quoted AI prompts left in tú). Old note: one address form per lang (es tú/usted on 20 of 53 pages, it, ro). Start /es/price/ title "paga por lo que usas" + H1 "que teme tocar"
 - [x] **M39** DONE 29 Dec (uncommitted) seven wrong translations (exact fixes in PDF p.11):
   - pt anything tutorial "continuam acessíveis…" → "não são movidos: ficam onde seus links apontam hoje"
   - pt compare "3,000 créditos" → "3.000 créditos" (`lib/compare/pt.js`)
