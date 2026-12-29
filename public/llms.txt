@@ -1,6 +1,6 @@
 # Think4Ever
 
-> Think4Ever turns an idea or an existing codebase into a living blueprint: architecture, workflows, dependencies and business rules that people review and AI coding agents follow. Spec-driven AI development and codebase visualization, with a free plan (500 credits, no card required).
+> Think4Ever is the design-first, spec-driven AI app builder (vibe coding, done properly). It turns an idea or an existing codebase into a living blueprint: architecture, workflows, dependencies and business rules that people review and AI coding agents follow. Spec-driven AI development and codebase visualization, with a free plan (500 credits, no card required).
 
 Works with Claude Code, Codex, Cursor and other MCP-compatible coding agents through Think MCP.
 
@@ -15,7 +15,7 @@ Works with Claude Code, Codex, Cursor and other MCP-compatible coding agents thr
 - [FAQ](https://think4ever.com/faq/)
 
 ## Guides
-- [Move your Rocket.new app to Think4Ever](https://think4ever.com/tutorials/move-your-rocket-app-to-think4ever/): Rocket.new closes on Dec 31, 2026; export from Rocket.new, publish with HTTPS, keep your Supabase data
+- [Move your Rocket.new app to Think4Ever](https://think4ever.com/tutorials/move-your-rocket-app-to-think4ever/): Rocket.new closed on Dec 31, 2026; move your saved Rocket.new code, publish with HTTPS, keep your Supabase data
 - [Move your Anything (formerly Create) app to Think4Ever](https://think4ever.com/tutorials/move-your-anything-app-to-think4ever/): Anything is shutting down (hosted apps go offline Jan 4, 2027); export an Anything app (pages, functions, Postgres records), connect your own Neon database and publish it with HTTPS, hosted on Think4Ever
 - [Post-Quantum Security Migration](https://think4ever.com/tutorials/post-quantum-security-migration/): find quantum-vulnerable cryptography in your code, plan the move to ML-KEM and ML-DSA, and review the converted code
 - [Turn existing code into a living blueprint](https://think4ever.com/tutorials/turn-existing-code-into-a-living-blueprint/)
