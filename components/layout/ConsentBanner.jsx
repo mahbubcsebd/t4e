@@ -59,7 +59,7 @@ export default function ConsentBanner({ texts }) {
     <div
       role="region"
       aria-label={text}
-      className="fixed inset-x-3 bottom-3 z-50 mx-auto flex max-w-3xl flex-col gap-3 rounded-2xl border border-slate-200 bg-white p-4 text-start shadow-[0_12px_32px_rgba(11,27,58,0.18)] md:flex-row md:items-center md:gap-5 md:p-5"
+      className="fixed inset-x-3 bottom-24 z-50 md:bottom-3 mx-auto flex max-w-3xl flex-col gap-3 rounded-2xl border border-slate-200 bg-white p-4 text-start shadow-[0_12px_32px_rgba(11,27,58,0.18)] md:flex-row md:items-center md:gap-5 md:p-5"
     >
       <p className="flex-1 text-sm leading-snug text-slate-700">
         {text}{" "}
