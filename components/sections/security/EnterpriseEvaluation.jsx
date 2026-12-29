@@ -5,11 +5,12 @@ import SectionCard from '@/components/layout/SectionCard';
 import SectionHeading from '@/components/layout/SectionHeading';
 import { Button } from '@/components/ui/button';
 import { useLanguage } from '@/context/LanguageContext';
+import { localePath } from '@/lib/i18n/config';
 import { CheckCircle2 } from 'lucide-react';
 import Link from '@/components/ui/AppLink';
 
 export default function EnterpriseEvaluation() {
-  const { t } = useLanguage();
+  const { t, language } = useLanguage();
 
   const evalList = t('securityPage.evalList') || [
     'Repository and project access',
@@ -67,7 +68,7 @@ export default function EnterpriseEvaluation() {
                   asChild
                   className="w-full text-sm shadow-lg shadow-primary/25 hover:shadow-xl hover:shadow-primary/25 hover:-translate-y-0.5 transition-all"
                 >
-                  <Link href="/contact-us/">{t('securityPage.evalContactBtn')}</Link>
+                  <Link href={localePath(language, '/contact-us/')}>{t('securityPage.evalContactBtn')}</Link>
                 </Button>
               </div>
             </div>

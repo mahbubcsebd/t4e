@@ -4,13 +4,14 @@ import { ArrowRight } from "lucide-react";
 
 import React from "react";
 import { useLanguage } from "@/context/LanguageContext";
+import { localePath } from "@/lib/i18n/config";
 import { Target, CheckSquare, Sparkles } from "lucide-react";
 import SectionCard from "@/components/layout/SectionCard";
 import Container from "@/components/layout/Container";
 import SectionHeading from "@/components/layout/SectionHeading";
 
 export default function ReviewedHandoff() {
-  const { t } = useLanguage();
+  const { t, language } = useLanguage();
 
   const steps = [
     {
@@ -87,7 +88,7 @@ export default function ReviewedHandoff() {
             {/* Customer Stories Link */}
             <div className="mt-10 pt-6 border-t border-border/60 text-center">
               <Link
-                href="/customers/"
+                href={localePath(language, "/customers/")}
                 className="inline-flex items-center gap-2 text-sm font-bold text-primary hover:underline group"
               >
                 <span>{t("reviewedHandoff.customersLink")}</span>
