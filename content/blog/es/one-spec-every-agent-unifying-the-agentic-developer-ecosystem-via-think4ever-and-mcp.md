@@ -325,7 +325,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 <li><strong><a href="/" class="text-primary hover:underline">Página de inicio de Think4Ever</a></strong> – Presentación de la empresa y de la plataforma.</li>
 <li><strong><a href="https://think4ever.com/docs/" class="text-primary hover:underline">Documentación</a></strong> – Documentación del producto y recursos de implementación.</li>
 <li><strong><a href="/faq" class="text-primary hover:underline">FAQ</a></strong> – Respuestas a las preguntas más frecuentes sobre el producto y la plataforma.</li>
-<li><strong><a href="/contact-us" class="text-primary hover:underline">Contacto</a></strong> – Póngase en contacto con el equipo de Think4Ever para consultas y conversaciones sobre el producto.</li>
+<li><strong><a href="/contact-us" class="text-primary hover:underline">Contacto</a></strong> – Ponte en contacto con el equipo de Think4Ever para consultas y conversaciones sobre el producto.</li>
 </ul>
 </section>
 </div>

@@ -242,7 +242,7 @@ description: "Aprende cómo Think4Ever analiza tu repositorio existente y crea u
 </span>
 </summary>
 <div class="p-4 text-gray-600 border-t border-gray-100">
-<p>Sí. Elige <strong>Design from intent (Diseñar a partir de la intención)</strong>. Consulte <a href="/es/tutorials/build-an-application-from-intent-in-think4ever/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">How to: Build an Application from Intent</a>.</p>
+<p>Sí. Elige <strong>Design from intent (Diseñar a partir de la intención)</strong>. Consulta <a href="/es/tutorials/build-an-application-from-intent-in-think4ever/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">How to: Build an Application from Intent</a>.</p>
 </div>
 </details>
 </div>

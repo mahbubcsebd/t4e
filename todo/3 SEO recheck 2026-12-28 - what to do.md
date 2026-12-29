@@ -43,7 +43,7 @@ Recheck still shows these open only because the live site is old. After upload, 
   - "necesitas un nuevo hogar" → "necesita un nuevo hogar"
   - "mantener/trasladar tus aplicaciones" → "sus aplicaciones"
   - "Tu dirección y tu clave … en tu sitio" → "Su dirección y su clave … en su sitio"
-- [ ] **H21** [repo] on 2027-01-01 (Marketing confirms closure first):
+- [x] **H21** [repo] DONE 29 Dec (commit 1ae6a2e; Rocket part, 29 langs: tutorial, menu, compare note, llms.txt). **Upload only on/after 2027-01-01** (text says Rocket closed). Still open below: Anything dates (after 2027-01-04 / 2027-03-04), M11 menu date:
   - menu desc "publish it by 2026-12-31" (`dictionaries/*.json`, all langs) → remove date / say closed
   - Rocket tutorial (all langs): "Rocket closed on December 31, 2026"; remove "Until Dec 31 you can still export" + "Export now"; say: use saved ZIP/GitHub repo, else Path 3
   - /resources/compare-ai-app-builders/: mark Rocket closed or remove column (then fix "seven products" / "six app builders")
@@ -72,7 +72,7 @@ Recheck still shows these open only because the live site is old. After upload, 
 - [ ] **M35** [wait Product+Marketing] "Grok Build (formerly Cursor)" — start with home, /integrations/, /design-to-code/ (+ docs mcp_cursor) in all langs; 96 titles/descriptions mention Cursor
 - [x] **M36** DONE 29 Dec (commit 8fdc2f9) joined words in headings: 13 Russian pages + Vietnamese home (e.g. "проекта,к которому", "Как этоработает", "xây dựnggì?"). Not in dictionary text → likely heading title + highlight span rendered without a space. Check heading component.
 - [x] **M37** DONE 29 Dec (commit 97ff123) "More customer stories" cards English on all 4 customer pages in 25 langs → use translated text from `lib/i18n/customers/{lang}.js`
-- [ ] **M38** [wait Marketing] one address form per lang (es tú/usted on 20 of 53 pages, it, ro). Start /es/price/ title "paga por lo que usas" + H1 "que teme tocar"
+- [~] **M38** es DONE 29 Dec (tú; the few usted slips fixed, rest of es already tú). it + ro still mixed (it home = tú, pricing/tutorials = Lei; ro mixed) [wait Marketing to pick the form]. Old note: one address form per lang (es tú/usted on 20 of 53 pages, it, ro). Start /es/price/ title "paga por lo que usas" + H1 "que teme tocar"
 - [x] **M39** DONE 29 Dec (uncommitted) seven wrong translations (exact fixes in PDF p.11):
   - pt anything tutorial "continuam acessíveis…" → "não são movidos: ficam onde seus links apontam hoje"
   - pt compare "3,000 créditos" → "3.000 créditos" (`lib/compare/pt.js`)
