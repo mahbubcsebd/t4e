@@ -106,7 +106,7 @@ hideThumbnail: true
 </div>
 </figure>
 
-<p class="mt-4">Para ibahagi ang setup sa team mo, nag-aalok din ang parehong pahina ng <code>--scope user</code> (available sa bawat proyekto) at ng <code>.mcp.json</code> file na maaari mong i-commit sa repo.</p>
+<p class="mt-4">Para ibahagi ang setup sa team mo, nag-aalok din ang parehong pahina ng <code>--scope user</code> (available sa bawat proyekto) at ng <code>.mcp.json</code> file na maaari mong i-commit sa repo. Huwag kailanman ilagay ang token mo sa file na kinocommit mo. Ipabasa sa shared na file ang token mula sa environment variable, at hayaang gumawa ang bawat tao ng sarili nilang token.</p>
 
 <p class="mt-4">Kapag nakakonekta na, magagamit ng Claude Code ang mga Think MCP tool para basahin at baguhin ang proyekto mo:</p>
 

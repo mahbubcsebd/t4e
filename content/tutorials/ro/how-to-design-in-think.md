@@ -106,7 +106,7 @@ hideThumbnail: true
 </div>
 </figure>
 
-<p class="mt-4">Pentru a partaja configurarea cu echipa, aceeași pagină oferă și <code>--scope user</code> (disponibil în fiecare proiect) și un fișier <code>.mcp.json</code> pe care îl puteți comite în depozit.</p>
+<p class="mt-4">Pentru a partaja configurarea cu echipa, aceeași pagină oferă și <code>--scope user</code> (disponibil în fiecare proiect) și un fișier <code>.mcp.json</code> pe care îl puteți comite în depozit. Nu pune niciodată tokenul într-un fișier pe care îl faci commit. Fă fișierul partajat să citească tokenul dintr-o variabilă de mediu și fiecare persoană să își creeze propriul token.</p>
 
 <p class="mt-4">Odată conectat, Claude Code poate folosi instrumentele Think MCP pentru a citi și a modifica proiectul dumneavoastră:</p>
 

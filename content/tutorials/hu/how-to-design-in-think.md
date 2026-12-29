@@ -106,7 +106,7 @@ hideThumbnail: true
 </div>
 </figure>
 
-<p class="mt-4">A beállítás csapattal való megosztásához ugyanez az oldal a <code>--scope user</code> kapcsolót (minden projektben elérhető) és egy <code>.mcp.json</code> fájlt is kínál, amelyet commitolhat a tárházba.</p>
+<p class="mt-4">A beállítás csapattal való megosztásához ugyanez az oldal a <code>--scope user</code> kapcsolót (minden projektben elérhető) és egy <code>.mcp.json</code> fájlt is kínál, amelyet commitolhat a tárházba. Soha ne tedd a tokenedet olyan fájlba, amelyet commitolsz. A megosztott fájl egy környezeti változóból olvassa a tokent, és mindenki hozza létre a saját tokenjét.</p>
 
 <p class="mt-4">Csatlakozás után a Claude Code a Think MCP eszközeivel olvashatja és módosíthatja a projektjét:</p>
 

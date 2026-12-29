@@ -106,7 +106,7 @@ hideThumbnail: true
 </div>
 </figure>
 
-<p class="mt-4">Za dijeljenje postavki s timom ista stranica nudi i <code>--scope user</code> (dostupno u svakom projektu) te datoteku <code>.mcp.json</code> koju možete spremiti u repozitorij.</p>
+<p class="mt-4">Za dijeljenje postavki s timom ista stranica nudi i <code>--scope user</code> (dostupno u svakom projektu) te datoteku <code>.mcp.json</code> koju možete spremiti u repozitorij. Nikada ne stavljajte svoj token u datoteku koju commitate. Neka zajednička datoteka čita token iz varijable okruženja, a svaka osoba neka stvori vlastiti token.</p>
 
 <p class="mt-4">Nakon povezivanja Claude Code može koristiti Think MCP alate za čitanje i izmjenu vašeg projekta:</p>
 

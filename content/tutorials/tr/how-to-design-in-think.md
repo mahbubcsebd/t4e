@@ -106,7 +106,7 @@ hideThumbnail: true
 </div>
 </figure>
 
-<p class="mt-4">Kurulumu ekibinizle paylaşmak için aynı sayfa ayrıca şunları sunar: <code>--scope user</code> (her projede kullanılabilir) ve depoya işleyebileceğiniz bir <code>.mcp.json</code> dosyası.</p>
+<p class="mt-4">Kurulumu ekibinizle paylaşmak için aynı sayfa ayrıca şunları sunar: <code>--scope user</code> (her projede kullanılabilir) ve depoya işleyebileceğiniz bir <code>.mcp.json</code> dosyası. Token'ınızı commit ettiğiniz bir dosyaya asla koymayın. Paylaşılan dosyanın token'ı bir ortam değişkeninden okumasını sağlayın ve herkes kendi token'ını oluştursun.</p>
 
 <p class="mt-4">Bağlandıktan sonra Claude Code, projenizi okumak ve değiştirmek için Think MCP araçlarını kullanabilir:</p>
 

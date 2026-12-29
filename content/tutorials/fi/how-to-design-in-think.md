@@ -106,7 +106,7 @@ hideThumbnail: true
 </div>
 </figure>
 
-<p class="mt-4">Asennuksen jakamiseksi tiimillenne sama sivu tarjoaa myös valitsimen <code>--scope user</code> (käytettävissä jokaisessa projektissa) sekä <code>.mcp.json</code>-tiedoston, jonka voitte viedä tietovarastoon.</p>
+<p class="mt-4">Asennuksen jakamiseksi tiimillenne sama sivu tarjoaa myös valitsimen <code>--scope user</code> (käytettävissä jokaisessa projektissa) sekä <code>.mcp.json</code>-tiedoston, jonka voitte viedä tietovarastoon. Älä koskaan laita tunnistettasi tiedostoon, jonka commitoit. Anna jaetun tiedoston lukea tunniste ympäristömuuttujasta ja anna jokaisen luoda oma tunnisteensa.</p>
 
 <p class="mt-4">Kun yhteys on muodostettu, Claude Code voi käyttää Think MCP -työkaluja projektinne lukemiseen ja muuttamiseen:</p>
 

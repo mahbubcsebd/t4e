@@ -106,7 +106,7 @@ hideThumbnail: true
 </div>
 </figure>
 
-<p class="mt-4">Pour partager la configuration avec votre équipe, la même page propose également <code>--scope user</code> (disponible dans tous les projets) ainsi qu'un fichier <code>.mcp.json</code> que vous pouvez commiter dans le dépôt.</p>
+<p class="mt-4">Pour partager la configuration avec votre équipe, la même page propose également <code>--scope user</code> (disponible dans tous les projets) ainsi qu'un fichier <code>.mcp.json</code> que vous pouvez commiter dans le dépôt. Ne mettez jamais votre jeton dans un fichier que vous validez. Faites lire le jeton par le fichier partagé depuis une variable d'environnement, et que chaque personne crée son propre jeton.</p>
 
 <p class="mt-4">Une fois connecté, Claude Code peut utiliser les outils Think MCP pour lire et modifier votre projet :</p>
 

@@ -106,7 +106,7 @@ hideThumbnail: true
 </div>
 </figure>
 
-<p class="mt-4">For at dele opsætningen med dit team tilbyder den samme side også <code>--scope user</code> (tilgængelig i alle projekter) samt en <code>.mcp.json</code>-fil, du kan committe til dit repository.</p>
+<p class="mt-4">For at dele opsætningen med dit team tilbyder den samme side også <code>--scope user</code> (tilgængelig i alle projekter) samt en <code>.mcp.json</code>-fil, du kan committe til dit repository. Læg aldrig dit token i en fil, du committer. Lad den delte fil læse tokenet fra en miljøvariabel, og lad hver person oprette sit eget token.</p>
 
 <p class="mt-4">Når forbindelsen er oprettet, kan Claude Code bruge Think MCP-værktøjerne til at læse og ændre dit projekt:</p>
 

@@ -106,7 +106,7 @@ hideThumbnail: true
 </div>
 </figure>
 
-<p class="mt-4">Om de configuratie met uw team te delen biedt dezelfde pagina ook <code>--scope user</code> (beschikbaar in elk project) en een <code>.mcp.json</code>-bestand dat u naar de repo kunt committen.</p>
+<p class="mt-4">Om de configuratie met uw team te delen biedt dezelfde pagina ook <code>--scope user</code> (beschikbaar in elk project) en een <code>.mcp.json</code>-bestand dat u naar de repo kunt committen. Zet je token nooit in een bestand dat je commit. Laat het gedeelde bestand het token uit een omgevingsvariabele lezen en laat iedereen een eigen token aanmaken.</p>
 
 <p class="mt-4">Eenmaal verbonden kan Claude Code de Think MCP-tools gebruiken om uw project te lezen en aan te passen:</p>
 

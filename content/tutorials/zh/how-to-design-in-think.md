@@ -106,7 +106,7 @@ hideThumbnail: true
 </div>
 </figure>
 
-<p class="mt-4">如需与团队共享该设置，同一页面还提供 <code>--scope user</code>（在每个项目中均可用）和可提交到代码仓库的 <code>.mcp.json</code> 文件。</p>
+<p class="mt-4">如需与团队共享该设置，同一页面还提供 <code>--scope user</code>（在每个项目中均可用）和可提交到代码仓库的 <code>.mcp.json</code> 文件。切勿把令牌放进你要提交（commit）的文件。让共享文件从环境变量读取令牌，并让每个人创建自己的令牌。</p>
 
 <p class="mt-4">连接完成后，Claude Code 即可使用 Think MCP 工具来读取和修改您的项目：</p>
 

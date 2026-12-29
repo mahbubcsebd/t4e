@@ -106,7 +106,7 @@ hideThumbnail: true
 </div>
 </figure>
 
-<p class="mt-4">Để chia sẻ thiết lập này với cả nhóm, trên cùng trang đó cũng cung cấp tùy chọn <code>--scope user</code> (dùng được trong mọi dự án) và một tệp <code>.mcp.json</code> quý vị có thể commit vào kho mã nguồn.</p>
+<p class="mt-4">Để chia sẻ thiết lập này với cả nhóm, trên cùng trang đó cũng cung cấp tùy chọn <code>--scope user</code> (dùng được trong mọi dự án) và một tệp <code>.mcp.json</code> quý vị có thể commit vào kho mã nguồn. Không bao giờ đặt token của bạn trong tệp mà bạn commit. Hãy để tệp dùng chung đọc token từ một biến môi trường, và mỗi người tự tạo token của riêng mình.</p>
 
 <p class="mt-4">Sau khi kết nối, Claude Code có thể dùng các công cụ Think MCP để đọc và chỉnh sửa dự án của quý vị:</p>
 

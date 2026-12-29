@@ -106,7 +106,7 @@ hideThumbnail: true
 </div>
 </figure>
 
-<p class="mt-4">Para compartir la configuración con tu equipo, la misma página también ofrece <code>--scope user</code> (disponible en todos los proyectos) y un archivo <code>.mcp.json</code> que puedes confirmar (commit) en el repositorio.</p>
+<p class="mt-4">Para compartir la configuración con tu equipo, la misma página también ofrece <code>--scope user</code> (disponible en todos los proyectos) y un archivo <code>.mcp.json</code> que puedes confirmar (commit) en el repositorio. Nunca pongas tu token en un archivo que confirmes. Haz que el archivo compartido lea el token desde una variable de entorno y que cada persona cree su propio token.</p>
 
 <p class="mt-4">Una vez conectado, Claude Code puede usar las herramientas de Think MCP para leer y modificar tu proyecto:</p>
 

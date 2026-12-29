@@ -106,7 +106,7 @@ hideThumbnail: true
 </div>
 </figure>
 
-<p class="mt-4">Untuk membagikan penyiapan ini kepada tim Anda, halaman yang sama juga menawarkan <code>--scope user</code> (tersedia di setiap proyek) dan berkas <code>.mcp.json</code> yang dapat Anda commit ke repositori.</p>
+<p class="mt-4">Untuk membagikan penyiapan ini kepada tim Anda, halaman yang sama juga menawarkan <code>--scope user</code> (tersedia di setiap proyek) dan berkas <code>.mcp.json</code> yang dapat Anda commit ke repositori. Jangan pernah menaruh token Anda di file yang Anda commit. Buat file bersama membaca token dari variabel lingkungan, dan minta setiap orang membuat token mereka sendiri.</p>
 
 <p class="mt-4">Setelah terhubung, Claude Code dapat memakai alat Think MCP untuk membaca dan mengubah proyek Anda:</p>
 

@@ -106,7 +106,7 @@ hideThumbnail: true
 </div>
 </figure>
 
-<p class="mt-4">팀과 설정을 공유하려면 같은 페이지에 제공되는 <code>--scope user</code>(모든 프로젝트에서 사용 가능) 및 리포지토리에 커밋할 수 있는 <code>.mcp.json</code> 파일을 활용할 수도 있습니다.</p>
+<p class="mt-4">팀과 설정을 공유하려면 같은 페이지에 제공되는 <code>--scope user</code>(모든 프로젝트에서 사용 가능) 및 리포지토리에 커밋할 수 있는 <code>.mcp.json</code> 파일을 활용할 수도 있습니다. 커밋하는 파일에 토큰을 넣지 마세요. 공유 파일이 환경 변수에서 토큰을 읽도록 하고, 각자 자신의 토큰을 만들도록 하세요.</p>
 
 <p class="mt-4">연결되면 Claude Code가 Think MCP 도구를 사용해 프로젝트를 읽고 수정할 수 있습니다:</p>
 

@@ -106,7 +106,7 @@ hideThumbnail: true
 </div>
 </figure>
 
-<p class="mt-4">Um die Einrichtung im Team zu teilen, bietet dieselbe Seite auch <code>--scope user</code> (in jedem Projekt verfügbar) sowie eine <code>.mcp.json</code>-Datei, die Sie ins Repo committen können.</p>
+<p class="mt-4">Um die Einrichtung im Team zu teilen, bietet dieselbe Seite auch <code>--scope user</code> (in jedem Projekt verfügbar) sowie eine <code>.mcp.json</code>-Datei, die Sie ins Repo committen können. Legen Sie Ihr Token niemals in einer Datei ab, die Sie committen. Lassen Sie die gemeinsame Datei das Token aus einer Umgebungsvariablen lesen, und jede Person erstellt ihr eigenes Token.</p>
 
 <p class="mt-4">Sobald die Verbindung steht, kann Claude Code die Think-MCP-Tools nutzen, um Ihr Projekt zu lesen und zu bearbeiten:</p>
 
