@@ -880,7 +880,7 @@ export default function Header() {
                         onClick={() => setMobileMenuOpen(false)}
                         className="text-[13px] font-medium text-muted-foreground hover:text-primary transition-colors"
                       >
-                        Customer stories
+                        {t('uiLabels.customerStories')}
                       </Link>
                       <a
                         href={localizeHref('/blog/')}

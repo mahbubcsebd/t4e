@@ -106,7 +106,7 @@ hideThumbnail: true
 
 <figure class="my-8">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/make-vibe-coded-applications-production-ready/make-vibe-coded-applications-production-ready-1.jpg" alt="Security pillar checklist (SEC-01 to SEC-11)" class="w-full h-auto" />
+<img src="/images/tutorials/make-vibe-coded-applications-production-ready/make-vibe-coded-applications-production-ready-1.jpg" alt="A biztonsági pillér ellenőrzőlistája (SEC-01–SEC-11)" class="w-full h-auto" />
 </div>
 </figure>
 
@@ -131,7 +131,7 @@ score = 100 × (passed + 0.5 × warnings) ÷ (passed + warnings + failed)
 
 <figure class="my-8 max-w-md mx-auto">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/make-vibe-coded-applications-production-ready/make-vibe-coded-applications-production-ready-2.jpg" alt="Production readiness grading scale (A to E)" class="w-full h-auto" />
+<img src="/images/tutorials/make-vibe-coded-applications-production-ready/make-vibe-coded-applications-production-ready-2.jpg" alt="Az éles üzemre készség értékelési skálája (A–E)" class="w-full h-auto" />
 </div>
 </figure>
 
@@ -139,7 +139,7 @@ score = 100 × (passed + 0.5 × warnings) ÷ (passed + warnings + failed)
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/make-vibe-coded-applications-production-ready/make-vibe-coded-applications-production-ready-3.jpg" alt="Production Hardening review of Natter" class="w-full h-auto" />
+<img src="/images/tutorials/make-vibe-coded-applications-production-ready/make-vibe-coded-applications-production-ready-3.jpg" alt="A Natter Production Hardening-átvizsgálása" class="w-full h-auto" />
 </div>
 </figure>
 </section>
@@ -157,7 +157,7 @@ score = 100 × (passed + 0.5 × warnings) ÷ (passed + warnings + failed)
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/make-vibe-coded-applications-production-ready/make-vibe-coded-applications-production-ready-4.jpg" alt="Choose Production hardening on onboarding screen" class="w-full h-auto" />
+<img src="/images/tutorials/make-vibe-coded-applications-production-ready/make-vibe-coded-applications-production-ready-4.jpg" alt="A Production hardening választása a kezdőképernyőn" class="w-full h-auto" />
 </div>
 </figure>
 
@@ -175,7 +175,7 @@ score = 100 × (passed + 0.5 × warnings) ÷ (passed + warnings + failed)
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/make-vibe-coded-applications-production-ready/make-vibe-coded-applications-production-ready-5.jpg" alt="Bring in the codebase to harden" class="w-full h-auto" />
+<img src="/images/tutorials/make-vibe-coded-applications-production-ready/make-vibe-coded-applications-production-ready-5.jpg" alt="A megerősítendő kódbázis behozatala" class="w-full h-auto" />
 </div>
 </figure>
 </section>
@@ -189,7 +189,7 @@ score = 100 × (passed + 0.5 × warnings) ÷ (passed + warnings + failed)
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/make-vibe-coded-applications-production-ready/make-vibe-coded-applications-production-ready-6.jpg" alt="Building your concept from your codebase" class="w-full h-auto" />
+<img src="/images/tutorials/make-vibe-coded-applications-production-ready/make-vibe-coded-applications-production-ready-6.jpg" alt="A koncepció felépítése a kódbázisból" class="w-full h-auto" />
 </div>
 </figure>
 </section>
@@ -205,7 +205,7 @@ score = 100 × (passed + 0.5 × warnings) ÷ (passed + warnings + failed)
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/make-vibe-coded-applications-production-ready/make-vibe-coded-applications-production-ready-7.jpg" alt="Reviewing your codebase for production" class="w-full h-auto" />
+<img src="/images/tutorials/make-vibe-coded-applications-production-ready/make-vibe-coded-applications-production-ready-7.jpg" alt="A kódbázis átvizsgálása éles üzemhez" class="w-full h-auto" />
 </div>
 </figure>
 </section>
@@ -219,7 +219,7 @@ score = 100 × (passed + 0.5 × warnings) ÷ (passed + warnings + failed)
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/make-vibe-coded-applications-production-ready/make-vibe-coded-applications-production-ready-8.jpg" alt="Production readiness score and findings summary" class="w-full h-auto" />
+<img src="/images/tutorials/make-vibe-coded-applications-production-ready/make-vibe-coded-applications-production-ready-8.jpg" alt="Készenléti pontszám és a megállapítások összefoglalója" class="w-full h-auto" />
 </div>
 </figure>
 
@@ -227,7 +227,7 @@ score = 100 × (passed + 0.5 × warnings) ÷ (passed + warnings + failed)
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/make-vibe-coded-applications-production-ready/make-vibe-coded-applications-production-ready-9.jpg" alt="Full review report and Run again" class="w-full h-auto" />
+<img src="/images/tutorials/make-vibe-coded-applications-production-ready/make-vibe-coded-applications-production-ready-9.jpg" alt="A teljes átvizsgálási jelentés és a Run again" class="w-full h-auto" />
 </div>
 </figure>
 </section>
@@ -241,13 +241,13 @@ score = 100 × (passed + 0.5 × warnings) ÷ (passed + warnings + failed)
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/make-vibe-coded-applications-production-ready/make-vibe-coded-applications-production-ready-10.jpg" alt="Click Fix findings" class="w-full h-auto" />
+<img src="/images/tutorials/make-vibe-coded-applications-production-ready/make-vibe-coded-applications-production-ready-10.jpg" alt="Kattintás a Fix findings gombra" class="w-full h-auto" />
 </div>
 </figure>
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/make-vibe-coded-applications-production-ready/make-vibe-coded-applications-production-ready-11.jpg" alt="Choose how you want to fix findings" class="w-full h-auto" />
+<img src="/images/tutorials/make-vibe-coded-applications-production-ready/make-vibe-coded-applications-production-ready-11.jpg" alt="A megállapítások javítási módjának kiválasztása" class="w-full h-auto" />
 </div>
 </figure>
 
@@ -287,7 +287,7 @@ score = 100 × (passed + 0.5 × warnings) ÷ (passed + warnings + failed)
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/make-vibe-coded-applications-production-ready/make-vibe-coded-applications-production-ready-12.jpg" alt="Review planned changes and Confirm &amp; Apply" class="w-full h-auto" />
+<img src="/images/tutorials/make-vibe-coded-applications-production-ready/make-vibe-coded-applications-production-ready-12.jpg" alt="A tervezett módosítások áttekintése és a Confirm &amp; Apply" class="w-full h-auto" />
 </div>
 </figure>
 

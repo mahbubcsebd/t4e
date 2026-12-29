@@ -153,7 +153,7 @@ export default function Footer() {
                 href={localizeHref('/customers')}
                 className="text-foreground/70 dark:text-foreground/80 hover:text-primary transition-colors duration-200"
               >
-                Customer stories
+                {t('uiLabels.customerStories')}
               </Link>
               <Link
                 href={localizeHref('/showcase')}

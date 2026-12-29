@@ -64,7 +64,7 @@ hideThumbnail: true
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/how-to-design-in-think/how-to-design-in-think-2.jpg" alt="MCP and Tools menu" class="w-full h-auto" />
+<img src="/images/tutorials/how-to-design-in-think/how-to-design-in-think-2.jpg" alt="Az MCP and Tools menü" class="w-full h-auto" />
 </div>
 </figure>
 
@@ -81,7 +81,7 @@ hideThumbnail: true
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/how-to-design-in-think/how-to-design-in-think-3.jpg" alt="MCP Claude Code page" class="w-full h-auto" />
+<img src="/images/tutorials/how-to-design-in-think/how-to-design-in-think-3.jpg" alt="Az MCP Claude Code oldal" class="w-full h-auto" />
 </div>
 </figure>
 
@@ -91,7 +91,7 @@ hideThumbnail: true
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/how-to-design-in-think/how-to-design-in-think-4.jpg" alt="Claude Code terminal setup" class="w-full h-auto" />
+<img src="/images/tutorials/how-to-design-in-think/how-to-design-in-think-4.jpg" alt="A Claude Code beállítása a terminálban" class="w-full h-auto" />
 </div>
 </figure>
 
@@ -102,7 +102,7 @@ hideThumbnail: true
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/how-to-design-in-think/how-to-design-in-think-5.jpg" alt="Checking connection with Claude Code" class="w-full h-auto" />
+<img src="/images/tutorials/how-to-design-in-think/how-to-design-in-think-5.jpg" alt="A kapcsolat ellenőrzése a Claude Code-dal" class="w-full h-auto" />
 </div>
 </figure>
 
@@ -128,7 +128,7 @@ hideThumbnail: true
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/how-to-design-in-think/how-to-design-in-think-6.jpg" alt="MCP Tools list" class="w-full h-auto" />
+<img src="/images/tutorials/how-to-design-in-think/how-to-design-in-think-6.jpg" alt="Az MCP-eszközök listája" class="w-full h-auto" />
 </div>
 </figure>
 </section>
@@ -178,7 +178,7 @@ hideThumbnail: true
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/how-to-design-in-think/how-to-design-in-think-7.jpg" alt="Claude Code development options" class="w-full h-auto" />
+<img src="/images/tutorials/how-to-design-in-think/how-to-design-in-think-7.jpg" alt="A Claude Code fejlesztési lehetőségei" class="w-full h-auto" />
 </div>
 </figure>
 
@@ -190,7 +190,7 @@ hideThumbnail: true
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/how-to-design-in-think/how-to-design-in-think-8.jpg" alt="Choosing how code gets built" class="w-full h-auto" />
+<img src="/images/tutorials/how-to-design-in-think/how-to-design-in-think-8.jpg" alt="Annak kiválasztása, hogyan készüljön a kód" class="w-full h-auto" />
 </div>
 </figure>
 </section>
@@ -206,7 +206,7 @@ hideThumbnail: true
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/how-to-design-in-think/how-to-design-in-think-9.jpg" alt="Watching files appear in Think4Ever" class="w-full h-auto" />
+<img src="/images/tutorials/how-to-design-in-think/how-to-design-in-think-9.jpg" alt="A megjelenő fájlok követése a Think4Everben" class="w-full h-auto" />
 </div>
 </figure>
 
@@ -217,7 +217,7 @@ hideThumbnail: true
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/how-to-design-in-think/how-to-design-in-think-10.jpg" alt="Claude Code testing the app" class="w-full h-auto" />
+<img src="/images/tutorials/how-to-design-in-think/how-to-design-in-think-10.jpg" alt="A Claude Code teszteli az alkalmazást" class="w-full h-auto" />
 </div>
 </figure>
 
@@ -228,7 +228,7 @@ hideThumbnail: true
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/how-to-design-in-think/how-to-design-in-think-11.jpg" alt="Think4Ever and Claude Code working together" class="w-full h-auto" />
+<img src="/images/tutorials/how-to-design-in-think/how-to-design-in-think-11.jpg" alt="A Think4Ever és a Claude Code együttműködése" class="w-full h-auto" />
 </div>
 </figure>
 

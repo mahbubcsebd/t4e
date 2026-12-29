@@ -192,10 +192,10 @@ export default function ResourceGrid() {
                   <div className="relative z-10 flex flex-col h-full">
                     <div>
                       <span className="text-[10px] font-extrabold text-foreground bg-muted px-3 py-1 rounded-full uppercase tracking-wider inline-block mb-4 border border-border">
-                        Case Studies
+                        {t('resourcesPage.cardCaseStudiesType')}
                       </span>
                       <h3 className="text-lg font-bold text-foreground mb-3 group-hover:text-primary transition-colors duration-300">
-                        Customer stories
+                        {t('resourcesPage.cardCaseStudiesTitle')}
                       </h3>
                       <p className="text-sm text-muted-foreground mb-8 leading-relaxed">
                         {t('resourcesPage.cardCaseStudiesDesc')}

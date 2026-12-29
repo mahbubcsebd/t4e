@@ -47,7 +47,7 @@ seoDescription: "Induljon üzleti eredményből, és a Think4Ever Living Bluepri
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/build-an-application-from-intent-in-think4ever/build-an-application-from-intent-in-think4ever-2.jpg" alt="What do you need to understand or change?" class="w-full h-auto" />
+<img src="/images/tutorials/build-an-application-from-intent-in-think4ever/build-an-application-from-intent-in-think4ever-2.jpg" alt="Mit kell megértenie vagy megváltoztatnia?" class="w-full h-auto" />
 </div>
 </figure>
 
@@ -63,7 +63,7 @@ seoDescription: "Induljon üzleti eredményből, és a Think4Ever Living Bluepri
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/build-an-application-from-intent-in-think4ever/build-an-application-from-intent-in-think4ever-3.jpg" alt="What should this application accomplish?" class="w-full h-auto" />
+<img src="/images/tutorials/build-an-application-from-intent-in-think4ever/build-an-application-from-intent-in-think4ever-3.jpg" alt="Mit kell elérnie ennek az alkalmazásnak?" class="w-full h-auto" />
 </div>
 </figure>
 
@@ -84,7 +84,7 @@ seoDescription: "Induljon üzleti eredményből, és a Think4Ever Living Bluepri
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/build-an-application-from-intent-in-think4ever/build-an-application-from-intent-in-think4ever-5.jpg" alt="Requirements Analysis questions" class="w-full h-auto" />
+<img src="/images/tutorials/build-an-application-from-intent-in-think4ever/build-an-application-from-intent-in-think4ever-5.jpg" alt="A Requirements Analysis kérdései" class="w-full h-auto" />
 </div>
 </figure>
 
@@ -94,7 +94,7 @@ seoDescription: "Induljon üzleti eredményből, és a Think4Ever Living Bluepri
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/build-an-application-from-intent-in-think4ever/build-an-application-from-intent-in-think4ever-6.jpg" alt="Requirements Analysis summary" class="w-full h-auto" />
+<img src="/images/tutorials/build-an-application-from-intent-in-think4ever/build-an-application-from-intent-in-think4ever-6.jpg" alt="A Requirements Analysis összefoglalója" class="w-full h-auto" />
 </div>
 </figure>
 </section>
@@ -151,7 +151,7 @@ seoDescription: "Induljon üzleti eredményből, és a Think4Ever Living Bluepri
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/build-an-application-from-intent-in-think4ever/build-an-application-from-intent-in-think4ever-8.jpg" alt="Business Flows map" class="w-full h-auto" />
+<img src="/images/tutorials/build-an-application-from-intent-in-think4ever/build-an-application-from-intent-in-think4ever-8.jpg" alt="Az üzleti folyamatok térképe" class="w-full h-auto" />
 </div>
 </figure>
 
@@ -166,7 +166,7 @@ seoDescription: "Induljon üzleti eredményből, és a Think4Ever Living Bluepri
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/build-an-application-from-intent-in-think4ever/build-an-application-from-intent-in-think4ever-9.jpg" alt="UI Designs tab" class="w-full h-auto" />
+<img src="/images/tutorials/build-an-application-from-intent-in-think4ever/build-an-application-from-intent-in-think4ever-9.jpg" alt="A UI Designs lap" class="w-full h-auto" />
 </div>
 </figure>
 
@@ -217,7 +217,7 @@ seoDescription: "Induljon üzleti eredményből, és a Think4Ever Living Bluepri
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/build-an-application-from-intent-in-think4ever/build-an-application-from-intent-in-think4ever-10.jpg" alt="How do you want to build it?" class="w-full h-auto" />
+<img src="/images/tutorials/build-an-application-from-intent-in-think4ever/build-an-application-from-intent-in-think4ever-10.jpg" alt="Hogyan szeretné megépíteni?" class="w-full h-auto" />
 </div>
 </figure>
 
@@ -232,7 +232,7 @@ seoDescription: "Induljon üzleti eredményből, és a Think4Ever Living Bluepri
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/build-an-application-from-intent-in-think4ever/build-an-application-from-intent-in-think4ever-11.jpg" alt="From Design audit and plan" class="w-full h-auto" />
+<img src="/images/tutorials/build-an-application-from-intent-in-think4ever/build-an-application-from-intent-in-think4ever-11.jpg" alt="Átvizsgálás és terv a tervből (From Design)" class="w-full h-auto" />
 </div>
 </figure>
 
@@ -242,7 +242,7 @@ seoDescription: "Induljon üzleti eredményből, és a Think4Ever Living Bluepri
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/build-an-application-from-intent-in-think4ever/build-an-application-from-intent-in-think4ever-12.jpg" alt="Review plan" class="w-full h-auto" />
+<img src="/images/tutorials/build-an-application-from-intent-in-think4ever/build-an-application-from-intent-in-think4ever-12.jpg" alt="A terv áttekintése" class="w-full h-auto" />
 </div>
 </figure>
 
@@ -251,7 +251,7 @@ seoDescription: "Induljon üzleti eredményből, és a Think4Ever Living Bluepri
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/build-an-application-from-intent-in-think4ever/build-an-application-from-intent-in-think4ever-13.jpg" alt="Code generation IDE" class="w-full h-auto" />
+<img src="/images/tutorials/build-an-application-from-intent-in-think4ever/build-an-application-from-intent-in-think4ever-13.jpg" alt="Kódgeneráló IDE" class="w-full h-auto" />
 </div>
 </figure>
 
@@ -260,7 +260,7 @@ seoDescription: "Induljon üzleti eredményből, és a Think4Ever Living Bluepri
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/build-an-application-from-intent-in-think4ever/build-an-application-from-intent-in-think4ever-14.jpg" alt="Running app" class="w-full h-auto" />
+<img src="/images/tutorials/build-an-application-from-intent-in-think4ever/build-an-application-from-intent-in-think4ever-14.jpg" alt="A futó alkalmazás" class="w-full h-auto" />
 </div>
 </figure>
 

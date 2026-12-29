@@ -64,7 +64,7 @@ hideThumbnail: true
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/how-to-design-in-think/how-to-design-in-think-2.jpg" alt="MCP and Tools menu" class="w-full h-auto" />
+<img src="/images/tutorials/how-to-design-in-think/how-to-design-in-think-2.jpg" alt="MCP and Tools ընտրացանկը" class="w-full h-auto" />
 </div>
 </figure>
 
@@ -81,7 +81,7 @@ hideThumbnail: true
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/how-to-design-in-think/how-to-design-in-think-3.jpg" alt="MCP Claude Code page" class="w-full h-auto" />
+<img src="/images/tutorials/how-to-design-in-think/how-to-design-in-think-3.jpg" alt="MCP Claude Code էջը" class="w-full h-auto" />
 </div>
 </figure>
 
@@ -91,7 +91,7 @@ hideThumbnail: true
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/how-to-design-in-think/how-to-design-in-think-4.jpg" alt="Claude Code terminal setup" class="w-full h-auto" />
+<img src="/images/tutorials/how-to-design-in-think/how-to-design-in-think-4.jpg" alt="Claude Code-ի կարգավորումը տերմինալում" class="w-full h-auto" />
 </div>
 </figure>
 
@@ -102,7 +102,7 @@ hideThumbnail: true
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/how-to-design-in-think/how-to-design-in-think-5.jpg" alt="Checking connection with Claude Code" class="w-full h-auto" />
+<img src="/images/tutorials/how-to-design-in-think/how-to-design-in-think-5.jpg" alt="Claude Code-ի հետ կապի ստուգումը" class="w-full h-auto" />
 </div>
 </figure>
 
@@ -128,7 +128,7 @@ hideThumbnail: true
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/how-to-design-in-think/how-to-design-in-think-6.jpg" alt="MCP Tools list" class="w-full h-auto" />
+<img src="/images/tutorials/how-to-design-in-think/how-to-design-in-think-6.jpg" alt="MCP գործիքների ցանկը" class="w-full h-auto" />
 </div>
 </figure>
 </section>
@@ -178,7 +178,7 @@ hideThumbnail: true
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/how-to-design-in-think/how-to-design-in-think-7.jpg" alt="Claude Code development options" class="w-full h-auto" />
+<img src="/images/tutorials/how-to-design-in-think/how-to-design-in-think-7.jpg" alt="Claude Code-ի մշակման տարբերակները" class="w-full h-auto" />
 </div>
 </figure>
 
@@ -190,7 +190,7 @@ hideThumbnail: true
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/how-to-design-in-think/how-to-design-in-think-8.jpg" alt="Choosing how code gets built" class="w-full h-auto" />
+<img src="/images/tutorials/how-to-design-in-think/how-to-design-in-think-8.jpg" alt="Ընտրություն, թե ինչպես է կառուցվում կոդը" class="w-full h-auto" />
 </div>
 </figure>
 </section>
@@ -206,7 +206,7 @@ hideThumbnail: true
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/how-to-design-in-think/how-to-design-in-think-9.jpg" alt="Watching files appear in Think4Ever" class="w-full h-auto" />
+<img src="/images/tutorials/how-to-design-in-think/how-to-design-in-think-9.jpg" alt="Think4Ever-ում հայտնվող ֆայլերի դիտումը" class="w-full h-auto" />
 </div>
 </figure>
 
@@ -217,7 +217,7 @@ hideThumbnail: true
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/how-to-design-in-think/how-to-design-in-think-10.jpg" alt="Claude Code testing the app" class="w-full h-auto" />
+<img src="/images/tutorials/how-to-design-in-think/how-to-design-in-think-10.jpg" alt="Claude Code-ը փորձարկում է հավելվածը" class="w-full h-auto" />
 </div>
 </figure>
 
@@ -228,7 +228,7 @@ hideThumbnail: true
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/how-to-design-in-think/how-to-design-in-think-11.jpg" alt="Think4Ever and Claude Code working together" class="w-full h-auto" />
+<img src="/images/tutorials/how-to-design-in-think/how-to-design-in-think-11.jpg" alt="Think4Ever-ը և Claude Code-ը միասին են աշխատում" class="w-full h-auto" />
 </div>
 </figure>
 

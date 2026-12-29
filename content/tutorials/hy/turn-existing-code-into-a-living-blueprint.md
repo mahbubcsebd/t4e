@@ -34,7 +34,7 @@ description: "Իմացեք, թե ինչպես է Think4Ever-ը վերլուծո�
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/turn-existing-code-into-a-living-blueprint/turn-existing-code-into-a-living-blueprint-1.jpg" alt="What do you need to understand or change?" class="w-full h-auto" />
+<img src="/images/tutorials/turn-existing-code-into-a-living-blueprint/turn-existing-code-into-a-living-blueprint-1.jpg" alt="Ի՞նչ պետք է հասկանաք կամ փոխեք" class="w-full h-auto" />
 </div>
 </figure>
 
@@ -45,7 +45,7 @@ description: "Իմացեք, թե ինչպես է Think4Ever-ը վերլուծո�
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/turn-existing-code-into-a-living-blueprint/turn-existing-code-into-a-living-blueprint-2.jpg" alt="Import from a public GitHub URL" class="w-full h-auto" />
+<img src="/images/tutorials/turn-existing-code-into-a-living-blueprint/turn-existing-code-into-a-living-blueprint-2.jpg" alt="Ներմուծում հանրային GitHub URL-ից" class="w-full h-auto" />
 </div>
 </figure>
 </section>
@@ -58,7 +58,7 @@ description: "Իմացեք, թե ինչպես է Think4Ever-ը վերլուծո�
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/turn-existing-code-into-a-living-blueprint/turn-existing-code-into-a-living-blueprint-3.jpg" alt="Project Structure Map" class="w-full h-auto" />
+<img src="/images/tutorials/turn-existing-code-into-a-living-blueprint/turn-existing-code-into-a-living-blueprint-3.jpg" alt="Նախագծի կառուցվածքի քարտեզը" class="w-full h-auto" />
 </div>
 </figure>
 
@@ -76,7 +76,7 @@ description: "Իմացեք, թե ինչպես է Think4Ever-ը վերլուծո�
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/turn-existing-code-into-a-living-blueprint/turn-existing-code-into-a-living-blueprint-4.jpg" alt="Concept tab system map" class="w-full h-auto" />
+<img src="/images/tutorials/turn-existing-code-into-a-living-blueprint/turn-existing-code-into-a-living-blueprint-4.jpg" alt="Concept ներդիրի համակարգի քարտեզը" class="w-full h-auto" />
 </div>
 </figure>
 
@@ -84,7 +84,7 @@ description: "Իմացեք, թե ինչպես է Think4Ever-ը վերլուծո�
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/turn-existing-code-into-a-living-blueprint/turn-existing-code-into-a-living-blueprint-5.jpg" alt="Summary modal" class="w-full h-auto" />
+<img src="/images/tutorials/turn-existing-code-into-a-living-blueprint/turn-existing-code-into-a-living-blueprint-5.jpg" alt="Ամփոփման պատուհանը" class="w-full h-auto" />
 </div>
 </figure>
 
@@ -95,7 +95,7 @@ description: "Իմացեք, թե ինչպես է Think4Ever-ը վերլուծո�
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/turn-existing-code-into-a-living-blueprint/turn-existing-code-into-a-living-blueprint-6.jpg" alt="Technical architecture" class="w-full h-auto" />
+<img src="/images/tutorials/turn-existing-code-into-a-living-blueprint/turn-existing-code-into-a-living-blueprint-6.jpg" alt="Տեխնիկական ճարտարապետություն" class="w-full h-auto" />
 </div>
 </figure>
 
@@ -104,7 +104,7 @@ description: "Իմացեք, թե ինչպես է Think4Ever-ը վերլուծո�
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/turn-existing-code-into-a-living-blueprint/turn-existing-code-into-a-living-blueprint-7.jpg" alt="Business Flows" class="w-full h-auto" />
+<img src="/images/tutorials/turn-existing-code-into-a-living-blueprint/turn-existing-code-into-a-living-blueprint-7.jpg" alt="Բիզնես հոսքեր" class="w-full h-auto" />
 </div>
 </figure>
 
@@ -115,7 +115,7 @@ description: "Իմացեք, թե ինչպես է Think4Ever-ը վերլուծո�
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/turn-existing-code-into-a-living-blueprint/turn-existing-code-into-a-living-blueprint-8.jpg" alt="Business Rules" class="w-full h-auto" />
+<img src="/images/tutorials/turn-existing-code-into-a-living-blueprint/turn-existing-code-into-a-living-blueprint-8.jpg" alt="Բիզնես կանոններ" class="w-full h-auto" />
 </div>
 </figure>
 
@@ -126,7 +126,7 @@ description: "Իմացեք, թե ինչպես է Think4Ever-ը վերլուծո�
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/turn-existing-code-into-a-living-blueprint/turn-existing-code-into-a-living-blueprint-9.jpg" alt="Data Objects" class="w-full h-auto" />
+<img src="/images/tutorials/turn-existing-code-into-a-living-blueprint/turn-existing-code-into-a-living-blueprint-9.jpg" alt="Տվյալների օբյեկտներ" class="w-full h-auto" />
 </div>
 </figure>
 </section>
@@ -147,7 +147,7 @@ description: "Իմացեք, թե ինչպես է Think4Ever-ը վերլուծո�
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/turn-existing-code-into-a-living-blueprint/turn-existing-code-into-a-living-blueprint-10.jpg" alt="Edit Block modal" class="w-full h-auto" />
+<img src="/images/tutorials/turn-existing-code-into-a-living-blueprint/turn-existing-code-into-a-living-blueprint-10.jpg" alt="Edit Block պատուհանը" class="w-full h-auto" />
 </div>
 </figure>
 

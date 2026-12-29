@@ -106,7 +106,7 @@ hideThumbnail: true
 
 <figure class="my-8">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/make-vibe-coded-applications-production-ready/make-vibe-coded-applications-production-ready-1.jpg" alt="Security pillar checklist (SEC-01 to SEC-11)" class="w-full h-auto" />
+<img src="/images/tutorials/make-vibe-coded-applications-production-ready/make-vibe-coded-applications-production-ready-1.jpg" alt="Անվտանգության հենասյան ստուգաթերթը (SEC-01–SEC-11)" class="w-full h-auto" />
 </div>
 </figure>
 
@@ -131,7 +131,7 @@ score = 100 × (passed + 0.5 × warnings) ÷ (passed + warnings + failed)
 
 <figure class="my-8 max-w-md mx-auto">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/make-vibe-coded-applications-production-ready/make-vibe-coded-applications-production-ready-2.jpg" alt="Production readiness grading scale (A to E)" class="w-full h-auto" />
+<img src="/images/tutorials/make-vibe-coded-applications-production-ready/make-vibe-coded-applications-production-ready-2.jpg" alt="Production-ի պատրաստության գնահատման սանդղակը (A–E)" class="w-full h-auto" />
 </div>
 </figure>
 
@@ -139,7 +139,7 @@ score = 100 × (passed + 0.5 × warnings) ÷ (passed + warnings + failed)
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/make-vibe-coded-applications-production-ready/make-vibe-coded-applications-production-ready-3.jpg" alt="Production Hardening review of Natter" class="w-full h-auto" />
+<img src="/images/tutorials/make-vibe-coded-applications-production-ready/make-vibe-coded-applications-production-ready-3.jpg" alt="Natter-ի Production Hardening ստուգումը" class="w-full h-auto" />
 </div>
 </figure>
 </section>
@@ -157,7 +157,7 @@ score = 100 × (passed + 0.5 × warnings) ÷ (passed + warnings + failed)
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/make-vibe-coded-applications-production-ready/make-vibe-coded-applications-production-ready-4.jpg" alt="Choose Production hardening on onboarding screen" class="w-full h-auto" />
+<img src="/images/tutorials/make-vibe-coded-applications-production-ready/make-vibe-coded-applications-production-ready-4.jpg" alt="Production hardening-ի ընտրությունը մեկնարկային էկրանին" class="w-full h-auto" />
 </div>
 </figure>
 
@@ -175,7 +175,7 @@ score = 100 × (passed + 0.5 × warnings) ÷ (passed + warnings + failed)
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/make-vibe-coded-applications-production-ready/make-vibe-coded-applications-production-ready-5.jpg" alt="Bring in the codebase to harden" class="w-full h-auto" />
+<img src="/images/tutorials/make-vibe-coded-applications-production-ready/make-vibe-coded-applications-production-ready-5.jpg" alt="Ամրապնդվող կոդի բազայի ներմուծումը" class="w-full h-auto" />
 </div>
 </figure>
 </section>
@@ -189,7 +189,7 @@ score = 100 × (passed + 0.5 × warnings) ÷ (passed + warnings + failed)
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/make-vibe-coded-applications-production-ready/make-vibe-coded-applications-production-ready-6.jpg" alt="Building your concept from your codebase" class="w-full h-auto" />
+<img src="/images/tutorials/make-vibe-coded-applications-production-ready/make-vibe-coded-applications-production-ready-6.jpg" alt="Կոնցեպցիայի կառուցումը կոդի բազայից" class="w-full h-auto" />
 </div>
 </figure>
 </section>
@@ -205,7 +205,7 @@ score = 100 × (passed + 0.5 × warnings) ÷ (passed + warnings + failed)
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/make-vibe-coded-applications-production-ready/make-vibe-coded-applications-production-ready-7.jpg" alt="Reviewing your codebase for production" class="w-full h-auto" />
+<img src="/images/tutorials/make-vibe-coded-applications-production-ready/make-vibe-coded-applications-production-ready-7.jpg" alt="Կոդի բազայի ստուգումը production-ի համար" class="w-full h-auto" />
 </div>
 </figure>
 </section>
@@ -219,7 +219,7 @@ score = 100 × (passed + 0.5 × warnings) ÷ (passed + warnings + failed)
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/make-vibe-coded-applications-production-ready/make-vibe-coded-applications-production-ready-8.jpg" alt="Production readiness score and findings summary" class="w-full h-auto" />
+<img src="/images/tutorials/make-vibe-coded-applications-production-ready/make-vibe-coded-applications-production-ready-8.jpg" alt="Պատրաստության միավորը և արդյունքների ամփոփումը" class="w-full h-auto" />
 </div>
 </figure>
 
@@ -227,7 +227,7 @@ score = 100 × (passed + 0.5 × warnings) ÷ (passed + warnings + failed)
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/make-vibe-coded-applications-production-ready/make-vibe-coded-applications-production-ready-9.jpg" alt="Full review report and Run again" class="w-full h-auto" />
+<img src="/images/tutorials/make-vibe-coded-applications-production-ready/make-vibe-coded-applications-production-ready-9.jpg" alt="Ստուգման ամբողջական հաշվետվությունը և Run again" class="w-full h-auto" />
 </div>
 </figure>
 </section>
@@ -241,13 +241,13 @@ score = 100 × (passed + 0.5 × warnings) ÷ (passed + warnings + failed)
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/make-vibe-coded-applications-production-ready/make-vibe-coded-applications-production-ready-10.jpg" alt="Click Fix findings" class="w-full h-auto" />
+<img src="/images/tutorials/make-vibe-coded-applications-production-ready/make-vibe-coded-applications-production-ready-10.jpg" alt="Սեղմեք Fix findings" class="w-full h-auto" />
 </div>
 </figure>
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/make-vibe-coded-applications-production-ready/make-vibe-coded-applications-production-ready-11.jpg" alt="Choose how you want to fix findings" class="w-full h-auto" />
+<img src="/images/tutorials/make-vibe-coded-applications-production-ready/make-vibe-coded-applications-production-ready-11.jpg" alt="Արդյունքների ուղղման եղանակի ընտրությունը" class="w-full h-auto" />
 </div>
 </figure>
 
@@ -287,7 +287,7 @@ score = 100 × (passed + 0.5 × warnings) ÷ (passed + warnings + failed)
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/make-vibe-coded-applications-production-ready/make-vibe-coded-applications-production-ready-12.jpg" alt="Review planned changes and Confirm &amp; Apply" class="w-full h-auto" />
+<img src="/images/tutorials/make-vibe-coded-applications-production-ready/make-vibe-coded-applications-production-ready-12.jpg" alt="Պլանավորված փոփոխությունների դիտումը և Confirm &amp; Apply" class="w-full h-auto" />
 </div>
 </figure>
 

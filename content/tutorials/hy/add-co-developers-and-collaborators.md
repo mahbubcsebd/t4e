@@ -101,13 +101,13 @@ hideThumbnail: true
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/add-co-developers-and-collaborators/add-co-developers-1.jpg" alt="Edit User Role Permissions Dialog" class="w-full h-auto" />
+<img src="/images/tutorials/add-co-developers-and-collaborators/add-co-developers-1.jpg" alt="Edit User Role Permissions երկխոսության պատուհան" class="w-full h-auto" />
 </div>
 </figure>
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/add-co-developers-and-collaborators/add-co-developers-2.jpg" alt="Edit User Role Permissions Dialog - Project Manager" class="w-full h-auto" />
+<img src="/images/tutorials/add-co-developers-and-collaborators/add-co-developers-2.jpg" alt="Edit User Role Permissions երկխոսության պատուհան – Project Manager դեր" class="w-full h-auto" />
 </div>
 </figure>
 
@@ -131,7 +131,7 @@ hideThumbnail: true
 </ol>
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/add-co-developers-and-collaborators/add-co-developers-3.jpg" alt="Project List Users Tab" class="w-full h-auto" />
+<img src="/images/tutorials/add-co-developers-and-collaborators/add-co-developers-3.jpg" alt="Նախագծերի ցանկի Users ներդիրը" class="w-full h-auto" />
 </div>
 </figure>
 
@@ -140,7 +140,7 @@ hideThumbnail: true
 </ol>
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/add-co-developers-and-collaborators/add-co-developers-4.jpg" alt="Company Users list" class="w-full h-auto" />
+<img src="/images/tutorials/add-co-developers-and-collaborators/add-co-developers-4.jpg" alt="Ընկերության օգտատերերի ցանկը" class="w-full h-auto" />
 </div>
 </figure>
 
@@ -160,7 +160,7 @@ hideThumbnail: true
 </ol>
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/add-co-developers-and-collaborators/add-co-developers-5.jpg" alt="Add User Dialog" class="w-full h-auto" />
+<img src="/images/tutorials/add-co-developers-and-collaborators/add-co-developers-5.jpg" alt="Add User երկխոսության պատուհան" class="w-full h-auto" />
 </div>
 </figure>
 </section>
@@ -171,14 +171,14 @@ hideThumbnail: true
 <p class="mt-2">Add User երկխոսության մեջ <strong>Project Access</strong> վահանակը մնում է դատարկ, մինչև պահպանեք օգտատիրոջը՝</p>
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/add-co-developers-and-collaborators/add-co-developers-6.jpg" alt="Empty Project Access Panel" class="w-full h-auto" />
+<img src="/images/tutorials/add-co-developers-and-collaborators/add-co-developers-6.jpg" alt="Դատարկ Project Access վահանակ" class="w-full h-auto" />
 </div>
 </figure>
 
 <p class="mt-4">Պահպանելուց հետո նորից բացեք օգտատիրոջը խմբագրման (մատիտի) պատկերակով <strong>Actions</strong> սյունակում՝</p>
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/add-co-developers-and-collaborators/add-co-developers-7.jpg" alt="Edit User Icon" class="w-full h-auto" />
+<img src="/images/tutorials/add-co-developers-and-collaborators/add-co-developers-7.jpg" alt="Օգտատիրոջ խմբագրման պատկերակ" class="w-full h-auto" />
 </div>
 </figure>
 
@@ -190,7 +190,7 @@ hideThumbnail: true
 </ol>
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/add-co-developers-and-collaborators/add-co-developers-8.jpg" alt="Project Access dialog" class="w-full h-auto" />
+<img src="/images/tutorials/add-co-developers-and-collaborators/add-co-developers-8.jpg" alt="Project Access երկխոսության պատուհան" class="w-full h-auto" />
 </div>
 </figure>
 
@@ -203,7 +203,7 @@ hideThumbnail: true
 <p class="mt-6"><strong>Վարձո՞ւմ եք Marketplace-ի միջոցով։</strong> Նախագծերը նույն կերպ եք ընտրում, երբ պայմանագիր եք առաջարկում։ <strong>Projects the freelancer needs</strong>-ի տակ նշեք նախագծերը, որոնց վրա նա պետք է աշխատի, ապա ընտրեք նրա դերը և հասանելիության տեսակը։ Ֆրիլանսերն ավելացվում է Company Users-ում հենց այդ հասանելիությամբ, երբ ընդունում է պայմանագիրը։</p>
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/add-co-developers-and-collaborators/add-co-developers-9.jpg" alt="Marketplace contract dialog" class="w-full h-auto" />
+<img src="/images/tutorials/add-co-developers-and-collaborators/add-co-developers-9.jpg" alt="Marketplace-ի պայմանագրի երկխոսության պատուհան" class="w-full h-auto" />
 </div>
 </figure>
 </section>

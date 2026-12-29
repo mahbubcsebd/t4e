@@ -48,7 +48,7 @@ hideThumbnail: true
 
 <figure class="my-10">
 <div class="w-full md:max-w-[760px] mx-auto overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/post-quantum/pq-1.jpg" alt="Additional capabilities card with Post-Quantum Security Migration switched on" class="w-full h-auto" />
+<img src="/images/tutorials/post-quantum/pq-1.jpg" alt="Additional capabilities քարտը՝ միացված Post-Quantum Security Migration-ով" class="w-full h-auto" />
 </div>
 </figure>
 </section>
@@ -60,7 +60,7 @@ hideThumbnail: true
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/post-quantum/pq-2.jpg" alt="Start screen of a new project with the Migration assessment path" class="w-full h-auto" />
+<img src="/images/tutorials/post-quantum/pq-2.jpg" alt="Նոր նախագծի մեկնարկային էկրանը՝ Migration assessment ուղով" class="w-full h-auto" />
 </div>
 </figure>
 
@@ -68,7 +68,7 @@ hideThumbnail: true
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/post-quantum/pq-3.jpg" alt="Code source step with a GitHub address and a branch" class="w-full h-auto" />
+<img src="/images/tutorials/post-quantum/pq-3.jpg" alt="Կոդի աղբյուրի քայլը՝ GitHub հասցեով և ճյուղով" class="w-full h-auto" />
 </div>
 </figure>
 
@@ -76,7 +76,7 @@ hideThumbnail: true
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/post-quantum/pq-4.jpg" alt="Migration assessment that started by itself after the import" class="w-full h-auto" />
+<img src="/images/tutorials/post-quantum/pq-4.jpg" alt="Ներմուծումից հետո ինքնաբերաբար սկսված միգրացիայի գնահատումը" class="w-full h-auto" />
 </div>
 </figure>
 </section>
@@ -88,7 +88,7 @@ hideThumbnail: true
 
 <figure class="my-10">
 <div class="w-full md:max-w-[360px] mx-auto overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/post-quantum/pq-5.jpg" alt="Migration Assessment in the Quality group of MCP and Tools" class="w-full h-auto" />
+<img src="/images/tutorials/post-quantum/pq-5.jpg" alt="Migration Assessment-ը MCP and Tools-ի Quality խմբում" class="w-full h-auto" />
 </div>
 </figure>
 
@@ -106,7 +106,7 @@ hideThumbnail: true
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/post-quantum/pq-6.jpg" alt="Window before the first run with the two choices and the start button" class="w-full h-auto" />
+<img src="/images/tutorials/post-quantum/pq-6.jpg" alt="Առաջին գործարկումից առաջ պատուհանը՝ երկու ընտրությամբ և մեկնարկի կոճակով" class="w-full h-auto" />
 </div>
 </figure>
 </section>
@@ -130,7 +130,7 @@ hideThumbnail: true
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/post-quantum/pq-7.jpg" alt="Finished assessment with the verdict on the left and the modules on the right" class="w-full h-auto" />
+<img src="/images/tutorials/post-quantum/pq-7.jpg" alt="Ավարտված գնահատում՝ ձախում եզրակացությունը, աջում մոդուլները" class="w-full h-auto" />
 </div>
 </figure>
 </section>
@@ -142,7 +142,7 @@ hideThumbnail: true
 
 <figure class="my-10">
 <div class="w-full md:max-w-[760px] mx-auto overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/post-quantum/pq-9.jpg" alt="Quantum status card" class="w-full h-auto" />
+<img src="/images/tutorials/post-quantum/pq-9.jpg" alt="Quantum status քարտը" class="w-full h-auto" />
 </div>
 </figure>
 
@@ -150,7 +150,7 @@ hideThumbnail: true
 
 <figure class="my-10">
 <div class="w-full md:max-w-[760px] mx-auto overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/post-quantum/pq-10.jpg" alt="What it protects card" class="w-full h-auto" />
+<img src="/images/tutorials/post-quantum/pq-10.jpg" alt="What it protects քարտը" class="w-full h-auto" />
 </div>
 </figure>
 
@@ -158,7 +158,7 @@ hideThumbnail: true
 
 <figure class="my-10">
 <div class="w-full md:max-w-[760px] mx-auto overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/post-quantum/pq-8.jpg" alt="What comes when: the findings against the dates of the chosen policy" class="w-full h-auto" />
+<img src="/images/tutorials/post-quantum/pq-8.jpg" alt="What comes when՝ արդյունքները ընտրված քաղաքականության ժամկետների համեմատ" class="w-full h-auto" />
 </div>
 </figure>
 </section>
@@ -170,7 +170,7 @@ hideThumbnail: true
 
 <figure class="my-10">
 <div class="w-full md:max-w-[640px] mx-auto overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/post-quantum/pq-11.jpg" alt="Libraries and tools, each with what it becomes" class="w-full h-auto" />
+<img src="/images/tutorials/post-quantum/pq-11.jpg" alt="Գրադարաններ և գործիքներ, յուրաքանչյուրի դիմաց՝ ինչի է այն վերածվում" class="w-full h-auto" />
 </div>
 </figure>
 
@@ -178,7 +178,7 @@ hideThumbnail: true
 
 <figure class="my-10">
 <div class="w-full md:max-w-[700px] mx-auto overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/post-quantum/pq-17.jpg" alt="What it protects and What comes when cards" class="w-full h-auto" />
+<img src="/images/tutorials/post-quantum/pq-17.jpg" alt="What it protects և What comes when քարտերը" class="w-full h-auto" />
 </div>
 </figure>
 
@@ -186,7 +186,7 @@ hideThumbnail: true
 
 <figure class="my-10">
 <div class="w-full md:max-w-[700px] mx-auto overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/post-quantum/pq-18.jpg" alt="What comes when card with the policy dates" class="w-full h-auto" />
+<img src="/images/tutorials/post-quantum/pq-18.jpg" alt="What comes when քարտը՝ քաղաքականության ժամկետներով" class="w-full h-auto" />
 </div>
 </figure>
 </section>
@@ -198,7 +198,7 @@ hideThumbnail: true
 
 <figure class="my-10">
 <div class="w-full md:max-w-[700px] mx-auto overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/post-quantum/pq-12.jpg" alt="An opened module: risks with file and line, and what to do" class="w-full h-auto" />
+<img src="/images/tutorials/post-quantum/pq-12.jpg" alt="Բացված մոդուլ՝ ռիսկերը ֆայլով և տողով, և ինչ անել" class="w-full h-auto" />
 </div>
 </figure>
 
@@ -206,7 +206,7 @@ hideThumbnail: true
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/post-quantum/pq-13.jpg" alt="What was found, filtered to one line of the calendar" class="w-full h-auto" />
+<img src="/images/tutorials/post-quantum/pq-13.jpg" alt="Գտնվածը՝ զտված օրացույցի մեկ տողով" class="w-full h-auto" />
 </div>
 </figure>
 </section>
@@ -220,13 +220,13 @@ hideThumbnail: true
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/post-quantum/pq-14.jpg" alt="Converted code: decisions for the whole project, the files and the comparison" class="w-full h-auto" />
+<img src="/images/tutorials/post-quantum/pq-14.jpg" alt="Փոխարկված կոդ՝ որոշումներ ամբողջ նախագծի համար, ֆայլերը և համեմատությունը" class="w-full h-auto" />
 </div>
 </figure>
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/post-quantum/pq-15.jpg" alt="Original and converted code side by side" class="w-full h-auto" />
+<img src="/images/tutorials/post-quantum/pq-15.jpg" alt="Սկզբնական և փոխարկված կոդը կողք կողքի" class="w-full h-auto" />
 </div>
 </figure>
 
@@ -234,7 +234,7 @@ hideThumbnail: true
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/post-quantum/pq-16.jpg" alt="Every change with its reason, and the review notes" class="w-full h-auto" />
+<img src="/images/tutorials/post-quantum/pq-16.jpg" alt="Յուրաքանչյուր փոփոխություն իր պատճառով, և ստուգման նշումները" class="w-full h-auto" />
 </div>
 </figure>
 
@@ -248,7 +248,7 @@ hideThumbnail: true
 
 <figure class="my-10">
 <div class="w-full md:max-w-[700px] mx-auto overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/post-quantum/pq-19.jpg" alt="Libraries and tools table, token and runtime rows" class="w-full h-auto" />
+<img src="/images/tutorials/post-quantum/pq-19.jpg" alt="Գրադարանների և գործիքների աղյուսակը, token-ի և runtime-ի տողերը" class="w-full h-auto" />
 </div>
 </figure>
 
@@ -256,7 +256,7 @@ hideThumbnail: true
 
 <figure class="my-10">
 <div class="w-full md:max-w-[700px] mx-auto overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/post-quantum/pq-20.jpg" alt="Libraries and tools table, first rows" class="w-full h-auto" />
+<img src="/images/tutorials/post-quantum/pq-20.jpg" alt="Գրադարանների և գործիքների աղյուսակը, առաջին տողերը" class="w-full h-auto" />
 </div>
 </figure>
 </section>

@@ -34,7 +34,7 @@ description: "Ismerje meg, hogyan elemzi a Think4Ever a meglévő tárházát, �
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/turn-existing-code-into-a-living-blueprint/turn-existing-code-into-a-living-blueprint-1.jpg" alt="What do you need to understand or change?" class="w-full h-auto" />
+<img src="/images/tutorials/turn-existing-code-into-a-living-blueprint/turn-existing-code-into-a-living-blueprint-1.jpg" alt="Mit kell megértenie vagy megváltoztatnia?" class="w-full h-auto" />
 </div>
 </figure>
 
@@ -45,7 +45,7 @@ description: "Ismerje meg, hogyan elemzi a Think4Ever a meglévő tárházát, �
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/turn-existing-code-into-a-living-blueprint/turn-existing-code-into-a-living-blueprint-2.jpg" alt="Import from a public GitHub URL" class="w-full h-auto" />
+<img src="/images/tutorials/turn-existing-code-into-a-living-blueprint/turn-existing-code-into-a-living-blueprint-2.jpg" alt="Importálás nyilvános GitHub URL-ről" class="w-full h-auto" />
 </div>
 </figure>
 </section>
@@ -58,7 +58,7 @@ description: "Ismerje meg, hogyan elemzi a Think4Ever a meglévő tárházát, �
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/turn-existing-code-into-a-living-blueprint/turn-existing-code-into-a-living-blueprint-3.jpg" alt="Project Structure Map" class="w-full h-auto" />
+<img src="/images/tutorials/turn-existing-code-into-a-living-blueprint/turn-existing-code-into-a-living-blueprint-3.jpg" alt="A projekt szerkezeti térképe" class="w-full h-auto" />
 </div>
 </figure>
 
@@ -84,7 +84,7 @@ description: "Ismerje meg, hogyan elemzi a Think4Ever a meglévő tárházát, �
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/turn-existing-code-into-a-living-blueprint/turn-existing-code-into-a-living-blueprint-5.jpg" alt="Summary modal" class="w-full h-auto" />
+<img src="/images/tutorials/turn-existing-code-into-a-living-blueprint/turn-existing-code-into-a-living-blueprint-5.jpg" alt="Összefoglaló ablak" class="w-full h-auto" />
 </div>
 </figure>
 
@@ -104,7 +104,7 @@ description: "Ismerje meg, hogyan elemzi a Think4Ever a meglévő tárházát, �
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/turn-existing-code-into-a-living-blueprint/turn-existing-code-into-a-living-blueprint-7.jpg" alt="Business Flows" class="w-full h-auto" />
+<img src="/images/tutorials/turn-existing-code-into-a-living-blueprint/turn-existing-code-into-a-living-blueprint-7.jpg" alt="Üzleti folyamatok" class="w-full h-auto" />
 </div>
 </figure>
 
@@ -115,7 +115,7 @@ description: "Ismerje meg, hogyan elemzi a Think4Ever a meglévő tárházát, �
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/turn-existing-code-into-a-living-blueprint/turn-existing-code-into-a-living-blueprint-8.jpg" alt="Business Rules" class="w-full h-auto" />
+<img src="/images/tutorials/turn-existing-code-into-a-living-blueprint/turn-existing-code-into-a-living-blueprint-8.jpg" alt="Üzleti szabályok" class="w-full h-auto" />
 </div>
 </figure>
 
@@ -126,7 +126,7 @@ description: "Ismerje meg, hogyan elemzi a Think4Ever a meglévő tárházát, �
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/turn-existing-code-into-a-living-blueprint/turn-existing-code-into-a-living-blueprint-9.jpg" alt="Data Objects" class="w-full h-auto" />
+<img src="/images/tutorials/turn-existing-code-into-a-living-blueprint/turn-existing-code-into-a-living-blueprint-9.jpg" alt="Adatobjektumok" class="w-full h-auto" />
 </div>
 </figure>
 </section>
@@ -147,7 +147,7 @@ description: "Ismerje meg, hogyan elemzi a Think4Ever a meglévő tárházát, �
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/turn-existing-code-into-a-living-blueprint/turn-existing-code-into-a-living-blueprint-10.jpg" alt="Edit Block modal" class="w-full h-auto" />
+<img src="/images/tutorials/turn-existing-code-into-a-living-blueprint/turn-existing-code-into-a-living-blueprint-10.jpg" alt="Edit Block ablak" class="w-full h-auto" />
 </div>
 </figure>
 

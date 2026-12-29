@@ -50,7 +50,7 @@ hideThumbnail: true
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/design-in-think-code-in-codex/design-in-think-code-in-codex-1.jpg" alt="Choose Design from intent in Think4Ever" class="w-full h-auto" />
+<img src="/images/tutorials/design-in-think-code-in-codex/design-in-think-code-in-codex-1.jpg" alt="Design from intent-ի ընտրությունը Think4Ever-ում" class="w-full h-auto" />
 </div>
 </figure>
 
@@ -60,7 +60,7 @@ hideThumbnail: true
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/design-in-think-code-in-codex/design-in-think-code-in-codex-2.jpg" alt="Describe the business objective" class="w-full h-auto" />
+<img src="/images/tutorials/design-in-think-code-in-codex/design-in-think-code-in-codex-2.jpg" alt="Բիզնես նպատակի նկարագրությունը" class="w-full h-auto" />
 </div>
 </figure>
 
@@ -70,7 +70,7 @@ hideThumbnail: true
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/design-in-think-code-in-codex/design-in-think-code-in-codex-3.jpg" alt="Resolve first decisions" class="w-full h-auto" />
+<img src="/images/tutorials/design-in-think-code-in-codex/design-in-think-code-in-codex-3.jpg" alt="Առաջին որոշումների կայացումը" class="w-full h-auto" />
 </div>
 </figure>
 
@@ -80,13 +80,13 @@ hideThumbnail: true
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/design-in-think-code-in-codex/design-in-think-code-in-codex-4.jpg" alt="Requirements Analysis Round 1" class="w-full h-auto" />
+<img src="/images/tutorials/design-in-think-code-in-codex/design-in-think-code-in-codex-4.jpg" alt="Requirements Analysis, 1-ին փուլ" class="w-full h-auto" />
 </div>
 </figure>
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/design-in-think-code-in-codex/design-in-think-code-in-codex-5.jpg" alt="Requirements Analysis Round 2" class="w-full h-auto" />
+<img src="/images/tutorials/design-in-think-code-in-codex/design-in-think-code-in-codex-5.jpg" alt="Requirements Analysis, 2-րդ փուլ" class="w-full h-auto" />
 </div>
 </figure>
 
@@ -96,7 +96,7 @@ hideThumbnail: true
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/design-in-think-code-in-codex/design-in-think-code-in-codex-6.jpg" alt="Approve the blueprint" class="w-full h-auto" />
+<img src="/images/tutorials/design-in-think-code-in-codex/design-in-think-code-in-codex-6.jpg" alt="Blueprint-ի հաստատումը" class="w-full h-auto" />
 </div>
 </figure>
 
@@ -106,7 +106,7 @@ hideThumbnail: true
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/design-in-think-code-in-codex/design-in-think-code-in-codex-7.jpg" alt="Choose a theme" class="w-full h-auto" />
+<img src="/images/tutorials/design-in-think-code-in-codex/design-in-think-code-in-codex-7.jpg" alt="Թեմայի ընտրությունը" class="w-full h-auto" />
 </div>
 </figure>
 
@@ -116,7 +116,7 @@ hideThumbnail: true
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/design-in-think-code-in-codex/design-in-think-code-in-codex-8.jpg" alt="Generate the UI screens" class="w-full h-auto" />
+<img src="/images/tutorials/design-in-think-code-in-codex/design-in-think-code-in-codex-8.jpg" alt="UI էկրանների գեներացումը" class="w-full h-auto" />
 </div>
 </figure>
 
@@ -126,7 +126,7 @@ hideThumbnail: true
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/design-in-think-code-in-codex/design-in-think-code-in-codex-9.jpg" alt="Review the UI screens" class="w-full h-auto" />
+<img src="/images/tutorials/design-in-think-code-in-codex/design-in-think-code-in-codex-9.jpg" alt="UI էկրանների դիտարկումը" class="w-full h-auto" />
 </div>
 </figure>
 </section>
@@ -161,7 +161,7 @@ args = [
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/design-in-think-code-in-codex/design-in-think-code-in-codex-10.jpg" alt="MCP and Tools — Codex panel in Think4Ever" class="w-full h-auto" />
+<img src="/images/tutorials/design-in-think-code-in-codex/design-in-think-code-in-codex-10.jpg" alt="MCP and Tools – Codex վահանակը Think4Ever-ում" class="w-full h-auto" />
 </div>
 </figure>
 
@@ -179,7 +179,7 @@ args = [
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/design-in-think-code-in-codex/design-in-think-code-in-codex-11.jpg" alt="Choose Build with Codex in UI Designs" class="w-full h-auto" />
+<img src="/images/tutorials/design-in-think-code-in-codex/design-in-think-code-in-codex-11.jpg" alt="Build with Codex-ի ընտրությունը UI Designs-ում" class="w-full h-auto" />
 </div>
 </figure>
 
@@ -189,7 +189,7 @@ args = [
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/design-in-think-code-in-codex/design-in-think-code-in-codex-12.jpg" alt="Copy the build brief from the Codex panel" class="w-full h-auto" />
+<img src="/images/tutorials/design-in-think-code-in-codex/design-in-think-code-in-codex-12.jpg" alt="Կառուցման առաջադրանքի պատճենումը Codex վահանակից" class="w-full h-auto" />
 </div>
 </figure>
 
@@ -199,7 +199,7 @@ args = [
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/design-in-think-code-in-codex/design-in-think-code-in-codex-13.jpg" alt="Open an empty project folder in Codex" class="w-full h-auto" />
+<img src="/images/tutorials/design-in-think-code-in-codex/design-in-think-code-in-codex-13.jpg" alt="Դատարկ նախագծի թղթապանակի բացումը Codex-ում" class="w-full h-auto" />
 </div>
 </figure>
 
@@ -209,7 +209,7 @@ args = [
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/design-in-think-code-in-codex/design-in-think-code-in-codex-14.jpg" alt="Paste the brief and send it to Codex" class="w-full h-auto" />
+<img src="/images/tutorials/design-in-think-code-in-codex/design-in-think-code-in-codex-14.jpg" alt="Առաջադրանքի տեղադրումը և ուղարկումը Codex-ին" class="w-full h-auto" />
 </div>
 </figure>
 </section>

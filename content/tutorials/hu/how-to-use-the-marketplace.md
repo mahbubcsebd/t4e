@@ -39,7 +39,7 @@ hideThumbnail: true
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/think4ever-marketplace/marketplace-1.jpg" alt="How it works flowchart" class="w-full h-auto" />
+<img src="/images/tutorials/think4ever-marketplace/marketplace-1.jpg" alt="Folyamatábra a működésről" class="w-full h-auto" />
 </div>
 <figcaption class="text-center text-sm text-gray-400 mt-3 italic">Marketplace-folyamat • megbízó és szabadúszó</figcaption>
 </figure>
@@ -60,7 +60,7 @@ hideThumbnail: true
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/think4ever-marketplace/marketplace-2.jpg" alt="Jobs tab" class="w-full h-auto" />
+<img src="/images/tutorials/think4ever-marketplace/marketplace-2.jpg" alt="A Jobs lap" class="w-full h-auto" />
 </div>
 </figure>
 
@@ -70,7 +70,7 @@ hideThumbnail: true
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/think4ever-marketplace/marketplace-3.jpg" alt="Connect projects" class="w-full h-auto" />
+<img src="/images/tutorials/think4ever-marketplace/marketplace-3.jpg" alt="Projektek összekapcsolása" class="w-full h-auto" />
 </div>
 </figure>
 
@@ -81,7 +81,7 @@ hideThumbnail: true
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/think4ever-marketplace/marketplace-4.jpg" alt="ThinkBrain drafts the job" class="w-full h-auto" />
+<img src="/images/tutorials/think4ever-marketplace/marketplace-4.jpg" alt="A ThinkBrain megírja a munkahirdetést" class="w-full h-auto" />
 </div>
 </figure>
 
@@ -104,7 +104,7 @@ hideThumbnail: true
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/think4ever-marketplace/marketplace-5.jpg" alt="Post a job form" class="w-full h-auto" />
+<img src="/images/tutorials/think4ever-marketplace/marketplace-5.jpg" alt="Munkahirdetés feladása űrlap" class="w-full h-auto" />
 </div>
 </figure>
 
@@ -147,13 +147,13 @@ hideThumbnail: true
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/think4ever-marketplace/marketplace-6.jpg" alt="Browse jobs and send proposals" class="w-full h-auto" />
+<img src="/images/tutorials/think4ever-marketplace/marketplace-6.jpg" alt="Munkák böngészése és ajánlatok küldése" class="w-full h-auto" />
 </div>
 </figure>
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/think4ever-marketplace/marketplace-7.jpg" alt="Send a proposal modal" class="w-full h-auto" />
+<img src="/images/tutorials/think4ever-marketplace/marketplace-7.jpg" alt="Ajánlatküldő ablak" class="w-full h-auto" />
 </div>
 </figure>
 
@@ -174,7 +174,7 @@ hideThumbnail: true
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/think4ever-marketplace/marketplace-8.jpg" alt="Re-score proposals" class="w-full h-auto" />
+<img src="/images/tutorials/think4ever-marketplace/marketplace-8.jpg" alt="Az ajánlatok újrapontozása" class="w-full h-auto" />
 </div>
 </figure>
 
@@ -198,7 +198,7 @@ hideThumbnail: true
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/think4ever-marketplace/marketplace-9.jpg" alt="Offer a contract settings" class="w-full h-auto" />
+<img src="/images/tutorials/think4ever-marketplace/marketplace-9.jpg" alt="Szerződésajánlat beállításai" class="w-full h-auto" />
 </div>
 </figure>
 
@@ -215,13 +215,13 @@ hideThumbnail: true
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/think4ever-marketplace/marketplace-10.jpg" alt="Contract view" class="w-full h-auto" />
+<img src="/images/tutorials/think4ever-marketplace/marketplace-10.jpg" alt="A szerződés nézete" class="w-full h-auto" />
 </div>
 </figure>
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/think4ever-marketplace/marketplace-11.jpg" alt="Contract accepted and MCP access snippet" class="w-full h-auto" />
+<img src="/images/tutorials/think4ever-marketplace/marketplace-11.jpg" alt="Elfogadott szerződés és MCP-hozzáférési kódrészlet" class="w-full h-auto" />
 </div>
 </figure>
 

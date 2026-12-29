@@ -101,13 +101,13 @@ hideThumbnail: true
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/add-co-developers-and-collaborators/add-co-developers-1.jpg" alt="Edit User Role Permissions Dialog" class="w-full h-auto" />
+<img src="/images/tutorials/add-co-developers-and-collaborators/add-co-developers-1.jpg" alt="Edit User Role Permissions párbeszédablak" class="w-full h-auto" />
 </div>
 </figure>
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/add-co-developers-and-collaborators/add-co-developers-2.jpg" alt="Edit User Role Permissions Dialog - Project Manager" class="w-full h-auto" />
+<img src="/images/tutorials/add-co-developers-and-collaborators/add-co-developers-2.jpg" alt="Edit User Role Permissions párbeszédablak – Project Manager szerepkör" class="w-full h-auto" />
 </div>
 </figure>
 
@@ -131,7 +131,7 @@ hideThumbnail: true
 </ol>
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/add-co-developers-and-collaborators/add-co-developers-3.jpg" alt="Project List Users Tab" class="w-full h-auto" />
+<img src="/images/tutorials/add-co-developers-and-collaborators/add-co-developers-3.jpg" alt="A projektlista Users lapja" class="w-full h-auto" />
 </div>
 </figure>
 
@@ -140,7 +140,7 @@ hideThumbnail: true
 </ol>
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/add-co-developers-and-collaborators/add-co-developers-4.jpg" alt="Company Users list" class="w-full h-auto" />
+<img src="/images/tutorials/add-co-developers-and-collaborators/add-co-developers-4.jpg" alt="A vállalat felhasználóinak listája" class="w-full h-auto" />
 </div>
 </figure>
 
@@ -160,7 +160,7 @@ hideThumbnail: true
 </ol>
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/add-co-developers-and-collaborators/add-co-developers-5.jpg" alt="Add User Dialog" class="w-full h-auto" />
+<img src="/images/tutorials/add-co-developers-and-collaborators/add-co-developers-5.jpg" alt="Add User párbeszédablak" class="w-full h-auto" />
 </div>
 </figure>
 </section>
@@ -171,14 +171,14 @@ hideThumbnail: true
 <p class="mt-2">Az Add User párbeszédablakban a <strong>Project Access</strong> panel üres marad, amíg el nem menti a felhasználót:</p>
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/add-co-developers-and-collaborators/add-co-developers-6.jpg" alt="Empty Project Access Panel" class="w-full h-auto" />
+<img src="/images/tutorials/add-co-developers-and-collaborators/add-co-developers-6.jpg" alt="Üres Project Access panel" class="w-full h-auto" />
 </div>
 </figure>
 
 <p class="mt-4">Mentés után nyissa meg újra a felhasználót az <strong>Actions</strong> oszlopban lévő szerkesztés (ceruza) ikonnal:</p>
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/add-co-developers-and-collaborators/add-co-developers-7.jpg" alt="Edit User Icon" class="w-full h-auto" />
+<img src="/images/tutorials/add-co-developers-and-collaborators/add-co-developers-7.jpg" alt="Felhasználó szerkesztése ikon" class="w-full h-auto" />
 </div>
 </figure>
 
@@ -190,7 +190,7 @@ hideThumbnail: true
 </ol>
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/add-co-developers-and-collaborators/add-co-developers-8.jpg" alt="Project Access dialog" class="w-full h-auto" />
+<img src="/images/tutorials/add-co-developers-and-collaborators/add-co-developers-8.jpg" alt="Project Access párbeszédablak" class="w-full h-auto" />
 </div>
 </figure>
 
@@ -203,7 +203,7 @@ hideThumbnail: true
 <p class="mt-6"><strong>A Marketplace-en keresztül veszi fel?</strong> A projekteket ugyanígy választja ki, amikor szerződést ajánl. A <strong>Projects the freelancer needs</strong> alatt jelölje be azokat a projekteket, amelyeken a szabadúszónak dolgoznia kell, majd válassza ki a szerepkörét és a hozzáférés típusát. A szabadúszó pontosan ezzel a hozzáféréssel kerül be a Company Users listába, amikor elfogadja.</p>
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/add-co-developers-and-collaborators/add-co-developers-9.jpg" alt="Marketplace contract dialog" class="w-full h-auto" />
+<img src="/images/tutorials/add-co-developers-and-collaborators/add-co-developers-9.jpg" alt="A Marketplace szerződés párbeszédablaka" class="w-full h-auto" />
 </div>
 </figure>
 </section>

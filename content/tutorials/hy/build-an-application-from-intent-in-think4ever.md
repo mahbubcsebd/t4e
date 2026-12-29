@@ -47,7 +47,7 @@ seoDescription: "Սկսեք բիզնես արդյունքից, և Think4Ever-ը 
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/build-an-application-from-intent-in-think4ever/build-an-application-from-intent-in-think4ever-2.jpg" alt="What do you need to understand or change?" class="w-full h-auto" />
+<img src="/images/tutorials/build-an-application-from-intent-in-think4ever/build-an-application-from-intent-in-think4ever-2.jpg" alt="Ի՞նչ պետք է հասկանաք կամ փոխեք" class="w-full h-auto" />
 </div>
 </figure>
 
@@ -63,7 +63,7 @@ seoDescription: "Սկսեք բիզնես արդյունքից, և Think4Ever-ը 
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/build-an-application-from-intent-in-think4ever/build-an-application-from-intent-in-think4ever-3.jpg" alt="What should this application accomplish?" class="w-full h-auto" />
+<img src="/images/tutorials/build-an-application-from-intent-in-think4ever/build-an-application-from-intent-in-think4ever-3.jpg" alt="Ի՞նչ պետք է անի այս հավելվածը" class="w-full h-auto" />
 </div>
 </figure>
 
@@ -73,7 +73,7 @@ seoDescription: "Սկսեք բիզնես արդյունքից, և Think4Ever-ը 
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/build-an-application-from-intent-in-think4ever/build-an-application-from-intent-in-think4ever-4.jpg" alt="Chat with ThinkBrain" class="w-full h-auto" />
+<img src="/images/tutorials/build-an-application-from-intent-in-think4ever/build-an-application-from-intent-in-think4ever-4.jpg" alt="Զրույց ThinkBrain-ի հետ" class="w-full h-auto" />
 </div>
 </figure>
 
@@ -84,7 +84,7 @@ seoDescription: "Սկսեք բիզնես արդյունքից, և Think4Ever-ը 
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/build-an-application-from-intent-in-think4ever/build-an-application-from-intent-in-think4ever-5.jpg" alt="Requirements Analysis questions" class="w-full h-auto" />
+<img src="/images/tutorials/build-an-application-from-intent-in-think4ever/build-an-application-from-intent-in-think4ever-5.jpg" alt="Requirements Analysis-ի հարցերը" class="w-full h-auto" />
 </div>
 </figure>
 
@@ -94,7 +94,7 @@ seoDescription: "Սկսեք բիզնես արդյունքից, և Think4Ever-ը 
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/build-an-application-from-intent-in-think4ever/build-an-application-from-intent-in-think4ever-6.jpg" alt="Requirements Analysis summary" class="w-full h-auto" />
+<img src="/images/tutorials/build-an-application-from-intent-in-think4ever/build-an-application-from-intent-in-think4ever-6.jpg" alt="Requirements Analysis-ի ամփոփումը" class="w-full h-auto" />
 </div>
 </figure>
 </section>
@@ -151,7 +151,7 @@ seoDescription: "Սկսեք բիզնես արդյունքից, և Think4Ever-ը 
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/build-an-application-from-intent-in-think4ever/build-an-application-from-intent-in-think4ever-8.jpg" alt="Business Flows map" class="w-full h-auto" />
+<img src="/images/tutorials/build-an-application-from-intent-in-think4ever/build-an-application-from-intent-in-think4ever-8.jpg" alt="Բիզնես հոսքերի քարտեզը" class="w-full h-auto" />
 </div>
 </figure>
 
@@ -166,7 +166,7 @@ seoDescription: "Սկսեք բիզնես արդյունքից, և Think4Ever-ը 
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/build-an-application-from-intent-in-think4ever/build-an-application-from-intent-in-think4ever-9.jpg" alt="UI Designs tab" class="w-full h-auto" />
+<img src="/images/tutorials/build-an-application-from-intent-in-think4ever/build-an-application-from-intent-in-think4ever-9.jpg" alt="UI Designs ներդիրը" class="w-full h-auto" />
 </div>
 </figure>
 
@@ -217,7 +217,7 @@ seoDescription: "Սկսեք բիզնես արդյունքից, և Think4Ever-ը 
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/build-an-application-from-intent-in-think4ever/build-an-application-from-intent-in-think4ever-10.jpg" alt="How do you want to build it?" class="w-full h-auto" />
+<img src="/images/tutorials/build-an-application-from-intent-in-think4ever/build-an-application-from-intent-in-think4ever-10.jpg" alt="Ինչպե՞ս եք ուզում այն կառուցել" class="w-full h-auto" />
 </div>
 </figure>
 
@@ -232,7 +232,7 @@ seoDescription: "Սկսեք բիզնես արդյունքից, և Think4Ever-ը 
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/build-an-application-from-intent-in-think4ever/build-an-application-from-intent-in-think4ever-11.jpg" alt="From Design audit and plan" class="w-full h-auto" />
+<img src="/images/tutorials/build-an-application-from-intent-in-think4ever/build-an-application-from-intent-in-think4ever-11.jpg" alt="Ստուգում և պլան դիզայնից (From Design)" class="w-full h-auto" />
 </div>
 </figure>
 
@@ -242,7 +242,7 @@ seoDescription: "Սկսեք բիզնես արդյունքից, և Think4Ever-ը 
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/build-an-application-from-intent-in-think4ever/build-an-application-from-intent-in-think4ever-12.jpg" alt="Review plan" class="w-full h-auto" />
+<img src="/images/tutorials/build-an-application-from-intent-in-think4ever/build-an-application-from-intent-in-think4ever-12.jpg" alt="Պլանի դիտարկումը" class="w-full h-auto" />
 </div>
 </figure>
 
@@ -251,7 +251,7 @@ seoDescription: "Սկսեք բիզնես արդյունքից, և Think4Ever-ը 
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/build-an-application-from-intent-in-think4ever/build-an-application-from-intent-in-think4ever-13.jpg" alt="Code generation IDE" class="w-full h-auto" />
+<img src="/images/tutorials/build-an-application-from-intent-in-think4ever/build-an-application-from-intent-in-think4ever-13.jpg" alt="Կոդի գեներացման IDE" class="w-full h-auto" />
 </div>
 </figure>
 
@@ -260,7 +260,7 @@ seoDescription: "Սկսեք բիզնես արդյունքից, և Think4Ever-ը 
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/build-an-application-from-intent-in-think4ever/build-an-application-from-intent-in-think4ever-14.jpg" alt="Running app" class="w-full h-auto" />
+<img src="/images/tutorials/build-an-application-from-intent-in-think4ever/build-an-application-from-intent-in-think4ever-14.jpg" alt="Աշխատող հավելվածը" class="w-full h-auto" />
 </div>
 </figure>
 

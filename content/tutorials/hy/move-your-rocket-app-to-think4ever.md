@@ -65,7 +65,7 @@ hideThumbnail: true
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/move-your-rocket-app-to-think4ever/move-your-rocket-app-to-think4ever-1.jpg" alt="Choose where the code comes from" class="w-full h-auto" />
+<img src="/images/tutorials/move-your-rocket-app-to-think4ever/move-your-rocket-app-to-think4ever-1.jpg" alt="Ընտրեք, թե որտեղից է գալիս կոդը" class="w-full h-auto" />
 </div>
 </figure>
 
@@ -75,7 +75,7 @@ hideThumbnail: true
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/move-your-rocket-app-to-think4ever/move-your-rocket-app-to-think4ever-2.jpg" alt="Import the repository or ZIP" class="w-full h-auto" />
+<img src="/images/tutorials/move-your-rocket-app-to-think4ever/move-your-rocket-app-to-think4ever-2.jpg" alt="Repository-ի կամ ZIP-ի ներմուծումը" class="w-full h-auto" />
 </div>
 </figure>
 
@@ -87,7 +87,7 @@ hideThumbnail: true
 
 <figure class="my-10">
 <div class="w-full md:max-w-[600px] mx-auto overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/move-your-rocket-app-to-think4ever/move-your-rocket-app-to-think4ever-3.jpg" alt="Publish App window with a name for the address" class="w-full h-auto" />
+<img src="/images/tutorials/move-your-rocket-app-to-think4ever/move-your-rocket-app-to-think4ever-3.jpg" alt="Publish App պատուհանը՝ հասցեի անունով" class="w-full h-auto" />
 </div>
 </figure>
 
@@ -95,7 +95,7 @@ hideThumbnail: true
 
 <figure class="my-10">
 <div class="w-full md:max-w-[600px] mx-auto overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/move-your-rocket-app-to-think4ever/move-your-rocket-app-to-think4ever-4.jpg" alt="Publishing progress, step by step" class="w-full h-auto" />
+<img src="/images/tutorials/move-your-rocket-app-to-think4ever/move-your-rocket-app-to-think4ever-4.jpg" alt="Հրապարակման ընթացքը՝ քայլ առ քայլ" class="w-full h-auto" />
 </div>
 </figure>
 
@@ -105,13 +105,13 @@ hideThumbnail: true
 
 <figure class="my-10">
 <div class="w-full md:max-w-[600px] mx-auto overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/move-your-rocket-app-to-think4ever/move-your-rocket-app-to-think4ever-5.jpg" alt="The app is online" class="w-full h-auto" />
+<img src="/images/tutorials/move-your-rocket-app-to-think4ever/move-your-rocket-app-to-think4ever-5.jpg" alt="Հավելվածը առցանց է" class="w-full h-auto" />
 </div>
 </figure>
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/move-your-rocket-app-to-think4ever/move-your-rocket-app-to-think4ever-6.jpg" alt="The cake shop at its new address" class="w-full h-auto" />
+<img src="/images/tutorials/move-your-rocket-app-to-think4ever/move-your-rocket-app-to-think4ever-6.jpg" alt="Հրուշակեղենի խանութը նոր հասցեում" class="w-full h-auto" />
 </div>
 <figcaption class="text-center text-sm text-gray-500 mt-2">Տորթի խանութը՝ տեղափոխված Rocket-ից՝ իր նոր հասցեով։</figcaption>
 </figure>
@@ -148,7 +148,7 @@ hideThumbnail: true
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/move-your-rocket-app-to-think4ever/move-your-rocket-app-to-think4ever-7.jpg" alt="Import the code of the app" class="w-full h-auto" />
+<img src="/images/tutorials/move-your-rocket-app-to-think4ever/move-your-rocket-app-to-think4ever-7.jpg" alt="Հավելվածի կոդի ներմուծումը" class="w-full h-auto" />
 </div>
 </figure>
 
@@ -163,7 +163,7 @@ hideThumbnail: true
 
 <figure class="my-10">
 <div class="w-full md:max-w-[600px] mx-auto overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/move-your-rocket-app-to-think4ever/move-your-rocket-app-to-think4ever-8.jpg" alt="Connect Supabase from the Publish App window" class="w-full h-auto" />
+<img src="/images/tutorials/move-your-rocket-app-to-think4ever/move-your-rocket-app-to-think4ever-8.jpg" alt="Supabase-ի միացումը Publish App պատուհանից" class="w-full h-auto" />
 </div>
 </figure>
 
@@ -173,7 +173,7 @@ hideThumbnail: true
 
 <figure class="my-10">
 <div class="w-full md:max-w-[600px] mx-auto overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/move-your-rocket-app-to-think4ever/move-your-rocket-app-to-think4ever-9.jpg" alt="Supabase project connected, tables found" class="w-full h-auto" />
+<img src="/images/tutorials/move-your-rocket-app-to-think4ever/move-your-rocket-app-to-think4ever-9.jpg" alt="Supabase նախագիծը միացված է, աղյուսակները գտնված են" class="w-full h-auto" />
 </div>
 </figure>
 
@@ -184,7 +184,7 @@ hideThumbnail: true
 
 <figure class="my-10">
 <div class="w-full md:max-w-[600px] mx-auto overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/move-your-rocket-app-to-think4ever/move-your-rocket-app-to-think4ever-10.jpg" alt="Publishing the app with Supabase" class="w-full h-auto" />
+<img src="/images/tutorials/move-your-rocket-app-to-think4ever/move-your-rocket-app-to-think4ever-10.jpg" alt="Հավելվածի հրապարակումը Supabase-ով" class="w-full h-auto" />
 </div>
 </figure>
 
@@ -192,13 +192,13 @@ hideThumbnail: true
 
 <figure class="my-10">
 <div class="w-full md:max-w-[600px] mx-auto overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/move-your-rocket-app-to-think4ever/move-your-rocket-app-to-think4ever-11.jpg" alt="The task manager is online" class="w-full h-auto" />
+<img src="/images/tutorials/move-your-rocket-app-to-think4ever/move-your-rocket-app-to-think4ever-11.jpg" alt="Առաջադրանքների կառավարիչը առցանց է" class="w-full h-auto" />
 </div>
 </figure>
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/move-your-rocket-app-to-think4ever/move-your-rocket-app-to-think4ever-12.jpg" alt="The task manager at its new address" class="w-full h-auto" />
+<img src="/images/tutorials/move-your-rocket-app-to-think4ever/move-your-rocket-app-to-think4ever-12.jpg" alt="Առաջադրանքների կառավարիչը նոր հասցեում" class="w-full h-auto" />
 </div>
 <figcaption class="text-center text-sm text-gray-500 mt-2">Առաջադրանքների կառավարիչը իր նոր հասցեով՝ նախկինում ունեցած տվյալներով։</figcaption>
 </figure>
@@ -223,7 +223,7 @@ hideThumbnail: true
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/move-your-rocket-app-to-think4ever/move-your-rocket-app-to-think4ever-13.jpg" alt="Describe the app and choose where it will run" class="w-full h-auto" />
+<img src="/images/tutorials/move-your-rocket-app-to-think4ever/move-your-rocket-app-to-think4ever-13.jpg" alt="Նկարագրեք հավելվածը և ընտրեք, թե որտեղ է այն աշխատելու" class="w-full h-auto" />
 </div>
 </figure>
 
@@ -239,7 +239,7 @@ hideThumbnail: true
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/move-your-rocket-app-to-think4ever/move-your-rocket-app-to-think4ever-14.jpg" alt="Questions from the assistant" class="w-full h-auto" />
+<img src="/images/tutorials/move-your-rocket-app-to-think4ever/move-your-rocket-app-to-think4ever-14.jpg" alt="Օգնականի հարցերը" class="w-full h-auto" />
 </div>
 </figure>
 
@@ -251,7 +251,7 @@ hideThumbnail: true
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/move-your-rocket-app-to-think4ever/move-your-rocket-app-to-think4ever-15.jpg" alt="The blueprint of the app" class="w-full h-auto" />
+<img src="/images/tutorials/move-your-rocket-app-to-think4ever/move-your-rocket-app-to-think4ever-15.jpg" alt="Հավելվածի blueprint-ը" class="w-full h-auto" />
 </div>
 </figure>
 
@@ -262,7 +262,7 @@ hideThumbnail: true
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/move-your-rocket-app-to-think4ever/move-your-rocket-app-to-think4ever-16.jpg" alt="Screen designs in the UI Designs tab" class="w-full h-auto" />
+<img src="/images/tutorials/move-your-rocket-app-to-think4ever/move-your-rocket-app-to-think4ever-16.jpg" alt="Էկրանների դիզայնները UI Designs ներդիրում" class="w-full h-auto" />
 </div>
 </figure>
 
@@ -277,7 +277,7 @@ hideThumbnail: true
 
 <figure class="my-10">
 <div class="w-full md:max-w-[600px] mx-auto overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/move-your-rocket-app-to-think4ever/move-your-rocket-app-to-think4ever-17.jpg" alt="Choose how to build the app" class="w-full h-auto" />
+<img src="/images/tutorials/move-your-rocket-app-to-think4ever/move-your-rocket-app-to-think4ever-17.jpg" alt="Ընտրեք, թե ինչպես կառուցել հավելվածը" class="w-full h-auto" />
 </div>
 </figure>
 
@@ -293,7 +293,7 @@ hideThumbnail: true
 
 <figure class="my-10">
 <div class="w-full md:max-w-[600px] mx-auto overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/move-your-rocket-app-to-think4ever/move-your-rocket-app-to-think4ever-18.jpg" alt="Publish App window with Supabase" class="w-full h-auto" />
+<img src="/images/tutorials/move-your-rocket-app-to-think4ever/move-your-rocket-app-to-think4ever-18.jpg" alt="Publish App պատուհանը Supabase-ով" class="w-full h-auto" />
 </div>
 </figure>
 
@@ -301,7 +301,7 @@ hideThumbnail: true
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/move-your-rocket-app-to-think4ever/move-your-rocket-app-to-think4ever-19.jpg" alt="The workshop sign-up app at its address" class="w-full h-auto" />
+<img src="/images/tutorials/move-your-rocket-app-to-think4ever/move-your-rocket-app-to-think4ever-19.jpg" alt="Սեմինարների գրանցման հավելվածը իր հասցեում" class="w-full h-auto" />
 </div>
 <figcaption class="text-center text-sm text-gray-500 mt-2">Աշխատաժողովի գրանցման հավելվածը իր հասցեով։ Այն, ինչ այցելուները ուղարկում են ձևով, պահվում է Ձեր Supabase նախագծում։</figcaption>
 </figure>
@@ -318,7 +318,7 @@ hideThumbnail: true
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/move-your-rocket-app-to-think4ever/move-your-rocket-app-to-think4ever-20.jpg" alt="Dev Mode with the developer agent chat" class="w-full h-auto" />
+<img src="/images/tutorials/move-your-rocket-app-to-think4ever/move-your-rocket-app-to-think4ever-20.jpg" alt="Dev Mode՝ developer agent-ի զրույցով" class="w-full h-auto" />
 </div>
 </figure>
 
@@ -332,7 +332,7 @@ hideThumbnail: true
 
 <figure class="my-10">
 <div class="w-full md:max-w-[440px] mx-auto overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/move-your-rocket-app-to-think4ever/move-your-rocket-app-to-think4ever-21.jpg" alt="The developer agent shows the change before applying it" class="w-full h-auto" />
+<img src="/images/tutorials/move-your-rocket-app-to-think4ever/move-your-rocket-app-to-think4ever-21.jpg" alt="Developer agent-ը ցույց է տալիս փոփոխությունը՝ նախքան այն կիրառելը" class="w-full h-auto" />
 </div>
 </figure>
 
@@ -352,7 +352,7 @@ hideThumbnail: true
 
 <figure class="my-10">
 <div class="w-full md:max-w-[500px] mx-auto overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/move-your-rocket-app-to-think4ever/move-your-rocket-app-to-think4ever-22.jpg" alt="Report from the tester agent" class="w-full h-auto" />
+<img src="/images/tutorials/move-your-rocket-app-to-think4ever/move-your-rocket-app-to-think4ever-22.jpg" alt="Tester agent-ի հաշվետվությունը" class="w-full h-auto" />
 </div>
 </figure>
 
@@ -364,7 +364,7 @@ hideThumbnail: true
 
 <figure class="my-10">
 <div class="w-full md:max-w-[680px] mx-auto overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/move-your-rocket-app-to-think4ever/move-your-rocket-app-to-think4ever-23.jpg" alt="Publish App in the Run menu" class="w-full h-auto" />
+<img src="/images/tutorials/move-your-rocket-app-to-think4ever/move-your-rocket-app-to-think4ever-23.jpg" alt="Publish App-ը Run ընտրացանկում" class="w-full h-auto" />
 </div>
 </figure>
 
@@ -421,7 +421,7 @@ hideThumbnail: true
 
 <figure class="my-10">
 <div class="w-full md:max-w-[600px] mx-auto overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/move-your-rocket-app-to-think4ever/move-your-rocket-app-to-think4ever-24.jpg" alt="Take offline confirmation" class="w-full h-auto" />
+<img src="/images/tutorials/move-your-rocket-app-to-think4ever/move-your-rocket-app-to-think4ever-24.jpg" alt="Անցանց դարձնելու հաստատումը" class="w-full h-auto" />
 </div>
 </figure>
 

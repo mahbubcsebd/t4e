@@ -64,7 +64,7 @@ hideThumbnail: true
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/move-your-rocket-app-to-think4ever/move-your-rocket-app-to-think4ever-1.jpg" alt="Choose where the code comes from" class="w-full h-auto" />
+<img src="/images/tutorials/move-your-rocket-app-to-think4ever/move-your-rocket-app-to-think4ever-1.jpg" alt="Annak kiválasztása, honnan származik a kód" class="w-full h-auto" />
 </div>
 </figure>
 
@@ -74,7 +74,7 @@ hideThumbnail: true
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/move-your-rocket-app-to-think4ever/move-your-rocket-app-to-think4ever-2.jpg" alt="Import the repository or ZIP" class="w-full h-auto" />
+<img src="/images/tutorials/move-your-rocket-app-to-think4ever/move-your-rocket-app-to-think4ever-2.jpg" alt="A repository vagy a ZIP importálása" class="w-full h-auto" />
 </div>
 </figure>
 
@@ -86,7 +86,7 @@ hideThumbnail: true
 
 <figure class="my-10">
 <div class="w-full md:max-w-[600px] mx-auto overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/move-your-rocket-app-to-think4ever/move-your-rocket-app-to-think4ever-3.jpg" alt="Publish App window with a name for the address" class="w-full h-auto" />
+<img src="/images/tutorials/move-your-rocket-app-to-think4ever/move-your-rocket-app-to-think4ever-3.jpg" alt="A Publish App ablak a cím nevével" class="w-full h-auto" />
 </div>
 </figure>
 
@@ -94,7 +94,7 @@ hideThumbnail: true
 
 <figure class="my-10">
 <div class="w-full md:max-w-[600px] mx-auto overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/move-your-rocket-app-to-think4ever/move-your-rocket-app-to-think4ever-4.jpg" alt="Publishing progress, step by step" class="w-full h-auto" />
+<img src="/images/tutorials/move-your-rocket-app-to-think4ever/move-your-rocket-app-to-think4ever-4.jpg" alt="A közzététel lépésről lépésre" class="w-full h-auto" />
 </div>
 </figure>
 
@@ -104,13 +104,13 @@ hideThumbnail: true
 
 <figure class="my-10">
 <div class="w-full md:max-w-[600px] mx-auto overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/move-your-rocket-app-to-think4ever/move-your-rocket-app-to-think4ever-5.jpg" alt="The app is online" class="w-full h-auto" />
+<img src="/images/tutorials/move-your-rocket-app-to-think4ever/move-your-rocket-app-to-think4ever-5.jpg" alt="Az alkalmazás online" class="w-full h-auto" />
 </div>
 </figure>
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/move-your-rocket-app-to-think4ever/move-your-rocket-app-to-think4ever-6.jpg" alt="The cake shop at its new address" class="w-full h-auto" />
+<img src="/images/tutorials/move-your-rocket-app-to-think4ever/move-your-rocket-app-to-think4ever-6.jpg" alt="A cukrászda az új címén" class="w-full h-auto" />
 </div>
 <figcaption class="text-center text-sm text-gray-500 mt-2">A Rocketből áthelyezett tortaüzlet az új címén.</figcaption>
 </figure>
@@ -147,7 +147,7 @@ hideThumbnail: true
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/move-your-rocket-app-to-think4ever/move-your-rocket-app-to-think4ever-7.jpg" alt="Import the code of the app" class="w-full h-auto" />
+<img src="/images/tutorials/move-your-rocket-app-to-think4ever/move-your-rocket-app-to-think4ever-7.jpg" alt="Az alkalmazás kódjának importálása" class="w-full h-auto" />
 </div>
 </figure>
 
@@ -162,7 +162,7 @@ hideThumbnail: true
 
 <figure class="my-10">
 <div class="w-full md:max-w-[600px] mx-auto overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/move-your-rocket-app-to-think4ever/move-your-rocket-app-to-think4ever-8.jpg" alt="Connect Supabase from the Publish App window" class="w-full h-auto" />
+<img src="/images/tutorials/move-your-rocket-app-to-think4ever/move-your-rocket-app-to-think4ever-8.jpg" alt="A Supabase csatlakoztatása a Publish App ablakból" class="w-full h-auto" />
 </div>
 </figure>
 
@@ -172,7 +172,7 @@ hideThumbnail: true
 
 <figure class="my-10">
 <div class="w-full md:max-w-[600px] mx-auto overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/move-your-rocket-app-to-think4ever/move-your-rocket-app-to-think4ever-9.jpg" alt="Supabase project connected, tables found" class="w-full h-auto" />
+<img src="/images/tutorials/move-your-rocket-app-to-think4ever/move-your-rocket-app-to-think4ever-9.jpg" alt="A Supabase-projekt csatlakoztatva, a táblák megvannak" class="w-full h-auto" />
 </div>
 </figure>
 
@@ -183,7 +183,7 @@ hideThumbnail: true
 
 <figure class="my-10">
 <div class="w-full md:max-w-[600px] mx-auto overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/move-your-rocket-app-to-think4ever/move-your-rocket-app-to-think4ever-10.jpg" alt="Publishing the app with Supabase" class="w-full h-auto" />
+<img src="/images/tutorials/move-your-rocket-app-to-think4ever/move-your-rocket-app-to-think4ever-10.jpg" alt="Az alkalmazás közzététele Supabase-zel" class="w-full h-auto" />
 </div>
 </figure>
 
@@ -191,13 +191,13 @@ hideThumbnail: true
 
 <figure class="my-10">
 <div class="w-full md:max-w-[600px] mx-auto overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/move-your-rocket-app-to-think4ever/move-your-rocket-app-to-think4ever-11.jpg" alt="The task manager is online" class="w-full h-auto" />
+<img src="/images/tutorials/move-your-rocket-app-to-think4ever/move-your-rocket-app-to-think4ever-11.jpg" alt="A feladatkezelő online" class="w-full h-auto" />
 </div>
 </figure>
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/move-your-rocket-app-to-think4ever/move-your-rocket-app-to-think4ever-12.jpg" alt="The task manager at its new address" class="w-full h-auto" />
+<img src="/images/tutorials/move-your-rocket-app-to-think4ever/move-your-rocket-app-to-think4ever-12.jpg" alt="A feladatkezelő az új címén" class="w-full h-auto" />
 </div>
 <figcaption class="text-center text-sm text-gray-500 mt-2">A feladatkezelő az új címén, a korábbi adataival.</figcaption>
 </figure>
@@ -222,7 +222,7 @@ hideThumbnail: true
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/move-your-rocket-app-to-think4ever/move-your-rocket-app-to-think4ever-13.jpg" alt="Describe the app and choose where it will run" class="w-full h-auto" />
+<img src="/images/tutorials/move-your-rocket-app-to-think4ever/move-your-rocket-app-to-think4ever-13.jpg" alt="Az alkalmazás leírása és a futtatás helyének kiválasztása" class="w-full h-auto" />
 </div>
 </figure>
 
@@ -238,7 +238,7 @@ hideThumbnail: true
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/move-your-rocket-app-to-think4ever/move-your-rocket-app-to-think4ever-14.jpg" alt="Questions from the assistant" class="w-full h-auto" />
+<img src="/images/tutorials/move-your-rocket-app-to-think4ever/move-your-rocket-app-to-think4ever-14.jpg" alt="Az asszisztens kérdései" class="w-full h-auto" />
 </div>
 </figure>
 
@@ -250,7 +250,7 @@ hideThumbnail: true
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/move-your-rocket-app-to-think4ever/move-your-rocket-app-to-think4ever-15.jpg" alt="The blueprint of the app" class="w-full h-auto" />
+<img src="/images/tutorials/move-your-rocket-app-to-think4ever/move-your-rocket-app-to-think4ever-15.jpg" alt="Az alkalmazás terve" class="w-full h-auto" />
 </div>
 </figure>
 
@@ -261,7 +261,7 @@ hideThumbnail: true
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/move-your-rocket-app-to-think4ever/move-your-rocket-app-to-think4ever-16.jpg" alt="Screen designs in the UI Designs tab" class="w-full h-auto" />
+<img src="/images/tutorials/move-your-rocket-app-to-think4ever/move-your-rocket-app-to-think4ever-16.jpg" alt="Képernyőtervek a UI Designs lapon" class="w-full h-auto" />
 </div>
 </figure>
 
@@ -276,7 +276,7 @@ hideThumbnail: true
 
 <figure class="my-10">
 <div class="w-full md:max-w-[600px] mx-auto overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/move-your-rocket-app-to-think4ever/move-your-rocket-app-to-think4ever-17.jpg" alt="Choose how to build the app" class="w-full h-auto" />
+<img src="/images/tutorials/move-your-rocket-app-to-think4ever/move-your-rocket-app-to-think4ever-17.jpg" alt="Az alkalmazás építési módjának kiválasztása" class="w-full h-auto" />
 </div>
 </figure>
 
@@ -292,7 +292,7 @@ hideThumbnail: true
 
 <figure class="my-10">
 <div class="w-full md:max-w-[600px] mx-auto overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/move-your-rocket-app-to-think4ever/move-your-rocket-app-to-think4ever-18.jpg" alt="Publish App window with Supabase" class="w-full h-auto" />
+<img src="/images/tutorials/move-your-rocket-app-to-think4ever/move-your-rocket-app-to-think4ever-18.jpg" alt="A Publish App ablak Supabase-zel" class="w-full h-auto" />
 </div>
 </figure>
 
@@ -300,7 +300,7 @@ hideThumbnail: true
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/move-your-rocket-app-to-think4ever/move-your-rocket-app-to-think4ever-19.jpg" alt="The workshop sign-up app at its address" class="w-full h-auto" />
+<img src="/images/tutorials/move-your-rocket-app-to-think4ever/move-your-rocket-app-to-think4ever-19.jpg" alt="A workshop-jelentkezési alkalmazás a címén" class="w-full h-auto" />
 </div>
 <figcaption class="text-center text-sm text-gray-500 mt-2">A műhelynap-jelentkezési alkalmazás a címén. Amit a látogatók az űrlappal küldenek, a Supabase-projektjében mentődik.</figcaption>
 </figure>
@@ -317,7 +317,7 @@ hideThumbnail: true
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/move-your-rocket-app-to-think4ever/move-your-rocket-app-to-think4ever-20.jpg" alt="Dev Mode with the developer agent chat" class="w-full h-auto" />
+<img src="/images/tutorials/move-your-rocket-app-to-think4ever/move-your-rocket-app-to-think4ever-20.jpg" alt="Dev Mode a fejlesztői ügynök csevegésével" class="w-full h-auto" />
 </div>
 </figure>
 
@@ -331,7 +331,7 @@ hideThumbnail: true
 
 <figure class="my-10">
 <div class="w-full md:max-w-[440px] mx-auto overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/move-your-rocket-app-to-think4ever/move-your-rocket-app-to-think4ever-21.jpg" alt="The developer agent shows the change before applying it" class="w-full h-auto" />
+<img src="/images/tutorials/move-your-rocket-app-to-think4ever/move-your-rocket-app-to-think4ever-21.jpg" alt="A fejlesztői ügynök az alkalmazás előtt megmutatja a módosítást" class="w-full h-auto" />
 </div>
 </figure>
 
@@ -351,7 +351,7 @@ hideThumbnail: true
 
 <figure class="my-10">
 <div class="w-full md:max-w-[500px] mx-auto overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/move-your-rocket-app-to-think4ever/move-your-rocket-app-to-think4ever-22.jpg" alt="Report from the tester agent" class="w-full h-auto" />
+<img src="/images/tutorials/move-your-rocket-app-to-think4ever/move-your-rocket-app-to-think4ever-22.jpg" alt="A tesztelő ügynök jelentése" class="w-full h-auto" />
 </div>
 </figure>
 
@@ -363,7 +363,7 @@ hideThumbnail: true
 
 <figure class="my-10">
 <div class="w-full md:max-w-[680px] mx-auto overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/move-your-rocket-app-to-think4ever/move-your-rocket-app-to-think4ever-23.jpg" alt="Publish App in the Run menu" class="w-full h-auto" />
+<img src="/images/tutorials/move-your-rocket-app-to-think4ever/move-your-rocket-app-to-think4ever-23.jpg" alt="Publish App a Run menüben" class="w-full h-auto" />
 </div>
 </figure>
 
@@ -420,7 +420,7 @@ hideThumbnail: true
 
 <figure class="my-10">
 <div class="w-full md:max-w-[600px] mx-auto overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/move-your-rocket-app-to-think4ever/move-your-rocket-app-to-think4ever-24.jpg" alt="Take offline confirmation" class="w-full h-auto" />
+<img src="/images/tutorials/move-your-rocket-app-to-think4ever/move-your-rocket-app-to-think4ever-24.jpg" alt="Az offline állapotba helyezés megerősítése" class="w-full h-auto" />
 </div>
 </figure>
 

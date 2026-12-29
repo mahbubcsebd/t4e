@@ -127,7 +127,7 @@ hideThumbnail: true
 
 <figure class="my-10">
 <div class="w-full md:max-w-[760px] mx-auto overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/anything/anything-1.jpg" alt="The Think4Ever start screen with Analyze existing code" class="w-full h-auto" />
+<img src="/images/tutorials/anything/anything-1.jpg" alt="Think4Ever-ի մեկնարկային էկրանը Analyze existing code տարբերակով" class="w-full h-auto" />
 </div>
 </figure>
 
@@ -137,7 +137,7 @@ hideThumbnail: true
 
 <figure class="my-10">
 <div class="w-full md:max-w-[760px] mx-auto overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/anything/anything-2.jpg" alt="Choose Upload a ZIP, Public GitHub URL or Connect a repository" class="w-full h-auto" />
+<img src="/images/tutorials/anything/anything-2.jpg" alt="Upload a ZIP, Public GitHub URL կամ Connect a repository ընտրությունը" class="w-full h-auto" />
 </div>
 </figure>
 
@@ -147,7 +147,7 @@ hideThumbnail: true
 
 <figure class="my-10">
 <div class="w-full md:max-w-[760px] mx-auto overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/anything/anything-3.jpg" alt="Upload your project as a ZIP with the export file chosen" class="w-full h-auto" />
+<img src="/images/tutorials/anything/anything-3.jpg" alt="Նախագծի վերբեռնումը ZIP-ով՝ ընտրված արտահանման ֆայլով" class="w-full h-auto" />
 </div>
 </figure>
 
@@ -159,7 +159,7 @@ hideThumbnail: true
 <p class="mt-4">Երբ արտահանումը ներմուծված է, <strong>Publish App</strong> պատուհանը բացվում է ինքնուրույն։ Առաջին տողը ասում է, թե ինչ է գտել՝ React հավելված՝ սեփական ֆունկցիաներով, ստեղծված Anything-ով, PostgreSQL տվյալների բազայով։ Դրա տակ պատուհանը ասում է, թե ինչն է գալիս հետը և ինչը՝ ոչ։ Այն խնդրում է մեկ բան։</p>
 <figure class="my-10">
 <div class="w-full md:max-w-[640px] mx-auto overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/anything/anything-4.jpg" alt="The Publish App window before the connection string is entered" class="w-full h-auto" />
+<img src="/images/tutorials/anything/anything-4.jpg" alt="Publish App պատուհանը մինչև միացման տողի մուտքագրումը" class="w-full h-auto" />
 </div>
 </figure>
 
@@ -171,7 +171,7 @@ hideThumbnail: true
 
 <figure class="my-10">
 <div class="w-full md:max-w-[640px] mx-auto overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/anything/anything-5.jpg" alt="The Publish App window with the address and the connection string filled in" class="w-full h-auto" />
+<img src="/images/tutorials/anything/anything-5.jpg" alt="Publish App պատուհանը՝ լրացված հասցեով և միացման տողով" class="w-full h-auto" />
 </div>
 </figure>
 
@@ -179,7 +179,7 @@ hideThumbnail: true
 <p class="mt-4">Պատուհանը ցույց է տալիս յուրաքանչյուր քայլ։ Դա տևում է մոտ մեկ րոպե։ Կարող եք փակել պատուհանը. հրապարակումը շարունակվում է։</p>
 <figure class="my-10">
 <div class="w-full md:max-w-[640px] mx-auto overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/anything/anything-6.jpg" alt="The Publish App window showing each step of the publish" class="w-full h-auto" />
+<img src="/images/tutorials/anything/anything-6.jpg" alt="Publish App պատուհանը՝ հրապարակման յուրաքանչյուր քայլով" class="w-full h-auto" />
 </div>
 </figure>
 
@@ -188,7 +188,7 @@ hideThumbnail: true
 <p class="mt-4">Այդ դեպքում պատուհանը ասում է, որ գրառումները չեն եկել նախագծի հետ։ Սեղմեք <strong>Add the database export (.sql)</strong> և ընտրեք քայլ 1-ի <code>production.sql</code> ֆայլը։ Այն դրվում է Ձեր տվյալների բազայի մեջ, երբ հրապարակում եք։</p>
 <figure class="my-10">
 <div class="w-full md:max-w-[640px] mx-auto overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/anything/anything-7.jpg" alt="The Publish App window asking for the database export when the ZIP has only the code" class="w-full h-auto" />
+<img src="/images/tutorials/anything/anything-7.jpg" alt="Publish App պատուհանը խնդրում է տվյալների բազայի արտահանումը, երբ ZIP-ում միայն կոդն է" class="w-full h-auto" />
 </div>
 </figure>
 
@@ -200,7 +200,7 @@ hideThumbnail: true
 <p class="mt-4">Պատուհանը ցույց է տալիս հասցեն։ Դրա տակ Think4Ever-ը ասում է, թե ինչ է գտել հրապարակված հավելվածին հարցնելիս՝ հավելվածը պատասխանում է, և նրա տվյալների բազան նույնպես։ Հաջորդ տողը ասում է, թե քանի աղյուսակ և գրառում է բերվել։</p>
 <figure class="my-10">
 <div class="w-full md:max-w-[640px] mx-auto overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/anything/anything-8.jpg" alt="The app is online, and its database answers" class="w-full h-auto" />
+<img src="/images/tutorials/anything/anything-8.jpg" alt="Հավելվածը առցանց է, և դրա տվյալների բազան պատասխանում է" class="w-full h-auto" />
 </div>
 </figure>
 
@@ -208,7 +208,7 @@ hideThumbnail: true
 <p class="mt-4">Հավելվածը իր նոր հասցեով՝ իր գրառումներով՝</p>
 <figure class="my-10">
 <div class="w-full md:max-w-[760px] mx-auto overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/anything/anything-9.jpg" alt="The published community fund site at its new address, with its records" class="w-full h-auto" />
+<img src="/images/tutorials/anything/anything-9.jpg" alt="Հրապարակված համայնքային հիմնադրամի կայքը նոր հասցեում՝ իր գրառումներով" class="w-full h-auto" />
 </div>
 </figure>
 
@@ -220,7 +220,7 @@ hideThumbnail: true
 <p class="mt-4">Սեղմեք <strong>Dev Mode</strong> կոճակը։ Հավելվածի ֆայլերը աջ կողմում են, developer agent-ի հետ չատը՝ ձախ կողմում, իսկ էջի վերևը ցույց է տալիս, թե որտեղ է հավելվածը առցանց։</p>
 <figure class="my-10">
 <div class="w-full md:max-w-[760px] mx-auto overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/anything/anything-10.jpg" alt="Dev Mode with the chat of the developer agent and the files of the app" class="w-full h-auto" />
+<img src="/images/tutorials/anything/anything-10.jpg" alt="Dev Mode՝ developer agent-ի զրույցով և հավելվածի ֆայլերով" class="w-full h-auto" />
 </div>
 </figure>
 
@@ -232,21 +232,21 @@ hideThumbnail: true
 <p class="mt-4">Agent-ը նախ ցույց է տալիս, թե ինչ է անելու։ <strong>Ոչինչ չի փոխվում, մինչև չսեղմեք Confirm &amp; Apply։</strong></p>
 <figure class="my-10">
 <div class="w-full md:max-w-[640px] mx-auto overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/anything/anything-11.jpg" alt="The list of planned changes, with Confirm & Apply" class="w-full h-auto" />
+<img src="/images/tutorials/anything/anything-11.jpg" alt="Պլանավորված փոփոխությունների ցանկը՝ Confirm & Apply կոճակով" class="w-full h-auto" />
 </div>
 </figure>
 
 <p class="mt-4">Ապա այն փոխում է կոդը և թարմացնում կենդանի հավելվածը։ Այս փոփոխությանը պետք էր նոր սյունակ տվյալների բազայում. agent-ը գրեց այն որպես փոքր SQL ֆայլ նախագծում, և Think4Ever-ը գործարկեց այդ ֆայլը Ձեր տվյալների բազայում՝ նախքան նոր տարբերակի առցանց դառնալը։ Դրա համար ոչինչ չի մուտքագրվում կամ տեղադրվում։ Այս օրինակում դա տևեց երկու րոպեից մի փոքր ավելի։</p>
 <figure class="my-10">
 <div class="w-full md:max-w-[760px] mx-auto overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/anything/anything-12.jpg" alt="The developer agent reports that the change is done and live" class="w-full h-auto" />
+<img src="/images/tutorials/anything/anything-12.jpg" alt="Developer agent-ը հայտնում է, որ փոփոխությունը պատրաստ է և գործում է" class="w-full h-auto" />
 </div>
 </figure>
 
 <p class="mt-4">Հավելվածը իր հասցեով՝ փոփոխությամբ՝</p>
 <figure class="my-10">
 <div class="w-full md:max-w-[760px] mx-auto overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/anything/anything-13.jpg" alt="The live app showing the location on each project card" class="w-full h-auto" />
+<img src="/images/tutorials/anything/anything-13.jpg" alt="Աշխատող հավելվածը ցույց է տալիս վայրը նախագծի յուրաքանչյուր քարտում" class="w-full h-auto" />
 </div>
 </figure>
 
@@ -265,7 +265,7 @@ hideThumbnail: true
 <p class="mt-4">Tester agent-ը բացում է Ձեր հրապարակած հավելվածը իր սեփական զննիչում, սեղմում է դրանում այնպես, ինչպես կանի մարդը, և հաղորդում է, թե ինչ է աշխատում և ինչ՝ ոչ։ Գտած խնդիրը պահվում է որպես issue, որը կարող եք հանձնել developer agent-ին։</p>
 <figure class="my-10">
 <div class="w-full md:max-w-[760px] mx-auto overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/anything/anything-14.jpg" alt="The tester agent clicks through the live app and reports the result" class="w-full h-auto" />
+<img src="/images/tutorials/anything/anything-14.jpg" alt="Tester agent-ը անցնում է աշխատող հավելվածով և հայտնում արդյունքը" class="w-full h-auto" />
 </div>
 </figure>
 
@@ -325,14 +325,14 @@ hideThumbnail: true
 <p class="mt-4"><strong>Take offline</strong>-ը նախ հարցնում է։ Հասցեն դադարում է պատասխանել մոտ կես րոպեում։ Ձեր նախագիծը, կոդը և Ձեր տվյալների բազայի գրառումները չեն շոշափվում։</p>
 <figure class="my-10">
 <div class="w-full md:max-w-[560px] mx-auto overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/anything/anything-15.jpg" alt="The Take the app offline dialog" class="w-full h-auto" />
+<img src="/images/tutorials/anything/anything-15.jpg" alt="Take the app offline երկխոսության պատուհանը" class="w-full h-auto" />
 </div>
 </figure>
 
 <p class="mt-4">Հավելվածը նորից սկսելու համար տեղադրեք միացման տողը և սեղմեք <strong>Publish</strong>։ Think4Ever-ը միացման տողը չի պահում, ուստի նորից հարցնում է այն. հասցեն հիշվում է։</p>
 <figure class="my-10">
 <div class="w-full md:max-w-[640px] mx-auto overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/anything/anything-16.jpg" alt="The Publish App window with the Versions button, ready to publish again" class="w-full h-auto" />
+<img src="/images/tutorials/anything/anything-16.jpg" alt="Publish App պատուհանը Versions կոճակով՝ նորից հրապարակելու պատրաստ" class="w-full h-auto" />
 </div>
 </figure>
 

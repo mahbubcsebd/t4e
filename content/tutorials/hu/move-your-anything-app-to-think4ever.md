@@ -127,7 +127,7 @@ hideThumbnail: true
 
 <figure class="my-10">
 <div class="w-full md:max-w-[760px] mx-auto overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/anything/anything-1.jpg" alt="The Think4Ever start screen with Analyze existing code" class="w-full h-auto" />
+<img src="/images/tutorials/anything/anything-1.jpg" alt="A Think4Ever kezdőképernyője az Analyze existing code lehetőséggel" class="w-full h-auto" />
 </div>
 </figure>
 
@@ -137,7 +137,7 @@ hideThumbnail: true
 
 <figure class="my-10">
 <div class="w-full md:max-w-[760px] mx-auto overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/anything/anything-2.jpg" alt="Choose Upload a ZIP, Public GitHub URL or Connect a repository" class="w-full h-auto" />
+<img src="/images/tutorials/anything/anything-2.jpg" alt="Upload a ZIP, Public GitHub URL vagy Connect a repository választása" class="w-full h-auto" />
 </div>
 </figure>
 
@@ -147,7 +147,7 @@ hideThumbnail: true
 
 <figure class="my-10">
 <div class="w-full md:max-w-[760px] mx-auto overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/anything/anything-3.jpg" alt="Upload your project as a ZIP with the export file chosen" class="w-full h-auto" />
+<img src="/images/tutorials/anything/anything-3.jpg" alt="A projekt feltöltése ZIP-ként, kiválasztott exportfájllal" class="w-full h-auto" />
 </div>
 </figure>
 
@@ -159,7 +159,7 @@ hideThumbnail: true
 <p class="mt-4">Amikor az export bekerült, a <strong>Publish App</strong> ablak magától megnyílik. Az első sor megmondja, mit talált: egy React-alkalmazást saját függvényekkel, Anythinggel készítve, PostgreSQL-adatbázissal. Alatta az ablak megmondja, mi jön át, és mi nem. Egyetlen dolgot kér.</p>
 <figure class="my-10">
 <div class="w-full md:max-w-[640px] mx-auto overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/anything/anything-4.jpg" alt="The Publish App window before the connection string is entered" class="w-full h-auto" />
+<img src="/images/tutorials/anything/anything-4.jpg" alt="A Publish App ablak a kapcsolati karakterlánc megadása előtt" class="w-full h-auto" />
 </div>
 </figure>
 
@@ -171,7 +171,7 @@ hideThumbnail: true
 
 <figure class="my-10">
 <div class="w-full md:max-w-[640px] mx-auto overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/anything/anything-5.jpg" alt="The Publish App window with the address and the connection string filled in" class="w-full h-auto" />
+<img src="/images/tutorials/anything/anything-5.jpg" alt="A Publish App ablak kitöltött címmel és kapcsolati karakterlánccal" class="w-full h-auto" />
 </div>
 </figure>
 
@@ -179,7 +179,7 @@ hideThumbnail: true
 <p class="mt-4">Az ablak minden lépést megmutat. Nagyjából egy percet vesz igénybe. Bezárhatja az ablakot; a közzététel folytatódik.</p>
 <figure class="my-10">
 <div class="w-full md:max-w-[640px] mx-auto overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/anything/anything-6.jpg" alt="The Publish App window showing each step of the publish" class="w-full h-auto" />
+<img src="/images/tutorials/anything/anything-6.jpg" alt="A Publish App ablak a közzététel minden lépésével" class="w-full h-auto" />
 </div>
 </figure>
 
@@ -188,7 +188,7 @@ hideThumbnail: true
 <p class="mt-4">Az ablak ekkor jelzi, hogy a rekordok nem jöttek át a projekttel. Nyomja meg az <strong>Add the database export (.sql)</strong> gombot, és válassza ki az 1. lépés <code>production.sql</code> fájlját. A közzétételkor bekerül az adatbázisába.</p>
 <figure class="my-10">
 <div class="w-full md:max-w-[640px] mx-auto overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/anything/anything-7.jpg" alt="The Publish App window asking for the database export when the ZIP has only the code" class="w-full h-auto" />
+<img src="/images/tutorials/anything/anything-7.jpg" alt="A Publish App ablak az adatbázis-exportot kéri, ha a ZIP csak a kódot tartalmazza" class="w-full h-auto" />
 </div>
 </figure>
 
@@ -200,7 +200,7 @@ hideThumbnail: true
 <p class="mt-4">Az ablak megmutatja a címet. Alatta a Think4Ever közli, mit talált, amikor megkérdezte a közzétett alkalmazást: az alkalmazás válaszol, és az adatbázisa is. A következő sor megmondja, hány tábla és rekord került be.</p>
 <figure class="my-10">
 <div class="w-full md:max-w-[640px] mx-auto overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/anything/anything-8.jpg" alt="The app is online, and its database answers" class="w-full h-auto" />
+<img src="/images/tutorials/anything/anything-8.jpg" alt="Az alkalmazás online, és az adatbázisa válaszol" class="w-full h-auto" />
 </div>
 </figure>
 
@@ -208,7 +208,7 @@ hideThumbnail: true
 <p class="mt-4">Az alkalmazás az új címén, a rekordjaival:</p>
 <figure class="my-10">
 <div class="w-full md:max-w-[760px] mx-auto overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/anything/anything-9.jpg" alt="The published community fund site at its new address, with its records" class="w-full h-auto" />
+<img src="/images/tutorials/anything/anything-9.jpg" alt="A közzétett közösségi alap oldala az új címén, az adataival" class="w-full h-auto" />
 </div>
 </figure>
 
@@ -220,7 +220,7 @@ hideThumbnail: true
 <p class="mt-4">Nyomja meg a <strong>Dev Mode</strong> gombot. Az alkalmazás fájljai jobb oldalon vannak, a fejlesztői ügynökkel folytatott csevegés bal oldalon, az oldal teteje pedig megmutatja, hol van online az alkalmazás.</p>
 <figure class="my-10">
 <div class="w-full md:max-w-[760px] mx-auto overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/anything/anything-10.jpg" alt="Dev Mode with the chat of the developer agent and the files of the app" class="w-full h-auto" />
+<img src="/images/tutorials/anything/anything-10.jpg" alt="Dev Mode a fejlesztői ügynök csevegésével és az alkalmazás fájljaival" class="w-full h-auto" />
 </div>
 </figure>
 
@@ -232,21 +232,21 @@ hideThumbnail: true
 <p class="mt-4">Az ügynök először megmutatja, mit fog tenni. <strong>Semmi nem változik, amíg meg nem nyomja a Confirm &amp; Apply gombot.</strong></p>
 <figure class="my-10">
 <div class="w-full md:max-w-[640px] mx-auto overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/anything/anything-11.jpg" alt="The list of planned changes, with Confirm & Apply" class="w-full h-auto" />
+<img src="/images/tutorials/anything/anything-11.jpg" alt="A tervezett módosítások listája a Confirm & Apply gombbal" class="w-full h-auto" />
 </div>
 </figure>
 
 <p class="mt-4">Ezután módosítja a kódot, és frissíti az éles alkalmazást. Ehhez a módosításhoz új oszlopra volt szükség az adatbázisban: az ügynök kis SQL-fájlként írta meg a projektben, és a Think4Ever lefuttatta ezt a fájlt az adatbázisában, mielőtt az új verzió online lett volna. Semmit nem kell hozzá begépelni vagy beilleszteni. Ebben a példában valamivel több mint két percet vett igénybe.</p>
 <figure class="my-10">
 <div class="w-full md:max-w-[760px] mx-auto overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/anything/anything-12.jpg" alt="The developer agent reports that the change is done and live" class="w-full h-auto" />
+<img src="/images/tutorials/anything/anything-12.jpg" alt="A fejlesztői ügynök jelzi, hogy a módosítás kész és élesben fut" class="w-full h-auto" />
 </div>
 </figure>
 
 <p class="mt-4">Az alkalmazás a címén, a módosítással:</p>
 <figure class="my-10">
 <div class="w-full md:max-w-[760px] mx-auto overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/anything/anything-13.jpg" alt="The live app showing the location on each project card" class="w-full h-auto" />
+<img src="/images/tutorials/anything/anything-13.jpg" alt="Az élő alkalmazás minden projektkártyán mutatja a helyszínt" class="w-full h-auto" />
 </div>
 </figure>
 
@@ -265,7 +265,7 @@ hideThumbnail: true
 <p class="mt-4">A tesztelő ügynök saját böngészőben megnyitja a közzétett alkalmazását, úgy kattint végig rajta, ahogyan egy ember tenné, és jelenti, mi működik, és mi nem. A talált problémát hibajegyként menti, amelyet átadhat a fejlesztői ügynöknek.</p>
 <figure class="my-10">
 <div class="w-full md:max-w-[760px] mx-auto overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/anything/anything-14.jpg" alt="The tester agent clicks through the live app and reports the result" class="w-full h-auto" />
+<img src="/images/tutorials/anything/anything-14.jpg" alt="A tesztelő ügynök végigkattintja az élő alkalmazást, és jelenti az eredményt" class="w-full h-auto" />
 </div>
 </figure>
 
@@ -325,14 +325,14 @@ hideThumbnail: true
 <p class="mt-4">A <strong>Take offline</strong> előbb rákérdez. A cím nagyjából fél percen belül nem válaszol többé. A projektje, a kódja és az adatbázisában lévő rekordok érintetlenek maradnak.</p>
 <figure class="my-10">
 <div class="w-full md:max-w-[560px] mx-auto overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/anything/anything-15.jpg" alt="The Take the app offline dialog" class="w-full h-auto" />
+<img src="/images/tutorials/anything/anything-15.jpg" alt="A Take the app offline párbeszédablak" class="w-full h-auto" />
 </div>
 </figure>
 
 <p class="mt-4">Az alkalmazás újraindításához illessze be a kapcsolati karakterláncot, és nyomja meg a <strong>Publish</strong> gombot. A Think4Ever nem tárolja a kapcsolati karakterláncot, ezért még egyszer elkéri; a cím megmarad.</p>
 <figure class="my-10">
 <div class="w-full md:max-w-[640px] mx-auto overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/anything/anything-16.jpg" alt="The Publish App window with the Versions button, ready to publish again" class="w-full h-auto" />
+<img src="/images/tutorials/anything/anything-16.jpg" alt="A Publish App ablak a Versions gombbal, újbóli közzétételre készen" class="w-full h-auto" />
 </div>
 </figure>
 

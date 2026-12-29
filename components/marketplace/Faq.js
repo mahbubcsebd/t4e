@@ -17,8 +17,7 @@ function FaqItem({ item, openId, toggleFaq }) {
       <button
         onClick={() => toggleFaq(item.id)}
         className="w-full flex items-center justify-between py-5 md:py-6 text-start cursor-pointer group"
-        aria-expanded={isOpen}
-        aria-label={isOpen ? "Collapse question: " + item.question : "Expand question: " + item.question}
+        aria-expanded={isOpen}
       >
         <span
           className={`font-medium text-base md:text-lg pe-6 transition-colors duration-300 ${
