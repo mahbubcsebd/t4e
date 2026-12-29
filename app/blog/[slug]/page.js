@@ -12,6 +12,7 @@ import Container from "@/components/layout/Container";
 import JsonLd from "@/components/JsonLd";
 import { contentAlternates, seoText } from "@/lib/contentSeo";
 import { buildArticleLd, toIsoDate } from "@/lib/jsonLd";
+import { buildContentBreadcrumbDoc } from "@/lib/breadcrumbLd";
 
 export const dynamicParams = false;
 
@@ -84,6 +85,7 @@ export default async function BlogDetailPage(props) {
           image: imageUrl,
         })}
       />
+      <JsonLd data={buildContentBreadcrumbDoc({ hub: "blog", name: post.title, url: canonicalUrl })} />
       <Header />
       <main className="flex-grow bg-background py-8 md:py-12 relative z-10">
         <SectionCard>

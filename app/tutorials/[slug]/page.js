@@ -13,6 +13,7 @@ import Container from "@/components/layout/Container";
 import JsonLd from "@/components/JsonLd";
 import { contentAlternates, seoText } from "@/lib/contentSeo";
 import { buildArticleLd, toIsoDate } from "@/lib/jsonLd";
+import { buildContentBreadcrumbDoc } from "@/lib/breadcrumbLd";
 import { buildFaqLd, extractFaq } from "@/lib/faq";
 
 export async function generateMetadata(props) {
@@ -83,6 +84,7 @@ export default async function TutorialDetailPage(props) {
           type: "TechArticle",
         })}
       />
+      <JsonLd data={buildContentBreadcrumbDoc({ hub: "tutorials", name: tutorial.title, url: `https://think4ever.com/tutorials/${slug}/` })} />
       <Header />
       <main className="flex-grow bg-background py-8 md:py-12 relative z-10">
         <SectionCard>

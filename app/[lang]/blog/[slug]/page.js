@@ -13,6 +13,7 @@ import JsonLd from "@/components/JsonLd";
 import { contentAlternates, hasTranslation, seoText } from "@/lib/contentSeo";
 import { NON_DEFAULT_LANGS, localePath } from "@/lib/i18n/config";
 import { buildArticleLd, toIsoDate } from "@/lib/jsonLd";
+import { buildContentBreadcrumbDoc } from "@/lib/breadcrumbLd";
 
 export const dynamicParams = false;
 
@@ -99,6 +100,7 @@ export default async function TranslatedBlogDetailPage(props) {
           image: imageUrl,
         })}
       />
+      <JsonLd data={buildContentBreadcrumbDoc({ lang, hub: "blog", name: post.title, url: canonicalUrl })} />
       <Header />
       <main className="flex-grow bg-background py-8 md:py-12 relative z-10">
         <SectionCard>
