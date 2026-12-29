@@ -306,6 +306,13 @@ hideThumbnail: true
 </section>
 
 <section>
+<h2 class="text-2xl font-bold text-gray-900 mb-4 mt-10">Trin 7: Udgiv appen</h2>
+
+<p class="mt-4">Din app er ikke online endnu. Åbn <strong>Publish App</strong> (i Dev Mode ligger den i menuen <strong>Run</strong>; i Design Mode under <strong>MCP &amp; Tools</strong>), vælg en adresse og tryk på <strong>Publish</strong>. Det tager et til to minutter, og appen kører med HTTPS. Bruger din app Supabase, så forbind det i det samme vindue. Hvert projekt, du beholder, bruger 90 credits om måneden; Think Free indeholder ét projekt uden omkostninger.</p>
+
+</section>
+
+<section>
 <h2 class="text-2xl font-bold text-gray-900 mb-4 mt-10">Godt at vide</h2>
 
 <ul class="list-disc pl-6 mt-4 space-y-2">

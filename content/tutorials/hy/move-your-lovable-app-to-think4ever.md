@@ -307,6 +307,13 @@ hideThumbnail: true
 </section>
 
 <section>
+<h2 class="text-2xl font-bold text-gray-900 mb-4 mt-10">Քայլ 7. Հրապարակեք հավելվածը</h2>
+
+<p class="mt-4">Ձեր հավելվածը դեռ առցանց չէ։ Բացեք <strong>Publish App</strong>-ը (Dev Mode-ում այն <strong>Run</strong> ընտրացանկում է, Design Mode-ում՝ <strong>MCP &amp; Tools</strong>-ի տակ), ընտրեք հասցե և սեղմեք <strong>Publish</strong>։ Դա տևում է մեկից երկու րոպե, և հավելվածն աշխատում է HTTPS-ով։ Եթե հավելվածն օգտագործում է Supabase, միացրեք այն նույն պատուհանում։ Ձեր պահած յուրաքանչյուր նախագիծ ամսական օգտագործում է 90 կրեդիտ, իսկ Think Free-ը ներառում է մեկ նախագիծ անվճար։</p>
+
+</section>
+
+<section>
 <h2 class="text-2xl font-bold text-gray-900 mb-4 mt-10">Օգտակար է իմանալ</h2>
 
 <ul class="list-disc pl-6 mt-4 space-y-2">

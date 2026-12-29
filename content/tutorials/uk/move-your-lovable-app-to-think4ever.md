@@ -306,6 +306,13 @@ hideThumbnail: true
 </section>
 
 <section>
+<h2 class="text-2xl font-bold text-gray-900 mb-4 mt-10">Крок 7: Опублікуйте застосунок</h2>
+
+<p class="mt-4">Ваш застосунок ще не в мережі. Відкрийте <strong>Publish App</strong> (у Dev Mode він у меню <strong>Run</strong>; у Design Mode — у розділі <strong>MCP &amp; Tools</strong>), виберіть адресу й натисніть <strong>Publish</strong>. Це займає одну-дві хвилини, і застосунок працює за HTTPS. Якщо застосунок використовує Supabase, підключіть його в тому самому вікні. Кожен збережений проєкт використовує 90 кредитів на місяць; Think Free містить один проєкт безкоштовно.</p>
+
+</section>
+
+<section>
 <h2 class="text-2xl font-bold text-gray-900 mb-4 mt-10">Корисно знати</h2>
 
 <ul class="list-disc pl-6 mt-4 space-y-2">

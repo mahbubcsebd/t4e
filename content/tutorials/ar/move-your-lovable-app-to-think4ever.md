@@ -306,6 +306,13 @@ hideThumbnail: true
 </section>
 
 <section>
+<h2 class="text-2xl font-bold text-gray-900 mb-4 mt-10">الخطوة 7: انشر التطبيق</h2>
+
+<p class="mt-4">تطبيقك ليس متاحًا على الإنترنت بعد. افتح <strong>Publish App</strong> (في Dev Mode يوجد في قائمة <strong>Run</strong>، وفي Design Mode ضمن <strong>MCP &amp; Tools</strong>)، واختر عنوانًا ثم اضغط <strong>Publish</strong>. يستغرق ذلك من دقيقة إلى دقيقتين ويعمل التطبيق عبر HTTPS. إذا كان تطبيقك يستخدم Supabase فاربطه في النافذة نفسها. كل مشروع تحتفظ به يستهلك 90 رصيدًا شهريًا، وتتضمن خطة Think Free مشروعًا واحدًا دون تكلفة.</p>
+
+</section>
+
+<section>
 <h2 class="text-2xl font-bold text-gray-900 mb-4 mt-10">من المفيد أن تعرف</h2>
 
 <ul class="list-disc pl-6 mt-4 space-y-2">

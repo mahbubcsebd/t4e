@@ -45,7 +45,7 @@ hideThumbnail: true
 
 <p class="mt-4">Ha az alkalmazása Supabase-t használ, az adatbázisból nem kell semmit exportálnia. Az adatbázis, a felhasználói és a fájljai már a saját Supabase-projektjében vannak, és az alkalmazás a Think4Ever-ből újra csatlakozik hozzá.</p>
 
-<p class="mt-4">Ezután regisztráljon a Think4Ever-be a <a href="/hu/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">think4ever.com</a> oldalon. Az ingyenes csomag, a Think Free, nem jár platformdíjjal, és 500 kreditet tartalmaz.</p>
+<p class="mt-4">Ezután regisztráljon a Think4Ever-be a <a href="/hu/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">think4ever.com</a> oldalon. Az ingyenes csomag, a Think Free, nem jár platformdíjjal, és 500 kreditet tartalmaz. Minden megtartott projekt havonta 90 kreditet használ. A Think Free egy projektet díjmentesen tartalmaz.</p>
 </section>
 
 <section>

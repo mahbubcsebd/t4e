@@ -301,6 +301,13 @@ hideThumbnail: true
 </section>
 
 <section>
+<h2 class="text-2xl font-bold text-gray-900 mb-4 mt-10">ステップ7：アプリを公開する</h2>
+
+<p class="mt-4">アプリはまだオンラインになっていません。<strong>Publish App</strong>を開き（Dev Modeでは<strong>Run</strong>メニュー、Design Modeでは<strong>MCP &amp; Tools</strong>の中にあります）、アドレスを選んで<strong>Publish</strong>を押します。1～2分かかり、アプリはHTTPSで動きます。アプリがSupabaseを使っている場合は、同じウィンドウで接続してください。残しておく各プロジェクトは毎月90クレジットを使います。Think Freeには1プロジェクトが無料で含まれます。</p>
+
+</section>
+
+<section>
 <h2 class="text-2xl font-bold text-gray-900 mb-4 mt-10">知っておきたいこと</h2>
 
 <ul class="list-disc pl-6 mt-4 space-y-2">

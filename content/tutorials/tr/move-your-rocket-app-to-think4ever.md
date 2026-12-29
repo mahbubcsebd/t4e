@@ -46,7 +46,7 @@ hideThumbnail: true
 
 <p class="mt-4">Uygulamanız Supabase kullanıyorsa veritabanından hiçbir şey dışa aktarmazsınız. Veritabanı, kullanıcılarınız ve dosyalarınız zaten kendi Supabase projenizdedir ve uygulama Think4Ever'dan ona yeniden bağlanır.</p>
 
-<p class="mt-4">Ardından <a href="/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">think4ever.com</a>adresinden Think4Ever'a kaydolun. Ücretsiz plan Think Free'de platform ücreti yoktur ve 500 kredi içerir.</p>
+<p class="mt-4">Ardından <a href="/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">think4ever.com</a>adresinden Think4Ever'a kaydolun. Ücretsiz plan Think Free'de platform ücreti yoktur ve 500 kredi içerir. Sakladığınız her proje ayda 90 kredi kullanır. Think Free bir projeyi ücretsiz içerir.</p>
 </section>
 
 <section>

@@ -306,6 +306,13 @@ hideThumbnail: true
 </section>
 
 <section>
+<h2 class="text-2xl font-bold text-gray-900 mb-4 mt-10">Passo 7: Pubblica l'app</h2>
+
+<p class="mt-4">La tua app non è ancora online. Apri <strong>Publish App</strong> (in Dev Mode è nel menu <strong>Run</strong>; in Design Mode sotto <strong>MCP &amp; Tools</strong>), scegli un indirizzo e premi <strong>Publish</strong>. Richiede da uno a due minuti e l'app funziona con HTTPS. Se la tua app usa Supabase, collegalo nella stessa finestra. Ogni progetto che mantieni usa 90 crediti al mese; Think Free include un progetto senza costi.</p>
+
+</section>
+
+<section>
 <h2 class="text-2xl font-bold text-gray-900 mb-4 mt-10">Da sapere</h2>
 
 <ul class="list-disc pl-6 mt-4 space-y-2">

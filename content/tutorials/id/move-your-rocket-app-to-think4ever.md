@@ -46,7 +46,7 @@ hideThumbnail: true
 
 <p class="mt-4">Jika aplikasi Anda memakai Supabase, Anda tidak mengekspor apa pun dari database. Database, pengguna, dan berkas Anda sudah ada di proyek Supabase Anda sendiri, dan aplikasi terhubung kembali ke sana dari Think4Ever.</p>
 
-<p class="mt-4">Lalu daftar ke Think4Ever di <a href="/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">think4ever.com</a>. Paket gratis, Think Free, tidak memiliki biaya platform dan menyertakan 500 kredit.</p>
+<p class="mt-4">Lalu daftar ke Think4Ever di <a href="/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">think4ever.com</a>. Paket gratis, Think Free, tidak memiliki biaya platform dan menyertakan 500 kredit. Setiap proyek yang Anda simpan memakai 90 kredit per bulan. Think Free menyertakan satu proyek tanpa biaya.</p>
 </section>
 
 <section>

@@ -306,6 +306,13 @@ hideThumbnail: true
 </section>
 
 <section>
+<h2 class="text-2xl font-bold text-gray-900 mb-4 mt-10">Vaihe 7: Julkaise sovellus</h2>
+
+<p class="mt-4">Sovelluksesi ei ole vielä verkossa. Avaa <strong>Publish App</strong> (Dev Modessa se on <strong>Run</strong>-valikossa; Design Modessa kohdassa <strong>MCP &amp; Tools</strong>), valitse osoite ja paina <strong>Publish</strong>. Se kestää minuutin tai kaksi, ja sovellus toimii HTTPS-yhteydellä. Jos sovelluksesi käyttää Supabasea, yhdistä se samassa ikkunassa. Jokainen säilyttämäsi projekti käyttää 90 krediittiä kuukaudessa; Think Free sisältää yhden projektin ilman kustannuksia.</p>
+
+</section>
+
+<section>
 <h2 class="text-2xl font-bold text-gray-900 mb-4 mt-10">Hyvä tietää</h2>
 
 <ul class="list-disc pl-6 mt-4 space-y-2">

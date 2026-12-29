@@ -301,6 +301,13 @@ hideThumbnail: true
 </section>
 
 <section>
+<h2 class="text-2xl font-bold text-gray-900 mb-4 mt-10">Steg 7: Publicera appen</h2>
+
+<p class="mt-4">Din app är inte online än. Öppna <strong>Publish App</strong> (i Dev Mode finns den i menyn <strong>Run</strong>; i Design Mode under <strong>MCP &amp; Tools</strong>), välj en adress och tryck på <strong>Publish</strong>. Det tar en till två minuter och appen körs med HTTPS. Använder din app Supabase, koppla det i samma fönster. Varje projekt du behåller använder 90 krediter i månaden; Think Free ingår ett projekt utan kostnad.</p>
+
+</section>
+
+<section>
 <h2 class="text-2xl font-bold text-gray-900 mb-4 mt-10">Bra att veta</h2>
 
 <ul class="list-disc pl-6 mt-4 space-y-2">

@@ -45,7 +45,7 @@ hideThumbnail: true
 
 <p class="mt-4">アプリでSupabaseを利用している場合、データベースから何もエクスポートする必要はありません。データベース、ユーザー、ファイルはすでにあなた自身のSupabaseプロジェクト内に存在するため、Think4Everから再接続するだけでそのまま利用できます。</p>
 
-<p class="mt-4">準備ができたら<a href="/ja/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">think4ever.com</a>でThink4Everに登録してください。無料プランのThink Freeはプラットフォーム利用料無料で500クレジットが含まれています。</p>
+<p class="mt-4">準備ができたら<a href="/ja/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">think4ever.com</a>でThink4Everに登録してください。無料プランのThink Freeはプラットフォーム利用料無料で500クレジットが含まれています。残しておく各プロジェクトは毎月90クレジットを使います。Think Freeには1プロジェクトが無料で含まれます。</p>
 </section>
 
 <section>

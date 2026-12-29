@@ -301,6 +301,13 @@ hideThumbnail: true
 </section>
 
 <section>
+<h2 class="text-2xl font-bold text-gray-900 mb-4 mt-10">Langkah 7: Terbitkan aplikasi</h2>
+
+<p class="mt-4">Aplikasi Anda belum online. Buka <strong>Publish App</strong> (di Dev Mode ada di menu <strong>Run</strong>; di Design Mode di bawah <strong>MCP &amp; Tools</strong>), pilih alamat, lalu tekan <strong>Publish</strong>. Prosesnya satu hingga dua menit dan aplikasi berjalan dengan HTTPS. Jika aplikasi Anda memakai Supabase, hubungkan di jendela yang sama. Setiap proyek yang Anda simpan memakai 90 kredit per bulan; Think Free menyertakan satu proyek tanpa biaya.</p>
+
+</section>
+
+<section>
 <h2 class="text-2xl font-bold text-gray-900 mb-4 mt-10">Perlu diketahui</h2>
 
 <ul class="list-disc pl-6 mt-4 space-y-2">

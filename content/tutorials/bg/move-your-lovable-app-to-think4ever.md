@@ -306,6 +306,13 @@ hideThumbnail: true
 </section>
 
 <section>
+<h2 class="text-2xl font-bold text-gray-900 mb-4 mt-10">Стъпка 7: Публикувайте приложението</h2>
+
+<p class="mt-4">Приложението ви още не е онлайн. Отворете <strong>Publish App</strong> (в Dev Mode е в менюто <strong>Run</strong>; в Design Mode — под <strong>MCP &amp; Tools</strong>), изберете адрес и натиснете <strong>Publish</strong>. Отнема една до две минути и приложението работи с HTTPS. Ако приложението ви използва Supabase, свържете го в същия прозорец. Всеки проект, който запазвате, използва 90 кредита на месец; Think Free включва един проект без такса.</p>
+
+</section>
+
+<section>
 <h2 class="text-2xl font-bold text-gray-900 mb-4 mt-10">Добре е да знаете</h2>
 
 <ul class="list-disc pl-6 mt-4 space-y-2">

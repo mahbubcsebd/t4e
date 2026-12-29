@@ -301,6 +301,13 @@ hideThumbnail: true
 </section>
 
 <section>
+<h2 class="text-2xl font-bold text-gray-900 mb-4 mt-10">Pasul 7: Publică aplicația</h2>
+
+<p class="mt-4">Aplicația ta nu este încă online. Deschide <strong>Publish App</strong> (în Dev Mode este în meniul <strong>Run</strong>; în Design Mode, sub <strong>MCP &amp; Tools</strong>), alege o adresă și apasă <strong>Publish</strong>. Durează unul-două minute, iar aplicația rulează cu HTTPS. Dacă aplicația ta folosește Supabase, conectează-l în aceeași fereastră. Fiecare proiect pe care îl păstrezi folosește 90 de credite pe lună; Think Free include un proiect fără cost.</p>
+
+</section>
+
+<section>
 <h2 class="text-2xl font-bold text-gray-900 mb-4 mt-10">Bine de știut</h2>
 
 <ul class="list-disc pl-6 mt-4 space-y-2">

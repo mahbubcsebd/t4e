@@ -45,7 +45,7 @@ hideThumbnail: true
 
 <p class="mt-4">Jos sovelluksenne käyttää Supabasea, ette vie mitään tietokannasta. Tietokanta, käyttäjänne ja tiedostonne ovat jo omassa Supabase-projektissanne, ja sovellus yhdistää siihen uudelleen Think4Everistä.</p>
 
-<p class="mt-4">Rekisteröitykää sitten Think4Everiin osoitteessa <a href="/fi/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">think4ever.com</a>. Ilmaisessa Think Free -paketissa ei ole alustamaksua, ja siihen sisältyy 500 krediittiä.</p>
+<p class="mt-4">Rekisteröitykää sitten Think4Everiin osoitteessa <a href="/fi/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">think4ever.com</a>. Ilmaisessa Think Free -paketissa ei ole alustamaksua, ja siihen sisältyy 500 krediittiä. Jokainen säilyttämäsi projekti käyttää 90 krediittiä kuukaudessa. Think Free sisältää yhden projektin ilman kustannuksia.</p>
 </section>
 
 <section>

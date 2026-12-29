@@ -307,6 +307,13 @@ hideThumbnail: true
 </section>
 
 <section>
+<h2 class="text-2xl font-bold text-gray-900 mb-4 mt-10">Korak 7: Objavite aplikaciju</h2>
+
+<p class="mt-4">Vaša aplikacija još nije online. Otvorite <strong>Publish App</strong> (u Dev Modeu je u izborniku <strong>Run</strong>; u Design Modeu pod <strong>MCP &amp; Tools</strong>), odaberite adresu i pritisnite <strong>Publish</strong>. Traje jednu do dvije minute, a aplikacija radi s HTTPS-om. Ako aplikacija koristi Supabase, povežite ga u istom prozoru. Svaki projekt koji zadržite troši 90 kredita mjesečno; Think Free uključuje jedan projekt bez naknade.</p>
+
+</section>
+
+<section>
 <h2 class="text-2xl font-bold text-gray-900 mb-4 mt-10">Dobro je znati</h2>
 
 <ul class="list-disc pl-6 mt-4 space-y-2">

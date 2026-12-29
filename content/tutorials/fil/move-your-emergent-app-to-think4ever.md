@@ -302,6 +302,13 @@ hideThumbnail: true
 </section>
 
 <section>
+<h2 class="text-2xl font-bold text-gray-900 mb-4 mt-10">Hakbang 7: I-publish ang app</h2>
+
+<p class="mt-4">Wala pang online ang app mo. Buksan ang <strong>Publish App</strong> (sa Dev Mode ay nasa <strong>Run</strong> menu; sa Design Mode ay sa ilalim ng <strong>MCP &amp; Tools</strong>), pumili ng address at pindutin ang <strong>Publish</strong>. Tumatagal ito ng isa hanggang dalawang minuto at tumatakbo ang app gamit ang HTTPS. Kung gumagamit ng Supabase ang app mo, ikonekta ito sa parehong window. Ang bawat proyektong itatago mo ay gumagamit ng 90 credits kada buwan; may kasamang isang proyekto nang walang bayad ang Think Free.</p>
+
+</section>
+
+<section>
 <h2 class="text-2xl font-bold text-gray-900 mb-4 mt-10">Mabuting malaman</h2>
 
 <ul class="list-disc pl-6 mt-4 space-y-2">

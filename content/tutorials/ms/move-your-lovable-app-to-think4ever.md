@@ -306,6 +306,13 @@ hideThumbnail: true
 </section>
 
 <section>
+<h2 class="text-2xl font-bold text-gray-900 mb-4 mt-10">Langkah 7: Terbitkan aplikasi</h2>
+
+<p class="mt-4">Aplikasi anda belum dalam talian. Buka <strong>Publish App</strong> (dalam Dev Mode ia ada di menu <strong>Run</strong>; dalam Design Mode di bawah <strong>MCP &amp; Tools</strong>), pilih alamat dan tekan <strong>Publish</strong>. Ia mengambil satu hingga dua minit dan aplikasi berjalan dengan HTTPS. Jika aplikasi anda menggunakan Supabase, sambungkannya dalam tetingkap yang sama. Setiap projek yang anda simpan menggunakan 90 kredit sebulan; Think Free termasuk satu projek tanpa bayaran.</p>
+
+</section>
+
+<section>
 <h2 class="text-2xl font-bold text-gray-900 mb-4 mt-10">Untuk pengetahuan anda</h2>
 
 <ul class="list-disc pl-6 mt-4 space-y-2">

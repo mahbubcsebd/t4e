@@ -46,7 +46,7 @@ hideThumbnail: true
 
 <p class="mt-4">अगर आपका ऐप Supabase इस्तेमाल करता है, तो डेटाबेस से कुछ एक्सपोर्ट नहीं करना है। डेटाबेस, आपके यूज़र और आपकी फ़ाइलें पहले से आपके अपने Supabase प्रोजेक्ट में हैं, और ऐप Think4Ever से उससे फिर जुड़ जाता है।</p>
 
-<p class="mt-4">फिर <a href="/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">think4ever.com</a> पर Think4Ever के लिए साइन अप करें। मुफ़्त प्लान, Think Free, में कोई प्लैटफ़ॉर्म शुल्क नहीं है और उसमें 500 क्रेडिट शामिल हैं।</p>
+<p class="mt-4">फिर <a href="/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">think4ever.com</a> पर Think4Ever के लिए साइन अप करें। मुफ़्त प्लान, Think Free, में कोई प्लैटफ़ॉर्म शुल्क नहीं है और उसमें 500 क्रेडिट शामिल हैं। आपके रखे हर प्रोजेक्ट में हर महीने 90 क्रेडिट लगते हैं। Think Free में एक प्रोजेक्ट बिना शुल्क शामिल है।</p>
 </section>
 
 <section>

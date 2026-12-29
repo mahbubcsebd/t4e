@@ -45,7 +45,7 @@ hideThumbnail: true
 
 <p class="mt-4">Nếu ứng dụng của quý vị sử dụng Supabase, quý vị không cần xuất bất cứ thứ gì từ cơ sở dữ liệu. Cơ sở dữ liệu, người dùng và tệp tin đã nằm sẵn trong dự án Supabase của riêng quý vị, và ứng dụng sẽ kết nối lại tới đó từ Think4Ever.</p>
 
-<p class="mt-4">Sau đó hãy đăng ký tài khoản Think4Ever tại <a href="/vi/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">think4ever.com</a>. Gói miễn phí, Think Free, không thu phí nền tảng và bao gồm 500 credit.</p>
+<p class="mt-4">Sau đó hãy đăng ký tài khoản Think4Ever tại <a href="/vi/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">think4ever.com</a>. Gói miễn phí, Think Free, không thu phí nền tảng và bao gồm 500 credit. Mỗi dự án bạn giữ dùng 90 tín dụng mỗi tháng. Think Free gồm một dự án miễn phí.</p>
 </section>
 
 <section>

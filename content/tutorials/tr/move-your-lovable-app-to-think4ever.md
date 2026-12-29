@@ -306,6 +306,13 @@ hideThumbnail: true
 </section>
 
 <section>
+<h2 class="text-2xl font-bold text-gray-900 mb-4 mt-10">Adım 7: Uygulamayı yayınlayın</h2>
+
+<p class="mt-4">Uygulamanız henüz çevrimiçi değil. <strong>Publish App</strong> penceresini açın (Dev Mode'da <strong>Run</strong> menüsünde; Design Mode'da <strong>MCP &amp; Tools</strong> altında), bir adres seçin ve <strong>Publish</strong> düğmesine basın. Bir ila iki dakika sürer ve uygulama HTTPS ile çalışır. Uygulamanız Supabase kullanıyorsa aynı pencerede bağlayın. Sakladığınız her proje ayda 90 kredi kullanır; Think Free bir projeyi ücretsiz içerir.</p>
+
+</section>
+
+<section>
 <h2 class="text-2xl font-bold text-gray-900 mb-4 mt-10">Bilmekte fayda var</h2>
 
 <ul class="list-disc pl-6 mt-4 space-y-2">

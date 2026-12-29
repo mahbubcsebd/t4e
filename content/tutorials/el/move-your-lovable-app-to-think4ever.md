@@ -307,6 +307,13 @@ hideThumbnail: true
 </section>
 
 <section>
+<h2 class="text-2xl font-bold text-gray-900 mb-4 mt-10">Βήμα 7: Δημοσιεύστε την εφαρμογή</h2>
+
+<p class="mt-4">Η εφαρμογή σας δεν είναι ακόμη online. Ανοίξτε το <strong>Publish App</strong> (στο Dev Mode βρίσκεται στο μενού <strong>Run</strong>· στο Design Mode, στο <strong>MCP &amp; Tools</strong>), επιλέξτε μια διεύθυνση και πατήστε <strong>Publish</strong>. Διαρκεί ένα με δύο λεπτά και η εφαρμογή λειτουργεί με HTTPS. Αν η εφαρμογή σας χρησιμοποιεί Supabase, συνδέστε το στο ίδιο παράθυρο. Κάθε έργο που κρατάτε χρησιμοποιεί 90 πιστώσεις τον μήνα· το Think Free περιλαμβάνει ένα έργο χωρίς χρέωση.</p>
+
+</section>
+
+<section>
 <h2 class="text-2xl font-bold text-gray-900 mb-4 mt-10">Καλό είναι να ξέρετε</h2>
 
 <ul class="list-disc pl-6 mt-4 space-y-2">

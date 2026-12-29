@@ -46,7 +46,7 @@ hideThumbnail: true
 
 <p class="mt-4">Եթե Ձեր հավելվածը օգտագործում է Supabase, տվյալների բազայից ոչինչ չեք արտահանում։ Տվյալների բազան, Ձեր օգտատերերը և ֆայլերը արդեն Ձեր սեփական Supabase նախագծում են, և հավելվածը նորից միանում է դրան Think4Ever-ից։</p>
 
-<p class="mt-4">Ապա գրանցվեք Think4Ever-ում <a href="/hy/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">think4ever.com</a>-ում։ Անվճար պլանը՝ Think Free-ն, հարթակի վճար չունի և ներառում է 500 կրեդիտ։</p>
+<p class="mt-4">Ապա գրանցվեք Think4Ever-ում <a href="/hy/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">think4ever.com</a>-ում։ Անվճար պլանը՝ Think Free-ն, հարթակի վճար չունի և ներառում է 500 կրեդիտ։ Ձեր պահած յուրաքանչյուր նախագիծ ամսական օգտագործում է 90 կրեդիտ։ Think Free-ը ներառում է մեկ նախագիծ անվճար։</p>
 </section>
 
 <section>

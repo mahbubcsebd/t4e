@@ -306,6 +306,13 @@ hideThumbnail: true
 </section>
 
 <section>
+<h2 class="text-2xl font-bold text-gray-900 mb-4 mt-10">चरण 7: ऐप प्रकाशित करें</h2>
+
+<p class="mt-4">आपका ऐप अभी ऑनलाइन नहीं है। <strong>Publish App</strong> खोलें (Dev Mode में यह <strong>Run</strong> मेनू में है; Design Mode में <strong>MCP &amp; Tools</strong> के अंतर्गत), एक पता चुनें और <strong>Publish</strong> दबाएँ। इसमें एक से दो मिनट लगते हैं और ऐप HTTPS के साथ चलता है। यदि आपका ऐप Supabase इस्तेमाल करता है, तो उसे उसी विंडो में जोड़ें। आपके रखे हर प्रोजेक्ट में हर महीने 90 क्रेडिट लगते हैं; Think Free में एक प्रोजेक्ट बिना शुल्क शामिल है।</p>
+
+</section>
+
+<section>
 <h2 class="text-2xl font-bold text-gray-900 mb-4 mt-10">जानने योग्य बातें</h2>
 
 <ul class="list-disc pl-6 mt-4 space-y-2">

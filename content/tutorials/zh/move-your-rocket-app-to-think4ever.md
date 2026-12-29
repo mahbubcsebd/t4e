@@ -45,7 +45,7 @@ hideThumbnail: true
 
 <p class="mt-4">如果您的应用使用 Supabase，您无需从数据库导出任何内容。数据库、您的用户和您的文件都已在您自己的 Supabase 项目中，应用会从 Think4Ever 重新连接到它。</p>
 
-<p class="mt-4">然后在 <a href="/zh/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">think4ever.com</a> 注册 Think4Ever。免费套餐 Think Free 没有平台费用，并包含 500 积分。</p>
+<p class="mt-4">然后在 <a href="/zh/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">think4ever.com</a> 注册 Think4Ever。免费套餐 Think Free 没有平台费用，并包含 500 积分。你保留的每个项目每月使用 90 积分。Think Free 包含一个免费项目。</p>
 </section>
 
 <section>

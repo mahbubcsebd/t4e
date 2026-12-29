@@ -46,7 +46,7 @@ hideThumbnail: true
 
 <p class="mt-4">অ্যাপ Supabase ব্যবহার করলে ডাটাবেস থেকে আপনাকে কিছু এক্সপোর্ট করতে হয় না। ডাটাবেস, আপনার ব্যবহারকারী ও ফাইল ইতিমধ্যে আপনার নিজের Supabase প্রজেক্টে আছে, এবং অ্যাপ Think4Ever থেকে আবার তার সঙ্গে যুক্ত হয়।</p>
 
-<p class="mt-4">তারপর <a href="/bn/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">think4ever.com</a>-এ Think4Ever-এর জন্য সাইন আপ করুন। ফ্রি প্ল্যান, Think Free, কোনো প্ল্যাটফর্ম ফি নেই এবং এতে 500 ক্রেডিট আছে।</p>
+<p class="mt-4">তারপর <a href="/bn/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">think4ever.com</a>-এ Think4Ever-এর জন্য সাইন আপ করুন। ফ্রি প্ল্যান, Think Free, কোনো প্ল্যাটফর্ম ফি নেই এবং এতে 500 ক্রেডিট আছে। আপনার রাখা প্রতিটি প্রকল্প প্রতি মাসে ৯০ ক্রেডিট ব্যবহার করে। Think Free-তে একটি প্রকল্প বিনা খরচে অন্তর্ভুক্ত।</p>
 </section>
 
 <section>

@@ -302,6 +302,13 @@ hideThumbnail: true
 </section>
 
 <section>
+<h2 class="text-2xl font-bold text-gray-900 mb-4 mt-10">7. lépés: Tedd közzé az appot</h2>
+
+<p class="mt-4">Az appod még nincs online. Nyisd meg a <strong>Publish App</strong> ablakot (Dev Mode-ban a <strong>Run</strong> menüben van; Design Mode-ban az <strong>MCP &amp; Tools</strong> alatt), válassz egy címet, és nyomd meg a <strong>Publish</strong> gombot. Egy-két percig tart, és az app HTTPS-sel fut. Ha az appod Supabase-t használ, kapcsold össze ugyanabban az ablakban. Minden megtartott projekt havonta 90 kreditet használ; a Think Free egy projektet díjmentesen tartalmaz.</p>
+
+</section>
+
+<section>
 <h2 class="text-2xl font-bold text-gray-900 mb-4 mt-10">Jó tudni</h2>
 
 <ul class="list-disc pl-6 mt-4 space-y-2">

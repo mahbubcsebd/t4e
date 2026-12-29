@@ -45,7 +45,7 @@ hideThumbnail: true
 
 <p class="mt-4">Hvis din app bruger Supabase, skal du ikke eksportere noget fra databasen. Databasen, dine brugere og dine filer er allerede i dit eget Supabase-projekt, og appen forbinder til det igen fra Think4Ever.</p>
 
-<p class="mt-4">Opret derefter en konto hos Think4Ever på <a href="/da/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">think4ever.com</a>. Gratisplanen Think Free har intet platformsgebyr og inkluderer 500 credits.</p>
+<p class="mt-4">Opret derefter en konto hos Think4Ever på <a href="/da/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">think4ever.com</a>. Gratisplanen Think Free har intet platformsgebyr og inkluderer 500 credits. Hvert projekt, du beholder, bruger 90 credits om måneden. Think Free indeholder ét projekt uden omkostninger.</p>
 </section>
 
 <section>

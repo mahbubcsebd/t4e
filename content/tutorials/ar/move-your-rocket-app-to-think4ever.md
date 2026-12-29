@@ -45,7 +45,7 @@ hideThumbnail: true
 
 <p class="mt-4">إذا كان تطبيقك يستخدم Supabase، فلا تصدّر شيئًا من قاعدة البيانات. فقاعدة البيانات ومستخدموك وملفاتك موجودة أصلًا في مشروع Supabase الخاص بك، ويتصل بها التطبيق من جديد من Think4Ever.</p>
 
-<p class="mt-4">ثم أنشئ حسابًا في Think4Ever عبر <a href="/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">think4ever.com</a>. الخطة المجانية، Think Free، بلا رسوم منصة وتتضمن 500 رصيد.</p>
+<p class="mt-4">ثم أنشئ حسابًا في Think4Ever عبر <a href="/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">think4ever.com</a>. الخطة المجانية، Think Free، بلا رسوم منصة وتتضمن 500 رصيد. كل مشروع تحتفظ به يستهلك 90 رصيدًا شهريًا. تتضمن خطة Think Free مشروعًا واحدًا دون تكلفة.</p>
 </section>
 
 <section>

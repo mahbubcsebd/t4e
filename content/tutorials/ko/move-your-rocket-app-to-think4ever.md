@@ -45,7 +45,7 @@ hideThumbnail: true
 
 <p class="mt-4">앱이 Supabase를 사용한다면 데이터베이스에서는 아무것도 내보낼 필요가 없습니다. 데이터베이스, 사용자 및 파일은 이미 여러분 본인의 Supabase 프로젝트 안에 있으며, Think4Ever에서도 그 프로젝트에 다시 연결하면 됩니다.</p>
 
-<p class="mt-4">그런 다음 <a href="/ko/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">think4ever.com</a>에서 Think4Ever에 가입하세요. 무료 요금제인 Think Free는 플랫폼 수수료가 없으며 500크레딧이 포함됩니다.</p>
+<p class="mt-4">그런 다음 <a href="/ko/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">think4ever.com</a>에서 Think4Ever에 가입하세요. 무료 요금제인 Think Free는 플랫폼 수수료가 없으며 500크레딧이 포함됩니다. 유지하는 프로젝트마다 매달 90크레딧이 사용됩니다. Think Free에는 프로젝트 하나가 무료로 포함됩니다.</p>
 </section>
 
 <section>

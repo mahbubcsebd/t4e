@@ -306,6 +306,13 @@ hideThumbnail: true
 </section>
 
 <section>
+<h2 class="text-2xl font-bold text-gray-900 mb-4 mt-10">7단계: 앱 게시하기</h2>
+
+<p class="mt-4">앱은 아직 온라인에 올라가 있지 않습니다. <strong>Publish App</strong>을 열고(Dev Mode에서는 <strong>Run</strong> 메뉴, Design Mode에서는 <strong>MCP &amp; Tools</strong> 아래에 있습니다) 주소를 고른 뒤 <strong>Publish</strong>를 누르세요. 1~2분 걸리며 앱은 HTTPS로 실행됩니다. 앱이 Supabase를 사용한다면 같은 창에서 연결하세요. 유지하는 프로젝트마다 매달 90크레딧이 사용되며, Think Free에는 프로젝트 하나가 무료로 포함됩니다.</p>
+
+</section>
+
+<section>
 <h2 class="text-2xl font-bold text-gray-900 mb-4 mt-10">알아 두면 좋은 점</h2>
 
 <ul class="list-disc pl-6 mt-4 space-y-2">

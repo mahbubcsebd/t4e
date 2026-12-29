@@ -306,6 +306,13 @@ hideThumbnail: true
 </section>
 
 <section>
+<h2 class="text-2xl font-bold text-gray-900 mb-4 mt-10">Stap 7: Publiceer de app</h2>
+
+<p class="mt-4">Je app is nog niet online. Open <strong>Publish App</strong> (in Dev Mode staat het in het menu <strong>Run</strong>; in Design Mode onder <strong>MCP &amp; Tools</strong>), kies een adres en klik op <strong>Publish</strong>. Het duurt één tot twee minuten en de app draait met HTTPS. Gebruikt je app Supabase, koppel het dan in hetzelfde venster. Elk project dat je houdt gebruikt 90 credits per maand; Think Free bevat één project zonder kosten.</p>
+
+</section>
+
+<section>
 <h2 class="text-2xl font-bold text-gray-900 mb-4 mt-10">Goed om te weten</h2>
 
 <ul class="list-disc pl-6 mt-4 space-y-2">

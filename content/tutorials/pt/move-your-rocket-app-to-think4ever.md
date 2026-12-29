@@ -45,7 +45,7 @@ hideThumbnail: true
 
 <p class="mt-4">Se o seu app usa Supabase, você não exporta nada do banco de dados. Banco, usuários e arquivos já estão no seu próprio projeto Supabase, e o app volta a se conectar a ele a partir da Think4Ever.</p>
 
-<p class="mt-4">Em seguida, cadastre-se na Think4Ever em <a href="/pt/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">think4ever.com</a>. O plano gratuito, Think Free, não cobra taxa de plataforma e inclui 500 créditos.</p>
+<p class="mt-4">Em seguida, cadastre-se na Think4Ever em <a href="/pt/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">think4ever.com</a>. O plano gratuito, Think Free, não cobra taxa de plataforma e inclui 500 créditos. Cada projeto que você mantém usa 90 créditos por mês. O Think Free inclui um projeto sem custo.</p>
 </section>
 
 <section>

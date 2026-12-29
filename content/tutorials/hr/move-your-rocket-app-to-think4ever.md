@@ -46,7 +46,7 @@ hideThumbnail: true
 
 <p class="mt-4">Ako vaša aplikacija koristi Supabase, iz baze podataka ne izvozite ništa. Baza podataka, vaši korisnici i vaše datoteke već su u vašem vlastitom Supabase projektu, a aplikacija se na njega ponovno povezuje s Think4Evera.</p>
 
-<p class="mt-4">Zatim se registrirajte na Think4Ever na <a href="/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">think4ever.com</a>. Besplatni plan, Think Free, nema naknade za platformu i uključuje 500 kredita.</p>
+<p class="mt-4">Zatim se registrirajte na Think4Ever na <a href="/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">think4ever.com</a>. Besplatni plan, Think Free, nema naknade za platformu i uključuje 500 kredita. Svaki projekt koji zadržite troši 90 kredita mjesečno. Think Free uključuje jedan projekt bez naknade.</p>
 </section>
 
 <section>

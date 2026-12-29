@@ -306,6 +306,13 @@ hideThumbnail: true
 </section>
 
 <section>
+<h2 class="text-2xl font-bold text-gray-900 mb-4 mt-10">ধাপ ৭: অ্যাপ প্রকাশ করুন</h2>
+
+<p class="mt-4">আপনার অ্যাপ এখনও অনলাইনে নেই। <strong>Publish App</strong> খুলুন (Dev Mode-এ এটি <strong>Run</strong> মেনুতে; Design Mode-এ <strong>MCP &amp; Tools</strong>-এর অধীনে), একটি ঠিকানা বেছে নিন এবং <strong>Publish</strong> চাপুন। এতে এক থেকে দুই মিনিট লাগে এবং অ্যাপ HTTPS দিয়ে চলে। আপনার অ্যাপ Supabase ব্যবহার করলে একই উইন্ডোতে সেটি যুক্ত করুন। আপনার রাখা প্রতিটি প্রকল্প প্রতি মাসে ৯০ ক্রেডিট ব্যবহার করে; Think Free-তে একটি প্রকল্প বিনা খরচে অন্তর্ভুক্ত।</p>
+
+</section>
+
+<section>
 <h2 class="text-2xl font-bold text-gray-900 mb-4 mt-10">জেনে রাখুন</h2>
 
 <ul class="list-disc pl-6 mt-4 space-y-2">

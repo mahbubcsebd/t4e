@@ -45,7 +45,7 @@ hideThumbnail: true
 
 <p class="mt-4">Ако приложението Ви използва Supabase, не експортирате нищо от базата данни. Базата данни, потребителите Ви и файловете Ви вече са във Вашия собствен Supabase проект и приложението се свързва с него отново от Think4Ever.</p>
 
-<p class="mt-4">След това се регистрирайте в Think4Ever на <a href="/bg/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">think4ever.com</a>. Безплатният план, Think Free, няма такса за платформата и включва 500 кредита.</p>
+<p class="mt-4">След това се регистрирайте в Think4Ever на <a href="/bg/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">think4ever.com</a>. Безплатният план, Think Free, няма такса за платформата и включва 500 кредита. Всеки проект, който запазвате, използва 90 кредита на месец. Think Free включва един проект без такса.</p>
 </section>
 
 <section>

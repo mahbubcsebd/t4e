@@ -46,7 +46,7 @@ hideThumbnail: true
 
 <p class="mt-4">Αν η εφαρμογή σας χρησιμοποιεί Supabase, δεν εξάγετε τίποτα από τη βάση δεδομένων. Η βάση δεδομένων, οι χρήστες και τα αρχεία σας βρίσκονται ήδη στο δικό σας έργο Supabase και η εφαρμογή συνδέεται ξανά σε αυτό από το Think4Ever.</p>
 
-<p class="mt-4">Έπειτα εγγραφείτε στο Think4Ever στο <a href="/el/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">think4ever.com</a>. Το δωρεάν πλάνο, Think Free, δεν έχει χρέωση πλατφόρμας και περιλαμβάνει 500 credits.</p>
+<p class="mt-4">Έπειτα εγγραφείτε στο Think4Ever στο <a href="/el/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">think4ever.com</a>. Το δωρεάν πλάνο, Think Free, δεν έχει χρέωση πλατφόρμας και περιλαμβάνει 500 credits. Κάθε έργο που κρατάτε χρησιμοποιεί 90 πιστώσεις τον μήνα. Το Think Free περιλαμβάνει ένα έργο χωρίς χρέωση.</p>
 </section>
 
 <section>

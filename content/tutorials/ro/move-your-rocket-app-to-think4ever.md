@@ -46,7 +46,7 @@ hideThumbnail: true
 
 <p class="mt-4">Dacă aplicația folosește Supabase, nu exportați nimic din baza de date. Baza de date, utilizatorii și fișierele sunt deja în propriul proiect Supabase, iar aplicația se conectează din nou la ele din Think4Ever.</p>
 
-<p class="mt-4">Apoi înscrieți-vă în Think4Ever la <a href="/ro/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">think4ever.com</a>. Planul gratuit, Think Free, nu are taxă de platformă și include 500 de credite.</p>
+<p class="mt-4">Apoi înscrieți-vă în Think4Ever la <a href="/ro/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">think4ever.com</a>. Planul gratuit, Think Free, nu are taxă de platformă și include 500 de credite. Fiecare proiect pe care îl păstrezi folosește 90 de credite pe lună. Think Free include un proiect fără cost.</p>
 </section>
 
 <section>

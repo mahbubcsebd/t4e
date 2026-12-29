@@ -301,6 +301,13 @@ hideThumbnail: true
 </section>
 
 <section>
+<h2 class="text-2xl font-bold text-gray-900 mb-4 mt-10">Bước 7: Xuất bản ứng dụng</h2>
+
+<p class="mt-4">Ứng dụng của bạn chưa trực tuyến. Mở <strong>Publish App</strong> (trong Dev Mode nằm ở menu <strong>Run</strong>; trong Design Mode nằm dưới <strong>MCP &amp; Tools</strong>), chọn một địa chỉ và nhấn <strong>Publish</strong>. Quá trình mất một đến hai phút và ứng dụng chạy với HTTPS. Nếu ứng dụng dùng Supabase, hãy kết nối ngay trong cùng cửa sổ. Mỗi dự án bạn giữ dùng 90 tín dụng mỗi tháng; Think Free gồm một dự án miễn phí.</p>
+
+</section>
+
+<section>
 <h2 class="text-2xl font-bold text-gray-900 mb-4 mt-10">Cần biết</h2>
 
 <ul class="list-disc pl-6 mt-4 space-y-2">

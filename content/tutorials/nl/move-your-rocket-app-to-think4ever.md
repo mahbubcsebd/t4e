@@ -45,7 +45,7 @@ hideThumbnail: true
 
 <p class="mt-4">Gebruikt uw app Supabase, dan exporteert u niets uit de database. De database, uw gebruikers en uw bestanden staan al in uw eigen Supabase-project en de app maakt daar vanuit Think4Ever opnieuw verbinding mee.</p>
 
-<p class="mt-4">Registreer u daarna bij Think4Ever via <a href="/nl/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">think4ever.com</a>. Het gratis abonnement, Think Free, kent geen platformkosten en bevat 500 credits.</p>
+<p class="mt-4">Registreer u daarna bij Think4Ever via <a href="/nl/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">think4ever.com</a>. Het gratis abonnement, Think Free, kent geen platformkosten en bevat 500 credits. Elk project dat je houdt gebruikt 90 credits per maand. Think Free bevat één project zonder kosten.</p>
 </section>
 
 <section>

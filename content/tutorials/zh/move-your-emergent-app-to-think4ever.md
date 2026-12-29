@@ -301,6 +301,13 @@ hideThumbnail: true
 </section>
 
 <section>
+<h2 class="text-2xl font-bold text-gray-900 mb-4 mt-10">第 7 步：发布应用</h2>
+
+<p class="mt-4">你的应用还没有上线。打开 <strong>Publish App</strong>（在 Dev Mode 中位于 <strong>Run</strong> 菜单，在 Design Mode 中位于 <strong>MCP &amp; Tools</strong> 下），选择一个地址，然后点击 <strong>Publish</strong>。这需要一到两分钟，应用将通过 HTTPS 运行。如果你的应用使用 Supabase，请在同一窗口中连接。你保留的每个项目每月使用 90 积分；Think Free 包含一个免费项目。</p>
+
+</section>
+
+<section>
 <h2 class="text-2xl font-bold text-gray-900 mb-4 mt-10">须知</h2>
 
 <ul class="list-disc pl-6 mt-4 space-y-2">
