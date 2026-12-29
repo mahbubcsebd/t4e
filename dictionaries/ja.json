@@ -362,7 +362,7 @@
       },
       "moveRocketApp": {
         "title": "RocketアプリをThink4Everへ移行",
-        "desc": "2026-12-31までにRocketのコードを取り込み公開"
+        "desc": "保存したRocketのコードを持ち込み、Think4Everで公開"
       },
       "moveAnythingApp": {
         "title": "AnythingアプリをThink4Everへ移行",

@@ -1,8 +1,8 @@
 ---
 title: "Comment : transférer votre app Rocket.new vers Think4Ever"
-seoTitle: "Rocket.new ferme : transférez votre app vers Think4Ever"
+seoTitle: "Rocket.new a fermé : transférez votre app vers Think4Ever"
 date: "2026-12-03"
-description: "Rocket.new ferme le 31 décembre 2026. Exportez votre code Rocket.new, publiez-le sur Think4Ever en HTTPS, conservez vos données Supabase puis faites-le évoluer."
+description: "Rocket.new a fermé le 31 décembre 2026. Transférez votre code sauvegardé vers Think4Ever, publiez en HTTPS et gardez vos données Supabase."
 author: "Sunil"
 category: "Migration"
 readTime: "10 min de lecture"
@@ -12,7 +12,7 @@ hideThumbnail: true
 <section>
 <h2 class="text-2xl font-bold text-gray-900 mb-4">Vue d'ensemble</h2>
 
-<p class="mt-4">Rocket.new ferme le 31 décembre 2026. Rocket a demandé à ses utilisateurs de télécharger leur code et leurs données avant cette date et ne vend plus de nouvelles offres (<a href="https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">TechCrunch</a>). Ne comptez pas sur le fait que votre application reste en ligne sur Rocket après le 31 décembre. Si vous avez créé une application sur Rocket, elle a besoin d'un nouvel hébergement avant cette échéance.</p>
+<p class="mt-4">Rocket.new a fermé le 31 décembre 2026. Il avait demandé à ses utilisateurs de télécharger leur code et leurs données avant cette date et avait cessé de vendre de nouveaux forfaits (<a href="https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">TechCrunch</a>). Ne comptez pas sur le maintien de votre app en ligne chez Rocket. Si vous avez créé une app sur Rocket, elle a besoin d'un nouveau foyer.</p>
 
 <p class="mt-4">Think4Ever reprend le code dont vous disposez déjà et le remet en ligne, généralement en une à deux minutes. Rien n'est régénéré de zéro : <strong>vous apportez votre code, cliquez sur Publish, et votre application tourne à sa nouvelle adresse en HTTPS</strong>. Si votre application conserve ses données dans Supabase, elles restent dans votre propre projet Supabase et continuent de fonctionner à l'identique.</p>
 
@@ -28,7 +28,7 @@ hideThumbnail: true
 
 <p class="mt-4">Les trois parcours aboutissent au même résultat : une application en ligne que vous pouvez modifier, tester, arrêter et redémarrer depuis une seule fenêtre. Cette partie commune est décrite une fois après les trois parcours.</p>
 
-<p class="mt-4"><strong>N'attendez pas la dernière semaine.</strong> Exportez votre code depuis Rocket dès maintenant, même si vous effectuez la migration plus tard. Think4Ever n'est pas affilié à Rocket ; nous avons rédigé ce guide pour aider les créateurs Rocket à garder leurs applications en ligne.</p>
+<p class="mt-4"><strong>Rocket a fermé.</strong> Si vous avez sauvegardé votre code, vous pouvez encore transférer votre app. Think4Ever n'est pas affilié à Rocket ; nous avons rédigé ce guide pour aider les créateurs Rocket à garder leurs applications en ligne.</p>
 </section>
 
 <section>
@@ -41,7 +41,7 @@ hideThumbnail: true
 <li><strong>Un dépôt GitHub</strong>, si vous avez activé la synchronisation GitHub dans Rocket. Un dépôt public comme un dépôt privé fonctionnent tous deux.</li>
 </ul>
 
-<p class="mt-4">Utilisez l'une ou l'autre avant le 31 décembre. Si possible, privilégiez la synchronisation GitHub : un ZIP issu de Rocket peut omettre une partie de la configuration de base de données, et le fichier importé doit obligatoirement être un .zip. Si quelque chose manque, Think4Ever vous indique quoi et, lorsque cela peut être corrigé, vous propose comment faire. Sur Rocket, le téléchargement du code et la synchronisation GitHub sont des fonctionnalités payantes. Si vous étiez sur l'offre gratuite de Rocket et ne pouvez pas exporter, suivez le <strong>Parcours 3</strong> et décrivez votre application à la place.</p>
+<p class="mt-4">Utilisez le ZIP ou le dépôt GitHub que vous avez sauvegardé avant la fermeture de Rocket. Si possible, privilégiez la synchronisation GitHub : un ZIP issu de Rocket peut omettre une partie de la configuration de base de données, et le fichier importé doit obligatoirement être un .zip. Si quelque chose manque, Think4Ever vous indique quoi et, lorsque cela peut être corrigé, vous propose comment faire. Sur Rocket, le téléchargement du code et la synchronisation GitHub sont des fonctionnalités payantes. Si vous étiez sur l'offre gratuite de Rocket et ne pouvez pas exporter, suivez le <strong>Parcours 3</strong> et décrivez votre application à la place.</p>
 
 <p class="mt-4">Si votre application utilise Supabase, vous n'exportez rien depuis la base de données. La base, vos utilisateurs et vos fichiers se trouvent déjà dans votre propre projet Supabase, et l'application s'y reconnecte depuis Think4Ever.</p>
 
@@ -434,13 +434,13 @@ hideThumbnail: true
 <div class="space-y-4 mt-6">
 <details class="group border border-gray-200 rounded-lg bg-white overflow-hidden">
 <summary class="flex justify-between items-center font-medium cursor-pointer list-none p-4 text-gray-900 hover:bg-gray-50 transition-colors">
-<span>Exportez dès maintenant.</span>
+<span>Avez-vous sauvegardé votre code ?</span>
 <span class="transition group-open:rotate-180">
 <svg fill="none" height="24" shape-rendering="geometricPrecision" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24" width="24"><path d="M6 9l6 6 6-6"></path></svg>
 </span>
 </summary>
 <div class="p-4 text-gray-600 border-t border-gray-100">
-<p>Rocket a demandé à ses utilisateurs de télécharger leur code et leurs données avant le 31 décembre. Récupérez votre code dès maintenant, même si vous effectuez la migration plus tard.</p>
+<p>Rocket a demandé à ses utilisateurs de télécharger leur code et leurs données avant sa fermeture. Si vous avez sauvegardé un ZIP ou un dépôt GitHub, utilisez-le. Sinon, décrivez plutôt votre app (Parcours 3).</p>
 </div>
 </details>
 
@@ -476,7 +476,7 @@ hideThumbnail: true
 </span>
 </summary>
 <div class="p-4 text-gray-600 border-t border-gray-100">
-<p>Non. Rocket a annoncé sa fermeture le 31 décembre 2026, et nous avons rédigé ce guide pour aider ses créateurs à transférer leurs applications.</p>
+<p>Non. Rocket a fermé le 31 décembre 2026, et nous avons écrit ce guide pour aider ses utilisateurs à transférer leurs apps.</p>
 </div>
 </details>
 
@@ -566,7 +566,7 @@ hideThumbnail: true
 
 </div>
 
-<p class="mt-8 text-gray-600"><strong>Prêt à transférer votre application ?</strong> Démarrez gratuitement sur <a href="/fr/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">think4ever.com</a>, choisissez <strong>Analyze existing code</strong> et importez votre application Rocket avant le 31 décembre.</p>
+<p class="mt-8 text-gray-600"><strong>Prêt à transférer votre application ?</strong> Démarrez gratuitement sur <a href="/fr/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">think4ever.com</a>, choisissez <strong>Analyze existing code</strong>, et apportez votre app Rocket.</p>
 </section>
 
 <section data-faq>
@@ -574,13 +574,13 @@ hideThumbnail: true
 <div class="space-y-4">
 <details class="group border border-gray-200 rounded-lg bg-white overflow-hidden">
 <summary class="flex justify-between items-center font-medium cursor-pointer list-none p-4 text-gray-900 hover:bg-gray-50 transition-colors">
-<span>Quand Rocket.new ferme-t-il, et que puis-je encore faire ?</span>
+<span>Rocket.new a fermé. Que puis-je encore faire ?</span>
 <span class="transition group-open:rotate-180">
 <svg fill="none" height="24" shape-rendering="geometricPrecision" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24" width="24"><path d="M6 9l6 6 6-6"></path></svg>
 </span>
 </summary>
 <div class="p-4 text-gray-600 border-t border-gray-100">
-<p>Rocket.new ferme le 31 décembre 2026. Rocket a demandé à ses utilisateurs de télécharger leur code et leurs données avant cette date et ne vend plus de nouvelles offres. Jusqu'au 31 décembre, vous pouvez encore exporter votre code, mais ne comptez pas sur le fait que votre application reste en ligne sur Rocket après cette date.</p>
+<p>Rocket.new a fermé le 31 décembre 2026. Il avait demandé à ses utilisateurs de télécharger leur code et leurs données avant cette date et avait cessé de vendre de nouveaux forfaits. Si vous avez sauvegardé votre code, vous pouvez transférer votre app vers Think4Ever ; sinon, décrivez-la (Parcours 3).</p>
 </div>
 </details>
 <details class="group border border-gray-200 rounded-lg bg-white overflow-hidden">

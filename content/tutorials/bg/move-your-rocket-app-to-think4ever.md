@@ -1,8 +1,8 @@
 ---
 title: 'Как да преместите Rocket.new приложение в Think4Ever'
-seoTitle: 'Rocket.new затваря: Преместете приложението в Think4Ever'
+seoTitle: "Rocket.new затвори: преместете приложението в Think4Ever"
 date: '2026-12-03'
-description: 'Rocket.new затваря на 31 декември 2026 г. Експортирайте кода, публикувайте в Think4Ever с HTTPS, запазете Supabase данните и развивайте.'
+description: "Rocket.new затвори на 31 декември 2026 г. Преместете запазения си код в Think4Ever, публикувайте с HTTPS и запазете данните си в Supabase."
 author: 'Sunil'
 category: 'Миграция'
 readTime: '10 мин четене'
@@ -12,7 +12,7 @@ hideThumbnail: true
 <section>
 <h2 class="text-2xl font-bold text-gray-900 mb-4">Общ преглед</h2>
 
-<p class="mt-4">Rocket.new затваря на 31 декември 2026 г. Компанията е помолила потребителите си да изтеглят своя код и данни преди тази дата и вече не продава нови планове (<a href="https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">TechCrunch</a>). Не разчитайте приложението Ви да остане онлайн в Rocket след 31 декември. Ако сте изградили приложение в Rocket, то има нужда от нов дом преди тази дата.</p>
+<p class="mt-4">Rocket.new затвори на 31 декември 2026 г. Компанията беше помолила потребителите си да изтеглят своя код и данни преди тази дата и спря да продава нови планове (<a href="https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">TechCrunch</a>). Не разчитайте приложението Ви да остане онлайн в Rocket. Ако сте изградили приложение в Rocket, то се нуждае от нов дом.</p>
 
 <p class="mt-4">Think4Ever поема кода, с който вече разполагате, и го връща онлайн — обикновено за една до две минути. Нищо не се генерира наново от нулата: <strong>прехвърляте кода си, натискате Publish и приложението Ви работи на новия си адрес с HTTPS</strong>. Ако приложението съхранява данните си в Supabase, те остават във Вашия собствен Supabase проект и продължават да работят със същите данни.</p>
 
@@ -28,7 +28,7 @@ hideThumbnail: true
 
 <p class="mt-4">И трите пътя завършват на едно и също място: приложение, което е онлайн и което можете да променяте, тествате, спирате и стартирате от един прозорец. Тази част е описана веднъж, след трите пътя.</p>
 
-<p class="mt-4"><strong>Не чакайте последната седмица.</strong> Експортирайте кода си от Rocket още сега, дори да го преместите по-късно. Think4Ever не е свързан с Rocket; написахме това ръководство, за да помогнем на създателите в Rocket да запазят приложенията си работещи.</p>
+<p class="mt-4"><strong>Rocket затвори.</strong> Ако сте запазили кода си, още можете да преместите приложението. Think4Ever не е свързан с Rocket; написахме това ръководство, за да помогнем на създателите в Rocket да запазят приложенията си работещи.</p>
 </section>
 
 <section>
@@ -41,7 +41,7 @@ hideThumbnail: true
 <li><strong>GitHub хранилище,</strong> ако сте включили GitHub синхронизация в Rocket. Работят както публични, така и частни хранилища.</li>
 </ul>
 
-<p class="mt-4">Използвайте един от двата варианта преди 31 декември. Ако можете, използвайте GitHub синхронизация: ZIP от Rocket може да пропусне част от настройката на базата данни, а каченият файл трябва да е .zip. Ако нещо липсва, Think4Ever Ви казва какво и, когато може да се поправи, предлага как. В Rocket изтеглянето на код и GitHub синхронизацията са функции от платените планове. Ако сте били на безплатния план на Rocket и не можете да експортирате, следвайте <strong>Път 3</strong> и опишете приложението си вместо това.</p>
+<p class="mt-4">Използвайте ZIP или GitHub хранилището, което сте запазили, преди Rocket да затвори. Ако можете, използвайте GitHub синхронизация: ZIP от Rocket може да пропусне част от настройката на базата данни, а каченият файл трябва да е .zip. Ако нещо липсва, Think4Ever Ви казва какво и, когато може да се поправи, предлага как. В Rocket изтеглянето на код и GitHub синхронизацията са функции от платените планове. Ако сте били на безплатния план на Rocket и не можете да експортирате, следвайте <strong>Път 3</strong> и опишете приложението си вместо това.</p>
 
 <p class="mt-4">Ако приложението Ви използва Supabase, не експортирате нищо от базата данни. Базата данни, потребителите Ви и файловете Ви вече са във Вашия собствен Supabase проект и приложението се свързва с него отново от Think4Ever.</p>
 
@@ -434,13 +434,13 @@ hideThumbnail: true
 <div class="space-y-4 mt-6">
 <details class="group border border-gray-200 rounded-lg bg-white overflow-hidden">
 <summary class="flex justify-between items-center font-medium cursor-pointer list-none p-4 text-gray-900 hover:bg-gray-50 transition-colors">
-<span>Експортирайте сега.</span>
+<span>Запазихте ли кода си?</span>
 <span class="transition group-open:rotate-180">
 <svg fill="none" height="24" shape-rendering="geometricPrecision" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24" width="24"><path d="M6 9l6 6 6-6"></path></svg>
 </span>
 </summary>
 <div class="p-4 text-gray-600 border-t border-gray-100">
-<p>Rocket е помолил потребителите си да изтеглят своя код и данни преди 31 декември. Извадете кода си сега, дори да го преместите по-късно.</p>
+<p>Rocket помоли потребителите си да изтеглят своя код и данни преди затварянето. Ако сте запазили ZIP или GitHub хранилище, използвайте го. Ако не, опишете приложението си (Път 3).</p>
 </div>
 </details>
 
@@ -476,7 +476,7 @@ hideThumbnail: true
 </span>
 </summary>
 <div class="p-4 text-gray-600 border-t border-gray-100">
-<p>Не. Rocket обяви, че ще затвори на 31 декември 2026 г., и написахме това ръководство, за да помогнем на създателите в него да преместят приложенията си.</p>
+<p>Не. Rocket затвори на 31 декември 2026 г. и написахме това ръководство, за да помогнем на създателите му да преместят приложенията си.</p>
 </div>
 </details>
 
@@ -566,7 +566,7 @@ hideThumbnail: true
 
 </div>
 
-<p class="mt-8 text-gray-600"><strong>Готови ли сте да преместите приложението си?</strong> Започнете безплатно на <a href="/bg/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">think4ever.com</a>, изберете <strong>Analyze existing code</strong> и прехвърлете своето Rocket приложение преди 31 декември.</p>
+<p class="mt-8 text-gray-600"><strong>Готови ли сте да преместите приложението си?</strong> Започнете безплатно на <a href="/bg/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">think4ever.com</a>, изберете <strong>Analyze existing code</strong> и преместете приложението си от Rocket.</p>
 </section>
 
 <section data-faq>
@@ -574,13 +574,13 @@ hideThumbnail: true
 <div class="space-y-4">
 <details class="group border border-gray-200 rounded-lg bg-white overflow-hidden">
 <summary class="flex justify-between items-center font-medium cursor-pointer list-none p-4 text-gray-900 hover:bg-gray-50 transition-colors">
-<span>Кога затваря Rocket.new и какво все още мога да направя?</span>
+<span>Rocket.new затвори. Какво още мога да направя?</span>
 <span class="transition group-open:rotate-180">
 <svg fill="none" height="24" shape-rendering="geometricPrecision" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24" width="24"><path d="M6 9l6 6 6-6"></path></svg>
 </span>
 </summary>
 <div class="p-4 text-gray-600 border-t border-gray-100">
-<p>Rocket.new затваря на 31 декември 2026 г. Компанията е помолила потребителите си да изтеглят своя код и данни преди тази дата и вече не продава нови планове. До 31 декември все още можете да експортирате кода си, но не разчитайте приложението Ви да остане онлайн в Rocket след тази дата.</p>
+<p>Rocket.new затвори на 31 декември 2026 г. Компанията беше помолила потребителите си да изтеглят своя код и данни преди тази дата и спря да продава нови планове. Ако сте запазили кода си, можете да преместите приложението в Think4Ever; ако не, опишете го (Път 3).</p>
 </div>
 </details>
 <details class="group border border-gray-200 rounded-lg bg-white overflow-hidden">

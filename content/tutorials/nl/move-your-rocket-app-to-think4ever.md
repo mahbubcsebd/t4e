@@ -1,8 +1,8 @@
 ---
 title: 'Handleiding: uw Rocket.new-app verhuizen naar Think4Ever'
-seoTitle: 'Rocket.new stopt: verhuis uw Rocket.new-app naar Think4Ever'
+seoTitle: "Rocket.new is gesloten: verhuis uw app naar Think4Ever"
 date: '2026-12-03'
-description: 'Rocket.new sluit op 31 dec 2026. Exporteer uw code, publiceer op Think4Ever met HTTPS, behoud uw Supabase-data en werk uw app hier verder bij.'
+description: "Rocket.new is op 31 december 2026 gesloten. Verhuis uw bewaarde code naar Think4Ever, publiceer met HTTPS, behoud uw Supabase-gegevens en test en draai uw app."
 author: 'Sunil'
 category: 'Migratie'
 readTime: '10 min leestijd'
@@ -12,7 +12,7 @@ hideThumbnail: true
 <section>
 <h2 class="text-2xl font-bold text-gray-900 mb-4">Overzicht</h2>
 
-<p class="mt-4">Rocket.new sluit op 31 december 2026. Rocket heeft zijn gebruikers gevraagd hun code en data vóór die datum te downloaden en verkoopt geen nieuwe abonnementen meer (<a href="https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">TechCrunch</a>). Reken er niet op dat uw app na 31 december nog online is op Rocket. Hebt u een app gebouwd op Rocket, dan heeft deze vóór die tijd een nieuw thuis nodig.</p>
+<p class="mt-4">Rocket.new is op 31 december 2026 gesloten. Het had gebruikers gevraagd hun code en gegevens vóór die datum te downloaden en verkocht geen nieuwe abonnementen meer (<a href="https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">TechCrunch</a>). Reken er niet op dat uw app online blijft bij Rocket. Als u een app op Rocket hebt gebouwd, heeft die een nieuw thuis nodig.</p>
 
 <p class="mt-4">Think4Ever neemt de code over die u al hebt en zet die weer online, meestal binnen één tot twee minuten. Er wordt niets vanaf nul opnieuw gegenereerd: <strong>u levert uw code aan, drukt op Publish en uw app draait op zijn nieuwe adres met HTTPS</strong>. Slaat uw app gegevens op in Supabase, dan blijven die in uw eigen Supabase-project staan en blijft de app werken met dezelfde gegevens.</p>
 
@@ -28,7 +28,7 @@ hideThumbnail: true
 
 <p class="mt-4">Alle drie de routes eindigen op dezelfde plek: een app die online staat en die u vanuit één venster kunt wijzigen, testen, stoppen en starten. Dat deel wordt na de drie routes eenmaal beschreven.</p>
 
-<p class="mt-4"><strong>Wacht niet tot de laatste week.</strong> Exporteer uw code nu uit Rocket, ook al verhuist u later. Think4Ever is niet gelieerd aan Rocket; wij schreven deze handleiding om bouwers op Rocket te helpen hun apps draaiend te houden.</p>
+<p class="mt-4"><strong>Rocket is gesloten.</strong> Als u uw code hebt bewaard, kunt u uw app nog steeds verhuizen. Think4Ever is niet gelieerd aan Rocket; wij schreven deze handleiding om bouwers op Rocket te helpen hun apps draaiend te houden.</p>
 </section>
 
 <section>
@@ -41,7 +41,7 @@ hideThumbnail: true
 <li><strong>Een GitHub-repository</strong>, als u GitHub-synchronisatie in Rocket hebt ingeschakeld. Zowel een openbare als een privé-repository werkt.</li>
 </ul>
 
-<p class="mt-4">Gebruik een van beide vóór 31 december. Gebruik indien mogelijk GitHub-synchronisatie: bij een ZIP uit Rocket kan een deel van de databaseconfiguratie ontbreken, en het geüploade bestand moet een .zip zijn. Ontbreekt er iets, dan meldt Think4Ever wat er mist en geeft suggesties als het te herstellen is. Bij Rocket horen code downloaden en GitHub-synchronisatie bij de betaalde abonnementen. Gebruikte u het gratis abonnement van Rocket en kunt u niet exporteren, volg dan <strong>Route 3</strong> en beschrijf uw app opnieuw.</p>
+<p class="mt-4">Gebruik de ZIP of GitHub-repository die u vóór de sluiting van Rocket hebt bewaard. Gebruik indien mogelijk GitHub-synchronisatie: bij een ZIP uit Rocket kan een deel van de databaseconfiguratie ontbreken, en het geüploade bestand moet een .zip zijn. Ontbreekt er iets, dan meldt Think4Ever wat er mist en geeft suggesties als het te herstellen is. Bij Rocket horen code downloaden en GitHub-synchronisatie bij de betaalde abonnementen. Gebruikte u het gratis abonnement van Rocket en kunt u niet exporteren, volg dan <strong>Route 3</strong> en beschrijf uw app opnieuw.</p>
 
 <p class="mt-4">Gebruikt uw app Supabase, dan exporteert u niets uit de database. De database, uw gebruikers en uw bestanden staan al in uw eigen Supabase-project en de app maakt daar vanuit Think4Ever opnieuw verbinding mee.</p>
 
@@ -434,13 +434,13 @@ hideThumbnail: true
 <div class="space-y-4 mt-6">
 <details class="group border border-gray-200 rounded-lg bg-white overflow-hidden">
 <summary class="flex justify-between items-center font-medium cursor-pointer list-none p-4 text-gray-900 hover:bg-gray-50 transition-colors">
-<span>Exporteer nu meteen.</span>
+<span>Hebt u uw code bewaard?</span>
 <span class="transition group-open:rotate-180">
 <svg fill="none" height="24" shape-rendering="geometricPrecision" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24" width="24"><path d="M6 9l6 6 6-6"></path></svg>
 </span>
 </summary>
 <div class="p-4 text-gray-600 border-t border-gray-100">
-<p>Rocket heeft zijn gebruikers gevraagd hun code en data vóór 31 december te downloaden. Haal uw code er nu uit, ook al verhuist u pas later.</p>
+<p>Rocket vroeg gebruikers hun code en gegevens vóór de sluiting te downloaden. Als u een ZIP of GitHub-repository hebt bewaard, gebruik die dan. Zo niet, beschrijf dan uw app (Route 3).</p>
 </div>
 </details>
 
@@ -476,7 +476,7 @@ hideThumbnail: true
 </span>
 </summary>
 <div class="p-4 text-gray-600 border-t border-gray-100">
-<p>Nee. Rocket heeft aangekondigd op 31 december 2026 te sluiten en wij schreven deze handleiding om de bouwers daarop te helpen hun apps te verhuizen.</p>
+<p>Nee. Rocket is op 31 december 2026 gesloten en we schreven deze gids om de gebruikers te helpen hun apps te verhuizen.</p>
 </div>
 </details>
 
@@ -566,7 +566,7 @@ hideThumbnail: true
 
 </div>
 
-<p class="mt-8 text-gray-600"><strong>Klaar om uw app te verhuizen?</strong> Start gratis op <a href="/nl/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">think4ever.com</a>, kies <strong>Analyze existing code</strong> en breng uw Rocket-app vóór 31 december over.</p>
+<p class="mt-8 text-gray-600"><strong>Klaar om uw app te verhuizen?</strong> Start gratis op <a href="/nl/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">think4ever.com</a>, kies <strong>Analyze existing code</strong> en breng uw Rocket-app over.</p>
 </section>
 
 <section data-faq>
@@ -574,13 +574,13 @@ hideThumbnail: true
 <div class="space-y-4">
 <details class="group border border-gray-200 rounded-lg bg-white overflow-hidden">
 <summary class="flex justify-between items-center font-medium cursor-pointer list-none p-4 text-gray-900 hover:bg-gray-50 transition-colors">
-<span>Wanneer sluit Rocket.new en wat kan ik nog doen?</span>
+<span>Rocket.new is gesloten. Wat kan ik nog doen?</span>
 <span class="transition group-open:rotate-180">
 <svg fill="none" height="24" shape-rendering="geometricPrecision" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24" width="24"><path d="M6 9l6 6 6-6"></path></svg>
 </span>
 </summary>
 <div class="p-4 text-gray-600 border-t border-gray-100">
-<p>Rocket.new sluit op 31 december 2026. Rocket heeft zijn gebruikers gevraagd hun code en data vóór die datum te downloaden en verkoopt geen nieuwe abonnementen meer. Tot 31 december kunt u nog steeds uw code exporteren, maar reken er niet op dat uw app daarna nog online is op Rocket.</p>
+<p>Rocket.new is op 31 december 2026 gesloten. Het had gebruikers gevraagd hun code en gegevens vóór die datum te downloaden en verkocht geen nieuwe abonnementen meer. Als u uw code hebt bewaard, kunt u uw app naar Think4Ever verhuizen; zo niet, beschrijf dan uw app (Route 3).</p>
 </div>
 </details>
 <details class="group border border-gray-200 rounded-lg bg-white overflow-hidden">

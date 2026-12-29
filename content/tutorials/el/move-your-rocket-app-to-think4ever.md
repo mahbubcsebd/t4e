@@ -1,9 +1,9 @@
 ---
 title: "Οδηγός: Μεταφέρετε την εφαρμογή σας από το Rocket.new στο Think4Ever"
-seoTitle: 'Το Rocket.new κλείνει: μεταφέρετε εφαρμογή στο Think4Ever'
+seoTitle: "Το Rocket.new έκλεισε: μεταφέρετε εφαρμογή στο Think4Ever"
 date: '2026-12-03'
-description: "Το Rocket.new κλείνει στις 31 Δεκ 2026. Εξαγάγετε τον κώδικά σας από το Rocket.new, δημοσιεύστε τον στο Think4Ever με HTTPS, κρατήστε τα δεδομένα σας στο Supabase και μετά αλλάξτε, δοκιμάστε και εκτελέστε την εφαρμογή σας."
-seoDescription: 'Το Rocket.new κλείνει στις 31 Δεκ 2026. Εξαγάγετε τον κώδικα, δημοσιεύστε στο Think4Ever με HTTPS, κρατήστε τα δεδομένα Supabase και συνεχίστε να δοκιμάζετε.'
+description: "Το Rocket.new έκλεισε στις 31 Δεκεμβρίου 2026. Μεταφέρετε τον αποθηκευμένο κώδικά σας στο Think4Ever, δημοσιεύστε με HTTPS και κρατήστε τα δεδομένα σας στο Supabase."
+seoDescription: "Το Rocket.new έκλεισε στις 31 Δεκεμβρίου 2026. Μεταφέρετε τον αποθηκευμένο κώδικά σας στο Think4Ever, δημοσιεύστε με HTTPS και κρατήστε τα δεδομένα σας στο Supabase."
 author: 'Sunil'
 category: "Μετάβαση"
 readTime: "10 λεπτά ανάγνωσης"
@@ -13,7 +13,7 @@ hideThumbnail: true
 <section>
 <h2 class="text-2xl font-bold text-gray-900 mb-4">Επισκόπηση</h2>
 
-<p class="mt-4">Το Rocket.new κλείνει στις 31 Δεκ 2026. Έχει ζητήσει από τους χρήστες του να κατεβάσουν τον κώδικα και τα δεδομένα τους πριν από αυτή την ημερομηνία και δεν πουλά πλέον νέα πλάνα (<a href="https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">TechCrunch</a>). Μην βασίζεστε στο ότι η εφαρμογή σας θα μείνει online στο Rocket μετά τις 31 Δεκ. Αν χτίσατε μια εφαρμογή στο Rocket, χρειάζεται νέο σπίτι πριν από τότε.</p>
+<p class="mt-4">Το Rocket.new έκλεισε στις 31 Δεκεμβρίου 2026. Είχε ζητήσει από τους χρήστες του να κατεβάσουν τον κώδικα και τα δεδομένα τους πριν από αυτή την ημερομηνία και σταμάτησε να πουλά νέα πλάνα (<a href="https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">TechCrunch</a>). Μην υπολογίζετε ότι η εφαρμογή σας θα παραμείνει online στο Rocket. Αν φτιάξατε εφαρμογή στο Rocket, χρειάζεται νέο σπίτι.</p>
 
 <p class="mt-4">Το Think4Ever παίρνει τον κώδικα που ήδη έχετε και τον ξαναβάζει online, συνήθως σε ένα με δύο λεπτά. Τίποτα δεν δημιουργείται από την αρχή: <strong>φέρνετε τον κώδικά σας, πατάτε Publish και η εφαρμογή σας τρέχει στη νέα της διεύθυνση με HTTPS</strong>. Αν η εφαρμογή σας κρατά τα δεδομένα της στο Supabase, αυτά μένουν στο δικό σας έργο Supabase και συνεχίζουν να λειτουργούν με τα ίδια δεδομένα.</p>
 
@@ -29,7 +29,7 @@ hideThumbnail: true
 
 <p class="mt-4">Και οι τρεις διαδρομές καταλήγουν στο ίδιο μέρος: μια εφαρμογή που είναι online και που μπορείτε να αλλάζετε, να δοκιμάζετε, να σταματάτε και να ξεκινάτε από ένα παράθυρο. Αυτό το μέρος περιγράφεται μία φορά, μετά τις τρεις διαδρομές.</p>
 
-<p class="mt-4"><strong>Μην περιμένετε την τελευταία εβδομάδα.</strong> Εξαγάγετε τον κώδικά σας από το Rocket τώρα, ακόμη κι αν τον μεταφέρετε αργότερα. Το Think4Ever δεν συνδέεται με το Rocket· γράψαμε αυτόν τον οδηγό για να βοηθήσουμε όσους χτίζουν στο Rocket να κρατήσουν τις εφαρμογές τους σε λειτουργία.</p>
+<p class="mt-4"><strong>Το Rocket έκλεισε.</strong> Αν αποθηκεύσατε τον κώδικά σας, μπορείτε ακόμη να μεταφέρετε την εφαρμογή σας. Το Think4Ever δεν συνδέεται με το Rocket· γράψαμε αυτόν τον οδηγό για να βοηθήσουμε όσους χτίζουν στο Rocket να κρατήσουν τις εφαρμογές τους σε λειτουργία.</p>
 </section>
 
 <section>
@@ -42,7 +42,7 @@ hideThumbnail: true
 <li><strong>Ένα αποθετήριο GitHub</strong>, αν ενεργοποιήσατε τον συγχρονισμό GitHub στο Rocket. Λειτουργεί τόσο δημόσιο όσο και ιδιωτικό αποθετήριο.</li>
 </ul>
 
-<p class="mt-4">Χρησιμοποιήστε ένα από τα δύο πριν από τις 31 Δεκ. Αν μπορείτε, χρησιμοποιήστε τον συγχρονισμό GitHub: ένα ZIP από το Rocket μπορεί να παραλείπει μέρος της ρύθμισης της βάσης δεδομένων και το αρχείο που ανεβάζετε πρέπει να είναι .zip. Αν λείπει κάτι, το Think4Ever σας λέει τι και, όταν μπορεί να διορθωθεί, προτείνει πώς. Στο Rocket, η λήψη κώδικα και ο συγχρονισμός GitHub είναι δυνατότητες επί πληρωμή πλάνων. Αν ήσασταν στο δωρεάν πλάνο του Rocket και δεν μπορείτε να εξαγάγετε, ακολουθήστε τη <strong>Διαδρομή 3</strong> και περιγράψτε την εφαρμογή σας.</p>
+<p class="mt-4">Χρησιμοποιήστε το ZIP ή το αποθετήριο GitHub που αποθηκεύσατε πριν κλείσει το Rocket. Αν μπορείτε, χρησιμοποιήστε τον συγχρονισμό GitHub: ένα ZIP από το Rocket μπορεί να παραλείπει μέρος της ρύθμισης της βάσης δεδομένων και το αρχείο που ανεβάζετε πρέπει να είναι .zip. Αν λείπει κάτι, το Think4Ever σας λέει τι και, όταν μπορεί να διορθωθεί, προτείνει πώς. Στο Rocket, η λήψη κώδικα και ο συγχρονισμός GitHub είναι δυνατότητες επί πληρωμή πλάνων. Αν ήσασταν στο δωρεάν πλάνο του Rocket και δεν μπορείτε να εξαγάγετε, ακολουθήστε τη <strong>Διαδρομή 3</strong> και περιγράψτε την εφαρμογή σας.</p>
 
 <p class="mt-4">Αν η εφαρμογή σας χρησιμοποιεί Supabase, δεν εξάγετε τίποτα από τη βάση δεδομένων. Η βάση δεδομένων, οι χρήστες και τα αρχεία σας βρίσκονται ήδη στο δικό σας έργο Supabase και η εφαρμογή συνδέεται ξανά σε αυτό από το Think4Ever.</p>
 
@@ -435,13 +435,13 @@ hideThumbnail: true
 <div class="space-y-4 mt-6">
 <details class="group border border-gray-200 rounded-lg bg-white overflow-hidden">
 <summary class="flex justify-between items-center font-medium cursor-pointer list-none p-4 text-gray-900 hover:bg-gray-50 transition-colors">
-<span>Εξαγάγετε τώρα.</span>
+<span>Αποθηκεύσατε τον κώδικά σας;</span>
 <span class="transition group-open:rotate-180">
 <svg fill="none" height="24" shape-rendering="geometricPrecision" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24" width="24"><path d="M6 9l6 6 6-6"></path></svg>
 </span>
 </summary>
 <div class="p-4 text-gray-600 border-t border-gray-100">
-<p>Το Rocket έχει ζητήσει από τους χρήστες του να κατεβάσουν τον κώδικα και τα δεδομένα τους πριν από τις 31 Δεκ. Βγάλτε τον κώδικά σας τώρα, ακόμη κι αν τον μεταφέρετε αργότερα.</p>
+<p>Το Rocket ζήτησε από τους χρήστες του να κατεβάσουν κώδικα και δεδομένα πριν κλείσει. Αν αποθηκεύσατε ZIP ή αποθετήριο GitHub, χρησιμοποιήστε το. Αλλιώς, περιγράψτε την εφαρμογή σας (Διαδρομή 3).</p>
 </div>
 </details>
 
@@ -477,7 +477,7 @@ hideThumbnail: true
 </span>
 </summary>
 <div class="p-4 text-gray-600 border-t border-gray-100">
-<p>Όχι. Το Rocket ανακοίνωσε ότι θα κλείσει στις 31 Δεκ 2026 και γράψαμε αυτόν τον οδηγό για να βοηθήσουμε όσους χτίζουν σε αυτό να μεταφέρουν τις εφαρμογές τους.</p>
+<p>Όχι. Το Rocket έκλεισε στις 31 Δεκεμβρίου 2026 και γράψαμε αυτόν τον οδηγό για να βοηθήσουμε τους χρήστες του να μεταφέρουν τις εφαρμογές τους.</p>
 </div>
 </details>
 
@@ -567,7 +567,7 @@ hideThumbnail: true
 
 </div>
 
-<p class="mt-8 text-gray-600"><strong>Έτοιμοι να μεταφέρετε την εφαρμογή σας;</strong> Ξεκινήστε δωρεάν στο <a href="/el/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">think4ever.com</a>, επιλέξτε <strong>Analyze existing code</strong> και φέρτε την εφαρμογή σας από το Rocket πριν τις 31 Δεκ.</p>
+<p class="mt-8 text-gray-600"><strong>Έτοιμοι να μεταφέρετε την εφαρμογή σας;</strong> Ξεκινήστε δωρεάν στο <a href="/el/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">think4ever.com</a>, επιλέξτε <strong>Analyze existing code</strong> και φέρτε την εφαρμογή σας από το Rocket.</p>
 </section>
 
 <section data-faq>
@@ -575,13 +575,13 @@ hideThumbnail: true
 <div class="space-y-4">
 <details class="group border border-gray-200 rounded-lg bg-white overflow-hidden">
 <summary class="flex justify-between items-center font-medium cursor-pointer list-none p-4 text-gray-900 hover:bg-gray-50 transition-colors">
-<span>Πότε κλείνει το Rocket.new και τι μπορώ ακόμη να κάνω;</span>
+<span>Το Rocket.new έκλεισε. Τι μπορώ ακόμη να κάνω;</span>
 <span class="transition group-open:rotate-180">
 <svg fill="none" height="24" shape-rendering="geometricPrecision" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24" width="24"><path d="M6 9l6 6 6-6"></path></svg>
 </span>
 </summary>
 <div class="p-4 text-gray-600 border-t border-gray-100">
-<p>Το Rocket.new κλείνει στις 31 Δεκ 2026. Έχει ζητήσει από τους χρήστες του να κατεβάσουν τον κώδικα και τα δεδομένα τους πριν από αυτή την ημερομηνία και δεν πουλά πλέον νέα πλάνα. Μέχρι τις 31 Δεκ μπορείτε ακόμη να εξαγάγετε τον κώδικά σας, αλλά μην βασίζεστε στο ότι η εφαρμογή σας θα μείνει online στο Rocket μετά από αυτή την ημερομηνία.</p>
+<p>Το Rocket.new έκλεισε στις 31 Δεκεμβρίου 2026. Είχε ζητήσει από τους χρήστες του να κατεβάσουν τον κώδικα και τα δεδομένα τους πριν από αυτή την ημερομηνία και σταμάτησε να πουλά νέα πλάνα. Αν αποθηκεύσατε τον κώδικά σας, μεταφέρετε την εφαρμογή στο Think4Ever· αλλιώς περιγράψτε την (Διαδρομή 3).</p>
 </div>
 </details>
 <details class="group border border-gray-200 rounded-lg bg-white overflow-hidden">

@@ -1,8 +1,8 @@
 ---
 title: "操作指南：将您的 Rocket.new 应用迁移到 Think4Ever"
-seoTitle: "Rocket.new 即将关闭：如何将您的 Rocket.new 应用迁移到 Think4Ever"
+seoTitle: "Rocket.new 已关闭：如何将您的应用迁移到 Think4Ever"
 date: '2026-12-03'
-description: "Rocket.new 将于 2026 年 12 月 31 日关闭。导出您的 Rocket.new 代码，通过 HTTPS 在 Think4Ever 上发布，保留您的 Supabase 数据，然后修改、测试并运行您的应用。"
+description: "Rocket.new 已于 2026 年 12 月 31 日关闭。把您保存的代码迁移到 Think4Ever，通过 HTTPS 发布，保留 Supabase 数据，然后修改、测试并运行应用。"
 author: 'Sunil'
 category: "迁移"
 readTime: "10 分钟阅读"
@@ -12,7 +12,7 @@ hideThumbnail: true
 <section>
 <h2 class="text-2xl font-bold text-gray-900 mb-4">概述</h2>
 
-<p class="mt-4">Rocket.new 将于 2026 年 12 月 31 日关闭。它已要求用户在此日期前下载自己的代码和数据，并已停止销售新套餐（<a href="https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">TechCrunch</a>）。不要指望 12 月 31 日之后您的应用还能在 Rocket 上继续在线。如果您在 Rocket 上构建了应用，就需要在那之前为它找一个新的归宿。</p>
+<p class="mt-4">Rocket.new 已于 2026 年 12 月 31 日关闭。它曾请用户在该日期前下载代码和数据，并已停止销售新套餐（<a href="https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">TechCrunch</a>）。请不要指望您的应用能继续留在 Rocket 上。如果您在 Rocket 上构建了应用，它现在需要一个新家。</p>
 
 <p class="mt-4">Think4Ever 接收您已有的代码，并让它重新上线，通常只需一到两分钟。没有任何内容是从头重新生成的：<strong>您带来代码，点击 Publish，您的应用就会在新的地址上以 HTTPS 运行</strong>。如果您的应用把数据保存在 Supabase，数据会继续留在您自己的 Supabase 项目中，并继续使用相同的数据运行。</p>
 
@@ -28,7 +28,7 @@ hideThumbnail: true
 
 <p class="mt-4">三条路径最终都到达同一个地方：一个已上线的应用，您可以在同一个窗口中修改、测试、停止和启动它。这部分内容在三条路径之后统一介绍。</p>
 
-<p class="mt-4"><strong>不要等到最后一周。</strong>现在就从 Rocket 导出您的代码，即使您之后才迁移。Think4Ever 与 Rocket 没有隶属关系；我们撰写本指南，是为了帮助 Rocket 的构建者让他们的应用继续运行。</p>
+<p class="mt-4"><strong>Rocket 已关闭。</strong> 如果您保存了代码，仍然可以迁移应用。Think4Ever 与 Rocket 没有隶属关系；我们撰写本指南，是为了帮助 Rocket 的构建者让他们的应用继续运行。</p>
 </section>
 
 <section>
@@ -41,7 +41,7 @@ hideThumbnail: true
 <li><strong>GitHub 代码仓库</strong>，如果您在 Rocket 中开启了 GitHub 同步。公开或私有的代码仓库均可。</li>
 </ul>
 
-<p class="mt-4">请在 12 月 31 日之前使用其中一种方式。如有可能，请使用 GitHub 同步：来自 Rocket 的 ZIP 可能缺少部分数据库设置，并且您上传的文件必须是 .zip。如果有缺失，Think4Ever 会告诉您缺了什么，并在可以修复时建议如何修复。在 Rocket 上，代码下载和 GitHub 同步属于付费套餐功能。如果您使用的是 Rocket 的免费套餐而无法导出，请按照<strong>路径 3</strong>，改为描述您的应用。</p>
+<p class="mt-4">请使用您在 Rocket 关闭前保存的 ZIP 或 GitHub 仓库。如有可能，请使用 GitHub 同步：来自 Rocket 的 ZIP 可能缺少部分数据库设置，并且您上传的文件必须是 .zip。如果有缺失，Think4Ever 会告诉您缺了什么，并在可以修复时建议如何修复。在 Rocket 上，代码下载和 GitHub 同步属于付费套餐功能。如果您使用的是 Rocket 的免费套餐而无法导出，请按照<strong>路径 3</strong>，改为描述您的应用。</p>
 
 <p class="mt-4">如果您的应用使用 Supabase，您无需从数据库导出任何内容。数据库、您的用户和您的文件都已在您自己的 Supabase 项目中，应用会从 Think4Ever 重新连接到它。</p>
 
@@ -434,13 +434,13 @@ hideThumbnail: true
 <div class="space-y-4 mt-6">
 <details class="group border border-gray-200 rounded-lg bg-white overflow-hidden">
 <summary class="flex justify-between items-center font-medium cursor-pointer list-none p-4 text-gray-900 hover:bg-gray-50 transition-colors">
-<span>现在就导出。</span>
+<span>您保存代码了吗？</span>
 <span class="transition group-open:rotate-180">
 <svg fill="none" height="24" shape-rendering="geometricPrecision" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24" width="24"><path d="M6 9l6 6 6-6"></path></svg>
 </span>
 </summary>
 <div class="p-4 text-gray-600 border-t border-gray-100">
-<p>Rocket 已要求用户在 12 月 31 日之前下载自己的代码和数据。请现在就导出代码，即使您之后才迁移。</p>
+<p>Rocket 曾请用户在关闭前下载代码和数据。如果您保存了 ZIP 或 GitHub 仓库，请使用它。如果没有，请改为描述您的应用（路径 3）。</p>
 </div>
 </details>
 
@@ -476,7 +476,7 @@ hideThumbnail: true
 </span>
 </summary>
 <div class="p-4 text-gray-600 border-t border-gray-100">
-<p>没有。Rocket 宣布将于 2026 年 12 月 31 日关闭，我们撰写本指南，是为了帮助其构建者迁移他们的应用。</p>
+<p>不是。Rocket 已于 2026 年 12 月 31 日关闭，我们撰写本指南是为了帮助其用户迁移应用。</p>
 </div>
 </details>
 
@@ -566,7 +566,7 @@ hideThumbnail: true
 
 </div>
 
-<p class="mt-8 text-gray-600"><strong>准备好迁移您的应用了吗？</strong>请在 <a href="/zh/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">think4ever.com</a> 免费开始，选择 <strong>Analyze existing code</strong>，并在 12 月 31 日之前将您的 Rocket 应用迁移过来。</p>
+<p class="mt-8 text-gray-600"><strong>准备好迁移您的应用了吗？</strong>请在 <a href="/zh/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">think4ever.com</a> 免费开始，选择 <strong>Analyze existing code</strong>，并带来您的 Rocket 应用。</p>
 </section>
 
 <section data-faq>
@@ -574,13 +574,13 @@ hideThumbnail: true
 <div class="space-y-4">
 <details class="group border border-gray-200 rounded-lg bg-white overflow-hidden">
 <summary class="flex justify-between items-center font-medium cursor-pointer list-none p-4 text-gray-900 hover:bg-gray-50 transition-colors">
-<span>Rocket.new 何时关闭，我还能做什么？</span>
+<span>Rocket.new 已关闭，我还能做什么？</span>
 <span class="transition group-open:rotate-180">
 <svg fill="none" height="24" shape-rendering="geometricPrecision" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24" width="24"><path d="M6 9l6 6 6-6"></path></svg>
 </span>
 </summary>
 <div class="p-4 text-gray-600 border-t border-gray-100">
-<p>Rocket.new 将于 2026 年 12 月 31 日关闭。它已要求用户在此日期前下载自己的代码和数据，并已停止销售新套餐。在 12 月 31 日之前，您仍然可以导出代码，但不要指望此后您的应用还能在 Rocket 上继续在线。</p>
+<p>Rocket.new 已于 2026 年 12 月 31 日关闭。它曾请用户在该日期前下载代码和数据，并已停止销售新套餐。如果您保存了代码，可以把应用迁移到 Think4Ever；如果没有，请描述您的应用（路径 3）。</p>
 </div>
 </details>
 <details class="group border border-gray-200 rounded-lg bg-white overflow-hidden">
