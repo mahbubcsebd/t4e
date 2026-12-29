@@ -73,7 +73,7 @@ export default function CustomersIndexContent({ copy }) {
                 <p className="text-sm sm:text-base text-foreground/75 leading-relaxed mb-6">
                   {t.featuredDesc}
                 </p>
-                <Button asChild size="lg" className="rounded-full">
+                <Button asChild size="lg" className="h-auto max-w-full whitespace-normal rounded-full py-3 text-start">
                   <a href={localizeHref("/customers/ey/")}>
                     {t.featuredBtn}
                     <ArrowRight className="w-4 h-4 ms-1 rtl:rotate-180" />
