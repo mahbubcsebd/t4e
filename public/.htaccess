@@ -1,7 +1,8 @@
-# HSTS: browsers use https only. One day for now; raise to 31536000 (1 year) once
-# http:// redirects to https:// and the certificate renews by itself.
+# HSTS: browsers use https only, for 180 days (SEO task L28). Raise to 31536000
+# (1 year) once the certificate is confirmed to renew by itself (H19).
 <IfModule mod_headers.c>
-  Header always set Strict-Transport-Security "max-age=86400"
+  Header always set Strict-Transport-Security "max-age=15552000"
+  Header always set Referrer-Policy "strict-origin-when-cross-origin"
 </IfModule>
 
 # Friendly 404 page, sent with a real 404 status
@@ -63,8 +64,23 @@ ErrorDocument 404 /404.html
   RewriteRule ^pricing/?$ /price/ [R=301,L]
   RewriteRule ^(es|fr|de|it|id|tr|vi|da|sv|fi|bg|ru|hr|el|ja|zh|ko|ar|bn|pt|nl|uk|ro|hi|hu|ms|fil|hy)/pricing/?$ /$1/price/ [R=301,L]
 
-  # 2b2. Old docs .html copies duplicate the folder pages
-  RewriteRule ^docs/(onboarding|production_hardening)\.html$ /docs/$1/ [R=301,L]
+  # 2b2. Old docs addresses (SEO tasks M23, H23).
+  # /docs/manual_X.html -> /docs/X/ (the manual_ prefix was dropped)
+  RewriteRule ^docs/manual_([a-z0-9_]+)\.html$ /docs/$1/ [NC,R=301,L]
+  # /docs/X.html copies of the folder pages -> /docs/X/. Only real browser
+  # requests (THE_REQUEST): the internal DirectoryIndex lookup of
+  # /docs/X/index.html must not match, or it would loop.
+  RewriteCond %{THE_REQUEST} \s/+docs/[^?\s]+\.html[?\s] [NC]
+  RewriteCond %{REQUEST_URI} !/index\.html$ [NC]
+  RewriteRule ^docs/(.+)\.html$ /docs/$1/ [NC,R=301,L]
+
+  # 2b3. Old docs addresses without /docs/ (SEO task M30), also with a language
+  # prefix (/es/portal/support/). Redirect only when nothing exists at the
+  # address and the docs folder has that page, so real site pages are never hit.
+  RewriteCond %{REQUEST_FILENAME} !-f
+  RewriteCond %{REQUEST_FILENAME} !-d
+  RewriteCond %{DOCUMENT_ROOT}/docs/$2/index.html -f
+  RewriteRule ^((?:es|fr|de|it|id|tr|vi|da|sv|fi|bg|ru|hr|el|ja|zh|ko|ar|bn|pt|nl|uk|ro|hi|hu|ms|fil|hy)/)?([a-z0-9_/-]+?)/?$ /docs/$2/ [NC,R=301,L]
 
   # 3. Handle Next.js RSC Flight payload requests:
   # Next.js may fetch /path.txt; rewrite it to /path/index.txt if it exists
