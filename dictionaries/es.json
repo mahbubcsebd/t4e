@@ -375,7 +375,8 @@
     "whitePapers": "Libros blancos y guías",
     "apps": "Aplicaciones",
     "whatsNew": "Novedades",
-    "whatsNewDesc": "Cada novedad, mes a mes.",
+    "whatsNewDesc": "Cada novedad, mes a mes."
+,
     "docsDesc": "Guías para cada parte de Think4Ever.",
     "showcaseDesc": "Apps reales creadas con Think4Ever."
   },
@@ -416,7 +417,8 @@
     "contact": "Contacto",
     "faq": "Preguntas frecuentes",
     "trust": "Confianza y seguridad",
-    "copyright": "© 2026 Think4Ever™",
+    "copyright": "© 2026 Think4Ever™"
+,
     "tagline": "Diséñalo bien antes de construirlo.",
     "trademark": "Lovable y Emergent son marcas registradas de sus respectivos propietarios. Think4Ever no está afiliada, respaldada ni patrocinada por ellas."
   },
@@ -503,7 +505,7 @@
     "card3Desc": "Lleva el contexto del sistema revisado al agente de código que tu equipo ya utiliza.",
     "quote": "La comprensión generada se vuelve útil cuando el equipo puede inspeccionarla, corregirla y usarla para guiar el siguiente cambio.",
     "proofPills": [
-      "Acceso al repositorio de revisión",
+      "Revisa el acceso al repositorio",
       "Revisión humana",
       "Conserva tu editor y stack"
     ],
@@ -1564,7 +1566,7 @@
       "g1": "Gratis para unirse al plan Think Free",
       "g2": "ThinkBrain redacta tu publicación de trabajo y preguntas de selección",
       "g3": "Propuestas evaluadas según tus requisitos",
-      "g4": "Control de acceso, eliminado automáticamente al finalizar",
+      "g4": "Acceso bajo tu control, que se elimina automáticamente cuando termina el contrato",
       "eyebrow": "Empieza hoy",
       "titlePrefix": "Publica tu primer trabajo en ",
       "titleHighlight": "minutos.",

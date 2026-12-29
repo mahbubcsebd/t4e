@@ -89,7 +89,7 @@ hideThumbnail: true
 <figcaption class="mt-4 text-center text-sm italic text-gray-500">Figura 3. El informe de preparación de Natter.</figcaption>
 </figure>
 
-<p class="mt-4">Un <strong>servicio Flask y Astro</strong> construido fuera de cualquier plataforma de codificación vibratoria obtuvo 39 (Grado E), con encabezados de seguridad faltantes y sin limitación de tasa. Para un <strong>servicio de gestión de claves en Rust</strong>, el plan del agente desarrollador agregó autenticación por inquilino, validación de entrada y configuración impulsada por el entorno, e hizo que el servicio se negara a ejecutarse sin TLS o autenticación.</p>
+<p class="mt-4">Un <strong>servicio Flask y Astro</strong> construido fuera de cualquier plataforma de vibe coding obtuvo 39 (Grado E), con encabezados de seguridad faltantes y sin limitación de tasa. Para un <strong>servicio de gestión de claves en Rust</strong>, el plan del agente desarrollador agregó autenticación por inquilino, validación de entrada y configuración impulsada por el entorno, e hizo que el servicio se negara a ejecutarse sin TLS o autenticación.</p>
 </section>
 
 <section>

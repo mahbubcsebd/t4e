@@ -214,7 +214,7 @@ hideThumbnail: true
 <li><strong>Su propio inicio de sesión.</strong> Recibe un correo de bienvenida y luego inicia sesión en <a href="https://portal.think4ever.com" class="text-blue-600 hover:underline">portal.think4ever.com</a>, el mismo lugar que cualquier usuario de Think4Ever, con su nombre de usuario y la contraseña que eligió en su primer inicio de sesión. Su cuenta es independiente de la tuya, pero depende de la cuenta de tu empresa.</li>
 <li><strong>Solo sus proyectos.</strong> Su lista de proyectos muestra solo los proyectos que les otorgaste y los que crean por sí mismos.</li>
 <li><strong>Solo sus permisos.</strong> Las características fuera de sus roles no están disponibles para ellos.</li>
-<li><strong>Sus créditos.</strong> El trabajo que hacen con Think4Ever AI utiliza los créditos de tu cuenta.</li>
+<li><strong>Tus créditos.</strong> El trabajo que hacen con Think4Ever AI utiliza los créditos de tu cuenta.</li>
 </ul>
 </section>
 

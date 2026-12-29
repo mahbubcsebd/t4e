@@ -72,7 +72,7 @@ hideThumbnail: true
 </tr>
 <tr>
 <td class="py-3 px-4 text-gray-800 border-r border-gray-200">Arquivos enviados pelos usuários</td>
-<td class="py-3 px-4 text-gray-800">Arquivos já enviados continuam acessíveis nos links originais. Novos envios exigem um armazenamento próprio; o agente pode adicionar um.</td>
+<td class="py-3 px-4 text-gray-800">Arquivos já enviados não são movidos: ficam onde seus links apontam hoje. Novos envios exigem um armazenamento próprio; o agente pode adicionar um.</td>
 </tr>
 <tr>
 <td class="py-3 px-4 text-gray-800 border-r border-gray-200">Pagamentos</td>
