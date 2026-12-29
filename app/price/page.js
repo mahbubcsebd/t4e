@@ -19,7 +19,7 @@ export default async function PricingPage({ params }) {
   const lang = params ? (await params).lang : 'en';
   return (
     <div className="min-h-screen flex flex-col bg-white">
-      <JsonLd data={buildPageLd({ lang, dictKey: 'pricingPage', path: '/price/', faqPath: 'pricingPage.faqItems' })} />
+      <JsonLd data={buildPageLd({ lang, dictKey: 'pricingPage', path: '/price/', faqPath: 'pricingPage.faqItems', faqLinkTextPath: 'pricingPage.faqLinkText' })} />
       <Header />
       <main className="flex-grow">
         <PricingHero />
