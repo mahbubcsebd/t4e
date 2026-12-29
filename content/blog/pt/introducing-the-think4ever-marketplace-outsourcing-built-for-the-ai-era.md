@@ -1,6 +1,6 @@
 ---
 title: "Apresentando o Think4Ever Marketplace: terceirização feita para a era da IA"
-seoTitle: "Think4Ever Marketplace: terceirização para a era da IA"
+seoTitle: "Think4Ever Marketplace: terceirização feita para a era da IA"
 description: "Terceirize uma tarefa ou um projeto inteiro na Think4Ever. A ThinkBrain redige a vaga e pontua propostas; o contratado começa sem compartilhar repositório."
 date: "10 de novembro de 2026"
 readTime: "7 min de leitura"

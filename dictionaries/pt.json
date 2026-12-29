@@ -375,7 +375,8 @@
     },
     "apps": "Apps",
     "whatsNew": "Novidades",
-    "whatsNewDesc": "Cada novo recurso, mês a mês.",
+    "whatsNewDesc": "Cada novo recurso, mês a mês."
+,
     "docsDesc": "Guias para cada parte da Think4Ever.",
     "showcaseDesc": "Apps reais criados com a Think4Ever."
   },
@@ -416,7 +417,8 @@
     "contact": "Contato",
     "faq": "FAQ",
     "trust": "Confiança e Segurança",
-    "copyright": "© 2026 Think4Ever™",
+    "copyright": "© 2026 Think4Ever™"
+,
     "tagline": "Projete direito antes de construir.",
     "trademark": "Lovable e Emergent são marcas de seus respectivos proprietários. A Think4Ever não é afiliada, endossada nem patrocinada por eles."
   },
@@ -514,7 +516,7 @@
     "coherenceObjectiveTag": "Objetivo aprovado",
     "coherenceObjective": "Os reembolsos continuam revisáveis e visíveis ao cliente.",
     "coherenceBadge": "Blueprint aprovado",
-    "metaTitle": "Dev Orientado a Specs: Claude Code, Codex, Cursor | T4E",
+    "metaTitle": "Desenvolvimento orientado a especificações | Think4Ever",
     "metaDesc": "Transforme a intenção de negócio aprovada em uma especificação viva e construa com a Think4Ever ou seu agente de código via Think MCP.",
     "heroEyebrow": "Design → Código",
     "heroTitlePrefix": "Desenvolvimento orientado a especificações: transforme intenção aprovada em ",

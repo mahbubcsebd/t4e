@@ -1,6 +1,6 @@
 ---
 title: "Think4Ever Marketplaceの登場：AI時代のための外注プラットフォーム"
-seoTitle: "Think4Ever Marketplace：AI時代のための外注プラットフォーム"
+seoTitle: "Think4Ever Marketplace登場：AI時代の外注プラットフォーム"
 description: "Think4Ever内で単発タスクの依頼からプロジェクト全体の外注まで一括で完結できます。ThinkBrainが募集要項を作成して応募提案を自動でスコア化するため、リポジトリ共有や煩雑な環境構築なしにプロジェクト内で即座に開発を開始できます。"
 date: "2026年11月10日"
 readTime: "約7分"
