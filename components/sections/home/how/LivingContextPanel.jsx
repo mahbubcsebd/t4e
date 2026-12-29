@@ -1,5 +1,7 @@
 // Design as living context for coding agents (Sunil, 21 Dec 2026). Facts from
 // the "Design in Think, Code in Claude" tutorial; agent names as plain text.
+import { spaceBefore } from "@/lib/i18n/spaceBefore";
+
 const STEP = "flex items-baseline gap-2.5 rounded-xl border border-[#E3E8F2] bg-[#F5F7FB] px-3.5 py-2.5";
 const NUM = "shrink-0 text-xs font-bold text-[#C2570C]";
 
@@ -9,7 +11,8 @@ export default function LivingContextPanel({ t }) {
       <div>
         <h3 className="text-[22px] font-bold tracking-[-0.02em] text-[#0B1B3A]">
           {t("homeHow.context.titleA")}{" "}
-          <em className="not-italic text-[#FF7A1A]">{t("homeHow.context.titleB")}</em>{" "}
+          <em className="not-italic text-[#FF7A1A]">{t("homeHow.context.titleB")}</em>
+          {spaceBefore(t("homeHow.context.titleC"))}
           {t("homeHow.context.titleC")}
         </h3>
         <p className="mt-2 text-[15.5px] text-[#51607A]">{t("homeHow.context.text")}</p>

@@ -8,6 +8,7 @@ import { callPortalApi } from "@/lib/portalApi";
 import ModeChips from "@/components/sections/home/portal/ModeChips";
 import CampaignPills from "@/components/sections/home/portal/CampaignPills";
 import { HERO_IDEA_ID, HERO_SECTION_ID, SELECT_MODE_EVENT } from "@/lib/heroFocus";
+import { spaceBefore } from "@/lib/i18n/spaceBefore";
 import { GitFork, Code2, ShieldCheck, Zap, ArrowRight, Loader2 } from "lucide-react";
 
 // 4 start paths. Chip/button/placeholder copy: homeHero.modes.*;
@@ -156,6 +157,7 @@ export default function PortalStartSection() {
       >
         {t("homeHero.titleA")}{" "}
         <em className="not-italic text-[#FF7A1A]">{t("homeHero.titleB")}</em>
+        {spaceBefore(t("homeHero.titleC"))}
         {t("homeHero.titleC")}
       </h1>
       {/* Defines "living blueprint" for search (SEO task H10) */}

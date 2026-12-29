@@ -1,4 +1,5 @@
 import { getServerT } from "@/lib/i18n/serverT";
+import { spaceBefore } from "@/lib/i18n/spaceBefore";
 
 const ROW_KEYS = ["start", "spec", "architecture", "transparency", "agents", "changes"];
 
@@ -20,7 +21,8 @@ export default function WhySection({ lang = "en" }) {
             id="why-title"
             className="mt-3 text-balance text-[clamp(30px,4.4vw,48px)] font-bold leading-[1.1] tracking-[-0.02em] text-[#0B1B3A]"
           >
-            {t("homeWhy.titleA")} <em className="not-italic text-[#FF7A1A]">{t("homeWhy.titleB")}</em>{" "}
+            {t("homeWhy.titleA")} <em className="not-italic text-[#FF7A1A]">{t("homeWhy.titleB")}</em>
+            {spaceBefore(t("homeWhy.titleC"))}
             {t("homeWhy.titleC")}
           </h2>
           <p className="mx-auto mt-[18px] max-w-[38em] text-balance text-[clamp(17px,1.5vw,19px)] text-[#51607A]">
