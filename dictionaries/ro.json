@@ -31,7 +31,7 @@
   "homeCustomers": {
     "title": "Echipe care proiectează înainte să construiască",
     "storyLabel": "Povestea clientului {name}",
-    "link": "Vezi poveștile clienților"
+    "link": "Vedeți poveștile clienților"
   },
   "homeWhy": {
     "eyebrow": "De ce Think4Ever",
@@ -52,12 +52,12 @@
       "spec": {
         "label": "Specificația",
         "typical": "Pierdută undeva în istoricul conversației.",
-        "ours": "O specificație scrisă cu cerințe, reguli și fluxuri, pe care o poți citi și edita."
+        "ours": "O specificație scrisă cu cerințe, reguli și fluxuri, pe care o puteți citi și edita."
       },
       "architecture": {
         "label": "Arhitectura",
         "typical": "Ce alege modelul, ascuns în cod.",
-        "ours": "Proiectată intenționat, vizibilă și decisă de tine."
+        "ours": "Proiectată intenționat, vizibilă și decisă de dvs.."
       },
       "transparency": {
         "label": "Transparența",
@@ -72,7 +72,7 @@
       "changes": {
         "label": "Modificări",
         "typical": "O corecție într-un loc strică pe nesimțite altceva.",
-        "ours": "Fiecare modificare este verificată față de ce ai aprobat înainte de a fi construită."
+        "ours": "Fiecare modificare este verificată față de ce ați aprobat înainte de a fi construită."
       }
     }
   },
@@ -83,16 +83,16 @@
     "lede": "Ghidat de specificații de la primul prompt, iar fiecare pas este vizibil. Nimic nu e o cutie neagră.",
     "steps": {
       "design": {
-        "title": "Proiectează",
-        "text": "Descrie o idee sau adu codul tău. Think4Ever redactează specificația și arhitectura ca un singur blueprint viu: o imagine mereu la zi a modului în care funcționează aplicația ta."
+        "title": "Proiectați",
+        "text": "Descrieți o idee sau aduceți codul dvs.. Think4Ever redactează specificația și arhitectura ca un singur blueprint viu: o imagine mereu la zi a modului în care funcționează aplicația dvs.."
       },
       "review": {
-        "title": "Verifică",
-        "text": "Aprobi designul înainte să existe vreun cod. Think4Ever verifică fiecare cerere față de regulile aprobate și semnalează conflictele."
+        "title": "Verificați",
+        "text": "Aprobați designul înainte să existe vreun cod. Think4Ever verifică fiecare cerere față de regulile aprobate și semnalează conflictele."
       },
       "build": {
-        "title": "Construiește",
-        "text": "Codul este construit pe baza specificației aprobate, în Think4Ever sau de agentul tău de programare. Fiecare modificare arată mai întâi ce atinge."
+        "title": "Construiți",
+        "text": "Codul este construit pe baza specificației aprobate, în Think4Ever sau de agentul dvs. de programare. Fiecare modificare arată mai întâi ce atinge."
       }
     },
     "map": {
@@ -108,8 +108,8 @@
       "conflict": "„Rambursare în 60 de zile” încalcă o regulă aprobată.",
       "ruleLabel": "Regulă aprobată:",
       "rule": "rambursări doar în 30 de zile de la achiziție.",
-      "edit": "Editează cererea",
-      "update": "Actualizează regula"
+      "edit": "Editați cererea",
+      "update": "Actualizați regula"
     },
     "impact": {
       "refund": "Politica de rambursare",
@@ -123,7 +123,7 @@
       "mcpClients": "Clienți MCP"
     },
     "existing": {
-      "label": "Ai deja cod?",
+      "label": "Aveți deja cod?",
       "legacy": {
         "title": "Cod moștenit, fără design",
         "text": "Generează blueprintul lipsă chiar din cod."
@@ -138,19 +138,19 @@
       }
     },
     "context": {
-      "titleA": "Designul tău devine",
+      "titleA": "Designul dvs. devine",
       "titleB": "context viu",
-      "titleC": "pentru agenții tăi de programare.",
-      "text": "Conectează Claude Code, Cursor sau Codex la proiectul tău prin serverul MCP Think4Ever. Fiecare agent citește aceeași specificație aprobată în loc să ghicească, iar codul lui ajunge înapoi în spațiul tău de lucru Think4Ever.",
-      "step1A": "Creează un token în",
+      "titleC": "pentru agenții dvs. de programare.",
+      "text": "Conectați Claude Code, Cursor sau Codex la proiectul dvs. prin serverul MCP Think4Ever. Fiecare agent citește aceeași specificație aprobată în loc să ghicească, iar codul lui ajunge înapoi în spațiul dvs. de lucru Think4Ever.",
+      "step1A": "Creați un token în",
       "step1Menu": "MCP & Tools",
       "step1B": ", apoi adaugă serverul",
-      "step1C": "la agentul tău",
-      "step2": "Agentul tău citește proiectul, conceptul, sarcinile și fișierele",
+      "step1C": "la agentul dvs.",
+      "step2": "Agentul dvs. citește proiectul, conceptul, sarcinile și fișierele",
       "step3": "Codul revine, iar o nouă scanare ține designul aliniat cu codul"
     },
     "videos": {
-      "label": "Vezi cum funcționează",
+      "label": "Vedeți cum funcționează",
       "codeToDesign": "Cod → Design",
       "designToCode": "Design → Cod",
       "hardening": "Production Hardening",
@@ -161,7 +161,7 @@
     "eyebrow": "Ce conține un design Think4Ever",
     "titleA": "AI a făcut codul ieftin.",
     "titleB": "Nu l-a făcut corect.",
-    "lede": "Un design Think4Ever este un blueprint viu: evidența aprobată a ceea ce trebuie să facă aplicația ta, nu doar o descriere a ceea ce face deja codul.",
+    "lede": "Un design Think4Ever este un blueprint viu: evidența aprobată a ceea ce trebuie să facă aplicația dvs., nu doar o descriere a ceea ce face deja codul.",
     "groups": {
       "intent": {
         "title": "Intenție",
@@ -190,7 +190,7 @@
   "homeBuilt": {
     "eyebrow": "Construit cu Think4Ever",
     "title": "Aplicații reale, proiectate înainte să fie construite.",
-    "link": "Vezi vitrina",
+    "link": "Vedeți vitrina",
     "imageAlt": "Captură de ecran a aplicației {name}",
     "apps": {
       "luden": {
@@ -208,43 +208,43 @@
     }
   },
   "homeClosing": {
-    "title": "Încarcă codul de care ți-e frică.",
+    "title": "Încărcați codul de care vă este frică.",
     "text": "Plan gratuit cu 500 de credite. Fără card de credit.",
-    "button": "Începe gratuit"
+    "button": "Începeți gratuit"
   },
   "homeHero": {
-    "titleA": "Ce vrei să",
+    "titleA": "Ce doriți să",
     "titleB": "proiectezi și să construiești",
     "titleC": "?",
-    "lede": "Descrie o idee sau adu codul tău. Think4Ever cartografiază cum ar trebui să funcționeze, ca echipa ta și agenții tăi AI să construiască lucrul potrivit.",
-    "ideaLabel": "Descrie-ți ideea sau lipește un link GitHub",
-    "chipsLabel": "Alege de unde începi",
+    "lede": "Descrieți o idee sau aduceți codul dvs.. Think4Ever cartografiază cum ar trebui să funcționeze, ca echipa dvs. și agenții dvs. AI să construiască lucrul potrivit.",
+    "ideaLabel": "Descrieți-vă ideea sau lipiți un link GitHub",
+    "chipsLabel": "Alegeți de unde începi",
     "required": "Spune-ne întâi puțin despre ea: o propoziție e suficientă.",
     "freePlan": "Plan gratuit cu 500 de credite (aduceți propria cheie AI)",
     "noCard": "Fără card de credit",
-    "haveAccount": "Ai deja un cont?",
-    "signIn": "Autentifică-te",
-    "campaignLine": "Vii de la Lovable sau Emergent? Primește gratuit raportul tău de pregătire pentru producție",
+    "haveAccount": "Aveți deja un cont?",
+    "signIn": "Autentificați-vă",
+    "campaignLine": "Vii de la Lovable sau Emergent? Primiți gratuit raportul dvs. de pregătire pentru producție",
     "lovable": "Aplicație Lovable",
     "emergent": "Aplicație Emergent",
     "modes": {
       "design": {
         "chip": "Proiectează pornind de la intenție",
         "chipShort": "Proiectează pornind de la intenție",
-        "button": "Începe construcția",
+        "button": "Începeți construcția",
         "placeholder": "O aplicație de service în teren în care tehnicienii primesc lucrări, înregistrează piese și închid ordinele de lucru"
       },
       "analyze": {
-        "chip": "Analizează cod existent",
-        "chipShort": "Analizează codul",
-        "button": "Analizează codul meu",
-        "placeholder": "Lipește un link GitHub public, de ex. https://github.com/your-org/your-app"
+        "chip": "Analizați cod existent",
+        "chipShort": "Analizați codul",
+        "button": "Analizați codul meu",
+        "placeholder": "Lipiți un link GitHub public, de ex. https://github.com/your-org/your-app"
       },
       "harden": {
         "chip": "Production Hardening",
         "chipShort": "Securizează codul",
-        "button": "Verifică codul meu",
-        "placeholder": "Lipește un link GitHub și spune-ne ce trebuie să fie gata pentru producție"
+        "button": "Verificați codul meu",
+        "placeholder": "Lipiți un link GitHub și spuneți-ne ce trebuie să fie gata pentru producție"
       },
       "prototype": {
         "chip": "Prototip rapid",
@@ -1254,7 +1254,7 @@
     "cardCaseStudiesDesc": "Cum proiectează EY, YogiFi, Insignian Homes și un analist de securitate înainte de a construi cu Think4Ever.",
     "cardCaseStudiesLink": "Citiți poveștile",
     "cardCompareType": "Comparație",
-    "cardCompareLink": "Vezi comparația"
+    "cardCompareLink": "Vedeți comparația"
   },
   "securityPage": {
     "evalContactBtn": "Contactați Think4Ever",
@@ -1532,7 +1532,7 @@
   },
   "layout": {
     "metaTitle": "Think4Ever: dezvoltare AI bazată pe specificații",
-    "metaDesc": "Descrie o idee sau adu codul tău. Think4Ever este constructorul de aplicații cu AI care pornește de la design și se ghidează după specificații.",
+    "metaDesc": "Descrieți o idee sau aduceți codul dvs.. Think4Ever este constructorul de aplicații cu AI care pornește de la design și se ghidează după specificații.",
     "breadcrumbHome": "Acasă"
   },
   "notFoundPage": {
@@ -1934,12 +1934,12 @@
     "items": [
       {
         "tag": "Gratuit",
-        "text": "Ai construit cu **Lovable**? Primește gratuit un raport de pregătire pentru producție",
+        "text": "Ați construit cu **Lovable**? Primiți gratuit un raport de pregătire pentru producție",
         "campaign": "lovable"
       },
       {
         "tag": "Gratuit",
-        "text": "Ai construit cu **Emergent**? Primește gratuit un raport de pregătire pentru producție",
+        "text": "Ați construit cu **Emergent**? Primiți gratuit un raport de pregătire pentru producție",
         "campaign": "emergent"
       },
       {
@@ -2242,7 +2242,7 @@
     "toggleMenu": "Comutați meniul {menu}",
     "toggleMobileMenu": "Comutați meniul mobil {menu}",
     "selectLanguage": "Alegeți limba",
-    "searchLanguage": "Caută o limbă",
+    "searchLanguage": "Căutați o limbă",
     "noLanguageFound": "Nicio limbă găsită",
     "changeLanguage": "Schimbați limba în {language}",
     "closeMenu": "Închideți meniul",

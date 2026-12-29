@@ -259,7 +259,7 @@ hideThumbnail: true
 
 <p class="mt-4">Cereți în același chat:</p>
 <blockquote class="border-l-4 border-[#314865] bg-[#314865]/5 py-2 px-6 rounded-r-lg text-gray-900 font-medium not-italic my-6">
-<p>Testează aplicația live: deschide pagina principală și verifică dacă fiecare dintre cele trei carduri de proiect afișează „Location: Riverside district”. Apoi deschide pagina /admin și verifică dacă panoul arată totalul strâns și donațiile recente.</p>
+<p>Testați aplicația live: deschideți pagina principală și verificați dacă fiecare dintre cele trei carduri de proiect afișează „Location: Riverside district”. Apoi deschideți pagina /admin și verificați dacă panoul arată totalul strâns și donațiile recente.</p>
 </blockquote>
 
 <p class="mt-4">Agentul tester deschide aplicația dumneavoastră publicată într-un browser propriu, o parcurge cum ar face-o o persoană și raportează ce funcționează și ce nu. O problemă pe care o găsește este salvată ca o problemă (issue) pe care o puteți preda agentului developer.</p>

@@ -95,37 +95,37 @@ hideThumbnail: true
 <div>
 <h3 class="text-xl font-bold text-gray-900 mb-2">Dezvoltatori: &bdquo;Nu mai explicați produsul din nou fiecărui agent.&rdquo;</h3>
 <p>Durerea dezvoltatorului sunt primele douăzeci de minute din fiecare sesiune cu agentul: redescrierea modelului de date, a regulilor și a ecranelor, apoi prinderea agentului când inventează o schemă sau strică un apelant. Cu blueprintul conectat prin MCP, agentul preia conceptul, obiectele de date, regulile și UI-ul planificat, în loc să le ghicească. Într-un depozit moștenit, dezvoltatorul citește rezumatele blocurilor și fluxurile de business înainte de a citi codul.</p>
-<p class="mt-2 text-sm text-gray-500"><strong>Deschide mai întâi:</strong> harta de concepte și rezumatele, obiectele de date, regulile de business, designurile UI. <strong>Rezultat:</strong> mai puține reprompturi și refaceri, agenți care nu mai inventează scheme și integrare mai rapidă, în editorul pe care îl folosesc deja.</p>
+<p class="mt-2 text-sm text-gray-500"><strong>Deschideți mai întâi:</strong> harta de concepte și rezumatele, obiectele de date, regulile de business, designurile UI. <strong>Rezultat:</strong> mai puține reprompturi și refaceri, agenți care nu mai inventează scheme și integrare mai rapidă, în editorul pe care îl folosesc deja.</p>
 </div>
 
 <div>
 <h3 class="text-xl font-bold text-gray-900 mb-2">Arhitecți și lideri tehnici: &bdquo;Arhitectura dumneavoastră, impusă fiecărui agent.&rdquo;</h3>
 <p>Când zece agenți scriu cod în paralel, arhitectura derivă o sesiune după alta, iar diagramele desenate o singură dată sunt învechite până la sprintul următor. Blueprintul face din ERD, contractele API, harta de integrare și regulile denumite sursa de adevăr pe care o citește fiecare agent. Impactul este verificat în blueprint înainte ca o modificare să fie aprobată, iar securizarea pentru producție rulează înainte de fiecare lansare.</p>
-<p class="mt-2 text-sm text-gray-500"><strong>Deschide mai întâi:</strong> arhitectura tehnică, obiectele de date, hărțile de integrare, harta de concepte. <strong>Rezultat:</strong> arhitectură impusă, nu doar documentată, și refactorizare și modernizare mai sigure a sistemelor vechi.</p>
+<p class="mt-2 text-sm text-gray-500"><strong>Deschideți mai întâi:</strong> arhitectura tehnică, obiectele de date, hărțile de integrare, harta de concepte. <strong>Rezultat:</strong> arhitectură impusă, nu doar documentată, și refactorizare și modernizare mai sigure a sistemelor vechi.</p>
 </div>
 
 <div>
 <h3 class="text-xl font-bold text-gray-900 mb-2">Manageri de produs și de business: &bdquo;Aprobați intenția. Știți că a fost construită.&rdquo;</h3>
 <p>Cerințele derivă între prezentări, tichete și cod și rareori există o cale de a verifica dacă ceea ce s-a livrat corespunde cu ceea ce a fost aprobat. Managerii lucrează în limbaj natural: obiective, fluxuri cu căi de succes și de eșec, reguli cu severități și o previzualizare interactivă a UI-ului. Aprobă planul de construire fază cu fază, iar fiecare regulă este urmărită până la codul pe care îl guvernează.</p>
-<p class="mt-2 text-sm text-gray-500"><strong>Deschide mai întâi:</strong> cerințele, fluxurile de business, regulile de business, designurile UI. <strong>Rezultat:</strong> ceea ce se livrează corespunde cu ceea ce a fost aprobat, cu mai puține surprize târzii.</p>
+<p class="mt-2 text-sm text-gray-500"><strong>Deschideți mai întâi:</strong> cerințele, fluxurile de business, regulile de business, designurile UI. <strong>Rezultat:</strong> ceea ce se livrează corespunde cu ceea ce a fost aprobat, cu mai puține surprize târzii.</p>
 </div>
 
 <div>
 <h3 class="text-xl font-bold text-gray-900 mb-2">QA, securitate, risc și conformitate: &bdquo;Revizuiți sistemul, nu doar diff-ul.&rdquo;</h3>
 <p>Tot mai des, revizorilor li se cere să aprobe cod construit cu AI pe care nimeni nu l-a documentat. Blueprintul le oferă fluxuri de business ale căror căi de eșec sunt scenarii de test gata făcute, reguli al căror comportament la încălcare este rezultatul așteptat, o matrice de roluri și permisiuni pentru a testa câte un rol pe rând, diagrame de flux de date și de securitate și un raport de pregătire cu constatări ordonate după severitate.</p>
-<p class="mt-2 text-sm text-gray-500"><strong>Deschide mai întâi:</strong> fluxurile de business, regulile de business, rolurile și permisiunile, raportul de pregătire. <strong>Rezultat:</strong> dovezi pentru revizuire și audit și vizibilitate asupra codului pe care nu l-au scris.</p>
+<p class="mt-2 text-sm text-gray-500"><strong>Deschideți mai întâi:</strong> fluxurile de business, regulile de business, rolurile și permisiunile, raportul de pregătire. <strong>Rezultat:</strong> dovezi pentru revizuire și audit și vizibilitate asupra codului pe care nu l-au scris.</p>
 </div>
 
 <div>
 <h3 class="text-xl font-bold text-gray-900 mb-2">Lideri de business: &bdquo;Scalați dezvoltarea cu AI fără să pierdeți controlul.&rdquo;</h3>
 <p>CIO, CTO și CFO finanțează instrumente AI și livrare externalizată fără o imagine clară despre dacă rezultatul este coerent sau sigur și cu cunoștințele despre sistem blocate în oameni, la furnizori și în istoricele de chat. Blueprintul este o evidență guvernată, comună echipelor, furnizorilor și agenților. Liderii verifică scorul și nota de pregătire pentru fiecare candidat la lansare, citesc Concept Summary și cer fazele roadmap-ului înainte de buget, nu după.</p>
-<p class="mt-2 text-sm text-gray-500"><strong>Deschide mai întâi:</strong> raportul de pregătire pentru producție, documentele de cerințe, fazele roadmap-ului. <strong>Rezultat:</strong> randament al investiției în AI, cu control, și cunoștințe care rămân în companie.</p>
+<p class="mt-2 text-sm text-gray-500"><strong>Deschideți mai întâi:</strong> raportul de pregătire pentru producție, documentele de cerințe, fazele roadmap-ului. <strong>Rezultat:</strong> randament al investiției în AI, cu control, și cunoștințe care rămân în companie.</p>
 </div>
 
 <div>
 <h3 class="text-xl font-bold text-gray-900 mb-2">Parteneri de consultanță și livrare: &bdquo;Înțelegeți, codificați, construiți, guvernați.&rdquo;</h3>
 <p>Partenerii repetă descoperirea la fiecare proiect și pierd contextul între echipele de consultanță și cele de livrare. Cu blueprintul, cartografiază sistemul existent al clientului în prima săptămână, convin asupra domeniului pe blueprint, nu în prezentări, și predau blueprintul și specificațiile reconstruite împreună cu codul.</p>
-<p class="mt-2 text-sm text-gray-500"><strong>Deschide mai întâi:</strong> arhitectura funcțională, documentele de cerințe, planul de construire. <strong>Rezultat:</strong> o metodă repetabilă, vândută ca rezultat, cu cunoștințele transferate clientului.</p>
+<p class="mt-2 text-sm text-gray-500"><strong>Deschideți mai întâi:</strong> arhitectura funcțională, documentele de cerințe, planul de construire. <strong>Rezultat:</strong> o metodă repetabilă, vândută ca rezultat, cu cunoștințele transferate clientului.</p>
 </div>
 </div>
 

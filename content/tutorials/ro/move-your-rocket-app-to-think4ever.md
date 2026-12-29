@@ -130,7 +130,7 @@ hideThumbnail: true
 
 <ul class="list-disc pl-6 mt-4 space-y-2">
 <li>Recunoaște exportul din Rocket și ce are nevoie aplicația.</li>
-<li>Completează adresa și cheia proiectului dumneavoastră Supabase. Nu aveți nimic de copiat și niciun SQL de rulat.</li>
+<li>Completați adresa și cheia proiectului dumneavoastră Supabase. Nu aveți nimic de copiat și niciun SQL de rulat.</li>
 <li>Lasă tabelele și datele existente așa cum sunt.</li>
 <li>Construiește aplicația, îi dă o adresă cu HTTPS și o pune online.</li>
 <li>Mai târziu, când o modificare necesită un tabel sau o coloană nouă, o adaugă în proiectul dumneavoastră Supabase în timpul actualizării.</li>
@@ -345,7 +345,7 @@ hideThumbnail: true
 <p class="mt-4">Cereți în același chat:</p>
 
 <blockquote class="border-l-4 border-[#314865] bg-[#314865]/5 py-2 px-6 rounded-r-lg text-gray-900 font-medium not-italic my-6">
-<p>Testează aplicația live: adaugă o sarcină cu termen limită, verifică dacă apare în listă cu termenul ei și verifică în baza de date dacă a fost salvată.</p>
+<p>Testați aplicația live: adăugați o sarcină cu termen limită, verificați dacă apare în listă cu termenul ei și verificați în baza de date dacă a fost salvată.</p>
 </blockquote>
 
 <p class="mt-4">Agentul de testare deschide aplicația publicată într-un browser propriu, o folosește așa cum ar face-o o persoană, se uită în baza de date și raportează ce funcționează și ce nu. O problemă găsită este salvată ca un tichet pe care îl puteți da agentului de programare.</p>
