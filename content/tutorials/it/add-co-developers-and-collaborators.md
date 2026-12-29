@@ -194,7 +194,7 @@ hideThumbnail: true
 </div>
 </figure>
 
-<p class="mt-4">Nella stessa finestra puoi anche modificare i suoi ruoli.</p>
+<p class="mt-4">Nella stessa finestra può anche modificare i suoi ruoli.</p>
 
 <p class="mt-4">L'utente vede ora quei progetti, più quelli che crea lui stesso, e può lavorarvi con i permessi dei suoi ruoli.</p>
 
@@ -211,7 +211,7 @@ hideThumbnail: true
 <section>
 <h2 class="text-2xl font-bold text-gray-900 mb-4">Cosa vede il nuovo utente</h2>
 <ul class="list-disc pl-6 mt-4 space-y-2">
-<li><strong>Le sue credenziali personali.</strong> Riceve un'email di benvenuto, poi accede da <a href="https://portal.think4ever.com" class="text-blue-600 hover:underline">portal.think4ever.com</a>, lo stesso posto di ogni utente Think4Ever, con il proprio nome utente e la password scelta al primo accesso. Il suo account è separato dal tuo, ma fa capo al tuo account aziendale.</li>
+<li><strong>Le sue credenziali personali.</strong> Riceve un'email di benvenuto, poi accede da <a href="https://portal.think4ever.com" class="text-blue-600 hover:underline">portal.think4ever.com</a>, lo stesso posto di ogni utente Think4Ever, con il proprio nome utente e la password scelta al primo accesso. Il suo account è separato dal suo, ma fa capo al suo account aziendale.</li>
 <li><strong>Solo i suoi progetti.</strong> Il suo elenco di progetti mostra solo i progetti che lei ha concesso e quelli che crea in prima persona.</li>
 <li><strong>Solo i suoi permessi.</strong> Le funzioni al di fuori dei suoi ruoli non sono disponibili.</li>
 <li><strong>I suoi crediti.</strong> Il lavoro svolto con l'IA di Think4Ever utilizza i crediti del suo account.</li>

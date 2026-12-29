@@ -23,7 +23,7 @@ hideThumbnail: true
 
 <ul class="list-disc pl-6 mt-4 space-y-2">
 <li><strong>Percorso 1: la sua app Rocket.new non ha un database.</strong> Un sito, un negozio online o una landing page. Lei porta il codice e preme Publish. Non c'è alcun account da collegare e nulla da inserire.</li>
-<li><strong>Percorso 2: la sua app Rocket.new utilizza un database Supabase.</strong> Porta il codice, collega il suo account Supabase con un clic e preme Publish. I suoi dati non si spostano.</li>
+<li><strong>Percorso 2: la sua app Rocket.new utilizza un database Supabase.</strong> Porti il codice, colleghi il suo account Supabase con un clic e preme Publish. I suoi dati non si spostano.</li>
 <li><strong>Percorso 3: non ha codice da portare, oppure vuole ricominciare da zero.</strong> Descriva l'app con parole sue. Think4Ever la progetta, la sviluppa su Next.js e Supabase e la mette online.</li>
 </ul>
 
@@ -46,7 +46,7 @@ hideThumbnail: true
 
 <p class="mt-4">Se la sua app utilizza Supabase, non deve esportare nulla dal database. Il database, i suoi utenti e i suoi file si trovano già nel suo progetto Supabase, e l'app vi si ricollega da Think4Ever.</p>
 
-<p class="mt-4">Poi si registri a Think4Ever su <a href="/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">think4ever.com</a>. Il piano gratuito, Think Free, non ha costi di piattaforma e include 500 crediti. Ogni progetto che mantieni usa 90 crediti al mese. Think Free include un progetto senza costi.</p>
+<p class="mt-4">Poi si registri a Think4Ever su <a href="/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">think4ever.com</a>. Il piano gratuito, Think Free, non ha costi di piattaforma e include 500 crediti. Ogni progetto che mantenga usa 90 crediti al mese. Think Free include un progetto senza costi.</p>
 </section>
 
 <section>
@@ -131,7 +131,7 @@ hideThumbnail: true
 <ul class="list-disc pl-6 mt-4 space-y-2">
 <li>Riconosce l'esportazione da Rocket.new e ciò di cui l'app ha bisogno.</li>
 <li>Compila l'indirizzo e la chiave del suo progetto Supabase. Non c'è nulla da copiare né SQL da eseguire.</li>
-<li>Lascia com'erano le tabelle e i dati presenti.</li>
+<li>Lasci com'erano le tabelle e i dati presenti.</li>
 <li>Compila l'app, le assegna un indirizzo con HTTPS e la mette online.</li>
 <li>In seguito, quando una modifica richiede una nuova tabella o colonna, la aggiunge nel suo progetto Supabase durante l'aggiornamento.</li>
 </ul>
@@ -203,7 +203,7 @@ hideThumbnail: true
 <figcaption class="text-center text-sm text-gray-500 mt-2">Il gestore di attività al suo nuovo indirizzo, con i dati che aveva prima.</figcaption>
 </figure>
 
-<p class="mt-4">Collega Supabase una sola volta. La prossima app che porta le chiederà soltanto quale progetto Supabase utilizza.</p>
+<p class="mt-4">Colleghi Supabase una sola volta. La prossima app che porta le chiederà soltanto quale progetto Supabase utilizza.</p>
 </section>
 
 <section>
@@ -345,7 +345,7 @@ hideThumbnail: true
 <p class="mt-4">Chieda nella stessa chat:</p>
 
 <blockquote class="border-l-4 border-[#314865] bg-[#314865]/5 py-2 px-6 rounded-r-lg text-gray-900 font-medium not-italic my-6">
-<p>Testa l'app online: aggiungi un'attività con una scadenza, verifica che compaia nell'elenco con la sua scadenza e controlla nel database che sia stata salvata.</p>
+<p>Testi l'app online: aggiunga un'attività con una scadenza, verifica che compaia nell'elenco con la sua scadenza e controlla nel database che sia stata salvata.</p>
 </blockquote>
 
 <p class="mt-4">Il tester agent apre la sua app pubblicata in un browser proprio, la utilizza come farebbe una persona, esamina il database e riferisce cosa funziona e cosa no. Un problema che individua viene salvato come segnalazione, che può passare al Developer Agent.</p>

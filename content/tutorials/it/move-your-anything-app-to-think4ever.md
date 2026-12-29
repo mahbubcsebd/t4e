@@ -27,9 +27,9 @@ hideThumbnail: true
 <ul class="list-disc pl-6 mt-4 space-y-2">
 <li>Riconosce che l'app è stata creata con Anything, ovunque l'esportazione abbia collocato i suoi file.</li>
 <li>Compila le pagine e le funzioni dell'app e le esegue insieme a un unico indirizzo, come avveniva in Anything.</li>
-<li>Controlla l'indirizzo del suo database prima di creare qualsiasi cosa.</li>
+<li>Controlli l'indirizzo del suo database prima di creare qualsiasi cosa.</li>
 <li>Inserisce i record della sua app nel suo database, a partire dall'esportazione del database di Anything.</li>
-<li>Crea le tabelle dell'accesso quando l'app ha degli account, e il segreto con cui l'accesso viene firmato.</li>
+<li>Crei le tabelle dell'accesso quando l'app ha degli account, e il segreto con cui l'accesso viene firmato.</li>
 <li>Assegna all'app un indirizzo con HTTPS e la mette online.</li>
 <li>Chiede all'app pubblicata se si è avviata e se il suo database risponde, e gliene dà notizia.</li>
 <li>Esegue le modifiche al database che l'agente scrive in seguito, a ogni aggiornamento dell'app.</li>
@@ -259,7 +259,7 @@ hideThumbnail: true
 
 <p class="mt-4">Chieda nella stessa chat:</p>
 <blockquote class="border-l-4 border-[#314865] bg-[#314865]/5 py-2 px-6 rounded-r-lg text-gray-900 font-medium not-italic my-6">
-<p>Testa l'app online: apri la home page e verifica che ciascuna delle tre schede di progetto mostri «Luogo: Riverside district». Poi apri la pagina /admin e verifica che la dashboard mostri il totale raccolto e le donazioni recenti.</p>
+<p>Testi l'app online: apra la home page e verifica che ciascuna delle tre schede di progetto mostri «Luogo: Riverside district». Poi apra la pagina /admin e verifica che la dashboard mostri il totale raccolto e le donazioni recenti.</p>
 </blockquote>
 
 <p class="mt-4">Il tester agent apre la sua app pubblicata in un browser proprio, la percorre come farebbe una persona e riferisce cosa funziona e cosa no. Un problema che individua viene salvato come segnalazione, che può passare al Developer Agent.</p>

@@ -31,7 +31,7 @@
   "homeCustomers": {
     "title": "Team che progettano prima di costruire",
     "storyLabel": "Storia del cliente {name}",
-    "link": "Vedi le storie dei clienti"
+    "link": "Veda le storie dei clienti"
   },
   "homeWhy": {
     "eyebrow": "Perché Think4Ever",
@@ -47,12 +47,12 @@
       "start": {
         "label": "Punto di partenza",
         "typical": "Un prompt va dritto al codice.",
-        "ours": "Un prompt diventa un progetto che rivedi per primo."
+        "ours": "Un prompt diventa un progetto che rivede per primo."
       },
       "spec": {
         "label": "Le specifiche",
         "typical": "Perse da qualche parte nella cronologia della chat.",
-        "ours": "Specifiche scritte di requisiti, regole e flussi che puoi leggere e modificare."
+        "ours": "Specifiche scritte di requisiti, regole e flussi che può leggere e modificare."
       },
       "architecture": {
         "label": "Architettura",
@@ -72,7 +72,7 @@
       "changes": {
         "label": "Modifiche",
         "typical": "Una correzione in un punto ne rompe un altro senza farsi notare.",
-        "ours": "Ogni modifica viene verificata rispetto a ciò che hai approvato prima di essere costruita."
+        "ours": "Ogni modifica viene verificata rispetto a ciò che ha approvato prima di essere costruita."
       }
     }
   },
@@ -84,15 +84,15 @@
     "steps": {
       "design": {
         "title": "Progetta",
-        "text": "Descrivi un'idea o porta il tuo codice. Think4Ever redige specifiche e architettura come un unico blueprint vivo: un'immagine sempre aggiornata di come funziona la tua app."
+        "text": "Descriva un'idea o porta il suo codice. Think4Ever redige specifiche e architettura come un unico blueprint vivo: un'immagine sempre aggiornata di come funziona la sua app."
       },
       "review": {
         "title": "Rivedi",
-        "text": "Approvi il progetto prima che esista qualsiasi codice. Think4Ever controlla ogni richiesta rispetto alle regole che hai approvato e segnala i conflitti."
+        "text": "Approvi il progetto prima che esista qualsiasi codice. Think4Ever controlla ogni richiesta rispetto alle regole che ha approvato e segnala i conflitti."
       },
       "build": {
         "title": "Costruisci",
-        "text": "Il codice nasce dalle specifiche approvate, in Think4Ever o con il tuo agente di codifica. Ogni modifica mostra prima cosa tocca."
+        "text": "Il codice nasce dalle specifiche approvate, in Think4Ever o con il suo agente di codifica. Ogni modifica mostra prima cosa tocca."
       }
     },
     "map": {
@@ -123,7 +123,7 @@
       "mcpClients": "Client MCP"
     },
     "existing": {
-      "label": "Hai già del codice?",
+      "label": "Ha già del codice?",
       "legacy": {
         "title": "Codice legacy, senza progetto",
         "text": "Genera il blueprint mancante dal codice stesso."
@@ -138,19 +138,19 @@
       }
     },
     "context": {
-      "titleA": "Il tuo progetto diventa",
+      "titleA": "Il suo progetto diventa",
       "titleB": "contesto vivo",
-      "titleC": "per i tuoi agenti di codifica.",
-      "text": "Collega Claude Code, Cursor o Codex al tuo progetto tramite il server MCP di Think4Ever. Ogni agente legge le stesse specifiche approvate invece di tirare a indovinare, e il suo codice torna nel tuo workspace Think4Ever.",
-      "step1A": "Crea un token in",
+      "titleC": "per i suoi agenti di codifica.",
+      "text": "Colleghi Claude Code, Cursor o Codex al suo progetto tramite il server MCP di Think4Ever. Ogni agente legge le stesse specifiche approvate invece di tirare a indovinare, e il suo codice torna nel suo workspace Think4Ever.",
+      "step1A": "Crei un token in",
       "step1Menu": "MCP & Tools",
-      "step1B": ", poi aggiungi il server",
-      "step1C": "al tuo agente",
-      "step2": "Il tuo agente legge il progetto, il suo concept, le attività e i file",
+      "step1B": ", poi aggiunga il server",
+      "step1C": "al suo agente",
+      "step2": "Il suo agente legge il progetto, il suo concept, le attività e i file",
       "step3": "Il codice rientra e una nuova scansione mantiene il progetto allineato al codice"
     },
     "videos": {
-      "label": "Guarda come funziona",
+      "label": "Guardi come funziona",
       "codeToDesign": "Codice → Design",
       "designToCode": "Design → Codice",
       "hardening": "Production Hardening",
@@ -161,7 +161,7 @@
     "eyebrow": "Cosa c'è in un design Think4Ever",
     "titleA": "L'IA ha reso il codice economico.",
     "titleB": "Non lo ha reso giusto.",
-    "lede": "Un design Think4Ever è un blueprint vivo: il registro approvato di ciò che la tua app deve fare, non solo una descrizione di ciò che il codice fa già.",
+    "lede": "Un design Think4Ever è un blueprint vivo: il registro approvato di ciò che la sua app deve fare, non solo una descrizione di ciò che il codice fa già.",
     "groups": {
       "intent": {
         "title": "Intento",
@@ -190,12 +190,12 @@
   "homeBuilt": {
     "eyebrow": "Creato con Think4Ever",
     "title": "App reali, progettate prima di essere costruite.",
-    "link": "Vedi la vetrina",
+    "link": "Veda la vetrina",
     "imageAlt": "Screenshot dell'app {name}",
     "apps": {
       "luden": {
         "meta": "Istruzione · America Latina",
-        "text": "Fotografa la lavagna e ottieni una gara di apprendimento a quattro livelli, con un tutor IA che dà indizi, mai la risposta."
+        "text": "Fotografa la lavagna e ottenga una gara di apprendimento a quattro livelli, con un tutor IA che dà indizi, mai la risposta."
       },
       "plazo": {
         "meta": "Salute · Colombia",
@@ -208,48 +208,48 @@
     }
   },
   "homeClosing": {
-    "title": "Carica il codice che ti fa paura.",
+    "title": "Carichi il codice che le fa paura.",
     "text": "Piano gratuito con 500 crediti. Nessuna carta di credito.",
-    "button": "Inizia gratis"
+    "button": "Inizi gratis"
   },
   "homeHero": {
-    "titleA": "Cosa vuoi",
+    "titleA": "Cosa vuole",
     "titleB": "progettare e costruire",
     "titleC": "?",
-    "lede": "Descrivi un'idea o porta il tuo codice. Think4Ever mappa come dovrebbe funzionare, così il tuo team e i tuoi agenti IA costruiscono la cosa giusta.",
-    "ideaLabel": "Descrivi la tua idea o incolla un link GitHub",
+    "lede": "Descriva un'idea o porta il suo codice. Think4Ever mappa come dovrebbe funzionare, così il suo team e i suoi agenti IA costruiscono la cosa giusta.",
+    "ideaLabel": "Descriva la sua idea o incolla un link GitHub",
     "chipsLabel": "Scegli da dove iniziare",
     "required": "Raccontaci prima qualcosa: basta una frase.",
-    "freePlan": "Piano gratuito con 500 crediti (porta la tua chiave IA)",
+    "freePlan": "Piano gratuito con 500 crediti (porti la sua chiave IA)",
     "noCard": "Nessuna carta di credito",
-    "haveAccount": "Hai un account?",
+    "haveAccount": "Ha un account?",
     "signIn": "Accedi",
-    "campaignLine": "Vieni da Lovable o Emergent? Ottieni il tuo report di prontezza per la produzione gratuito",
+    "campaignLine": "Venga da Lovable o Emergent? Ottenga il suo report di prontezza per la produzione gratuito",
     "lovable": "App Lovable",
     "emergent": "App Emergent",
     "modes": {
       "design": {
         "chip": "Progetta a partire dall'intento",
         "chipShort": "Progetta a partire dall'intento",
-        "button": "Inizia a costruire",
+        "button": "Inizi a costruire",
         "placeholder": "Un'app di assistenza sul campo in cui i tecnici ricevono interventi, registrano i ricambi e chiudono gli ordini di lavoro"
       },
       "analyze": {
         "chip": "Analizza codice esistente",
         "chipShort": "Analizza il codice",
         "button": "Analizza il mio codice",
-        "placeholder": "Incolla un link GitHub pubblico, ad es. https://github.com/your-org/your-app"
+        "placeholder": "Incolli un link GitHub pubblico, ad es. https://github.com/your-org/your-app"
       },
       "harden": {
         "chip": "Production Hardening",
         "chipShort": "Rinforza il codice",
-        "button": "Controlla il mio codice",
-        "placeholder": "Incolla un link GitHub e dicci cosa deve essere pronto per la produzione"
+        "button": "Controlli il mio codice",
+        "placeholder": "Incolli un link GitHub e ci dica cosa deve essere pronto per la produzione"
       },
       "prototype": {
         "chip": "Prototipo rapido",
         "chipShort": "Prototipo rapido",
-        "button": "Crea un prototipo",
+        "button": "Crei un prototipo",
         "placeholder": "Una pagina di prenotazione per uno studio di yoga con corsi, calendario e pagamenti"
       }
     }
@@ -280,7 +280,7 @@
     "faqDesc": "Domande frequenti.",
     "compare": "Confrontare i builder di app IA",
     "compareDesc": "Think4Ever accanto a Lovable, Bolt, Replit e altri.",
-    "tutorialsBack": "Torna ai tutorial",
+    "tutorialsBack": "Torni ai tutorial",
     "recommendedTutorials": "Tutorial consigliati",
     "pricing": "Prezzi",
     "customers": "Clienti",
@@ -380,7 +380,7 @@
     "showcaseDesc": "App reali create con Think4Ever."
   },
   "brand": {
-    "whatIs": "Think4Ever è una piattaforma di IA che trasforma un’idea o una base di codice esistente in un blueprint vivo di come deve funzionare il tuo software."
+    "whatIs": "Think4Ever è una piattaforma di IA che trasforma un’idea o una base di codice esistente in un blueprint vivo di come deve funzionare il suo software."
   },
   "hero": {
     "intro": "Un blueprint vivo è il diagramma di architettura e la specifica del suo software in un unico posto. Il suo team lo rivede e i suoi agenti di codifica costruiscono a partire da esso. Questo è lo sviluppo guidato da specifiche: concordare cosa deve fare il sistema, poi scrivere il codice."
@@ -763,7 +763,7 @@
       "Il suo primo progetto è gratuito",
       "Costruire da zero, estendere l'esistente, modernizzare il legacy",
       "Collegare Claude Code, Cursor o Codex tramite MCP",
-      "BYOK (porta la tua chiave IA)",
+      "BYOK (porti la sua chiave IA)",
       "Passi a un piano superiore quando i limiti gratuiti non bastano più"
     ],
     "plan1Btn": "Iniziare gratis",
@@ -1184,15 +1184,15 @@
       },
       {
         "q": "Quanto costa Think4Ever?",
-        "a": "Non c'è alcun abbonamento. Si parte gratis e si acquistano crediti a pacchetti solo quando servono: i pacchetti Think New costano da $25 a $100 e quelli Think Big da $180 a $960. Ogni progetto che mantieni usa 90 crediti al mese e il lavoro di IA consuma crediti man mano. Think Blue ha un prezzo definito per ogni organizzazione.",
+        "a": "Non c'è alcun abbonamento. Si parte gratis e si acquistano crediti a pacchetti solo quando servono: i pacchetti Think New costano da $25 a $100 e quelli Think Big da $180 a $960. Ogni progetto che mantiene usa 90 crediti al mese e il lavoro di IA consuma crediti man mano. Think Blue ha un prezzo definito per ogni organizzazione.",
         "href": "/price/",
-        "linkText": "Vedi prezzi e piani"
+        "linkText": "Veda prezzi e piani"
       },
       {
         "q": "Che cosa include il piano gratuito?",
-        "a": "Think Free costa $0. Include 500 crediti, assegnati una sola volta, e un progetto; la chiave di IA la porti tu. Quando serve di più, passa a Think New (1 utente, fino a 10 progetti) o a Think Big (fino a 25 utenti e 25 progetti).",
+        "a": "Think Free costa $0. Include 500 crediti, assegnati una sola volta, e un progetto; la chiave di IA la porta Lei. Quando serve di più, passa a Think New (1 utente, fino a 10 progetti) o a Think Big (fino a 25 utenti e 25 progetti).",
         "href": "/price/",
-        "linkText": "Vedi prezzi e piani"
+        "linkText": "Veda prezzi e piani"
       }
     ],
     "ctaTitle": "Parta da un progetto reale.",
@@ -1254,7 +1254,7 @@
     "cardCaseStudiesDesc": "Come EY, YogiFi, Insignian Homes e un analista della sicurezza progettano prima di costruire con Think4Ever.",
     "cardCaseStudiesLink": "Leggere le storie",
     "cardCompareType": "Confronto",
-    "cardCompareLink": "Vedi il confronto"
+    "cardCompareLink": "Veda il confronto"
   },
   "securityPage": {
     "evalContactBtn": "Contatta Think4Ever",
@@ -1339,9 +1339,9 @@
   },
   "onboardingPage": {
     "intentPlaceholder": "Esempio: i clienti possono richiedere rimborsi, i manager possono esaminare le eccezioni...",
-    "successTitle": "La tua prima vista del sistema è pronta!",
+    "successTitle": "La sua prima vista del sistema è pronta!",
     "successDesc": "Think4Ever ha trovato 4 servizi, 6 workflow, 12 dipendenze e 8 regole di business.",
-    "openMap": "Apri la mappa del sistema →",
+    "openMap": "Apra la mappa del sistema →",
     "metaTitle": "Primi passi: scelga il suo flusso di lavoro | Think4Ever",
     "metaDesc": "Scelga il suo percorso: analizzare un progetto esistente o definire l'intento di business per iniziare a creare il suo living blueprint.",
     "kicker": "Benvenuto in Think4Ever",
@@ -1444,7 +1444,7 @@
     "searchLabel": "Cerca articoli",
     "readMore": "Leggere l'articolo →",
     "readTutorial": "Leggere il tutorial →",
-    "backToArticles": "Torna agli articoli",
+    "backToArticles": "Torni agli articoli",
     "recommendedReading": "Letture consigliate",
     "categories": {
       "all": "Tutti gli articoli",
@@ -1532,7 +1532,7 @@
   },
   "layout": {
     "metaTitle": "Think4Ever: sviluppo con l'IA guidato dalle specifiche",
-    "metaDesc": "Descrivi un'idea o porta il tuo codice. Think4Ever è il builder di app IA che parte dal design e si guida con le specifiche: vibe coding, fatto bene.",
+    "metaDesc": "Descriva un'idea o porta il suo codice. Think4Ever è il builder di app IA che parte dal design e si guida con le specifiche: vibe coding, fatto bene.",
     "breadcrumbHome": "Home"
   },
   "notFoundPage": {
@@ -1613,7 +1613,7 @@
         "features": [
           "App Android nativa per telefoni e tablet",
           "Le stesse funzionalità della piattaforma web",
-          "Sicurezza dei dati sul Play Store: vengono raccolti indirizzo IP e informazioni sul dispositivo, come descritto nell’informativa sulla privacy. I tuoi dati non vengono mai venduti."
+          "Sicurezza dei dati sul Play Store: vengono raccolti indirizzo IP e informazioni sul dispositivo, come descritto nell’informativa sulla privacy. I suoi dati non vengono mai venduti."
         ]
       },
       "ios": {
@@ -1934,12 +1934,12 @@
     "items": [
       {
         "tag": "Gratis",
-        "text": "Hai creato la tua app con **Lovable**? Ottieni un report gratuito di prontezza per la produzione",
+        "text": "Ha creato la sua app con **Lovable**? Ottenga un report gratuito di prontezza per la produzione",
         "campaign": "lovable"
       },
       {
         "tag": "Gratis",
-        "text": "Hai creato la tua app con **Emergent**? Ottieni un report gratuito di prontezza per la produzione",
+        "text": "Ha creato la sua app con **Emergent**? Ottenga un report gratuito di prontezza per la produzione",
         "campaign": "emergent"
       },
       {
@@ -2178,10 +2178,10 @@
     }
   },
   "authModal": {
-    "signupTitle": "Crea il tuo account",
+    "signupTitle": "Crei il suo account",
     "signinTitle": "Bentornato",
-    "signupDesc": "Registrati per aprire il tuo spazio di lavoro e iniziare a costruire.",
-    "signinDesc": "Accedi per consultare i tuoi progetti e continuare.",
+    "signupDesc": "Si registri per aprire il suo spazio di lavoro e iniziare a costruire.",
+    "signinDesc": "Acceda per consultare i suoi progetti e continuare.",
     "tabSignup": "Registrati",
     "tabSignin": "Accedi",
     "firstName": "Nome",
@@ -2191,29 +2191,29 @@
     "accept": "Accetto l’",
     "legal": "EULA, l’Informativa sulla privacy e la Politica di utilizzo accettabile",
     "marketing": "Inviami novità e aggiornamenti sul prodotto",
-    "setPassword": "Imposta una password (facoltativo)",
+    "setPassword": "Imposti una password (facoltativo)",
     "passwordPlaceholder": "Da 10 a 200 caratteri, oppure lascia vuoto",
-    "passwordHint": "Senza password accedi con un codice inviato alla tua e-mail.",
-    "createAccount": "Crea account",
+    "passwordHint": "Senza password acceda con un codice inviato alla sua e-mail.",
+    "createAccount": "Crei un account",
     "google": "Continua con Google",
     "codeInstead": "Inviami invece un codice di accesso via e-mail",
     "back": "Indietro",
     "codeTitle": "Inserisci il codice a 6 cifre",
-    "codeSent": "Abbiamo inviato un codice a {email}. Controlla anche la cartella dello spam.",
+    "codeSent": "Abbiamo inviato un codice a {email}. Controlli anche la cartella dello spam.",
     "continue": "Continua",
     "resendIn": "Reinvia il codice tra {seconds} s",
     "newCode": "Invia un nuovo codice",
-    "doneTitle": "Sei dentro!",
+    "doneTitle": "È dentro!",
     "doneOpen": "Apertura del portale Think4Ever…",
-    "doneWorkspace": "Stiamo creando il tuo spazio di lavoro per “{mode}”. Apertura del portale Think4Ever…",
+    "doneWorkspace": "Stiamo creando il suo spazio di lavoro per “{mode}”. Apertura del portale Think4Ever…",
     "doneButton": "Vai al portale",
     "errEmailRequired": "L’e-mail è obbligatoria.",
     "errEmailInvalid": "Inserisci un indirizzo e-mail valido.",
-    "errEula": "Devi accettare i termini e le politiche per continuare.",
+    "errEula": "Deve accettare i termini e le politiche per continuare.",
     "errPassword": "La password è obbligatoria.",
-    "errOtp": "Inserisci il codice numerico a 6 cifre inviato alla tua e-mail.",
+    "errOtp": "Inserisci il codice numerico a 6 cifre inviato alla sua e-mail.",
     "errExists": "Esiste già un account con questa e-mail. Accedi.",
-    "errRegister": "Registrazione non riuscita. Controlla i tuoi dati.",
+    "errRegister": "Registrazione non riuscita. Controlli i suoi dati.",
     "errSendCode": "Impossibile inviare il codice di accesso. Riprova.",
     "errLogin": "E-mail o password non valide. Riprova.",
     "errAccountExists": "L’account esiste già. Accedi.",
@@ -2226,9 +2226,9 @@
     "customerStories": "Storie dei clienti",
     "enlarge": "Ingrandisci",
     "errorTitle": "Impossibile caricare la pagina",
-    "errorDesc": "Si è verificato un problema temporaneo durante il caricamento di questo contenuto. Prova a ricaricare la pagina o torna alla home.",
+    "errorDesc": "Si è verificato un problema temporaneo durante il caricamento di questo contenuto. Provi a ricaricare la pagina o torni alla home.",
     "errorReload": "Ricarica la pagina",
-    "errorHome": "Torna alla home",
+    "errorHome": "Torni alla home",
     "close": "Chiudi",
     "videoPlayer": "Lettore video",
     "closeVideo": "Chiudi il video",
@@ -2239,14 +2239,14 @@
     "scrollRight": "Scorri a destra",
     "closePreview": "Chiudi l’anteprima",
     "home": "Home di Think4Ever",
-    "toggleMenu": "Apri o chiudi il menu {menu}",
-    "toggleMobileMenu": "Apri o chiudi il menu mobile {menu}",
-    "selectLanguage": "Seleziona la lingua",
+    "toggleMenu": "Apra o chiuda il menu {menu}",
+    "toggleMobileMenu": "Apra o chiuda il menu mobile {menu}",
+    "selectLanguage": "Selezioni la lingua",
     "searchLanguage": "Cerca lingua",
     "noLanguageFound": "Nessuna lingua trovata",
-    "changeLanguage": "Cambia la lingua in {language}",
+    "changeLanguage": "Cambi la lingua in {language}",
     "closeMenu": "Chiudi il menu",
-    "openMenu": "Apri il menu"
+    "openMenu": "Apra il menu"
   },
   "langBanner": {
     "text": "Think4Ever è disponibile in italiano.",
@@ -2255,6 +2255,6 @@
   },
   "goGuide": {
     "text": "Preferisce la versione breve? La nostra guida rapida riassume tutto in una pagina.",
-    "cta": "Apri la guida rapida"
+    "cta": "Apra la guida rapida"
   }
 }

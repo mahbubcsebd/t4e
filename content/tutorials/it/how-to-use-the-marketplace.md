@@ -179,7 +179,7 @@ hideThumbnail: true
 </figure>
 
 <h3 class="text-xl font-bold text-gray-900 mb-4 mt-8">Clienti: proporre un contratto</h3>
-<p>Quando clicca su <strong>Offer contract</strong>, scelga esattamente cosa ottiene il freelance:</p>
+<p>Quando clicca su su <strong>Offer contract</strong>, scelga esattamente cosa ottiene il freelance:</p>
 
 <div class="overflow-x-auto mt-6 mb-6">
 <table class="w-full text-sm text-left text-gray-600 border-collapse border border-gray-200">

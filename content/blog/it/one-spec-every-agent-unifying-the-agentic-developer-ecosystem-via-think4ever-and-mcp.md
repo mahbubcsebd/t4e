@@ -124,7 +124,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 <p>La conoscenza del prodotto resta all'interno di Think4Ever invece di frammentarsi tra cronologie di chat scollegate dei vari fornitori. I team di ingegneria possono sostituire il proprio stack di agenti a metà progetto senza perdere lo slancio del contesto.</p>
 <div class="bg-blue-50/50 border-l-4 border-primary p-4 rounded-r-xl my-4">
 <span class="block text-[10px] font-bold text-primary uppercase tracking-wider mb-1">Schema di prompt standard per l'interoperabilità dei client</span>
-<p class="text-sm italic text-gray-700">«Sei nuovo in questo progetto: leggi tutto in Think4Ever e prosegui da dove si è fermato l'agente precedente.»</p>
+<p class="text-sm italic text-gray-700">«Sei nuovo in questo progetto: legga tutto in Think4Ever e prosegui da dove si è fermato l'agente precedente.»</p>
 </div>
 </div>
 </div>
