@@ -1,8 +1,8 @@
 ---
 title: 'Hướng dẫn: Chuyển ứng dụng Rocket.new sang Think4Ever'
-seoTitle: 'Rocket.new đóng cửa: Cách chuyển ứng dụng sang Think4Ever'
+seoTitle: "Rocket.new đã đóng cửa: Chuyển ứng dụng sang Think4Ever"
 date: '2026-12-03'
-description: 'Rocket.new đóng cửa ngày 31/12/2026. Xuất mã nguồn Rocket.new, xuất bản trên Think4Ever với HTTPS, giữ nguyên dữ liệu Supabase rồi tiếp tục chỉnh sửa.'
+description: "Rocket.new đã đóng cửa ngày 31/12/2026. Chuyển mã đã lưu sang Think4Ever, xuất bản bằng HTTPS và giữ dữ liệu Supabase."
 author: 'Sunil'
 category: 'Di chuyển hệ thống'
 readTime: '10 phút đọc'
@@ -12,7 +12,7 @@ hideThumbnail: true
 <section>
 <h2 class="text-2xl font-bold text-gray-900 mb-4">Tổng quan</h2>
 
-<p class="mt-4">Rocket.new sẽ đóng cửa vào ngày 31 tháng 12, 2026. Rocket đã yêu cầu người dùng tải mã nguồn và dữ liệu của họ về trước ngày đó và không còn bán gói mới (<a href="https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">TechCrunch</a>). Quý vị đừng trông chờ ứng dụng của mình vẫn hoạt động trên Rocket sau ngày 31 tháng 12. Nếu quý vị đã xây dựng ứng dụng trên Rocket, ứng dụng đó cần một ngôi nhà mới trước thời điểm ấy.</p>
+<p class="mt-4">Rocket.new đã đóng cửa ngày 31 tháng 12 năm 2026. Họ từng yêu cầu người dùng tải mã và dữ liệu trước ngày đó và đã ngừng bán gói mới (<a href="https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">TechCrunch</a>). Đừng trông chờ ứng dụng của bạn còn trực tuyến trên Rocket. Nếu bạn đã xây ứng dụng trên Rocket, nó cần một nơi ở mới.</p>
 
 <p class="mt-4">Think4Ever nhận mã nguồn quý vị đang có và đưa ứng dụng trở lại trực tuyến, thường chỉ trong một đến hai phút. Không có gì bị tạo lại từ đầu: <strong>quý vị chỉ cần mang mã nguồn tới, nhấn Publish, và ứng dụng chạy ngay tại địa chỉ mới có HTTPS</strong>. Nếu ứng dụng lưu dữ liệu trong Supabase, dữ liệu vẫn nằm nguyên trong dự án Supabase của riêng quý vị và tiếp tục vận hành với cùng dữ liệu đó.</p>
 
@@ -28,7 +28,7 @@ hideThumbnail: true
 
 <p class="mt-4">Cả ba lộ trình đều dẫn đến cùng một đích: một ứng dụng đang chạy trực tuyến mà quý vị có thể chỉnh sửa, kiểm thử, dừng và khởi chạy lại từ một cửa sổ duy nhất. Phần vận hành sau đó được trình bày một lần ngay bên dưới ba lộ trình.</p>
 
-<p class="mt-4"><strong>Đừng đợi tới tuần cuối cùng.</strong> Hãy xuất mã nguồn khỏi Rocket ngay bây giờ, kể cả khi quý vị dự định chuyển đổi sau. Think4Ever không liên kết với Rocket; chúng tôi viết hướng dẫn này để giúp những người xây dựng trên Rocket duy trì hoạt động cho ứng dụng của mình.</p>
+<p class="mt-4"><strong>Rocket đã đóng cửa.</strong> Nếu bạn đã lưu mã, bạn vẫn có thể chuyển ứng dụng. Think4Ever không liên kết với Rocket; chúng tôi viết hướng dẫn này để giúp những người xây dựng trên Rocket duy trì hoạt động cho ứng dụng của mình.</p>
 </section>
 
 <section>
@@ -41,7 +41,7 @@ hideThumbnail: true
 <li><strong>Kho mã nguồn GitHub</strong>, nếu quý vị đã bật đồng bộ GitHub trong Rocket. Kho công khai hoặc riêng tư đều được hỗ trợ.</li>
 </ul>
 
-<p class="mt-4">Hãy dùng một trong hai cách trước ngày 31 tháng 12. Nếu có thể, hãy ưu tiên đồng bộ GitHub: tệp ZIP từ Rocket đôi khi có thể thiếu một phần cấu hình cơ sở dữ liệu, và tệp quý vị tải lên bắt buộc phải là .zip. Nếu có thành phần bị thiếu, Think4Ever sẽ báo rõ phần nào thiếu và gợi ý cách xử lý khi có thể sửa được. Trên Rocket, tải mã nguồn và đồng bộ GitHub là các tính năng thuộc gói trả phí. Nếu quý vị dùng gói miễn phí của Rocket và không thể xuất mã, hãy đi theo <strong>Lộ trình 3</strong> và mô tả lại ứng dụng của quý vị.</p>
+<p class="mt-4">Hãy dùng tệp ZIP hoặc kho GitHub bạn đã lưu trước khi Rocket đóng cửa.zip. Nếu có thành phần bị thiếu, Think4Ever sẽ báo rõ phần nào thiếu và gợi ý cách xử lý khi có thể sửa được. Trên Rocket, tải mã nguồn và đồng bộ GitHub là các tính năng thuộc gói trả phí. Nếu quý vị dùng gói miễn phí của Rocket và không thể xuất mã, hãy đi theo <strong>Lộ trình 3</strong> và mô tả lại ứng dụng của quý vị.</p>
 
 <p class="mt-4">Nếu ứng dụng của quý vị sử dụng Supabase, quý vị không cần xuất bất cứ thứ gì từ cơ sở dữ liệu. Cơ sở dữ liệu, người dùng và tệp tin đã nằm sẵn trong dự án Supabase của riêng quý vị, và ứng dụng sẽ kết nối lại tới đó từ Think4Ever.</p>
 
@@ -434,13 +434,13 @@ hideThumbnail: true
 <div class="space-y-4 mt-6">
 <details class="group border border-gray-200 rounded-lg bg-white overflow-hidden">
 <summary class="flex justify-between items-center font-medium cursor-pointer list-none p-4 text-gray-900 hover:bg-gray-50 transition-colors">
-<span>Xuất mã nguồn ngay bây giờ.</span>
+<span>Bạn đã lưu mã của mình chưa?</span>
 <span class="transition group-open:rotate-180">
 <svg fill="none" height="24" shape-rendering="geometricPrecision" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24" width="24"><path d="M6 9l6 6 6-6"></path></svg>
 </span>
 </summary>
 <div class="p-4 text-gray-600 border-t border-gray-100">
-<p>Rocket đã yêu cầu người dùng tải mã nguồn và dữ liệu của họ về trước ngày 31 tháng 12. Hãy lấy mã nguồn của quý vị ra ngay bây giờ, kể cả khi quý vị chuyển đổi sau.</p>
+<p>Rocket đã yêu cầu người dùng tải mã và dữ liệu trước khi đóng cửa. Nếu bạn đã lưu ZIP hoặc kho GitHub, hãy dùng nó. Nếu chưa, hãy mô tả ứng dụng của bạn (Lộ trình 3).</p>
 </div>
 </details>
 
@@ -476,7 +476,7 @@ hideThumbnail: true
 </span>
 </summary>
 <div class="p-4 text-gray-600 border-t border-gray-100">
-<p>Không. Rocket đã thông báo sẽ đóng cửa vào ngày 31 tháng 12, 2026, và chúng tôi viết hướng dẫn này nhằm giúp những người xây dựng sản phẩm trên đó chuyển ứng dụng của mình sang nơi mới.</p>
+<p>Không. Rocket đã đóng cửa ngày 31 tháng 12 năm 2026, và chúng tôi viết hướng dẫn này để giúp người dùng của họ chuyển ứng dụng.</p>
 </div>
 </details>
 
@@ -566,7 +566,7 @@ hideThumbnail: true
 
 </div>
 
-<p class="mt-8 text-gray-600"><strong>Sẵn sàng chuyển ứng dụng của quý vị?</strong> Bắt đầu miễn phí tại <a href="/vi/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">think4ever.com</a>, chọn <strong>Analyze existing code</strong> và đưa ứng dụng Rocket của quý vị sang trước ngày 31 tháng 12.</p>
+<p class="mt-8 text-gray-600"><strong>Sẵn sàng chuyển ứng dụng của quý vị?</strong> Bắt đầu miễn phí tại <a href="/vi/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">think4ever.com</a>, chọn <strong>Analyze existing code</strong> và mang ứng dụng Rocket của bạn sang.</p>
 </section>
 
 <section data-faq>
@@ -574,13 +574,13 @@ hideThumbnail: true
 <div class="space-y-4">
 <details class="group border border-gray-200 rounded-lg bg-white overflow-hidden">
 <summary class="flex justify-between items-center font-medium cursor-pointer list-none p-4 text-gray-900 hover:bg-gray-50 transition-colors">
-<span>Khi nào Rocket.new đóng cửa, và tôi vẫn có thể làm gì?</span>
+<span>Rocket.new đã đóng cửa. Tôi còn làm được gì?</span>
 <span class="transition group-open:rotate-180">
 <svg fill="none" height="24" shape-rendering="geometricPrecision" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24" width="24"><path d="M6 9l6 6 6-6"></path></svg>
 </span>
 </summary>
 <div class="p-4 text-gray-600 border-t border-gray-100">
-<p>Rocket.new đóng cửa vào ngày 31 tháng 12, 2026. Rocket đã yêu cầu người dùng tải mã nguồn và dữ liệu của họ về trước ngày đó và không còn bán gói mới. Cho đến hết ngày 31 tháng 12, quý vị vẫn có thể xuất mã nguồn của mình, nhưng đừng trông chờ ứng dụng vẫn hoạt động trên Rocket sau ngày đó.</p>
+<p>Rocket.new đã đóng cửa ngày 31 tháng 12 năm 2026. Họ từng yêu cầu người dùng tải mã và dữ liệu trước ngày đó và đã ngừng bán gói mới. Nếu bạn đã lưu mã, bạn có thể chuyển ứng dụng sang Think4Ever; nếu chưa, hãy mô tả ứng dụng (Lộ trình 3).</p>
 </div>
 </details>
 <details class="group border border-gray-200 rounded-lg bg-white overflow-hidden">

@@ -362,7 +362,7 @@
       },
       "moveRocketApp": {
         "title": "Rocket-alkalmazás áthelyezése a Think4Everre",
-        "desc": "Hozza át a Rocket kódját, és tegye közzé 2026-12-31 előtt"
+        "desc": "Hozza át a mentett Rocket-kódot, és tegye közzé a Think4Ever-en"
       },
       "moveAnythingApp": {
         "title": "Anything-alkalmazás áthelyezése a Think4Everre",

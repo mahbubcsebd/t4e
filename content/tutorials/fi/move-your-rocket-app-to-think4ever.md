@@ -1,8 +1,8 @@
 ---
 title: 'Näin siirrätte Rocket.new-sovelluksen Think4Everiin'
-seoTitle: 'Rocket.new suljetaan: siirtäkää sovellus Think4Everiin'
+seoTitle: "Rocket.new on sulkeutunut: siirtäkää sovellus Think4Everiin"
 date: '2026-12-03'
-description: 'Rocket.new sulkeutuu 31.12.2026. Viekää Rocket.new-koodinne, julkaiskaa Think4Everissä HTTPS-yhteydellä, säilyttäkää Supabase-data ja jatkakaa täällä.'
+description: "Rocket.new sulkeutui 31. joulukuuta 2026. Siirtäkää tallennettu koodinne Think4Everiin, julkaiskaa HTTPS:llä ja säilyttäkää Supabase-tietonne."
 author: 'Sunil'
 category: 'Siirto'
 readTime: '10 min lukuaika'
@@ -12,7 +12,7 @@ hideThumbnail: true
 <section>
 <h2 class="text-2xl font-bold text-gray-900 mb-4">Yleiskatsaus</h2>
 
-<p class="mt-4">Rocket.new sulkeutuu 31. joulukuuta 2026. Rocket on pyytänyt käyttäjiään lataamaan koodinsa ja tietonsa ennen sitä eikä myy enää uusia paketteja (<a href="https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">TechCrunch</a>). Älkää luottako siihen, että sovelluksenne on yhä verkossa Rocketissa 31. joulukuuta jälkeen. Jos rakensitte sovelluksen Rocketilla, se tarvitsee uuden kodin ennen sitä.</p>
+<p class="mt-4">Rocket.new sulkeutui 31. joulukuuta 2026. Se oli pyytänyt käyttäjiään lataamaan koodinsa ja tietonsa ennen sitä ja lopetti uusien pakettien myynnin (<a href="https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">TechCrunch</a>). Älkää luottako siihen, että sovelluksenne pysyy verkossa Rocketissa. Jos rakensitte sovelluksen Rocketilla, se tarvitsee uuden kodin.</p>
 
 <p class="mt-4">Think4Ever ottaa jo olemassa olevan koodinne ja vie sen takaisin verkkoon, tavallisesti yhdessä tai kahdessa minuutissa. Mitään ei generoida alusta alkaen uudelleen: <strong>tuotte koodinne, painatte Publish, ja sovelluksenne toimii uudessa osoitteessaan HTTPS-yhteydellä</strong>. Jos sovelluksenne säilyttää datansa Supabasessa, se pysyy omassa Supabase-projektissanne ja jatkaa toimintaa samalla datalla.</p>
 
@@ -28,7 +28,7 @@ hideThumbnail: true
 
 <p class="mt-4">Kaikki kolme polkua päättyvät samaan paikkaan: verkossa olevaan sovellukseen, jota voitte muokata, testata, pysäyttää ja käynnistää yhdestä ikkunasta. Kyseinen osuus on kuvattu kerran kolmen polun jälkeen.</p>
 
-<p class="mt-4"><strong>Älkää odottako viimeiseen viikkoon.</strong> Viekää koodinne ulos Rocketista nyt, vaikka siirtäisitte sen myöhemmin. Think4Ever ei ole sidoksissa Rocketiin; kirjoitimme tämän oppaan auttaaksemme Rocket-rakentajia pitämään sovelluksensa toiminnassa.</p>
+<p class="mt-4"><strong>Rocket on sulkeutunut.</strong> Jos tallensitte koodinne, voitte yhä siirtää sovelluksenne. Think4Ever ei ole sidoksissa Rocketiin; kirjoitimme tämän oppaan auttaaksemme Rocket-rakentajia pitämään sovelluksensa toiminnassa.</p>
 </section>
 
 <section>
@@ -41,7 +41,7 @@ hideThumbnail: true
 <li><strong>GitHub-tietovarasto</strong>, jos otitte GitHub-synkronoinnin käyttöön Rocketissa. Sekä julkinen että yksityinen tietovarasto toimivat.</li>
 </ul>
 
-<p class="mt-4">Käyttäkää jompaakumpaa ennen 31. joulukuuta. Jos voitte, käyttäkää GitHub-synkronointia: Rocketista ladattu ZIP saattaa jättää osan tietokanta-asetuksista pois, ja ladattavan tiedoston on oltava .zip. Jos jotain puuttuu, Think4Ever kertoo mikä ja – kun se on korjattavissa – ehdottaa miten. Rocketissa koodin lataus ja GitHub-synkronointi ovat maksullisten pakettien ominaisuuksia. Jos olitte Rocketin ilmaisella paketilla ettekä voi viedä koodia, seuratkaa <strong>Polkua 3</strong> ja kuvailkaa sovelluksenne sen sijaan.</p>
+<p class="mt-4">Käyttäkää ZIP-tiedostoa tai GitHub-repositoriota, jonka tallensitte ennen Rocketin sulkeutumista. Jos voitte, käyttäkää GitHub-synkronointia: Rocketista ladattu ZIP saattaa jättää osan tietokanta-asetuksista pois, ja ladattavan tiedoston on oltava .zip. Jos jotain puuttuu, Think4Ever kertoo mikä ja – kun se on korjattavissa – ehdottaa miten. Rocketissa koodin lataus ja GitHub-synkronointi ovat maksullisten pakettien ominaisuuksia. Jos olitte Rocketin ilmaisella paketilla ettekä voi viedä koodia, seuratkaa <strong>Polkua 3</strong> ja kuvailkaa sovelluksenne sen sijaan.</p>
 
 <p class="mt-4">Jos sovelluksenne käyttää Supabasea, ette vie mitään tietokannasta. Tietokanta, käyttäjänne ja tiedostonne ovat jo omassa Supabase-projektissanne, ja sovellus yhdistää siihen uudelleen Think4Everistä.</p>
 
@@ -434,13 +434,13 @@ hideThumbnail: true
 <div class="space-y-4 mt-6">
 <details class="group border border-gray-200 rounded-lg bg-white overflow-hidden">
 <summary class="flex justify-between items-center font-medium cursor-pointer list-none p-4 text-gray-900 hover:bg-gray-50 transition-colors">
-<span>Viekää nyt.</span>
+<span>Tallensitteko koodinne?</span>
 <span class="transition group-open:rotate-180">
 <svg fill="none" height="24" shape-rendering="geometricPrecision" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24" width="24"><path d="M6 9l6 6 6-6"></path></svg>
 </span>
 </summary>
 <div class="p-4 text-gray-600 border-t border-gray-100">
-<p>Rocket on pyytänyt käyttäjiään lataamaan koodinsa ja tietonsa ennen 31. joulukuuta. Ottakaa koodinne ulos nyt, vaikka siirtäisitte sen myöhemmin.</p>
+<p>Rocket pyysi käyttäjiään lataamaan koodin ja tiedot ennen sulkeutumista. Jos tallensitte ZIP-tiedoston tai GitHub-repositorion, käyttäkää sitä. Jos ette, kuvailkaa sovelluksenne (Polkua 3).</p>
 </div>
 </details>
 
@@ -476,7 +476,7 @@ hideThumbnail: true
 </span>
 </summary>
 <div class="p-4 text-gray-600 border-t border-gray-100">
-<p>Ei. Rocket ilmoitti sulkeutuvansa 31. joulukuuta 2026, ja kirjoitimme tämän oppaan auttaaksemme sen rakentajia siirtämään sovelluksensa.</p>
+<p>Ei. Rocket sulkeutui 31. joulukuuta 2026, ja kirjoitimme tämän oppaan auttaaksemme sen käyttäjiä siirtämään sovelluksensa.</p>
 </div>
 </details>
 
@@ -566,7 +566,7 @@ hideThumbnail: true
 
 </div>
 
-<p class="mt-8 text-gray-600"><strong>Valmiina siirtämään sovelluksenne?</strong> Aloittakaa ilmaiseksi osoitteessa <a href="/fi/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">think4ever.com</a>, valitkaa <strong>Analyze existing code</strong> ja tuokaa Rocket-sovelluksenne ennen 31. joulukuuta.</p>
+<p class="mt-8 text-gray-600"><strong>Valmiina siirtämään sovelluksenne?</strong> Aloittakaa ilmaiseksi osoitteessa <a href="/fi/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">think4ever.com</a>, valitkaa <strong>Analyze existing code</strong> ja tuokaa Rocket-sovelluksenne.</p>
 </section>
 
 <section data-faq>
@@ -574,13 +574,13 @@ hideThumbnail: true
 <div class="space-y-4">
 <details class="group border border-gray-200 rounded-lg bg-white overflow-hidden">
 <summary class="flex justify-between items-center font-medium cursor-pointer list-none p-4 text-gray-900 hover:bg-gray-50 transition-colors">
-<span>Milloin Rocket.new sulkeutuu, ja mitä voin vielä tehdä?</span>
+<span>Rocket.new on sulkeutunut. Mitä voin vielä tehdä?</span>
 <span class="transition group-open:rotate-180">
 <svg fill="none" height="24" shape-rendering="geometricPrecision" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24" width="24"><path d="M6 9l6 6 6-6"></path></svg>
 </span>
 </summary>
 <div class="p-4 text-gray-600 border-t border-gray-100">
-<p>Rocket.new sulkeutuu 31. joulukuuta 2026. Rocket on pyytänyt käyttäjiään lataamaan koodinsa ja tietonsa ennen sitä eikä myy enää uusia paketteja. 31. joulukuuta asti voitte yhä viedä koodinne, mutta älkää luottako siihen, että sovelluksenne on Rocketissa verkossa sen jälkeen.</p>
+<p>Rocket.new sulkeutui 31. joulukuuta 2026. Se oli pyytänyt käyttäjiään lataamaan koodinsa ja tietonsa ennen sitä ja lopetti uusien pakettien myynnin. Jos tallensitte koodinne, voitte siirtää sovelluksen Think4Everiin; jos ette, kuvailkaa se (Polkua 3).</p>
 </div>
 </details>
 <details class="group border border-gray-200 rounded-lg bg-white overflow-hidden">

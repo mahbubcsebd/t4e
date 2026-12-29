@@ -1,9 +1,9 @@
 ---
 title: "Cara: Memindahkan Aplikasi Rocket.new Anda ke Think4Ever"
-seoTitle: "Rocket.new Akan Tutup: Pindahkan Aplikasi ke Think4Ever"
+seoTitle: "Rocket.new Sudah Tutup: Pindahkan Aplikasi ke Think4Ever"
 date: "2026-12-03"
-description: "Rocket.new tutup pada 31 Desember 2026. Ekspor kode Rocket.new Anda, publikasikan di Think4Ever dengan HTTPS, pertahankan data Supabase Anda, lalu ubah, uji, dan jalankan aplikasi Anda."
-seoDescription: "Rocket.new tutup pada 31 Desember 2026. Ekspor kode Anda, publikasikan di Think4Ever dengan HTTPS, pertahankan data Supabase, lalu lanjutkan pengembangan."
+description: "Rocket.new tutup pada 31 Desember 2026. Bawa kode yang Anda simpan ke Think4Ever, publikasikan dengan HTTPS, dan pertahankan data Supabase."
+seoDescription: "Rocket.new tutup pada 31 Desember 2026. Bawa kode yang Anda simpan ke Think4Ever, publikasikan dengan HTTPS, dan pertahankan data Supabase."
 author: 'Sunil'
 category: "Migrasi"
 readTime: "10 menit baca"
@@ -13,7 +13,7 @@ hideThumbnail: true
 <section>
 <h2 class="text-2xl font-bold text-gray-900 mb-4">Ikhtisar</h2>
 
-<p class="mt-4">Rocket.new akan tutup pada 31 Desember 2026. Rocket telah meminta penggunanya mengunduh kode dan data mereka sebelum tanggal itu dan tidak lagi menjual paket baru (<a href="https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">TechCrunch</a>). Jangan berharap aplikasi Anda tetap online di Rocket setelah 31 Desember. Jika Anda membangun aplikasi di Rocket, aplikasi itu membutuhkan rumah baru sebelum waktu tersebut.</p>
+<p class="mt-4">Rocket.new tutup pada 31 Desember 2026. Mereka sempat meminta pengguna mengunduh kode dan data sebelum tanggal itu, dan berhenti menjual paket baru (<a href="https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">TechCrunch</a>). Jangan berharap aplikasi Anda tetap online di Rocket. Jika Anda membuat aplikasi di Rocket, aplikasi itu butuh rumah baru.</p>
 
 <p class="mt-4">Think4Ever mengambil kode yang sudah Anda miliki dan membuatnya online kembali, biasanya dalam satu sampai dua menit. Tidak ada yang dibuat ulang dari nol: <strong>Anda membawa kode, menekan Publish, dan aplikasi Anda berjalan di alamat barunya dengan HTTPS</strong>. Jika aplikasi Anda menyimpan datanya di Supabase, data itu tetap berada di proyek Supabase Anda sendiri dan aplikasi terus bekerja dengan data yang sama.</p>
 
@@ -29,7 +29,7 @@ hideThumbnail: true
 
 <p class="mt-4">Ketiga jalur berakhir di tempat yang sama: aplikasi yang online dan dapat Anda ubah, uji, hentikan, dan mulai dari satu jendela. Bagian itu dijelaskan satu kali, setelah ketiga jalur.</p>
 
-<p class="mt-4"><strong>Jangan menunggu sampai minggu terakhir.</strong> Ekspor kode Anda dari Rocket sekarang, meskipun Anda memindahkannya nanti. Think4Ever tidak berafiliasi dengan Rocket; kami menulis panduan ini untuk membantu para pembangun Rocket menjaga aplikasi mereka tetap berjalan.</p>
+<p class="mt-4"><strong>Rocket sudah tutup.</strong> Jika Anda menyimpan kode, Anda masih bisa memindahkan aplikasi. Think4Ever tidak berafiliasi dengan Rocket; kami menulis panduan ini untuk membantu para pembangun Rocket menjaga aplikasi mereka tetap berjalan.</p>
 </section>
 
 <section>
@@ -42,7 +42,7 @@ hideThumbnail: true
 <li><strong>Repositori GitHub</strong>, jika Anda mengaktifkan sinkronisasi GitHub di Rocket. Repositori publik maupun privat sama-sama bisa.</li>
 </ul>
 
-<p class="mt-4">Gunakan salah satunya sebelum 31 Desember. Jika bisa, gunakan sinkronisasi GitHub: ZIP dari Rocket dapat kehilangan sebagian pengaturan database, dan berkas yang Anda unggah harus berupa .zip. Jika ada yang kurang, Think4Ever memberi tahu apa itu dan, bila dapat diperbaiki, menyarankan caranya. Di Rocket, unduh kode dan sinkronisasi GitHub adalah fitur paket berbayar. Jika Anda berada di paket gratis Rocket dan tidak dapat mengekspor, ikuti <strong>Jalur 3</strong> dan deskripsikan aplikasi Anda sebagai gantinya.</p>
+<p class="mt-4">Gunakan ZIP atau repositori GitHub yang Anda simpan sebelum Rocket tutup. Jika bisa, gunakan sinkronisasi GitHub: ZIP dari Rocket dapat kehilangan sebagian pengaturan database, dan berkas yang Anda unggah harus berupa .zip. Jika ada yang kurang, Think4Ever memberi tahu apa itu dan, bila dapat diperbaiki, menyarankan caranya. Di Rocket, unduh kode dan sinkronisasi GitHub adalah fitur paket berbayar. Jika Anda berada di paket gratis Rocket dan tidak dapat mengekspor, ikuti <strong>Jalur 3</strong> dan deskripsikan aplikasi Anda sebagai gantinya.</p>
 
 <p class="mt-4">Jika aplikasi Anda memakai Supabase, Anda tidak mengekspor apa pun dari database. Database, pengguna, dan berkas Anda sudah ada di proyek Supabase Anda sendiri, dan aplikasi terhubung kembali ke sana dari Think4Ever.</p>
 
@@ -435,13 +435,13 @@ hideThumbnail: true
 <div class="space-y-4 mt-6">
 <details class="group border border-gray-200 rounded-lg bg-white overflow-hidden">
 <summary class="flex justify-between items-center font-medium cursor-pointer list-none p-4 text-gray-900 hover:bg-gray-50 transition-colors">
-<span>Ekspor sekarang.</span>
+<span>Apakah Anda menyimpan kode?</span>
 <span class="transition group-open:rotate-180">
 <svg fill="none" height="24" shape-rendering="geometricPrecision" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24" width="24"><path d="M6 9l6 6 6-6"></path></svg>
 </span>
 </summary>
 <div class="p-4 text-gray-600 border-t border-gray-100">
-<p>Rocket telah meminta penggunanya mengunduh kode dan data mereka sebelum 31 Desember. Ambil kode Anda sekarang, meskipun Anda memindahkannya nanti.</p>
+<p>Rocket meminta penggunanya mengunduh kode dan data sebelum tutup. Jika Anda menyimpan ZIP atau repositori GitHub, gunakan itu. Jika tidak, deskripsikan aplikasi Anda (Jalur 3).</p>
 </div>
 </details>
 
@@ -477,7 +477,7 @@ hideThumbnail: true
 </span>
 </summary>
 <div class="p-4 text-gray-600 border-t border-gray-100">
-<p>Tidak. Rocket mengumumkan akan tutup pada 31 Desember 2026, dan kami menulis panduan ini untuk membantu para pembangunnya memindahkan aplikasi mereka.</p>
+<p>Tidak. Rocket tutup pada 31 Desember 2026, dan kami menulis panduan ini untuk membantu penggunanya memindahkan aplikasi.</p>
 </div>
 </details>
 
@@ -567,7 +567,7 @@ hideThumbnail: true
 
 </div>
 
-<p class="mt-8 text-gray-600"><strong>Siap memindahkan aplikasi Anda?</strong> Mulai gratis di <a href="/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">think4ever.com</a>, pilih <strong>Analyze existing code</strong>, dan bawa aplikasi Rocket Anda sebelum 31 Desember.</p>
+<p class="mt-8 text-gray-600"><strong>Siap memindahkan aplikasi Anda?</strong> Mulai gratis di <a href="/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">think4ever.com</a>, pilih <strong>Analyze existing code</strong>, lalu bawa aplikasi Rocket Anda.</p>
 </section>
 
 <section data-faq>
@@ -575,13 +575,13 @@ hideThumbnail: true
 <div class="space-y-4">
 <details class="group border border-gray-200 rounded-lg bg-white overflow-hidden">
 <summary class="flex justify-between items-center font-medium cursor-pointer list-none p-4 text-gray-900 hover:bg-gray-50 transition-colors">
-<span>Kapan Rocket.new tutup, dan apa yang masih bisa saya lakukan?</span>
+<span>Rocket.new sudah tutup. Apa yang masih bisa saya lakukan?</span>
 <span class="transition group-open:rotate-180">
 <svg fill="none" height="24" shape-rendering="geometricPrecision" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24" width="24"><path d="M6 9l6 6 6-6"></path></svg>
 </span>
 </summary>
 <div class="p-4 text-gray-600 border-t border-gray-100">
-<p>Rocket.new tutup pada 31 Desember 2026. Rocket telah meminta penggunanya mengunduh kode dan data mereka sebelum tanggal itu dan tidak lagi menjual paket baru. Hingga 31 Desember Anda masih bisa mengekspor kode Anda, tetapi jangan berharap aplikasi Anda tetap online di Rocket setelah tanggal itu.</p>
+<p>Rocket.new tutup pada 31 Desember 2026. Mereka sempat meminta pengguna mengunduh kode dan data sebelum tanggal itu, dan berhenti menjual paket baru. Jika Anda menyimpan kode, Anda bisa memindahkan aplikasi ke Think4Ever; jika tidak, deskripsikan aplikasi (Jalur 3).</p>
 </div>
 </details>
 <details class="group border border-gray-200 rounded-lg bg-white overflow-hidden">

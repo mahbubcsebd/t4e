@@ -1,8 +1,8 @@
 ---
 title: '방법: Rocket.new 앱을 Think4Ever로 이전하기'
-seoTitle: '서비스 종료되는 Rocket.new 앱 Think4Ever로 이전하는 방법'
+seoTitle: "Rocket.new 서비스 종료: 앱을 Think4Ever로 이전하는 방법"
 date: '2026-12-03'
-description: 'Rocket.new가 2026년 12월 31일 종료됩니다. Rocket.new 코드를 내보내 HTTPS가 적용된 Think4Ever에 게시하고, Supabase 데이터는 그대로 유지한 채 계속 수정·테스트·실행하세요.'
+description: "Rocket.new는 2026년 12월 31일에 종료되었습니다. 저장해 둔 코드를 Think4Ever로 옮겨 HTTPS로 게시하고, Supabase 데이터를 유지한 채 수정·테스트·실행하세요."
 author: 'Sunil'
 category: '마이그레이션'
 readTime: '약 10분'
@@ -12,7 +12,7 @@ hideThumbnail: true
 <section>
 <h2 class="text-2xl font-bold text-gray-900 mb-4">개요</h2>
 
-<p class="mt-4">Rocket.new가 2026년 12월 31일에 종료됩니다. Rocket은 사용자들에게 그 전에 코드와 데이터를 내려받으라고 안내했으며, 새 요금제 판매도 중단했습니다(<a href="https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">TechCrunch</a>). 12월 31일 이후에도 앱이 Rocket에서 온라인 상태로 유지된다고 기대하지 마세요. Rocket으로 앱을 구축하셨다면 그전에 새로운 보금자리가 필요합니다.</p>
+<p class="mt-4">Rocket.new는 2026년 12월 31일에 종료되었습니다. 사용자에게 그 전까지 코드와 데이터를 내려받으라고 안내했고 신규 요금제 판매도 중단했습니다(<a href="https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">TechCrunch</a>). 앱이 Rocket에서 계속 온라인일 거라고 기대하지 마세요. Rocket에서 앱을 만들었다면 이제 새 보금자리가 필요합니다.</p>
 
 <p class="mt-4">Think4Ever는 이미 보유하고 계신 코드를 받아 보통 1~2분 만에 다시 온라인으로 되돌려 놓습니다. 처음부터 다시 생성하는 것이 아닙니다. <strong>코드를 가져와 Publish를 누르기만 하면 HTTPS가 적용된 새 주소에서 앱이 즉시 실행됩니다.</strong> 앱이 데이터를 Supabase에 저장하고 있다면 기존 본인 Supabase 프로젝트에 그대로 유지되며 동일한 데이터로 계속 작동합니다.</p>
 
@@ -28,7 +28,7 @@ hideThumbnail: true
 
 <p class="mt-4">세 경로 모두 동일한 종착지로 모입니다. 즉, 하나의 창에서 수정, 테스트, 중지 및 시작을 모두 제어할 수 있는 온라인 앱입니다. 이 부분은 세 경로 설명이 끝난 뒤 한 번에 정리했습니다.</p>
 
-<p class="mt-4"><strong>마지막 주까지 미루지 마세요.</strong> 나중에 이전하더라도 지금 바로 Rocket에서 코드를 내보내 두세요. Think4Ever는 Rocket과 제휴 관계가 없으며, Rocket 빌더들이 앱을 계속 운영할 수 있도록 돕기 위해 이 가이드를 작성했습니다.</p>
+<p class="mt-4"><strong>Rocket은 종료되었습니다.</strong> 코드를 저장해 두었다면 지금도 앱을 옮길 수 있어요. Think4Ever는 Rocket과 제휴 관계가 없으며, Rocket 빌더들이 앱을 계속 운영할 수 있도록 돕기 위해 이 가이드를 작성했습니다.</p>
 </section>
 
 <section>
@@ -41,7 +41,7 @@ hideThumbnail: true
 <li>Rocket에서 GitHub 동기화를 켜 두었다면 <strong>GitHub 리포지토리</strong>. 공개 및 비공개 리포지토리 모두 지원됩니다.</li>
 </ul>
 
-<p class="mt-4">12월 31일 전에 두 방법 중 하나로 코드를 꺼내 두세요. 가능하다면 GitHub 동기화를 이용하세요. Rocket에서 받은 ZIP 파일에는 데이터베이스 설정의 일부가 빠질 수 있으며 업로드하는 파일은 반드시 .zip 형식이어야 합니다. 누락된 부분이 있으면 Think4Ever가 무엇이 빠졌는지 알려 주고, 복구 가능할 경우 해결 방법까지 제안합니다. Rocket에서는 코드 다운로드와 GitHub 동기화가 유료 요금제 기능입니다. Rocket 무료 요금제라 내보낼 수 없다면 <strong>경로 3</strong>을 따라 앱을 설명해 새로 구축하세요.</p>
+<p class="mt-4">Rocket이 종료되기 전에 저장해 둔 ZIP이나 GitHub 저장소를 사용하세요. 가능하다면 GitHub 동기화를 이용하세요. Rocket에서 받은 ZIP 파일에는 데이터베이스 설정의 일부가 빠질 수 있으며 업로드하는 파일은 반드시 .zip 형식이어야 합니다. 누락된 부분이 있으면 Think4Ever가 무엇이 빠졌는지 알려 주고, 복구 가능할 경우 해결 방법까지 제안합니다. Rocket에서는 코드 다운로드와 GitHub 동기화가 유료 요금제 기능입니다. Rocket 무료 요금제라 내보낼 수 없다면 <strong>경로 3</strong>을 따라 앱을 설명해 새로 구축하세요.</p>
 
 <p class="mt-4">앱이 Supabase를 사용한다면 데이터베이스에서는 아무것도 내보낼 필요가 없습니다. 데이터베이스, 사용자 및 파일은 이미 여러분 본인의 Supabase 프로젝트 안에 있으며, Think4Ever에서도 그 프로젝트에 다시 연결하면 됩니다.</p>
 
@@ -434,13 +434,13 @@ hideThumbnail: true
 <div class="space-y-4 mt-6">
 <details class="group border border-gray-200 rounded-lg bg-white overflow-hidden">
 <summary class="flex justify-between items-center font-medium cursor-pointer list-none p-4 text-gray-900 hover:bg-gray-50 transition-colors">
-<span>지금 바로 내보내세요.</span>
+<span>코드를 저장해 두셨나요?</span>
 <span class="transition group-open:rotate-180">
 <svg fill="none" height="24" shape-rendering="geometricPrecision" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24" width="24"><path d="M6 9l6 6 6-6"></path></svg>
 </span>
 </summary>
 <div class="p-4 text-gray-600 border-t border-gray-100">
-<p>Rocket은 사용자들에게 12월 31일 전에 코드와 데이터를 내려받으라고 안내했습니다. 나중에 이전하더라도 지금 먼저 코드를 꺼내 두세요.</p>
+<p>Rocket은 종료 전에 사용자에게 코드와 데이터를 내려받으라고 안내했습니다. ZIP이나 GitHub 저장소를 저장해 두었다면 그것을 사용하세요. 없다면 대신 앱을 설명하세요(경로 3).</p>
 </div>
 </details>
 
@@ -476,7 +476,7 @@ hideThumbnail: true
 </span>
 </summary>
 <div class="p-4 text-gray-600 border-t border-gray-100">
-<p>아니요. Rocket이 2026년 12월 31일 종료를 발표한 뒤, Rocket 빌더들이 앱을 안전하게 옮길 수 있도록 돕기 위해 이 가이드를 작성했습니다.</p>
+<p>아니요. Rocket은 2026년 12월 31일에 종료되었고, 이 가이드는 사용자가 앱을 옮기도록 돕기 위해 작성했습니다.</p>
 </div>
 </details>
 
@@ -566,7 +566,7 @@ hideThumbnail: true
 
 </div>
 
-<p class="mt-8 text-gray-600"><strong>앱을 이전할 준비가 되셨나요?</strong> <a href="/ko/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">think4ever.com</a>에서 무료로 시작하고 <strong>Analyze existing code</strong>를 선택해 12월 31일 전에 Rocket 앱을 이전하세요.</p>
+<p class="mt-8 text-gray-600"><strong>앱을 이전할 준비가 되셨나요?</strong> <a href="/ko/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">think4ever.com</a>에서 무료로 시작하고 <strong>Analyze existing code</strong>, Rocket 앱을 가져오세요.</p>
 </section>
 
 <section data-faq>
@@ -574,13 +574,13 @@ hideThumbnail: true
 <div class="space-y-4">
 <details class="group border border-gray-200 rounded-lg bg-white overflow-hidden">
 <summary class="flex justify-between items-center font-medium cursor-pointer list-none p-4 text-gray-900 hover:bg-gray-50 transition-colors">
-<span>Rocket.new는 언제 종료되며, 아직 무엇을 할 수 있나요?</span>
+<span>Rocket.new가 종료되었습니다. 지금 무엇을 할 수 있나요?</span>
 <span class="transition group-open:rotate-180">
 <svg fill="none" height="24" shape-rendering="geometricPrecision" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24" width="24"><path d="M6 9l6 6 6-6"></path></svg>
 </span>
 </summary>
 <div class="p-4 text-gray-600 border-t border-gray-100">
-<p>Rocket.new는 2026년 12월 31일에 종료됩니다. Rocket은 사용자들에게 그 전에 코드와 데이터를 내려받으라고 안내했으며, 새 요금제 판매도 중단했습니다. 12월 31일까지는 여전히 코드를 내보낼 수 있지만, 그 이후에도 앱이 Rocket에서 온라인 상태로 유지된다고 기대하지 마세요.</p>
+<p>Rocket.new는 2026년 12월 31일에 종료되었습니다. 사용자에게 그 전까지 코드와 데이터를 내려받으라고 안내했고 신규 요금제 판매도 중단했습니다. 코드를 저장해 두었다면 앱을 Think4Ever로 옮길 수 있습니다. 없다면 앱을 설명하세요(경로 3).</p>
 </div>
 </details>
 <details class="group border border-gray-200 rounded-lg bg-white overflow-hidden">

@@ -1,9 +1,9 @@
 ---
 title: "Nasıl Yapılır: Rocket.new Uygulamanızı Think4Ever'a Taşıyın"
-seoTitle: "Rocket.new Kapanıyor: Uygulamanızı Think4Ever'a Taşıyın"
+seoTitle: "Rocket.new Kapandı: Uygulamanızı Think4Ever'a Taşıyın"
 date: "2026-12-03"
-description: "Rocket.new 31 Aralık 2026'da kapanıyor. Rocket.new kodunuzu dışa aktarın, Think4Ever'da HTTPS ile yayınlayın, Supabase verilerinizi koruyun, ardından uygulamanızı değiştirin, test edin ve çalıştırın."
-seoDescription: "Rocket.new 31 Aralık 2026'da kapanıyor. Kodunuzu dışa aktarın, Think4Ever'da HTTPS ile yayınlayın, Supabase verilerinizi koruyun ve geliştirmeye devam edin."
+description: "Rocket.new 31 Aralık 2026'da kapandı. Kaydettiğiniz kodu Think4Ever'a taşıyın, HTTPS ile yayınlayın ve Supabase verilerinizi koruyun."
+seoDescription: "Rocket.new 31 Aralık 2026'da kapandı. Kaydettiğiniz kodu Think4Ever'a taşıyın, HTTPS ile yayınlayın ve Supabase verilerinizi koruyun."
 author: 'Sunil'
 category: "Taşıma"
 readTime: "10 dk okuma"
@@ -13,7 +13,7 @@ hideThumbnail: true
 <section>
 <h2 class="text-2xl font-bold text-gray-900 mb-4">Genel Bakış</h2>
 
-<p class="mt-4">Rocket.new 31 Aralık 2026'da kapanıyor. Kullanıcılarından kodlarını ve verilerini bu tarihten önce indirmelerini istedi ve artık yeni plan satmıyor (<a href="https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">TechCrunch</a>). Uygulamanızın 31 Aralık'tan sonra Rocket'ta çevrimiçi kalacağına güvenmeyin. Rocket'ta bir uygulama geliştirdiyseniz, ondan önce yeni bir yuvaya ihtiyacı var.</p>
+<p class="mt-4">Rocket.new 31 Aralık 2026'da kapandı. Kullanıcılarından bu tarihten önce kodlarını ve verilerini indirmelerini istemiş ve yeni plan satışını durdurmuştu (<a href="https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">TechCrunch</a>). Uygulamanızın Rocket'ta çevrimiçi kalacağına güvenmeyin. Rocket'ta bir uygulama geliştirdiyseniz, ona yeni bir yuva gerekir.</p>
 
 <p class="mt-4">Think4Ever zaten sahip olduğunuz kodu alır ve genellikle bir ila iki dakikada yeniden çevrimiçi yapar. Hiçbir şey sıfırdan yeniden üretilmez: <strong>kodunuzu getirirsiniz, Publish'e basarsınız ve uygulamanız yeni adresinde HTTPS ile çalışır</strong>. Uygulamanız verilerini Supabase'te tutuyorsa veriler kendi Supabase projenizde kalır ve aynı verilerle çalışmaya devam eder.</p>
 
@@ -29,7 +29,7 @@ hideThumbnail: true
 
 <p class="mt-4">Üç yol da aynı yerde biter: çevrimiçi olan ve tek bir pencereden değiştirebileceğiniz, test edebileceğiniz, durdurup başlatabileceğiniz bir uygulama. Bu bölüm, üç yoldan sonra bir kez anlatılır.</p>
 
-<p class="mt-4"><strong>Son haftayı beklemeyin.</strong> Kodunuzu daha sonra taşısanız bile Rocket'tan şimdi dışa aktarın. Think4Ever, Rocket ile bağlantılı değildir; bu kılavuzu Rocket kullanıcılarının uygulamalarını çalışır tutmasına yardımcı olmak için yazdık.</p>
+<p class="mt-4"><strong>Rocket kapandı.</strong> Kodunuzu kaydettiyseniz uygulamanızı hâlâ taşıyabilirsiniz. Think4Ever, Rocket ile bağlantılı değildir; bu kılavuzu Rocket kullanıcılarının uygulamalarını çalışır tutmasına yardımcı olmak için yazdık.</p>
 </section>
 
 <section>
@@ -42,7 +42,7 @@ hideThumbnail: true
 <li><strong>Bir GitHub deposu</strong>, Rocket'ta GitHub senkronizasyonunu açtıysanız. Herkese açık veya özel bir depo, ikisi de çalışır.</li>
 </ul>
 
-<p class="mt-4">31 Aralık'tan önce bunlardan birini kullanın. Mümkünse GitHub senkronizasyonunu kullanın: Rocket'tan alınan bir ZIP veritabanı kurulumunun bir kısmını atlayabilir ve yüklediğiniz dosya bir .zip olmalıdır. Bir şey eksikse Think4Ever size neyin eksik olduğunu söyler ve düzeltilebiliyorsa nasıl düzeltileceğini önerir. Rocket'ta kod indirme ve GitHub senkronizasyonu ücretli plan özellikleridir. Rocket'ın ücretsiz planındaysanız ve dışa aktaramıyorsanız şunu izleyin: <strong>Yol 3</strong> ve bunun yerine uygulamanızı anlatın.</p>
+<p class="mt-4">Rocket kapanmadan önce kaydettiğiniz ZIP'i veya GitHub deposunu kullanın. Mümkünse GitHub senkronizasyonunu kullanın: Rocket'tan alınan bir ZIP veritabanı kurulumunun bir kısmını atlayabilir ve yüklediğiniz dosya bir .zip olmalıdır. Bir şey eksikse Think4Ever size neyin eksik olduğunu söyler ve düzeltilebiliyorsa nasıl düzeltileceğini önerir. Rocket'ta kod indirme ve GitHub senkronizasyonu ücretli plan özellikleridir. Rocket'ın ücretsiz planındaysanız ve dışa aktaramıyorsanız şunu izleyin: <strong>Yol 3</strong> ve bunun yerine uygulamanızı anlatın.</p>
 
 <p class="mt-4">Uygulamanız Supabase kullanıyorsa veritabanından hiçbir şey dışa aktarmazsınız. Veritabanı, kullanıcılarınız ve dosyalarınız zaten kendi Supabase projenizdedir ve uygulama Think4Ever'dan ona yeniden bağlanır.</p>
 
@@ -435,13 +435,13 @@ hideThumbnail: true
 <div class="space-y-4 mt-6">
 <details class="group border border-gray-200 rounded-lg bg-white overflow-hidden">
 <summary class="flex justify-between items-center font-medium cursor-pointer list-none p-4 text-gray-900 hover:bg-gray-50 transition-colors">
-<span>Şimdi dışa aktarın.</span>
+<span>Kodunuzu kaydettiniz mi?</span>
 <span class="transition group-open:rotate-180">
 <svg fill="none" height="24" shape-rendering="geometricPrecision" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24" width="24"><path d="M6 9l6 6 6-6"></path></svg>
 </span>
 </summary>
 <div class="p-4 text-gray-600 border-t border-gray-100">
-<p>Rocket, kullanıcılarından kodlarını ve verilerini 31 Aralık'tan önce indirmelerini istedi. Daha sonra taşısanız bile kodunuzu şimdi çıkarın.</p>
+<p>Rocket, kullanıcılarından kapanmadan önce kodlarını ve verilerini indirmelerini istemişti. ZIP veya GitHub deposu kaydettiyseniz onu kullanın. Kaydetmediyseniz bunun yerine uygulamanızı tarif edin (Yol 3).</p>
 </div>
 </details>
 
@@ -477,7 +477,7 @@ hideThumbnail: true
 </span>
 </summary>
 <div class="p-4 text-gray-600 border-t border-gray-100">
-<p>Hayır. Rocket 31 Aralık 2026'da kapanacağını duyurdu ve biz bu kılavuzu kullanıcılarının uygulamalarını taşımasına yardımcı olmak için yazdık.</p>
+<p>Hayır. Rocket 31 Aralık 2026'da kapandı ve bu rehberi kullanıcılarının uygulamalarını taşımasına yardım etmek için yazdık.</p>
 </div>
 </details>
 
@@ -567,7 +567,7 @@ hideThumbnail: true
 
 </div>
 
-<p class="mt-8 text-gray-600"><strong>Uygulamanızı taşımaya hazır mısınız?</strong> Şurada ücretsiz başlayın: <a href="/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">think4ever.com</a>, şunu seçin: <strong>Analyze existing code</strong>, ve Rocket uygulamanızı 31 Aralık'tan önce getirin.</p>
+<p class="mt-8 text-gray-600"><strong>Uygulamanızı taşımaya hazır mısınız?</strong> Şurada ücretsiz başlayın: <a href="/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">think4ever.com</a>, şunu seçin: <strong>Analyze existing code</strong> ve Rocket uygulamanızı getirin.</p>
 </section>
 
 <section data-faq>
@@ -575,13 +575,13 @@ hideThumbnail: true
 <div class="space-y-4">
 <details class="group border border-gray-200 rounded-lg bg-white overflow-hidden">
 <summary class="flex justify-between items-center font-medium cursor-pointer list-none p-4 text-gray-900 hover:bg-gray-50 transition-colors">
-<span>Rocket.new ne zaman kapanıyor ve hâlâ ne yapabilirim?</span>
+<span>Rocket.new kapandı. Hâlâ neler yapabilirim?</span>
 <span class="transition group-open:rotate-180">
 <svg fill="none" height="24" shape-rendering="geometricPrecision" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24" width="24"><path d="M6 9l6 6 6-6"></path></svg>
 </span>
 </summary>
 <div class="p-4 text-gray-600 border-t border-gray-100">
-<p>Rocket.new 31 Aralık 2026'da kapanıyor. Kullanıcılarından kodlarını ve verilerini bu tarihten önce indirmelerini istedi ve artık yeni plan satmıyor. 31 Aralık'a kadar kodunuzu hâlâ dışa aktarabilirsiniz, ancak uygulamanızın bu tarihten sonra Rocket'ta çevrimiçi kalacağına güvenmeyin.</p>
+<p>Rocket.new 31 Aralık 2026'da kapandı. Kullanıcılarından bu tarihten önce kodlarını ve verilerini indirmelerini istemiş ve yeni plan satışını durdurmuştu. Kodunuzu kaydettiyseniz uygulamayı Think4Ever'a taşıyabilirsiniz; kaydetmediyseniz uygulamayı tarif edin (Yol 3).</p>
 </div>
 </details>
 <details class="group border border-gray-200 rounded-lg bg-white overflow-hidden">

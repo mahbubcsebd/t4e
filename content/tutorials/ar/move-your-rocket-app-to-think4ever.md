@@ -1,8 +1,8 @@
 ---
 title: 'كيفية نقل تطبيق Rocket.new الخاص بك إلى Think4Ever'
-seoTitle: 'إغلاق Rocket.new: انقل تطبيقك إلى Think4Ever'
+seoTitle: "أُغلق Rocket.new: انقل تطبيقك إلى Think4Ever"
 date: '2026-12-03'
-description: 'يُغلق Rocket.new في 31 ديسمبر 2026. صدّر شيفرة تطبيقك، وانشرها على Think4Ever عبر HTTPS، واحتفظ ببيانات Supabase، ثم عدّل تطبيقك واختبره وشغّله.'
+description: "أُغلق Rocket.new في 31 ديسمبر 2026. انقل شيفرتك المحفوظة إلى Think4Ever، وانشرها عبر HTTPS، واحتفظ ببيانات Supabase، ثم عدّل تطبيقك واختبره وشغّله."
 author: 'Sunil'
 category: 'الترحيل'
 readTime: '10 دقائق قراءة'
@@ -12,7 +12,7 @@ hideThumbnail: true
 <section>
 <h2 class="text-2xl font-bold text-gray-900 mb-4">نظرة عامة</h2>
 
-<p class="mt-4">يُغلق Rocket.new في 31 ديسمبر 2026. وقد طلب من مستخدميه تنزيل شيفرتهم وبياناتهم قبل هذا الموعد، وتوقف عن بيع خطط جديدة (<a href="https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">TechCrunch</a>). لا تعتمد على بقاء تطبيقك متاحًا على Rocket بعد 31 ديسمبر. فإذا كنت قد بنيت تطبيقًا على Rocket، فهو يحتاج إلى مكان جديد قبل ذلك الموعد.</p>
+<p class="mt-4">أُغلق Rocket.new في 31 ديسمبر 2026. كان قد طلب من مستخدميه تنزيل شيفرتهم وبياناتهم قبل ذلك التاريخ وأوقف بيع الخطط الجديدة (<a href="https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">TechCrunch</a>). لا تعتمد على بقاء تطبيقك متاحًا على Rocket. إذا بنيت تطبيقًا على Rocket، فهو يحتاج إلى بيت جديد.</p>
 
 <p class="mt-4">تأخذ Think4Ever الشيفرة التي لديك أصلًا وتعيدها إلى الإنترنت، عادةً خلال دقيقة إلى دقيقتين. لا يُعاد توليد أي شيء من الصفر: <strong>تُحضر شيفرتك، وتضغط «Publish»، فيعمل تطبيقك على عنوانه الجديد عبر HTTPS</strong>. وإذا كان تطبيقك يحفظ بياناته في Supabase، فإنها تبقى في مشروع Supabase الخاص بك ويستمر التطبيق في العمل بالبيانات نفسها.</p>
 
@@ -28,7 +28,7 @@ hideThumbnail: true
 
 <p class="mt-4">تنتهي المسارات الثلاثة في المكان نفسه: تطبيق يعمل على الإنترنت ويمكنك تعديله واختباره وإيقافه وتشغيله من نافذة واحدة. ويُشرح ذلك الجزء مرة واحدة بعد المسارات الثلاثة.</p>
 
-<p class="mt-4"><strong>لا تنتظر الأسبوع الأخير.</strong> صدّر شيفرتك من Rocket الآن، حتى لو نقلتها لاحقًا. لا ترتبط Think4Ever بـ Rocket؛ كتبنا هذا الدليل لمساعدة من بنوا تطبيقاتهم على Rocket في إبقاء تطبيقاتهم تعمل.</p>
+<p class="mt-4"><strong>أُغلق Rocket.</strong> إذا حفظت شيفرتك، فما زال بإمكانك نقل تطبيقك. لا ترتبط Think4Ever بـ Rocket؛ كتبنا هذا الدليل لمساعدة من بنوا تطبيقاتهم على Rocket في إبقاء تطبيقاتهم تعمل.</p>
 </section>
 
 <section>
@@ -41,7 +41,7 @@ hideThumbnail: true
 <li><strong>مستودع GitHub</strong>، إذا فعّلت مزامنة GitHub في Rocket. ويصلح المستودع العام والخاص.</li>
 </ul>
 
-<p class="mt-4">استخدم أيًّا منهما قبل 31 ديسمبر. وإن أمكنك، فاستخدم مزامنة GitHub: فقد ينقص ملف ZIP القادم من Rocket جزءًا من إعداد قاعدة البيانات، ويجب أن يكون الملف الذي ترفعه بصيغة ‎.zip. وإذا كان هناك نقص، تخبرك Think4Ever بما هو، وتقترح كيفية إصلاحه حين يكون ذلك ممكنًا. وفي Rocket، تنزيل الشيفرة ومزامنة GitHub ميزتان في الخطط المدفوعة. فإذا كنت على الخطة المجانية في Rocket ولا تستطيع التصدير، فاتبع <strong>المسار 3</strong> وصف تطبيقك بدلًا من ذلك.</p>
+<p class="mt-4">استخدم ملف ZIP أو مستودع GitHub الذي حفظته قبل إغلاق Rocket. وإن أمكنك، فاستخدم مزامنة GitHub: فقد ينقص ملف ZIP القادم من Rocket جزءًا من إعداد قاعدة البيانات، ويجب أن يكون الملف الذي ترفعه بصيغة ‎.zip. وإذا كان هناك نقص، تخبرك Think4Ever بما هو، وتقترح كيفية إصلاحه حين يكون ذلك ممكنًا. وفي Rocket، تنزيل الشيفرة ومزامنة GitHub ميزتان في الخطط المدفوعة. فإذا كنت على الخطة المجانية في Rocket ولا تستطيع التصدير، فاتبع <strong>المسار 3</strong> وصف تطبيقك بدلًا من ذلك.</p>
 
 <p class="mt-4">إذا كان تطبيقك يستخدم Supabase، فلا تصدّر شيئًا من قاعدة البيانات. فقاعدة البيانات ومستخدموك وملفاتك موجودة أصلًا في مشروع Supabase الخاص بك، ويتصل بها التطبيق من جديد من Think4Ever.</p>
 
@@ -434,13 +434,13 @@ hideThumbnail: true
 <div class="space-y-4 mt-6">
 <details class="group border border-gray-200 rounded-lg bg-white overflow-hidden">
 <summary class="flex justify-between items-center font-medium cursor-pointer list-none p-4 text-gray-900 hover:bg-gray-50 transition-colors">
-<span>صدّر الآن.</span>
+<span>هل حفظت شيفرتك؟</span>
 <span class="transition group-open:rotate-180">
 <svg fill="none" height="24" shape-rendering="geometricPrecision" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24" width="24"><path d="M6 9l6 6 6-6"></path></svg>
 </span>
 </summary>
 <div class="p-4 text-gray-600 border-t border-gray-100">
-<p>طلب Rocket من مستخدميه تنزيل شيفرتهم وبياناتهم قبل 31 ديسمبر. أخرِج شيفرتك الآن، حتى لو نقلتها لاحقًا.</p>
+<p>طلب Rocket من مستخدميه تنزيل شيفرتهم وبياناتهم قبل إغلاقه. إذا حفظت ملف ZIP أو مستودع GitHub فاستخدمه. وإلا فصِف تطبيقك بدلًا من ذلك (المسار 3).</p>
 </div>
 </details>
 
@@ -476,7 +476,7 @@ hideThumbnail: true
 </span>
 </summary>
 <div class="p-4 text-gray-600 border-t border-gray-100">
-<p>لا. أعلنت Rocket أنها ستُغلق في 31 ديسمبر 2026، وكتبنا هذا الدليل لمساعدة من بنوا عليها في نقل تطبيقاتهم.</p>
+<p>لا. أُغلق Rocket في 31 ديسمبر 2026، وكتبنا هذا الدليل لمساعدة مستخدميه على نقل تطبيقاتهم.</p>
 </div>
 </details>
 
@@ -566,7 +566,7 @@ hideThumbnail: true
 
 </div>
 
-<p class="mt-8 text-gray-600"><strong>هل أنت مستعد لنقل تطبيقك؟</strong> ابدأ مجانًا عبر <a href="/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">think4ever.com</a>، واختر <strong>Analyze existing code</strong>، وانقل تطبيق Rocket الخاص بك قبل 31 ديسمبر.</p>
+<p class="mt-8 text-gray-600"><strong>هل أنت مستعد لنقل تطبيقك؟</strong> ابدأ مجانًا عبر <a href="/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">think4ever.com</a>، واختر <strong>Analyze existing code</strong>، وانقل تطبيق Rocket الخاص بك.</p>
 </section>
 
 <section data-faq>
@@ -574,13 +574,13 @@ hideThumbnail: true
 <div class="space-y-4">
 <details class="group border border-gray-200 rounded-lg bg-white overflow-hidden">
 <summary class="flex justify-between items-center font-medium cursor-pointer list-none p-4 text-gray-900 hover:bg-gray-50 transition-colors">
-<span>متى يُغلق Rocket.new، وماذا يمكنني أن أفعل حتى ذلك الحين؟</span>
+<span>أُغلق Rocket.new. ما الذي ما زال بإمكاني فعله؟</span>
 <span class="transition group-open:rotate-180">
 <svg fill="none" height="24" shape-rendering="geometricPrecision" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24" width="24"><path d="M6 9l6 6 6-6"></path></svg>
 </span>
 </summary>
 <div class="p-4 text-gray-600 border-t border-gray-100">
-<p>يُغلق Rocket.new في 31 ديسمبر 2026. وقد طلب من مستخدميه تنزيل شيفرتهم وبياناتهم قبل هذا الموعد، وتوقف عن بيع خطط جديدة. وحتى 31 ديسمبر ما زال بإمكانك تصدير شيفرتك، لكن لا تعتمد على بقاء تطبيقك متاحًا على Rocket بعد هذا الموعد.</p>
+<p>أُغلق Rocket.new في 31 ديسمبر 2026. كان قد طلب من مستخدميه تنزيل شيفرتهم وبياناتهم قبل ذلك التاريخ وأوقف بيع الخطط الجديدة. إذا حفظت شيفرتك، فيمكنك نقل تطبيقك إلى Think4Ever؛ وإن لم تفعل، فصِف تطبيقك بدلًا من ذلك (المسار 3).</p>
 </div>
 </details>
 <details class="group border border-gray-200 rounded-lg bg-white overflow-hidden">
