@@ -1,6 +1,6 @@
 "use client";
 
-import React, { createContext, useContext, useEffect, useState, useCallback } from "react";
+import React, { createContext, useContext, useEffect, useState, useCallback, useMemo, startTransition } from "react";
 import dynamic from "next/dynamic";
 import { LanguageContext, LanguageRegistryContext } from "@/context/LanguageContext";
 
@@ -37,7 +37,9 @@ export function AuthModalProvider({ children }) {
     return () => controller.abort();
   }, []);
 
+  // Mounting the modal is a transition: the tap paints first (INP), the window follows.
   const openAuthModal = useCallback((options = {}) => {
+    startTransition(() => {
     if (typeof options === "string") {
       setInitialTab(options === "signin" ? "signin" : "signup");
       setModalData({});
@@ -55,14 +57,21 @@ export function AuthModalProvider({ children }) {
     }
     setModalKey((prev) => prev + 1);
     setIsOpen(true);
+    });
   }, []);
 
   const closeAuthModal = useCallback(() => {
     setIsOpen(false);
   }, []);
 
+  // Stable value: Header and hero re-render only when the modal opens or closes.
+  const contextValue = useMemo(
+    () => ({ isOpen, openAuthModal, closeAuthModal }),
+    [isOpen, openAuthModal, closeAuthModal],
+  );
+
   return (
-    <AuthModalContext.Provider value={{ isOpen, openAuthModal, closeAuthModal }}>
+    <AuthModalContext.Provider value={contextValue}>
       <LanguageRegistryContext.Provider value={setLangValue}>
         {children}
       </LanguageRegistryContext.Provider>
