@@ -2248,6 +2248,13 @@
     "closeMenu": "Menu sluiten",
     "openMenu": "Menu openen"
   },
+  "cookieConsent": {
+    "text": "We gebruiken analysecookies om te zien welke pagina's bezoekers helpen. Toestaan?",
+    "accept": "Accepteren",
+    "decline": "Weigeren",
+    "link": "Privacybeleid",
+    "settings": "Cookie-instellingen"
+  },
   "langBanner": {
     "text": "Think4Ever is beschikbaar in het Nederlands.",
     "action": "In het Nederlands bekijken",

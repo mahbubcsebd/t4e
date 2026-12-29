@@ -2248,6 +2248,13 @@
     "closeMenu": "Tutup menu",
     "openMenu": "Buka menu"
   },
+  "cookieConsent": {
+    "text": "Kami memakai cookie analitik untuk mengetahui halaman mana yang membantu pengunjung. Izinkan?",
+    "accept": "Terima",
+    "decline": "Tolak",
+    "link": "Kebijakan Privasi",
+    "settings": "Pengaturan cookie"
+  },
   "langBanner": {
     "text": "Think4Ever tersedia dalam Bahasa Indonesia.",
     "action": "Lihat dalam Bahasa Indonesia",

@@ -2248,6 +2248,13 @@
     "closeMenu": "Menü bezárása",
     "openMenu": "Menü megnyitása"
   },
+  "cookieConsent": {
+    "text": "Elemző sütiket használunk, hogy lássuk, mely oldalak segítenek a látogatóknak. Engedélyezi?",
+    "accept": "Elfogadom",
+    "decline": "Elutasítom",
+    "link": "Adatvédelmi szabályzat",
+    "settings": "Sütibeállítások"
+  },
   "langBanner": {
     "text": "A Think4Ever magyarul is elérhető.",
     "action": "Megtekintés magyarul",

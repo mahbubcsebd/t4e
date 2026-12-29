@@ -1972,6 +1972,13 @@
     "closeMenu": "Sulje valikko",
     "openMenu": "Avaa valikko"
   },
+  "cookieConsent": {
+    "text": "Käytämme analytiikkaevästeitä nähdäksemme, mitkä sivut auttavat kävijöitä. Sallitaanko ne?",
+    "accept": "Hyväksy",
+    "decline": "Hylkää",
+    "link": "Tietosuojakäytäntö",
+    "settings": "Evästeasetukset"
+  },
   "langBanner": {
     "text": "Think4Ever on saatavilla suomeksi.",
     "action": "Näytä suomeksi",

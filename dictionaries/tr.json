@@ -2248,6 +2248,13 @@
     "closeMenu": "Menüyü kapat",
     "openMenu": "Menüyü aç"
   },
+  "cookieConsent": {
+    "text": "Ziyaretçilere hangi sayfaların yardımcı olduğunu görmek için analiz çerezleri kullanıyoruz. İzin veriyor musunuz?",
+    "accept": "Kabul et",
+    "decline": "Reddet",
+    "link": "Gizlilik Politikası",
+    "settings": "Çerez ayarları"
+  },
   "langBanner": {
     "text": "Think4Ever Türkçe olarak kullanılabilir.",
     "action": "Türkçe görüntüleyin",

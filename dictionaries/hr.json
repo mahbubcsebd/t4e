@@ -2008,6 +2008,13 @@
     "closeMenu": "Zatvori izbornik",
     "openMenu": "Otvori izbornik"
   },
+  "cookieConsent": {
+    "text": "Koristimo analitičke kolačiće da vidimo koje stranice pomažu posjetiteljima. Dopustiti?",
+    "accept": "Prihvati",
+    "decline": "Odbij",
+    "link": "Politika privatnosti",
+    "settings": "Postavke kolačića"
+  },
   "langBanner": {
     "text": "Think4Ever je dostupan na hrvatskom.",
     "action": "Pogledajte na hrvatskom",

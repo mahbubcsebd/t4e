@@ -2248,6 +2248,13 @@
     "closeMenu": "メニューを閉じる",
     "openMenu": "メニューを開く"
   },
+  "cookieConsent": {
+    "text": "訪問者の役に立つページを把握するため、分析用Cookieを使用します。許可しますか？",
+    "accept": "同意する",
+    "decline": "拒否する",
+    "link": "プライバシーポリシー",
+    "settings": "Cookie設定"
+  },
   "langBanner": {
     "text": "Think4Everは日本語でご覧いただけます。",
     "action": "日本語で表示",

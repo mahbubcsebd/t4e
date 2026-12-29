@@ -2248,6 +2248,13 @@
     "closeMenu": "Isara ang menu",
     "openMenu": "Buksan ang menu"
   },
+  "cookieConsent": {
+    "text": "Gumagamit kami ng analytics cookies para malaman kung aling mga pahina ang nakatutulong sa mga bisita. Payagan?",
+    "accept": "Tanggapin",
+    "decline": "Tanggihan",
+    "link": "Patakaran sa Privacy",
+    "settings": "Mga setting ng cookie"
+  },
   "langBanner": {
     "text": "Available ang Think4Ever sa Filipino.",
     "action": "Tingnan sa Filipino",

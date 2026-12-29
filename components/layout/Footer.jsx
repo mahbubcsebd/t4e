@@ -5,6 +5,7 @@ import Image from 'next/image';
 import Link from '@/components/ui/AppLink';
 import { FaLinkedinIn, FaYoutube } from 'react-icons/fa';
 import FooterAppBadges from '@/components/layout/FooterAppBadges';
+import { CONSENT_OPEN_EVENT } from '@/lib/consent';
 
 export default function Footer() {
   const { t, language } = useLanguage();
@@ -224,6 +225,13 @@ export default function Footer() {
               >
                 {t('footer.terms')}
               </Link>
+              <button
+                type="button"
+                onClick={() => window.dispatchEvent(new Event(CONSENT_OPEN_EVENT))}
+                className="cursor-pointer text-start text-foreground/70 dark:text-foreground/80 hover:text-primary transition-colors duration-200"
+              >
+                {t('cookieConsent.settings')}
+              </button>
             </div>
           </div>
         </div>

@@ -2248,6 +2248,13 @@
     "closeMenu": "Luk menu",
     "openMenu": "Åbn menu"
   },
+  "cookieConsent": {
+    "text": "Vi bruger analysecookies til at se, hvilke sider der hjælper besøgende. Tillad dem?",
+    "accept": "Accepter",
+    "decline": "Afvis",
+    "link": "Privatlivspolitik",
+    "settings": "Cookieindstillinger"
+  },
   "langBanner": {
     "text": "Think4Ever findes på dansk.",
     "action": "Vis på dansk",

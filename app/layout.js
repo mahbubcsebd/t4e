@@ -7,6 +7,8 @@ import Script from "next/script";
 import { NEWS_TICKER_STORAGE_KEY } from "@/lib/newsTicker";
 import ChunkErrorHandler from "@/components/chunk-error-handler";
 import { NON_DEFAULT_LANGS, ENABLED_LOCALES } from "@/lib/i18n/config";
+import { getDictionary } from "@/lib/i18n/dictionaries";
+import ConsentBanner from "@/components/layout/ConsentBanner";
 
 
 
@@ -45,6 +47,11 @@ export const metadata = {
 const RTL_LANGS = ENABLED_LOCALES.filter((l) => l.dir === "rtl").map((l) => l.code);
 const LANG_SCRIPT = String.raw`var m=location.pathname.match(/^\/(${NON_DEFAULT_LANGS.join("|")})(\/|$)/);if(m){document.documentElement.lang=m[1];if(${JSON.stringify(RTL_LANGS)}.indexOf(m[1])>-1)document.documentElement.dir="rtl";}`;
 
+// Banner copy for every enabled language; the browser picks one from the URL.
+const CONSENT_TEXTS = Object.fromEntries(
+  ENABLED_LOCALES.map(({ code }) => [code, getDictionary(code).cookieConsent]),
+);
+
 export default function RootLayout({ children }) {
   return (
     <html lang="en" data-scroll-behavior="smooth" className="h-full antialiased scroll-smooth" suppressHydrationWarning>
@@ -60,8 +67,8 @@ export default function RootLayout({ children }) {
         />
       </head>
       <body className="min-h-full flex flex-col font-sans bg-background text-foreground transition-colors duration-300">
-        {/* Same file as the portal. .htaccess caches .js for a year: bump ?v when it changes. */}
-        <Script src="/t4e-analytics.js?v=2" strategy="lazyOnload" />
+        {/* Analytics (t4e-analytics.js, same file as the portal) loads only after the visitor accepts: see ConsentBanner and lib/consent.js. Bump ?v in lib/consent.js when it changes. */}
+        <ConsentBanner texts={CONSENT_TEXTS} />
         {/* LiveAgent chat button (button 43). Its track.js also runs visitor tracking and chat invitations, so no separate Invitations snippet is needed. Vendor snippet, loaded after the page so it doesn't slow first paint. */}
         <Script id="liveagent-chat" strategy="lazyOnload">
           {`(function(d, src, c) { var t=d.scripts[d.scripts.length - 1],s=d.createElement('script');s.id='la_x2s6df8d';s.defer=true;s.src=src;s.onload=s.onreadystatechange=function(){var rs=this.readyState;if(rs&&(rs!='complete')&&(rs!='loaded')){return;}c(this);};t.parentElement.insertBefore(s,t.nextSibling);})(document,
