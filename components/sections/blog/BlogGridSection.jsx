@@ -1,6 +1,6 @@
 "use client";
 
-import React, { useState } from "react";
+import React, { useEffect, useState } from "react";
 import { useLanguage } from "@/context/LanguageContext";
 import { Search, BookOpen, Layers, Sparkles } from "lucide-react";
 import SectionCard from "@/components/layout/SectionCard";
@@ -28,6 +28,12 @@ export default function BlogGridSection({ posts }) {
   const { t, language } = useLanguage();
   const [search, setSearch] = useState("");
   const [selectedCat, setSelectedCat] = useState("all");
+  // The 404 page sends its search box here as ?q=...
+  useEffect(() => {
+    const q = new URLSearchParams(window.location.search).get("q");
+    // eslint-disable-next-line react-hooks/set-state-in-effect -- URL is only readable after hydration (static export)
+    if (q) setSearch(q);
+  }, []);
 
   const filtered = (posts || []).filter((art) => {
     const catId = art.cat || getCategoryId(art.category) || (art.type ? getCategoryId(art.type) : "");

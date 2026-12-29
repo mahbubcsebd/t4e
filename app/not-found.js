@@ -1,6 +1,6 @@
 "use client";
 
-import React from "react";
+import React, { useEffect, useState } from "react";
 import Link from "@/components/ui/AppLink";
 import Header from "@/components/layout/Header";
 import Footer from "@/components/layout/Footer";
@@ -8,9 +8,12 @@ import SectionCard from "@/components/layout/SectionCard";
 import { Button } from "@/components/ui/button";
 import { useLanguage } from "@/context/LanguageContext";
 import { useAuthModal } from "@/context/AuthModalContext";
+import { LangProviderLoader } from "@/lib/i18n/providers";
+import { NON_DEFAULT_LANGS, localePath } from "@/lib/i18n/config";
+import { Search } from "lucide-react";
 
-export default function NotFound() {
-  const { t } = useLanguage();
+function NotFoundContent() {
+  const { t, language } = useLanguage();
   const { openAuthModal } = useAuthModal();
 
   return (
@@ -37,6 +40,22 @@ export default function NotFound() {
                 {t("notFoundPage.description") || "The page you're looking for doesn't exist or has been moved. Let's get you back to building and understanding your codebase."}
               </p>
               
+              <form
+                action={localePath(language, "/blog/")}
+                method="get"
+                role="search"
+                className="relative max-w-md mx-auto mb-10"
+              >
+                <input
+                  type="search"
+                  name="q"
+                  placeholder={t("blogPage.searchPlaceholder")}
+                  aria-label={t("blogPage.searchLabel")}
+                  className="w-full ps-11 pe-5 py-3.5 rounded-xl border border-border/80 bg-white/50 text-sm focus:outline-none focus:border-primary focus:ring-4 focus:ring-primary/10 shadow-sm"
+                />
+                <Search className="w-5 h-5 text-foreground absolute start-4 top-3.5 pointer-events-none" />
+              </form>
+
               <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
                 <Button
                   onClick={() => openAuthModal("signup")}
@@ -45,7 +64,7 @@ export default function NotFound() {
                   {t("notFoundPage.ctaPrimary") || "Analyze a project"}
                 </Button>
                 <Button asChild variant="outline" className="min-w-[220px] h-12 bg-card hover:bg-muted border-border text-[15px] font-medium transition-all hover:border-primary/30">
-                  <Link href="/">
+                  <Link href={localePath(language, "/")}>
                     {t("notFoundPage.ctaSecondary") || "Return home"}
                   </Link>
                 </Button>
@@ -56,5 +75,23 @@ export default function NotFound() {
       </main>
       <Footer />
     </div>
+  );
+}
+
+// 404.html is one static file for every address. The page starts in English, then
+// switches to the language in the address (/es/oops/ -> Spanish).
+export default function NotFound() {
+  const [lang, setLang] = useState(null);
+
+  useEffect(() => {
+    const m = window.location.pathname.match(new RegExp(`^/(${NON_DEFAULT_LANGS.join("|")})(/|$)`));
+    // eslint-disable-next-line react-hooks/set-state-in-effect -- address is only readable after hydration (static export)
+    if (m) setLang(m[1]);
+  }, []);
+
+  return (
+    <LangProviderLoader lang={lang}>
+      <NotFoundContent />
+    </LangProviderLoader>
   );
 }
