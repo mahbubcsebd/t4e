@@ -1,8 +1,8 @@
 ---
 title: '手順ガイド：Rocket.newのアプリをThink4Everへ移行する方法'
-seoTitle: "Rocket.newは終了しました：アプリをThink4Everへ移行する方法"
+seoTitle: 'Rocket.newのサービス終了：アプリをThink4Everへ移行する方法'
 date: '2026-12-03'
-description: "Rocket.newは2026年12月31日に終了しました。保存したコードをThink4Everへ移し、HTTPSで公開し、Supabaseのデータを保ったまま、変更・テスト・実行できます。"
+description: 'Rocket.newは2026年12月31日に終了します。Rocket.newのコードをエクスポートし、既存のSupabaseデータを維持したままThink4Ever上でHTTPS公開して、アプリの変更・テスト・運用を継続する手順を詳しく解説します。'
 author: 'Sunil'
 category: 'マイグレーション'
 readTime: '約10分'
@@ -12,7 +12,7 @@ hideThumbnail: true
 <section>
 <h2 class="text-2xl font-bold text-gray-900 mb-4">概要</h2>
 
-<p class="mt-4">Rocket.newは2026年12月31日に終了しました。利用者にはその日までにコードとデータをダウンロードするよう求め、新規プランの販売も停止していました（<a href="https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">TechCrunch</a>）。Rocket上でアプリがオンラインのまま残るとは考えないでください。Rocketでアプリを作った場合、新しい置き場所が必要です。</p>
+<p class="mt-4">Rocket.newは2026年12月31日にサービスを終了します。Rocketはユーザーに対し、それまでにコードとデータをダウンロードするよう案内しており、新規プランの販売も停止しています（<a href="https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">TechCrunch</a>）。12月31日以降もRocket上でアプリが公開され続けるとは考えないでください。Rocket上でアプリを構築した場合は、それまでに新しい移行先が必要です。</p>
 
 <p class="mt-4">Think4Everはお手元の既存のコードをそのまま取り込み、通常1〜2分で再びオンライン公開できます。一から生成し直す必要はありません：<strong>コードを取り込んでPublishを押すだけで、HTTPS付きの新しいアドレスでアプリが稼働します。</strong> アプリのデータがSupabaseにある場合は、あなた自身のSupabaseプロジェクト内にデータを残したまま、そのまま同じデータで動作し続けます。</p>
 
@@ -28,7 +28,7 @@ hideThumbnail: true
 
 <p class="mt-4">3つのパスはいずれも同じゴールに到達します。オンラインで稼働し、1つのウィンドウから変更・テスト・停止・起動をすべて行えるアプリです。その操作手順は3つのパスの後にまとめて解説します。</p>
 
-<p class="mt-4"><strong>Rocketは終了しました。</strong> コードを保存してあれば、今でもアプリを移行できます。なお、Think4EverはRocketとは提携関係にありません。本ガイドはRocketで開発された方がアプリを継続運用できるよう支援するために執筆しました。</p>
+<p class="mt-4"><strong>最終週まで待たないでください。</strong> 移行作業を後で行うとしても、今すぐRocketからコードをエクスポートしておきましょう。なお、Think4EverはRocketとは提携関係にありません。本ガイドはRocketで開発された方がアプリを継続運用できるよう支援するために執筆しました。</p>
 </section>
 
 <section>
@@ -41,7 +41,7 @@ hideThumbnail: true
 <li>RocketでGitHub連携をオンにしていた場合の<strong>GitHubリポジトリ</strong>（パブリック・プライベート両方に対応）</li>
 </ul>
 
-<p class="mt-4">Rocketの終了前に保存したZIPまたはGitHubリポジトリを使ってください。可能であればGitHub連携をご利用ください。Rocketから出力したZIPにはデータベース設定の一部が欠けている場合があり、またアップロードできるファイル形式は.zipである必要があります。不足点がある場合はThink4Everが何が足りないかを知らせ、修正可能な場合は対処法も案内します。なおRocketでは、コードのダウンロードとGitHub連携は有料プランの機能です。Rocketの無料プランでエクスポートできない場合は、<strong>パス3</strong>に沿ってアプリの概要を説明してください。</p>
+<p class="mt-4">12月31日までに、いずれかの方法でコードを取り出してください。可能であればGitHub連携をご利用ください。Rocketから出力したZIPにはデータベース設定の一部が欠けている場合があり、またアップロードできるファイル形式は.zipである必要があります。不足点がある場合はThink4Everが何が足りないかを知らせ、修正可能な場合は対処法も案内します。なおRocketでは、コードのダウンロードとGitHub連携は有料プランの機能です。Rocketの無料プランでエクスポートできない場合は、<strong>パス3</strong>に沿ってアプリの概要を説明してください。</p>
 
 <p class="mt-4">アプリでSupabaseを利用している場合、データベースから何もエクスポートする必要はありません。データベース、ユーザー、ファイルはすでにあなた自身のSupabaseプロジェクト内に存在するため、Think4Everから再接続するだけでそのまま利用できます。</p>
 
@@ -434,13 +434,13 @@ hideThumbnail: true
 <div class="space-y-4 mt-6">
 <details class="group border border-gray-200 rounded-lg bg-white overflow-hidden">
 <summary class="flex justify-between items-center font-medium cursor-pointer list-none p-4 text-gray-900 hover:bg-gray-50 transition-colors">
-<span>コードを保存しましたか？</span>
+<span>今すぐエクスポートしてください。</span>
 <span class="transition group-open:rotate-180">
 <svg fill="none" height="24" shape-rendering="geometricPrecision" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24" width="24"><path d="M6 9l6 6 6-6"></path></svg>
 </span>
 </summary>
 <div class="p-4 text-gray-600 border-t border-gray-100">
-<p>Rocketは終了前に、利用者へコードとデータのダウンロードを求めていました。ZIPまたはGitHubリポジトリを保存してあれば、それを使ってください。なければ、代わりにアプリの内容を説明してください（パス3）。</p>
+<p>Rocketはユーザーに対し、12月31日までにコードとデータをダウンロードするよう案内しています。実際の移行が後になっても、コードだけは今すぐ取り出しておきましょう。</p>
 </div>
 </details>
 
@@ -476,7 +476,7 @@ hideThumbnail: true
 </span>
 </summary>
 <div class="p-4 text-gray-600 border-t border-gray-100">
-<p>いいえ。Rocketは2026年12月31日に終了しました。このガイドは、その利用者がアプリを移行できるよう書いたものです。</p>
+<p>いいえ。Rocketが2026年12月31日での終了を発表したことを受け、同サービスの開発者がアプリを移行できるよう支援するため本ガイドを作成しました。</p>
 </div>
 </details>
 
@@ -566,7 +566,7 @@ hideThumbnail: true
 
 </div>
 
-<p class="mt-8 text-gray-600"><strong>アプリを移行する準備はできましたか？</strong> <a href="/ja/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">think4ever.com</a>から無料で始め、<strong>Analyze existing code</strong>、Rocketのアプリを持ち込んでください。</p>
+<p class="mt-8 text-gray-600"><strong>アプリを移行する準備はできましたか？</strong> <a href="/ja/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">think4ever.com</a>から無料で始め、<strong>Analyze existing code</strong>を選んで12月31日までにRocketアプリを移行しましょう。</p>
 </section>
 
 <section data-faq>
@@ -574,13 +574,13 @@ hideThumbnail: true
 <div class="space-y-4">
 <details class="group border border-gray-200 rounded-lg bg-white overflow-hidden">
 <summary class="flex justify-between items-center font-medium cursor-pointer list-none p-4 text-gray-900 hover:bg-gray-50 transition-colors">
-<span>Rocket.newは終了しました。今できることは？</span>
+<span>Rocket.newはいつ終了しますか？それまでにできることは何ですか？</span>
 <span class="transition group-open:rotate-180">
 <svg fill="none" height="24" shape-rendering="geometricPrecision" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24" width="24"><path d="M6 9l6 6 6-6"></path></svg>
 </span>
 </summary>
 <div class="p-4 text-gray-600 border-t border-gray-100">
-<p>Rocket.newは2026年12月31日に終了しました。利用者にはその日までにコードとデータをダウンロードするよう求め、新規プランの販売も停止していました。コードを保存してあればアプリをThink4Everへ移行できます。なければアプリの内容を説明してください（パス3）。</p>
+<p>Rocket.newは2026年12月31日に終了します。Rocketはユーザーに対し、それまでにコードとデータをダウンロードするよう案内しており、新規プランの販売も停止しています。12月31日まではコードのエクスポートが可能ですが、それ以降もRocket上でアプリが公開され続けるとは考えないでください。</p>
 </div>
 </details>
 <details class="group border border-gray-200 rounded-lg bg-white overflow-hidden">

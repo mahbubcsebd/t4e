@@ -1,9 +1,9 @@
 ---
 title: 'कैसे करें: अपना Rocket.new ऐप Think4Ever पर ले जाएँ'
-seoTitle: "Rocket.new बंद हो गया: ऐप Think4Ever पर ले जाएँ"
+seoTitle: "Rocket.new बंद हो रहा है: ऐप Think4Ever पर ले जाएँ"
 date: '2026-12-03'
-description: "Rocket.new 31 दिसंबर 2026 को बंद हो गया। सहेजा हुआ कोड Think4Ever पर लाएँ, HTTPS के साथ प्रकाशित करें, Supabase डेटा रखें, फिर ऐप बदलें, जाँचें और चलाएँ।"
-seoDescription: "Rocket.new 31 दिसंबर 2026 को बंद हो गया। सहेजा हुआ कोड Think4Ever पर लाएँ, HTTPS के साथ प्रकाशित करें, Supabase डेटा रखें, फिर ऐप बदलें, जाँचें और चलाएँ।"
+description: 'Rocket.new 31 दिसंबर 2026 को बंद हो रहा है। अपना Rocket.new कोड एक्सपोर्ट करें, उसे HTTPS के साथ Think4Ever पर पब्लिश करें, अपना Supabase डेटा बनाए रखें, फिर ऐप बदलें, टेस्ट करें और चलाएँ।'
+seoDescription: "Rocket.new 31 दिसंबर 2026 को बंद हो रहा है। अपना कोड एक्सपोर्ट करें, Think4Ever पर HTTPS के साथ पब्लिश करें और अपना Supabase डेटा बनाए रखें।"
 author: 'Sunil'
 category: 'माइग्रेशन'
 readTime: '10 मिनट का पठन'
@@ -13,7 +13,7 @@ hideThumbnail: true
 <section>
 <h2 class="text-2xl font-bold text-gray-900 mb-4">अवलोकन</h2>
 
-<p class="mt-4">Rocket.new 31 दिसंबर 2026 को बंद हो गया। उसने उपयोगकर्ताओं से उस तारीख से पहले कोड और डेटा डाउनलोड करने को कहा था और नए प्लान बेचना बंद कर दिया था (<a href="https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">TechCrunch</a>)। यह मानकर न चलें कि आपका ऐप Rocket पर ऑनलाइन रहेगा। अगर आपने Rocket पर ऐप बनाया है, तो उसे अब नए ठिकाने की ज़रूरत है।</p>
+<p class="mt-4">Rocket.new 31 दिसंबर 2026 को बंद हो रहा है। उसने अपने उपयोगकर्ताओं से इस तारीख से पहले अपना कोड और डेटा डाउनलोड करने को कहा है और नए प्लान बेचना बंद कर दिया है (<a href="https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">TechCrunch</a>)। 31 दिसंबर के बाद आपका ऐप Rocket पर ऑनलाइन रहेगा, इस पर भरोसा न करें। अगर आपने Rocket पर ऐप बनाया है, तो उससे पहले उसे नया घर चाहिए।</p>
 
 <p class="mt-4">Think4Ever आपका पहले से मौजूद कोड लेकर उसे वापस ऑनलाइन कर देता है, आम तौर पर एक से दो मिनट में। कुछ भी शुरू से दोबारा नहीं बनता: <strong>आप अपना कोड लाते हैं, Publish दबाते हैं, और आपका ऐप अपने नए पते पर HTTPS के साथ चलता है</strong>। अगर आपका ऐप अपना डेटा Supabase में रखता है, तो वह आपके अपने Supabase प्रोजेक्ट में ही रहता है और उसी डेटा के साथ काम करता रहता है।</p>
 
@@ -29,7 +29,7 @@ hideThumbnail: true
 
 <p class="mt-4">तीनों रास्ते एक ही जगह खत्म होते हैं: एक ऑनलाइन ऐप जिसे आप एक ही विंडो से बदल, टेस्ट, रोक और शुरू कर सकते हैं। वह हिस्सा तीनों रास्तों के बाद एक बार बताया गया है।</p>
 
-<p class="mt-4"><strong>Rocket बंद हो गया है।</strong> अगर आपने अपना कोड सहेज लिया था, तो आप अब भी ऐप को ले जा सकते हैं। Think4Ever, Rocket से संबद्ध नहीं है; हमने यह गाइड Rocket बिल्डरों को उनके ऐप चालू रखने में मदद करने के लिए लिखी है।</p>
+<p class="mt-4"><strong>आखिरी हफ़्ते का इंतज़ार न करें।</strong> अपना कोड अभी Rocket से एक्सपोर्ट कर लें, भले ही उसे बाद में ले जाएँ। Think4Ever, Rocket से संबद्ध नहीं है; हमने यह गाइड Rocket बिल्डरों को उनके ऐप चालू रखने में मदद करने के लिए लिखी है।</p>
 </section>
 
 <section>
@@ -42,7 +42,7 @@ hideThumbnail: true
 <li>एक <strong>GitHub रिपॉजिटरी</strong>, अगर आपने Rocket में GitHub सिंक चालू किया था। सार्वजनिक और निजी, दोनों रिपॉजिटरी चलती हैं।</li>
 </ul>
 
-<p class="mt-4">Rocket बंद होने से पहले आपने जो ZIP या GitHub रेपो सहेजा था, उसका इस्तेमाल करें। हो सके तो GitHub सिंक इस्तेमाल करें: Rocket की ZIP में डेटाबेस सेटअप का कुछ हिस्सा छूट सकता है, और आपकी अपलोड की फ़ाइल .zip ही होनी चाहिए। अगर कुछ गायब है, तो Think4Ever बताता है कि क्या, और जब ठीक हो सके तो कैसे ठीक करें यह भी सुझाता है। Rocket पर कोड डाउनलोड और GitHub सिंक पेड-प्लान के फ़ीचर हैं। अगर आप Rocket के मुफ़्त प्लान पर थे और एक्सपोर्ट नहीं कर सकते, तो <strong>रास्ता 3</strong> अपनाएँ और अपने ऐप का वर्णन करें।</p>
+<p class="mt-4">31 दिसंबर से पहले इनमें से कोई एक इस्तेमाल करें। हो सके तो GitHub सिंक इस्तेमाल करें: Rocket की ZIP में डेटाबेस सेटअप का कुछ हिस्सा छूट सकता है, और आपकी अपलोड की फ़ाइल .zip ही होनी चाहिए। अगर कुछ गायब है, तो Think4Ever बताता है कि क्या, और जब ठीक हो सके तो कैसे ठीक करें यह भी सुझाता है। Rocket पर कोड डाउनलोड और GitHub सिंक पेड-प्लान के फ़ीचर हैं। अगर आप Rocket के मुफ़्त प्लान पर थे और एक्सपोर्ट नहीं कर सकते, तो <strong>रास्ता 3</strong> अपनाएँ और अपने ऐप का वर्णन करें।</p>
 
 <p class="mt-4">अगर आपका ऐप Supabase इस्तेमाल करता है, तो डेटाबेस से कुछ एक्सपोर्ट नहीं करना है। डेटाबेस, आपके यूज़र और आपकी फ़ाइलें पहले से आपके अपने Supabase प्रोजेक्ट में हैं, और ऐप Think4Ever से उससे फिर जुड़ जाता है।</p>
 
@@ -435,13 +435,13 @@ hideThumbnail: true
 <div class="space-y-4 mt-6">
 <details class="group border border-gray-200 rounded-lg bg-white overflow-hidden">
 <summary class="flex justify-between items-center font-medium cursor-pointer list-none p-4 text-gray-900 hover:bg-gray-50 transition-colors">
-<span>क्या आपने अपना कोड सहेजा था?</span>
+<span>अभी एक्सपोर्ट करें।</span>
 <span class="transition group-open:rotate-180">
 <svg fill="none" height="24" shape-rendering="geometricPrecision" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24" width="24"><path d="M6 9l6 6 6-6"></path></svg>
 </span>
 </summary>
 <div class="p-4 text-gray-600 border-t border-gray-100">
-<p>Rocket ने बंद होने से पहले उपयोगकर्ताओं से कोड और डेटा डाउनलोड करने को कहा था। अगर आपने ZIP या GitHub रेपो सहेजा है, तो उसका इस्तेमाल करें। नहीं तो अपने ऐप का वर्णन करें (रास्ता 3)।</p>
+<p>Rocket ने अपने उपयोगकर्ताओं से 31 दिसंबर से पहले अपना कोड और डेटा डाउनलोड करने को कहा है। अपना कोड अभी निकाल लें, भले ही उसे बाद में ले जाएँ।</p>
 </div>
 </details>
 
@@ -477,7 +477,7 @@ hideThumbnail: true
 </span>
 </summary>
 <div class="p-4 text-gray-600 border-t border-gray-100">
-<p>नहीं। Rocket 31 दिसंबर 2026 को बंद हो गया, और हमने यह गाइड उसके उपयोगकर्ताओं को ऐप ले जाने में मदद के लिए लिखी है।</p>
+<p>नहीं। Rocket ने घोषणा की है कि वह 31 दिसंबर 2026 को बंद हो जाएगा, और हमने यह गाइड उसके बिल्डरों को उनके ऐप ले जाने में मदद करने के लिए लिखी है।</p>
 </div>
 </details>
 
@@ -567,7 +567,7 @@ hideThumbnail: true
 
 </div>
 
-<p class="mt-8 text-gray-600"><strong>अपना ऐप ले जाने को तैयार हैं?</strong> <a href="/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">think4ever.com</a> पर मुफ़्त शुरू करें, <strong>Analyze existing code</strong> और अपना Rocket ऐप ले आएँ।</p>
+<p class="mt-8 text-gray-600"><strong>अपना ऐप ले जाने को तैयार हैं?</strong> <a href="/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">think4ever.com</a> पर मुफ़्त शुरू करें, <strong>Analyze existing code</strong> चुनें, और 31 दिसंबर से पहले अपना Rocket ऐप ले आएँ।</p>
 </section>
 
 <section data-faq>
@@ -575,13 +575,13 @@ hideThumbnail: true
 <div class="space-y-4">
 <details class="group border border-gray-200 rounded-lg bg-white overflow-hidden">
 <summary class="flex justify-between items-center font-medium cursor-pointer list-none p-4 text-gray-900 hover:bg-gray-50 transition-colors">
-<span>Rocket.new बंद हो गया है। मैं अब भी क्या कर सकता हूँ?</span>
+<span>Rocket.new कब बंद हो रहा है, और मैं अब भी क्या कर सकता हूँ?</span>
 <span class="transition group-open:rotate-180">
 <svg fill="none" height="24" shape-rendering="geometricPrecision" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24" width="24"><path d="M6 9l6 6 6-6"></path></svg>
 </span>
 </summary>
 <div class="p-4 text-gray-600 border-t border-gray-100">
-<p>Rocket.new 31 दिसंबर 2026 को बंद हो गया। उसने उपयोगकर्ताओं से उस तारीख से पहले कोड और डेटा डाउनलोड करने को कहा था और नए प्लान बेचना बंद कर दिया था। अगर आपने कोड सहेजा है, तो ऐप Think4Ever पर ले जा सकते हैं; नहीं तो ऐप का वर्णन करें (रास्ता 3)।</p>
+<p>Rocket.new 31 दिसंबर 2026 को बंद हो रहा है। उसने अपने उपयोगकर्ताओं से इस तारीख से पहले अपना कोड और डेटा डाउनलोड करने को कहा है और नए प्लान बेचना बंद कर दिया है। 31 दिसंबर तक आप अपना कोड एक्सपोर्ट कर सकते हैं; उसके बाद आपका ऐप Rocket पर ऑनलाइन रहेगा, इस पर भरोसा न करें।</p>
 </div>
 </details>
 <details class="group border border-gray-200 rounded-lg bg-white overflow-hidden">

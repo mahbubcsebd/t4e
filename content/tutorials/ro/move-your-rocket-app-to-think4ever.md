@@ -1,9 +1,9 @@
 ---
 title: 'Cum să vă mutați aplicația Rocket.new în Think4Ever'
-seoTitle: "Rocket.new s-a închis: mutați-vă aplicația în Think4Ever"
+seoTitle: "Rocket.new se închide: mutați-vă aplicația în Think4Ever"
 date: '2026-12-03'
-description: "Rocket.new s-a închis pe 31 decembrie 2026. Mutați codul salvat în Think4Ever, publicați cu HTTPS și păstrați datele din Supabase."
-seoDescription: "Rocket.new s-a închis pe 31 decembrie 2026. Mutați codul salvat în Think4Ever, publicați cu HTTPS și păstrați datele din Supabase."
+description: 'Rocket.new se închide pe 31 decembrie 2026. Exportați codul din Rocket.new, publicați-l în Think4Ever cu HTTPS, păstrați datele din Supabase, apoi modificați, testați și rulați aplicația.'
+seoDescription: "Rocket.new se închide pe 31 decembrie 2026. Exportați codul, publicați-l în Think4Ever cu HTTPS, păstrați datele Supabase și dezvoltați mai departe."
 author: 'Sunil'
 category: "Migrare"
 readTime: "10 min de citit"
@@ -13,7 +13,7 @@ hideThumbnail: true
 <section>
 <h2 class="text-2xl font-bold text-gray-900 mb-4">Prezentare generală</h2>
 
-<p class="mt-4">Rocket.new s-a închis pe 31 decembrie 2026. Le ceruse utilizatorilor să descarce codul și datele înainte de acea dată și nu mai vindea planuri noi (<a href="https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">TechCrunch</a>). Nu vă bazați pe faptul că aplicația dvs. rămâne online pe Rocket. Dacă ați construit o aplicație pe Rocket, ea are nevoie de o nouă casă.</p>
+<p class="mt-4">Rocket.new se închide pe 31 decembrie 2026. Rocket le-a cerut utilizatorilor să-și descarce codul și datele înainte de această dată și nu mai vinde planuri noi (<a href="https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">TechCrunch</a>). Nu contați pe faptul că aplicația dumneavoastră va rămâne online pe Rocket după 31 decembrie. Dacă ați construit o aplicație pe Rocket, ea are nevoie de o nouă casă înainte de această dată.</p>
 
 <p class="mt-4">Think4Ever preia codul pe care îl aveți deja și îl pune din nou online, de obicei în unu-două minute. Nimic nu se regenerează de la zero: <strong>aduceți codul, apăsați Publish, iar aplicația rulează la noua adresă, cu HTTPS</strong>. Dacă aplicația își ține datele în Supabase, acestea rămân în propriul proiect Supabase și continuă să funcționeze cu aceleași date.</p>
 
@@ -29,7 +29,7 @@ hideThumbnail: true
 
 <p class="mt-4">Toate cele trei căi se termină în același loc: o aplicație online pe care o puteți modifica, testa, opri și porni dintr-o singură fereastră. Această parte este descrisă o singură dată, după cele trei căi.</p>
 
-<p class="mt-4"><strong>Rocket s-a închis.</strong> Dacă v-ați salvat codul, puteți încă să vă mutați aplicația. Think4Ever nu este afiliat cu Rocket; am scris acest ghid pentru a-i ajuta pe constructorii din Rocket să-și păstreze aplicațiile în funcțiune.</p>
+<p class="mt-4"><strong>Nu așteptați ultima săptămână.</strong> Exportați-vă acum codul din Rocket, chiar dacă îl mutați mai târziu. Think4Ever nu este afiliat cu Rocket; am scris acest ghid pentru a-i ajuta pe constructorii din Rocket să-și păstreze aplicațiile în funcțiune.</p>
 </section>
 
 <section>
@@ -42,7 +42,7 @@ hideThumbnail: true
 <li><strong>Un depozit GitHub</strong>, dacă ați activat sincronizarea GitHub în Rocket. Funcționează atât un depozit public, cât și unul privat.</li>
 </ul>
 
-<p class="mt-4">Folosiți ZIP-ul sau depozitul GitHub salvat înainte ca Rocket să se închidă. Dacă puteți, folosiți sincronizarea GitHub: un ZIP din Rocket poate omite o parte din configurarea bazei de date, iar fișierul încărcat trebuie să fie .zip. Dacă lipsește ceva, Think4Ever spune ce și, când se poate remedia, sugerează cum. În Rocket, descărcarea codului și sincronizarea GitHub sunt funcții ale planurilor plătite. Dacă ați fost în planul gratuit al Rocket și nu puteți exporta, urmați <strong>Calea 3</strong> și descrieți-vă aplicația.</p>
+<p class="mt-4">Folosiți una dintre ele înainte de 31 decembrie. Dacă puteți, folosiți sincronizarea GitHub: un ZIP din Rocket poate omite o parte din configurarea bazei de date, iar fișierul încărcat trebuie să fie .zip. Dacă lipsește ceva, Think4Ever spune ce și, când se poate remedia, sugerează cum. În Rocket, descărcarea codului și sincronizarea GitHub sunt funcții ale planurilor plătite. Dacă ați fost în planul gratuit al Rocket și nu puteți exporta, urmați <strong>Calea 3</strong> și descrieți-vă aplicația.</p>
 
 <p class="mt-4">Dacă aplicația folosește Supabase, nu exportați nimic din baza de date. Baza de date, utilizatorii și fișierele sunt deja în propriul proiect Supabase, iar aplicația se conectează din nou la ele din Think4Ever.</p>
 
@@ -435,13 +435,13 @@ hideThumbnail: true
 <div class="space-y-4 mt-6">
 <details class="group border border-gray-200 rounded-lg bg-white overflow-hidden">
 <summary class="flex justify-between items-center font-medium cursor-pointer list-none p-4 text-gray-900 hover:bg-gray-50 transition-colors">
-<span>V-ați salvat codul?</span>
+<span>Exportați acum.</span>
 <span class="transition group-open:rotate-180">
 <svg fill="none" height="24" shape-rendering="geometricPrecision" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24" width="24"><path d="M6 9l6 6 6-6"></path></svg>
 </span>
 </summary>
 <div class="p-4 text-gray-600 border-t border-gray-100">
-<p>Rocket le-a cerut utilizatorilor să descarce codul și datele înainte de închidere. Dacă ați salvat un ZIP sau un depozit GitHub, folosiți-l. Dacă nu, descrieți-vă aplicația (Calea 3).</p>
+<p>Rocket le-a cerut utilizatorilor să-și descarce codul și datele înainte de 31 decembrie. Scoateți-vă acum codul, chiar dacă îl mutați mai târziu.</p>
 </div>
 </details>
 
@@ -477,7 +477,7 @@ hideThumbnail: true
 </span>
 </summary>
 <div class="p-4 text-gray-600 border-t border-gray-100">
-<p>Nu. Rocket s-a închis pe 31 decembrie 2026, iar acest ghid l-am scris ca să le ajutăm utilizatorii să-și mute aplicațiile.</p>
+<p>Nu. Rocket a anunțat că se închide pe 31 decembrie 2026, iar noi am scris acest ghid pentru a-i ajuta pe constructorii ei să-și mute aplicațiile.</p>
 </div>
 </details>
 
@@ -567,7 +567,7 @@ hideThumbnail: true
 
 </div>
 
-<p class="mt-8 text-gray-600"><strong>Sunteți gata să vă mutați aplicația?</strong> Începeți gratuit la <a href="/ro/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">think4ever.com</a>, alegeți <strong>Analyze existing code</strong> și aduceți aplicația dvs. Rocket.</p>
+<p class="mt-8 text-gray-600"><strong>Sunteți gata să vă mutați aplicația?</strong> Începeți gratuit la <a href="/ro/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">think4ever.com</a>, alegeți <strong>Analyze existing code</strong> și aduceți aplicația Rocket înainte de 31 decembrie.</p>
 </section>
 
 <section data-faq>
@@ -575,13 +575,13 @@ hideThumbnail: true
 <div class="space-y-4">
 <details class="group border border-gray-200 rounded-lg bg-white overflow-hidden">
 <summary class="flex justify-between items-center font-medium cursor-pointer list-none p-4 text-gray-900 hover:bg-gray-50 transition-colors">
-<span>Rocket.new s-a închis. Ce mai pot face?</span>
+<span>Când se închide Rocket.new și ce mai pot face?</span>
 <span class="transition group-open:rotate-180">
 <svg fill="none" height="24" shape-rendering="geometricPrecision" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24" width="24"><path d="M6 9l6 6 6-6"></path></svg>
 </span>
 </summary>
 <div class="p-4 text-gray-600 border-t border-gray-100">
-<p>Rocket.new s-a închis pe 31 decembrie 2026. Le ceruse utilizatorilor să descarce codul și datele înainte de acea dată și nu mai vindea planuri noi. Dacă v-ați salvat codul, puteți muta aplicația în Think4Ever; dacă nu, descrieți-o (Calea 3).</p>
+<p>Rocket.new se închide pe 31 decembrie 2026. Rocket le-a cerut utilizatorilor să-și descarce codul și datele înainte de această dată și nu mai vinde planuri noi. Până pe 31 decembrie vă puteți exporta în continuare codul, dar nu contați pe faptul că aplicația dumneavoastră va rămâne online pe Rocket după această dată.</p>
 </div>
 </details>
 <details class="group border border-gray-200 rounded-lg bg-white overflow-hidden">

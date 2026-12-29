@@ -1,9 +1,9 @@
 ---
 title: 'Kako preseliti svoju Rocket.new aplikaciju na Think4Ever'
-seoTitle: "Rocket.new je zatvoren: preselite aplikaciju na Think4Ever"
+seoTitle: 'Rocket.new se zatvara: preselite aplikaciju na Think4Ever'
 date: '2026-12-03'
-description: "Rocket.new zatvoren je 31. prosinca 2026. Prenesite spremljeni kod na Think4Ever, objavite s HTTPS-om, zadržite podatke iz Supabasea te testirajte i pokrenite aplikaciju."
-seoDescription: "Rocket.new zatvoren je 31. prosinca 2026. Prenesite spremljeni kod na Think4Ever, objavite s HTTPS-om, zadržite podatke iz Supabasea te testirajte i pokrenite aplikaciju."
+description: 'Rocket.new se zatvara 31. prosinca 2026. Izvezite svoj kod, objavite ga na Think4Everu s HTTPS-om, zadržite Supabase podatke, a zatim aplikaciju mijenjajte, testirajte i pokrećite.'
+seoDescription: 'Rocket.new se zatvara 31. prosinca 2026. Izvezite kod, objavite ga na Think4Everu s HTTPS-om, zadržite Supabase podatke, a zatim mijenjajte i testirajte.'
 author: 'Sunil'
 category: 'Migracija'
 readTime: '10 min čitanja'
@@ -13,7 +13,7 @@ hideThumbnail: true
 <section>
 <h2 class="text-2xl font-bold text-gray-900 mb-4">Pregled</h2>
 
-<p class="mt-4">Rocket.new zatvoren je 31. prosinca 2026. Korisnike je zamolio da prije tog datuma preuzmu kod i podatke te je prestao prodavati nove planove (<a href="https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">TechCrunch</a>). Ne računajte da će vaša aplikacija ostati online na Rocketu. Ako ste aplikaciju izradili na Rocketu, treba joj novi dom.</p>
+<p class="mt-4">Rocket.new se zatvara 31. prosinca 2026. Zamolio je korisnike da prije tog datuma preuzmu svoj kod i podatke i više ne prodaje nove planove (<a href="https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">TechCrunch</a>). Ne računajte na to da će vaša aplikacija nakon 31. prosinca i dalje biti online na Rocketu. Ako ste aplikaciju izradili na Rocketu, prije toga treba joj novi dom.</p>
 
 <p class="mt-4">Think4Ever uzima kod koji već imate i vraća ga na mrežu, obično za jednu do dvije minute. Ništa se ne generira ispočetka: <strong>donesete kod, pritisnete Publish i vaša aplikacija radi na novoj adresi s HTTPS-om</strong>. Ako vaša aplikacija čuva podatke u Supabaseu, oni ostaju u vašem vlastitom Supabase projektu i aplikacija nastavlja raditi s istim podacima.</p>
 
@@ -29,7 +29,7 @@ hideThumbnail: true
 
 <p class="mt-4">Sva tri puta završavaju na istom mjestu: aplikacija je na mreži, a mijenjati je, testirati, zaustaviti i pokrenuti možete iz jednog prozora. Taj je dio opisan jednom, nakon tri puta.</p>
 
-<p class="mt-4"><strong>Rocket je zatvoren.</strong> Ako ste spremili kod, aplikaciju još uvijek možete preseliti. Think4Ever nije povezan s Rocketom; napisali smo ovaj vodič kako bismo pomogli graditeljima s Rocketa da njihove aplikacije nastave raditi.</p>
+<p class="mt-4"><strong>Ne čekajte posljednji tjedan.</strong> Izvezite svoj kod iz Rocketa odmah, čak i ako ga preselite kasnije. Think4Ever nije povezan s Rocketom; napisali smo ovaj vodič kako bismo pomogli graditeljima s Rocketa da njihove aplikacije nastave raditi.</p>
 </section>
 
 <section>
@@ -42,7 +42,7 @@ hideThumbnail: true
 <li><strong>GitHub repozitorij</strong>, ako ste u Rocketu uključili GitHub sinkronizaciju. Radi i javni i privatni repozitorij.</li>
 </ul>
 
-<p class="mt-4">Iskoristite ZIP ili GitHub repozitorij koji ste spremili prije zatvaranja Rocketa. Ako možete, koristite GitHub sinkronizaciju: ZIP iz Rocketa može propustiti dio postavki baze podataka, a datoteka koju učitavate mora biti .zip. Ako nešto nedostaje, Think4Ever kaže što, a kad se može popraviti, predlaže kako. Na Rocketu su preuzimanje koda i GitHub sinkronizacija značajke plaćenih planova. Ako ste bili na Rocketovu besplatnom planu i ne možete izvesti, slijedite <strong>Put 3</strong> i opišite svoju aplikaciju.</p>
+<p class="mt-4">Iskoristite jedno od njih prije 31. prosinca. Ako možete, koristite GitHub sinkronizaciju: ZIP iz Rocketa može propustiti dio postavki baze podataka, a datoteka koju učitavate mora biti .zip. Ako nešto nedostaje, Think4Ever kaže što, a kad se može popraviti, predlaže kako. Na Rocketu su preuzimanje koda i GitHub sinkronizacija značajke plaćenih planova. Ako ste bili na Rocketovu besplatnom planu i ne možete izvesti, slijedite <strong>Put 3</strong> i opišite svoju aplikaciju.</p>
 
 <p class="mt-4">Ako vaša aplikacija koristi Supabase, iz baze podataka ne izvozite ništa. Baza podataka, vaši korisnici i vaše datoteke već su u vašem vlastitom Supabase projektu, a aplikacija se na njega ponovno povezuje s Think4Evera.</p>
 
@@ -435,13 +435,13 @@ hideThumbnail: true
 <div class="space-y-4 mt-6">
 <details class="group border border-gray-200 rounded-lg bg-white overflow-hidden">
 <summary class="flex justify-between items-center font-medium cursor-pointer list-none p-4 text-gray-900 hover:bg-gray-50 transition-colors">
-<span>Jeste li spremili kod?</span>
+<span>Izvezite odmah.</span>
 <span class="transition group-open:rotate-180">
 <svg fill="none" height="24" shape-rendering="geometricPrecision" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24" width="24"><path d="M6 9l6 6 6-6"></path></svg>
 </span>
 </summary>
 <div class="p-4 text-gray-600 border-t border-gray-100">
-<p>Rocket je korisnike zamolio da prije zatvaranja preuzmu kod i podatke. Ako ste spremili ZIP ili GitHub repozitorij, iskoristite ga. Ako niste, opišite svoju aplikaciju (Put 3).</p>
+<p>Rocket je zamolio korisnike da prije 31. prosinca preuzmu svoj kod i podatke. Izvadite svoj kod odmah, čak i ako ga preselite kasnije.</p>
 </div>
 </details>
 
@@ -477,7 +477,7 @@ hideThumbnail: true
 </span>
 </summary>
 <div class="p-4 text-gray-600 border-t border-gray-100">
-<p>Ne. Rocket je zatvoren 31. prosinca 2026., a ovaj smo vodič napisali kako bismo njegovim korisnicima pomogli preseliti aplikacije.</p>
+<p>Ne. Rocket je najavio da se zatvara 31. prosinca 2026., a mi smo napisali ovaj vodič kako bismo pomogli njegovim graditeljima da presele svoje aplikacije.</p>
 </div>
 </details>
 
@@ -567,7 +567,7 @@ hideThumbnail: true
 
 </div>
 
-<p class="mt-8 text-gray-600"><strong>Spremni preseliti svoju aplikaciju?</strong> Počnite besplatno na <a href="/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">think4ever.com</a>, odaberite <strong>Analyze existing code</strong> i dovedite svoju Rocket aplikaciju.</p>
+<p class="mt-8 text-gray-600"><strong>Spremni preseliti svoju aplikaciju?</strong> Počnite besplatno na <a href="/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">think4ever.com</a>, odaberite <strong>Analyze existing code</strong> i prenesite svoju Rocket aplikaciju prije 31. prosinca.</p>
 </section>
 
 <section data-faq>
@@ -575,13 +575,13 @@ hideThumbnail: true
 <div class="space-y-4">
 <details class="group border border-gray-200 rounded-lg bg-white overflow-hidden">
 <summary class="flex justify-between items-center font-medium cursor-pointer list-none p-4 text-gray-900 hover:bg-gray-50 transition-colors">
-<span>Rocket.new je zatvoren. Što još mogu učiniti?</span>
+<span>Kad se Rocket.new zatvara i što još mogu učiniti?</span>
 <span class="transition group-open:rotate-180">
 <svg fill="none" height="24" shape-rendering="geometricPrecision" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24" width="24"><path d="M6 9l6 6 6-6"></path></svg>
 </span>
 </summary>
 <div class="p-4 text-gray-600 border-t border-gray-100">
-<p>Rocket.new zatvoren je 31. prosinca 2026. Korisnike je zamolio da prije tog datuma preuzmu kod i podatke te je prestao prodavati nove planove. Ako ste spremili kod, aplikaciju možete preseliti na Think4Ever; ako niste, opišite je (Put 3).</p>
+<p>Rocket.new se zatvara 31. prosinca 2026. Zamolio je korisnike da prije tog datuma preuzmu svoj kod i podatke i više ne prodaje nove planove. Do 31. prosinca još možete izvesti svoj kod, ali ne računajte na to da će vaša aplikacija nakon toga i dalje biti online na Rocketu.</p>
 </div>
 </details>
 <details class="group border border-gray-200 rounded-lg bg-white overflow-hidden">

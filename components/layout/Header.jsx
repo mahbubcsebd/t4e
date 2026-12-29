@@ -350,7 +350,7 @@ export default function Header() {
       ),
       desc: t(
         'nav.tutorialsMenu.moveRocketApp.desc',
-        'Bring your saved Rocket code and publish it on Think4Ever',
+        'Bring your Rocket code and publish it by 2026-12-31',
       ),
       highlightWord: 'Rocket',
       href: '/tutorials/move-your-rocket-app-to-think4ever/',

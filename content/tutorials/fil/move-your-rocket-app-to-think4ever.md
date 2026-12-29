@@ -1,9 +1,9 @@
 ---
 title: "Paano: Ilipat ang Rocket.new App Mo sa Think4Ever"
-seoTitle: "Nagsara na ang Rocket.new: Ilipat ang App Mo sa Think4Ever"
+seoTitle: "Magsasara ang Rocket.new: Ilipat ang App Mo sa Think4Ever"
 date: '2026-12-03'
-description: "Nagsara ang Rocket.new noong Disyembre 31, 2026. Dalhin ang na-save mong code sa Think4Ever, i-publish gamit ang HTTPS, at itago ang Supabase data."
-seoDescription: "Nagsara ang Rocket.new noong Disyembre 31, 2026. Dalhin ang na-save mong code sa Think4Ever, i-publish gamit ang HTTPS, at itago ang Supabase data."
+description: "Magsasara ang Rocket.new sa Dis 31, 2026. I-export ang Rocket.new code mo, i-publish ito sa Think4Ever na may HTTPS, panatilihin ang Supabase data mo, saka baguhin, subukan at patakbuhin ang app."
+seoDescription: "Magsasara ang Rocket.new sa Dis 31, 2026. I-export ang code mo, i-publish sa Think4Ever na may HTTPS at panatilihin ang Supabase data mo."
 author: 'Sunil'
 category: "Migrasyon"
 readTime: "10 min na pagbabasa"
@@ -13,7 +13,7 @@ hideThumbnail: true
 <section>
 <h2 class="text-2xl font-bold text-gray-900 mb-4">Pangkalahatang-tanaw</h2>
 
-<p class="mt-4">Nagsara ang Rocket.new noong Disyembre 31, 2026. Hiniling nito sa mga user na i-download ang code at data nila bago ang petsang iyon, at huminto ito sa pagbebenta ng bagong plan (<a href="https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">TechCrunch</a>). Huwag umasa na mananatiling online ang app mo sa Rocket. Kung gumawa ka ng app sa Rocket, kailangan nito ng bagong tahanan.</p>
+<p class="mt-4">Magsasara ang Rocket.new sa Disyembre 31, 2026. Hiniling nito sa mga user na i-download ang kanilang code at data bago ang petsang iyon, at hindi na ito nagbebenta ng mga bagong plan (<a href="https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">TechCrunch</a>). Huwag umasa na mananatiling online ang app mo sa Rocket pagkalipas ng Disyembre 31. Kung gumawa ka ng app sa Rocket, kailangan nito ng bagong tahanan bago iyon.</p>
 
 <p class="mt-4">Kinukuha ng Think4Ever ang code na mayroon ka na at ibinabalik itong online, kadalasan sa loob ng isa hanggang dalawang minuto. Walang muling binubuo mula sa simula: <strong>dadalhin mo ang code mo, pipindutin ang Publish, at tatakbo ang app mo sa bago nitong address na may HTTPS</strong>. Kung nag-iimbak ng data ang app mo sa Supabase, mananatili ito sa sarili mong Supabase project at patuloy na gagana sa parehong data.</p>
 
@@ -29,7 +29,7 @@ hideThumbnail: true
 
 <p class="mt-4">Sa iisang lugar nagtatapos ang tatlong path: app na online at maaari mong baguhin, subukan, itigil at simulan mula sa iisang window. Isang beses lang inilalarawan ang bahaging iyon, pagkatapos ng tatlong path.</p>
 
-<p class="mt-4"><strong>Nagsara na ang Rocket.</strong> Kung na-save mo ang code mo, maililipat mo pa rin ang app mo. Hindi kaugnay ng Rocket ang Think4Ever; isinulat namin ang gabay na ito para tulungan ang mga Rocket builder na panatilihing tumatakbo ang mga app nila.</p>
+<p class="mt-4"><strong>Huwag nang hintayin ang huling linggo.</strong> I-export ang code mo mula sa Rocket ngayon, kahit ilipat mo ito mamaya. Hindi kaugnay ng Rocket ang Think4Ever; isinulat namin ang gabay na ito para tulungan ang mga Rocket builder na panatilihing tumatakbo ang mga app nila.</p>
 </section>
 
 <section>
@@ -42,7 +42,7 @@ hideThumbnail: true
 <li><strong>GitHub repository</strong>, kung binuksan mo ang GitHub sync sa Rocket. Gumagana ang pampubliko o pribadong repository.</li>
 </ul>
 
-<p class="mt-4">Gamitin ang ZIP o GitHub repo na na-save mo bago nagsara ang Rocket. Kung kaya, gamitin ang GitHub sync: maaaring kulang ang ZIP mula sa Rocket sa bahagi ng database setup, at dapat .zip ang file na ia-upload mo. Kung may kulang, sasabihin ng Think4Ever kung ano at, kapag maaayos, magmumungkahi kung paano. Sa Rocket, mga feature ng bayad na plan ang pag-download ng code at GitHub sync. Kung nasa libreng plan ka ng Rocket at hindi makapag-export, sundan ang <strong>Path 3</strong> at ilarawan na lang ang app mo.</p>
+<p class="mt-4">Gamitin ang alinman sa dalawa bago mag-Disyembre 31. Kung kaya, gamitin ang GitHub sync: maaaring kulang ang ZIP mula sa Rocket sa bahagi ng database setup, at dapat .zip ang file na ia-upload mo. Kung may kulang, sasabihin ng Think4Ever kung ano at, kapag maaayos, magmumungkahi kung paano. Sa Rocket, mga feature ng bayad na plan ang pag-download ng code at GitHub sync. Kung nasa libreng plan ka ng Rocket at hindi makapag-export, sundan ang <strong>Path 3</strong> at ilarawan na lang ang app mo.</p>
 
 <p class="mt-4">Kung gumagamit ng Supabase ang app mo, wala kang ie-export mula sa database. Nasa sarili mo nang Supabase project ang database, mga user at mga file mo, at muling kumokonekta rito ang app mula sa Think4Ever.</p>
 
@@ -435,13 +435,13 @@ hideThumbnail: true
 <div class="space-y-4 mt-6">
 <details class="group border border-gray-200 rounded-lg bg-white overflow-hidden">
 <summary class="flex justify-between items-center font-medium cursor-pointer list-none p-4 text-gray-900 hover:bg-gray-50 transition-colors">
-<span>Na-save mo ba ang code mo?</span>
+<span>Mag-export na ngayon.</span>
 <span class="transition group-open:rotate-180">
 <svg fill="none" height="24" shape-rendering="geometricPrecision" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24" width="24"><path d="M6 9l6 6 6-6"></path></svg>
 </span>
 </summary>
 <div class="p-4 text-gray-600 border-t border-gray-100">
-<p>Hiniling ng Rocket sa mga user nito na i-download ang code at data bago ito magsara. Kung may na-save kang ZIP o GitHub repo, gamitin ito. Kung wala, ilarawan na lang ang app mo (Path 3).</p>
+<p>Hiniling ng Rocket sa mga user na i-download ang kanilang code at data bago mag-Disyembre 31. Ilabas na ang code mo ngayon, kahit ilipat mo ito mamaya.</p>
 </div>
 </details>
 
@@ -477,7 +477,7 @@ hideThumbnail: true
 </span>
 </summary>
 <div class="p-4 text-gray-600 border-t border-gray-100">
-<p>Hindi. Nagsara ang Rocket noong Disyembre 31, 2026, at isinulat namin ang gabay na ito para tulungan ang mga user nito na ilipat ang kanilang app.</p>
+<p>Hindi. Inanunsyo ng Rocket na magsasara ito sa Disyembre 31, 2026, at isinulat namin ang gabay na ito para tulungan ang mga builder nito na ilipat ang mga app nila.</p>
 </div>
 </details>
 
@@ -567,7 +567,7 @@ hideThumbnail: true
 
 </div>
 
-<p class="mt-8 text-gray-600"><strong>Handa nang ilipat ang app mo?</strong> Magsimula nang libre sa <a href="/fil/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">think4ever.com</a>, piliin ang <strong>Analyze existing code</strong>, at dalhin ang Rocket app mo.</p>
+<p class="mt-8 text-gray-600"><strong>Handa nang ilipat ang app mo?</strong> Magsimula nang libre sa <a href="/fil/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">think4ever.com</a>, piliin ang <strong>Analyze existing code</strong>, at dalhin ang Rocket app mo bago ang Disyembre 31.</p>
 </section>
 
 <section data-faq>
@@ -575,13 +575,13 @@ hideThumbnail: true
 <div class="space-y-4">
 <details class="group border border-gray-200 rounded-lg bg-white overflow-hidden">
 <summary class="flex justify-between items-center font-medium cursor-pointer list-none p-4 text-gray-900 hover:bg-gray-50 transition-colors">
-<span>Nagsara na ang Rocket.new. Ano pa ang magagawa ko?</span>
+<span>Kailan magsasara ang Rocket.new, at ano pa ang magagawa ko?</span>
 <span class="transition group-open:rotate-180">
 <svg fill="none" height="24" shape-rendering="geometricPrecision" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24" width="24"><path d="M6 9l6 6 6-6"></path></svg>
 </span>
 </summary>
 <div class="p-4 text-gray-600 border-t border-gray-100">
-<p>Nagsara ang Rocket.new noong Disyembre 31, 2026. Hiniling nito sa mga user na i-download ang code at data nila bago ang petsang iyon, at huminto ito sa pagbebenta ng bagong plan. Kung na-save mo ang code mo, maililipat mo ang app sa Think4Ever; kung hindi, ilarawan ang app (Path 3).</p>
+<p>Magsasara ang Rocket.new sa Disyembre 31, 2026. Hiniling nito sa mga user na i-download ang kanilang code at data bago ang petsang iyon, at hindi na ito nagbebenta ng mga bagong plan. Hanggang Disyembre 31, maaari mo pa ring i-export ang code mo, pero huwag umasa na mananatiling online ang app mo sa Rocket pagkatapos noon.</p>
 </div>
 </details>
 <details class="group border border-gray-200 rounded-lg bg-white overflow-hidden">

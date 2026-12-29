@@ -1,9 +1,9 @@
 ---
 title: "কীভাবে: আপনার Rocket.new অ্যাপ Think4Ever-এ সরাবেন"
-seoTitle: "Rocket.new বন্ধ হয়ে গেছে: অ্যাপ Think4Ever-এ নিন"
+seoTitle: 'Rocket.new বন্ধ হচ্ছে: অ্যাপ Think4Ever-এ সরান'
 date: '2026-12-03'
-description: "Rocket.new 2026 সালের 31 ডিসেম্বর বন্ধ হয়েছে। সংরক্ষিত কোড Think4Ever-এ এনে HTTPS-এ প্রকাশ করুন, Supabase ডেটা রাখুন, তারপর অ্যাপ বদলান, পরীক্ষা ও চালান।"
-seoDescription: "Rocket.new 2026 সালের 31 ডিসেম্বর বন্ধ হয়েছে। সংরক্ষিত কোড Think4Ever-এ এনে HTTPS-এ প্রকাশ করুন, Supabase ডেটা রাখুন, তারপর অ্যাপ বদলান, পরীক্ষা ও চালান।"
+description: "Rocket.new 2026 সালের 31 ডিসেম্বর বন্ধ হচ্ছে। আপনার Rocket.new কোড এক্সপোর্ট করুন, HTTPS সহ Think4Ever-এ পাবলিশ করুন, আপনার Supabase ডেটা রাখুন, তারপর অ্যাপ বদলান, টেস্ট করুন ও চালান।"
+seoDescription: 'Rocket.new 31 ডিসেম্বর 2026-এ বন্ধ হচ্ছে। কোড এক্সপোর্ট করুন, HTTPS সহ Think4Ever-এ পাবলিশ করুন, Supabase ডেটা রাখুন, তারপর অ্যাপ বদলান ও চালান।'
 author: 'Sunil'
 category: "মাইগ্রেশন"
 readTime: "10 মিনিটের পড়া"
@@ -13,7 +13,7 @@ hideThumbnail: true
 <section>
 <h2 class="text-2xl font-bold text-gray-900 mb-4">ওভারভিউ</h2>
 
-<p class="mt-4">Rocket.new 2026 সালের 31 ডিসেম্বর বন্ধ হয়েছে। তারা ব্যবহারকারীদের ওই তারিখের আগে কোড ও ডেটা ডাউনলোড করে নিতে বলেছিল এবং নতুন প্ল্যান বিক্রি বন্ধ করেছিল (<a href="https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">TechCrunch</a>)। Rocket-এ আপনার অ্যাপ অনলাইন থাকবে বলে ধরে নেবেন না। Rocket-এ অ্যাপ বানালে তার এখন নতুন ঠিকানা দরকার।</p>
+<p class="mt-4">Rocket.new 2026 সালের 31 ডিসেম্বর বন্ধ হচ্ছে। তারা ব্যবহারকারীদের ওই তারিখের আগে কোড ও ডেটা ডাউনলোড করে নিতে বলেছে এবং নতুন প্ল্যান বিক্রি বন্ধ করেছে (<a href="https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">TechCrunch</a>)। 31 ডিসেম্বরের পরে আপনার অ্যাপ Rocket-এ অনলাইন থাকবে, এমন ভরসা করবেন না। Rocket-এ অ্যাপ বানিয়ে থাকলে তার আগেই একটি নতুন ঠিকানা দরকার।</p>
 
 <p class="mt-4">Think4Ever আপনার কাছে থাকা কোড নিয়ে তা আবার অনলাইনে তোলে, সাধারণত এক থেকে দুই মিনিটে। কিছুই নতুন করে তৈরি হয় না: <strong>আপনি কোড আনেন, Publish চাপেন, এবং আপনার অ্যাপ নতুন ঠিকানায় HTTPS সহ চলে</strong>। অ্যাপ ডেটা Supabase-এ রাখলে তা আপনার নিজের Supabase প্রজেক্টেই থাকে এবং একই ডেটা নিয়ে কাজ করে।</p>
 
@@ -29,7 +29,7 @@ hideThumbnail: true
 
 <p class="mt-4">তিনটি পথই একই জায়গায় শেষ হয়: একটি অনলাইন অ্যাপ, যা আপনি এক উইন্ডো থেকে বদলাতে, টেস্ট করতে, বন্ধ ও চালু করতে পারেন। সেই অংশ তিন পথের পরে একবারই বর্ণিত।</p>
 
-<p class="mt-4"><strong>Rocket বন্ধ হয়ে গেছে।</strong> কোড সংরক্ষণ করে থাকলে এখনও অ্যাপ সরাতে পারবেন। Think4Ever Rocket-এর সঙ্গে যুক্ত নয়; Rocket-এ যারা অ্যাপ বানিয়েছেন তাদের অ্যাপ চালু রাখতে সাহায্য করতে আমরা এই গাইড লিখেছি।</p>
+<p class="mt-4"><strong>শেষ সপ্তাহের জন্য অপেক্ষা করবেন না।</strong> পরে সরালেও এখনই Rocket থেকে আপনার কোড এক্সপোর্ট করুন। Think4Ever Rocket-এর সঙ্গে যুক্ত নয়; Rocket-এ যারা অ্যাপ বানিয়েছেন তাদের অ্যাপ চালু রাখতে সাহায্য করতে আমরা এই গাইড লিখেছি।</p>
 </section>
 
 <section>
@@ -42,7 +42,7 @@ hideThumbnail: true
 <li><strong>একটি GitHub রিপোজিটরি</strong>, Rocket-এ GitHub sync চালু করে থাকলে। পাবলিক বা ব্যক্তিগত, দুটোই চলে।</li>
 </ul>
 
-<p class="mt-4">Rocket বন্ধ হওয়ার আগে সংরক্ষণ করা ZIP বা GitHub রিপোজিটরি ব্যবহার করুন। পারলে GitHub sync ব্যবহার করুন: Rocket-এর ZIP-এ ডাটাবেস সেটআপের কিছু অংশ বাদ পড়তে পারে, এবং আপলোড করা ফাইল অবশ্যই .zip হতে হবে। কিছু বাদ পড়লে Think4Ever কী তা জানায় এবং ঠিক করা গেলে কীভাবে তা বলে। Rocket-এ কোড ডাউনলোড ও GitHub sync পেইড প্ল্যানের ফিচার। Rocket-এর ফ্রি প্ল্যানে থেকে এক্সপোর্ট করতে না পারলে <strong>পথ 3</strong> অনুসরণ করে বরং আপনার অ্যাপ বর্ণনা করুন।</p>
+<p class="mt-4">31 ডিসেম্বরের আগে এর যেকোনো একটি ব্যবহার করুন। পারলে GitHub sync ব্যবহার করুন: Rocket-এর ZIP-এ ডাটাবেস সেটআপের কিছু অংশ বাদ পড়তে পারে, এবং আপলোড করা ফাইল অবশ্যই .zip হতে হবে। কিছু বাদ পড়লে Think4Ever কী তা জানায় এবং ঠিক করা গেলে কীভাবে তা বলে। Rocket-এ কোড ডাউনলোড ও GitHub sync পেইড প্ল্যানের ফিচার। Rocket-এর ফ্রি প্ল্যানে থেকে এক্সপোর্ট করতে না পারলে <strong>পথ 3</strong> অনুসরণ করে বরং আপনার অ্যাপ বর্ণনা করুন।</p>
 
 <p class="mt-4">অ্যাপ Supabase ব্যবহার করলে ডাটাবেস থেকে আপনাকে কিছু এক্সপোর্ট করতে হয় না। ডাটাবেস, আপনার ব্যবহারকারী ও ফাইল ইতিমধ্যে আপনার নিজের Supabase প্রজেক্টে আছে, এবং অ্যাপ Think4Ever থেকে আবার তার সঙ্গে যুক্ত হয়।</p>
 
@@ -435,13 +435,13 @@ hideThumbnail: true
 <div class="space-y-4 mt-6">
 <details class="group border border-gray-200 rounded-lg bg-white overflow-hidden">
 <summary class="flex justify-between items-center font-medium cursor-pointer list-none p-4 text-gray-900 hover:bg-gray-50 transition-colors">
-<span>আপনি কি কোড সংরক্ষণ করেছিলেন?</span>
+<span>এখনই এক্সপোর্ট করুন।</span>
 <span class="transition group-open:rotate-180">
 <svg fill="none" height="24" shape-rendering="geometricPrecision" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24" width="24"><path d="M6 9l6 6 6-6"></path></svg>
 </span>
 </summary>
 <div class="p-4 text-gray-600 border-t border-gray-100">
-<p>Rocket বন্ধ হওয়ার আগে ব্যবহারকারীদের কোড ও ডেটা ডাউনলোড করতে বলেছিল। ZIP বা GitHub রিপোজিটরি সংরক্ষণ করে থাকলে সেটি ব্যবহার করুন। না হলে বরং অ্যাপের বর্ণনা দিন (পথ 3)।</p>
+<p>Rocket ব্যবহারকারীদের 31 ডিসেম্বরের আগে কোড ও ডেটা ডাউনলোড করে নিতে বলেছে। পরে সরালেও এখনই আপনার কোড বের করে নিন।</p>
 </div>
 </details>
 
@@ -477,7 +477,7 @@ hideThumbnail: true
 </span>
 </summary>
 <div class="p-4 text-gray-600 border-t border-gray-100">
-<p>না। Rocket 2026 সালের 31 ডিসেম্বর বন্ধ হয়েছে, আর এর নির্মাতারা যাতে অ্যাপ সরাতে পারেন তাই আমরা এই গাইড লিখেছি।</p>
+<p>না। Rocket 2026 সালের 31 ডিসেম্বর বন্ধ হওয়ার ঘোষণা দিয়েছে, এবং এর ব্যবহারকারীদের অ্যাপ সরাতে সাহায্য করতে আমরা এই গাইড লিখেছি।</p>
 </div>
 </details>
 
@@ -567,7 +567,7 @@ hideThumbnail: true
 
 </div>
 
-<p class="mt-8 text-gray-600"><strong>অ্যাপ সরাতে প্রস্তুত?</strong> <a href="/bn/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">think4ever.com</a>-এ বিনামূল্যে শুরু করুন, <strong>Analyze existing code</strong> এবং আপনার Rocket অ্যাপ নিয়ে আসুন।</p>
+<p class="mt-8 text-gray-600"><strong>অ্যাপ সরাতে প্রস্তুত?</strong> <a href="/bn/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">think4ever.com</a>-এ বিনামূল্যে শুরু করুন, <strong>Analyze existing code</strong> বেছে নিন এবং 31 ডিসেম্বরের আগে আপনার Rocket অ্যাপ নিয়ে আসুন।</p>
 </section>
 
 <section data-faq>
@@ -575,13 +575,13 @@ hideThumbnail: true
 <div class="space-y-4">
 <details class="group border border-gray-200 rounded-lg bg-white overflow-hidden">
 <summary class="flex justify-between items-center font-medium cursor-pointer list-none p-4 text-gray-900 hover:bg-gray-50 transition-colors">
-<span>Rocket.new বন্ধ হয়ে গেছে। এখনও কী করতে পারি?</span>
+<span>Rocket.new কখন বন্ধ হচ্ছে, এবং আমি এখনও কী করতে পারি?</span>
 <span class="transition group-open:rotate-180">
 <svg fill="none" height="24" shape-rendering="geometricPrecision" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24" width="24"><path d="M6 9l6 6 6-6"></path></svg>
 </span>
 </summary>
 <div class="p-4 text-gray-600 border-t border-gray-100">
-<p>Rocket.new 2026 সালের 31 ডিসেম্বর বন্ধ হয়েছে। তারা ব্যবহারকারীদের ওই তারিখের আগে কোড ও ডেটা ডাউনলোড করতে বলেছিল এবং নতুন প্ল্যান বিক্রি বন্ধ করেছিল। কোড সংরক্ষণ করে থাকলে অ্যাপ Think4Ever-এ সরাতে পারবেন; না হলে অ্যাপের বর্ণনা দিন (পথ 3)।</p>
+<p>Rocket.new 2026 সালের 31 ডিসেম্বর বন্ধ হচ্ছে। তারা ব্যবহারকারীদের ওই তারিখের আগে কোড ও ডেটা ডাউনলোড করে নিতে বলেছে এবং নতুন প্ল্যান বিক্রি বন্ধ করেছে। 31 ডিসেম্বর পর্যন্ত আপনি এখনও কোড এক্সপোর্ট করতে পারবেন; তারপর আপনার অ্যাপ Rocket-এ অনলাইন থাকবে, এমন ভরসা করবেন না।</p>
 </div>
 </details>
 <details class="group border border-gray-200 rounded-lg bg-white overflow-hidden">
