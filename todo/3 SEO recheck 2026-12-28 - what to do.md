@@ -51,7 +51,7 @@ Recheck still shows these open only because the live site is old. After upload, 
 - [x] **H23** [repo `public/.htaccess`] DONE 29 Dec (commit 26da006; generic rule) — 71 old `/docs/*.html` copies still open (6 show revoked token). Generic 301 `docs/X.html → /docs/X/` (today only onboarding + production_hardening). Ask hosting to delete the old .html files.
 - [x] **H22** [repo DONE 29 Dec, commit 5b243e4; docs part open] stop telling teams to commit `.mcp.json` with token. Ours: `/tutorials/how-to-design-in-think/` (all langs) — say token comes from env variable, each person makes own. Docs: mcp_claude_code, think_mcp.
 - [ ] **H25** [repo][wait Legal] /es/terms-and-conditions/ and /es/privacy-policy/ miss parts of English (list in PDF p.3).
-- [ ] **H26** [repo][wait Legal] remove LGPD from `content/blog/pt/from-prototype-to-production-think4ever-hardening.md` and `content/tutorials/pt/make-vibe-coded-applications-production-ready.md` (or Legal confirms).
+- [x] **H26** DONE 29 Dec (LGPD removed, matches English; Legal can re-add) [repo] remove LGPD from `content/blog/pt/from-prototype-to-production-think4ever-hardening.md` and `content/tutorials/pt/make-vibe-coded-applications-production-ready.md` (or Legal confirms).
 - [ ] H12 (partly) [docs] /docs/portal/settings/ + /docs/portal/workspace/ still describe subscriptions.
 - [ ] H14 [docs] /docs/ecosystem_integration/ "send back" Client Secret.
 - [ ] H17 [ops/portal] sign-up page speed on phones.

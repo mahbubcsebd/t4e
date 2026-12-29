@@ -114,7 +114,7 @@ hideThumbnail: true
 
 <section>
 <h2 class="text-2xl font-bold text-gray-900 mb-4">Evidências, não certificação</h2>
-<p>O relatório documenta o que foi verificado, o que foi encontrado e quando, e várias verificações cobrem controles examinados em revisões SOC 2 e LGPD/GDPR, como trilhas de auditoria, controle de acesso no servidor e tratamento de dados pessoais.</p>
+<p>O relatório documenta o que foi verificado, o que foi encontrado e quando, e várias verificações cobrem controles examinados em revisões SOC 2 e GDPR, como trilhas de auditoria, controle de acesso no servidor e tratamento de dados pessoais.</p>
 
 <p class="mt-4">Isso o torna útil para equipes de segurança, auditores e investidores. Não se trata de uma certificação: a SOC 2 é uma atestação independente de auditor sobre uma organização, algo que nenhuma ferramenta pode conceder.</p>
 </section>

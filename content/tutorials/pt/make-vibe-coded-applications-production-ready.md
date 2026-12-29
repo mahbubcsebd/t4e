@@ -341,7 +341,7 @@ pontuação = 100 × (aprovados + 0.5 × avisos) ÷ (aprovados + avisos + reprov
 </span>
 </summary>
 <div class="p-4 text-gray-600 border-t border-gray-100">
-<p>Não. Ele é evidência do que foi verificado e encontrado — o que ajuda em auditorias SOC 2, LGPD e GDPR —, mas não substitui o parecer de um auditor independente.</p>
+<p>Não. Ele é evidência do que foi verificado e encontrado — o que ajuda em auditorias SOC 2 e GDPR —, mas não substitui o parecer de um auditor independente.</p>
 </div>
 </details>
 
