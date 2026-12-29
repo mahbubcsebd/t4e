@@ -9,15 +9,13 @@ import { useLanguage } from "@/context/LanguageContext";
 import { useAuthModal } from "@/context/AuthModalContext";
 import {
   ArrowLeft,
-  Building2,
-  Rocket,
-  ShieldAlert,
   Quote,
   Briefcase,
   Layers,
   LineChart,
 } from "lucide-react";
 import { localePath } from "@/lib/i18n/config";
+import RelatedStories from "@/components/sections/customers/RelatedStories";
 
 // copy = lib/i18n/customers/{lang}.js, passed by the server page so only one language ships.
 export default function InsignianStoryContent({ copy }) {
@@ -466,108 +464,13 @@ export default function InsignianStoryContent({ copy }) {
         </SectionCard>
       </section>
 
-      {/* ── 4. Related Stories (Full Width SectionCard with 3 Cards) ── */}
-      <section>
-        <SectionCard>
-          <Container className="bg-white border border-border/80 rounded-2xl p-6 sm:p-10 shadow-xs">
-            <h2 className="text-xl sm:text-2xl font-extrabold text-foreground mb-6">
-              {common.moreCustomerStories}
-            </h2>
-            <div className="grid grid-cols-1 sm:grid-cols-3 gap-6">
-              {/* EY Caribbean */}
-              <a
-                href={localizeHref("/customers/ey/")}
-                className="group bg-muted/20 border border-border rounded-2xl p-6 hover:border-primary/50 hover:shadow-md transition-all flex flex-col justify-between"
-              >
-                <div>
-                  <span className="inline-flex items-center gap-1 text-[11px] font-bold tracking-wider uppercase text-primary bg-primary/10 px-2.5 py-0.5 rounded-full border border-primary/20 mb-3">
-                    <Building2 className="w-3 h-3" />
-                    Consulting
-                  </span>
-                  <div className="h-8 mb-2 flex items-center">
-                    <Image
-                      src="/images/customers/ey.svg"
-                      alt="EY Caribbean logo"
-                      width={100}
-                      height={24}
-                      className="max-h-6 max-w-[100px] object-contain w-auto h-auto"
-                    />
-                  </div>
-                  <h3 className="text-lg font-bold text-foreground mb-2 group-hover:text-primary transition-colors">
-                    EY Caribbean
-                  </h3>
-                  <p className="text-xs sm:text-sm text-foreground/70 leading-relaxed mb-4">
-                    EY Caribbean delivers client software from one governed Living Blueprint, targeting a 50–60% shorter delivery cycle.
-                  </p>
-                </div>
-                <span className="text-xs font-bold text-primary flex items-center gap-1 group-hover:translate-x-1 transition-transform">
-                  {common.readStory}
-                </span>
-              </a>
-              {/* YogiFi */}
-              <a
-                href={localizeHref("/customers/yogifi/")}
-                className="group bg-muted/20 border border-border rounded-2xl p-6 hover:border-primary/50 hover:shadow-md transition-all flex flex-col justify-between"
-              >
-                <div>
-                  <span className="inline-flex items-center gap-1 text-[11px] font-bold tracking-wider uppercase text-primary bg-primary/10 px-2.5 py-0.5 rounded-full border border-primary/20 mb-3">
-                    <Rocket className="w-3 h-3" />
-                    Startups
-                  </span>
-                  <div className="h-8 mb-2 flex items-center">
-                    <div className="bg-[#0B1B3A] px-2 py-1 rounded inline-flex items-center">
-                      <Image
-                        src="/images/customers/yogifi.png"
-                        alt="YogiFi logo"
-                        width={80}
-                        height={20}
-                        className="max-h-5 max-w-[80px] object-contain w-auto h-auto"
-                      />
-                    </div>
-                  </div>
-                  <h3 className="text-lg font-bold text-foreground mb-2 group-hover:text-primary transition-colors">
-                    YogiFi
-                  </h3>
-                  <p className="text-xs sm:text-sm text-foreground/70 leading-relaxed mb-4">
-                    A founder with limited resources takes a new idea from
-                    requirements to a deployed product.
-                  </p>
-                </div>
-                <span className="text-xs font-bold text-primary flex items-center gap-1 group-hover:translate-x-1 transition-transform">
-                  {common.readStory}
-                </span>
-              </a>
-
-              {/* Jake Williams (Security incident response) */}
-              <a
-                href={localizeHref("/customers/security-incident-response/")}
-                className="group bg-muted/20 border border-border rounded-2xl p-6 hover:border-primary/50 hover:shadow-md transition-all flex flex-col justify-between"
-              >
-                <div>
-                  <span className="inline-flex items-center gap-1 text-[11px] font-bold tracking-wider uppercase text-primary bg-primary/10 px-2.5 py-0.5 rounded-full border border-primary/20 mb-3">
-                    <ShieldAlert className="w-3 h-3" />
-                    Security
-                  </span>
-                  <div className="h-8 mb-2 flex items-center">
-                    <span className="text-lg font-extrabold text-foreground">
-                      Jake Williams
-                    </span>
-                  </div>
-                  <h3 className="text-lg font-bold text-foreground mb-2 group-hover:text-primary transition-colors">
-                    Security Incident Response
-                  </h3>
-                  <p className="text-xs sm:text-sm text-foreground/70 leading-relaxed mb-4">
-                    A security analyst generates the architecture, user flows and data flow diagrams of undocumented apps straight from the code.
-                  </p>
-                </div>
-                <span className="text-xs font-bold text-primary flex items-center gap-1 group-hover:translate-x-1 transition-transform">
-                  {common.readStory}
-                </span>
-              </a>
-            </div>
-          </Container>
-        </SectionCard>
-      </section>
+      <RelatedStories
+        cards={dict.index.cards}
+        currentHref="/customers/insignian-homes/"
+        title={common.moreCustomerStories}
+        readStory={common.readStory}
+        language={language}
+      />
     </div>
   );
 }
