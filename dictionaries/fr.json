@@ -1441,6 +1441,7 @@
     "heroTitleHighlight": "livres blancs",
     "heroSubtitle": "Explorez des articles techniques approfondis, des modèles d'architecture et des guides d'ingénierie pour développer des logiciels avec l'IA.",
     "searchPlaceholder": "Rechercher des articles...",
+    "searchLabel": "Rechercher des articles",
     "readMore": "Lire l'article →",
     "readTutorial": "Lire le tutoriel →",
     "backToArticles": "Retour aux articles",

@@ -1441,6 +1441,7 @@
     "heroTitleHighlight": "Whitepapers",
     "heroSubtitle": "Udforsk dybdegående tekniske artikler, arkitekturmønstre og udviklingsvejledninger til at bygge software med AI.",
     "searchPlaceholder": "Søg i artikler...",
+    "searchLabel": "Søg i artikler",
     "readMore": "Læs artikel →",
     "readTutorial": "Læs vejledning →",
     "backToArticles": "Tilbage til artikler",

@@ -1441,6 +1441,7 @@
     "heroTitleHighlight": "White Papers",
     "heroSubtitle": "Explore deep-dive technical articles, architectural patterns, and engineering guides for building software with AI.",
     "searchPlaceholder": "Search articles...",
+    "searchLabel": "Search articles",
     "readMore": "Read Article →",
     "readTutorial": "Read Tutorial →",
     "backToArticles": "Back to Articles",

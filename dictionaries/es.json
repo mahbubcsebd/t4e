@@ -1441,6 +1441,7 @@
     "heroTitleHighlight": "Libros Blancos",
     "heroSubtitle": "Explora artículos técnicos detallados, patrones arquitectónicos y guías de ingeniería para crear software con IA.",
     "searchPlaceholder": "Buscar artículos...",
+    "searchLabel": "Buscar artículos",
     "readMore": "Leer artículo →",
     "readTutorial": "Leer tutorial →",
     "backToArticles": "Volver a artículos",

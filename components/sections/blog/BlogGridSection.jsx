@@ -100,6 +100,7 @@ export default function BlogGridSection({ posts }) {
                 <input
                   type="text"
                   placeholder={t("blogPage.searchPlaceholder")}
+                  aria-label={t("blogPage.searchLabel")}
                   value={search}
                   onChange={(e) => setSearch(e.target.value)}
                   className="w-full ps-11 pe-5 py-3.5 rounded-xl border border-border/80 bg-white/50 backdrop-blur-sm text-sm focus:outline-none focus:border-primary focus:ring-4 focus:ring-primary/10 transition-all shadow-sm placeholder:text-muted-foreground/60"

@@ -1441,6 +1441,7 @@
     "heroTitleHighlight": "백서",
     "heroSubtitle": "AI를 활용한 소프트웨어 구축을 위한 심층 기술 아티클, 아키텍처 패턴 및 엔지니어링 가이드를 살펴보세요.",
     "searchPlaceholder": "아티클 검색...",
+    "searchLabel": "아티클 검색",
     "readMore": "아티클 읽기 →",
     "readTutorial": "튜토리얼 읽기 →",
     "backToArticles": "아티클 목록으로",
