@@ -1,4 +1,7 @@
 {
+  "toolNames": {
+    "grokBuild": "Grok Build (antes Cursor)"
+  },
   "portalStart": {
     "installApp": "O instala la app",
     "finePre": "Al continuar, aceptas los",
@@ -67,7 +70,7 @@
       "agents": {
         "label": "Agentes de código",
         "typical": "Cada agente parte de su propio fragmento de un chat.",
-        "ours": "Claude Code, Cursor y Codex trabajan con el mismo diseño aprobado, como contexto vivo."
+        "ours": "Claude Code, Grok Build (antes Cursor) y Codex trabajan con el mismo diseño aprobado, como contexto vivo."
       },
       "changes": {
         "label": "Cambios",
@@ -141,7 +144,7 @@
       "titleA": "Tu diseño se convierte en",
       "titleB": "contexto vivo",
       "titleC": "para tus agentes de código.",
-      "text": "Conecta Claude Code, Cursor o Codex a tu proyecto mediante el servidor MCP de Think4Ever. Todos los agentes leen la misma especificación aprobada en lugar de adivinar, y su código vuelve a tu espacio de trabajo de Think4Ever.",
+      "text": "Conecta Claude Code, Grok Build (antes Cursor) o Codex a tu proyecto mediante el servidor MCP de Think4Ever. Todos los agentes leen la misma especificación aprobada en lugar de adivinar, y su código vuelve a tu espacio de trabajo de Think4Ever.",
       "step1A": "Crea un token en",
       "step1Menu": "MCP & Tools",
       "step1B": ", y luego añade el servidor",
@@ -519,7 +522,7 @@
     "heroEyebrow": "Diseño → Código",
     "heroTitlePrefix": "Desarrollo guiado por especificaciones: convierte la intención aprobada en ",
     "heroTitleHighlight": "una implementación coherente.",
-    "heroSubtitle": "El desarrollo guiado por especificaciones consiste en acordar qué debe hacer el software antes de escribir el código. En Think4Ever defines las reglas y las revisas con las personas responsables. Después construyes con Claude Code, Codex, Cursor u otro agente de código compatible con MCP.",
+    "heroSubtitle": "El desarrollo guiado por especificaciones consiste en acordar qué debe hacer el software antes de escribir el código. En Think4Ever defines las reglas y las revisas con las personas responsables. Después construyes con Claude Code, Codex, Grok Build (antes Cursor) u otro agente de código compatible con MCP.",
     "heroCtaPrimary": "Comenzar gratis →",
     "heroCtaSecondary": "Ver demostración de producto ↗",
     "coherenceEyebrow": "Coherencia",
@@ -547,7 +550,7 @@
   },
   "integrationsPage": {
     "metaTitle": "Integraciones de Think4Ever: MCP, agentes de código y más",
-    "metaDesc": "Lleva el contexto del sistema de Think4Ever revisado a Claude Code, Codex, Cursor, Windsurf y otras herramientas compatibles con MCP.",
+    "metaDesc": "Lleva el contexto del sistema de Think4Ever revisado a Claude Code, Codex, Grok Build (antes Cursor), Windsurf y otras herramientas compatibles con MCP.",
     "heroEyebrow": "Integraciones",
     "heroTitlePrefix": "Ofrece a cada agente de código ",
     "heroTitleHighlight": "el mismo contexto de sistema.",
@@ -563,7 +566,7 @@
     "card1List": [
       "Claude Code",
       "Codex",
-      "Cursor y Windsurf"
+      "Grok Build (antes Cursor) y Windsurf"
     ],
     "card2Tag": "VS Code",
     "card2Title": "Comprensión en el editor",

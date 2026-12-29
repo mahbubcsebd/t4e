@@ -12,7 +12,7 @@ const SETUP_GUIDES = [
   { name: "Claude Code", href: "/docs/mcp_claude_code/" },
   { name: "Claude Desktop", href: "/docs/mcp_claude_desktop/" },
   { name: "Codex", href: "/docs/mcp_codex/" },
-  { name: "Cursor", href: "/docs/mcp_cursor/" },
+  { name: "Cursor", nameKey: "toolNames.grokBuild", href: "/docs/mcp_cursor/" },
   { name: "Windsurf", href: "/docs/mcp_windsurf/" },
   { name: "VS Code", href: "/docs/mcp_vscode/" },
   { name: "Gemini", href: "/docs/mcp_gemini/" },
@@ -33,7 +33,7 @@ export default function ChooseConnection() {
       list: t("integrationsPage.card1List") || [
         "Claude Code",
         "Codex",
-        "Cursor and Windsurf",
+        "Grok Build (formerly Cursor) and Windsurf",
       ],
     },
     {
@@ -126,7 +126,7 @@ export default function ChooseConnection() {
                     href={g.href}
                     className="inline-flex items-center rounded-full border border-border bg-background px-4 py-2 text-sm font-semibold text-foreground transition-colors hover:border-primary/50 hover:text-primary focus-visible:outline-2 focus-visible:outline-primary"
                   >
-                    {g.name}
+                    {g.nameKey ? t(g.nameKey) : g.name}
                   </a>
                 </li>
               ))}

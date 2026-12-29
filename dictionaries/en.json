@@ -1,4 +1,7 @@
 {
+  "toolNames": {
+    "grokBuild": "Grok Build (formerly Cursor)"
+  },
   "portalStart": {
     "installApp": "Or install the app",
     "finePre": "By continuing you accept the",
@@ -67,7 +70,7 @@
       "agents": {
         "label": "Coding agents",
         "typical": "Every agent starts from its own slice of a chat.",
-        "ours": "Claude Code, Cursor and Codex all work from the same approved design, as living context."
+        "ours": "Claude Code, Grok Build (formerly Cursor) and Codex all work from the same approved design, as living context."
       },
       "changes": {
         "label": "Changes",
@@ -141,7 +144,7 @@
       "titleA": "Your design becomes",
       "titleB": "living context",
       "titleC": "for your coding agents.",
-      "text": "Connect Claude Code, Cursor or Codex to your project through the Think4Ever MCP server. Every agent reads the same approved spec instead of guessing, and its code lands back in your Think4Ever workspace.",
+      "text": "Connect Claude Code, Grok Build (formerly Cursor) or Codex to your project through the Think4Ever MCP server. Every agent reads the same approved spec instead of guessing, and its code lands back in your Think4Ever workspace.",
       "step1A": "Create a token in",
       "step1Menu": "MCP & Tools",
       "step1B": ", then add the",
@@ -519,7 +522,7 @@
     "heroEyebrow": "Design → Code",
     "heroTitlePrefix": "Spec-driven development: turn approved intent into ",
     "heroTitleHighlight": "coherent implementation.",
-    "heroSubtitle": "Spec-driven development means agreeing on what the software must do before writing the code. In Think4Ever, you define the rules and review them with the people who own them. Then you build with Claude Code, Codex, Cursor or another MCP-compatible coding agent.",
+    "heroSubtitle": "Spec-driven development means agreeing on what the software must do before writing the code. In Think4Ever, you define the rules and review them with the people who own them. Then you build with Claude Code, Codex, Grok Build (formerly Cursor) or another MCP-compatible coding agent.",
     "heroCtaPrimary": "Start free →",
     "heroCtaSecondary": "Watch product demo ↗",
     "coherenceEyebrow": "Coherence",
@@ -547,7 +550,7 @@
   },
   "integrationsPage": {
     "metaTitle": "Think4Ever Integrations: MCP, Coding Agents and Dev Tools",
-    "metaDesc": "Carry reviewed Think4Ever system context into Claude Code, Codex, Cursor, Windsurf and other MCP-compatible tools.",
+    "metaDesc": "Carry reviewed Think4Ever system context into Claude Code, Codex, Grok Build (formerly Cursor), Windsurf and other MCP-compatible tools.",
     "heroEyebrow": "Integrations",
     "heroTitlePrefix": "Give every coding agent ",
     "heroTitleHighlight": "the same system context.",
@@ -563,7 +566,7 @@
     "card1List": [
       "Claude Code",
       "Codex",
-      "Cursor and Windsurf"
+      "Grok Build (formerly Cursor) and Windsurf"
     ],
     "card2Tag": "VS Code",
     "card2Title": "Understanding in the editor",

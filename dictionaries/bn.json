@@ -1,4 +1,7 @@
 {
+  "toolNames": {
+    "grokBuild": "Grok Build (পূর্বে Cursor)"
+  },
   "portalStart": {
     "installApp": "অথবা অ্যাপটি ইনস্টল করুন",
     "finePre": "চালিয়ে গেলে আপনি",
@@ -289,7 +292,7 @@
     "heroEyebrow": "ডিজাইন → কোড",
     "heroTitlePrefix": "স্পেসিফিকেশন-চালিত ডেভেলপমেন্ট: অনুমোদিত উদ্দেশ্যকে রূপ দিন ",
     "heroTitleHighlight": "সামঞ্জস্যপূর্ণ বাস্তবায়নে।",
-    "heroSubtitle": "স্পেসিফিকেশন-চালিত ডেভেলপমেন্ট মানে কোড লেখার আগে ঠিক করা সফটওয়্যারকে কী করতে হবে। Think4Ever-এ আপনি নিয়ম নির্ধারণ করেন এবং সেগুলোর দায়িত্বে থাকা মানুষদের সঙ্গে পর্যালোচনা করেন। তারপর Claude Code, Codex, Cursor বা অন্য কোনো MCP-সামঞ্জস্যপূর্ণ কোডিং এজেন্ট দিয়ে তৈরি করেন।",
+    "heroSubtitle": "স্পেসিফিকেশন-চালিত ডেভেলপমেন্ট মানে কোড লেখার আগে ঠিক করা সফটওয়্যারকে কী করতে হবে। Think4Ever-এ আপনি নিয়ম নির্ধারণ করেন এবং সেগুলোর দায়িত্বে থাকা মানুষদের সঙ্গে পর্যালোচনা করেন। তারপর Claude Code, Codex, Grok Build (পূর্বে Cursor) বা অন্য কোনো MCP-সামঞ্জস্যপূর্ণ কোডিং এজেন্ট দিয়ে তৈরি করেন।",
     "heroCtaPrimary": "বিনামূল্যে শুরু করুন →",
     "heroCtaSecondary": "প্রোডাক্ট ডেমো দেখুন ↗",
     "coherenceEyebrow": "সামঞ্জস্য",
@@ -317,7 +320,7 @@
   },
   "integrationsPage": {
     "metaTitle": "ইন্টিগ্রেশন — Think4Ever MCP, কোডিং এজেন্ট ও ডেভেলপার টুল",
-    "metaDesc": "রিভিউ করা Think4Ever সিস্টেম কনটেক্সট Claude Code, Codex, Cursor, Windsurf ও অন্যান্য MCP-সামঞ্জস্যপূর্ণ টুলে নিয়ে যান।",
+    "metaDesc": "রিভিউ করা Think4Ever সিস্টেম কনটেক্সট Claude Code, Codex, Grok Build (পূর্বে Cursor), Windsurf ও অন্যান্য MCP-সামঞ্জস্যপূর্ণ টুলে নিয়ে যান।",
     "heroEyebrow": "ইন্টিগ্রেশন",
     "heroTitlePrefix": "প্রতিটি কোডিং এজেন্টকে দিন ",
     "heroTitleHighlight": "একই সিস্টেম কনটেক্সট।",
@@ -333,7 +336,7 @@
     "card1List": [
       "Claude Code",
       "Codex",
-      "Cursor ও Windsurf"
+      "Grok Build (পূর্বে Cursor) ও Windsurf"
     ],
     "card2Tag": "VS Code",
     "card2Title": "এডিটরেই বোঝাপড়া",

@@ -1,4 +1,7 @@
+"use client";
+
 import React from "react";
+import { useLanguage } from "@/context/LanguageContext";
 import { SiClaude, SiCursor, SiWindsurf, SiGooglegemini } from "react-icons/si";
 import { TbBrandOpenai, TbBrandVscode, TbLetterQ } from "react-icons/tb";
 import { Ghost, Monitor, Network } from "lucide-react";
@@ -34,6 +37,9 @@ const tools = [
 
 export default function CodingToolPills({ variant = "light", className = "", allTools = false }) {
   // Show all tools if allTools is true, otherwise show only the 5 specific tools for home page
+  const { t } = useLanguage();
+  // Cursor is now Grok Build; show both names so people who search the old one still find it.
+  const toolLabel = (name) => (name === "Cursor" ? t("toolNames.grokBuild") : name);
   const homeToolNames = ["Claude Code", "Codex", "Cursor", "Windsurf", "MCP Clients"];
   const displayTools = allTools ? tools : tools.filter(t => homeToolNames.includes(t.name));
 
@@ -50,7 +56,7 @@ export default function CodingToolPills({ variant = "light", className = "", all
             <div className="flex items-center justify-center w-10 h-10 rounded-full bg-gradient-to-b from-white/10 to-transparent border border-white/10 shadow-inner group-hover:scale-105 transition-transform duration-300">
               <tool.icon className="w-5 h-5 text-[#38bdf8]" />
             </div>
-            <span className="tracking-wide">{tool.name}</span>
+            <span className="tracking-wide">{toolLabel(tool.name)}</span>
           </div>
         ))}
       </div>
@@ -72,7 +78,7 @@ export default function CodingToolPills({ variant = "light", className = "", all
             </div>
             {/* Premium Tooltip */}
             <div className="absolute bottom-full left-1/2 -translate-x-1/2 mb-2 sm:mb-3 px-2 sm:px-3 py-1 sm:py-1.5 bg-white text-slate-800 border border-slate-100 text-[10px] sm:text-xs font-medium rounded-md opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 whitespace-nowrap shadow-xl scale-95 group-hover:scale-100 origin-bottom z-50">
-              {tool.name}
+              {toolLabel(tool.name)}
               <div className="absolute top-full left-1/2 -translate-x-1/2 border-[4px] sm:border-[6px] border-transparent border-t-white drop-shadow-sm"></div>
             </div>
           </div>
@@ -94,7 +100,7 @@ export default function CodingToolPills({ variant = "light", className = "", all
           <div className="flex items-center justify-center w-7 h-7 rounded-full bg-muted border border-border group-hover:scale-110 transition-transform duration-300">
             <tool.icon className="w-[15px] h-[15px] text-foreground" aria-hidden="true" role="presentation" />
           </div>
-          <span className="tracking-wide">{tool.name}</span>
+          <span className="tracking-wide">{toolLabel(tool.name)}</span>
         </div>
       ))}
     </div>

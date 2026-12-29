@@ -1,4 +1,7 @@
 {
+  "toolNames": {
+    "grokBuild": "Grok Build (πρώην Cursor)"
+  },
   "portalStart": {
     "installApp": "Ή εγκαταστήστε την εφαρμογή",
     "finePre": "Συνεχίζοντας αποδέχεστε τους",
@@ -289,7 +292,7 @@
     "heroEyebrow": "Σχεδιασμός → Κώδικας",
     "heroTitlePrefix": "Ανάπτυξη βάσει προδιαγραφών: μετατρέψτε την εγκεκριμένη πρόθεση σε ",
     "heroTitleHighlight": "συνεπή υλοποίηση.",
-    "heroSubtitle": "Η ανάπτυξη βάσει προδιαγραφών σημαίνει ότι συμφωνείτε τι πρέπει να κάνει το λογισμικό πριν γράψετε τον κώδικα. Στο Think4Ever ορίζετε τους κανόνες και τους εξετάζετε με όσους τους έχουν στην ευθύνη τους. Έπειτα χτίζετε με Claude Code, Codex, Cursor ή άλλον πράκτορα κώδικα συμβατό με MCP.",
+    "heroSubtitle": "Η ανάπτυξη βάσει προδιαγραφών σημαίνει ότι συμφωνείτε τι πρέπει να κάνει το λογισμικό πριν γράψετε τον κώδικα. Στο Think4Ever ορίζετε τους κανόνες και τους εξετάζετε με όσους τους έχουν στην ευθύνη τους. Έπειτα χτίζετε με Claude Code, Codex, Grok Build (πρώην Cursor) ή άλλον πράκτορα κώδικα συμβατό με MCP.",
     "heroCtaPrimary": "Ξεκινήστε δωρεάν →",
     "heroCtaSecondary": "Δείτε το demo του προϊόντος ↗",
     "coherenceEyebrow": "Συνοχή",
@@ -317,7 +320,7 @@
   },
   "integrationsPage": {
     "metaTitle": "Ενσωματώσεις — Think4Ever MCP, πράκτορες κώδικα και εργαλεία",
-    "metaDesc": "Μεταφέρετε το αξιολογημένο πλαίσιο συστήματος του Think4Ever σε Claude Code, Codex, Cursor, Windsurf και άλλα εργαλεία συμβατά με MCP.",
+    "metaDesc": "Μεταφέρετε το αξιολογημένο πλαίσιο συστήματος του Think4Ever σε Claude Code, Codex, Grok Build (πρώην Cursor), Windsurf και άλλα εργαλεία συμβατά με MCP.",
     "heroEyebrow": "Ενσωματώσεις",
     "heroTitlePrefix": "Δώστε σε κάθε πράκτορα κώδικα ",
     "heroTitleHighlight": "το ίδιο πλαίσιο συστήματος.",
@@ -333,7 +336,7 @@
     "card1List": [
       "Claude Code",
       "Codex",
-      "Cursor και Windsurf"
+      "Grok Build (πρώην Cursor) και Windsurf"
     ],
     "card2Tag": "VS Code",
     "card2Title": "Κατανόηση μέσα στον editor",

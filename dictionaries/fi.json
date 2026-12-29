@@ -1,4 +1,7 @@
 {
+  "toolNames": {
+    "grokBuild": "Grok Build (aiemmin Cursor)"
+  },
   "portalStart": {
     "installApp": "Tai asenna sovellus",
     "finePre": "Jatkamalla hyväksyt",
@@ -67,7 +70,7 @@
       "agents": {
         "label": "Koodausagentit",
         "typical": "Jokainen agentti aloittaa oman keskustelunpätkänsä pohjalta.",
-        "ours": "Claude Code, Cursor ja Codex työskentelevät kaikki saman hyväksytyn suunnitelman pohjalta elävänä kontekstina."
+        "ours": "Claude Code, Grok Build (aiemmin Cursor) ja Codex työskentelevät kaikki saman hyväksytyn suunnitelman pohjalta elävänä kontekstina."
       },
       "changes": {
         "label": "Muutokset",
@@ -141,7 +144,7 @@
       "titleA": "Suunnitelmastasi tulee",
       "titleB": "elävä konteksti",
       "titleC": "koodausagenteillesi.",
-      "text": "Yhdistä Claude Code, Cursor tai Codex projektiisi Think4Everin MCP-palvelimen kautta. Jokainen agentti lukee saman hyväksytyn määrittelyn arvaamisen sijaan, ja sen koodi palaa Think4Ever-työtilaasi.",
+      "text": "Yhdistä Claude Code, Grok Build (aiemmin Cursor) tai Codex projektiisi Think4Everin MCP-palvelimen kautta. Jokainen agentti lukee saman hyväksytyn määrittelyn arvaamisen sijaan, ja sen koodi palaa Think4Ever-työtilaasi.",
       "step1A": "Luo tunnus kohdassa",
       "step1Menu": "MCP & Tools",
       "step1B": ", ja lisää sitten palvelin",
@@ -519,7 +522,7 @@
     "heroEyebrow": "Suunnittelu → Koodi",
     "heroTitlePrefix": "Määrittelylähtöinen kehitys: muunna hyväksytty tavoite ",
     "heroTitleHighlight": "johdonmukaiseksi toteutukseksi.",
-    "heroSubtitle": "Määrittelylähtöinen kehitys tarkoittaa, että sovitaan ensin, mitä ohjelmiston pitää tehdä, ja kirjoitetaan koodi vasta sitten. Think4Everissa määrittelet säännöt ja tarkastat ne niiden omistajien kanssa. Sen jälkeen rakennat Claude Codella, Codexilla, Cursorilla tai muulla MCP-yhteensopivalla koodausagentilla.",
+    "heroSubtitle": "Määrittelylähtöinen kehitys tarkoittaa, että sovitaan ensin, mitä ohjelmiston pitää tehdä, ja kirjoitetaan koodi vasta sitten. Think4Everissa määrittelet säännöt ja tarkastat ne niiden omistajien kanssa. Sen jälkeen rakennat Claude Codella, Codexilla, Grok Build (aiemmin Cursor)illa tai muulla MCP-yhteensopivalla koodausagentilla.",
     "heroCtaPrimary": "Aloita ilmaiseksi →",
     "heroCtaSecondary": "Katso tuote-demo ↗",
     "coherenceEyebrow": "Johdonmukaisuus",
@@ -547,7 +550,7 @@
   },
   "integrationsPage": {
     "metaTitle": "Integraatiot — Think4Ever MCP ja kehitystyökalut",
-    "metaDesc": "Vie tarkastettu Think4Ever-järjestelmäkonteksti Claude Codeen, Codexiin, Cursoriin, Windsurfiin ja muihin MCP-yhteensopiviin työkaluihin.",
+    "metaDesc": "Vie tarkastettu Think4Ever-järjestelmäkonteksti Claude Codeen, Codexiin, Grok Build (aiemmin Cursor)iin, Windsurfiin ja muihin MCP-yhteensopiviin työkaluihin.",
     "heroEyebrow": "Integraatiot",
     "heroTitlePrefix": "Anna jokaiselle koodausagentille ",
     "heroTitleHighlight": "sama järjestelmäkonteksti.",
@@ -563,7 +566,7 @@
     "card1List": [
       "Claude Code",
       "Codex",
-      "Cursor ja Windsurf"
+      "Grok Build (aiemmin Cursor) ja Windsurf"
     ],
     "card2Tag": "VS Code",
     "card2Title": "Ymmärrys suoraan editorissa",

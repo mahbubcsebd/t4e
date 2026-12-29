@@ -1,4 +1,7 @@
 {
+  "toolNames": {
+    "grokBuild": "Grok Build (dahulu Cursor)"
+  },
   "portalStart": {
     "installApp": "Atau pasang aplikasi",
     "finePre": "Dengan meneruskan, Anda menerima",
@@ -67,7 +70,7 @@
       "agents": {
         "label": "Ejen pengekodan",
         "typical": "Setiap ejen bermula daripada potongan sembangnya sendiri.",
-        "ours": "Claude Code, Cursor dan Codex semuanya bekerja daripada reka bentuk lulus yang sama, sebagai konteks hidup."
+        "ours": "Claude Code, Grok Build (dahulu Cursor) dan Codex semuanya bekerja daripada reka bentuk lulus yang sama, sebagai konteks hidup."
       },
       "changes": {
         "label": "Perubahan",
@@ -141,7 +144,7 @@
       "titleA": "Reka bentuk anda menjadi",
       "titleB": "konteks hidup",
       "titleC": "untuk ejen pengekodan anda.",
-      "text": "Sambungkan Claude Code, Cursor atau Codex ke projek anda melalui pelayan MCP Think4Ever. Setiap ejen membaca spesifikasi lulus yang sama dan bukan meneka, dan kodnya kembali ke ruang kerja Think4Ever anda.",
+      "text": "Sambungkan Claude Code, Grok Build (dahulu Cursor) atau Codex ke projek anda melalui pelayan MCP Think4Ever. Setiap ejen membaca spesifikasi lulus yang sama dan bukan meneka, dan kodnya kembali ke ruang kerja Think4Ever anda.",
       "step1A": "Cipta token dalam",
       "step1Menu": "MCP & Tools",
       "step1B": ", kemudian tambah pelayan",
@@ -519,7 +522,7 @@
     "heroEyebrow": "Reka bentuk → Kod",
     "heroTitlePrefix": "Pembangunan dipacu spesifikasi: tukar hasrat yang diluluskan menjadi ",
     "heroTitleHighlight": "pelaksanaan yang koheren.",
-    "heroSubtitle": "Pembangunan dipacu spesifikasi bermaksud bersetuju tentang apa yang perlu dilakukan perisian sebelum menulis kod. Dalam Think4Ever, anda mentakrifkan peraturan dan menyemaknya bersama orang yang memilikinya. Kemudian anda membina dengan Claude Code, Codex, Cursor atau ejen pengekodan lain yang serasi MCP.",
+    "heroSubtitle": "Pembangunan dipacu spesifikasi bermaksud bersetuju tentang apa yang perlu dilakukan perisian sebelum menulis kod. Dalam Think4Ever, anda mentakrifkan peraturan dan menyemaknya bersama orang yang memilikinya. Kemudian anda membina dengan Claude Code, Codex, Grok Build (dahulu Cursor) atau ejen pengekodan lain yang serasi MCP.",
     "heroCtaPrimary": "Mulakan percuma →",
     "heroCtaSecondary": "Tonton demo produk ↗",
     "coherenceEyebrow": "Koheren",
@@ -547,7 +550,7 @@
   },
   "integrationsPage": {
     "metaTitle": "Integrasi Think4Ever: MCP, Ejen Pengekodan dan Alat",
-    "metaDesc": "Bawa konteks sistem Think4Ever yang telah disemak ke Claude Code, Codex, Cursor, Windsurf dan alat lain yang serasi dengan MCP.",
+    "metaDesc": "Bawa konteks sistem Think4Ever yang telah disemak ke Claude Code, Codex, Grok Build (dahulu Cursor), Windsurf dan alat lain yang serasi dengan MCP.",
     "heroEyebrow": "Integrasi",
     "heroTitlePrefix": "Berikan setiap ejen pengekodan ",
     "heroTitleHighlight": "konteks sistem yang sama.",
@@ -563,7 +566,7 @@
     "card1List": [
       "Claude Code",
       "Codex",
-      "Cursor dan Windsurf"
+      "Grok Build (dahulu Cursor) dan Windsurf"
     ],
     "card2Tag": "VS Code",
     "card2Title": "Kefahaman dalam editor",

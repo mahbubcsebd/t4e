@@ -1,4 +1,7 @@
 {
+  "toolNames": {
+    "grokBuild": "Grok Build (trước đây là Cursor)"
+  },
   "portalStart": {
     "installApp": "Hoặc cài đặt ứng dụng",
     "finePre": "Bằng việc tiếp tục, quý vị chấp nhận",
@@ -67,7 +70,7 @@
       "agents": {
         "label": "Agent lập trình",
         "typical": "Mỗi agent bắt đầu từ một mẩu hội thoại riêng.",
-        "ours": "Claude Code, Cursor và Codex đều làm việc từ cùng một bản thiết kế đã duyệt, như ngữ cảnh sống."
+        "ours": "Claude Code, Grok Build (trước đây là Cursor) và Codex đều làm việc từ cùng một bản thiết kế đã duyệt, như ngữ cảnh sống."
       },
       "changes": {
         "label": "Thay đổi",
@@ -141,7 +144,7 @@
       "titleA": "Thiết kế của bạn trở thành",
       "titleB": "ngữ cảnh sống",
       "titleC": "cho các agent lập trình của bạn.",
-      "text": "Kết nối Claude Code, Cursor hoặc Codex với dự án của bạn qua máy chủ MCP của Think4Ever. Mọi agent đọc cùng một đặc tả đã duyệt thay vì đoán, và code của chúng quay về không gian làm việc Think4Ever của bạn.",
+      "text": "Kết nối Claude Code, Grok Build (trước đây là Cursor) hoặc Codex với dự án của bạn qua máy chủ MCP của Think4Ever. Mọi agent đọc cùng một đặc tả đã duyệt thay vì đoán, và code của chúng quay về không gian làm việc Think4Ever của bạn.",
       "step1A": "Tạo token trong",
       "step1Menu": "MCP & Tools",
       "step1B": ", rồi thêm máy chủ",
@@ -519,7 +522,7 @@
     "heroEyebrow": "Thiết kế → Mã nguồn",
     "heroTitlePrefix": "Phát triển theo đặc tả: biến ý định đã phê duyệt thành ",
     "heroTitleHighlight": "triển khai nhất quán.",
-    "heroSubtitle": "Phát triển theo đặc tả nghĩa là thống nhất phần mềm phải làm gì trước khi viết mã. Trong Think4Ever, quý vị xác định các quy tắc và xem xét chúng cùng những người chịu trách nhiệm. Sau đó quý vị xây dựng bằng Claude Code, Codex, Cursor hoặc agent lập trình khác tương thích MCP.",
+    "heroSubtitle": "Phát triển theo đặc tả nghĩa là thống nhất phần mềm phải làm gì trước khi viết mã. Trong Think4Ever, quý vị xác định các quy tắc và xem xét chúng cùng những người chịu trách nhiệm. Sau đó quý vị xây dựng bằng Claude Code, Codex, Grok Build (trước đây là Cursor) hoặc agent lập trình khác tương thích MCP.",
     "heroCtaPrimary": "Bắt đầu miễn phí →",
     "heroCtaSecondary": "Xem video demo sản phẩm ↗",
     "coherenceEyebrow": "Tính nhất quán",
@@ -547,7 +550,7 @@
   },
   "integrationsPage": {
     "metaTitle": "Tích hợp — Think4Ever MCP, Agent lập trình & Công cụ",
-    "metaDesc": "Đưa ngữ cảnh hệ thống đã rà soát từ Think4Ever vào Claude Code, Codex, Cursor, Windsurf cùng nhiều công cụ lập trình tương thích MCP khác trên cùng một nguồn.",
+    "metaDesc": "Đưa ngữ cảnh hệ thống đã rà soát của Think4Ever vào Claude Code, Codex, Grok Build (trước đây là Cursor), Windsurf và các công cụ MCP khác.",
     "heroEyebrow": "Tích hợp",
     "heroTitlePrefix": "Trao cho mọi agent lập trình ",
     "heroTitleHighlight": "cùng một ngữ cảnh hệ thống.",
@@ -563,7 +566,7 @@
     "card1List": [
       "Claude Code",
       "Codex",
-      "Cursor và Windsurf"
+      "Grok Build (trước đây là Cursor) và Windsurf"
     ],
     "card2Tag": "VS Code",
     "card2Title": "Thấu hiểu ngay trong trình soạn thảo",

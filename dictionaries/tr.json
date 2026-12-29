@@ -1,4 +1,7 @@
 {
+  "toolNames": {
+    "grokBuild": "Grok Build (eski adı Cursor)"
+  },
   "portalStart": {
     "installApp": "Ya da uygulamayı yükleyin",
     "finePre": "Devam ederek",
@@ -67,7 +70,7 @@
       "agents": {
         "label": "Kodlama ajanları",
         "typical": "Her ajan, sohbetin kendi dilimiyle başlar.",
-        "ours": "Claude Code, Cursor ve Codex hepsi aynı onaylı tasarımdan, canlı bağlam olarak çalışır."
+        "ours": "Claude Code, Grok Build (eski adı Cursor) ve Codex hepsi aynı onaylı tasarımdan, canlı bağlam olarak çalışır."
       },
       "changes": {
         "label": "Değişiklikler",
@@ -141,7 +144,7 @@
       "titleA": "Tasarımınız, kodlama ajanlarınız için",
       "titleB": "canlı bağlama",
       "titleC": "dönüşür.",
-      "text": "Claude Code, Cursor veya Codex'i Think4Ever MCP sunucusu aracılığıyla projenize bağlayın. Her ajan tahmin yürütmek yerine aynı onaylı spesifikasyonu okur ve kodu Think4Ever çalışma alanınıza geri döner.",
+      "text": "Claude Code, Grok Build (eski adı Cursor) veya Codex'i Think4Ever MCP sunucusu aracılığıyla projenize bağlayın. Her ajan tahmin yürütmek yerine aynı onaylı spesifikasyonu okur ve kodu Think4Ever çalışma alanınıza geri döner.",
       "step1A": "Şurada bir token oluşturun:",
       "step1Menu": "MCP & Tools",
       "step1B": ", ardından sunucuyu",
@@ -519,7 +522,7 @@
     "heroEyebrow": "Tasarımdan koda",
     "heroTitlePrefix": "Spesifikasyon odaklı geliştirme: onaylanmış niyeti ",
     "heroTitleHighlight": "tutarlı bir uygulamaya dönüştürün.",
-    "heroSubtitle": "Spesifikasyon odaklı geliştirme, kodu yazmadan önce yazılımın ne yapması gerektiği üzerinde anlaşmak demektir. Think4Ever'da kuralları siz tanımlar ve sahipleriyle birlikte gözden geçirirsiniz. Ardından Claude Code, Codex, Cursor veya MCP uyumlu başka bir kodlama ajanıyla inşa edersiniz.",
+    "heroSubtitle": "Spesifikasyon odaklı geliştirme, kodu yazmadan önce yazılımın ne yapması gerektiği üzerinde anlaşmak demektir. Think4Ever'da kuralları siz tanımlar ve sahipleriyle birlikte gözden geçirirsiniz. Ardından Claude Code, Codex, Grok Build (eski adı Cursor) veya MCP uyumlu başka bir kodlama ajanıyla inşa edersiniz.",
     "heroCtaPrimary": "Ücretsiz başlayın →",
     "heroCtaSecondary": "Ürün demosunu izleyin ↗",
     "coherenceEyebrow": "Tutarlılık",
@@ -547,7 +550,7 @@
   },
   "integrationsPage": {
     "metaTitle": "Think4Ever Entegrasyonları: MCP, Kodlama Ajanları, Araçlar",
-    "metaDesc": "Gözden geçirilmiş Think4Ever sistem bağlamını Claude Code, Codex, Cursor, Windsurf ve diğer MCP uyumlu araçlara taşıyın.",
+    "metaDesc": "Gözden geçirilmiş Think4Ever sistem bağlamını Claude Code, Codex, Grok Build (eski adı Cursor), Windsurf ve diğer MCP uyumlu araçlara taşıyın.",
     "heroEyebrow": "Entegrasyonlar",
     "heroTitlePrefix": "Her kodlama ajanına ",
     "heroTitleHighlight": "aynı sistem bağlamını verin.",
@@ -563,7 +566,7 @@
     "card1List": [
       "Claude Code",
       "Codex",
-      "Cursor ve Windsurf"
+      "Grok Build (eski adı Cursor) ve Windsurf"
     ],
     "card2Tag": "VS Code",
     "card2Title": "Editörde anlayış",

@@ -1,4 +1,7 @@
 {
+  "toolNames": {
+    "grokBuild": "Grok Build (korábban Cursor)"
+  },
   "portalStart": {
     "installApp": "Vagy telepítse az alkalmazást",
     "finePre": "A folytatással elfogadja a",
@@ -67,7 +70,7 @@
       "agents": {
         "label": "Kódolóügynökök",
         "typical": "Minden ügynök a csevegés saját szeletéből indul.",
-        "ours": "A Claude Code, a Cursor és a Codex mind ugyanabból a jóváhagyott tervből dolgozik, élő kontextusként."
+        "ours": "A Claude Code, a Grok Build (korábban Cursor) és a Codex mind ugyanabból a jóváhagyott tervből dolgozik, élő kontextusként."
       },
       "changes": {
         "label": "Módosítások",
@@ -141,7 +144,7 @@
       "titleA": "A terved",
       "titleB": "élő kontextussá",
       "titleC": "válik a kódolóügynökeid számára.",
-      "text": "Kösd össze a Claude Code-ot, a Cursort vagy a Codexet a projekteddel a Think4Ever MCP-szerveren keresztül. Minden ügynök ugyanazt a jóváhagyott specifikációt olvassa találgatás helyett, és a kódjuk visszakerül a Think4Ever munkaterületedre.",
+      "text": "Kösd össze a Claude Code-ot, a Grok Build (korábban Cursor)t vagy a Codexet a projekteddel a Think4Ever MCP-szerveren keresztül. Minden ügynök ugyanazt a jóváhagyott specifikációt olvassa találgatás helyett, és a kódjuk visszakerül a Think4Ever munkaterületedre.",
       "step1A": "Hozz létre egy tokent itt:",
       "step1Menu": "MCP & Tools",
       "step1B": ", majd add hozzá a szervert",
@@ -519,7 +522,7 @@
     "heroEyebrow": "Terv → Kód",
     "heroTitlePrefix": "Specifikációvezérelt fejlesztés: alakítsa a jóváhagyott szándékot ",
     "heroTitleHighlight": "összhangban álló megvalósítássá.",
-    "heroSubtitle": "A specifikációvezérelt fejlesztés azt jelenti, hogy a kód megírása előtt megállapodnak abban, mit kell tennie a szoftvernek. A Think4Everben Ön határozza meg a szabályokat, és átnézi őket azokkal, akik felelnek értük. Ezután Claude Code-dal, Codexszel, Cursorral vagy más MCP-kompatibilis kódolóügynökkel épít.",
+    "heroSubtitle": "A specifikációvezérelt fejlesztés azt jelenti, hogy a kód megírása előtt megállapodnak abban, mit kell tennie a szoftvernek. A Think4Everben Ön határozza meg a szabályokat, és átnézi őket azokkal, akik felelnek értük. Ezután Claude Code-dal, Codexszel, Grok Build (korábban Cursor)ral vagy más MCP-kompatibilis kódolóügynökkel épít.",
     "heroCtaPrimary": "Ingyenes indulás →",
     "heroCtaSecondary": "Termékdemó megtekintése ↗",
     "coherenceEyebrow": "Összhang",
@@ -547,7 +550,7 @@
   },
   "integrationsPage": {
     "metaTitle": "Think4Ever integrációk: MCP, kódolóügynökök, eszközök",
-    "metaDesc": "Vigye a felülvizsgált Think4Ever-rendszerkontextust a Claude Code-ba, a Codexbe, a Cursorba, a Windsurfbe és más MCP-kompatibilis eszközökbe.",
+    "metaDesc": "Vigye a felülvizsgált Think4Ever-kontextust a Claude Code-ba, a Codexbe, a Grok Buildbe (korábban Cursor), a Windsurfbe és más MCP-eszközökbe.",
     "heroEyebrow": "Integrációk",
     "heroTitlePrefix": "Adja minden kódolóügynöknek ",
     "heroTitleHighlight": "ugyanazt a rendszerkontextust.",
@@ -563,7 +566,7 @@
     "card1List": [
       "Claude Code",
       "Codex",
-      "Cursor és Windsurf"
+      "Grok Build (korábban Cursor) és Windsurf"
     ],
     "card2Tag": "VS Code",
     "card2Title": "Megértés a szerkesztőben",

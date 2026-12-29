@@ -1,4 +1,7 @@
 {
+  "toolNames": {
+    "grokBuild": "Grok Build (पहले Cursor)"
+  },
   "portalStart": {
     "installApp": "या ऐप इंस्टॉल करें",
     "finePre": "आगे बढ़कर आप स्वीकार करते हैं हमारी",
@@ -67,7 +70,7 @@
       "agents": {
         "label": "कोडिंग एजेंट",
         "typical": "हर एजेंट चैट के अपने हिस्से से शुरू करता है।",
-        "ours": "Claude Code, Cursor और Codex सभी एक ही मंज़ूर डिज़ाइन से, जीवंत संदर्भ के रूप में काम करते हैं।"
+        "ours": "Claude Code, Grok Build (पहले Cursor) और Codex सभी एक ही मंज़ूर डिज़ाइन से, जीवंत संदर्भ के रूप में काम करते हैं।"
       },
       "changes": {
         "label": "बदलाव",
@@ -141,7 +144,7 @@
       "titleA": "आपका डिज़ाइन",
       "titleB": "जीवंत संदर्भ",
       "titleC": "बनता है आपके कोडिंग एजेंट के लिए।",
-      "text": "Think4Ever MCP सर्वर के ज़रिए Claude Code, Cursor या Codex को अपने प्रोजेक्ट से जोड़िए। हर एजेंट अंदाज़ा लगाने के बजाय वही मंज़ूर स्पेसिफिकेशन पढ़ता है, और उसका कोड आपके Think4Ever वर्कस्पेस में लौट आता है।",
+      "text": "Think4Ever MCP सर्वर के ज़रिए Claude Code, Grok Build (पहले Cursor) या Codex को अपने प्रोजेक्ट से जोड़िए। हर एजेंट अंदाज़ा लगाने के बजाय वही मंज़ूर स्पेसिफिकेशन पढ़ता है, और उसका कोड आपके Think4Ever वर्कस्पेस में लौट आता है।",
       "step1A": "यहाँ एक टोकन बनाइए:",
       "step1Menu": "MCP & Tools",
       "step1B": ", फिर सर्वर",
@@ -519,7 +522,7 @@
     "heroEyebrow": "डिज़ाइन → कोड",
     "heroTitlePrefix": "स्पेसिफ़िकेशन-आधारित डेवलपमेंट: स्वीकृत उद्देश्य को बदलें ",
     "heroTitleHighlight": "सुसंगत कार्यान्वयन में।",
-    "heroSubtitle": "स्पेसिफ़िकेशन-आधारित डेवलपमेंट का मतलब है कोड लिखने से पहले यह तय करना कि सॉफ़्टवेयर को क्या करना है। Think4Ever में आप नियम तय करते हैं और उनके स्वामियों के साथ उनकी समीक्षा करते हैं। फिर आप Claude Code, Codex, Cursor या किसी अन्य MCP-संगत कोडिंग एजेंट से निर्माण करते हैं।",
+    "heroSubtitle": "स्पेसिफ़िकेशन-आधारित डेवलपमेंट का मतलब है कोड लिखने से पहले यह तय करना कि सॉफ़्टवेयर को क्या करना है। Think4Ever में आप नियम तय करते हैं और उनके स्वामियों के साथ उनकी समीक्षा करते हैं। फिर आप Claude Code, Codex, Grok Build (पहले Cursor) या किसी अन्य MCP-संगत कोडिंग एजेंट से निर्माण करते हैं।",
     "heroCtaPrimary": "मुफ़्त शुरू करें →",
     "heroCtaSecondary": "उत्पाद डेमो देखें ↗",
     "coherenceEyebrow": "सुसंगतता",
@@ -547,7 +550,7 @@
   },
   "integrationsPage": {
     "metaTitle": "इंटीग्रेशन — Think4Ever MCP, कोडिंग एजेंट और टूल्स",
-    "metaDesc": "समीक्षित Think4Ever सिस्टम संदर्भ को Claude Code, Codex, Cursor, Windsurf और अन्य MCP-संगत कोडिंग टूल्स व वर्कफ़्लो में सहजता से ले जाएँ।",
+    "metaDesc": "समीक्षित Think4Ever सिस्टम संदर्भ को Claude Code, Codex, Grok Build (पहले Cursor), Windsurf और अन्य MCP-संगत कोडिंग टूल्स व वर्कफ़्लो में सहजता से ले जाएँ।",
     "heroEyebrow": "इंटीग्रेशन",
     "heroTitlePrefix": "हर कोडिंग एजेंट को दें ",
     "heroTitleHighlight": "एक ही सिस्टम संदर्भ।",
@@ -563,7 +566,7 @@
     "card1List": [
       "Claude Code",
       "Codex",
-      "Cursor और Windsurf"
+      "Grok Build (पहले Cursor) और Windsurf"
     ],
     "card2Tag": "VS Code",
     "card2Title": "एडिटर के भीतर ही समझ",

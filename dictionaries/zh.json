@@ -1,4 +1,7 @@
 {
+  "toolNames": {
+    "grokBuild": "Grok Build (原 Cursor)"
+  },
   "portalStart": {
     "installApp": "或安装应用",
     "finePre": "继续即表示您接受",
@@ -67,7 +70,7 @@
       "agents": {
         "label": "编码智能体",
         "typical": "每个智能体都从聊天的一小段开始。",
-        "ours": "Claude Code、Cursor 和 Codex 都基于同一份已批准的设计工作，把它当作活的上下文。"
+        "ours": "Claude Code、Grok Build (原 Cursor) 和 Codex 都基于同一份已批准的设计工作，把它当作活的上下文。"
       },
       "changes": {
         "label": "变更",
@@ -141,7 +144,7 @@
       "titleA": "你的设计将成为编码智能体的",
       "titleB": "活的上下文",
       "titleC": "。",
-      "text": "通过 Think4Ever MCP 服务器，把 Claude Code、Cursor 或 Codex 连接到你的项目。每个智能体读取同一份已批准的规范，而不是靠猜测，它们的代码也会回到你的 Think4Ever 工作区。",
+      "text": "通过 Think4Ever MCP 服务器，把 Claude Code、Grok Build (原 Cursor) 或 Codex 连接到你的项目。每个智能体读取同一份已批准的规范，而不是靠猜测，它们的代码也会回到你的 Think4Ever 工作区。",
       "step1A": "在以下位置创建令牌：",
       "step1Menu": "MCP & Tools",
       "step1B": "，然后把",
@@ -519,7 +522,7 @@
     "heroEyebrow": "设计 → 代码",
     "heroTitlePrefix": "规范驱动开发：将已批准的意图转化为",
     "heroTitleHighlight": "一致的实现。",
-    "heroSubtitle": "规范驱动开发是指在编写代码之前，先约定软件必须做什么。在 Think4Ever 中，您定义规则，并与负责这些规则的人一起评审。然后使用 Claude Code、Codex、Cursor 或其他兼容 MCP 的编码智能体进行构建。",
+    "heroSubtitle": "规范驱动开发是指在编写代码之前，先约定软件必须做什么。在 Think4Ever 中，您定义规则，并与负责这些规则的人一起评审。然后使用 Claude Code、Codex、Grok Build (原 Cursor) 或其他兼容 MCP 的编码智能体进行构建。",
     "heroCtaPrimary": "免费开始 →",
     "heroCtaSecondary": "观看产品演示 ↗",
     "coherenceEyebrow": "一致性",
@@ -547,7 +550,7 @@
   },
   "integrationsPage": {
     "metaTitle": "集成——Think4Ever MCP、编码智能体与开发者工具",
-    "metaDesc": "将经过审阅的 Think4Ever 系统上下文带入 Claude Code、Codex、Cursor、Windsurf 及其他兼容 MCP 的工具。",
+    "metaDesc": "将经过审阅的 Think4Ever 系统上下文带入 Claude Code、Codex、Grok Build (原 Cursor)、Windsurf 及其他兼容 MCP 的工具。",
     "heroEyebrow": "集成",
     "heroTitlePrefix": "让每个编码智能体都获得",
     "heroTitleHighlight": "同一份系统上下文。",
@@ -563,7 +566,7 @@
     "card1List": [
       "Claude Code",
       "Codex",
-      "Cursor 和 Windsurf"
+      "Grok Build (原 Cursor) 和 Windsurf"
     ],
     "card2Tag": "VS Code",
     "card2Title": "在编辑器中获得理解",

@@ -1,4 +1,7 @@
 {
+  "toolNames": {
+    "grokBuild": "Grok Build (fost Cursor)"
+  },
   "portalStart": {
     "installApp": "Sau instalați aplicația",
     "finePre": "Continuând, acceptați",
@@ -67,7 +70,7 @@
       "agents": {
         "label": "Agenți de programare",
         "typical": "Fiecare agent pornește de la propria bucată de conversație.",
-        "ours": "Claude Code, Cursor și Codex lucrează toți pornind de la același design aprobat, ca context viu."
+        "ours": "Claude Code, Grok Build (fost Cursor) și Codex lucrează toți pornind de la același design aprobat, ca context viu."
       },
       "changes": {
         "label": "Modificări",
@@ -141,7 +144,7 @@
       "titleA": "Designul dvs. devine",
       "titleB": "context viu",
       "titleC": "pentru agenții dvs. de programare.",
-      "text": "Conectați Claude Code, Cursor sau Codex la proiectul dvs. prin serverul MCP Think4Ever. Fiecare agent citește aceeași specificație aprobată în loc să ghicească, iar codul lui ajunge înapoi în spațiul dvs. de lucru Think4Ever.",
+      "text": "Conectați Claude Code, Grok Build (fost Cursor) sau Codex la proiectul dvs. prin serverul MCP Think4Ever. Fiecare agent citește aceeași specificație aprobată în loc să ghicească, iar codul lui ajunge înapoi în spațiul dvs. de lucru Think4Ever.",
       "step1A": "Creați un token în",
       "step1Menu": "MCP & Tools",
       "step1B": ", apoi adaugă serverul",
@@ -519,7 +522,7 @@
     "heroEyebrow": "Design → Cod",
     "heroTitlePrefix": "Dezvoltare bazată pe specificații: transformați intenția aprobată în ",
     "heroTitleHighlight": "implementare coerentă.",
-    "heroSubtitle": "Dezvoltarea bazată pe specificații înseamnă să stabiliți ce trebuie să facă software-ul înainte de a scrie codul. În Think4Ever definiți regulile și le revizuiți împreună cu cei care răspund de ele. Apoi construiți cu Claude Code, Codex, Cursor sau alt agent de programare compatibil MCP.",
+    "heroSubtitle": "Dezvoltarea bazată pe specificații înseamnă să stabiliți ce trebuie să facă software-ul înainte de a scrie codul. În Think4Ever definiți regulile și le revizuiți împreună cu cei care răspund de ele. Apoi construiți cu Claude Code, Codex, Grok Build (fost Cursor) sau alt agent de programare compatibil MCP.",
     "heroCtaPrimary": "Începeți gratuit →",
     "heroCtaSecondary": "Vedeți demonstrația produsului ↗",
     "coherenceEyebrow": "Coerență",
@@ -547,7 +550,7 @@
   },
   "integrationsPage": {
     "metaTitle": "Integrări Think4Ever: MCP, agenți de programare, instrumente",
-    "metaDesc": "Duceți contextul de sistem revizuit din Think4Ever în Claude Code, Codex, Cursor, Windsurf și alte instrumente compatibile MCP.",
+    "metaDesc": "Duceți contextul de sistem revizuit din Think4Ever în Claude Code, Codex, Grok Build (fost Cursor), Windsurf și alte instrumente compatibile MCP.",
     "heroEyebrow": "Integrări",
     "heroTitlePrefix": "Oferiți fiecărui agent de programare ",
     "heroTitleHighlight": "același context de sistem.",
@@ -563,7 +566,7 @@
     "card1List": [
       "Claude Code",
       "Codex",
-      "Cursor și Windsurf"
+      "Grok Build (fost Cursor) și Windsurf"
     ],
     "card2Tag": "VS Code",
     "card2Title": "Înțelegere direct în editor",

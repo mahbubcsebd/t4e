@@ -1,4 +1,7 @@
 {
+  "toolNames": {
+    "grokBuild": "Grok Build (prije Cursor)"
+  },
   "portalStart": {
     "installApp": "Ili instalirajte aplikaciju",
     "finePre": "Nastavkom prihvaćate",
@@ -289,7 +292,7 @@
     "heroEyebrow": "Dizajn → Kod",
     "heroTitlePrefix": "Razvoj vođen specifikacijama: pretvorite odobrenu namjeru u ",
     "heroTitleHighlight": "koherentnu implementaciju.",
-    "heroSubtitle": "Razvoj vođen specifikacijama znači da se dogovorite što softver mora raditi prije nego što napišete kod. U Think4Everu definirate pravila i pregledavate ih s ljudima koji za njih odgovaraju. Zatim gradite uz Claude Code, Codex, Cursor ili drugog agenta za kodiranje kompatibilnog s MCP-om.",
+    "heroSubtitle": "Razvoj vođen specifikacijama znači da se dogovorite što softver mora raditi prije nego što napišete kod. U Think4Everu definirate pravila i pregledavate ih s ljudima koji za njih odgovaraju. Zatim gradite uz Claude Code, Codex, Grok Build (prije Cursor) ili drugog agenta za kodiranje kompatibilnog s MCP-om.",
     "heroCtaPrimary": "Počnite besplatno →",
     "heroCtaSecondary": "Pogledajte demo proizvoda ↗",
     "coherenceEyebrow": "Koherentnost",
@@ -317,7 +320,7 @@
   },
   "integrationsPage": {
     "metaTitle": "Think4Ever integracije: MCP, agenti za kodiranje, dev alati",
-    "metaDesc": "Prenesite pregledani kontekst sustava iz Think4Evera u Claude Code, Codex, Cursor, Windsurf i druge alate kompatibilne s MCP-om.",
+    "metaDesc": "Prenesite pregledani kontekst sustava iz Think4Evera u Claude Code, Codex, Grok Build (prije Cursor), Windsurf i druge alate kompatibilne s MCP-om.",
     "heroEyebrow": "Integracije",
     "heroTitlePrefix": "Dajte svakom agentu za kodiranje ",
     "heroTitleHighlight": "isti kontekst sustava.",
@@ -333,7 +336,7 @@
     "card1List": [
       "Claude Code",
       "Codex",
-      "Cursor i Windsurf"
+      "Grok Build (prije Cursor) i Windsurf"
     ],
     "card2Tag": "VS Code",
     "card2Title": "Razumijevanje u editoru",

@@ -1,4 +1,7 @@
 {
+  "toolNames": {
+    "grokBuild": "Grok Build (anciennement Cursor)"
+  },
   "portalStart": {
     "installApp": "Ou installer l'application",
     "finePre": "En continuant, vous acceptez les",
@@ -67,7 +70,7 @@
       "agents": {
         "label": "Agents de codage",
         "typical": "Chaque agent part de son propre morceau de conversation.",
-        "ours": "Claude Code, Cursor et Codex travaillent tous à partir de la même conception validée, comme contexte vivant."
+        "ours": "Claude Code, Grok Build (anciennement Cursor) et Codex travaillent tous à partir de la même conception validée, comme contexte vivant."
       },
       "changes": {
         "label": "Modifications",
@@ -141,7 +144,7 @@
       "titleA": "Votre conception devient",
       "titleB": "un contexte vivant",
       "titleC": "pour vos agents de codage.",
-      "text": "Connectez Claude Code, Cursor ou Codex à votre projet via le serveur MCP de Think4Ever. Chaque agent lit la même spécification validée au lieu de deviner, et son code revient dans votre espace de travail Think4Ever.",
+      "text": "Connectez Claude Code, Grok Build (anciennement Cursor) ou Codex à votre projet via le serveur MCP de Think4Ever. Chaque agent lit la même spécification validée au lieu de deviner, et son code revient dans votre espace de travail Think4Ever.",
       "step1A": "Créez un jeton dans",
       "step1Menu": "MCP & Tools",
       "step1B": ", puis ajoutez le serveur",
@@ -519,7 +522,7 @@
     "heroEyebrow": "Conception → Code",
     "heroTitlePrefix": "Développement piloté par les spécifications: transformez l'intention approuvée en ",
     "heroTitleHighlight": "implémentation cohérente.",
-    "heroSubtitle": "Le développement piloté par les spécifications consiste à s'accorder sur ce que le logiciel doit faire avant d'écrire le code. Dans Think4Ever, vous définissez les règles et les validez avec les personnes qui en sont responsables. Vous construisez ensuite avec Claude Code, Codex, Cursor ou un autre agent de codage compatible MCP.",
+    "heroSubtitle": "Le développement piloté par les spécifications consiste à s'accorder sur ce que le logiciel doit faire avant d'écrire le code. Dans Think4Ever, vous définissez les règles et les validez avec les personnes qui en sont responsables. Vous construisez ensuite avec Claude Code, Codex, Grok Build (anciennement Cursor) ou un autre agent de codage compatible MCP.",
     "heroCtaPrimary": "Commencer gratuitement →",
     "heroCtaSecondary": "Voir la démo produit ↗",
     "coherenceEyebrow": "Cohérence",
@@ -547,7 +550,7 @@
   },
   "integrationsPage": {
     "metaTitle": "Intégrations — Think4Ever MCP, agents et outils dev",
-    "metaDesc": "Transmettez le contexte système vérifié Think4Ever à Claude Code, Codex, Cursor, Windsurf et d'autres outils compatibles MCP.",
+    "metaDesc": "Transmettez le contexte système vérifié Think4Ever à Claude Code, Codex, Grok Build (anciennement Cursor), Windsurf et d'autres outils compatibles MCP.",
     "heroEyebrow": "Intégrations",
     "heroTitlePrefix": "Donnez à chaque agent de codage ",
     "heroTitleHighlight": "le même contexte système.",
@@ -563,7 +566,7 @@
     "card1List": [
       "Claude Code",
       "Codex",
-      "Cursor et Windsurf"
+      "Grok Build (anciennement Cursor) et Windsurf"
     ],
     "card2Tag": "VS Code",
     "card2Title": "La compréhension dans l'éditeur",

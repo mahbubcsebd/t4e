@@ -1,4 +1,7 @@
 {
+  "toolNames": {
+    "grokBuild": "Grok Build (sebelumnya Cursor)"
+  },
   "portalStart": {
     "installApp": "Atau pasang aplikasi",
     "finePre": "Dengan melanjutkan, Anda menyetujui",
@@ -67,7 +70,7 @@
       "agents": {
         "label": "Agen koding",
         "typical": "Setiap agen memulai dari potongan obrolannya sendiri.",
-        "ours": "Claude Code, Cursor, dan Codex semuanya bekerja dari rancangan yang sama dan telah disetujui, sebagai konteks hidup."
+        "ours": "Claude Code, Grok Build (sebelumnya Cursor), dan Codex semuanya bekerja dari rancangan yang sama dan telah disetujui, sebagai konteks hidup."
       },
       "changes": {
         "label": "Perubahan",
@@ -141,7 +144,7 @@
       "titleA": "Rancangan Anda menjadi",
       "titleB": "konteks hidup",
       "titleC": "bagi agen koding Anda.",
-      "text": "Hubungkan Claude Code, Cursor, atau Codex ke proyek Anda melalui server MCP Think4Ever. Setiap agen membaca spesifikasi yang sama dan telah disetujui, bukan menebak-nebak, dan kodenya kembali ke workspace Think4Ever Anda.",
+      "text": "Hubungkan Claude Code, Grok Build (sebelumnya Cursor), atau Codex ke proyek Anda melalui server MCP Think4Ever. Setiap agen membaca spesifikasi yang sama dan telah disetujui, bukan menebak-nebak, dan kodenya kembali ke workspace Think4Ever Anda.",
       "step1A": "Buat token di",
       "step1Menu": "MCP & Tools",
       "step1B": ", lalu tambahkan server",
@@ -519,7 +522,7 @@
     "heroEyebrow": "Desain → Kode",
     "heroTitlePrefix": "Pengembangan berbasis spesifikasi: ubah niat yang disetujui menjadi ",
     "heroTitleHighlight": "implementasi yang koheren.",
-    "heroSubtitle": "Pengembangan berbasis spesifikasi berarti menyepakati apa yang harus dilakukan perangkat lunak sebelum menulis kode. Di Think4Ever, Anda menetapkan aturan dan meninjaunya bersama pemiliknya. Setelah itu Anda membangun dengan Claude Code, Codex, Cursor, atau agen koding lain yang kompatibel dengan MCP.",
+    "heroSubtitle": "Pengembangan berbasis spesifikasi berarti menyepakati apa yang harus dilakukan perangkat lunak sebelum menulis kode. Di Think4Ever, Anda menetapkan aturan dan meninjaunya bersama pemiliknya. Setelah itu Anda membangun dengan Claude Code, Codex, Grok Build (sebelumnya Cursor), atau agen koding lain yang kompatibel dengan MCP.",
     "heroCtaPrimary": "Mulai gratis →",
     "heroCtaSecondary": "Tonton demo produk ↗",
     "coherenceEyebrow": "Koherensi",
@@ -547,7 +550,7 @@
   },
   "integrationsPage": {
     "metaTitle": "Integrasi — Think4Ever MCP, Agen Koding, dan Alat Developer",
-    "metaDesc": "Bawa konteks sistem Think4Ever yang telah ditinjau ke Claude Code, Codex, Cursor, Windsurf, serta klien MCP lainnya dengan aman.",
+    "metaDesc": "Bawa konteks sistem Think4Ever yang telah ditinjau ke Claude Code, Codex, Grok Build (sebelumnya Cursor), Windsurf, serta klien MCP lainnya dengan aman.",
     "heroEyebrow": "Integrasi",
     "heroTitlePrefix": "Berikan setiap agen koding ",
     "heroTitleHighlight": "konteks sistem yang sama.",
@@ -563,7 +566,7 @@
     "card1List": [
       "Claude Code",
       "Codex",
-      "Cursor dan Windsurf"
+      "Grok Build (sebelumnya Cursor) dan Windsurf"
     ],
     "card2Tag": "VS Code",
     "card2Title": "Pemahaman langsung di editor",

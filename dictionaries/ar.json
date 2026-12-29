@@ -1,4 +1,7 @@
 {
+  "toolNames": {
+    "grokBuild": "Grok Build (سابقًا Cursor)"
+  },
   "portalStart": {
     "installApp": "أو ثبّت التطبيق",
     "finePre": "بالمتابعة فإنك توافق على",
@@ -67,7 +70,7 @@
       "agents": {
         "label": "وكلاء البرمجة",
         "typical": "يبدأ كل وكيل من جزء خاص به من الدردشة.",
-        "ours": "يعمل Claude Code وCursor وCodex جميعًا انطلاقًا من التصميم المعتمد نفسه، بوصفه سياقًا حيًا."
+        "ours": "يعمل Claude Code وGrok Build (سابقًا Cursor) وCodex جميعًا انطلاقًا من التصميم المعتمد نفسه، بوصفه سياقًا حيًا."
       },
       "changes": {
         "label": "التغييرات",
@@ -141,7 +144,7 @@
       "titleA": "يصبح تصميمك",
       "titleB": "سياقًا حيًا",
       "titleC": "لوكلاء البرمجة لديك.",
-      "text": "اربط Claude Code أو Cursor أو Codex بمشروعك عبر خادم MCP الخاص بـ Think4Ever. يقرأ كل وكيل التوصيف المعتمد نفسه بدل التخمين، وتعود شيفرته إلى مساحة عملك في Think4Ever.",
+      "text": "اربط Claude Code أو Grok Build (سابقًا Cursor) أو Codex بمشروعك عبر خادم MCP الخاص بـ Think4Ever. يقرأ كل وكيل التوصيف المعتمد نفسه بدل التخمين، وتعود شيفرته إلى مساحة عملك في Think4Ever.",
       "step1A": "أنشئ رمزًا في",
       "step1Menu": "MCP & Tools",
       "step1B": "، ثم أضف الخادم",
@@ -519,7 +522,7 @@
     "heroEyebrow": "التصميم ← الشيفرة",
     "heroTitlePrefix": "التطوير القائم على المواصفات: حوّل الهدف المعتمد إلى ",
     "heroTitleHighlight": "تنفيذ متسق.",
-    "heroSubtitle": "يعني التطوير القائم على المواصفات الاتفاق على ما يجب أن تفعله البرمجيات قبل كتابة الشيفرة. في Think4Ever تحدّد القواعد وتراجعها مع أصحابها. ثم تبني باستخدام Claude Code أو Codex أو Cursor أو أي وكيل برمجة آخر متوافق مع MCP.",
+    "heroSubtitle": "يعني التطوير القائم على المواصفات الاتفاق على ما يجب أن تفعله البرمجيات قبل كتابة الشيفرة. في Think4Ever تحدّد القواعد وتراجعها مع أصحابها. ثم تبني باستخدام Claude Code أو Codex أو Grok Build (سابقًا Cursor) أو أي وكيل برمجة آخر متوافق مع MCP.",
     "heroCtaPrimary": "ابدأ مجانًا ←",
     "heroCtaSecondary": "شاهد عرض المنتج ↖",
     "coherenceEyebrow": "الاتساق",
@@ -547,7 +550,7 @@
   },
   "integrationsPage": {
     "metaTitle": "التكاملات — Think4Ever MCP ووكلاء البرمجة وأدوات المطورين",
-    "metaDesc": "انقل سياق نظام Think4Ever المراجَع إلى Claude Code وCodex وCursor وWindsurf وغيرها من الأدوات المتوافقة مع MCP لتحافظ على الاتساق.",
+    "metaDesc": "انقل سياق نظام Think4Ever المراجَع إلى Claude Code وCodex وGrok Build (سابقًا Cursor) وWindsurf وغيرها من الأدوات المتوافقة مع MCP لتحافظ على الاتساق.",
     "heroEyebrow": "التكاملات",
     "heroTitlePrefix": "امنح كل وكيل برمجة ",
     "heroTitleHighlight": "سياق النظام نفسه.",
@@ -563,7 +566,7 @@
     "card1List": [
       "Claude Code",
       "Codex",
-      "Cursor وWindsurf"
+      "Grok Build (سابقًا Cursor) وWindsurf"
     ],
     "card2Tag": "VS Code",
     "card2Title": "الفهم داخل المحرر",

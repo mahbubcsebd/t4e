@@ -1,4 +1,7 @@
 {
+  "toolNames": {
+    "grokBuild": "Grok Build (이전 Cursor)"
+  },
   "portalStart": {
     "installApp": "또는 앱 설치하기",
     "finePre": "계속 진행하시면 Think4Ever의",
@@ -67,7 +70,7 @@
       "agents": {
         "label": "코딩 에이전트",
         "typical": "에이전트마다 채팅의 일부분에서 시작합니다.",
-        "ours": "Claude Code, Cursor, Codex가 모두 승인된 같은 설계를 살아 있는 컨텍스트로 삼아 작업합니다."
+        "ours": "Claude Code, Grok Build (이전 Cursor), Codex가 모두 승인된 같은 설계를 살아 있는 컨텍스트로 삼아 작업합니다."
       },
       "changes": {
         "label": "변경",
@@ -141,7 +144,7 @@
       "titleA": "당신의 설계가 코딩 에이전트를 위한",
       "titleB": "살아 있는 컨텍스트",
       "titleC": "가 됩니다.",
-      "text": "Think4Ever MCP 서버를 통해 Claude Code, Cursor, Codex를 프로젝트에 연결하세요. 모든 에이전트가 추측하는 대신 승인된 같은 명세를 읽고, 에이전트가 만든 코드는 Think4Ever 워크스페이스로 돌아옵니다.",
+      "text": "Think4Ever MCP 서버를 통해 Claude Code, Grok Build (이전 Cursor), Codex를 프로젝트에 연결하세요. 모든 에이전트가 추측하는 대신 승인된 같은 명세를 읽고, 에이전트가 만든 코드는 Think4Ever 워크스페이스로 돌아옵니다.",
       "step1A": "다음에서 토큰을 만드세요:",
       "step1Menu": "MCP & Tools",
       "step1B": ". 그런 다음 서버",
@@ -519,7 +522,7 @@
     "heroEyebrow": "Design → Code",
     "heroTitlePrefix": "명세 기반 개발: 승인된 의도를 일관된 ",
     "heroTitleHighlight": "실제 구현으로 전환하세요.",
-    "heroSubtitle": "명세 기반 개발은 코드를 작성하기 전에 소프트웨어가 무엇을 해야 하는지 합의하는 것입니다. Think4Ever에서는 규칙을 정의하고 이를 책임지는 사람들과 함께 검토합니다. 그런 다음 Claude Code, Codex, Cursor 또는 MCP를 지원하는 다른 코딩 에이전트로 구축합니다.",
+    "heroSubtitle": "명세 기반 개발은 코드를 작성하기 전에 소프트웨어가 무엇을 해야 하는지 합의하는 것입니다. Think4Ever에서는 규칙을 정의하고 이를 책임지는 사람들과 함께 검토합니다. 그런 다음 Claude Code, Codex, Grok Build (이전 Cursor) 또는 MCP를 지원하는 다른 코딩 에이전트로 구축합니다.",
     "heroCtaPrimary": "무료로 시작하기 →",
     "heroCtaSecondary": "제품 데모 보기 ↗",
     "coherenceEyebrow": "일관성",
@@ -547,7 +550,7 @@
   },
   "integrationsPage": {
     "metaTitle": "통합 — Think4Ever MCP, 코딩 에이전트 및 개발자 도구",
-    "metaDesc": "검토된 Think4Ever 시스템 컨텍스트를 Claude Code, Codex, Cursor, Windsurf 및 기타 MCP 호환 도구로 그대로 전달하여, 에이전트와 모델이 바뀌어도 일관된 설계 기반 위에서 안전하게 개발을 이어가세요.",
+    "metaDesc": "검토된 Think4Ever 시스템 컨텍스트를 Claude Code, Codex, Grok Build (이전 Cursor), Windsurf 및 기타 MCP 호환 도구로 그대로 전달하여, 에이전트와 모델이 바뀌어도 일관된 설계 기반 위에서 안전하게 개발을 이어가세요.",
     "heroEyebrow": "통합",
     "heroTitlePrefix": "모든 코딩 에이전트에게 ",
     "heroTitleHighlight": "동일한 시스템 컨텍스트를 제공하세요.",
@@ -563,7 +566,7 @@
     "card1List": [
       "Claude Code",
       "Codex",
-      "Cursor 및 Windsurf"
+      "Grok Build (이전 Cursor) 및 Windsurf"
     ],
     "card2Tag": "VS Code",
     "card2Title": "에디터 안에서 바로 이해하기",

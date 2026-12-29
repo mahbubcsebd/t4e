@@ -1,4 +1,7 @@
 {
+  "toolNames": {
+    "grokBuild": "Grok Build (voorheen Cursor)"
+  },
   "portalStart": {
     "installApp": "Of installeer de app",
     "finePre": "Door verder te gaan accepteert u de",
@@ -67,7 +70,7 @@
       "agents": {
         "label": "Coding-agents",
         "typical": "Elke agent begint met zijn eigen stukje van een chat.",
-        "ours": "Claude Code, Cursor en Codex werken allemaal vanuit hetzelfde goedgekeurde ontwerp, als levende context."
+        "ours": "Claude Code, Grok Build (voorheen Cursor) en Codex werken allemaal vanuit hetzelfde goedgekeurde ontwerp, als levende context."
       },
       "changes": {
         "label": "Wijzigingen",
@@ -141,7 +144,7 @@
       "titleA": "Je ontwerp wordt",
       "titleB": "levende context",
       "titleC": "voor je coding-agents.",
-      "text": "Koppel Claude Code, Cursor of Codex aan je project via de Think4Ever MCP-server. Elke agent leest dezelfde goedgekeurde specificatie in plaats van te gokken, en zijn code komt terug in je Think4Ever-werkruimte.",
+      "text": "Koppel Claude Code, Grok Build (voorheen Cursor) of Codex aan je project via de Think4Ever MCP-server. Elke agent leest dezelfde goedgekeurde specificatie in plaats van te gokken, en zijn code komt terug in je Think4Ever-werkruimte.",
       "step1A": "Maak een token aan in",
       "step1Menu": "MCP & Tools",
       "step1B": ", en voeg dan de server",
@@ -519,7 +522,7 @@
     "heroEyebrow": "Design → Code",
     "heroTitlePrefix": "Specificatiegedreven ontwikkeling: zet goedgekeurd doel om in ",
     "heroTitleHighlight": "coherente implementatie.",
-    "heroSubtitle": "Specificatiegedreven ontwikkeling betekent afspreken wat de software moet doen voordat u de code schrijft. In Think4Ever legt u de regels vast en beoordeelt u ze met de mensen die erover gaan. Daarna bouwt u met Claude Code, Codex, Cursor of een andere MCP-compatibele coding-agent.",
+    "heroSubtitle": "Specificatiegedreven ontwikkeling betekent afspreken wat de software moet doen voordat u de code schrijft. In Think4Ever legt u de regels vast en beoordeelt u ze met de mensen die erover gaan. Daarna bouwt u met Claude Code, Codex, Grok Build (voorheen Cursor) of een andere MCP-compatibele coding-agent.",
     "heroCtaPrimary": "Gratis starten →",
     "heroCtaSecondary": "Productdemo bekijken ↗",
     "coherenceEyebrow": "Coherentie",
@@ -547,7 +550,7 @@
   },
   "integrationsPage": {
     "metaTitle": "Integraties — Think4Ever MCP, Coding Agents & Tools",
-    "metaDesc": "Neem beoordeelde systeemcontext van Think4Ever mee naar Claude Code, Codex, Cursor, Windsurf en andere MCP-compatibele ontwikkeltools.",
+    "metaDesc": "Neem beoordeelde systeemcontext van Think4Ever mee naar Claude Code, Codex, Grok Build (voorheen Cursor), Windsurf en andere MCP-compatibele ontwikkeltools.",
     "heroEyebrow": "Integraties",
     "heroTitlePrefix": "Geef elke coding-agent ",
     "heroTitleHighlight": "dezelfde systeemcontext.",
@@ -563,7 +566,7 @@
     "card1List": [
       "Claude Code",
       "Codex",
-      "Cursor en Windsurf"
+      "Grok Build (voorheen Cursor) en Windsurf"
     ],
     "card2Tag": "VS Code",
     "card2Title": "Begrip in uw editor",

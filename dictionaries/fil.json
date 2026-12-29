@@ -1,4 +1,7 @@
 {
+  "toolNames": {
+    "grokBuild": "Grok Build (dating Cursor)"
+  },
   "portalStart": {
     "installApp": "O i-install ang app",
     "finePre": "Sa pagpapatuloy, tinatanggap mo ang",
@@ -67,7 +70,7 @@
       "agents": {
         "label": "Mga coding agent",
         "typical": "Bawat agent ay nagsisimula sa sarili nitong bahagi ng chat.",
-        "ours": "Lahat ng Claude Code, Cursor at Codex ay gumagana mula sa iisang aprubadong disenyo, bilang buhay na konteksto."
+        "ours": "Lahat ng Claude Code, Grok Build (dating Cursor) at Codex ay gumagana mula sa iisang aprubadong disenyo, bilang buhay na konteksto."
       },
       "changes": {
         "label": "Mga pagbabago",
@@ -141,7 +144,7 @@
       "titleA": "Ang disenyo mo ay nagiging",
       "titleB": "buhay na konteksto",
       "titleC": "para sa mga coding agent mo.",
-      "text": "Ikonekta ang Claude Code, Cursor o Codex sa proyekto mo sa pamamagitan ng Think4Ever MCP server. Binabasa ng bawat agent ang iisang aprubadong spec sa halip na manghula, at bumabalik ang code nito sa Think4Ever workspace mo.",
+      "text": "Ikonekta ang Claude Code, Grok Build (dating Cursor) o Codex sa proyekto mo sa pamamagitan ng Think4Ever MCP server. Binabasa ng bawat agent ang iisang aprubadong spec sa halip na manghula, at bumabalik ang code nito sa Think4Ever workspace mo.",
       "step1A": "Gumawa ng token sa",
       "step1Menu": "MCP & Tools",
       "step1B": ", saka idagdag ang server",
@@ -519,7 +522,7 @@
     "heroEyebrow": "Design → Code",
     "heroTitlePrefix": "Spec-driven development: gawing ",
     "heroTitleHighlight": "magkakaugnay na implementasyon ang aprubadong intent.",
-    "heroSubtitle": "Ang spec-driven development ay ang pagkakasundo kung ano ang dapat gawin ng software bago isulat ang code. Sa Think4Ever, ikaw ang magtatakda ng mga patakaran at irere-review mo ang mga ito kasama ang mga may-ari nito. Pagkatapos, bumuo gamit ang Claude Code, Codex, Cursor o iba pang coding agent na compatible sa MCP.",
+    "heroSubtitle": "Ang spec-driven development ay ang pagkakasundo kung ano ang dapat gawin ng software bago isulat ang code. Sa Think4Ever, ikaw ang magtatakda ng mga patakaran at irere-review mo ang mga ito kasama ang mga may-ari nito. Pagkatapos, bumuo gamit ang Claude Code, Codex, Grok Build (dating Cursor) o iba pang coding agent na compatible sa MCP.",
     "heroCtaPrimary": "Magsimula nang libre →",
     "heroCtaSecondary": "Panoorin ang product demo ↗",
     "coherenceEyebrow": "Pagkakaugnay",
@@ -547,7 +550,7 @@
   },
   "integrationsPage": {
     "metaTitle": "Mga Integration — Think4Ever MCP at Coding Agent",
-    "metaDesc": "Dalhin ang nasuring context ng system ng Think4Ever sa Claude Code, Codex, Cursor, Windsurf at iba pang tool na compatible sa MCP.",
+    "metaDesc": "Dalhin ang nasuring context ng system ng Think4Ever sa Claude Code, Codex, Grok Build (dating Cursor), Windsurf at iba pang tool na compatible sa MCP.",
     "heroEyebrow": "Mga Integration",
     "heroTitlePrefix": "Bigyan ang bawat coding agent ng ",
     "heroTitleHighlight": "parehong context ng system.",
@@ -563,7 +566,7 @@
     "card1List": [
       "Claude Code",
       "Codex",
-      "Cursor at Windsurf"
+      "Grok Build (dating Cursor) at Windsurf"
     ],
     "card2Tag": "VS Code",
     "card2Title": "Pag-unawa sa loob ng editor",

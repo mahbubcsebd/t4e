@@ -1,4 +1,7 @@
 {
+  "toolNames": {
+    "grokBuild": "Grok Build (旧 Cursor)"
+  },
   "portalStart": {
     "installApp": "またはアプリをインストール",
     "finePre": "続行することで、",
@@ -67,7 +70,7 @@
       "agents": {
         "label": "コーディングエージェント",
         "typical": "各エージェントがチャットの一部分から始める。",
-        "ours": "Claude Code、Cursor、Codexのすべてが、承認済みの同じ設計を生きたコンテキストとして使って作業する。"
+        "ours": "Claude Code、Grok Build (旧 Cursor)、Codexのすべてが、承認済みの同じ設計を生きたコンテキストとして使って作業する。"
       },
       "changes": {
         "label": "変更",
@@ -141,7 +144,7 @@
       "titleA": "あなたの設計が、コーディングエージェントのための",
       "titleB": "生きたコンテキスト",
       "titleC": "になります。",
-      "text": "Think4EverのMCPサーバー経由で、Claude Code、Cursor、Codexをプロジェクトに接続します。どのエージェントも推測せず、承認済みの同じ仕様を読み、生成したコードはThink4Everのワークスペースに戻ります。",
+      "text": "Think4EverのMCPサーバー経由で、Claude Code、Grok Build (旧 Cursor)、Codexをプロジェクトに接続します。どのエージェントも推測せず、承認済みの同じ仕様を読み、生成したコードはThink4Everのワークスペースに戻ります。",
       "step1A": "次の場所でトークンを作成：",
       "step1Menu": "MCP & Tools",
       "step1B": "。続いて、サーバー",
@@ -519,7 +522,7 @@
     "heroEyebrow": "Design → Code",
     "heroTitlePrefix": "仕様駆動開発：承認された意図を",
     "heroTitleHighlight": "一貫性のある実装へ。",
-    "heroSubtitle": "仕様駆動開発とは、コードを書く前に、ソフトウェアが何をすべきかを合意することです。Think4Ever では、ルールを定義し、その責任者とレビューします。そのうえで、Claude Code、Codex、Cursor、またはその他の MCP 対応コーディングエージェントで構築します。",
+    "heroSubtitle": "仕様駆動開発とは、コードを書く前に、ソフトウェアが何をすべきかを合意することです。Think4Ever では、ルールを定義し、その責任者とレビューします。そのうえで、Claude Code、Codex、Grok Build (旧 Cursor)、またはその他の MCP 対応コーディングエージェントで構築します。",
     "heroCtaPrimary": "無料で始める →",
     "heroCtaSecondary": "製品デモを見る ↗",
     "coherenceEyebrow": "一貫性",
@@ -547,7 +550,7 @@
   },
   "integrationsPage": {
     "metaTitle": "連携機能 — Think4Ever MCP、エージェントおよび開発ツール",
-    "metaDesc": "レビュー済みのThink4EverシステムコンテキストをClaude Code、Codex、Cursor、WindsurfなどのMCP対応開発ツールやVS Code拡張、APIへ連携し、セッションやモデルをまたいだ一貫した開発体験をすべてのチームに提供します。",
+    "metaDesc": "レビュー済みのThink4EverシステムコンテキストをClaude Code、Codex、Grok Build (旧 Cursor)、WindsurfなどのMCP対応開発ツールやVS Code拡張、APIへ連携し、セッションやモデルをまたいだ一貫した開発体験をすべてのチームに提供します。",
     "heroEyebrow": "連携機能",
     "heroTitlePrefix": "すべてのコーディングエージェントに",
     "heroTitleHighlight": "同じシステムコンテキストを。",
@@ -563,7 +566,7 @@
     "card1List": [
       "Claude Code",
       "Codex",
-      "CursorとWindsurf"
+      "Grok Build (旧 Cursor)とWindsurf"
     ],
     "card2Tag": "VS Code",
     "card2Title": "エディタ内でのシステム理解",

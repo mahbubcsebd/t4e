@@ -31,7 +31,7 @@ export default async function IntegrationsPage({ params }) {
 
 export const fallbackMetadata = {
   title: "Integrations — Think4Ever MCP, Coding Agents and Developer Tools",
-  description: "Carry reviewed Think4Ever system context into Claude Code, Codex, Cursor, Windsurf and other MCP-compatible tools.",
+  description: "Carry reviewed Think4Ever system context into Claude Code, Codex, Grok Build (formerly Cursor), Windsurf and other MCP-compatible tools.",
 };
 
 export async function generateMetadata() {

@@ -1,4 +1,7 @@
 {
+  "toolNames": {
+    "grokBuild": "Grok Build (früher Cursor)"
+  },
   "portalStart": {
     "installApp": "Oder App installieren",
     "finePre": "Mit dem Fortfahren akzeptieren Sie die",
@@ -67,7 +70,7 @@
       "agents": {
         "label": "Coding-Agents",
         "typical": "Jeder Agent startet mit seinem eigenen Ausschnitt eines Chats.",
-        "ours": "Claude Code, Cursor und Codex arbeiten alle auf Basis desselben genehmigten Entwurfs, als lebendiger Kontext."
+        "ours": "Claude Code, Grok Build (früher Cursor) und Codex arbeiten alle auf Basis desselben genehmigten Entwurfs, als lebendiger Kontext."
       },
       "changes": {
         "label": "Änderungen",
@@ -141,7 +144,7 @@
       "titleA": "Ihr Entwurf wird zum",
       "titleB": "lebendigen Kontext",
       "titleC": "für Ihre Coding-Agents.",
-      "text": "Verbinden Sie Claude Code, Cursor oder Codex über den Think4Ever-MCP-Server mit Ihrem Projekt. Jeder Agent liest dieselbe genehmigte Spezifikation, statt zu raten, und sein Code landet zurück in Ihrem Think4Ever-Workspace.",
+      "text": "Verbinden Sie Claude Code, Grok Build (früher Cursor) oder Codex über den Think4Ever-MCP-Server mit Ihrem Projekt. Jeder Agent liest dieselbe genehmigte Spezifikation, statt zu raten, und sein Code landet zurück in Ihrem Think4Ever-Workspace.",
       "step1A": "Erstellen Sie ein Token unter",
       "step1Menu": "MCP & Tools",
       "step1B": ", und fügen Sie dann den Server",
@@ -519,7 +522,7 @@
     "heroEyebrow": "Design → Code",
     "heroTitlePrefix": "Spec-Driven Development: aus genehmigter Intention ",
     "heroTitleHighlight": "kohärente Umsetzung machen.",
-    "heroSubtitle": "Spec-Driven Development heißt: Erst festlegen, was die Software leisten muss, dann den Code schreiben. In Think4Ever definieren Sie die Regeln und stimmen sie mit den Verantwortlichen ab. Anschließend bauen Sie mit Claude Code, Codex, Cursor oder einem anderen MCP-kompatiblen Coding-Agenten.",
+    "heroSubtitle": "Spec-Driven Development heißt: Erst festlegen, was die Software leisten muss, dann den Code schreiben. In Think4Ever definieren Sie die Regeln und stimmen sie mit den Verantwortlichen ab. Anschließend bauen Sie mit Claude Code, Codex, Grok Build (früher Cursor) oder einem anderen MCP-kompatiblen Coding-Agenten.",
     "heroCtaPrimary": "Jetzt starten →",
     "heroCtaSecondary": "Produktdemo ansehen ↗",
     "coherenceEyebrow": "Kohärenz",
@@ -547,7 +550,7 @@
   },
   "integrationsPage": {
     "metaTitle": "Integrationen — Think4Ever MCP, Coding-Agenten & Tools",
-    "metaDesc": "Übertragen Sie geprüften Think4Ever-Systemkontext nahtlos in Claude Code, Codex, Cursor, Windsurf und weitere MCP-kompatible Entwicklerwerkzeuge.",
+    "metaDesc": "Übertragen Sie geprüften Think4Ever-Systemkontext in Claude Code, Codex, Grok Build (früher Cursor), Windsurf und andere MCP-Tools.",
     "heroEyebrow": "Integrationen",
     "heroTitlePrefix": "Geben Sie jedem Coding-Agenten ",
     "heroTitleHighlight": "denselben Systemkontext.",
@@ -563,7 +566,7 @@
     "card1List": [
       "Claude Code",
       "Codex",
-      "Cursor und Windsurf"
+      "Grok Build (früher Cursor) und Windsurf"
     ],
     "card2Tag": "VS Code",
     "card2Title": "Verständnis direkt im Editor",
