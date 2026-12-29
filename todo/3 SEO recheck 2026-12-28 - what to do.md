@@ -49,7 +49,7 @@ Recheck still shows these open only because the live site is old. After upload, 
   - /resources/compare-ai-app-builders/: mark Rocket closed or remove column (then fix "seven products" / "six app builders")
   - Anything tutorial: hosting date after 2027-01-04, data date after 2027-03-04; menu "by 2027-01-04" too (M11)
 - [x] **H23** [repo `public/.htaccess`] DONE 29 Dec (commit 26da006; generic rule) — 71 old `/docs/*.html` copies still open (6 show revoked token). Generic 301 `docs/X.html → /docs/X/` (today only onboarding + production_hardening). Ask hosting to delete the old .html files.
-- [ ] **H22** [repo + docs] stop telling teams to commit `.mcp.json` with token. Ours: `/tutorials/how-to-design-in-think/` (all langs) — say token comes from env variable, each person makes own. Docs: mcp_claude_code, think_mcp.
+- [x] **H22** [repo DONE 29 Dec, commit 5b243e4; docs part open] stop telling teams to commit `.mcp.json` with token. Ours: `/tutorials/how-to-design-in-think/` (all langs) — say token comes from env variable, each person makes own. Docs: mcp_claude_code, think_mcp.
 - [ ] **H25** [repo][wait Legal] /es/terms-and-conditions/ and /es/privacy-policy/ miss parts of English (list in PDF p.3).
 - [ ] **H26** [repo][wait Legal] remove LGPD from `content/blog/pt/from-prototype-to-production-think4ever-hardening.md` and `content/tutorials/pt/make-vibe-coded-applications-production-ready.md` (or Legal confirms).
 - [ ] H12 (partly) [docs] /docs/portal/settings/ + /docs/portal/workspace/ still describe subscriptions.
@@ -64,7 +64,7 @@ Recheck still shows these open only because the live site is old. After upload, 
 - [x] **M30** [.htaccess] DONE 29 Dec (commit 26da006; generic: redirect when docs/X/index.html exists, covers all 76) — ~20 (report says 76) old addresses without `/docs/` → `/docs/X/` (gap_analysis, business_rules, concept_summary, mcp_code_quality, portal/*, integration_maps, project_plan, introduction, technical_diagrams, production_hardening, dev/generating_concepts, requirements, concept, requirements_gap_analysis, screen_look_check); `/es/portal/support/` → docs support page
 - [ ] **M26** [wait Legal + PostHog owner] consent before PostHog; then load `t4e-analytics.js` only after "yes" where required
 - [x] **M27** DONE 29 Dec (uncommitted, build OK; the other ~100 links were already fixed earlier) 150 links in 25 translations open English page: /security/→/contact-us/, /design-to-code/→/customers/, marketplace blog→/marketplaces/, compare page→home, /price/, hardening blog. Use `localePath`.
-- [x] **M28** PARTLY 29 Dec (no Chrome recording possible here): AuthModalContext value was a new object every render, so Header + hero re-rendered on every provider update; now memoized, and modal mount runs in startTransition so the tap paints first. Re-measure INP in PageSpeed/CrUX after upload; if still >200 ms, record menu tap in Chrome Performance.
+- [~] **M28** PARTLY (91d7a2e) 29 Dec (no Chrome recording possible here): AuthModalContext value was a new object every render, so Header + hero re-rendered on every provider update; now memoized, and modal mount runs in startTransition so the tap paints first. Re-measure INP in PageSpeed/CrUX after upload; if still >200 ms, record menu tap in Chrome Performance.
 - [ ] **M29** 404 page (all langs): logo, menu, search, home link; keep 404 status. (Docs 404 = [docs])
 - [ ] **M31** [wait Legal] privacy policy: retention, customer code, AI providers, ad partners; terms: credits, Marketplace, "exclusively"
 - [ ] **M32** [wait Marketing] contradictions: home "Nine checks beyond security"; vibe-coding blog ("drift", "mandatory gate", Lovable "Reactive"); One Spec blog ("guarantees", "simulated session logs" under "Real-World"); turn-ideas blog "10× velocity" — all langs
@@ -94,13 +94,13 @@ Recheck still shows these open only because the live site is old. After upload, 
 ## 4. Low — open / partly done
 
 ### This repo
-- [ ] L6 (partly) show publication date visibly on 4 tutorials
-- [ ] L7 (partly) 26 of 136 English pages skip a heading level
-- [ ] L21 /customers/ 367 px at 360 px screen — link "Read the EY Caribbean story" must wrap
+- [x] L6 (no change: dates already shown) show publication date visibly on 4 tutorials
+- [x] L7 (no change: no skipped levels in out/ English pages) 26 of 136 English pages skip a heading level
+- [x] DONE 29 Dec (12c6b8d) L21 /customers/ 367 px at 360 px screen — link "Read the EY Caribbean story" must wrap
 - [x] L22 DONE 29 Dec (commit 0e08202) blog search box `aria-label` in page language (26 langs)
 - [x] L23 DONE 29 Dec (commit e0f732a) /price/ FAQPage JSON-LD answer "Can I use my own coding tools?" ends "See ." → include link text
 - [x] L24 DONE 29 Dec (commit 98904e1) "Customer stories" in menu/footer (25 langs), "Expand question" aria label, tutorial image alts in hu + hy
-- [ ] L25 BreadcrumbList on 13 blog articles, 13 tutorials, compare page (+ getting-started = docs)
+- [x] DONE 29 Dec (e14760e) L25 BreadcrumbList on 13 blog articles, 13 tutorials, compare page (+ getting-started = docs)
 - [x] L27 DONE 29 Dec (commit a178517) nine number-only source links in Living Blueprint blog → `aria-label` with source name, all langs
 - [x] L28 [.htaccess] DONE 29 Dec (commit 26da006) — HSTS `max-age` ≥ 15552000 (180 d); add `Referrer-Policy: strict-origin-when-cross-origin`
 - [x] L30 DONE 29 Dec (commit 0731372) pt /design-to-code/ title ends "T4E" → Think4Ever (`dictionaries/pt.json`); pt + ja /marketplaces/ and marketplace blog share one title → make unique
