@@ -324,7 +324,7 @@ image: "/images/blog/think4ever-marketplace-thumbnail.jpg"
 </details>
 </div>
 
-<p class="mt-4">Ավելի շատ պատասխաններ կան <a href="https://think4ever.com/marketplaces/" class="text-[#1b30a7] hover:underline font-bold">Marketplace էջում</a> և <a href="https://think4ever.com/docs/portal/marketplace/" class="text-[#1b30a7] hover:underline font-bold">Marketplace-ի փաստաթղթերում</a>։</p>
+<p class="mt-4">Ավելի շատ պատասխաններ կան <a href="/hy/marketplaces/" class="text-[#1b30a7] hover:underline font-bold">Marketplace էջում</a> և <a href="https://think4ever.com/docs/portal/marketplace/" class="text-[#1b30a7] hover:underline font-bold">Marketplace-ի փաստաթղթերում</a>։</p>
 </section>
 
 <div class="h-px bg-gray-100 my-8"></div>
@@ -341,7 +341,7 @@ image: "/images/blog/think4ever-marketplace-thumbnail.jpg"
 
 <div class="mt-8 p-6 bg-gray-50 rounded-xl border border-gray-100">
   <p class="text-gray-900 font-medium m-0">
-    <a href="https://think4ever.com/marketplaces/" class="text-[#1b30a7] hover:underline font-bold">Սկսեք աշխատանքի ընդունումը</a> կամ <a href="https://think4ever.com/marketplaces/" class="text-[#1b30a7] hover:underline font-bold">դիմեք որպես մասնագետ</a> այսօր։
+    <a href="/hy/marketplaces/" class="text-[#1b30a7] hover:underline font-bold">Սկսեք աշխատանքի ընդունումը</a> կամ <a href="/hy/marketplaces/" class="text-[#1b30a7] hover:underline font-bold">դիմեք որպես մասնագետ</a> այսօր։
   </p>
 </div>
 </section>

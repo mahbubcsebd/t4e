@@ -324,7 +324,7 @@ image: "/images/blog/think4ever-marketplace-thumbnail.jpg"
 </details>
 </div>
 
-<p class="mt-4">Altre risposte sono disponibili nella <a href="https://think4ever.com/marketplaces/" class="text-[#1b30a7] hover:underline font-bold">pagina del Marketplace</a> e nella <a href="https://think4ever.com/docs/portal/marketplace/" class="text-[#1b30a7] hover:underline font-bold">documentazione del Marketplace</a>.</p>
+<p class="mt-4">Altre risposte sono disponibili nella <a href="/it/marketplaces/" class="text-[#1b30a7] hover:underline font-bold">pagina del Marketplace</a> e nella <a href="https://think4ever.com/docs/portal/marketplace/" class="text-[#1b30a7] hover:underline font-bold">documentazione del Marketplace</a>.</p>
 </section>
 
 <div class="h-px bg-gray-100 my-8"></div>
@@ -341,7 +341,7 @@ image: "/images/blog/think4ever-marketplace-thumbnail.jpg"
 
 <div class="mt-8 p-6 bg-gray-50 rounded-xl border border-gray-100">
   <p class="text-gray-900 font-medium m-0">
-    <a href="https://think4ever.com/marketplaces/" class="text-[#1b30a7] hover:underline font-bold">Inizi ad assumere</a> oppure <a href="https://think4ever.com/marketplaces/" class="text-[#1b30a7] hover:underline font-bold">si candidi come talento</a> oggi stesso.
+    <a href="/it/marketplaces/" class="text-[#1b30a7] hover:underline font-bold">Inizi ad assumere</a> oppure <a href="/it/marketplaces/" class="text-[#1b30a7] hover:underline font-bold">si candidi come talento</a> oggi stesso.
   </p>
 </div>
 </section>

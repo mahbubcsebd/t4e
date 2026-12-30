@@ -323,7 +323,7 @@ image: "/images/blog/think4ever-marketplace-thumbnail.jpg"
 </details>
 </div>
 
-<p class="mt-4">Xem thêm câu trả lời tại <a href="https://think4ever.com/marketplaces/" class="text-[#1b30a7] hover:underline font-bold">trang Marketplace</a> và trong <a href="https://think4ever.com/docs/portal/marketplace/" class="text-[#1b30a7] hover:underline font-bold">tài liệu Marketplace</a>.</p>
+<p class="mt-4">Xem thêm câu trả lời tại <a href="/vi/marketplaces/" class="text-[#1b30a7] hover:underline font-bold">trang Marketplace</a> và trong <a href="https://think4ever.com/docs/portal/marketplace/" class="text-[#1b30a7] hover:underline font-bold">tài liệu Marketplace</a>.</p>
 </section>
 
 <div class="h-px bg-gray-100 my-8"></div>
@@ -340,7 +340,7 @@ image: "/images/blog/think4ever-marketplace-thumbnail.jpg"
 
 <div class="mt-8 p-6 bg-gray-50 rounded-xl border border-gray-100">
   <p class="text-gray-900 font-medium m-0">
-    <a href="https://think4ever.com/marketplaces/" class="text-[#1b30a7] hover:underline font-bold">Bắt đầu tuyển dụng</a> hoặc <a href="https://think4ever.com/marketplaces/" class="text-[#1b30a7] hover:underline font-bold">ứng tuyển làm chuyên gia</a> ngay hôm nay.
+    <a href="/vi/marketplaces/" class="text-[#1b30a7] hover:underline font-bold">Bắt đầu tuyển dụng</a> hoặc <a href="/vi/marketplaces/" class="text-[#1b30a7] hover:underline font-bold">ứng tuyển làm chuyên gia</a> ngay hôm nay.
   </p>
 </div>
 </section>

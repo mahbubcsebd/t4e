@@ -324,7 +324,7 @@ image: "/images/blog/think4ever-marketplace-thumbnail.jpg"
 </details>
 </div>
 
-<p class="mt-4">Mai multe răspunsuri găsiți pe <a href="https://think4ever.com/marketplaces/" class="text-[#1b30a7] hover:underline font-bold">pagina Marketplace</a> și în <a href="https://think4ever.com/docs/portal/marketplace/" class="text-[#1b30a7] hover:underline font-bold">documentația Marketplace</a>.</p>
+<p class="mt-4">Mai multe răspunsuri găsiți pe <a href="/ro/marketplaces/" class="text-[#1b30a7] hover:underline font-bold">pagina Marketplace</a> și în <a href="https://think4ever.com/docs/portal/marketplace/" class="text-[#1b30a7] hover:underline font-bold">documentația Marketplace</a>.</p>
 </section>
 
 <div class="h-px bg-gray-100 my-8"></div>
@@ -341,7 +341,7 @@ image: "/images/blog/think4ever-marketplace-thumbnail.jpg"
 
 <div class="mt-8 p-6 bg-gray-50 rounded-xl border border-gray-100">
   <p class="text-gray-900 font-medium m-0">
-    <a href="https://think4ever.com/marketplaces/" class="text-[#1b30a7] hover:underline font-bold">Începeți să angajați</a> sau <a href="https://think4ever.com/marketplaces/" class="text-[#1b30a7] hover:underline font-bold">aplicați ca talent</a> chiar astăzi.
+    <a href="/ro/marketplaces/" class="text-[#1b30a7] hover:underline font-bold">Începeți să angajați</a> sau <a href="/ro/marketplaces/" class="text-[#1b30a7] hover:underline font-bold">aplicați ca talent</a> chiar astăzi.
   </p>
 </div>
 </section>

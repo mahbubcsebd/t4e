@@ -323,7 +323,7 @@ image: "/images/blog/think4ever-marketplace-thumbnail.jpg"
 </details>
 </div>
 
-<p class="mt-4">Flere svar findes på <a href="https://think4ever.com/marketplaces/" class="text-[#1b30a7] hover:underline font-bold">Marketplace-siden</a> og i <a href="https://think4ever.com/docs/portal/marketplace/" class="text-[#1b30a7] hover:underline font-bold">Marketplace-dokumentationen</a>.</p>
+<p class="mt-4">Flere svar findes på <a href="/da/marketplaces/" class="text-[#1b30a7] hover:underline font-bold">Marketplace-siden</a> og i <a href="https://think4ever.com/docs/portal/marketplace/" class="text-[#1b30a7] hover:underline font-bold">Marketplace-dokumentationen</a>.</p>
 </section>
 
 <div class="h-px bg-gray-100 my-8"></div>
@@ -340,7 +340,7 @@ image: "/images/blog/think4ever-marketplace-thumbnail.jpg"
 
 <div class="mt-8 p-6 bg-gray-50 rounded-xl border border-gray-100">
   <p class="text-gray-900 font-medium m-0">
-    <a href="https://think4ever.com/marketplaces/" class="text-[#1b30a7] hover:underline font-bold">Start ansættelse</a> eller <a href="https://think4ever.com/marketplaces/" class="text-[#1b30a7] hover:underline font-bold">ansøg som talent</a> i dag.
+    <a href="/da/marketplaces/" class="text-[#1b30a7] hover:underline font-bold">Start ansættelse</a> eller <a href="/da/marketplaces/" class="text-[#1b30a7] hover:underline font-bold">ansøg som talent</a> i dag.
   </p>
 </div>
 </section>

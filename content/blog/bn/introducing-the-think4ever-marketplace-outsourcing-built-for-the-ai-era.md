@@ -324,7 +324,7 @@ image: "/images/blog/think4ever-marketplace-thumbnail.jpg"
 </details>
 </div>
 
-<p class="mt-4">আরও উত্তর রয়েছে <a href="https://think4ever.com/marketplaces/" class="text-[#1b30a7] hover:underline font-bold">মার্কেটপ্লেস পেজে</a> এবং <a href="https://think4ever.com/docs/portal/marketplace/" class="text-[#1b30a7] hover:underline font-bold">মার্কেটপ্লেস ডকুমেন্টেশনে</a>।</p>
+<p class="mt-4">আরও উত্তর রয়েছে <a href="/bn/marketplaces/" class="text-[#1b30a7] hover:underline font-bold">মার্কেটপ্লেস পেজে</a> এবং <a href="https://think4ever.com/docs/portal/marketplace/" class="text-[#1b30a7] hover:underline font-bold">মার্কেটপ্লেস ডকুমেন্টেশনে</a>।</p>
 </section>
 
 <div class="h-px bg-gray-100 my-8"></div>
@@ -340,7 +340,7 @@ image: "/images/blog/think4ever-marketplace-thumbnail.jpg"
 </ul>
 
 <div class="mt-8 p-6 bg-gray-50 rounded-xl border border-gray-100">
-  <p class="text-gray-900 font-medium m-0">আজই <a href="https://think4ever.com/marketplaces/" class="text-[#1b30a7] hover:underline font-bold">নিয়োগ শুরু করুন</a> অথবা <a href="https://think4ever.com/marketplaces/" class="text-[#1b30a7] hover:underline font-bold">প্রতিভা হিসেবে আবেদন করুন</a>।</p>
+  <p class="text-gray-900 font-medium m-0">আজই <a href="/bn/marketplaces/" class="text-[#1b30a7] hover:underline font-bold">নিয়োগ শুরু করুন</a> অথবা <a href="/bn/marketplaces/" class="text-[#1b30a7] hover:underline font-bold">প্রতিভা হিসেবে আবেদন করুন</a>।</p>
 </div>
 </section>
 </div>

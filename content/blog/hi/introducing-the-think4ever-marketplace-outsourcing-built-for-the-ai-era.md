@@ -323,7 +323,7 @@ image: "/images/blog/think4ever-marketplace-thumbnail.jpg"
 </details>
 </div>
 
-<p class="mt-4">अधिक उत्तर <a href="https://think4ever.com/marketplaces/" class="text-[#1b30a7] hover:underline font-bold">Marketplace पेज</a> और <a href="https://think4ever.com/docs/portal/marketplace/" class="text-[#1b30a7] hover:underline font-bold">Marketplace दस्तावेज़</a> में हैं।</p>
+<p class="mt-4">अधिक उत्तर <a href="/hi/marketplaces/" class="text-[#1b30a7] hover:underline font-bold">Marketplace पेज</a> और <a href="https://think4ever.com/docs/portal/marketplace/" class="text-[#1b30a7] hover:underline font-bold">Marketplace दस्तावेज़</a> में हैं।</p>
 </section>
 
 <div class="h-px bg-gray-100 my-8"></div>
@@ -340,7 +340,7 @@ image: "/images/blog/think4ever-marketplace-thumbnail.jpg"
 
 <div class="mt-8 p-6 bg-gray-50 rounded-xl border border-gray-100">
   <p class="text-gray-900 font-medium m-0">
-    आज ही <a href="https://think4ever.com/marketplaces/" class="text-[#1b30a7] hover:underline font-bold">हायरिंग शुरू करें</a> या <a href="https://think4ever.com/marketplaces/" class="text-[#1b30a7] hover:underline font-bold">प्रतिभा के रूप में आवेदन करें</a>।
+    आज ही <a href="/hi/marketplaces/" class="text-[#1b30a7] hover:underline font-bold">हायरिंग शुरू करें</a> या <a href="/hi/marketplaces/" class="text-[#1b30a7] hover:underline font-bold">प्रतिभा के रूप में आवेदन करें</a>।
   </p>
 </div>
 </section>

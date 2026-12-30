@@ -324,7 +324,7 @@ image: "/images/blog/think4ever-marketplace-thumbnail.jpg"
 </details>
 </div>
 
-<p class="mt-4">További válaszok a <a href="https://think4ever.com/marketplaces/" class="text-[#1b30a7] hover:underline font-bold">Marketplace oldalon</a> és a <a href="https://think4ever.com/docs/portal/marketplace/" class="text-[#1b30a7] hover:underline font-bold">Marketplace dokumentációjában</a> találhatók.</p>
+<p class="mt-4">További válaszok a <a href="/hu/marketplaces/" class="text-[#1b30a7] hover:underline font-bold">Marketplace oldalon</a> és a <a href="https://think4ever.com/docs/portal/marketplace/" class="text-[#1b30a7] hover:underline font-bold">Marketplace dokumentációjában</a> találhatók.</p>
 </section>
 
 <div class="h-px bg-gray-100 my-8"></div>
@@ -341,7 +341,7 @@ image: "/images/blog/think4ever-marketplace-thumbnail.jpg"
 
 <div class="mt-8 p-6 bg-gray-50 rounded-xl border border-gray-100">
   <p class="text-gray-900 font-medium m-0">
-    <a href="https://think4ever.com/marketplaces/" class="text-[#1b30a7] hover:underline font-bold">Kezdje a felvételt</a> vagy <a href="https://think4ever.com/marketplaces/" class="text-[#1b30a7] hover:underline font-bold">jelentkezzen szakemberként</a> még ma.
+    <a href="/hu/marketplaces/" class="text-[#1b30a7] hover:underline font-bold">Kezdje a felvételt</a> vagy <a href="/hu/marketplaces/" class="text-[#1b30a7] hover:underline font-bold">jelentkezzen szakemberként</a> még ma.
   </p>
 </div>
 </section>

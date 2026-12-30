@@ -323,7 +323,7 @@ image: "/images/blog/think4ever-marketplace-thumbnail.jpg"
 </details>
 </div>
 
-<p class="mt-4">Meer antwoorden vindt u op de <a href="https://think4ever.com/marketplaces/" class="text-[#1b30a7] hover:underline font-bold">Marketplace-pagina</a> en in de <a href="https://think4ever.com/docs/portal/marketplace/" class="text-[#1b30a7] hover:underline font-bold">Marketplace-documentatie</a>.</p>
+<p class="mt-4">Meer antwoorden vindt u op de <a href="/nl/marketplaces/" class="text-[#1b30a7] hover:underline font-bold">Marketplace-pagina</a> en in de <a href="https://think4ever.com/docs/portal/marketplace/" class="text-[#1b30a7] hover:underline font-bold">Marketplace-documentatie</a>.</p>
 </section>
 
 <div class="h-px bg-gray-100 my-8"></div>
@@ -340,7 +340,7 @@ image: "/images/blog/think4ever-marketplace-thumbnail.jpg"
 
 <div class="mt-8 p-6 bg-gray-50 rounded-xl border border-gray-100">
   <p class="text-gray-900 font-medium m-0">
-    <a href="https://think4ever.com/marketplaces/" class="text-[#1b30a7] hover:underline font-bold">Start met inhuren</a> of <a href="https://think4ever.com/marketplaces/" class="text-[#1b30a7] hover:underline font-bold">meld u vandaag aan als talent</a>.
+    <a href="/nl/marketplaces/" class="text-[#1b30a7] hover:underline font-bold">Start met inhuren</a> of <a href="/nl/marketplaces/" class="text-[#1b30a7] hover:underline font-bold">meld u vandaag aan als talent</a>.
   </p>
 </div>
 </section>

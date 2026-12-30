@@ -323,7 +323,7 @@ image: "/images/blog/think4ever-marketplace-thumbnail.jpg"
 </details>
 </div>
 
-<p class="mt-4">더 많은 답변은 <a href="https://think4ever.com/marketplaces/" class="text-[#1b30a7] hover:underline font-bold">Marketplace 페이지</a>와 <a href="https://think4ever.com/docs/portal/marketplace/" class="text-[#1b30a7] hover:underline font-bold">Marketplace 문서</a>에서 확인하실 수 있습니다.</p>
+<p class="mt-4">더 많은 답변은 <a href="/ko/marketplaces/" class="text-[#1b30a7] hover:underline font-bold">Marketplace 페이지</a>와 <a href="https://think4ever.com/docs/portal/marketplace/" class="text-[#1b30a7] hover:underline font-bold">Marketplace 문서</a>에서 확인하실 수 있습니다.</p>
 </section>
 
 <div class="h-px bg-gray-100 my-8"></div>
@@ -340,7 +340,7 @@ image: "/images/blog/think4ever-marketplace-thumbnail.jpg"
 
 <div class="mt-8 p-6 bg-gray-50 rounded-xl border border-gray-100">
   <p class="text-gray-900 font-medium m-0">
-    오늘 바로 <a href="https://think4ever.com/marketplaces/" class="text-[#1b30a7] hover:underline font-bold">채용 시작하기</a> 또는 <a href="https://think4ever.com/marketplaces/" class="text-[#1b30a7] hover:underline font-bold">인재로 지원하기</a>를 눌러 보세요.
+    오늘 바로 <a href="/ko/marketplaces/" class="text-[#1b30a7] hover:underline font-bold">채용 시작하기</a> 또는 <a href="/ko/marketplaces/" class="text-[#1b30a7] hover:underline font-bold">인재로 지원하기</a>를 눌러 보세요.
   </p>
 </div>
 </section>

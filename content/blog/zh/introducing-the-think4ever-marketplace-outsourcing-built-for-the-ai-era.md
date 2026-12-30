@@ -323,7 +323,7 @@ image: "/images/blog/think4ever-marketplace-thumbnail.jpg"
 </details>
 </div>
 
-<p class="mt-4">更多解答请见 <a href="https://think4ever.com/marketplaces/" class="text-[#1b30a7] hover:underline font-bold">Marketplace 页面</a>和 <a href="https://think4ever.com/docs/portal/marketplace/" class="text-[#1b30a7] hover:underline font-bold">Marketplace 文档</a>。</p>
+<p class="mt-4">更多解答请见 <a href="/zh/marketplaces/" class="text-[#1b30a7] hover:underline font-bold">Marketplace 页面</a>和 <a href="https://think4ever.com/docs/portal/marketplace/" class="text-[#1b30a7] hover:underline font-bold">Marketplace 文档</a>。</p>
 </section>
 
 <div class="h-px bg-gray-100 my-8"></div>
@@ -340,7 +340,7 @@ image: "/images/blog/think4ever-marketplace-thumbnail.jpg"
 
 <div class="mt-8 p-6 bg-gray-50 rounded-xl border border-gray-100">
   <p class="text-gray-900 font-medium m-0">
-    今天就<a href="https://think4ever.com/marketplaces/" class="text-[#1b30a7] hover:underline font-bold">开始招聘</a>或<a href="https://think4ever.com/marketplaces/" class="text-[#1b30a7] hover:underline font-bold">以人才身份申请</a>。
+    今天就<a href="/zh/marketplaces/" class="text-[#1b30a7] hover:underline font-bold">开始招聘</a>或<a href="/zh/marketplaces/" class="text-[#1b30a7] hover:underline font-bold">以人才身份申请</a>。
   </p>
 </div>
 </section>

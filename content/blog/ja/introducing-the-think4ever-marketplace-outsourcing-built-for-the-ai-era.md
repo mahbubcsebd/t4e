@@ -323,7 +323,7 @@ image: "/images/blog/think4ever-marketplace-thumbnail.jpg"
 </details>
 </div>
 
-<p class="mt-4">さらに詳しい回答は、<a href="https://think4ever.com/marketplaces/" class="text-[#1b30a7] hover:underline font-bold">Marketplaceページ</a>および<a href="https://think4ever.com/docs/portal/marketplace/" class="text-[#1b30a7] hover:underline font-bold">Marketplaceドキュメント</a>をご覧ください。</p>
+<p class="mt-4">さらに詳しい回答は、<a href="/ja/marketplaces/" class="text-[#1b30a7] hover:underline font-bold">Marketplaceページ</a>および<a href="https://think4ever.com/docs/portal/marketplace/" class="text-[#1b30a7] hover:underline font-bold">Marketplaceドキュメント</a>をご覧ください。</p>
 </section>
 
 <div class="h-px bg-gray-100 my-8"></div>
@@ -340,7 +340,7 @@ image: "/images/blog/think4ever-marketplace-thumbnail.jpg"
 
 <div class="mt-8 p-6 bg-gray-50 rounded-xl border border-gray-100">
   <p class="text-gray-900 font-medium m-0">
-    今すぐ<a href="https://think4ever.com/marketplaces/" class="text-[#1b30a7] hover:underline font-bold">採用を始める</a>、または<a href="https://think4ever.com/marketplaces/" class="text-[#1b30a7] hover:underline font-bold">タレントとして応募する</a>。
+    今すぐ<a href="/ja/marketplaces/" class="text-[#1b30a7] hover:underline font-bold">採用を始める</a>、または<a href="/ja/marketplaces/" class="text-[#1b30a7] hover:underline font-bold">タレントとして応募する</a>。
   </p>
 </div>
 </section>

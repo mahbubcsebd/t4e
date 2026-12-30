@@ -5,9 +5,10 @@ import { CheckCircle2, Code2, Folder, Sparkles } from 'lucide-react';
 import Image from 'next/image';
 import Link from '@/components/ui/AppLink';
 import { useState } from 'react';
+import { localePath } from '@/lib/i18n/config';
 
 export default function OnboardingPage() {
-  const { t } = useLanguage();
+  const { t, language } = useLanguage();
   const [step, setStep] = useState(1);
   const [selectedPath, setSelectedPath] = useState('code'); // 'code' or 'intent'
 
@@ -15,7 +16,7 @@ export default function OnboardingPage() {
     <div className="min-h-screen flex flex-col bg-[#f7fafe]">
       {/* Topbar Header */}
       <header className="bg-white border-b border-[#c8d9ed] px-6 py-4 flex items-center justify-between sticky top-0 z-50 shadow-sm">
-        <Link href="/" className="flex items-center gap-2">
+        <Link href={localePath(language, "/")} className="flex items-center gap-2">
           <Image
             src="/images/t4e-logo.webp"
             alt="Think4Ever"
@@ -213,7 +214,7 @@ export default function OnboardingPage() {
               </p>
 
               <div className="pt-4 flex justify-center gap-4">
-                <Link href="/" className="btn-primary text-xs py-3 px-7">
+                <Link href={localePath(language, "/")} className="btn-primary text-xs py-3 px-7">
                   <span>{t('onboardingPage.openMap')}</span>
                 </Link>
               </div>

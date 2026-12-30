@@ -323,7 +323,7 @@ image: "/images/blog/think4ever-marketplace-thumbnail.jpg"
 </details>
 </div>
 
-<p class="mt-4">Повече отговори ще намерите на <a href="https://think4ever.com/marketplaces/" class="text-[#1b30a7] hover:underline font-bold">страницата на Marketplace</a> и в <a href="https://think4ever.com/docs/portal/marketplace/" class="text-[#1b30a7] hover:underline font-bold">документацията на Marketplace</a>.</p>
+<p class="mt-4">Повече отговори ще намерите на <a href="/bg/marketplaces/" class="text-[#1b30a7] hover:underline font-bold">страницата на Marketplace</a> и в <a href="https://think4ever.com/docs/portal/marketplace/" class="text-[#1b30a7] hover:underline font-bold">документацията на Marketplace</a>.</p>
 </section>
 
 <div class="h-px bg-gray-100 my-8"></div>
@@ -340,7 +340,7 @@ image: "/images/blog/think4ever-marketplace-thumbnail.jpg"
 
 <div class="mt-8 p-6 bg-gray-50 rounded-xl border border-gray-100">
   <p class="text-gray-900 font-medium m-0">
-    <a href="https://think4ever.com/marketplaces/" class="text-[#1b30a7] hover:underline font-bold">Започнете наемане</a> или <a href="https://think4ever.com/marketplaces/" class="text-[#1b30a7] hover:underline font-bold">кандидатствайте като специалист</a> още днес.
+    <a href="/bg/marketplaces/" class="text-[#1b30a7] hover:underline font-bold">Започнете наемане</a> или <a href="/bg/marketplaces/" class="text-[#1b30a7] hover:underline font-bold">кандидатствайте като специалист</a> още днес.
   </p>
 </div>
 </section>

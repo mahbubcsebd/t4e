@@ -324,7 +324,7 @@ image: "/images/blog/think4ever-marketplace-thumbnail.jpg"
 </details>
 </div>
 
-<p class="mt-4">Više odgovora nalazi se na <a href="https://think4ever.com/marketplaces/" class="text-[#1b30a7] hover:underline font-bold">stranici Marketplacea</a> i u <a href="https://think4ever.com/docs/portal/marketplace/" class="text-[#1b30a7] hover:underline font-bold">dokumentaciji Marketplacea</a>.</p>
+<p class="mt-4">Više odgovora nalazi se na <a href="/hr/marketplaces/" class="text-[#1b30a7] hover:underline font-bold">stranici Marketplacea</a> i u <a href="https://think4ever.com/docs/portal/marketplace/" class="text-[#1b30a7] hover:underline font-bold">dokumentaciji Marketplacea</a>.</p>
 </section>
 
 <div class="h-px bg-gray-100 my-8"></div>
@@ -341,7 +341,7 @@ image: "/images/blog/think4ever-marketplace-thumbnail.jpg"
 
 <div class="mt-8 p-6 bg-gray-50 rounded-xl border border-gray-100">
   <p class="text-gray-900 font-medium m-0">
-    <a href="https://think4ever.com/marketplaces/" class="text-[#1b30a7] hover:underline font-bold">Počnite angažirati</a> ili <a href="https://think4ever.com/marketplaces/" class="text-[#1b30a7] hover:underline font-bold">prijavite se kao stručnjak</a> već danas.
+    <a href="/hr/marketplaces/" class="text-[#1b30a7] hover:underline font-bold">Počnite angažirati</a> ili <a href="/hr/marketplaces/" class="text-[#1b30a7] hover:underline font-bold">prijavite se kao stručnjak</a> već danas.
   </p>
 </div>
 </section>
