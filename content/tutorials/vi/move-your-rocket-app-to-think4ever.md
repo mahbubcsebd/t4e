@@ -548,7 +548,7 @@ hideThumbnail: true
 </span>
 </summary>
 <div class="p-4 text-gray-600 border-t border-gray-100">
-<p>Không có phí nền tảng. Gói Think Free có giá $0, bao gồm 500 credit, một dự án và quý vị tự dùng khóa AI của riêng mình. Nếu chuyển nhiều hơn một ứng dụng, các gói credit Think New bắt đầu từ $25 cho 500 credit với tối đa 10 dự án, và quý vị chỉ trả cho lượng mình sử dụng.</p>
+<p>Không có phí nền tảng. Gói Think Free có giá $0, bao gồm 500 credit, một dự án và quý vị tự dùng khóa AI của riêng mình. Nếu chuyển nhiều hơn một ứng dụng, các gói credit Think New bắt đầu từ $25 cho 500 credit với tối đa 10 dự án, và quý vị chỉ trả cho lượng mình sử dụng. Mỗi dự án bạn giữ dùng 90 tín dụng mỗi tháng.</p>
 </div>
 </details>
 

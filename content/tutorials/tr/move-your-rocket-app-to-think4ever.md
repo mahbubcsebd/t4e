@@ -549,7 +549,7 @@ hideThumbnail: true
 </span>
 </summary>
 <div class="p-4 text-gray-600 border-t border-gray-100">
-<p>Platform ücreti yoktur. Think Free $0'dır ve 500 kredi, bir proje içerir ve kendi yapay zekâ anahtarınızı getirirsiniz. Birden fazla uygulama taşırsanız Think New kredi paketleri 500 kredi için $25'dan başlar, en fazla 10 proje içerir ve yalnızca kullandığınız kadar ödersiniz.</p>
+<p>Platform ücreti yoktur. Think Free $0'dır ve 500 kredi, bir proje içerir ve kendi yapay zekâ anahtarınızı getirirsiniz. Birden fazla uygulama taşırsanız Think New kredi paketleri 500 kredi için $25'dan başlar, en fazla 10 proje içerir ve yalnızca kullandığınız kadar ödersiniz. Sakladığınız her proje ayda 90 kredi kullanır.</p>
 </div>
 </details>
 

@@ -549,7 +549,7 @@ hideThumbnail: true
 </span>
 </summary>
 <div class="p-4 text-gray-600 border-t border-gray-100">
-<p>Non ci sono costi di piattaforma. Think Free costa $0 e include 500 crediti, un progetto, e utilizza una chiave IA propria. Se sposta più di un'app, i pacchetti di crediti Think New partono da $25 per 500 crediti, con fino a 10 progetti, e paga solo ciò che utilizza.</p>
+<p>Non ci sono costi di piattaforma. Think Free costa $0 e include 500 crediti, un progetto, e utilizza una chiave IA propria. Se sposta più di un'app, i pacchetti di crediti Think New partono da $25 per 500 crediti, con fino a 10 progetti, e paga solo ciò che utilizza. Ogni progetto che mantenga usa 90 crediti al mese.</p>
 </div>
 </details>
 

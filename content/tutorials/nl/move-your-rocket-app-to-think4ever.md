@@ -548,7 +548,7 @@ hideThumbnail: true
 </span>
 </summary>
 <div class="p-4 text-gray-600 border-t border-gray-100">
-<p>Er zijn geen platformkosten. Think Free kost $0 en bevat 500 credits, één project en de mogelijkheid uw eigen AI-sleutel mee te brengen. Verhuist u meerdere apps, dan beginnen Think New-creditpakketten bij $25 voor 500 credits, met maximaal 10 projecten en betaling uitsluitend voor wat u verbruikt.</p>
+<p>Er zijn geen platformkosten. Think Free kost $0 en bevat 500 credits, één project en de mogelijkheid uw eigen AI-sleutel mee te brengen. Verhuist u meerdere apps, dan beginnen Think New-creditpakketten bij $25 voor 500 credits, met maximaal 10 projecten en betaling uitsluitend voor wat u verbruikt. Elk project dat je houdt gebruikt 90 credits per maand.</p>
 </div>
 </details>
 

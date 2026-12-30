@@ -548,7 +548,7 @@ hideThumbnail: true
 </span>
 </summary>
 <div class="p-4 text-gray-600 border-t border-gray-100">
-<p>Il n'y a aucuns frais de plateforme. Think Free est à $0 et inclut 500 crédits, un projet, et vous utilisez votre propre clé IA. Si vous transférez plusieurs applications, les packs de crédits Think New démarrent à $25 pour 500 crédits, avec jusqu'à 10 projets, et vous ne payez que ce que vous utilisez.</p>
+<p>Il n'y a aucuns frais de plateforme. Think Free est à $0 et inclut 500 crédits, un projet, et vous utilisez votre propre clé IA. Si vous transférez plusieurs applications, les packs de crédits Think New démarrent à $25 pour 500 crédits, avec jusqu'à 10 projets, et vous ne payez que ce que vous utilisez. Chaque projet conservé utilise 90 crédits par mois.</p>
 </div>
 </details>
 

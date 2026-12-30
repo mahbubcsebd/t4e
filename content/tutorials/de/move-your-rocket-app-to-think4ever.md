@@ -548,7 +548,7 @@ hideThumbnail: true
 </span>
 </summary>
 <div class="p-4 text-gray-600 border-t border-gray-100">
-<p>Es gibt keine Plattformgebühr. Think Free kostet $0 und enthält 500 Credits, ein Projekt sowie Ihren eigenen KI-Key. Wenn Sie mehr als eine App umziehen, starten Think-New-Credit-Pakete bei $25 für 500 Credits mit bis zu 10 Projekten, und Sie zahlen nur für das, was Sie nutzen.</p>
+<p>Es gibt keine Plattformgebühr. Think Free kostet $0 und enthält 500 Credits, ein Projekt sowie Ihren eigenen KI-Key. Wenn Sie mehr als eine App umziehen, starten Think-New-Credit-Pakete bei $25 für 500 Credits mit bis zu 10 Projekten, und Sie zahlen nur für das, was Sie nutzen. Jedes Projekt, das Sie behalten, verbraucht 90 Credits pro Monat.</p>
 </div>
 </details>
 

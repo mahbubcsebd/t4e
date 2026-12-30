@@ -549,7 +549,7 @@ hideThumbnail: true
 </span>
 </summary>
 <div class="p-4 text-gray-600 border-t border-gray-100">
-<p>Nu există taxă de platformă. Think Free costă 0 $ și include 500 de credite și un proiect, iar dumneavoastră aduceți propria cheie AI. Dacă mutați mai multe aplicații, pachetele de credite Think New încep de la 25 $ pentru 500 de credite, cu până la 10 proiecte, iar plătiți doar pentru ce folosiți.</p>
+<p>Nu există taxă de platformă. Think Free costă 0 $ și include 500 de credite și un proiect, iar dumneavoastră aduceți propria cheie AI. Dacă mutați mai multe aplicații, pachetele de credite Think New încep de la 25 $ pentru 500 de credite, cu până la 10 proiecte, iar plătiți doar pentru ce folosiți. Fiecare proiect pe care îl păstrezi folosește 90 de credite pe lună.</p>
 </div>
 </details>
 

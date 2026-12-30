@@ -549,7 +549,7 @@ hideThumbnail: true
 </span>
 </summary>
 <div class="p-4 text-gray-600 border-t border-gray-100">
-<p>Nema naknade za platformu. Think Free košta 0 $ i uključuje 500 kredita, jedan projekt, a vi donosite vlastiti AI ključ. Ako selite više od jedne aplikacije, paketi kredita Think New počinju od 25 $ za 500 kredita, s do 10 projekata, a plaćate samo ono što koristite.</p>
+<p>Nema naknade za platformu. Think Free košta 0 $ i uključuje 500 kredita, jedan projekt, a vi donosite vlastiti AI ključ. Ako selite više od jedne aplikacije, paketi kredita Think New počinju od 25 $ za 500 kredita, s do 10 projekata, a plaćate samo ono što koristite. Svaki projekt koji zadržite troši 90 kredita mjesečno.</p>
 </div>
 </details>
 

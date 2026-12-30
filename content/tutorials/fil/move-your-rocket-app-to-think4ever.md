@@ -549,7 +549,7 @@ hideThumbnail: true
 </span>
 </summary>
 <div class="p-4 text-gray-600 border-t border-gray-100">
-<p>Walang platform fee. Ang Think Free ay $0 at may kasamang 500 credit, isang proyekto, at dadalhin mo ang sarili mong AI key. Kung higit sa isang app ang ililipat mo, nagsisimula sa $25 para sa 500 credit ang mga Think New credit pack, na may hanggang 10 proyekto, at babayaran mo lang ang nagamit mo.</p>
+<p>Walang platform fee. Ang Think Free ay $0 at may kasamang 500 credit, isang proyekto, at dadalhin mo ang sarili mong AI key. Kung higit sa isang app ang ililipat mo, nagsisimula sa $25 para sa 500 credit ang mga Think New credit pack, na may hanggang 10 proyekto, at babayaran mo lang ang nagamit mo. Ang bawat proyektong itatago mo ay gumagamit ng 90 credits kada buwan.</p>
 </div>
 </details>
 

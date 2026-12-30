@@ -549,7 +549,7 @@ hideThumbnail: true
 </span>
 </summary>
 <div class="p-4 text-gray-600 border-t border-gray-100">
-<p>No hay cuota de plataforma. Think Free cuesta $0 e incluye 500 créditos, un proyecto, y tú aportas tu propia clave de IA. Si trasladas más de una aplicación, los paquetes de créditos Think New empiezan en $25 por 500 créditos, con hasta 10 proyectos, y pagas solo por lo que usas.</p>
+<p>No hay cuota de plataforma. Think Free cuesta $0 e incluye 500 créditos, un proyecto, y tú aportas tu propia clave de IA. Si trasladas más de una aplicación, los paquetes de créditos Think New empiezan en $25 por 500 créditos, con hasta 10 proyectos, y pagas solo por lo que usas. Cada proyecto que conservas usa 90 créditos al mes.</p>
 </div>
 </details>
 

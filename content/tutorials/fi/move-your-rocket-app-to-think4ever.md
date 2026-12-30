@@ -548,7 +548,7 @@ hideThumbnail: true
 </span>
 </summary>
 <div class="p-4 text-gray-600 border-t border-gray-100">
-<p>Alustamaksua ei ole. Think Free on $0 ja sisältää 500 krediittiä, yhden projektin ja tuotte oman tekoälyavaimenne. Jos siirrätte useamman kuin yhden sovelluksen, Think New -krediittipaketit alkavat $25:stä 500 krediitillä enintään 10 projektilla, ja maksatte vain siitä mitä käytätte.</p>
+<p>Alustamaksua ei ole. Think Free on $0 ja sisältää 500 krediittiä, yhden projektin ja tuotte oman tekoälyavaimenne. Jos siirrätte useamman kuin yhden sovelluksen, Think New -krediittipaketit alkavat $25:stä 500 krediitillä enintään 10 projektilla, ja maksatte vain siitä mitä käytätte. Jokainen säilyttämäsi projekti käyttää 90 krediittiä kuukaudessa.</p>
 </div>
 </details>
 

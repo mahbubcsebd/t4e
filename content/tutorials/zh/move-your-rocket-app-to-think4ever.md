@@ -548,7 +548,7 @@ hideThumbnail: true
 </span>
 </summary>
 <div class="p-4 text-gray-600 border-t border-gray-100">
-<p>没有平台费用。Think Free 为 0 美元，包含 500 积分和一个项目，您需自带 AI 密钥。如果您迁移多个应用，Think New 积分包的起价为 500 积分 25 美元，最多 10 个项目，您只需为实际使用的部分付费。</p>
+<p>没有平台费用。Think Free 为 0 美元，包含 500 积分和一个项目，您需自带 AI 密钥。如果您迁移多个应用，Think New 积分包的起价为 500 积分 25 美元，最多 10 个项目，您只需为实际使用的部分付费。你保留的每个项目每月使用 90 积分。</p>
 </div>
 </details>
 

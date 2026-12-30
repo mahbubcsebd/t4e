@@ -548,7 +548,7 @@ hideThumbnail: true
 </span>
 </summary>
 <div class="p-4 text-gray-600 border-t border-gray-100">
-<p>Der er intet platformsgebyr. Think Free koster $0 og inkluderer 500 credits og ét projekt, og du medbringer din egen AI-nøgle. Hvis du flytter mere end én app, starter Think New-creditpakker ved $25 for 500 credits med op til 10 projekter, og du betaler kun for det, du bruger.</p>
+<p>Der er intet platformsgebyr. Think Free koster $0 og inkluderer 500 credits og ét projekt, og du medbringer din egen AI-nøgle. Hvis du flytter mere end én app, starter Think New-creditpakker ved $25 for 500 credits med op til 10 projekter, og du betaler kun for det, du bruger. Hvert projekt, du beholder, bruger 90 credits om måneden.</p>
 </div>
 </details>
 

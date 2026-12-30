@@ -548,7 +548,7 @@ hideThumbnail: true
 </span>
 </summary>
 <div class="p-4 text-gray-600 border-t border-gray-100">
-<p>Não há taxa de plataforma. O Think Free custa $0 e inclui 500 créditos e um projeto com sua própria chave de IA. Se migrar mais de um app, pacotes de créditos Think New começam em $25 por 500 créditos, com até 10 projetos, pagando apenas pelo que usar.</p>
+<p>Não há taxa de plataforma. O Think Free custa $0 e inclui 500 créditos e um projeto com sua própria chave de IA. Se migrar mais de um app, pacotes de créditos Think New começam em $25 por 500 créditos, com até 10 projetos, pagando apenas pelo que usar. Cada projeto que você mantém usa 90 créditos por mês.</p>
 </div>
 </details>
 

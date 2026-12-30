@@ -549,7 +549,7 @@ hideThumbnail: true
 </span>
 </summary>
 <div class="p-4 text-gray-600 border-t border-gray-100">
-<p>Tiada yuran platform. Think Free ialah $0 dan termasuk 500 kredit, satu projek, dan Anda membawa kunci AI sendiri. Jika Anda memindahkan lebih daripada satu aplikasi, pakej kredit Think New bermula pada $25 untuk 500 kredit, dengan sehingga 10 projek, dan Anda hanya membayar untuk apa yang digunakan.</p>
+<p>Tiada yuran platform. Think Free ialah $0 dan termasuk 500 kredit, satu projek, dan Anda membawa kunci AI sendiri. Jika Anda memindahkan lebih daripada satu aplikasi, pakej kredit Think New bermula pada $25 untuk 500 kredit, dengan sehingga 10 projek, dan Anda hanya membayar untuk apa yang digunakan. Setiap projek yang anda simpan menggunakan 90 kredit sebulan.</p>
 </div>
 </details>
 

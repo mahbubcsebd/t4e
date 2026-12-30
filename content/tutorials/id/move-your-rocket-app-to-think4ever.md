@@ -549,7 +549,7 @@ hideThumbnail: true
 </span>
 </summary>
 <div class="p-4 text-gray-600 border-t border-gray-100">
-<p>Tidak ada biaya platform. Think Free gratis ($0) dan menyertakan 500 kredit, satu proyek, dan Anda membawa kunci AI sendiri. Jika Anda memindahkan lebih dari satu aplikasi, paket kredit Think New mulai dari $25 untuk 500 kredit, dengan hingga 10 proyek, dan Anda hanya membayar apa yang dipakai.</p>
+<p>Tidak ada biaya platform. Think Free gratis ($0) dan menyertakan 500 kredit, satu proyek, dan Anda membawa kunci AI sendiri. Jika Anda memindahkan lebih dari satu aplikasi, paket kredit Think New mulai dari $25 untuk 500 kredit, dengan hingga 10 proyek, dan Anda hanya membayar apa yang dipakai. Setiap proyek yang Anda simpan memakai 90 kredit per bulan.</p>
 </div>
 </details>
 

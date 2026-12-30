@@ -549,7 +549,7 @@ hideThumbnail: true
 </span>
 </summary>
 <div class="p-4 text-gray-600 border-t border-gray-100">
-<p>There is no platform fee. Think Free is $0 and includes 500 credits, one project, and you bring your own AI key. If you move more than one app, Think New credit packs start at $25 for 500 credits, with up to 10 projects, and you pay only for what you use.</p>
+<p>There is no platform fee. Think Free is $0 and includes 500 credits, one project, and you bring your own AI key. If you move more than one app, Think New credit packs start at $25 for 500 credits, with up to 10 projects, and you pay only for what you use. Each project you keep uses 90 credits a month.</p>
 </div>
 </details>
 

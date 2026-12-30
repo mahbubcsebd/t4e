@@ -548,7 +548,7 @@ hideThumbnail: true
 </span>
 </summary>
 <div class="p-4 text-gray-600 border-t border-gray-100">
-<p>Det finns ingen plattformsavgift. Think Free kostar $0 och inkluderar 500 krediter, ett projekt och att du tar med din egen AI-nyckel. Om du flyttar fler än en app börjar Think New-kreditpaket på $25 för 500 krediter, med upp till 10 projekt, och du betalar bara för det du använder.</p>
+<p>Det finns ingen plattformsavgift. Think Free kostar $0 och inkluderar 500 krediter, ett projekt och att du tar med din egen AI-nyckel. Om du flyttar fler än en app börjar Think New-kreditpaket på $25 för 500 krediter, med upp till 10 projekt, och du betalar bara för det du använder. Varje projekt du behåller använder 90 krediter i månaden.</p>
 </div>
 </details>
 

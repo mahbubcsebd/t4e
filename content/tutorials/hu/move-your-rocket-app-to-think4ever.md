@@ -548,7 +548,7 @@ hideThumbnail: true
 </span>
 </summary>
 <div class="p-4 text-gray-600 border-t border-gray-100">
-<p>Nincs platformdíj. A Think Free 0 dollár, 500 kreditet és egy projektet tartalmaz, és saját MI-kulcsot hoz. Ha egynél több alkalmazást költöztet, a Think New kreditcsomagok 25 dollártól indulnak 500 kreditért, legfeljebb 10 projekttel, és csak azért fizet, amit használ.</p>
+<p>Nincs platformdíj. A Think Free 0 dollár, 500 kreditet és egy projektet tartalmaz, és saját MI-kulcsot hoz. Ha egynél több alkalmazást költöztet, a Think New kreditcsomagok 25 dollártól indulnak 500 kreditért, legfeljebb 10 projekttel, és csak azért fizet, amit használ. Minden megtartott projekt havonta 90 kreditet használ.</p>
 </div>
 </details>
 
