@@ -5,8 +5,8 @@ import { Button } from "@/components/ui/button";
 import { DEFAULT_LANG, NON_DEFAULT_LANGS, localePath } from "@/lib/i18n/config";
 import {
   CONSENT_OPEN_EVENT,
-  clearAnalyticsData,
-  loadAnalytics,
+  clearConsentedData,
+  loadConsentedScripts,
   readConsent,
   saveConsent,
 } from "@/lib/consent";
@@ -18,13 +18,13 @@ function pathLang() {
   return match ? match[1] : DEFAULT_LANG;
 }
 
-// Asks before analytics runs. Analytics never loads until the visitor says yes.
+// Asks before analytics and chat run. Neither loads until the visitor says yes.
 export default function ConsentBanner({ texts }) {
   const [lang, setLang] = useState(null);
 
   useEffect(() => {
     const consent = readConsent();
-    if (consent === "granted") loadAnalytics();
+    if (consent === "granted") loadConsentedScripts();
     const reopen = () => setLang(pathLang());
     // Deferred so the banner never renders during hydration.
     const timer = consent === null ? setTimeout(reopen, 0) : null;
@@ -43,13 +43,13 @@ export default function ConsentBanner({ texts }) {
     saveConsent(value);
     setLang(null);
     if (value === "granted") {
-      loadAnalytics();
+      loadConsentedScripts();
       return;
     }
     if (hadGranted) {
       // PostHog rewrites its cookie when the page unloads, so stop it first.
       window.posthog?.set_config?.({ disable_persistence: true });
-      clearAnalyticsData();
+      clearConsentedData();
       location.reload();
     }
   };

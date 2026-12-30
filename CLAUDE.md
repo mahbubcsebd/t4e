@@ -13,7 +13,7 @@ Next.js 16.3.1 (App Router), React 19, JavaScript (jsconfig), Tailwind v4, shadc
 - images: WebP copies of images over 200 KB + lib/imageVariants.json; run after adding a large image. Render via webpOf/imgVariantProps (lib/optimizedImage.js); originals stay for og:image
 - seo:check: audits live site -> reports/ (also checks /docs/production_hardening/ shows the 39-check text; weekly via .github/workflows/site-health.yml)
 - stats: PostHog page view report -> reports/ (needs POSTHOG_PERSONAL_API_KEY in .env.local)
-- public/t4e-analytics.js is a copy of the portal's /public/js/t4e-analytics.js; keep identical and bump ?v in lib/consent.js. It loads only after "Accept" in components/layout/ConsentBanner.jsx (state in localStorage t4e-consent, copy in dictionaries cookieConsent.*, footer "Cookie settings" reopens). Everyone is asked until Legal names regions that may skip it (M26)
+- public/t4e-analytics.js is a copy of the portal's /public/js/t4e-analytics.js; keep identical and bump ?v in lib/consent.js. It and the LiveAgent chat (lib/consent.js) load only after "Accept" in components/layout/ConsentBanner.jsx (state in localStorage t4e-consent, copy in dictionaries cookieConsent.*, footer "Cookie settings" reopens). Everyone is asked until Legal names regions that may skip it (M26)
 - lib/docsRoutes.js lists /docs/ pages (separate repo) for the sitemap
 
 ## Structure
