@@ -113,7 +113,7 @@ hideThumbnail: true
 <div>
 <h3 class="text-xl font-bold text-gray-900 mb-2">QA, sicurezza, rischio e compliance: «Riveda il sistema, non solo il diff.»</h3>
 <p>Ai revisori viene chiesto sempre più spesso di approvare codice creato con l'AI che nessuno ha documentato. Il blueprint offre flussi di business i cui percorsi di errore sono tracce di test già pronte, regole il cui comportamento in caso di violazione è il risultato atteso, una matrice di ruoli e permessi per testare un ruolo alla volta, diagrammi di flusso dei dati e di sicurezza e un report di readiness con i risultati ordinati per gravità.</p>
-<p class="mt-2 text-sm text-gray-500"><strong>Apre per primi:</strong> flussi di business, regole di business, ruoli e permessi, report di readiness. <strong>Risultato:</strong> evidence for review and audit, and visibility into code they did not write.</p>
+<p class="mt-2 text-sm text-gray-500"><strong>Apre per primi:</strong> flussi di business, regole di business, ruoli e permessi, report di readiness. <strong>Risultato:</strong> evidenze per la revisione e l'audit, e visibilità sul codice che non hanno scritto.</p>
 </div>
 
 <div>

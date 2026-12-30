@@ -179,7 +179,7 @@ hideThumbnail: true
 </figure>
 
 <h3 class="text-xl font-bold text-gray-900 mb-4 mt-8">Clienti: proporre un contratto</h3>
-<p>Quando clicca su su <strong>Offer contract</strong>, scelga esattamente cosa ottiene il freelance:</p>
+<p>Quando clicca su <strong>Offer contract</strong>, scelga esattamente cosa ottiene il freelance:</p>
 
 <div class="overflow-x-auto mt-6 mb-6">
 <table class="w-full text-sm text-left text-gray-600 border-collapse border border-gray-200">
@@ -187,9 +187,9 @@ hideThumbnail: true
 <tr><th class="px-6 py-3 border border-gray-200">Impostazione</th><th class="px-6 py-3 border border-gray-200">Cosa controlla</th></tr>
 </thead>
 <tbody>
-<tr class="bg-white border-b hover:bg-gray-50"><td class="px-6 py-4 border border-gray-200 font-medium">Role on your server</td><td class="px-6 py-4 border border-gray-200">Il ruolo del freelance nel suo workspace, ad esempio Business Designer</td></tr>
-<tr class="bg-gray-50 border-b hover:bg-white"><td class="px-6 py-4 border border-gray-200 font-medium">Projects the freelancer needs</td><td class="px-6 py-4 border border-gray-200">A quali progetti può accedere. I progetti collegati al lavoro sono preselezionati; ne aggiunga o ne tolga altri</td></tr>
-<tr class="bg-white border-b hover:bg-gray-50"><td class="px-6 py-4 border border-gray-200 font-medium">Type of access</td><td class="px-6 py-4 border border-gray-200"><strong>Workspace user access:</strong> accede al suo workspace Think4Ever, limitatamente ai progetti e al ruolo selezionati.<br/><strong>MCP access:</strong> un token MCP limitato al progetto, per lavorare da Claude Code, Codex, Cursor o qualsiasi client MCP. Ne scelga uno o entrambi</td></tr>
+<tr class="bg-white border-b hover:bg-gray-50"><td class="px-6 py-4 border border-gray-200 font-medium">Ruolo sul suo server</td><td class="px-6 py-4 border border-gray-200">Il ruolo del freelance nel suo workspace, ad esempio Business Designer</td></tr>
+<tr class="bg-gray-50 border-b hover:bg-white"><td class="px-6 py-4 border border-gray-200 font-medium">Progetti di cui il freelance ha bisogno</td><td class="px-6 py-4 border border-gray-200">A quali progetti può accedere. I progetti collegati al lavoro sono preselezionati; ne aggiunga o ne tolga altri</td></tr>
+<tr class="bg-white border-b hover:bg-gray-50"><td class="px-6 py-4 border border-gray-200 font-medium">Tipo di accesso</td><td class="px-6 py-4 border border-gray-200"><strong>Accesso utente al workspace:</strong> accede al suo workspace Think4Ever, limitatamente ai progetti e al ruolo selezionati.<br/><strong>Accesso MCP:</strong> un token MCP limitato al progetto, per lavorare da Claude Code, Codex, Cursor o qualsiasi client MCP. Ne scelga uno o entrambi</td></tr>
 <tr class="bg-gray-50 border-b hover:bg-white"><td class="px-6 py-4 border border-gray-200 font-medium">Contract message / terms</td><td class="px-6 py-4 border border-gray-200">Ambito, deliverable, scadenze e modalità di pagamento</td></tr>
 <tr class="bg-white border-b hover:bg-gray-50"><td class="px-6 py-4 border border-gray-200 font-medium">Amount and currency</td><td class="px-6 py-4 border border-gray-200">Solo per i suoi archivi</td></tr>
 </tbody>
@@ -209,8 +209,8 @@ hideThumbnail: true
 <ol class="list-decimal pl-6 mt-4 space-y-4">
 <li>Apra <strong>Contracts</strong>, riveda la proposta e clicchi su <strong>Accept contract</strong>. Può anche scrivere al cliente con <strong>Message</strong> oppure rifiutare con <strong>Decline</strong>.</li>
 <li>Think4Ever crea automaticamente il suo accesso sul server del cliente, con solo il ruolo, i progetti e il tipo di accesso scelti dal cliente.</li>
-<li><strong>Workspace user access:</strong> acceda al workspace del cliente dalla sua dashboard Think4Ever.</li>
-<li><strong>MCP access:</strong> apra il contratto per trovare l'URL del server, il suo token e frammenti di configurazione già pronti per Claude Code, Codex, Cursor e curl. Copi il frammento nel suo strumento per collegarsi al progetto del cliente.</li>
+<li><strong>Accesso utente al workspace:</strong> acceda al workspace del cliente dalla sua dashboard Think4Ever.</li>
+<li><strong>Accesso MCP:</strong> apra il contratto per trovare l'URL del server, il suo token e frammenti di configurazione già pronti per Claude Code, Codex, Cursor e curl. Copi il frammento nel suo strumento per collegarsi al progetto del cliente.</li>
 </ol>
 
 <figure class="my-10">
