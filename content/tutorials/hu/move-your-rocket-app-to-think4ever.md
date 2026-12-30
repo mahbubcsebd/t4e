@@ -1,8 +1,8 @@
 ---
 title: "Útmutató: A Rocket.new-alkalmazás áthelyezése a Think4Ever-be"
-seoTitle: "A Rocket.new bezárt: alkalmazás áthelyezése a Think4Ever-be"
+seoTitle: "A Rocket.new bezár: alkalmazás áthelyezése a Think4Ever-be"
 date: "2026-12-03"
-description: "A Rocket.new 2026. december 31-én bezárt. Vigye át a mentett kódot a Think4Ever-be, tegye közzé HTTPS-sel, és tartsa meg a Supabase-adatokat."
+description: "A Rocket.new 2026. december 31-én bezár. Exportálja a kódját, tegye közzé HTTPS-sel a Think4Ever-en, tartsa meg a Supabase-adatait, majd módosítsa és tesztelje."
 author: 'Sunil'
 category: "Migráció"
 readTime: "10 perc olvasás"
@@ -12,7 +12,7 @@ hideThumbnail: true
 <section>
 <h2 class="text-2xl font-bold text-gray-900 mb-4">Áttekintés</h2>
 
-<p class="mt-4">A Rocket.new 2026. december 31-én bezárt. Kérte a felhasználóit, hogy addig töltsék le a kódjukat és az adataikat, és leállította az új csomagok értékesítését (<a href="https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">TechCrunch</a>). Ne számítson arra, hogy az alkalmazása online marad a Rocketen. Ha a Rocketen épített alkalmazást, új otthonra van szüksége.</p>
+<p class="mt-4">A Rocket.new 2026. december 31-én bezár. Arra kérte a felhasználóit, hogy addig töltsék le a kódjukat és az adataikat, és már nem árul új csomagokat (<a href="https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">TechCrunch</a>). Ne számítson arra, hogy az alkalmazása december 31. után is elérhető marad a Rocketen. Ha alkalmazást épített a Rocketen, addig új otthont kell találnia neki.</p>
 
 <p class="mt-4">A Think4Ever átveszi a már meglévő kódját, és újra online teszi, általában egy-két perc alatt. Semmi nem generálódik újra a nulláról: <strong>behozza a kódját, megnyomja a Publish gombot, és az alkalmazása HTTPS-sel fut az új címén</strong>. Ha az alkalmazása az adatait Supabase-ben tartja, azok a saját Supabase-projektjében maradnak, és ugyanazokkal az adatokkal működik tovább.</p>
 
@@ -28,7 +28,7 @@ hideThumbnail: true
 
 <p class="mt-4">Mindhárom út ugyanoda vezet: egy online alkalmazáshoz, amelyet egyetlen ablakból módosíthat, tesztelhet, állíthat le és indíthat el. Ezt a részt a három út után egyszer írjuk le.</p>
 
-<p class="mt-4"><strong>A Rocket bezárt.</strong> Ha elmentette a kódját, az alkalmazását még áthelyezheti. A Think4Ever nem áll kapcsolatban a Rocketkel; ezt az útmutatót azért írtuk, hogy segítsünk a Rocket-építőknek működésben tartani az alkalmazásaikat.</p>
+<p class="mt-4"><strong>Ne várjon az utolsó hétig.</strong> Exportálja a kódját a Rocketből most, még ha később költözteti is. A Think4Ever nem áll kapcsolatban a Rocketkel; ezt az útmutatót azért írtuk, hogy segítsünk a Rocket-építőknek működésben tartani az alkalmazásaikat.</p>
 </section>
 
 <section>
@@ -41,7 +41,7 @@ hideThumbnail: true
 <li><strong>GitHub-tárház</strong>, ha bekapcsolta a GitHub-szinkront a Rocketben. A nyilvános és a privát tárház egyaránt működik.</li>
 </ul>
 
-<p class="mt-4">Használja a ZIP-et vagy a GitHub-tárolót, amelyet a Rocket bezárása előtt mentett el. Ha tudja, használja a GitHub-szinkront: a Rocket ZIP-je kihagyhatja az adatbázis-beállítás egy részét, és a feltöltött fájlnak .zip-nek kell lennie. Ha valami hiányzik, a Think4Ever megmondja, mi, és ha javítható, javaslatot tesz rá. A Rocketen a kódletöltés és a GitHub-szinkron fizetős csomagok funkciói. Ha a Rocket ingyenes csomagján volt, és nem tud exportálni, kövesse a <strong>3. utat</strong>, és írja le helyette az alkalmazását.</p>
+<p class="mt-4">Használja valamelyiket december 31. előtt. Ha tudja, használja a GitHub-szinkront: a Rocket ZIP-je kihagyhatja az adatbázis-beállítás egy részét, és a feltöltött fájlnak .zip-nek kell lennie. Ha valami hiányzik, a Think4Ever megmondja, mi, és ha javítható, javaslatot tesz rá. A Rocketen a kódletöltés és a GitHub-szinkron fizetős csomagok funkciói. Ha a Rocket ingyenes csomagján volt, és nem tud exportálni, kövesse a <strong>3. utat</strong>, és írja le helyette az alkalmazását.</p>
 
 <p class="mt-4">Ha az alkalmazása Supabase-t használ, az adatbázisból nem kell semmit exportálnia. Az adatbázis, a felhasználói és a fájljai már a saját Supabase-projektjében vannak, és az alkalmazás a Think4Ever-ből újra csatlakozik hozzá.</p>
 
@@ -434,13 +434,13 @@ hideThumbnail: true
 <div class="space-y-4 mt-6">
 <details class="group border border-gray-200 rounded-lg bg-white overflow-hidden">
 <summary class="flex justify-between items-center font-medium cursor-pointer list-none p-4 text-gray-900 hover:bg-gray-50 transition-colors">
-<span>Elmentette a kódját?</span>
+<span>Exportáljon most.</span>
 <span class="transition group-open:rotate-180">
 <svg fill="none" height="24" shape-rendering="geometricPrecision" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24" width="24"><path d="M6 9l6 6 6-6"></path></svg>
 </span>
 </summary>
 <div class="p-4 text-gray-600 border-t border-gray-100">
-<p>A Rocket kérte a felhasználóit, hogy a bezárás előtt töltsék le a kódjukat és az adataikat. Ha elmentett egy ZIP-et vagy GitHub-tárolót, használja azt. Ha nem, írja le inkább az alkalmazását (3. utat).</p>
+<p>A Rocket arra kérte a felhasználóit, hogy december 31. előtt töltsék le a kódjukat és az adataikat. Vigye ki a kódját most, még ha később költözteti is.</p>
 </div>
 </details>
 
@@ -476,7 +476,7 @@ hideThumbnail: true
 </span>
 </summary>
 <div class="p-4 text-gray-600 border-t border-gray-100">
-<p>Nem. A Rocket 2026. december 31-én bezárt, és ezt az útmutatót azért írtuk, hogy segítsünk a felhasználóinak áthelyezni az alkalmazásaikat.</p>
+<p>Nem. A Rocket bejelentette, hogy 2026. december 31-én bezár, és ezt az útmutatót azért írtuk, hogy segítsünk az építőinek áthelyezni az alkalmazásaikat.</p>
 </div>
 </details>
 
@@ -566,7 +566,7 @@ hideThumbnail: true
 
 </div>
 
-<p class="mt-8 text-gray-600"><strong>Készen áll az alkalmazása áthelyezésére?</strong> Kezdje ingyen a <a href="/hu/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">think4ever.com</a> oldalon, válassza az <strong>Analyze existing code</strong> és hozza át a Rocket-alkalmazását.</p>
+<p class="mt-8 text-gray-600"><strong>Készen áll az alkalmazása áthelyezésére?</strong> Kezdje ingyen a <a href="/hu/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">think4ever.com</a> oldalon, válassza az <strong>Analyze existing code</strong> lehetőséget, és hozza át a Rocket-alkalmazását december 31. előtt.</p>
 </section>
 
 <section data-faq>
@@ -574,13 +574,13 @@ hideThumbnail: true
 <div class="space-y-4">
 <details class="group border border-gray-200 rounded-lg bg-white overflow-hidden">
 <summary class="flex justify-between items-center font-medium cursor-pointer list-none p-4 text-gray-900 hover:bg-gray-50 transition-colors">
-<span>A Rocket.new bezárt. Mit tehetek még?</span>
+<span>Mikor zár be a Rocket.new, és mit tehetek még?</span>
 <span class="transition group-open:rotate-180">
 <svg fill="none" height="24" shape-rendering="geometricPrecision" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24" width="24"><path d="M6 9l6 6 6-6"></path></svg>
 </span>
 </summary>
 <div class="p-4 text-gray-600 border-t border-gray-100">
-<p>A Rocket.new 2026. december 31-én bezárt. Kérte a felhasználóit, hogy addig töltsék le a kódjukat és az adataikat, és leállította az új csomagok értékesítését. Ha elmentette a kódját, áthelyezheti az alkalmazást a Think4Ever-be; ha nem, írja le azt (3. utat).</p>
+<p>A Rocket.new 2026. december 31-én bezár. Arra kérte a felhasználóit, hogy addig töltsék le a kódjukat és az adataikat, és már nem árul új csomagokat. December 31-ig még exportálhatja a kódját, de ne számítson arra, hogy az alkalmazása ezután is elérhető marad a Rocketen.</p>
 </div>
 </details>
 <details class="group border border-gray-200 rounded-lg bg-white overflow-hidden">

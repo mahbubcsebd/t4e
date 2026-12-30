@@ -1,9 +1,9 @@
 ---
 title: "Як перенести свій застосунок Rocket.new до Think4Ever"
-seoTitle: "Rocket.new закрився: перенесіть застосунок у Think4Ever"
+seoTitle: "Rocket.new закривається: перенесіть застосунок у Think4Ever"
 date: '2026-12-03'
-description: "Rocket.new закрився 31 грудня 2026 року. Перенесіть збережений код у Think4Ever, опублікуйте через HTTPS і збережіть дані Supabase."
-seoDescription: "Rocket.new закрився 31 грудня 2026 року. Перенесіть збережений код у Think4Ever, опублікуйте через HTTPS і збережіть дані Supabase."
+description: "Rocket.new закривається 31 грудня 2026 року. Експортуйте код із Rocket.new, опублікуйте його в Think4Ever з HTTPS, збережіть дані в Supabase, а потім змінюйте, тестуйте та запускайте застосунок."
+seoDescription: "Rocket.new закривається 31 грудня 2026 року. Експортуйте код, опублікуйте його в Think4Ever з HTTPS і збережіть дані в Supabase."
 author: 'Sunil'
 category: "Міграція"
 readTime: "10 хв читання"
@@ -13,7 +13,7 @@ hideThumbnail: true
 <section>
 <h2 class="text-2xl font-bold text-gray-900 mb-4">Огляд</h2>
 
-<p class="mt-4">Rocket.new закрився 31 грудня 2026 року. Він просив користувачів завантажити код і дані до цієї дати та припинив продаж нових планів (<a href="https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">TechCrunch</a>). Не розраховуйте, що ваш застосунок залишиться онлайн у Rocket. Якщо ви створили застосунок у Rocket, йому потрібен новий дім.</p>
+<p class="mt-4">Rocket.new закривається 31 грудня 2026 року. Компанія попросила користувачів завантажити свій код і дані до цієї дати й більше не продає нові плани (<a href="https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">TechCrunch</a>). Не розраховуйте, що ваш застосунок залишиться доступним у Rocket після 31 грудня. Якщо ви створили застосунок у Rocket, до цієї дати йому потрібен новий дім.</p>
 
 <p class="mt-4">Think4Ever бере код, який у вас уже є, і повертає його онлайн, зазвичай за одну-дві хвилини. Нічого не генерується заново: <strong>ви приносите код, натискаєте Publish, і ваш застосунок працює за новою адресою з HTTPS</strong>. Якщо застосунок зберігає дані в Supabase, вони залишаються у вашому власному проєкті Supabase, і застосунок далі працює з тими самими даними.</p>
 
@@ -29,7 +29,7 @@ hideThumbnail: true
 
 <p class="mt-4">Усі три шляхи закінчуються в одному місці: застосунок онлайн, який ви можете змінювати, тестувати, зупиняти й запускати з одного вікна. Цю частину описано один раз, після трьох шляхів.</p>
 
-<p class="mt-4"><strong>Rocket закрився.</strong> Якщо ви зберегли код, застосунок ще можна перенести. Think4Ever не пов'язаний із Rocket; ми написали цей посібник, щоб допомогти тим, хто будував у Rocket, зберегти свої застосунки робочими.</p>
+<p class="mt-4"><strong>Не чекайте останнього тижня.</strong> Експортуйте код із Rocket уже зараз, навіть якщо переноситимете пізніше. Think4Ever не пов'язаний із Rocket; ми написали цей посібник, щоб допомогти тим, хто будував у Rocket, зберегти свої застосунки робочими.</p>
 </section>
 
 <section>
@@ -42,7 +42,7 @@ hideThumbnail: true
 <li><strong>Репозиторій GitHub</strong>, якщо ви ввімкнули синхронізацію з GitHub у Rocket. Підходить і публічний, і приватний репозиторій.</li>
 </ul>
 
-<p class="mt-4">Скористайтеся ZIP або репозиторієм GitHub, які ви зберегли до закриття Rocket. Якщо можете, користуйтеся синхронізацією з GitHub: ZIP із Rocket може не містити частини налаштувань бази даних, а файл, який ви завантажуєте, має бути саме .zip. Якщо чогось бракує, Think4Ever повідомляє, чого саме, і, якщо це можна виправити, підказує як. У Rocket завантаження коду та синхронізація з GitHub — функції платних планів. Якщо ви були на безкоштовному плані Rocket і не можете експортувати, скористайтеся <strong>Шляхом 3</strong> і опишіть свій застосунок.</p>
+<p class="mt-4">Скористайтеся одним із них до 31 грудня. Якщо можете, користуйтеся синхронізацією з GitHub: ZIP із Rocket може не містити частини налаштувань бази даних, а файл, який ви завантажуєте, має бути саме .zip. Якщо чогось бракує, Think4Ever повідомляє, чого саме, і, якщо це можна виправити, підказує як. У Rocket завантаження коду та синхронізація з GitHub — функції платних планів. Якщо ви були на безкоштовному плані Rocket і не можете експортувати, скористайтеся <strong>Шляхом 3</strong> і опишіть свій застосунок.</p>
 
 <p class="mt-4">Якщо ваш застосунок використовує Supabase, з бази даних нічого експортувати не потрібно. База даних, ваші користувачі та файли вже лежать у вашому власному проєкті Supabase, а застосунок знову підключається до нього з Think4Ever.</p>
 
@@ -435,13 +435,13 @@ hideThumbnail: true
 <div class="space-y-4 mt-6">
 <details class="group border border-gray-200 rounded-lg bg-white overflow-hidden">
 <summary class="flex justify-between items-center font-medium cursor-pointer list-none p-4 text-gray-900 hover:bg-gray-50 transition-colors">
-<span>Ви зберегли свій код?</span>
+<span>Експортуйте зараз.</span>
 <span class="transition group-open:rotate-180">
 <svg fill="none" height="24" shape-rendering="geometricPrecision" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24" width="24"><path d="M6 9l6 6 6-6"></path></svg>
 </span>
 </summary>
 <div class="p-4 text-gray-600 border-t border-gray-100">
-<p>Rocket просив користувачів завантажити код і дані до закриття. Якщо ви зберегли ZIP або репозиторій GitHub, скористайтеся ними. Якщо ні, опишіть свій застосунок (Шляхом 3).</p>
+<p>Rocket попросив користувачів завантажити свій код і дані до 31 грудня. Заберіть свій код уже зараз, навіть якщо переноситимете пізніше.</p>
 </div>
 </details>
 
@@ -477,7 +477,7 @@ hideThumbnail: true
 </span>
 </summary>
 <div class="p-4 text-gray-600 border-t border-gray-100">
-<p>Ні. Rocket закрився 31 грудня 2026 року, а цей посібник ми написали, щоб допомогти його користувачам перенести застосунки.</p>
+<p>Ні. Rocket оголосив, що закриється 31 грудня 2026 року, а ми написали цей посібник, щоб допомогти тим, хто будував у ньому, перенести свої застосунки.</p>
 </div>
 </details>
 
@@ -567,7 +567,7 @@ hideThumbnail: true
 
 </div>
 
-<p class="mt-8 text-gray-600"><strong>Готові перенести свій застосунок?</strong> Почніть безкоштовно на <a href="/uk/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">think4ever.com</a>, оберіть <strong>Analyze existing code</strong> і перенесіть свій застосунок із Rocket.</p>
+<p class="mt-8 text-gray-600"><strong>Готові перенести свій застосунок?</strong> Почніть безкоштовно на <a href="/uk/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">think4ever.com</a>, оберіть <strong>Analyze existing code</strong> і перенесіть свій застосунок Rocket до 31 грудня.</p>
 </section>
 
 <section data-faq>
@@ -575,13 +575,13 @@ hideThumbnail: true
 <div class="space-y-4">
 <details class="group border border-gray-200 rounded-lg bg-white overflow-hidden">
 <summary class="flex justify-between items-center font-medium cursor-pointer list-none p-4 text-gray-900 hover:bg-gray-50 transition-colors">
-<span>Rocket.new закрився. Що ще можна зробити?</span>
+<span>Коли закривається Rocket.new і що я ще можу зробити?</span>
 <span class="transition group-open:rotate-180">
 <svg fill="none" height="24" shape-rendering="geometricPrecision" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24" width="24"><path d="M6 9l6 6 6-6"></path></svg>
 </span>
 </summary>
 <div class="p-4 text-gray-600 border-t border-gray-100">
-<p>Rocket.new закрився 31 грудня 2026 року. Він просив користувачів завантажити код і дані до цієї дати та припинив продаж нових планів. Якщо ви зберегли код, можна перенести застосунок у Think4Ever; якщо ні, опишіть його (Шляхом 3).</p>
+<p>Rocket.new закривається 31 грудня 2026 року. Компанія попросила користувачів завантажити свій код і дані до цієї дати й більше не продає нові плани. До 31 грудня код іще можна експортувати, але не розраховуйте, що ваш застосунок залишиться доступним у Rocket після цієї дати.</p>
 </div>
 </details>
 <details class="group border border-gray-200 rounded-lg bg-white overflow-hidden">

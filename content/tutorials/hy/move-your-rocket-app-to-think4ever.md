@@ -1,9 +1,9 @@
 ---
 title: "Ինչպես. տեղափոխել Ձեր Rocket.new հավելվածը Think4Ever"
-seoTitle: "Rocket.new-ը փակվել է. տեղափոխեք հավելվածը Think4Ever"
+seoTitle: "Rocket.new-ը փակվում է. տեղափոխեք հավելվածը Think4Ever"
 date: '2026-12-03'
-description: "Rocket.new-ը փակվել է 2026 թվականի դեկտեմբերի 31-ին։ Տեղափոխեք պահպանված կոդը Think4Ever, հրապարակեք HTTPS-ով, պահեք Supabase-ի տվյալները և փորձարկեք հավելվածը։"
-seoDescription: "Rocket.new-ը փակվել է 2026 թվականի դեկտեմբերի 31-ին։ Տեղափոխեք պահպանված կոդը Think4Ever, հրապարակեք HTTPS-ով, պահեք Supabase-ի տվյալները և փորձարկեք հավելվածը։"
+description: "Rocket.new-ը փակվում է 2026 թ. դեկտեմբերի 31-ին։ Արտահանեք Ձեր Rocket.new կոդը, հրապարակեք այն Think4Ever-ում HTTPS-ով, պահեք Ձեր Supabase տվյալները, ապա փոխեք, թեստավորեք և աշխատեցրեք հավելվածը։"
+seoDescription: "Rocket.new-ը փակվում է 2026 թ. դեկտեմբերի 31-ին։ Արտահանեք կոդը, հրապարակեք Think4Ever-ում HTTPS-ով և պահեք Ձեր Supabase տվյալները։"
 author: 'Sunil'
 category: "Միգրացիա"
 readTime: "10 րոպե ընթերցանություն"
@@ -13,7 +13,7 @@ hideThumbnail: true
 <section>
 <h2 class="text-2xl font-bold text-gray-900 mb-4">Ակնարկ</h2>
 
-<p class="mt-4">Rocket.new-ը փակվել է 2026 թվականի դեկտեմբերի 31-ին։ Այն օգտատերերին խնդրել էր մինչ այդ ներբեռնել կոդն ու տվյալները և դադարեցրել էր նոր պլանների վաճառքը (<a href="https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">TechCrunch</a>)։ Մի հույս դրեք, որ ձեր հավելվածը կմնա առցանց Rocket-ում։ Եթե հավելված եք ստեղծել Rocket-ում, այն նոր տուն է պետք։</p>
+<p class="mt-4">Rocket.new-ը փակվում է 2026 թ. դեկտեմբերի 31-ին։ Այն իր օգտատերերին խնդրել է մինչ այդ ներբեռնել իրենց կոդը և տվյալները և այլևս նոր պլաններ չի վաճառում (<a href="https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">TechCrunch</a>)։ Մի՛ հույս դրեք, որ Ձեր հավելվածը դեկտեմբերի 31-ից հետո առցանց կմնա Rocket-ում։ Եթե հավելված եք կառուցել Rocket-ում, այն նոր տուն է պետք մինչ այդ։</p>
 
 <p class="mt-4">Think4Ever-ը վերցնում է Ձեր արդեն ունեցած կոդը և այն նորից դնում առցանց՝ սովորաբար մեկից երկու րոպեում։ Ոչինչ զրոյից չի վերագեներացվում. <strong>Դուք բերում եք Ձեր կոդը, սեղմում Publish, և Ձեր հավելվածը աշխատում է իր նոր հասցեով՝ HTTPS-ով</strong>։ Եթե Ձեր հավելվածը իր տվյալները պահում է Supabase-ում, դրանք մնում են Ձեր սեփական Supabase նախագծում և շարունակում են աշխատել նույն տվյալներով։</p>
 
@@ -29,7 +29,7 @@ hideThumbnail: true
 
 <p class="mt-4">Բոլոր երեք ուղիներն ավարտվում են նույն տեղում՝ հավելված, որն առցանց է և որը կարող եք փոխել, թեստավորել, կանգնեցնել և գործարկել մեկ պատուհանից։ Այդ մասը նկարագրված է մեկ անգամ՝ երեք ուղիներից հետո։</p>
 
-<p class="mt-4"><strong>Rocket-ը փակվել է։</strong> Եթե պահպանել եք ձեր կոդը, դեռ կարող եք տեղափոխել հավելվածը։ Think4Ever-ը կապված չէ Rocket-ի հետ. մենք գրեցինք այս ուղեցույցը՝ օգնելու Rocket-ով կառուցողներին պահել իրենց հավելվածները գործող։</p>
+<p class="mt-4"><strong>Մի սպասեք վերջին շաբաթին։</strong> Արտահանեք Ձեր կոդը Rocket-ից հիմա, եթե նույնիսկ տեղափոխեք ավելի ուշ։ Think4Ever-ը կապված չէ Rocket-ի հետ. մենք գրեցինք այս ուղեցույցը՝ օգնելու Rocket-ով կառուցողներին պահել իրենց հավելվածները գործող։</p>
 </section>
 
 <section>
@@ -42,7 +42,7 @@ hideThumbnail: true
 <li><strong>GitHub repository</strong>՝ եթե Rocket-ում միացրել եք GitHub sync։ Աշխատում է և՛ հանրային, և՛ մասնավոր repository-ն։</li>
 </ul>
 
-<p class="mt-4">Օգտագործեք ZIP-ը կամ GitHub պահեստը, որը պահպանել եք Rocket-ի փակվելուց առաջ։ Եթե կարող եք, օգտագործեք GitHub sync. Rocket-ի ZIP-ը կարող է բաց թողնել տվյալների բազայի կարգավորման մի մասը, և Ձեր վերբեռնած ֆայլը պետք է լինի .zip։ Եթե ինչ-որ բան բացակայում է, Think4Ever-ը ասում է՝ ինչ, և երբ դա կարելի է ուղղել, առաջարկում է, թե ինչպես։ Rocket-ում կոդի ներբեռնումը և GitHub sync-ը վճարովի պլանների ֆունկցիաներ են։ Եթե Rocket-ի անվճար պլանում էիք և չեք կարող արտահանել, հետևեք <strong>Ուղի 3</strong>-ին և փոխարենը նկարագրեք Ձեր հավելվածը։</p>
+<p class="mt-4">Օգտագործեք դրանցից մեկը մինչև դեկտեմբերի 31-ը։ Եթե կարող եք, օգտագործեք GitHub sync. Rocket-ի ZIP-ը կարող է բաց թողնել տվյալների բազայի կարգավորման մի մասը, և Ձեր վերբեռնած ֆայլը պետք է լինի .zip։ Եթե ինչ-որ բան բացակայում է, Think4Ever-ը ասում է՝ ինչ, և երբ դա կարելի է ուղղել, առաջարկում է, թե ինչպես։ Rocket-ում կոդի ներբեռնումը և GitHub sync-ը վճարովի պլանների ֆունկցիաներ են։ Եթե Rocket-ի անվճար պլանում էիք և չեք կարող արտահանել, հետևեք <strong>Ուղի 3</strong>-ին և փոխարենը նկարագրեք Ձեր հավելվածը։</p>
 
 <p class="mt-4">Եթե Ձեր հավելվածը օգտագործում է Supabase, տվյալների բազայից ոչինչ չեք արտահանում։ Տվյալների բազան, Ձեր օգտատերերը և ֆայլերը արդեն Ձեր սեփական Supabase նախագծում են, և հավելվածը նորից միանում է դրան Think4Ever-ից։</p>
 
@@ -435,13 +435,13 @@ hideThumbnail: true
 <div class="space-y-4 mt-6">
 <details class="group border border-gray-200 rounded-lg bg-white overflow-hidden">
 <summary class="flex justify-between items-center font-medium cursor-pointer list-none p-4 text-gray-900 hover:bg-gray-50 transition-colors">
-<span>Պահպանե՞լ եք ձեր կոդը։</span>
+<span>Արտահանեք հիմա։</span>
 <span class="transition group-open:rotate-180">
 <svg fill="none" height="24" shape-rendering="geometricPrecision" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24" width="24"><path d="M6 9l6 6 6-6"></path></svg>
 </span>
 </summary>
 <div class="p-4 text-gray-600 border-t border-gray-100">
-<p>Rocket-ը խնդրել էր օգտատերերին փակվելուց առաջ ներբեռնել կոդն ու տվյալները։ Եթե ZIP կամ GitHub պահեստ եք պահպանել, օգտագործեք այն։ Եթե ոչ, նկարագրեք ձեր հավելվածը (Ուղի 3)։</p>
+<p>Rocket-ը իր օգտատերերին խնդրել է մինչև դեկտեմբերի 31-ը ներբեռնել իրենց կոդը և տվյալները։ Հանեք Ձեր կոդը հիմա, եթե նույնիսկ տեղափոխեք ավելի ուշ։</p>
 </div>
 </details>
 
@@ -477,7 +477,7 @@ hideThumbnail: true
 </span>
 </summary>
 <div class="p-4 text-gray-600 border-t border-gray-100">
-<p>Ոչ։ Rocket-ը փակվել է 2026 թվականի դեկտեմբերի 31-ին, իսկ այս ուղեցույցը գրել ենք՝ օգնելու նրա օգտատերերին տեղափոխել իրենց հավելվածները։</p>
+<p>Ոչ։ Rocket-ը հայտարարեց, որ փակվելու է 2026 թ. դեկտեմբերի 31-ին, և մենք գրեցինք այս ուղեցույցը՝ օգնելու նրա կառուցողներին տեղափոխել իրենց հավելվածները։</p>
 </div>
 </details>
 
@@ -567,7 +567,7 @@ hideThumbnail: true
 
 </div>
 
-<p class="mt-8 text-gray-600"><strong>Պատրա՞ստ եք տեղափոխել Ձեր հավելվածը։</strong> Սկսեք անվճար <a href="/hy/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">think4ever.com</a>-ում, ընտրեք <strong>Analyze existing code</strong> և բերեք ձեր Rocket հավելվածը։</p>
+<p class="mt-8 text-gray-600"><strong>Պատրա՞ստ եք տեղափոխել Ձեր հավելվածը։</strong> Սկսեք անվճար <a href="/hy/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">think4ever.com</a>-ում, ընտրեք <strong>Analyze existing code</strong> և բերեք Ձեր Rocket հավելվածը մինչև դեկտեմբերի 31-ը։</p>
 </section>
 
 <section data-faq>
@@ -575,13 +575,13 @@ hideThumbnail: true
 <div class="space-y-4">
 <details class="group border border-gray-200 rounded-lg bg-white overflow-hidden">
 <summary class="flex justify-between items-center font-medium cursor-pointer list-none p-4 text-gray-900 hover:bg-gray-50 transition-colors">
-<span>Rocket.new-ը փակվել է։ Ի՞նչ կարող եմ դեռ անել։</span>
+<span>Ե՞րբ է փակվում Rocket.new-ը, և ինչ կարող եմ դեռ անել։</span>
 <span class="transition group-open:rotate-180">
 <svg fill="none" height="24" shape-rendering="geometricPrecision" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24" width="24"><path d="M6 9l6 6 6-6"></path></svg>
 </span>
 </summary>
 <div class="p-4 text-gray-600 border-t border-gray-100">
-<p>Rocket.new-ը փակվել է 2026 թվականի դեկտեմբերի 31-ին։ Այն օգտատերերին խնդրել էր մինչ այդ ներբեռնել կոդն ու տվյալները և դադարեցրել էր նոր պլանների վաճառքը։ Եթե պահպանել եք կոդը, հավելվածը կարող եք տեղափոխել Think4Ever. եթե ոչ՝ նկարագրեք այն (Ուղի 3)։</p>
+<p>Rocket.new-ը փակվում է 2026 թ. դեկտեմբերի 31-ին։ Այն իր օգտատերերին խնդրել է մինչ այդ ներբեռնել իրենց կոդը և տվյալները և այլևս նոր պլաններ չի վաճառում։ Մինչև դեկտեմբերի 31-ը դեռ կարող եք արտահանել Ձեր կոդը, բայց մի՛ հույս դրեք, որ Ձեր հավելվածը դրանից հետո առցանց կմնա Rocket-ում։</p>
 </div>
 </details>
 <details class="group border border-gray-200 rounded-lg bg-white overflow-hidden">
