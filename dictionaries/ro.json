@@ -187,7 +187,7 @@
         "items": ["Documente de cerințe", "Foaie de parcurs și plan de construcție", "Raport de pregătire pentru producție"]
       }
     },
-    "props": ["Aprobat, nu doar generat", "Conectat, ca să vezi mai întâi impactul", "Viu în ambele sensuri: din intenție sau din cod"],
+    "props": ["Aprobat, nu doar generat", "Conectat, ca să vedeți mai întâi impactul", "Viu în ambele sensuri: din intenție sau din cod"],
     "link": "Citește: Blueprintul viu ca sistem de referință"
   },
   "homeBuilt": {
@@ -198,7 +198,7 @@
     "apps": {
       "luden": {
         "meta": "Educație · America Latină",
-        "text": "Fotografiază tabla și primești o cursă de învățare în patru niveluri, cu un tutore AI care dă indicii, niciodată răspunsul."
+        "text": "Fotografiați tabla și primiți o cursă de învățare în patru niveluri, cu un tutore AI care dă indicii, niciodată răspunsul."
       },
       "plazo": {
         "meta": "Sănătate · Columbia",
@@ -217,7 +217,7 @@
   },
   "homeHero": {
     "titleA": "Ce doriți să",
-    "titleB": "proiectezi și să construiești",
+    "titleB": "proiectați și să construiți",
     "titleC": "?",
     "lede": "Descrieți o idee sau aduceți codul dvs.. Think4Ever cartografiază cum ar trebui să funcționeze, ca echipa dvs. și agenții dvs. AI să construiască lucrul potrivit.",
     "ideaLabel": "Descrieți-vă ideea sau lipiți un link GitHub",
@@ -420,7 +420,7 @@
     "faq": "Întrebări frecvente",
     "trust": "Încredere și securitate",
     "copyright": "© 2026 Think4Ever™",
-    "tagline": "Proiectează corect înainte să construiești.",
+    "tagline": "Proiectați corect înainte să construiți.",
     "trademark": "Lovable și Emergent sunt mărci ale proprietarilor lor. Think4Ever nu este afiliată, susținută sau sponsorizată de aceștia."
   },
   "howItWorksPage": {
