@@ -268,7 +268,7 @@ score = 100 × (passed + 0.5 × warnings) ÷ (passed + warnings + failed)
 </tr>
 <tr>
 <td class="p-3 font-medium text-gray-900 border border-gray-200">Controllo</td>
-<td class="p-3 border border-gray-200">Mostra un piano che elenca ogni file che creerà, modificherà o eliminerà e quali controlli risolve ciascuna modifica. Nulla cambia finché non clicca su su <strong>Confirm &amp; Apply</strong></td>
+<td class="p-3 border border-gray-200">Mostra un piano che elenca ogni file che creerà, modificherà o eliminerà e quali controlli risolve ciascuna modifica. Nulla cambia finché non clicca su <strong>Confirm &amp; Apply</strong></td>
 <td class="p-3 border border-gray-200">Il suo strumento modifica la sua copia locale secondo le proprie regole di approvazione</td>
 </tr>
 <tr>

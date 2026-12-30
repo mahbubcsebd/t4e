@@ -134,8 +134,8 @@ description: "Aprende cómo Think4Ever analiza tu repositorio existente y crea u
 <section>
 <h2 class="text-2xl font-bold text-gray-900 mb-4 mt-10">Paso 4: Cambia el sistema con confianza</h2>
 
-<h3 class="text-xl font-bold text-gray-900 mb-3 mt-8">Perfeccione el diseño</h3>
-<p>El blueprint es editable. En la pestaña <strong>Concept (Concepto)</strong>, abra un bloque y haga clic en editar para cambiar:</p>
+<h3 class="text-xl font-bold text-gray-900 mb-3 mt-8">Perfecciona el diseño</h3>
+<p>El blueprint es editable. En la pestaña <strong>Concept (Concepto)</strong>, abre un bloque y haz clic en editar para cambiar:</p>
 <ul class="list-disc pl-6 mt-4 space-y-2">
 <li>su nombre y descripción</li>
 <li>la <strong>fase de la hoja de ruta (roadmap phase)</strong> a la que pertenece, por ejemplo Phase 2: Security &amp; Authorization</li>
@@ -143,7 +143,7 @@ description: "Aprende cómo Think4Ever analiza tu repositorio existente y crea u
 <li>sus <strong>conexiones (connections)</strong> a otras pantallas, con la acción que las vincula. Usa <strong>Add New Connection</strong> o <strong>Remove</strong>.</li>
 </ul>
 
-<p class="mt-4">Luego haga clic en <strong>Save (Guardar)</strong>. También puedes pedirle a ThinkBrain en el chat que haga cambios por ti.</p>
+<p class="mt-4">Luego haz clic en <strong>Save (Guardar)</strong>. También puedes pedirle a ThinkBrain en el chat que haga cambios por ti.</p>
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
@@ -152,10 +152,10 @@ description: "Aprende cómo Think4Ever analiza tu repositorio existente y crea u
 </figure>
 
 <h3 class="text-xl font-bold text-gray-900 mb-3 mt-8">Mantén cada cambio fiel a la intención</h3>
-<p>Planifique los cambios en función del blueprint antes de tocar el código. Compara una implementación propuesta con las reglas comerciales aprobadas y usa los flujos, objetos de datos y arquitectura para ver qué más afecta un cambio.</p>
+<p>Planifica los cambios en función del blueprint antes de tocar el código. Compara una implementación propuesta con las reglas comerciales aprobadas y usa los flujos, objetos de datos y arquitectura para ver qué más afecta un cambio.</p>
 
 <h3 class="text-xl font-bold text-gray-900 mb-3 mt-8">Construye con las herramientas que ya usas</h3>
-<p>El <strong>Think MCP Server</strong> hace que el blueprint revisado esté disponible para tus herramientas de codificación a través de Model Context Protocol, incluyendo Claude Code, Codex, Cursor, VS Code, Gemini CLI, Devin y Windsurf. Cualquiera que sea la herramienta o modelo que escriba el código, funciona desde el mismo diseño. Para la configuración completa con Claude Code, consulte <a href="/tutorials/how-to-design-in-think/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">How to: Design in Think, Code in Claude</a>. Para que los agentes de Think4Ever construyan o extiendan la aplicación en su lugar, sigue el Paso 4 de <a href="/es/tutorials/build-an-application-from-intent-in-think4ever/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">How to: Build an Application from Intent</a>.</p>
+<p>El <strong>Think MCP Server</strong> hace que el blueprint revisado esté disponible para tus herramientas de codificación a través de Model Context Protocol, incluyendo Claude Code, Codex, Cursor, VS Code, Gemini CLI, Devin y Windsurf. Cualquiera que sea la herramienta o modelo que escriba el código, funciona desde el mismo diseño. Para la configuración completa con Claude Code, consulta <a href="/tutorials/how-to-design-in-think/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">How to: Design in Think, Code in Claude</a>. Para que los agentes de Think4Ever construyan o extiendan la aplicación en su lugar, sigue el Paso 4 de <a href="/es/tutorials/build-an-application-from-intent-in-think4ever/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">How to: Build an Application from Intent</a>.</p>
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
@@ -247,5 +247,5 @@ description: "Aprende cómo Think4Ever analiza tu repositorio existente y crea u
 </details>
 </div>
 
-<p class="mt-8 text-gray-600">¿Listo para probarlo? Crea tu primer Blueprint Vivo gratis en <a href="/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline font-medium">think4ever.com</a> y elija <strong>Analyze existing code (Analizar código existente)</strong>.</p>
+<p class="mt-8 text-gray-600">¿Listo para probarlo? Crea tu primer Blueprint Vivo gratis en <a href="/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline font-medium">think4ever.com</a> y elige <strong>Analyze existing code (Analizar código existente)</strong>.</p>
 </section>

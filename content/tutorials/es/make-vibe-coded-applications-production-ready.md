@@ -152,7 +152,7 @@ score = 100 × (passed + 0.5 × warnings) ÷ (passed + warnings + failed)
 <h3 class="text-xl font-bold text-gray-900 mb-4">Paso 1: Iniciar un proyecto de hardening</h3>
 
 <ol class="list-decimal pl-6 mt-4 space-y-4">
-<li>En la pantalla de bienvenida de Think4Ever (<em>"What do you need to understand or change?"</em>), seleccione <strong>Production hardening &rarr; Harden a project</strong>.</li>
+<li>En la pantalla de bienvenida de Think4Ever (<em>"What do you need to understand or change?"</em>), selecciona <strong>Production hardening &rarr; Harden a project</strong>.</li>
 </ol>
 
 <figure class="my-10">

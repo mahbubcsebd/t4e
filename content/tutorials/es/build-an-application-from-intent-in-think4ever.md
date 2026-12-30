@@ -265,7 +265,7 @@ seoDescription: "Empieza por un resultado de negocio y deja que Think4Ever lo co
 </div>
 </figure>
 
-<p class="mt-4">Una aplicación en ejecución es el resultado de la compilación, no una prueba de que se cumplen todos los requisitos. Inspeccione los archivos generados, pruebe los flujos principales y ejecute pruebas funcionales y de calidad antes de implementar en producción.</p>
+<p class="mt-4">Una aplicación en ejecución es el resultado de la compilación, no una prueba de que se cumplen todos los requisitos. Inspecciona los archivos generados, prueba los flujos principales y ejecuta pruebas funcionales y de calidad antes de implementar en producción.</p>
 
 <p class="mt-4">Desde aquí, usa <strong>Improve &amp; maintain (Mejorar y mantener)</strong> para informar problemas y agregar características. Cambia el diseño primero, y Think4Ever mantiene el código alineado con él.</p>
 </section>

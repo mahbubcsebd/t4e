@@ -106,9 +106,9 @@ hideThumbnail: true
 <section>
 <h2 class="text-2xl font-bold text-gray-900 mb-4 mt-10">Paso 2: Consiga una base de datos</h2>
 
-<p class="mt-4">Dentro de Anything la base de datos de tu aplicación la guarda Anything. Aquí la aplicación usa una base de datos Postgres que es suya. Si ya tienes una en Neon, toma tu cadena de conexión y pasa al paso 3. Si no, una gratuita tarda dos minutos:</p>
+<p class="mt-4">Dentro de Anything la base de datos de tu aplicación la guarda Anything. Aquí la aplicación usa una base de datos Postgres que es tuya. Si ya tienes una en Neon, toma tu cadena de conexión y pasa al paso 3. Si no, una gratuita tarda dos minutos:</p>
 <ol class="list-decimal pl-6 mt-4 space-y-4">
-<li>En <a href="https://neon.com" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">neon.com</a> cree una cuenta y un proyecto. Sirve cualquier región; la más cercana a tus usuarios es la mejor.</li>
+<li>En <a href="https://neon.com" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">neon.com</a> crea una cuenta y un proyecto. Sirve cualquier región; la más cercana a tus usuarios es la mejor.</li>
 <li>En la página del proyecto pulsa <strong>Connect</strong>, pulsa <strong>Show password</strong> y copia la cadena de conexión. Tiene este aspecto: <code>postgresql://user:password@ep-xxxx.aws.neon.tech/neondb</code>.</li>
 </ol>
 
@@ -229,7 +229,7 @@ hideThumbnail: true
 <p>Añade una ubicación a los proyectos: una nueva columna de texto "location" en la base de datos con el valor por defecto "Riverside district". Devuélvela desde las funciones que leen proyectos y muéstrala en cada tarjeta de proyecto de la página de inicio, bajo el título, como "Location: ...". Después actualiza la aplicación en vivo.</p>
 </blockquote>
 
-<p class="mt-4">El agente primero muestra lo que va a hacer. <strong>Nada cambia hasta que pulse Confirm &amp; Apply.</strong></p>
+<p class="mt-4">El agente primero muestra lo que va a hacer. <strong>Nada cambia hasta que pulses Confirm &amp; Apply.</strong></p>
 <figure class="my-10">
 <div class="w-full md:max-w-[640px] mx-auto overflow-hidden rounded-xl border border-gray-100 shadow-sm">
 <img src="/images/tutorials/anything/anything-11.jpg" alt="La lista de cambios previstos, con Confirm & Apply" class="w-full h-auto" />

@@ -175,7 +175,7 @@ hideThumbnail: true
 </div>
 </figure>
 
-<p class="mt-4">Una vez guardado, abra al usuario de nuevo con el ícono de edición (lápiz) en la columna de <strong>Actions</strong> (Acciones):</p>
+<p class="mt-4">Una vez guardado, abre al usuario de nuevo con el ícono de edición (lápiz) en la columna de <strong>Actions</strong> (Acciones):</p>
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
 <img src="/images/tutorials/add-co-developers-and-collaborators/add-co-developers-7.jpg" alt="Icono de Editar Usuario" class="w-full h-auto" />
@@ -183,7 +183,7 @@ hideThumbnail: true
 </figure>
 
 <ol class="list-decimal pl-6 space-y-4">
-<li>En <strong>Company Users</strong> (Usuarios de la empresa), haga clic en el icono de edición junto al usuario. Se abre el diálogo <strong>Edit User</strong> (Editar Usuario).</li>
+<li>En <strong>Company Users</strong> (Usuarios de la empresa), haz clic en el icono de edición junto al usuario. Se abre el diálogo <strong>Edit User</strong> (Editar Usuario).</li>
 <li>Desplázate hacia abajo hasta <strong>Project Access</strong> (Acceso a Proyectos). Enumera cada proyecto en tu cuenta, con un recuento de los proyectos a los que este usuario puede acceder (por ejemplo, <strong>3 PROJECTS</strong>).</li>
 <li>Marca cada proyecto en el que deba trabajar el usuario. Su insignia cambia de <strong>NO ACCESS</strong> (Sin Acceso) a <strong>GRANTED</strong> (Otorgado). Desmarca un proyecto para revocar el acceso.</li>
 <li>Haz clic en <strong>Save</strong> (Guardar).</li>

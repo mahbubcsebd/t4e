@@ -39,13 +39,13 @@ hideThumbnail: true
 </section>
 
 <section>
-<h2 class="text-2xl font-bold text-gray-900 mb-4 mt-10">Passo 1: porta il codice fuori da Lovable</h2>
+<h2 class="text-2xl font-bold text-gray-900 mb-4 mt-10">Passo 1: porti il codice fuori da Lovable</h2>
 
 <ol class="list-decimal pl-6 mt-4 space-y-2">
 <li>In Lovable, apra il progetto. Apra il menu con il nome del progetto e scelga <strong>Settings</strong>.</li>
 <li>Apra <strong>Developer</strong>, poi <strong>Git</strong>, e scelga <strong>GitHub</strong>.</li>
 <li>Prema <strong>Add connection</strong> e consenta a Lovable di usare il suo account GitHub. Lovable crea un nuovo repository con il codice del progetto.</li>
-<li>Apra il repository su GitHub. Se è <strong>pubblico</strong>, copia il suo indirizzo. Se è <strong>privato</strong>, scelga <strong>Code → Download ZIP</strong>.</li>
+<li>Apra il repository su GitHub. Se è <strong>pubblico</strong>, copi il suo indirizzo. Se è <strong>privato</strong>, scelga <strong>Code → Download ZIP</strong>.</li>
 </ol>
 
 <figure class="my-10">
@@ -65,31 +65,31 @@ hideThumbnail: true
 </section>
 
 <section>
-<h2 class="text-2xl font-bold text-gray-900 mb-4 mt-10">Passo 2: porta il codice in Think4Ever</h2>
+<h2 class="text-2xl font-bold text-gray-900 mb-4 mt-10">Passo 2: porti il codice in Think4Ever</h2>
 
 <ol class="list-decimal pl-6 mt-4 space-y-2">
-<li>In Think4Ever, crea un nuovo progetto. Nella prima schermata, trova <strong>Production hardening</strong> e scelga <strong>Harden a project</strong>.</li>
-<li>Scegli da dove arriva il codice:
+<li>In Think4Ever, crei un nuovo progetto. Nella prima schermata, trovi <strong>Production hardening</strong> e scelga <strong>Harden a project</strong>.</li>
+<li>Scelga da dove arriva il codice:
 <ul class="list-disc pl-6 mt-2 space-y-2">
 <li><strong>Public GitHub URL</strong> per un repository pubblico. Incolli l'indirizzo e scelga un branch.</li>
-<li><strong>Upload a ZIP</strong> per un repository privato. Scegli lo ZIP del passo 1.</li>
+<li><strong>Upload a ZIP</strong> per un repository privato. Scelga lo ZIP del passo 1.</li>
 </ul>
 </li>
-<li>Premi <strong>Import</strong>.</li>
+<li>Prema <strong>Import</strong>.</li>
 </ol>
 
 <figure class="my-10">
 <div class="w-full max-w-full mx-auto overflow-hidden rounded-xl border border-gray-100 shadow-sm">
 <img src="/images/tutorials/lovable/think4ever-onboarding.png" width="1232" height="421" alt="Prima schermata di Think4Ever con la scheda Production hardening evidenziata" class="w-full h-auto" />
 </div>
-<figcaption class="mt-3 text-sm text-center text-gray-500">Scegli Production hardening, non Analyze existing code.</figcaption>
+<figcaption class="mt-3 text-sm text-center text-gray-500">Scelga Production hardening, non Analyze existing code.</figcaption>
 </figure>
 
 <figure class="my-10">
 <div class="w-full max-w-full mx-auto overflow-hidden rounded-xl border border-gray-100 shadow-sm">
 <img src="/images/tutorials/hardening/hardening-import-options.png" width="1512" height="684" alt="Scelta del codice da rinforzare, con Upload a ZIP e Public GitHub URL evidenziati" class="w-full h-auto" />
 </div>
-<figcaption class="mt-3 text-sm text-center text-gray-500">Scegli lo ZIP o l'indirizzo pubblico di GitHub.</figcaption>
+<figcaption class="mt-3 text-sm text-center text-gray-500">Scelga lo ZIP o l'indirizzo pubblico di GitHub.</figcaption>
 </figure>
 
 <figure class="my-10">
@@ -102,7 +102,7 @@ hideThumbnail: true
 </section>
 
 <section>
-<h2 class="text-2xl font-bold text-gray-900 mb-4 mt-10">Passo 3: lascia eseguire la revisione</h2>
+<h2 class="text-2xl font-bold text-gray-900 mb-4 mt-10">Passo 3: lasci eseguire la revisione</h2>
 
 <p class="mt-4">La revisione parte da sola dopo l'importazione. Think4Ever prima mappa la sua app: flussi aziendali, ruoli, permessi e oggetti dati.</p>
 
@@ -131,7 +131,7 @@ hideThumbnail: true
 <h2 class="text-2xl font-bold text-gray-900 mb-4 mt-10">Passo 4: legga il report</h2>
 
 <ol class="list-decimal pl-6 mt-4 space-y-2">
-<li>Parti dal riepilogo in alto. Mostra punteggio e voto, il numero di controlli per stato e i problemi più urgenti.</li>
+<li>Parta dal riepilogo in alto. Mostra punteggio e voto, il numero di controlli per stato e i problemi più urgenti.</li>
 <li>Usi i filtri sopra la checklist. Apra prima <strong>Failed</strong>, poi <strong>Warnings</strong>.</li>
 <li>Apra un controllo per vedere il rilievo, i file e le righe coinvolti e la correzione consigliata.</li>
 </ol>
@@ -204,21 +204,21 @@ hideThumbnail: true
 
 <p class="mt-4">Un controllo superato vale uno, un avviso mezzo punto e un controllo non superato zero. Il punteggio è questo totale in percentuale su tutti i controlli valutati.</p>
 
-<p class="mt-4">Il report di esempio ha 2 superati, 20 avvisi e 14 non superati: (2 + 10) ÷ 36 = <strong>33</strong>. La gravità non cambia il punteggio. Usala per decidere cosa correggere prima.</p>
+<p class="mt-4">Il report di esempio ha 2 superati, 20 avvisi e 14 non superati: (2 + 10) ÷ 36 = <strong>33</strong>. La gravità non cambia il punteggio. La usi per decidere cosa correggere prima.</p>
 
 <h3 class="text-xl font-bold text-gray-900 mb-3 mt-8">Cosa aspettarsi per la sua app</h3>
 
 <ul class="list-disc pl-6 mt-4 space-y-2">
 <li><strong>Nessun database:</strong> i controlli sul database, come Row Level Security, risultano non applicabili.</li>
-<li><strong>Database, funzioni server o AI:</strong> si applica la checklist completa. Leggi prima sicurezza e dati e database.</li>
+<li><strong>Database, funzioni server o AI:</strong> si applica la checklist completa. Legga prima sicurezza e dati e database.</li>
 </ul>
 
 </section>
 
 <section>
-<h2 class="text-2xl font-bold text-gray-900 mb-4 mt-10">Passo 5: correggi i rilievi</h2>
+<h2 class="text-2xl font-bold text-gray-900 mb-4 mt-10">Passo 5: corregga i rilievi</h2>
 
-<p class="mt-4">Correggi un rilievo con <strong>Fix this check</strong>, dentro il controllo aperto. Oppure prema <strong>Fix findings</strong> in fondo al report per inviare tutti i controlli non superati più gli avvisi critici e alti, fino a 12 alla volta.</p>
+<p class="mt-4">Corregga un rilievo con <strong>Fix this check</strong>, dentro il controllo aperto. Oppure prema <strong>Fix findings</strong> in fondo al report per inviare tutti i controlli non superati più gli avvisi critici e alti, fino a 12 alla volta.</p>
 
 <figure class="my-10">
 <div class="w-full md:max-w-[640px] mx-auto overflow-hidden rounded-xl border border-gray-100 shadow-sm">
@@ -234,7 +234,7 @@ hideThumbnail: true
 <figcaption class="mt-3 text-sm text-center text-gray-500">Fix findings invia insieme i più importanti.</figcaption>
 </figure>
 
-<h3 class="text-xl font-bold text-gray-900 mb-3 mt-8">Scegli chi corregge</h3>
+<h3 class="text-xl font-bold text-gray-900 mb-3 mt-8">Scelga chi corregge</h3>
 
 <div class="overflow-x-auto mt-6 mb-8 border border-gray-200 rounded-lg">
 <table class="w-full text-left border-collapse">
@@ -290,10 +290,10 @@ hideThumbnail: true
 <h2 class="text-2xl font-bold text-gray-900 mb-4 mt-10">Passo 6: riesegui ed esporta il report</h2>
 
 <ol class="list-decimal pl-6 mt-4 space-y-2">
-<li>Premi <strong>Run again</strong>. La nuova revisione mostra se le correzioni hanno funzionato.</li>
+<li>Prema <strong>Run again</strong>. La nuova revisione mostra se le correzioni hanno funzionato.</li>
 <li>Confronti il nuovo punteggio con le esecuzioni precedenti nella cronologia.</li>
 <li>Ripeti i passi 5 e 6 finché il risultato le soddisfa.</li>
-<li>Premi <strong>PDF</strong> per esportare il report e condividerlo.</li>
+<li>Prema <strong>PDF</strong> per esportare il report e condividerlo.</li>
 </ol>
 
 <figure class="my-10">
