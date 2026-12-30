@@ -20,7 +20,7 @@
         "preparing": "Genial: estamos mapeando tu repositorio. Regístrate y construyámoslo."
       },
       "harden": {
-        "title": "Refuerzo para producción",
+        "title": "Hardening para producción",
         "promptLabel": "Describe inquietudes específicas de seguridad o arquitectura",
         "preparing": "Genial: estamos preparando tu revisión de producción. Regístrate y construyámoslo."
       },
@@ -306,7 +306,7 @@
       "reverseEngDesc": "4 - Importa tu base de código.",
       "apiTitle": "Think API",
       "apiDesc": "11 - Administra tokens programáticamente.",
-      "productionHardeningTitle": "Endurecimiento de Producción",
+      "productionHardeningTitle": "Production Hardening",
       "productionHardeningDesc": "5 - Evalúa la preparación de tu proyecto.",
       "portalTitle": "Think4Ever Portal",
       "portalDesc": "12 - Administra el panel de equipo",
@@ -350,7 +350,7 @@
         "desc": "Agrega miembros del equipo como usuarios de la empresa"
       },
       "turnExistingCode": {
-        "title": "Convertir el código existente en un Blueprint vivo",
+        "title": "Convertir el código existente en un plano vivo",
         "desc": "Analiza tu repositorio y crea artefactos de diseño"
       },
       "buildFromIntent": {
@@ -720,12 +720,12 @@
         "caption": "Reglas de negocio en lenguaje natural y como expresiones, con severidad y qué ocurre ante una violación."
       }
     ],
-    "sub": "Un solo Living Blueprint, seis formas de entrar. Requisitos, flujos, reglas, datos, arquitectura y pantallas permanecen conectados, y cada rol empieza desde la vista que responde a su propia pregunta.",
+    "sub": "Un solo plano vivo, seis formas de entrar. Requisitos, flujos, reglas, datos, arquitectura y pantallas permanecen conectados, y cada rol empieza desde la vista que responde a su propia pregunta.",
     "coverBody": "Desde el patrocinador que aprueba hasta el agente que escribe el código, todos trabajan desde el mismo registro revisado.",
     "guideLink": "Leer: Poner el Blueprint a trabajar",
     "panelAlt": "Resumen de Concept Ready: 75 elementos del blueprint creados a partir de un párrafo de intención",
     "moreLabel": "Mira tu primer clic",
-    "openFirstLabel": "En el Living Blueprint, abre primero",
+    "openFirstLabel": "En el plano vivo, abre primero",
     "routineLabel": "Una rutina breve",
     "outcomeLabel": "Qué obtienen",
     "startFree": "Comienza gratis",

@@ -79,7 +79,7 @@ hideThumbnail: true
 <td class="p-3 border border-gray-200">Estado en memoria que se rompe entre instancias, listas sin paginación, consultas N+1, procesamiento lento en la solicitud</td>
 </tr>
 <tr>
-<td class="p-3 font-medium text-gray-900 border border-gray-200">Construcción, Despliegue y Operaciones</td>
+<td class="p-3 font-medium text-gray-900 border border-gray-200">Compilación, Despliegue y Operaciones</td>
 <td class="p-3 border border-gray-200">4</td>
 <td class="p-3 border border-gray-200">Entornos de ejecución sin fijar, sin canalización de CI, contenedores ejecutándose como root con secretos incrustados, sin runbook</td>
 </tr>

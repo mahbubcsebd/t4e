@@ -21,7 +21,7 @@ hideThumbnail: true
 
 <ul class="list-disc pl-5 space-y-2 mt-4">
 <li><strong>O frontend fala diretamente com o banco de dados.</strong> O navegador lê e grava dados diretamente, protegido apenas por regras de nível de linha (RLS) do banco. Não há camada de servidor para aplicar regras de negócio, checar permissões ou validar entradas.</li>
-<li><strong>A confiança fica no navegador.</strong> Identidade, perfis ou preços são informados pelo cliente, permitindo que um usuário os altere.</li>
+<li><strong>A confiança fica no navegador.</strong> Identidade, papéis ou preços são informados pelo cliente, permitindo que um usuário os altere.</li>
 <li><strong>Segredos e configurações ficam fixos no código.</strong> Chaves de API ficam expostas no código-fonte e a configuração não é separada por ambiente.</li>
 <li><strong>Falhas não são tratadas.</strong> Não há tentativas de reenvio (retries), fallbacks ou mensagens amigáveis de erro, e stack traces vazam para usuários.</li>
 <li><strong>Ninguém enxerga o que está acontecendo.</strong> Não há logs estruturados, rastreamento de erros ou métricas.</li>
@@ -79,7 +79,7 @@ hideThumbnail: true
 <td class="p-3 border border-gray-200">Estado em memória que quebra entre instâncias, listas sem paginação, consultas N+1, operações lentas na requisição</td>
 </tr>
 <tr>
-<td class="p-3 font-medium text-gray-900 border border-gray-200">Build, Deploy e Operações</td>
+<td class="p-3 font-medium text-gray-900 border border-gray-200">Compilação, Deploy e Operações</td>
 <td class="p-3 border border-gray-200">4</td>
 <td class="p-3 border border-gray-200">Runtimes sem versão fixa, ausência de pipeline de CI, contêineres rodando como root com segredos embutidos, sem runbook</td>
 </tr>
@@ -185,7 +185,7 @@ pontuação = 100 × (aprovados + 0.5 × avisos) ÷ (aprovados + avisos + reprov
 <section>
 <h3 class="text-xl font-bold text-gray-900 mb-4">Etapa 2: Deixe a Think4Ever mapear o sistema</h3>
 
-<p>A Think4Ever detecta a stack tecnológica e constrói o conceito do projeto: fluxos de negócio (com papel, tela e dados de cada etapa), perfis e permissões e objetos de dados. As verificações são avaliadas em relação a esse mapa, fazendo com que a revisão entenda o que o app deve fazer, não apenas a aparência do código. A revisão aguarda até o mapa ficar pronto.</p>
+<p>A Think4Ever detecta a stack tecnológica e constrói o conceito do projeto: fluxos de negócio (com papel, tela e dados de cada etapa), papéis e permissões e objetos de dados. As verificações são avaliadas em relação a esse mapa, fazendo com que a revisão entenda o que o app deve fazer, não apenas a aparência do código. A revisão aguarda até o mapa ficar pronto.</p>
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">

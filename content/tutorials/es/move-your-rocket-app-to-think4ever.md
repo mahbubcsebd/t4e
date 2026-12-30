@@ -17,7 +17,7 @@ hideThumbnail: true
 
 <p class="mt-4">Think4Ever toma el código que ya tienes y lo vuelve a poner en línea, normalmente en uno o dos minutos. Nada se regenera desde cero: <strong>tú traes tu código, pulsas Publish y tu aplicación funciona en tu nueva dirección con HTTPS</strong>. Si tu aplicación guarda tus datos en Supabase, estos permanecen en tu propio proyecto de Supabase y la aplicación sigue funcionando con los mismos datos.</p>
 
-<p class="mt-4">Una vez que tu aplicación está en línea, puedes seguir construyéndola pidiéndolo con tus propias palabras. El agente desarrollador cambia el código y actualiza la aplicación en vivo, el agente probador la revisa como lo haría un visitante, y Think4Ever puede convertir tu código en un <strong>Living Blueprint (Blueprint vivo)</strong>: un mapa de cada pantalla, flujo de negocio, regla y objeto de datos de tu aplicación.</p>
+<p class="mt-4">Una vez que tu aplicación está en línea, puedes seguir construyéndola pidiéndolo con tus propias palabras. El agente desarrollador cambia el código y actualiza la aplicación en vivo, el agente probador la revisa como lo haría un visitante, y Think4Ever puede convertir tu código en un <strong>plano vivo</strong>: un mapa de cada pantalla, flujo de negocio, regla y objeto de datos de tu aplicación.</p>
 
 <p class="mt-4">Esta guía cubre tres caminos. Elige el que se ajuste a tu aplicación:</p>
 
@@ -427,7 +427,7 @@ hideThumbnail: true
 
 <h3 class="text-xl font-bold text-gray-900 mb-3 mt-8">Entiende tu aplicación</h3>
 
-<p class="mt-4">Think4Ever puede leer el código que trajiste y construir a partir de él el <strong>Living Blueprint</strong> de la aplicación: sus pantallas, flujos de negocio, datos, roles y reglas. Abre el proyecto y pulsa <strong>Analyze my codebase</strong>. A partir del blueprint también puedes obtener el diseño de cada pantalla: abre <strong>UI Designs</strong> y pulsa <strong>Build UI screens</strong>. Consulta <a href="/tutorials/turn-existing-code-into-a-living-blueprint/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">Cómo: Convertir el código existente en un Blueprint vivo</a> para un recorrido completo.</p>
+<p class="mt-4">Think4Ever puede leer el código que trajiste y construir a partir de él el <strong>Plano vivo</strong> de la aplicación: sus pantallas, flujos de negocio, datos, roles y reglas. Abre el proyecto y pulsa <strong>Analyze my codebase</strong>. A partir del blueprint también puedes obtener el diseño de cada pantalla: abre <strong>UI Designs</strong> y pulsa <strong>Build UI screens</strong>. Consulta <a href="/tutorials/turn-existing-code-into-a-living-blueprint/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">Cómo: Convertir el código existente en un plano vivo</a> para un recorrido completo.</p>
 </section>
 
 <section>

@@ -104,7 +104,7 @@ hideThumbnail: true
 
 <section class="mt-8">
 <h3 class="text-xl font-bold text-[#1b30a7] mb-4">5. Um Blueprint Vivo: conectar o código às decisões ao seu redor</h3>
-<p class="mb-4">Software real é mais do que estrutura de código. Ele também contém fluxos de trabalho, perfis, regras de negócio, critérios de aceite, relacionamentos de dados e decisões que podem estar espalhadas em chamados, documentos ou na memória das pessoas. Esses elementos determinam se uma alteração tecnicamente válida está realmente correta.</p>
+<p class="mb-4">Software real é mais do que estrutura de código. Ele também contém fluxos de trabalho, papéis, regras de negócio, critérios de aceite, relacionamentos de dados e decisões que podem estar espalhadas em chamados, documentos ou na memória das pessoas. Esses elementos determinam se uma alteração tecnicamente válida está realmente correta.</p>
 <p>A Think4Ever usa o termo Blueprint Vivo para um modelo compartilhado e revisável do sistema que conecta essas perspectivas. O objetivo não é substituir todo grafo de baixo nível ou rastro de execução, mas conectar as visões de que as pessoas precisam, preservar a intenção revisada do sistema e tornar visível o impacto esperado de uma alteração antes da execução.</p>
 </section>
 

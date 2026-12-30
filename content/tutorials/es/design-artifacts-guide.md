@@ -13,7 +13,7 @@ date: "2026-03-20"
 
 <section>
 <h2 class="text-2xl font-bold text-gray-900 mb-4">Visión general</h2>
-<p>Cada proyecto de Think4Ever produce un Living Blueprint: requisitos, flujos, reglas, datos, arquitectura y pantallas, todos interconectados y auditables. <strong>Esta guía explica qué hacer con esos artefactos una vez que los tienes</strong>: cuáles importan en cada fase de entrega, quién debe consultar cada uno y cuánto tiempo ahorran al equipo.</p>
+<p>Cada proyecto de Think4Ever produce un plano vivo: requisitos, flujos, reglas, datos, arquitectura y pantallas, todos interconectados y auditables. <strong>Esta guía explica qué hacer con esos artefactos una vez que los tienes</strong>: cuáles importan en cada fase de entrega, quién debe consultar cada uno y cuánto tiempo ahorran al equipo.</p>
 
 <div class="my-6 p-4 rounded-xl bg-[#1D63E0]/5 border border-[#1D63E0]/15 flex flex-wrap gap-2 items-center text-sm text-gray-700">
 <span class="font-semibold text-gray-900">Ruta de entrega:</span>
@@ -21,7 +21,7 @@ date: "2026-03-20"
 <span class="text-gray-400">o</span>
 <span class="px-2.5 py-1 rounded-md bg-white border border-gray-200 text-xs font-medium text-gray-800">Código existente</span>
 <span class="text-[#1D63E0] font-bold">&rarr;</span>
-<span class="px-2.5 py-1 rounded-md bg-[#FF7A1A] text-white font-semibold text-xs shadow-sm">Living Blueprint</span>
+<span class="px-2.5 py-1 rounded-md bg-[#FF7A1A] text-white font-semibold text-xs shadow-sm">Plano vivo</span>
 <span class="text-[#1D63E0] font-bold">&rarr;</span>
 <span class="px-2.5 py-1 rounded-md bg-white border border-gray-200 text-xs font-medium text-gray-800">Construye con cualquier agente</span>
 <span class="text-[#1D63E0] font-bold">&rarr;</span>
@@ -647,7 +647,7 @@ Los agentes implementan un sistema debidamente especificado en lugar de improvis
 <div class="p-6 rounded-xl border border-gray-200 bg-white shadow-sm">
 <div class="text-xs font-bold text-[#FF7A1A] uppercase tracking-wider mb-1">Fase 4 &middot; Probar y Verificar</div>
 <h3 class="text-xl font-bold text-gray-900 mb-2">Prueba frente a lo aprobado, no frente a lo que se codificó</h3>
-<p class="text-sm italic text-gray-600 mb-4">La aplicación corre. Que una app se ejecute es el resultado de la compilación, no una prueba de que cumple los requisitos.</p>
+<p class="text-sm italic text-gray-600 mb-4">La aplicación corre. Que una app se ejecute es el resultado de la construcción, no una prueba de que cumple los requisitos.</p>
 
 <ol class="list-decimal pl-5 space-y-2 text-sm text-gray-600">
 <li><strong>Convierte los flujos en casos de prueba.</strong> Los disparadores, actores, pasos y bifurcaciones de error son un guion de prueba listo para usar.</li>
@@ -1075,7 +1075,7 @@ Documentación viva recuperada para aplicaciones que carecían de ella, incorpor
 <th scope="col" class="py-3.5 px-4 font-bold text-xs tracking-wider uppercase text-gray-700 border-r border-gray-200 w-2/5">
 <div class="flex items-center gap-2">
 <span class="inline-block w-2 h-2 rounded-full bg-gray-400"></span>
-<span>Sin un Living Blueprint</span>
+<span>Sin un plano vivo</span>
 </div>
 </th>
 <th scope="col" class="py-3.5 px-4 font-bold text-xs tracking-wider uppercase text-[#1D63E0] w-2/5 bg-[#1D63E0]/5">
@@ -1128,7 +1128,7 @@ Documentación viva recuperada para aplicaciones que carecían de ella, incorpor
 <h2 class="text-xl font-bold text-gray-900 mb-4">Fuentes y notas</h2>
 
 <ul class="list-disc pl-5 space-y-2 text-sm text-gray-600">
-<li><strong>Descripciones de artefactos:</strong> Documentación de think4ever.com (<a href="/docs/create_project/" class="text-blue-600 hover:underline">Crear un Nuevo Proyecto</a>, <a href="/docs/introduction/" class="text-blue-600 hover:underline">Introducción al Diseñador</a>), el Manual de Usuario de Think4Ever v1.1, y las guías prácticas <a href="/es/tutorials/build-an-application-from-intent-in-think4ever/" class="text-blue-600 hover:underline">Construir una Aplicación a partir de la Intención</a>, <a href="/es/tutorials/turn-existing-code-into-a-living-blueprint/" class="text-blue-600 hover:underline">Convertir Código Existente en un Living Blueprint</a> y <a href="/es/tutorials/how-to-design-in-think/" class="text-blue-600 hover:underline">Diseñar en Think, Codificar en Claude</a>.</li>
+<li><strong>Descripciones de artefactos:</strong> Documentación de think4ever.com (<a href="/docs/create_project/" class="text-blue-600 hover:underline">Crear un Nuevo Proyecto</a>, <a href="/docs/introduction/" class="text-blue-600 hover:underline">Introducción al Diseñador</a>), el Manual de Usuario de Think4Ever v1.1, y las guías prácticas <a href="/es/tutorials/build-an-application-from-intent-in-think4ever/" class="text-blue-600 hover:underline">Construir una Aplicación a partir de la Intención</a>, <a href="/es/tutorials/turn-existing-code-into-a-living-blueprint/" class="text-blue-600 hover:underline">Convertir Código Existente en un plano vivo</a> y <a href="/es/tutorials/how-to-design-in-think/" class="text-blue-600 hover:underline">Diseñar en Think, Codificar en Claude</a>.</li>
 <li><strong>Ejemplos y recuentos:</strong> Obtenidos de dichas guías, del informe técnico de Production Hardening (Natter) y del documento <em>One Spec, Every Agent</em> (sesión de Claude Code). El ejemplo del plazo de reembolso de 24 frente a 48 horas proviene de la página Cómo funciona de think4ever.com.</li>
 <li><strong>Perfiles, resultados y mensajes:</strong> Proceden del borrador de Valor y Diferenciación del proyecto. Las rutinas y el mapa de fases son recomendaciones redactadas para esta guía, no comportamientos automáticos del producto.</li>
 <li><strong>Capturas de pantalla:</strong> Los diagramas técnicos y los documentos de requisitos corresponden al manual de usuario y reflejan la interfaz previa en Modo Desarrollador.</li>

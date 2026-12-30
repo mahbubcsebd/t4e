@@ -127,7 +127,7 @@ hideThumbnail: true
 </div>
 <figcaption class="mt-4 text-center text-sm italic text-gray-500">Cómo encajan las piezas: cada fuente llega a una base de datos antes de que el panel la lea.</figcaption>
 </figure>
-<p class="mt-4">Think4Ever también comprobó el código frente a nuestras propias reglas de construcción. Señaló que todas las rutas de la API están en un único archivo de servidor en lugar de en carpetas separadas. Por ahora eso está bien para una herramienta interna, y nuestra revisión de endurecimiento para producción nos dirá si conviene dividirlo antes de que crezca.</p>
+<p class="mt-4">Think4Ever también comprobó el código frente a nuestras propias reglas de construcción. Señaló que todas las rutas de la API están en un único archivo de servidor en lugar de en carpetas separadas. Por ahora eso está bien para una herramienta interna, y nuestra revisión de hardening para producción nos dirá si conviene dividirlo antes de que crezca.</p>
 </section>
 
 <section>

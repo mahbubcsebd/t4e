@@ -46,7 +46,7 @@ hideThumbnail: true
 </tr>
 <tr class="bg-gray-50 border-b hover:bg-white">
 <td class="px-6 py-4 border border-gray-200 font-semibold text-gray-900">Comportamento</td>
-<td class="px-6 py-4 border border-gray-200">Fluxos de negócio, Regras de negócio, Perfis e permissões</td>
+<td class="px-6 py-4 border border-gray-200">Fluxos de negócio, Regras de negócio, Papéis e permissões</td>
 <td class="px-6 py-4 border border-gray-200">Como deve funcionar e o que precisa ser sempre verdadeiro?</td>
 </tr>
 <tr class="bg-white border-b hover:bg-gray-50">
@@ -99,7 +99,7 @@ hideThumbnail: true
 
 <div>
 <h3 class="text-xl font-bold text-gray-900 mb-2">Arquitetos e tech leads: &ldquo;Sua arquitetura aplicada em todos os agentes.&rdquo;</h3>
-<p>Quando dez agentes escrevem código em paralelo, a arquitetura se desvia uma sessão de cada vez, e diagramas desenhados uma vez já estão defasados na sprint seguinte. O blueprint transforma o ERD, os contratos de API, o mapa de integração e as regras nomeadas na fonte da verdade que todo agente lê. O impacto é verificado no blueprint antes de aprovar uma mudança, e o reforço de produção (production hardening) roda antes de cada lançamento.</p>
+<p>Quando dez agentes escrevem código em paralelo, a arquitetura se desvia uma sessão de cada vez, e diagramas desenhados uma vez já estão defasados na sprint seguinte. O blueprint transforma o ERD, os contratos de API, o mapa de integração e as regras nomeadas na fonte da verdade que todo agente lê. O impacto é verificado no blueprint antes de aprovar uma mudança, e o Production Hardening roda antes de cada lançamento.</p>
 <p class="mt-2 text-sm text-gray-500"><strong>Abre primeiro:</strong> Arquitetura técnica, Objetos de dados, Mapas de integração, Mapa conceitual. <strong>Resultado:</strong> arquitetura imposta na prática em vez de apenas documentada, além de refatoração e modernização mais seguras de sistemas legados.</p>
 </div>
 
@@ -111,8 +111,8 @@ hideThumbnail: true
 
 <div>
 <h3 class="text-xl font-bold text-gray-900 mb-2">QA, segurança, risco e conformidade: &ldquo;Revise o sistema, não apenas o diff.&rdquo;</h3>
-<p>Revisores são cada vez mais chamados para aprovar código gerado por IA que ninguém documentou. O blueprint entrega fluxos de negócio cujos caminhos de erro já formam roteiros de teste, regras cujo comportamento de violação é o resultado esperado, uma matriz de perfis e permissões para testar um perfil por vez, diagramas de fluxo de dados e segurança e um relatório de prontidão com achados classificados por severidade.</p>
-<p class="mt-2 text-sm text-gray-500"><strong>Abre primeiro:</strong> Fluxos de negócio, Regras de negócio, Perfis e permissões, Relatório de prontidão. <strong>Resultado:</strong> evidências para revisão e auditoria e visibilidade sobre código que não escreveram.</p>
+<p>Revisores são cada vez mais chamados para aprovar código gerado por IA que ninguém documentou. O blueprint entrega fluxos de negócio cujos caminhos de erro já formam roteiros de teste, regras cujo comportamento de violação é o resultado esperado, uma matriz de papéis e permissões para testar um papel por vez, diagramas de fluxo de dados e segurança e um relatório de prontidão com achados classificados por severidade.</p>
+<p class="mt-2 text-sm text-gray-500"><strong>Abre primeiro:</strong> Fluxos de negócio, Regras de negócio, Papéis e permissões, Relatório de prontidão. <strong>Resultado:</strong> evidências para revisão e auditoria e visibilidade sobre código que não escreveram.</p>
 </div>
 
 <div>
@@ -130,7 +130,7 @@ hideThumbnail: true
 
 <div class="mt-8 p-6 rounded-xl bg-blue-50/50 border border-blue-100">
 <h3 class="text-lg font-bold text-gray-900 mb-2">Uma mudança, todas as personas no circuito</h3>
-<p class="text-sm leading-relaxed text-gray-700">As personas se encontram em uma única mudança. Um gerente de operações comerciais aprova uma regra: qualquer pedido com desconto acima de 15% precisa de aprovação de um gerente comercial, e a aprovação é registrada no pedido. Semanas depois, um desenvolvedor pede ao Claude Code para adicionar descontos em lote para pedidos de parceiros via API; o agente lê a regra pelo Think MCP. Sua proposta aplica descontos de até 25% automaticamente na rota da API, e a Think4Ever sinaliza o conflito mostrando o impacto na API de preços, na tela de pedidos, nas notificações de aprovação e nos testes. O arquiteto revisa o impacto, corrige e aprova. Liderança e segurança veem a decisão registrada, e o reforço de produção roda novamente antes do lançamento. Nada precisa ser reexplicado, e nada vai para produção sem aprovação.</p>
+<p class="text-sm leading-relaxed text-gray-700">As personas se encontram em uma única mudança. Um gerente de operações comerciais aprova uma regra: qualquer pedido com desconto acima de 15% precisa de aprovação de um gerente comercial, e a aprovação é registrada no pedido. Semanas depois, um desenvolvedor pede ao Claude Code para adicionar descontos em lote para pedidos de parceiros via API; o agente lê a regra pelo Think MCP. Sua proposta aplica descontos de até 25% automaticamente na rota da API, e a Think4Ever sinaliza o conflito mostrando o impacto na API de preços, na tela de pedidos, nas notificações de aprovação e nos testes. O arquiteto revisa o impacto, corrige e aprova. Liderança e segurança veem a decisão registrada, e o Production Hardening roda novamente antes do lançamento. Nada precisa ser reexplicado, e nada vai para produção sem aprovação.</p>
 </div>
 </section>
 
@@ -217,7 +217,7 @@ hideThumbnail: true
 <ol class="list-decimal pl-5 space-y-4 mt-6">
 <li><strong>Descritivo versus normativo.</strong> Um motor de contexto informa o que o código faz. O blueprint também define o que o sistema deve fazer, conforme aprovado pelos responsáveis. Quando o código aprova automaticamente descontos de parceiros de até 25% e a regra aprovada limita a 15% sem aprovação gerencial, um motor de contexto relata fielmente 25%. O blueprint aponta o conflito.</li>
 <li><strong>Derivado versus de propriedade da equipe.</strong> Uma wiki gerada a partir do código é regerada pelo código; ela não guarda uma decisão que o código ainda não reflete. Artefatos do blueprint são revisados, editados e aprovados por donos de negócio, arquitetos e segurança, e persistem quando o código muda.</li>
-<li><strong>Apenas legado (brownfield) versus ambas as direções.</strong> Inteligência de código precisa de código existente. O blueprint pode começar de um parágrafo de intenção antes de existir uma única linha (no exemplo do planejador de aposentadoria: 23 blocos conceituais, 20 objetos de dados, 11 fluxos de negócio, 9 regras de negócio, 8 integrações e 4 perfis) ou de um repositório existente. Ambos convergem para o mesmo modelo.</li>
+<li><strong>Apenas legado (brownfield) versus ambas as direções.</strong> Inteligência de código precisa de código existente. O blueprint pode começar de um parágrafo de intenção antes de existir uma única linha (no exemplo do planejador de aposentadoria: 23 blocos conceituais, 20 objetos de dados, 11 fluxos de negócio, 9 regras de negócio, 8 integrações e 4 papéis) ou de um repositório existente. Ambos convergem para o mesmo modelo.</li>
 <li><strong>Público desenvolvedor versus todas as funções.</strong> Resultados de busca e wikis ligadas ao código são escritos para engenheiros. O blueprint apresenta o mesmo sistema como fluxo para o analista, regras para o dono do negócio, matriz de permissões para segurança, ERD para o engenheiro e nota de prontidão para o líder.</li>
 <li><strong>Respostas versus governança.</strong> Motores de contexto ajudam a responder a uma pergunta ou fazer uma alteração. O blueprint acrescenta as etapas em torno da alteração: impacto mostrado antes da execução, plano de construção aprovado antes dos agentes rodarem e um portão de prontidão para produção com evidências exportáveis antes do lançamento.</li>
 </ol>
@@ -245,7 +245,7 @@ hideThumbnail: true
 <td class="px-6 py-4 border border-gray-200 font-semibold text-gray-900">Resultado principal</td>
 <td class="px-6 py-4 border border-gray-200">Resultados de busca, grafo de código, edições em larga escala</td>
 <td class="px-6 py-4 border border-gray-200">Wiki gerada, diagramas, perguntas e respostas ligadas ao código</td>
-<td class="px-6 py-4 border border-gray-200">13 artefatos conectados: requisitos, fluxos, regras, perfis, dados, arquitetura, UI, planos, prontidão</td>
+<td class="px-6 py-4 border border-gray-200">13 artefatos conectados: requisitos, fluxos, regras, papéis, dados, arquitetura, UI, planos, prontidão</td>
 </tr>
 <tr class="bg-white border-b hover:bg-gray-50">
 <td class="px-6 py-4 border border-gray-200 font-semibold text-gray-900">Fonte da verdade</td>
@@ -311,7 +311,7 @@ hideThumbnail: true
 <tr class="bg-white border-b hover:bg-gray-50">
 <td class="px-6 py-4 border border-gray-200 font-semibold text-gray-900">Início do projeto</td>
 <td class="px-6 py-4 border border-gray-200">Requisitos em slides e chamados, interpretados de forma diferente por cada equipe</td>
-<td class="px-6 py-4 border border-gray-200">Objetivos, perfis, épicos e histórias aprovados dos quais todos os artefatos seguintes derivam</td>
+<td class="px-6 py-4 border border-gray-200">Objetivos, papéis, épicos e histórias aprovados dos quais todos os artefatos seguintes derivam</td>
 </tr>
 <tr class="bg-gray-50 border-b hover:bg-white">
 <td class="px-6 py-4 border border-gray-200 font-semibold text-gray-900">Revisão de design</td>
@@ -345,7 +345,7 @@ hideThumbnail: true
 <p class="font-medium text-gray-800 mb-4">Dois exemplos do guia de artefatos de design tornam isso concreto:</p>
 
 <div class="space-y-4">
-<p><strong>Recuperando um blueprint do código.</strong> O OpenAPI Petstore público, uma API Spring Boot sem documento de design, foi importado do GitHub (26 arquivos). A Think4Ever recuperou 10 telas, 10 fluxos de negócio, 11 regras de negócio, 6 objetos de dados, 4 perfis e 4 módulos. Regras como &ldquo;Token de sessão expira uma hora após a emissão&rdquo; saíram em linguagem clara, prontas para um dono de negócio confirmar ou corrigir. O repositório de origem não foi alterado.</p>
+<p><strong>Recuperando um blueprint do código.</strong> O OpenAPI Petstore público, uma API Spring Boot sem documento de design, foi importado do GitHub (26 arquivos). A Think4Ever recuperou 10 telas, 10 fluxos de negócio, 11 regras de negócio, 6 objetos de dados, 4 papéis e 4 módulos. Regras como &ldquo;Token de sessão expira uma hora após a emissão&rdquo; saíram em linguagem clara, prontas para um dono de negócio confirmar ou corrigir. O repositório de origem não foi alterado.</p>
 
 <p><strong>Condicionando um lançamento a evidências.</strong> O Natter, aplicativo de mensagens em React criado com o Lovable, parecia pronto. A revisão de prontidão leu 86 arquivos em menos de seis minutos e deu pontuação 57, Grau D. O principal achado foi falta de autorização no servidor: a identidade vinha do cliente, permitindo que qualquer usuário se passasse por outro. O achado foi para um agente por meio de Fix findings, em vez de ir para produção.</p>
 </div>

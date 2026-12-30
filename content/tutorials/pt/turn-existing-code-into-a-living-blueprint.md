@@ -16,7 +16,7 @@ description: "Saiba como a Think4Ever analisa seu repositório existente e cria 
 <li><strong>Mapa conceitual:</strong> um mapa do sistema com telas e blocos construtivos acompanhados de resumos em linguagem simples</li>
 <li><strong>Fluxos de negócio</strong> e <strong>regras de negócio</strong></li>
 <li><strong>Designs de UI</strong> e <strong>objetos de dados</strong></li>
-<li><strong>Perfis e permissões</strong>, além de mapas de integração, endpoints de API, estados e eventos de ciclo de vida, tarefas em segundo plano, ambientes e configuração</li>
+<li><strong>Papéis e permissões</strong>, além de mapas de integração, endpoints de API, estados e eventos de ciclo de vida, tarefas em segundo plano, ambientes e configuração</li>
 </ul>
 
 <p class="mt-4">Use-o para integrar desenvolvedores, revisar um sistema antes de modificá-lo ou trazer uma aplicação existente para a Think4Ever para que novas evoluções permaneçam fiéis ao design.</p>
@@ -67,7 +67,7 @@ description: "Saiba como a Think4Ever analisa seu repositório existente e cria 
 
 <section>
 <h2 class="text-2xl font-bold text-gray-900 mb-4 mt-10">Etapa 3: Explore o blueprint</h2>
-<p>O blueprint é organizado em abas no topo do projeto: <strong>Requirements</strong>, <strong>Functional Architecture</strong>, <strong>Concept</strong>, <strong>Business Flows</strong>, <strong>Roles &amp; Permissions</strong>, <strong>Business Rules</strong>, <strong>UI Designs</strong> e muito mais. Para o Petstore, a Think4Ever encontrou 10 telas, 10 fluxos de negócio, 11 regras de negócio, 6 objetos de dados e 4 perfis.</p>
+<p>O blueprint é organizado em abas no topo do projeto: <strong>Requirements</strong>, <strong>Functional Architecture</strong>, <strong>Concept</strong>, <strong>Business Flows</strong>, <strong>Roles &amp; Permissions</strong>, <strong>Business Rules</strong>, <strong>UI Designs</strong> e muito mais. Para o Petstore, a Think4Ever encontrou 10 telas, 10 fluxos de negócio, 11 regras de negócio, 6 objetos de dados e 4 papéis.</p>
 
 <h3 class="text-xl font-bold text-gray-900 mb-3 mt-8">Telas e blocos construtivos</h3>
 <p>A aba <strong>Concept</strong> é um mapa do sistema mostrando cada módulo de código e como os blocos se relacionam. Comece pela visão completa para ter um panorama imediato e depois aproxime em qualquer nó para inspecionar em detalhe. Use para validar a integridade funcional do design e mapear dependências.</p>

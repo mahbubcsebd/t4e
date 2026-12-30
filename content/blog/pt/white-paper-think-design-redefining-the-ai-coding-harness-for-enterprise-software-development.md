@@ -396,7 +396,7 @@ Prompt &mdash;&gt; [ Especificação de Design e Contratos do Sistema ] &mdash;&
 <h3 class="text-lg font-bold text-gray-900 mb-2">Documentação</h3>
 <ul class="list-disc pl-5 space-y-2">
 <li>
-<strong>Think Designer:</strong> o Modo Think Design foca no planejamento prévio e no mapeamento do blueprint. Nele, você interage com a IA para refinar requisitos, mapear objetos de dados relacionais, construir fluxos de negócio, definir perfis de usuário e estabelecer mapas de integração. Ele atua como o cérebro estrutural do seu sistema, garantindo que o design esteja sólido antes da geração de qualquer arquivo na base de código.
+<strong>Think Designer:</strong> o Modo Think Design foca no planejamento prévio e no mapeamento do blueprint. Nele, você interage com a IA para refinar requisitos, mapear objetos de dados relacionais, construir fluxos de negócio, definir papéis de usuário e estabelecer mapas de integração. Ele atua como o cérebro estrutural do seu sistema, garantindo que o design esteja sólido antes da geração de qualquer arquivo na base de código.
 </li>
 </ul>
 </div>

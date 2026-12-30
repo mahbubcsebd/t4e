@@ -16,7 +16,7 @@ hideThumbnail: true
 
 <p class="mt-4">Os principais criadores de apps hoje verificam falhas de segurança, mas o restante da lacuna (configuração, confiabilidade, observabilidade, operações, testes e evidências de conformidade) continua aberto — e se amplia assim que a aplicação sai de sua plataforma de origem.</p>
 
-<p class="mt-4">O <strong>Production Hardening</strong> da Think4Ever fecha essa lacuna para qualquer base de código gerada por IA. Ele mapeia os fluxos de negócio, perfis e dados do sistema e coloca um agente revisor por pilar para auditá-la em relação a uma lista de verificação com 39 checagens e nove pilares, citando os arquivos e as linhas de cada achado. As correções são aplicadas pelo agente desenvolvedor da Think4Ever somente após o usuário aprovar o plano, ou enviadas via MCP para o agente de código da própria equipe. A revisão pode ser executada novamente a qualquer momento pelo aplicativo, pela API REST ou por MCP, garantindo que mudanças futuras também sejam verificadas.</p>
+<p class="mt-4">O <strong>Production Hardening</strong> da Think4Ever fecha essa lacuna para qualquer base de código gerada por IA. Ele mapeia os fluxos de negócio, papéis e dados do sistema e coloca um agente revisor por pilar para auditá-la em relação a uma lista de verificação com 39 checagens e nove pilares, citando os arquivos e as linhas de cada achado. As correções são aplicadas pelo agente desenvolvedor da Think4Ever somente após o usuário aprovar o plano, ou enviadas via MCP para o agente de código da própria equipe. A revisão pode ser executada novamente a qualquer momento pelo aplicativo, pela API REST ou por MCP, garantindo que mudanças futuras também sejam verificadas.</p>
 </section>
 
 <section>
@@ -35,7 +35,7 @@ hideThumbnail: true
 <tr class="bg-gray-50 border-b hover:bg-white"><td class="px-6 py-4 border border-gray-200 font-medium">Dados e Banco de Dados</td><td class="px-6 py-4 border border-gray-200">Ausência de migrações versionadas, conexões sem limite, falta de restrições e índices, sem backups</td></tr>
 <tr class="bg-white border-b hover:bg-gray-50"><td class="px-6 py-4 border border-gray-200 font-medium">Observabilidade</td><td class="px-6 py-4 border border-gray-200">Falta de logs estruturados, IDs de correlação, rastreamento de erros ou métricas</td></tr>
 <tr class="bg-gray-50 border-b hover:bg-white"><td class="px-6 py-4 border border-gray-200 font-medium">Desempenho e Escalabilidade</td><td class="px-6 py-4 border border-gray-200">Estado em memória que quebra com múltiplas instâncias, listas sem paginação, consultas N+1, tarefas lentas no ciclo da requisição</td></tr>
-<tr class="bg-white border-b hover:bg-gray-50"><td class="px-6 py-4 border border-gray-200 font-medium">Build, Deploy e Operações</td><td class="px-6 py-4 border border-gray-200">Runtimes sem versão fixa, ausência de pipeline de CI, contêineres rodando como root com segredos embutidos, falta de runbook</td></tr>
+<tr class="bg-white border-b hover:bg-gray-50"><td class="px-6 py-4 border border-gray-200 font-medium">Compilação, Deploy e Operações</td><td class="px-6 py-4 border border-gray-200">Runtimes sem versão fixa, ausência de pipeline de CI, contêineres rodando como root com segredos embutidos, falta de runbook</td></tr>
 <tr class="bg-gray-50 border-b hover:bg-white"><td class="px-6 py-4 border border-gray-200 font-medium">Testes e Qualidade</td><td class="px-6 py-4 border border-gray-200">Pouca ou nenhuma cobertura de testes automatizados</td></tr>
 <tr class="bg-white hover:bg-gray-50"><td class="px-6 py-4 border border-gray-200 font-medium">Privacidade e Conformidade</td><td class="px-6 py-4 border border-gray-200">Dados pessoais sem minimização ou criptografia e sem fluxo de exclusão; ausência de trilha de auditoria para ações sensíveis</td></tr>
 </tbody>
@@ -48,7 +48,7 @@ hideThumbnail: true
 <section>
 <h2 class="text-2xl font-bold text-gray-900 mb-4">Como funciona</h2>
 <ol class="list-decimal pl-6 mt-4 space-y-4">
-<li><strong>Importar e compreender.</strong> Importe do GitHub, GitLab, Bitbucket, Git, SVN ou de um arquivo Zip de qualquer origem. A Think4Ever detecta a stack e constrói uma estrutura conceitual dos fluxos de negócio, perfis e dados do sistema, sobre a qual cada verificação é avaliada.</li>
+<li><strong>Importar e compreender.</strong> Importe do GitHub, GitLab, Bitbucket, Git, SVN ou de um arquivo Zip de qualquer origem. A Think4Ever detecta a stack e constrói uma estrutura conceitual dos fluxos de negócio, papéis e dados do sistema, sobre a qual cada verificação é avaliada.</li>
 </ol>
 
 <figure class="my-8">
@@ -75,7 +75,7 @@ hideThumbnail: true
 <li><strong>Executar novamente.</strong> Cada execução é salva com sua pontuação e seus pareceres. Rodar novamente pelo app, pela API REST ou por MCP após cada rodada de alterações captura regressões antes do lançamento.</li>
 </ol>
 
-<p class="mt-6">Como os revisores entendem quais fluxos manipulam quais dados e quais perfis devem acessá-los, eles conseguem julgar se a autorização está realmente sendo aplicada onde importa, e não apenas se uma biblioteca de autenticação está presente.</p>
+<p class="mt-6">Como os revisores entendem quais fluxos manipulam quais dados e quais papéis devem acessá-los, eles conseguem julgar se a autorização está realmente sendo aplicada onde importa, e não apenas se uma biblioteca de autenticação está presente.</p>
 </section>
 
 <section>
@@ -109,7 +109,7 @@ hideThumbnail: true
 </table>
 </div>
 
-<p class="mt-4">Uma sequência prática: execute a varredura de segurança do próprio criador, aplique reforço (hardening) com a Think4Ever, rode a revisão novamente antes de cada lançamento e valide com um teste de penetração antes de um grande release.</p>
+<p class="mt-4">Uma sequência prática: execute a varredura de segurança do próprio criador, aplique hardening com a Think4Ever, rode a revisão novamente antes de cada lançamento e valide com um teste de penetração antes de um grande release.</p>
 </section>
 
 <section>

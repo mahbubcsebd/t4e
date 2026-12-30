@@ -76,7 +76,7 @@ date: "2026-03-20"
 </div>
 <p class="italic text-sm text-gray-600 mb-3">&ldquo;Concordamos com o objetivo antes de alguém escrever código?&rdquo;</p>
 <div class="text-xs space-y-2 text-gray-600">
-<div><strong class="text-gray-900 block font-semibold">Contém</strong> Objetivos, perfis de usuário, épicos, recursos e histórias de usuário gerados pela ThinkBrain a partir do seu objetivo e respostas e aprovados por você.</div>
+<div><strong class="text-gray-900 block font-semibold">Contém</strong> Objetivos, papéis de usuário, épicos, recursos e histórias de usuário gerados pela ThinkBrain a partir do seu objetivo e respostas e aprovados por você.</div>
 <div><strong class="text-gray-900 block font-semibold">Use para</strong> Desmarcar escopo indesejado, travar o MVP e dar a cada artefato seguinte uma única origem consistente.</div>
 </div>
 </div>
@@ -178,7 +178,7 @@ date: "2026-03-20"
 <div class="p-5 rounded-xl border border-gray-200 bg-white shadow-sm flex flex-col justify-between">
 <div>
 <div class="flex justify-between items-baseline mb-2">
-<h4 class="font-bold text-gray-900 text-base">Perfis e permissões</h4>
+<h4 class="font-bold text-gray-900 text-base">Papéis e permissões</h4>
 <span class="text-xs text-gray-500">aba &middot; Roles &amp; Permissions</span>
 </div>
 <p class="italic text-sm text-gray-600 mb-3">&ldquo;Quem pode ver e fazer o quê?&rdquo;</p>
@@ -440,7 +440,7 @@ date: "2026-03-20"
 <td class="py-3 px-3 text-center"><span class="inline-flex items-center justify-center w-5 h-5 rounded-full bg-[#1D63E0]/15" title="Principal"><span class="w-2.5 h-2.5 rounded-full bg-[#1D63E0]"></span></span></td>
 </tr>
 <tr class="hover:bg-[#1D63E0]/[0.03] transition-colors border-b border-gray-100 last:border-b-0">
-<th scope="row" class="py-3 px-4 font-medium text-gray-900 text-left border-r border-gray-200 whitespace-nowrap bg-gray-50/40">Perfis e permissões</th>
+<th scope="row" class="py-3 px-4 font-medium text-gray-900 text-left border-r border-gray-200 whitespace-nowrap bg-gray-50/40">Papéis e permissões</th>
 <td class="py-3 px-3 text-center border-r border-gray-200"><span class="inline-flex items-center justify-center w-5 h-5 rounded-full" title="Apoio"><span class="w-2.5 h-2.5 rounded-full border-2 border-[#1D63E0] bg-transparent"></span></span></td>
 <td class="py-3 px-3 text-center border-r border-gray-200"><span class="inline-flex items-center justify-center w-5 h-5 rounded-full bg-[#1D63E0]/15" title="Principal"><span class="w-2.5 h-2.5 rounded-full bg-[#1D63E0]"></span></span></td>
 <td class="py-3 px-3 text-center border-r border-gray-200"><span class="inline-flex items-center justify-center w-5 h-5 rounded-full bg-[#1D63E0]/15" title="Principal"><span class="w-2.5 h-2.5 rounded-full bg-[#1D63E0]"></span></span></td>
@@ -534,7 +534,7 @@ date: "2026-03-20"
 <ol class="list-decimal pl-5 space-y-2 text-sm text-gray-600">
 <li><strong>Escreva o objetivo como um resultado.</strong> &ldquo;Clientes podem solicitar reembolsos, gerentes analisam exceções e cada decisão permanece visível ao cliente.&rdquo; Anexe especificações ou importe do Jira se tiver.</li>
 <li><strong>Responda às perguntas da ThinkBrain</strong> na Análise de Requisitos. Use <em>Let AI decide</em> onde estiver incerto e revise a escolha depois.</li>
-<li><strong>Revise os Requisitos gerados</strong> em conjunto: objetivos, perfis, épicos e histórias de usuário. Desmarque o que estiver fora do escopo e clique em Approve &amp; Build.</li>
+<li><strong>Revise os Requisitos gerados</strong> em conjunto: objetivos, papéis, épicos e histórias de usuário. Desmarque o que estiver fora do escopo e clique em Approve &amp; Build.</li>
 <li><strong>Leia as regras de negócio em voz alta</strong> com o dono do negócio. São as decisões mais frequentemente deixadas implícitas.</li>
 </ol>
 
@@ -554,7 +554,7 @@ Uma definição aprovada em linguagem clara do produto, da qual todos os artefat
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
 <img src="/images/tutorials/design-artifacts-guide/requirements-review.jpg" alt="Revisão de requisitos listando histórias de usuário geradas com caixas de seleção e botão Approve & Build" class="w-full h-auto" />
 </div>
-<figcaption class="text-center text-sm text-gray-500 mt-2"><strong>Aprove antes de qualquer construção.</strong> Perfis, épicos e histórias de usuário, cada um selecionável.</figcaption>
+<figcaption class="text-center text-sm text-gray-500 mt-2"><strong>Aprove antes de qualquer construção.</strong> Papéis, épicos e histórias de usuário, cada um selecionável.</figcaption>
 </figure>
 </div>
 
@@ -565,7 +565,7 @@ Uma definição aprovada em linguagem clara do produto, da qual todos os artefat
 <p class="text-sm italic text-gray-600 mb-4">Os requisitos foram aprovados. Agora a pergunta é se o design está completo, consistente e pronto para ser construído.</p>
 
 <ol class="list-decimal pl-5 space-y-2 text-sm text-gray-600">
-<li><strong>Abra o resumo Concept Ready.</strong> Ele contabiliza o que foi criado: blocos conceituais, objetos de dados, fluxos, regras, integrações e perfis.</li>
+<li><strong>Abra o resumo Concept Ready.</strong> Ele contabiliza o que foi criado: blocos conceituais, objetos de dados, fluxos, regras, integrações e papéis.</li>
 <li><strong>Percorra os fluxos de negócio</strong> das jornadas principais. Confira se cada decisão tem caminho de sucesso e de falha, e se cada passo toca os dados corretos.</li>
 <li><strong>Gere telas de UI</strong>, uma por bloco conceitual, e clique em Preview Designs para navegar pelo produto como um protótipo clicável.</li>
 <li><strong>Revise arquitetura e objetos de dados</strong> com o tech lead. Corrija qualquer ponto aqui — pelo chat ou edição direta — enquanto ainda custa pouco.</li>
@@ -578,7 +578,7 @@ Uma visão 360 graus da aplicação antes do desenvolvimento: intenção de neg�
 
 <figure class="my-8">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/design-artifacts-guide/concept-ready.jpg" alt="Caixa de diálogo Concept Ready sobre o mapa conceitual listando contagens de blocos conceituais, objetos de dados, fluxos, regras, integrações e perfis" class="w-full h-auto" />
+<img src="/images/tutorials/design-artifacts-guide/concept-ready.jpg" alt="Caixa de diálogo Concept Ready sobre o mapa conceitual listando contagens de blocos conceituais, objetos de dados, fluxos, regras, integrações e papéis" class="w-full h-auto" />
 </div>
 <figcaption class="text-center text-sm text-gray-500 mt-2"><strong>Concept Ready.</strong> Para o exemplo de planejamento de aposentadoria, 75 itens do blueprint a partir de um parágrafo de intenção.</figcaption>
 </figure>
@@ -651,7 +651,7 @@ Agentes implementam um sistema especificado em vez de inventar um. Em uma sessã
 <ol class="list-decimal pl-5 space-y-2 text-sm text-gray-600">
 <li><strong>Transforme fluxos em cenários de teste.</strong> O gatilho, os atores, as etapas e os caminhos de falha de cada fluxo já formam um roteiro de teste pronto.</li>
 <li><strong>Teste o caminho de violação de cada regra.</strong> As regras declaram exatamente o que deve ocorrer ao serem quebradas (rejeitar com 400, reautenticar, reformatar), então o resultado esperado já está escrito.</li>
-<li><strong>Confira o acesso em Perfis e permissões,</strong> um perfil por vez.</li>
+<li><strong>Confira o acesso em Papéis e permissões,</strong> um papel por vez.</li>
 <li><strong>Compare as telas construídas com os designs de UI</strong> e registre divergências como tarefas com o contexto do blueprint anexado.</li>
 </ol>
 
@@ -870,13 +870,13 @@ Documentação recuperada para sistemas que não tinham nenhuma, integração ma
 <div class="flex flex-wrap gap-1.5">
 <span class="inline-block px-2.5 py-0.5 rounded-full bg-[#FF7A1A]/10 text-[#C84E05] text-xs font-semibold border border-[#FF7A1A]/20">Fluxos de negócio</span>
 <span class="inline-block px-2.5 py-0.5 rounded-full bg-[#1D63E0]/10 text-[#1D63E0] text-xs font-medium border border-[#1D63E0]/20">Regras de negócio</span>
-<span class="inline-block px-2.5 py-0.5 rounded-full bg-[#1D63E0]/10 text-[#1D63E0] text-xs font-medium border border-[#1D63E0]/20">Perfis e permissões</span>
+<span class="inline-block px-2.5 py-0.5 rounded-full bg-[#1D63E0]/10 text-[#1D63E0] text-xs font-medium border border-[#1D63E0]/20">Papéis e permissões</span>
 <span class="inline-block px-2.5 py-0.5 rounded-full bg-[#1D63E0]/10 text-[#1D63E0] text-xs font-medium border border-[#1D63E0]/20">Relatório de prontidão</span>
 </div>
 </div>
 <ol class="list-decimal pl-5 space-y-1.5 text-xs text-gray-600 mb-4">
 <li>Derive casos de teste a partir de caminhos de erro dos fluxos e violações de regras.</li>
-<li>Teste o acesso um perfil por vez contra a matriz de permissões.</li>
+<li>Teste o acesso um papel por vez contra a matriz de permissões.</li>
 <li>Use DFDs, diagramas de segurança e o relatório de hardening como evidência de revisão.</li>
 </ol>
 </div>
@@ -949,7 +949,7 @@ Documentação recuperada para sistemas que não tinham nenhuma, integração ma
 </div>
 <div class="p-2.5 bg-gray-50 rounded-lg border border-gray-200">
 <div class="text-lg font-bold text-gray-900">4</div>
-<div class="text-[10px] text-gray-500 uppercase font-medium">perfis</div>
+<div class="text-[10px] text-gray-500 uppercase font-medium">papéis</div>
 </div>
 </div>
 </div>
@@ -981,7 +981,7 @@ Documentação recuperada para sistemas que não tinham nenhuma, integração ma
 </div>
 <div class="p-2.5 bg-gray-50 rounded-lg border border-gray-200">
 <div class="text-lg font-bold text-gray-900">4</div>
-<div class="text-[10px] text-gray-500 uppercase font-medium">perfis</div>
+<div class="text-[10px] text-gray-500 uppercase font-medium">papéis</div>
 </div>
 <div class="p-2.5 bg-gray-50 rounded-lg border border-gray-200">
 <div class="text-lg font-bold text-gray-900">4</div>
@@ -994,7 +994,7 @@ Documentação recuperada para sistemas que não tinham nenhuma, integração ma
 
 <div class="p-5 rounded-xl border border-gray-200 bg-white shadow-sm flex flex-col justify-between">
 <div>
-<span class="inline-block px-2.5 py-1 rounded-md bg-emerald-50 text-emerald-700 text-xs font-semibold uppercase tracking-wider mb-2">Reforço de produção</span>
+<span class="inline-block px-2.5 py-1 rounded-md bg-emerald-50 text-emerald-700 text-xs font-semibold uppercase tracking-wider mb-2">Production Hardening</span>
 <h3 class="text-lg font-bold text-gray-900 mb-2">App de mensagens Natter</h3>
 <p class="text-xs text-gray-600 leading-relaxed mb-4">Um frontend de mensagens em React construído com o Lovable. Parecia finalizado. A revisão de prontidão mostrou outra coisa.</p>
 
@@ -1089,7 +1089,7 @@ Documentação recuperada para sistemas que não tinham nenhuma, integração ma
 <tr class="hover:bg-[#1D63E0]/[0.02] transition-colors">
 <td class="p-4 font-semibold text-gray-900 border-r border-gray-200 bg-gray-50/40 whitespace-nowrap">Início do projeto</td>
 <td class="p-4 border-r border-gray-200 text-gray-600 leading-relaxed text-sm">Requisitos em slides e chamados, interpretados de forma diferente por cada equipe</td>
-<td class="p-4 text-gray-900 font-medium bg-[#1D63E0]/[0.02] leading-relaxed text-sm">Objetivos, perfis, épicos e histórias aprovados dos quais todos os artefatos seguintes derivam</td>
+<td class="p-4 text-gray-900 font-medium bg-[#1D63E0]/[0.02] leading-relaxed text-sm">Objetivos, papéis, épicos e histórias aprovados dos quais todos os artefatos seguintes derivam</td>
 </tr>
 <tr class="hover:bg-[#1D63E0]/[0.02] transition-colors">
 <td class="p-4 font-semibold text-gray-900 border-r border-gray-200 bg-gray-50/40 whitespace-nowrap">Revisão de design</td>

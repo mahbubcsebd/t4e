@@ -31,14 +31,14 @@ hideThumbnail: true
 <li>Coleta dados de HubSpot, Google Analytics 4, Google Tag Manager, PostHog, Microsoft Clarity, Meta, LinkedIn e Google Ads</li>
 <li>Permite acesso apenas à nossa equipe, com logon único (SSO) corporativo</li>
 </ul>
-<p class="mt-4">Internamente, cada pessoa tem uma de três funções:</p>
+<p class="mt-4">Internamente, cada pessoa tem um de três papéis:</p>
 <div class="overflow-x-auto my-8">
 <table class="w-full text-sm text-left border border-gray-200 rounded-lg shadow-sm">
-<thead class="bg-[#eaf1ff] text-[#1b30a7]"><tr><th class="py-3 px-4 font-bold border-b border-gray-200">Função</th><th class="py-3 px-4 font-bold border-b border-gray-200">Quem</th><th class="py-3 px-4 font-bold border-b border-gray-200">O que pode fazer</th></tr></thead>
+<thead class="bg-[#eaf1ff] text-[#1b30a7]"><tr><th class="py-3 px-4 font-bold border-b border-gray-200">Papel</th><th class="py-3 px-4 font-bold border-b border-gray-200">Quem</th><th class="py-3 px-4 font-bold border-b border-gray-200">O que pode fazer</th></tr></thead>
 <tbody class="text-gray-900 text-[13px] md:text-sm">
 <tr class="border-b border-gray-200 bg-white"><td class="py-3 px-4 font-bold text-[#1b30a7] whitespace-nowrap md:whitespace-normal">Admin</td><td class="py-3 px-4">A equipe que constrói o painel</td><td class="py-3 px-4">Tudo: conectar e sincronizar fontes de dados, editar dados e preparar as métricas para a liderança</td></tr>
 <tr class="border-b border-gray-200 bg-gray-50/50"><td class="py-3 px-4 font-bold text-[#1b30a7] whitespace-nowrap md:whitespace-normal">Read</td><td class="py-3 px-4">Liderança e quem precisa dos números</td><td class="py-3 px-4">Visualizar todas as métricas</td></tr>
-<tr class="border-b border-gray-200 bg-white"><td class="py-3 px-4 font-bold text-[#1b30a7] whitespace-nowrap md:whitespace-normal">Ads</td><td class="py-3 px-4">A equipe de marketing</td><td class="py-3 px-4">Tudo o que o perfil leitor faz, além do carregador de anúncios: enviar um anúncio uma vez e publicá-lo no Meta, LinkedIn e Google Ads</td></tr>
+<tr class="border-b border-gray-200 bg-white"><td class="py-3 px-4 font-bold text-[#1b30a7] whitespace-nowrap md:whitespace-normal">Ads</td><td class="py-3 px-4">A equipe de marketing</td><td class="py-3 px-4">Tudo o que o papel de leitor faz, além do carregador de anúncios: enviar um anúncio uma vez e publicá-lo no Meta, LinkedIn e Google Ads</td></tr>
 </tbody>
 </table>
 </div>
@@ -51,14 +51,14 @@ hideThumbnail: true
 <li><strong>Descrever o objetivo.</strong> Anotamos as métricas desejadas, como dividi-las em seções, quem usaria o painel e o que define a entrega como concluída.</li>
 <li><strong>Resolver as grandes decisões primeiro.</strong> A Think4Ever levantou as perguntas em aberto logo no início: com que frequência os dados atualizam, qual banco usar, como definir um usuário ativo e como conectar cada fonte de dados.</li>
 <li><strong>Responder às perguntas de requisitos.</strong> Ao longo de três rodadas definimos métricas, intervalos de datas e regras de acesso. Deixamos a IA decidir apenas quando a escolha não fazia diferença.</li>
-<li><strong>Aprovar o blueprint.</strong> Revisamos objetivos, funções, regras, fluxos de trabalho e decisões técnicas e clicamos em Approve &amp; Build.</li>
+<li><strong>Aprovar o blueprint.</strong> Revisamos objetivos, papéis, regras, fluxos de trabalho e decisões técnicas e clicamos em Approve &amp; Build.</li>
 <li><strong>Revisar as telas.</strong> A Think4Ever gerou todas as nove telas, do login às notas da linha do tempo. Conferimos tudo em Preview Designs e corrigimos lacunas antes de existir qualquer código.</li>
 </ol>
 <figure class="my-8">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-2.jpg" alt="Requisitos: objetivos, funções e recursos acordados antes de qualquer código." class="w-full h-auto" />
+<img src="/images/blog/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor/how-we-built-our-growth-metrics-dashboard-with-think4ever-and-cursor-2.jpg" alt="Requisitos: objetivos, papéis e recursos acordados antes de qualquer código." class="w-full h-auto" />
 </div>
-<figcaption class="mt-4 text-center text-sm italic text-gray-500">Requisitos: objetivos, funções e recursos acordados antes de qualquer código.</figcaption>
+<figcaption class="mt-4 text-center text-sm italic text-gray-500">Requisitos: objetivos, papéis e recursos acordados antes de qualquer código.</figcaption>
 </figure>
 <figure class="my-8">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
@@ -126,7 +126,7 @@ hideThumbnail: true
 </div>
 <figcaption class="mt-4 text-center text-sm italic text-gray-500">Como as peças se encaixam: cada fonte chega a um único banco de dados antes de o painel lê-lo.</figcaption>
 </figure>
-<p class="mt-4">A Think4Ever também verificou o código em relação às nossas próprias regras de construção. Ela sinalizou que todas as rotas de API estavam em um único arquivo de servidor em vez de pastas separadas. Para uma ferramenta interna, isso funciona bem por enquanto, e nossa revisão de reforço para produção (production hardening) indicará se vale dividir antes de crescer.</p>
+<p class="mt-4">A Think4Ever também verificou o código em relação às nossas próprias regras de construção. Ela sinalizou que todas as rotas de API estavam em um único arquivo de servidor em vez de pastas separadas. Para uma ferramenta interna, isso funciona bem por enquanto, e nossa revisão de production hardening indicará se vale dividir antes de crescer.</p>
 </section>
 
 <section>
@@ -135,9 +135,9 @@ hideThumbnail: true
 <ul class="list-disc pl-6 mt-4 space-y-2">
 <li>Cada tela dos designs tem sua página correspondente</li>
 <li>As definições de métricas no código batem com o que foi acordado</li>
-<li>As permissões por função são respeitadas: leitores não podem editar dados nem sincronizar fontes</li>
+<li>As permissões por papel são respeitadas: leitores não podem editar dados nem sincronizar fontes</li>
 <li>Cada gráfico possui estados vazio, carregando e de erro</li>
-<li>Os testes e o build passam a partir de um checkout limpo</li>
+<li>Os testes e a compilação passam a partir de um checkout limpo</li>
 </ul>
 <p class="mt-4">Quando o código se desviou, não discutimos com o agente. Pedimos a ele que recarregasse as telas e regras relevantes da Think4Ever e corrigisse a diferença. Quando quisemos uma mudança, fizemos primeiro no design e pedimos ao Cursor que reconstruísse a partir do briefing atualizado.</p>
 <p class="mt-4">Do primeiro prompt até um painel que a equipe usa todos os dias levou dois dias, incluindo as alterações feitas pelos membros da equipe em paralelo.</p>

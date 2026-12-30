@@ -12,7 +12,7 @@ description: "Saiba como partir de um resultado de negócio e transformá-lo em 
 
 <p class="mt-4">O blueprint reúne tudo o que a equipe precisa alinhar antes de escrever código:</p>
 <ul class="list-disc pl-6 mt-4 space-y-2">
-<li>Especificações de requisitos, perfis de usuário, épicos e histórias de usuário</li>
+<li>Especificações de requisitos, papéis de usuário, épicos e histórias de usuário</li>
 <li>Fluxos de negócio e regras de negócio</li>
 <li>Mapa conceitual e objetos de dados</li>
 <li>Arquitetura funcional, endpoints de API e mapas de integração</li>
@@ -88,7 +88,7 @@ description: "Saiba como partir de um resultado de negócio e transformá-lo em 
 </figure>
 
 <ol class="list-decimal pl-6 space-y-4 mt-4" start="6">
-<li><strong>Revise e aprove os requisitos.</strong> A ThinkBrain gera objetivos, perfis de usuário, épicos, recursos e histórias de usuário. Revise o resumo, desmarque o que não quiser e confirme a direção clicando em <strong>Approve &amp; Build</strong>.</li>
+<li><strong>Revise e aprove os requisitos.</strong> A ThinkBrain gera objetivos, papéis de usuário, épicos, recursos e histórias de usuário. Revise o resumo, desmarque o que não quiser e confirme a direção clicando em <strong>Approve &amp; Build</strong>.</li>
 </ol>
 
 <figure class="my-10">
@@ -132,7 +132,7 @@ description: "Saiba como partir de um resultado de negócio e transformá-lo em 
 <td class="py-3 px-4 text-gray-800">8</td>
 </tr>
 <tr>
-<td class="py-3 px-4 text-gray-800 border-r border-gray-200">Perfis e permissões</td>
+<td class="py-3 px-4 text-gray-800 border-r border-gray-200">Papéis e permissões</td>
 <td class="py-3 px-4 text-gray-800">4</td>
 </tr>
 </tbody>
@@ -246,7 +246,7 @@ description: "Saiba como partir de um resultado de negócio e transformá-lo em 
 </figure>
 
 <h3 class="text-xl font-bold text-gray-900 mb-3 mt-8">Acompanhe a construção</h3>
-<p>Os agentes executam o plano passo a passo. O progresso aparece no chat com uma contagem como <strong>22/22</strong>, e os arquivos surgem no <strong>Explorer</strong> à medida que são gravados. A lista <strong>What's next?</strong> marca <strong>Develop the app</strong> e <strong>Run the app</strong> como concluídos assim que o build termina e o app entra no ar.</p>
+<p>Os agentes executam o plano passo a passo. O progresso aparece no chat com uma contagem como <strong>22/22</strong>, e os arquivos surgem no <strong>Explorer</strong> à medida que são gravados. A lista <strong>What's next?</strong> marca <strong>Develop the app</strong> e <strong>Run the app</strong> como concluídos assim que a construção termina e o app entra no ar.</p>
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
@@ -279,7 +279,7 @@ description: "Saiba como partir de um resultado de negócio e transformá-lo em 
 </span>
 </summary>
 <div class="p-4 text-gray-600 border-t border-gray-100">
-<p>Diga o que os usuários devem conseguir fazer e o que precisa permanecer válido, não qual framework usar. A ThinkBrain converte resultados em perfis, fluxos, regras e critérios de aceite.</p>
+<p>Diga o que os usuários devem conseguir fazer e o que precisa permanecer válido, não qual framework usar. A ThinkBrain converte resultados em papéis, fluxos, regras e critérios de aceite.</p>
 </div>
 </details>
 

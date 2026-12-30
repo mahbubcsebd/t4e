@@ -106,7 +106,7 @@ hideThumbnail: true
 </div>
 </figure>
 
-<p class="mt-4">Depois, nove agentes revisores percorrem a lista de verificação, um por área: segurança, configuração e ambiente, confiabilidade e tratamento de erros, dados e banco de dados, observabilidade, desempenho e escalabilidade, build, deploy e operações, testes e qualidade, e privacidade e conformidade.</p>
+<p class="mt-4">Depois, nove agentes revisores percorrem a lista de verificação, um por área: segurança, configuração e ambiente, confiabilidade e tratamento de erros, dados e banco de dados, observabilidade, desempenho e escalabilidade, compilação, deploy e operações, testes e qualidade, e privacidade e conformidade.</p>
 
 <figure class="my-10">
 <div class="w-full max-w-full mx-auto overflow-hidden rounded-xl border border-gray-100 shadow-sm">

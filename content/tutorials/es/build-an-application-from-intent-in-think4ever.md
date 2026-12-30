@@ -2,15 +2,15 @@
 title: "Cómo: Construir una Aplicación a Partir de la Intención en Think4Ever"
 seoTitle: "Cómo crear una aplicación desde la intención en Think4Ever"
 date: '2026-10-10'
-description: "Empieza por un resultado de negocio y deja que Think4Ever lo convierta en un Living Blueprint para diseñar pantallas, planificar la compilación y ejecutar la app."
-seoDescription: "Empieza por un resultado de negocio y deja que Think4Ever lo convierta en un Living Blueprint para diseñar pantallas, planificar y ejecutar la app."
+description: "Empieza por un resultado de negocio y deja que Think4Ever lo convierta en un plano vivo para diseñar pantallas, planificar la construcción y ejecutar la app."
+seoDescription: "Empieza por un resultado de negocio y deja que Think4Ever lo convierta en un plano vivo para diseñar pantallas, planificar y ejecutar la app."
 ---
 
 <section>
 <h2 class="text-2xl font-bold text-gray-900 mb-4">Visión general</h2>
-<p>Una aplicación en funcionamiento aún puede pasar por alto la necesidad comercial. Por eso vale la pena acordar los usuarios, las reglas de negocio y el alcance de lanzamiento antes de compilar. En Think4Ever, tú comienzas a partir del resultado comercial, no con un mensaje de codificación en blanco. Lo describe en un lenguaje sencillo y Think4Ever lo convierte en un <strong>Blueprint Vivo</strong>: un diseño conectado de tu aplicación que se usa para diseñar las pantallas, planificar la compilación y ejecutar la aplicación.</p>
+<p>Una aplicación en funcionamiento aún puede pasar por alto la necesidad comercial. Por eso vale la pena acordar los usuarios, las reglas de negocio y el alcance de lanzamiento antes de construir. En Think4Ever, tú comienzas a partir del resultado comercial, no con un mensaje de codificación en blanco. Lo describe en un lenguaje sencillo y Think4Ever lo convierte en un <strong>Plano vivo</strong>: un diseño conectado de tu aplicación que se usa para diseñar las pantallas, planificar la construcción y ejecutar la aplicación.</p>
 
-<p class="mt-4">Hay dos puntos de partida: la intención comercial o el código existente. Ambos conducen al mismo Blueprint Vivo. Esta guía comienza a partir de la intención.</p>
+<p class="mt-4">Hay dos puntos de partida: la intención comercial o el código existente. Ambos conducen al mismo plano vivo. Esta guía comienza a partir de la intención.</p>
 
 <p class="mt-4">El blueprint contiene todo lo que un equipo debe acordar antes de codificar:</p>
 <ul class="list-disc pl-6 mt-4 space-y-2">
@@ -37,7 +37,7 @@ seoDescription: "Empieza por un resultado de negocio y deja que Think4Ever lo co
 
 <p class="mt-4">De la intención a la aplicación en ejecución &middot; 6 etapas</p>
 
-<p class="mt-4">Aclara la intención hasta que se convierta en un Blueprint Vivo. Las pantallas, el plan de compilación y la aplicación en ejecución provienen de ese blueprint.</p>
+<p class="mt-4">Aclara la intención hasta que se convierta en un plano vivo. Las pantallas, el plan de construcción y la aplicación en ejecución provienen de ese blueprint.</p>
 </section>
 
 <section>
@@ -90,7 +90,7 @@ seoDescription: "Empieza por un resultado de negocio y deja que Think4Ever lo co
 </figure>
 
 <ol class="list-decimal pl-6 space-y-4 mt-4" start="6">
-<li><strong>Revisa y aprueba los requisitos.</strong> ThinkBrain produce objetivos, roles de usuario, épicas, características e historias de usuario. Revisa el resumen, desmarca lo que no desees y confirma la dirección haciendo clic en <strong>Approve &amp; Build (Aprobar y compilar)</strong>.</li>
+<li><strong>Revisa y aprueba los requisitos.</strong> ThinkBrain produce objetivos, roles de usuario, épicas, características e historias de usuario. Revisa el resumen, desmarca lo que no desees y confirma la dirección haciendo clic en <strong>Approve &amp; Build (Aprobar y construir)</strong>.</li>
 </ol>
 
 <figure class="my-10">
@@ -171,12 +171,12 @@ seoDescription: "Empieza por un resultado de negocio y deja que Think4Ever lo co
 </div>
 </figure>
 
-<p class="mt-4">Pídele a ThinkBrain cualquier cambio de diseño. Cuando estés listo, elige <strong>Develop the app (Desarrollar la aplicación)</strong> en <strong>What's next? (¿Qué sigue?)</strong>. El Blueprint Vivo lleva el diseño del sistema y el comportamiento detrás de cada pantalla al desarrollo.</p>
+<p class="mt-4">Pídele a ThinkBrain cualquier cambio de diseño. Cuando estés listo, elige <strong>Develop the app (Desarrollar la aplicación)</strong> en <strong>What's next? (¿Qué sigue?)</strong>. El plano vivo lleva el diseño del sistema y el comportamiento detrás de cada pantalla al desarrollo.</p>
 
-<h2 class="text-2xl font-bold text-gray-900 mb-4 mt-10">Paso 4: Compile y ejecute la aplicación</h2>
+<h2 class="text-2xl font-bold text-gray-900 mb-4 mt-10">Paso 4: Construya y ejecute la aplicación</h2>
 
-<h3 class="text-xl font-bold text-gray-900 mb-3 mt-8">Elige cómo compilar</h3>
-<p>Tu diseño es una especificación completa, legible por máquina, por lo que puedes compilarla en Think4Ever o entregarla a la herramienta de codificación que ya usas:</p>
+<h3 class="text-xl font-bold text-gray-900 mb-3 mt-8">Elige cómo construirla</h3>
+<p>Tu diseño es una especificación completa, legible por máquina, por lo que puedes construirla en Think4Ever o entregarla a la herramienta de codificación que ya usas:</p>
 
 <div class="overflow-x-auto mt-6 mb-8 border border-gray-200 rounded-lg">
 <table class="w-full text-left border-collapse">
@@ -214,7 +214,7 @@ seoDescription: "Empieza por un resultado de negocio y deja que Think4Ever lo co
 
 <p class="mt-4">También funcionan otras plataformas MCP, incluidas Claude Desktop, VS Code, Windsurf, Gemini CLI, Amazon Q y Kiro. Las herramientas externas no usan créditos de Think4Ever.</p>
 
-<p class="mt-4"><strong>¿Compilar con Claude Code u otra herramienta MCP?</strong> El diseño se queda en Think4Ever. Conecta tu herramienta una vez por proyecto: abre <strong>MCP &amp; Tools &rarr; Claude Code</strong>, haz clic en <strong>Create token (Crear token)</strong>, ejecuta el comando <strong>Add the server (Agregar el servidor)</strong> y reinicia Claude Code. Claude Code luego puede compilar la aplicación en tu máquina o escribir el código directamente en tu espacio de trabajo de Think4Ever, donde se ejecuta en el servidor de aplicaciones y la base de datos de Think4Ever con una URL pública. Para ver el tutorial completo, consulta <a href="/tutorials/how-to-design-in-think/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">How to: Design in Think, Code in Claude</a>.</p>
+<p class="mt-4"><strong>¿Construir con Claude Code u otra herramienta MCP?</strong> El diseño se queda en Think4Ever. Conecta tu herramienta una vez por proyecto: abre <strong>MCP &amp; Tools &rarr; Claude Code</strong>, haz clic en <strong>Create token (Crear token)</strong>, ejecuta el comando <strong>Add the server (Agregar el servidor)</strong> y reinicia Claude Code. Claude Code luego puede construir la aplicación en tu máquina o escribir el código directamente en tu espacio de trabajo de Think4Ever, donde se ejecuta en el servidor de aplicaciones y la base de datos de Think4Ever con una URL pública. Para ver el tutorial completo, consulta <a href="/tutorials/how-to-design-in-think/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">How to: Design in Think, Code in Claude</a>.</p>
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
@@ -226,7 +226,7 @@ seoDescription: "Empieza por un resultado de negocio y deja que Think4Ever lo co
 
 <h3 class="text-xl font-bold text-gray-900 mb-3 mt-8">Planifique la compilación</h3>
 <ol class="list-decimal pl-6 space-y-4">
-<li>En <strong>From Design &mdash; audit and plan</strong>, marca las fases a compilar ahora. Las fases de la hoja de ruta provienen de tu diseño. La aplicación de jubilación tenía tres: MVP; Asesoramiento de IA, Portal de asesores y Monitoreo; y Monetización, Documentos y Profundidad de cumplimiento.</li>
+<li>En <strong>From Design &mdash; audit and plan</strong>, marca las fases a construir ahora. Las fases de la hoja de ruta provienen de tu diseño. La aplicación de jubilación tenía tres: MVP; Asesoramiento de IA, Portal de asesores y Monitoreo; y Monetización, Documentos y Profundidad de cumplimiento.</li>
 <li>Opcionalmente, indíquele a Think4Ever en qué centrarse, por ejemplo, las opciones de la pila tecnológica, las características imprescindibles o lo que debe omitirse.</li>
 <li>Haz clic en <strong>Draft plan (Borrador del plan)</strong>.</li>
 </ol>
@@ -238,7 +238,7 @@ seoDescription: "Empieza por un resultado de negocio y deja que Think4Ever lo co
 </figure>
 
 <ol class="list-decimal pl-6 space-y-4 mt-4" start="4">
-<li><strong>Revisa el plan.</strong> Cada paso enumera las páginas, las API y los datos que compilará, qué agente lo hace (por ejemplo, Desarrollador o Base de datos) y la pantalla de UI que implementa. Desmarca cualquier paso que no desees y luego haz clic en <strong>Confirm and run (Confirmar y ejecutar)</strong>.</li>
+<li><strong>Revisa el plan.</strong> Cada paso enumera las páginas, las API y los datos que construirá, qué agente lo hace (por ejemplo, Desarrollador o Base de datos) y la pantalla de UI que implementa. Desmarca cualquier paso que no desees y luego haz clic en <strong>Confirm and run (Confirmar y ejecutar)</strong>.</li>
 </ol>
 
 <figure class="my-10">
@@ -247,8 +247,8 @@ seoDescription: "Empieza por un resultado de negocio y deja que Think4Ever lo co
 </div>
 </figure>
 
-<h3 class="text-xl font-bold text-gray-900 mb-3 mt-8">Véalo compilarse</h3>
-<p>Los agentes trabajan en el plan paso a paso. El progreso se muestra en el chat, con un recuento como <strong>22/22</strong>, y los archivos aparecen en el <strong>Explorer (Explorador)</strong> a medida que se escriben. La lista de verificación <strong>What's next? (¿Qué sigue?)</strong> marca <strong>Develop the app (Desarrollar la aplicación)</strong> y <strong>Run the app (Ejecutar la aplicación)</strong> como completados una vez que finaliza la compilación y la aplicación se está ejecutando.</p>
+<h3 class="text-xl font-bold text-gray-900 mb-3 mt-8">Véalo construirse</h3>
+<p>Los agentes trabajan en el plan paso a paso. El progreso se muestra en el chat, con un recuento como <strong>22/22</strong>, y los archivos aparecen en el <strong>Explorer (Explorador)</strong> a medida que se escriben. La lista de verificación <strong>What's next? (¿Qué sigue?)</strong> marca <strong>Develop the app (Desarrollar la aplicación)</strong> y <strong>Run the app (Ejecutar la aplicación)</strong> como completados una vez que finaliza la construcción y la aplicación se está ejecutando.</p>
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
@@ -265,7 +265,7 @@ seoDescription: "Empieza por un resultado de negocio y deja que Think4Ever lo co
 </div>
 </figure>
 
-<p class="mt-4">Una aplicación en ejecución es el resultado de la compilación, no una prueba de que se cumplen todos los requisitos. Inspecciona los archivos generados, prueba los flujos principales y ejecuta pruebas funcionales y de calidad antes de implementar en producción.</p>
+<p class="mt-4">Una aplicación en ejecución es el resultado de la construcción, no una prueba de que se cumplen todos los requisitos. Inspecciona los archivos generados, prueba los flujos principales y ejecuta pruebas funcionales y de calidad antes de implementar en producción.</p>
 
 <p class="mt-4">Desde aquí, usa <strong>Improve &amp; maintain (Mejorar y mantener)</strong> para informar problemas y agregar características. Cambia el diseño primero, y Think4Ever mantiene el código alineado con él.</p>
 </section>
@@ -299,13 +299,13 @@ seoDescription: "Empieza por un resultado de negocio y deja que Think4Ever lo co
 
 <details class="group border border-gray-200 rounded-lg bg-white overflow-hidden">
 <summary class="flex justify-between items-center font-medium cursor-pointer list-none p-4 text-gray-900 hover:bg-gray-50 transition-colors">
-<span>Revisa antes de compilar.</span>
+<span>Revisa antes de construir.</span>
 <span class="transition group-open:rotate-180">
 <svg fill="none" height="24" shape-rendering="geometricPrecision" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24" width="24"><path d="M6 9l6 6 6-6"></path></svg>
 </span>
 </summary>
 <div class="p-4 text-gray-600 border-t border-gray-100">
-<p>Cada etapa te espera: tú apruebas los requisitos, revisas el concepto, verificas las pantallas y confirmas el plan de compilación. Nada se ejecuta hasta que tú lo indiques.</p>
+<p>Cada etapa te espera: tú apruebas los requisitos, revisas el concepto, verificas las pantallas y confirmas el plan de construcción. Nada se ejecuta hasta que tú lo indiques.</p>
 </div>
 </details>
 
@@ -335,7 +335,7 @@ seoDescription: "Empieza por un resultado de negocio y deja que Think4Ever lo co
 
 <details class="group border border-gray-200 rounded-lg bg-white overflow-hidden">
 <summary class="flex justify-between items-center font-medium cursor-pointer list-none p-4 text-gray-900 hover:bg-gray-50 transition-colors">
-<span>¿Puedo compilar solo una parte de la aplicación primero?</span>
+<span>¿Puedo construir solo una parte de la aplicación primero?</span>
 <span class="transition group-open:rotate-180">
 <svg fill="none" height="24" shape-rendering="geometricPrecision" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24" width="24"><path d="M6 9l6 6 6-6"></path></svg>
 </span>

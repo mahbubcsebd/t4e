@@ -18,7 +18,7 @@ hideThumbnail: true
 <li>Diseñar la aplicación desde la intención y aprobar el blueprint</li>
 <li>Elegir un tema y generar las pantallas de interfaz de usuario</li>
 <li>Conectar Codex a Think4Ever</li>
-<li>Entregar a Codex un resumen de construcción y verificar lo que construye</li>
+<li>Entregar a Codex un brief de construcción y verificar lo que construye</li>
 </ul>
 
 <p class="mt-4">El mismo enfoque funciona con Claude Code. Ver <a href="/tutorials/how-to-design-in-think/" class="text-blue-600 hover:underline">Cómo hacerlo: Diseñar en Think, Programar en Claude</a>.</p>
@@ -171,7 +171,7 @@ args = [
 <div class="h-px bg-gray-100 my-8"></div>
 
 <section>
-<h2 class="text-2xl font-bold text-gray-900 mb-4">Paso 3: Dar a Codex el resumen de construcción</h2>
+<h2 class="text-2xl font-bold text-gray-900 mb-4">Paso 3: Dar a Codex el brief de construcción</h2>
 
 <ol class="list-decimal pl-6 mt-4 space-y-4">
 <li><strong>Elige Build with Codex.</strong> En UI Designs, haz clic en <strong>Build UI</strong>. En <strong>How do you want to build it?</strong>, elige <strong>Codex</strong>. Codex construye en tu computadora con tu suscripción de OpenAI, por lo que no se usan créditos de Think4Ever.</li>
@@ -184,12 +184,12 @@ args = [
 </figure>
 
 <ol class="list-decimal pl-6 mt-4 space-y-4" start="2">
-<li><strong>Copia el resumen.</strong> El panel de Codex recapitula la conexión única (con un enlace a <strong>Open the connection guide</strong>) y muestra un resumen de construcción específico del proyecto. Haz clic en <strong>Copy the brief</strong>. El resumen nombra tu proyecto y concepto, y le dice a Codex que cargue el concepto activo, los requisitos técnicos, cada bloque de concepto y cada diseño de UI antes de escribir código. Cópialo de nuevo cada vez que cambies de proyecto o reconstruyas el concepto.</li>
+<li><strong>Copia el resumen.</strong> El panel de Codex recapitula la conexión única (con un enlace a <strong>Open the connection guide</strong>) y muestra un brief de construcción específico del proyecto. Haz clic en <strong>Copy the brief</strong>. El resumen nombra tu proyecto y concepto, y le dice a Codex que cargue el concepto activo, los requisitos técnicos, cada bloque de concepto y cada diseño de UI antes de escribir código. Cópialo de nuevo cada vez que cambies de proyecto o reconstruyas el concepto.</li>
 </ol>
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
-<img src="/images/tutorials/design-in-think-code-in-codex/design-in-think-code-in-codex-12.jpg" alt="Copiar el resumen de construcción del panel de Codex" class="w-full h-auto" />
+<img src="/images/tutorials/design-in-think-code-in-codex/design-in-think-code-in-codex-12.jpg" alt="Copiar el brief de construcción del panel de Codex" class="w-full h-auto" />
 </div>
 </figure>
 
@@ -247,7 +247,7 @@ args = [
 
 <p class="mt-4"><strong>Errores de autenticación.</strong> Crea un nuevo token en Think4Ever, reemplaza el anterior en <code>config.toml</code> y reinicia Codex. Revoca cualquier token que haya sido expuesto.</p>
 
-<p class="mt-4"><strong>Codex abre el diseño equivocado.</strong> Copia un nuevo resumen de construcción y verifica los IDs de proyecto y de concepto.</p>
+<p class="mt-4"><strong>Codex abre el diseño equivocado.</strong> Copia un nuevo brief de construcción y verifica los IDs de proyecto y de concepto.</p>
 
 <p class="mt-4"><strong>La aplicación se desvía del diseño.</strong> Pídele a Codex que recargue las pantallas de Think4Ever relevantes y las reglas de negocio antes de editar más código.</p>
 </section>

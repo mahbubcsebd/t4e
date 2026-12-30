@@ -33,7 +33,7 @@ Status: es terms come from the live site. All other languages are **proposed** a
 | codebase | base de código | base de code | Codebasis | codebase | basis kode | kod tabanı |
 | AI app builder | creador de apps con IA | créateur d'applications IA | KI-App-Builder | builder di app IA | pembuat aplikasi AI | yapay zekâ uygulama oluşturucu |
 | AI platform (brand term for Think4Ever; AI app builder = competitors only) | plataforma de IA | plateforme d'IA | KI-Plattform | piattaforma di IA | platform AI | yapay zekâ platformu |
-| hardening | refuerzo (hardening) | durcissement | Härtung | hardening | penguatan (hardening) | sağlamlaştırma |
+| hardening | hardening | durcissement | Härtung | hardening | penguatan (hardening) | sağlamlaştırma |
 | AI | IA | IA | KI | IA | AI | yapay zekâ |
 | customer stories | historias de clientes | témoignages clients | Kundengeschichten | storie dei clienti | kisah pelanggan | müşteri hikâyeleri |
 | tutorial | tutorial | tutoriel | Tutorial | tutorial | tutorial | eğitim |
@@ -65,7 +65,7 @@ Status: es terms come from the live site. All other languages are **proposed** a
 | codebase | コードベース | 코드베이스 | قاعدة الشيفرة | base de código |
 | AI app builder | AIアプリビルダー | AI 앱 빌더 | منشئ تطبيقات بالذكاء الاصطناعي | criador de apps com IA |
 | AI platform | AIプラットフォーム | AI 플랫폼 | منصة ذكاء اصطناعي | plataforma de IA |
-| hardening | ハードニング | 하드닝 | التحصين | reforço (hardening) |
+| hardening | ハードニング | 하드닝 | التحصين | hardening |
 | AI | AI | AI | الذكاء الاصطناعي | IA |
 | customer stories | 導入事例 | 고객 사례 | قصص العملاء | histórias de clientes |
 | tutorial | チュートリアル | 튜토리얼 | دليل تعليمي | tutorial |
@@ -361,3 +361,18 @@ Used in the home, /design-to-code/ and /code-to-design/ subtitles and in search 
 | el | ανάπτυξη βάσει προδιαγραφών | διαγράμματα αρχιτεκτονικής |
 | hr | razvoj vođen specifikacijama | dijagrami arhitekture |
 | bn | স্পেসিফিকেশন-চালিত ডেভেলপমেন্ট | আর্কিটেকচার ডায়াগ্রাম |
+
+## One term per concept in es and pt (L31, 30 Dec 2026)
+
+Use only these words. Search the files before adding a synonym.
+
+| Concept | es | pt |
+|---|---|---|
+| living blueprint | plano vivo (never "Living Blueprint" or "blueprint vivo" in prose) | blueprint vivo |
+| role (user role, Roles & Permissions) | rol / roles | papel / papéis (never "perfil" or "função" for roles; "perfil" = a person's profile) |
+| Build stage of the product (build plan, build brief, build chat, "Design first, then build") | construcción: plan de construcción, brief de construcción, chat de construcción | construção: plano de construção, briefing de construção, chat de construção |
+| compile / CI step, a build run, build loop, "Build, Deploy & Operations" pillar | compilación (ciclo de compilación, compilaciones) | compilação (ciclo de compilação, compilações) |
+| hardening (noun) | hardening; product name stays "Production Hardening" | hardening; product name stays "Production Hardening" |
+| harden (verb) | reforzar | reforçar |
+
+Never "endurecimiento", "refuerzo" or "reforço" for the hardening noun.

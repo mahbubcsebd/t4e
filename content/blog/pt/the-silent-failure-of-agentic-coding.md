@@ -17,7 +17,7 @@ hideThumbnail: true
 
 <section>
 <h2 class="text-2xl font-bold text-gray-900 mb-4">O que encontramos</h2>
-<p>Conectamos um projeto real de cliente ao Claude Code por meio do servidor Think MCP. Todo o design estava disponível para leitura do agente: mais de 100 telas, 34 fluxos de negócio, 92 regras de negócio, 26 perfis e 126 objetos de dados. O Claude Code leu tudo e construiu o app fase por fase.</p>
+<p>Conectamos um projeto real de cliente ao Claude Code por meio do servidor Think MCP. Todo o design estava disponível para leitura do agente: mais de 100 telas, 34 fluxos de negócio, 92 regras de negócio, 26 papéis e 126 objetos de dados. O Claude Code leu tudo e construiu o app fase por fase.</p>
 <p class="mt-4">Em seguida, medimos o código em relação ao design. A primeira análise de uma fase encontrou 72% do design no código. A primeira análise da fase seguinte encontrou 8%.</p>
 <p class="mt-4">Não era um prompt fraco nem uma especificação incompleta. O agente tinha tudo. As lacunas são do tipo que parecem prontas, mas não estão:</p>
 <ul class="list-disc pl-6 mt-4 space-y-2">
@@ -49,7 +49,7 @@ hideThumbnail: true
 <h2 class="text-2xl font-bold text-gray-900 mb-4">Apresentando a Think4Ever Gap Analysis</h2>
 <p>Gap Analysis é o nosso mais novo recurso na Think4Ever. Ele mostra o que foi construído e o que ainda falta: compara seu design na Think4Ever com o código do seu projeto e atribui um percentual a cada parte dele.</p>
 <ul class="list-disc pl-6 mt-4 space-y-2">
-<li><strong>Cada parte do design recebe uma pontuação:</strong> telas até o nível de cada campo e botão, fluxos de negócio passo a passo, objetos de dados, regras de negócio, endpoints de API, perfis e muito mais. Vermelho indica em grande parte ausente; laranja, parcialmente construído; verde, construído.</li>
+<li><strong>Cada parte do design recebe uma pontuação:</strong> telas até o nível de cada campo e botão, fluxos de negócio passo a passo, objetos de dados, regras de negócio, endpoints de API, papéis e muito mais. Vermelho indica em grande parte ausente; laranja, parcialmente construído; verde, construído.</li>
 <li><strong>Toda pontuação traz um motivo:</strong> o que foi encontrado, o que está faltando e o próprio trecho de código com a lacuna sinalizada.</li>
 <li><strong>Achados viram tarefas:</strong> "Criar tarefas a partir dos achados" coloca cada lacuna no quadro de tarefas, com uma subtarefa para cada ponto pendente.</li>
 <li><strong>Funciona direto no seu agente de código:</strong> Claude Code, Cursor ou Codex podem iniciar uma análise, ler as lacunas e corrigi-las via MCP — por exemplo, "Feche as lacunas desta tarefa e verifique novamente."</li>

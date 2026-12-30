@@ -91,7 +91,7 @@ hideThumbnail: true
 </figure>
 
 <ol class="list-decimal pl-6 mt-4 space-y-4" start="5">
-<li><strong>Aprove o blueprint.</strong> Revise objetivos, perfis, regras, fluxos e decisões técnicas reunidos. Corrija qualquer ponto incompleto ou contraditório e clique em <strong>Approve &amp; Build</strong>. Essa é a passagem da definição do produto para o design gerado.</li>
+<li><strong>Aprove o blueprint.</strong> Revise objetivos, papéis, regras, fluxos e decisões técnicas reunidos. Corrija qualquer ponto incompleto ou contraditório e clique em <strong>Approve &amp; Build</strong>. Essa é a passagem da definição do produto para o design gerado.</li>
 </ol>
 
 <figure class="my-10">
@@ -225,7 +225,7 @@ args = [
 <ul class="list-disc pl-5 space-y-2 mt-4">
 <li>A stack tecnológica corresponde aos requisitos técnicos na Think4Ever</li>
 <li>Cada tela importante na Think4Ever possui uma rota ou estado da aplicação</li>
-<li>Perfis, permissões, validações, estados de erro e regras de negócio estão aplicados no código</li>
+<li>Papéis, permissões, validações, estados de erro e regras de negócio estão aplicados no código</li>
 <li>Layout, formulários, navegação e comportamento responsivo seguem os designs de UI</li>
 <li>Testes e build de produção passam, e o app inicia a partir de um checkout limpo</li>
 </ul>
@@ -233,8 +233,8 @@ args = [
 <h3 class="text-lg font-bold text-gray-900 mt-6 mb-3">Prompts úteis de acompanhamento</h3>
 <ul class="list-disc pl-5 space-y-2 mt-4">
 <li><em>"Compare o app atual com cada design de UI do Think e liste as diferenças restantes antes de alterar código."</em></li>
-<li><em>"Rode os testes e o build de produção, corrija falhas e resuma os comandos e resultados."</em></li>
-<li><em>"Recarregue as definições de perfis no Think e verifique cada rota quanto à aplicação correta de permissões."</em></li>
+<li><em>"Rode os testes e a compilação de produção, corrija falhas e resuma os comandos e resultados."</em></li>
+<li><em>"Recarregue as definições de papéis no Think e verifique cada rota quanto à aplicação correta de permissões."</em></li>
 </ul>
 </section>
 

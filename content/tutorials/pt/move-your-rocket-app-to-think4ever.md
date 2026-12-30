@@ -246,7 +246,7 @@ hideThumbnail: true
 
 <h3 class="text-xl font-bold text-gray-900 mb-3 mt-8">Etapa 3: O blueprint e os designs de tela</h3>
 
-<p class="mt-4">A Think4Ever constrói o blueprint do aplicativo: telas, fluxos de negócio, dados, perfis e regras. Você acompanha a geração; neste exemplo levou menos de três minutos. Cada tela é um cartão com textos, campos e botões.</p>
+<p class="mt-4">A Think4Ever constrói o blueprint do aplicativo: telas, fluxos de negócio, dados, papéis e regras. Você acompanha a geração; neste exemplo levou menos de três minutos. Cada tela é um cartão com textos, campos e botões.</p>
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
@@ -426,7 +426,7 @@ hideThumbnail: true
 
 <h3 class="text-xl font-bold text-gray-900 mb-3 mt-8">Entenda seu aplicativo</h3>
 
-<p class="mt-4">A Think4Ever consegue ler o código que você trouxe e construir o <strong>Blueprint Vivo</strong> do aplicativo: telas, fluxos de negócio, dados, perfis e regras. Abra o projeto e clique em <strong>Analyze my codebase</strong>. A partir do blueprint você também gera os designs de cada tela: abra <strong>UI Designs</strong> e clique em <strong>Build UI screens</strong>. Veja <a href="/pt/tutorials/turn-existing-code-into-a-living-blueprint/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">Como fazer: Transformar código existente em um Blueprint Vivo</a> para o passo a passo completo.</p>
+<p class="mt-4">A Think4Ever consegue ler o código que você trouxe e construir o <strong>Blueprint Vivo</strong> do aplicativo: telas, fluxos de negócio, dados, papéis e regras. Abra o projeto e clique em <strong>Analyze my codebase</strong>. A partir do blueprint você também gera os designs de cada tela: abra <strong>UI Designs</strong> e clique em <strong>Build UI screens</strong>. Veja <a href="/pt/tutorials/turn-existing-code-into-a-living-blueprint/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">Como fazer: Transformar código existente em um Blueprint Vivo</a> para o passo a passo completo.</p>
 </section>
 
 <section>

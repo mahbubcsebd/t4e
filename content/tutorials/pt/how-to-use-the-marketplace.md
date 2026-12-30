@@ -94,7 +94,7 @@ hideThumbnail: true
     <li><strong>Duração do projeto</strong> e <strong>Horas por semana</strong></li>
     <li><strong>Tipo de orçamento</strong> (Preço fixo ou Por hora) e <strong>Valor do orçamento (USD)</strong></li>
     <li><strong>Habilidades</strong>, separadas por vírgula</li>
-    <li><strong>Esta é uma oportunidade de contrato com possibilidade de efetivação</strong>, caso a função possa virar tempo integral</li>
+    <li><strong>Esta é uma oportunidade de contrato com possibilidade de efetivação</strong>, caso o papel possa virar tempo integral</li>
     <li><strong>Perguntas de triagem:</strong> até 5, e os freelancers precisam respondê-las</li>
     </ul>
 </li>
@@ -187,9 +187,9 @@ hideThumbnail: true
 <tr><th class="px-6 py-3 border border-gray-200">Configuração</th><th class="px-6 py-3 border border-gray-200">O que controla</th></tr>
 </thead>
 <tbody>
-<tr class="bg-white border-b hover:bg-gray-50"><td class="px-6 py-4 border border-gray-200 font-medium">Função no seu servidor</td><td class="px-6 py-4 border border-gray-200">O papel do freelancer no seu espaço de trabalho, por exemplo Business Designer</td></tr>
+<tr class="bg-white border-b hover:bg-gray-50"><td class="px-6 py-4 border border-gray-200 font-medium">Papel no seu servidor</td><td class="px-6 py-4 border border-gray-200">O papel do freelancer no seu espaço de trabalho, por exemplo Business Designer</td></tr>
 <tr class="bg-gray-50 border-b hover:bg-white"><td class="px-6 py-4 border border-gray-200 font-medium">Projetos de que o freelancer precisa</td><td class="px-6 py-4 border border-gray-200">Quais projetos ele pode acessar. Os projetos conectados à vaga vêm pré-selecionados; adicione ou remova outros</td></tr>
-<tr class="bg-white border-b hover:bg-gray-50"><td class="px-6 py-4 border border-gray-200 font-medium">Tipo de acesso</td><td class="px-6 py-4 border border-gray-200"><strong>Acesso de usuário ao espaço de trabalho:</strong> faz login no seu espaço de trabalho Think4Ever, limitado aos projetos e função escolhidos.<br/><strong>Acesso MCP:</strong> token MCP restrito ao projeto para trabalhar pelo Claude Code, Codex, Cursor ou qualquer cliente MCP. Escolha um ou ambos</td></tr>
+<tr class="bg-white border-b hover:bg-gray-50"><td class="px-6 py-4 border border-gray-200 font-medium">Tipo de acesso</td><td class="px-6 py-4 border border-gray-200"><strong>Acesso de usuário ao espaço de trabalho:</strong> faz login no seu espaço de trabalho Think4Ever, limitado aos projetos e ao papel escolhidos.<br/><strong>Acesso MCP:</strong> token MCP restrito ao projeto para trabalhar pelo Claude Code, Codex, Cursor ou qualquer cliente MCP. Escolha um ou ambos</td></tr>
 <tr class="bg-gray-50 border-b hover:bg-white"><td class="px-6 py-4 border border-gray-200 font-medium">Mensagem / termos do contrato</td><td class="px-6 py-4 border border-gray-200">Escopo, entregáveis, prazos e acerto de pagamento</td></tr>
 <tr class="bg-white border-b hover:bg-gray-50"><td class="px-6 py-4 border border-gray-200 font-medium">Valor e moeda</td><td class="px-6 py-4 border border-gray-200">Apenas para registro histórico</td></tr>
 </tbody>
@@ -208,7 +208,7 @@ hideThumbnail: true
 <h3 class="text-xl font-bold text-gray-900 mb-4 mt-8">Freelancers: aceite e comece a trabalhar</h3>
 <ol class="list-decimal pl-6 mt-4 space-y-4">
 <li>Abra <strong>Contracts</strong>, revise a oferta e clique em <strong>Accept contract</strong>. Você também pode enviar <strong>Message</strong> ao cliente ou clicar em <strong>Decline</strong>.</li>
-<li>A Think4Ever cria automaticamente seu acesso no servidor do cliente, apenas com a função, os projetos e o tipo de acesso escolhidos por ele.</li>
+<li>A Think4Ever cria automaticamente seu acesso no servidor do cliente, apenas com o papel, os projetos e o tipo de acesso escolhidos por ele.</li>
 <li><strong>Acesso de usuário ao espaço de trabalho:</strong> entre no espaço de trabalho do cliente pelo seu painel Think4Ever.</li>
 <li><strong>Acesso MCP:</strong> abra o contrato para encontrar a URL do servidor, seu token e os trechos prontos de configuração para Claude Code, Codex, Cursor e curl. Copie o trecho para sua ferramenta para se conectar ao projeto do cliente.</li>
 </ol>

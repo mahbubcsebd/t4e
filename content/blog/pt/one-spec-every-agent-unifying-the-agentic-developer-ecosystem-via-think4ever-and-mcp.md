@@ -55,7 +55,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 <li><strong>Modelo de Dados Unificado:</strong> acompanha relações entre entidades, esquemas completos, tipos de dados, cardinalidades e sinalizações internas de campos sensíveis.</li>
 <li><strong>Contratos Determinísticos de API:</strong> expõe endpoints concretos junto com exemplos rigorosos de requisição e resposta JSON, eliminando suposições estruturais.</li>
 <li><strong>Designs de Componentes de UI:</strong> armazena dados de layout pré-materializados, tokens estruturais de estilo e estados acessíveis de elementos.</li>
-<li><strong>Matrizes de Perfis e Controle de Acesso:</strong> governa limites de permissão, visibilidade de telas por função (roleAccess) e restrições em nível de serviço.</li>
+<li><strong>Matrizes de Papéis e Controle de Acesso:</strong> governa limites de permissão, visibilidade de telas por função (roleAccess) e restrições em nível de serviço.</li>
 </ol>
 </section>
 
@@ -75,7 +75,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 <div class="space-y-6 mt-8">
 <div>
 <h3 class="text-xl font-bold text-gray-900 mb-2">I. Uma Especificação, Qualquer Agente</h3>
-<p>Agentes de código são totalmente limitados por sua janela de contexto. A Think4Ever armazena o blueprint do produto como uma estrutura permanente e legível por máquinas abrangendo conceitos, contratos de design, fluxos de usuário, regras de negócio nomeadas, ERDs, contratos de API, designs de UI e matrizes de perfis e acesso. Como toda ferramenta do ambiente se conecta exatamente a essa especificação via MCP, o aprisionamento a ferramentas acaba.</p>
+<p>Agentes de código são totalmente limitados por sua janela de contexto. A Think4Ever armazena o blueprint do produto como uma estrutura permanente e legível por máquinas abrangendo conceitos, contratos de design, fluxos de usuário, regras de negócio nomeadas, ERDs, contratos de API, designs de UI e matrizes de papéis e acesso. Como toda ferramenta do ambiente se conecta exatamente a essa especificação via MCP, o aprisionamento a ferramentas acaba.</p>
 <div class="bg-blue-50/50 border-l-4 border-primary p-4 rounded-r-xl my-4">
 <span class="block text-[10px] font-bold text-primary uppercase tracking-wider mb-1">Padrão de Prompt para Interoperabilidade de Clientes</span>
 <p class="text-sm italic text-gray-700">"Leia o conceito ativo da Think4Ever antes de fazer qualquer outra coisa e trate-o como fonte da verdade nesta sessão."</p>

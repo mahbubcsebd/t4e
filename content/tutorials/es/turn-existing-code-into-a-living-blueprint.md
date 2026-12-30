@@ -1,12 +1,12 @@
 ---
-title: "Cómo: Convertir el código existente en un Blueprint vivo"
+title: "Cómo: Convertir el código existente en un plano vivo"
 date: '2026-10-10'
 description: "Aprende cómo Think4Ever analiza tu repositorio existente y crea un conjunto completo de artefactos de diseño que se mantienen actualizados con el código."
 ---
 
 <section>
 <h2 class="text-2xl font-bold text-gray-900 mb-4">Visión general</h2>
-<p>Los desarrolladores escriben código más rápido que nunca con asistentes de inteligencia artificial, a menudo a expensas del contexto arquitectónico y las reglas comerciales. Las revisiones manuales de código y las pruebas detectan algunos problemas, pero dependen de documentos de diseño que alguien mantiene actualizados a mano. Think4Ever analiza tu repositorio existente y crea un <strong>Blueprint vivo</strong>: un conjunto completo de artefactos de diseño que se mantiene al día con el código.</p>
+<p>Los desarrolladores escriben código más rápido que nunca con asistentes de inteligencia artificial, a menudo a expensas del contexto arquitectónico y las reglas comerciales. Las revisiones manuales de código y las pruebas detectan algunos problemas, pero dependen de documentos de diseño que alguien mantiene actualizados a mano. Think4Ever analiza tu repositorio existente y crea un <strong>Plano vivo</strong>: un conjunto completo de artefactos de diseño que se mantiene al día con el código.</p>
 
 <p class="mt-4">Desde tu código, Think4Ever construye:</p>
 <ul class="list-disc pl-6 mt-4 space-y-2">
@@ -21,7 +21,7 @@ description: "Aprende cómo Think4Ever analiza tu repositorio existente y crea u
 
 <p class="mt-4">Úselo para incorporar desarrolladores, revisar un sistema antes de cambiarlo, o traer una aplicación existente a Think4Ever para que el trabajo nuevo se mantenga fiel al diseño.</p>
 
-<p class="mt-4">Esta guía sigue el ejemplo público de <a href="https://github.com/OpenAPITools/openapi-petstore" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">OpenAPI Petstore</a>, una API de Spring Boot para mascotas, pedidos y usuarios. Analizar el código existente es uno de los dos puntos de partida. El otro es el diseño desde la intención, cubierto en <a href="/es/tutorials/build-an-application-from-intent-in-think4ever/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">How to: Build an Application from Intent</a>. Ambos conducen al mismo Blueprint vivo.</p>
+<p class="mt-4">Esta guía sigue el ejemplo público de <a href="https://github.com/OpenAPITools/openapi-petstore" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">OpenAPI Petstore</a>, una API de Spring Boot para mascotas, pedidos y usuarios. Analizar el código existente es uno de los dos puntos de partida. El otro es el diseño desde la intención, cubierto en <a href="/es/tutorials/build-an-application-from-intent-in-think4ever/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">How to: Build an Application from Intent</a>. Ambos conducen al mismo plano vivo.</p>
 
 <p class="mt-4"><strong>Véalo primero:</strong> vea el flujo completo en el video de dos minutos <a href="https://www.youtube.com/watch?v=FY68DuwOf4Q" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">Code &rarr; Design video</a>, también en la página de inicio de <a href="/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">think4ever.com</a>.</p>
 </section>
@@ -247,5 +247,5 @@ description: "Aprende cómo Think4Ever analiza tu repositorio existente y crea u
 </details>
 </div>
 
-<p class="mt-8 text-gray-600">¿Listo para probarlo? Crea tu primer Blueprint Vivo gratis en <a href="/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline font-medium">think4ever.com</a> y elige <strong>Analyze existing code (Analizar código existente)</strong>.</p>
+<p class="mt-8 text-gray-600">¿Listo para probarlo? Crea tu primer plano vivo gratis en <a href="/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline font-medium">think4ever.com</a> y elige <strong>Analyze existing code (Analizar código existente)</strong>.</p>
 </section>

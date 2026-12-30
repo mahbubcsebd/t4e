@@ -20,7 +20,7 @@
         "preparing": "Perfeito — estamos mapeando seu repositório. Cadastre-se para começarmos a construir."
       },
       "harden": {
-        "title": "Reforço para produção",
+        "title": "Hardening para produção",
         "promptLabel": "Descreva preocupações específicas de segurança ou arquitetura",
         "preparing": "Perfeito — estamos preparando sua revisão de produção. Cadastre-se para começarmos a construir."
       },
@@ -659,7 +659,7 @@
         "routine": [
           "Revise a arquitetura por camada e o DER antes de iniciar a construção.",
           "Conecte os agentes da equipe via MCP para que todos leiam os mesmos contratos.",
-          "Verifique o impacto no blueprint antes de aprovar uma mudança e execute o reforço (hardening) antes de cada lançamento."
+          "Verifique o impacto no blueprint antes de aprovar uma mudança e execute o hardening antes de cada lançamento."
         ],
         "outcome": "Arquitetura realmente aplicada, não apenas documentada, além de refatoração e modernização seguras de sistemas legados.",
         "caption": "Arquitetura técnica por camada, cada bloco vinculado aos seus arquivos-fonte."
@@ -714,7 +714,7 @@
         "routine": [
           "Derive casos de teste a partir dos caminhos de falha dos fluxos e das violações de regras.",
           "Teste o acesso de um papel por vez frente à matriz de permissões.",
-          "Use diagramas de fluxo de dados, diagramas de segurança e o relatório de reforço (hardening) como evidências de revisão."
+          "Use diagramas de fluxo de dados, diagramas de segurança e o relatório de hardening como evidências de revisão."
         ],
         "outcome": "Documentação, fluxos de dados e regras vinculadas para um código que você não escreveu, além de achados ordenados por severidade em vez de enterrados em logs de varredura.",
         "caption": "Regras de negócio em linguagem clara e expressões, com severidade e comportamento em caso de violação."
