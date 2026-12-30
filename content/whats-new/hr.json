@@ -71,7 +71,7 @@
       "summary": "Aplikacije idu online na vlastitoj adresi, i one izrađene u drugim AI graditeljima. Svaka verzija vaših datoteka se čuva, nacrt se piše pred vašim očima, a vaš kod može se pripremiti za postkvantne standarde.",
       "features": [
         {
-          "category": "Pokretanje",
+          "category": "Run",
           "title": "Objava aplikacije",
           "description": "Objavite web-aplikaciju na vlastitoj adresi, yourname.thinkapp.ai, izravno iz radnog prostora. Isključite je ili ponovno objavite jednim pritiskom ili koristite vlastitu domenu.",
           "links": [
@@ -79,7 +79,7 @@
           ]
         },
         {
-          "category": "Pokretanje",
+          "category": "Run",
           "title": "Donesite svoju aplikaciju iz Lovablea, Rocketa ili Emergenta",
           "description": "Uvezite aplikaciju izrađenu u drugom AI graditelju. Platforma je prepoznaje, povezuje vaš Supabase ili MongoDB i objavljuje je cijelu, uključujući poslužiteljski dio.",
           "links": [
@@ -87,7 +87,7 @@
           ]
         },
         {
-          "category": "Izrada",
+          "category": "Build",
           "title": "Svaka verzija vaših datoteka se čuva",
           "description": "Verzija se sprema sama nakon rada agenata i nakon svake objave. Otvorite Versions i vratite se na bilo koju; ono što trenutno imate prvo se sačuva.",
           "links": [
@@ -95,7 +95,7 @@
           ]
         },
         {
-          "category": "Sigurnost",
+          "category": "Security",
           "title": "Migracija na postkvantnu sigurnost",
           "description": "Pronađite svaku upotrebu enkripcije u kodu koju kvantno računalo može razbiti, pogledajte što je zamjenjuje prema NIST-u ili CNSA 2.0 i pustite agente da promijene kod, uz razlog za svaku promjenu.",
           "links": [
@@ -128,7 +128,7 @@
           ]
         },
         {
-          "category": "Izrada",
+          "category": "Build",
           "title": "Alati za grane: DEV, UAT, PROD",
           "description": "Promijenite granu projekta jednom radnjom i prenesite promjene iz jedne grane u drugu uz prethodni pregled. Zaštićene grane pitaju prije bilo kakve radnje.",
           "links": [
@@ -188,7 +188,7 @@
       "summary": "Alati za provjeru i zaštitu posla: vidite koliko je plana zaista u kodu, usporedite plan s onim što je traženo, zamrznite dogovoreni dizajn i podijelite pregled na koji se može kliknuti.",
       "features": [
         {
-          "category": "Izrada",
+          "category": "Build",
           "title": "Analiza praznina",
           "description": "Koliko je plana zaista u kodu? Svaka stavka koncepta dobiva postotak, što je izgrađeno, što nedostaje i kod kao dokaz.",
           "links": [
@@ -196,7 +196,7 @@
           ]
         },
         {
-          "category": "Izrada",
+          "category": "Build",
           "title": "Od nalaza do zadataka",
           "description": "Pokrenite analizu za jednu fazu ili jedan zadatak, pretvorite ono što nedostaje u zadatke i usporedite prije i sada nakon popravka.",
           "links": [
@@ -212,7 +212,7 @@
           ]
         },
         {
-          "category": "Dizajn",
+          "category": "Design",
           "title": "Provjera izgleda ekrana",
           "description": "Svaki dizajnirani ekran uspoređuje se s istim ekranom pokrenute aplikacije. Označite razlike koje želite popraviti i predajte ih Developer Agentu.",
           "links": [
@@ -226,7 +226,7 @@
           "links": []
         },
         {
-          "category": "Dizajn",
+          "category": "Design",
           "title": "Uvezeni projekti dobivaju svoje stvarne ekrane",
           "description": "Uvezite postojeći kod, a platforma obnavlja vlastite ekrane aplikacije u izvornom izgledu, povezane s konceptom.",
           "links": [
@@ -235,7 +235,7 @@
           ]
         },
         {
-          "category": "Dijeljenje",
+          "category": "Share",
           "title": "Poveznica na interaktivni pregled",
           "description": "Podijelite pregled samo ekrana preko cijelog zaslona na koji se može kliknuti. Gumbi i navigacija rade; ništa drugo se ne prikazuje.",
           "links": [
@@ -243,7 +243,7 @@
           ]
         },
         {
-          "category": "Tim",
+          "category": "Team",
           "title": "Agent Skills tvrtke",
           "description": "Jednom napišite trajne upute svoje tvrtke. Svaki agent ih slijedi u svakom projektu.",
           "links": [
@@ -251,7 +251,7 @@
           ]
         },
         {
-          "category": "Povezivanje",
+          "category": "Connect",
           "title": "Više iz vašeg alata za kodiranje",
           "description": "Uređujte koncept stavku po stavku, pokrenite cijelu ploču zadataka i pokrenite analizu praznina iz Claude Codea, Cursora ili Codexa.",
           "links": [
@@ -259,7 +259,7 @@
           ]
         },
         {
-          "category": "Dijeljenje",
+          "category": "Share",
           "title": "Izvoz nosi cijeli dizajn",
           "description": "Datoteka .thinkp sada uključuje stilove, izbornike, slike i dokumente te se može uvesti kao novi projekt.",
           "links": [
@@ -267,7 +267,7 @@
           ]
         },
         {
-          "category": "Tim",
+          "category": "Team",
           "title": "Devet timskih uloga koje vrijede posvuda",
           "description": "Od administratora do preglednika: uloga sada određuje što osoba zaista može, u radnom prostoru, u Developer Modeu, putem Sidekicka i iz alata za kodiranje. Svaki tim vidi samo svoje projekte.",
           "links": [
@@ -275,7 +275,7 @@
           ]
         },
         {
-          "category": "Izrada",
+          "category": "Build",
           "title": "Odaberite svoju granu; Commit nikad ne gubi rad",
           "description": "Odaberite granu na kojoj projekt radi ili izradite novu. Update i Commit čuvaju vaš nepotvrđeni rad, i kada se repozitorij u međuvremenu promijenio.",
           "links": [
@@ -324,7 +324,7 @@
       "summary": "Vaš AI alat za kodiranje može izgraditi i pokrenuti aplikaciju u Think4Ever oblaku, aplikacija pokriva gotovo sve što i web, a izvješća se čitaju kao pripremljeni poslovni dokumenti.",
       "features": [
         {
-          "category": "Povezivanje",
+          "category": "Connect",
           "title": "Izrada i pokretanje iz vašeg alata za kodiranje",
           "description": "Claude Code, Cursor ili Codex mogu pisati datoteke, instalirati pakete, pokrenuti aplikaciju, čitati njezine zapisnike i objaviti je u Think4Ever oblaku.",
           "links": [
@@ -335,7 +335,7 @@
           ]
         },
         {
-          "category": "Povezivanje",
+          "category": "Connect",
           "title": "Javni API 1.0",
           "description": "API sada pokriva gotovo cijeli radni prostor: uvoz koda, kontrolu verzija, dokumente, rasprave, poveznice za dijeljenje i više.",
           "links": [
@@ -351,7 +351,7 @@
           ]
         },
         {
-          "category": "Aplikacija",
+          "category": "App",
           "title": "Aplikacija postaje potpuni klijent",
           "description": "Verzija 1.0.1 pokriva gotovo sve što radi web radni prostor, na osam jezika, uz Windows instalacijski program.",
           "links": [
@@ -359,7 +359,7 @@
           ]
         },
         {
-          "category": "Tim",
+          "category": "Team",
           "title": "Pravi doček za nove članove tima",
           "description": "Novi član dobiva e-poruku dobrodošlice i pri prvoj prijavi bira vlastitu lozinku. Podaci, uloge i pristup projektima postavljaju se u jednom koraku.",
           "links": [
@@ -368,7 +368,7 @@
           ]
         },
         {
-          "category": "Račun",
+          "category": "Account",
           "title": "Krenite od „Što želite izgraditi?”",
           "description": "Odaberite svoj put na prvoj stranici. Vaš odgovor putuje kroz registraciju, a radni prostor se otvara na tom koraku.",
           "links": [
@@ -376,7 +376,7 @@
           ]
         },
         {
-          "category": "Račun",
+          "category": "Account",
           "title": "Prijava kodom iz e-pošte",
           "description": "Lozinka nije potrebna: šesteroznamenkasti kod prijavljuje vas. Pravila za lozinke su također jednostavnija.",
           "links": []
@@ -419,7 +419,7 @@
       "marker": "Last here three months ago? Everything above this line is new for you.",
       "features": [
         {
-          "category": "Radni prostor",
+          "category": "Workspace",
           "title": "Osam jezika",
           "description": "Engleski, španjolski, portugalski, francuski, njemački, hindski, nizozemski i arapski s rasporedom zdesna nalijevo. Jedan izbor prati vas posvuda.",
           "links": [
@@ -435,7 +435,7 @@
           ]
         },
         {
-          "category": "Izrada",
+          "category": "Build",
           "title": "Jačanje sigurnosti za produkciju",
           "description": "Pregled spremnosti vašeg koda za objavu: 39 provjera u 9 područja, ocjena i razred od A do E, s dokazima i preporučenim popravkom za svaku provjeru.",
           "links": [
@@ -445,7 +445,7 @@
           ]
         },
         {
-          "category": "Izrada",
+          "category": "Build",
           "title": "Popravite nalaze jednim klikom",
           "description": "Predajte nalaze Think4Ever agentima ili kopirajte gotov zahtjev za popravak za Claude Code, Cursor ili Codex. Preuzmite pregled kao PDF.",
           "links": [
@@ -453,7 +453,7 @@
           ]
         },
         {
-          "category": "Izrada",
+          "category": "Build",
           "title": "Uvezeni kod se bolje razumije",
           "description": "Tehnologija se prepoznaje iz vašeg koda. Projekti u Reactu, Next.js-u, Remixu, Supabaseu i Firebaseu opisuju se ispravno.",
           "links": [
@@ -506,7 +506,7 @@
       "summary": "Čarobnjak za početak, ploča „Što je sljedeće?”, poveznice za dijeljenje za vaše vlastite klijente, pravi PDF i Word dokumenti te izrade koje se pauziraju umjesto da zakažu.",
       "features": [
         {
-          "category": "Radni prostor",
+          "category": "Workspace",
           "title": "Čarobnjak za početak",
           "description": "Novi projekt postavlja jedno pitanje: analizirati postojeći kod ili dizajnirati iz ideje. Zatim vas vodi tamo.",
           "links": [
@@ -514,13 +514,13 @@
           ]
         },
         {
-          "category": "Radni prostor",
+          "category": "Workspace",
           "title": "Ploča „Što je sljedeće?”",
           "description": "Pet koraka od koncepta do aplikacije koja radi, svaki označen kao gotov, u tijeku ili spreman. Kliknite korak da ga započnete.",
           "links": []
         },
         {
-          "category": "Dijeljenje",
+          "category": "Share",
           "title": "View & Share",
           "description": "Podijelite čist prikaz projekta samo za čitanje poveznicom, za ljude bez računa. Vi birate odjeljke i rok isteka.",
           "links": [
@@ -528,7 +528,7 @@
           ]
         },
         {
-          "category": "Dijeljenje",
+          "category": "Share",
           "title": "Pravi PDF i Word dokumenti",
           "description": "Izvezite dokumente zahtjeva i funkcionalnu arhitekturu kao .pdf i .docx, a tekst zahtjeva u pet formata.",
           "links": [
@@ -536,7 +536,7 @@
           ]
         },
         {
-          "category": "Izrada",
+          "category": "Build",
           "title": "Izrade koje se pauziraju umjesto da zakažu",
           "description": "Izrada aplikacije iz dizajna puno je brža, a korak koji zakaže pauzira plan kako biste ga mogli nastaviti.",
           "links": [
@@ -544,7 +544,7 @@
           ]
         },
         {
-          "category": "Izrada",
+          "category": "Build",
           "title": "Skeniranje kvalitete koda",
           "description": "Skenirajte projekt na bugove, ranjivosti i code smellove, s težinom i vremenom popravka. Pošaljite nalaze agentima da ih poprave.",
           "links": [
@@ -552,7 +552,7 @@
           ]
         },
         {
-          "category": "Izrada",
+          "category": "Build",
           "title": "Karta arhitekture aplikacije",
           "description": "Interaktivna karta postojeće baze koda: njezini dijelovi, komponente unutar njih i kako su povezani.",
           "links": [
@@ -560,7 +560,7 @@
           ]
         },
         {
-          "category": "Dizajn",
+          "category": "Design",
           "title": "Sličice, način pregleda i chat o stranici",
           "description": "Vidite pravu sliku svakog ekrana, klikajte kroz dizajne kao posjetitelj i postavljajte pitanja o stranici bez njezine promjene.",
           "links": [
@@ -605,7 +605,7 @@
       "summary": "Vizualna strana je odrasla, AI je postao sigurniji i stabilniji za rad, a velike ideje mogle su se graditi po fazama.",
       "features": [
         {
-          "category": "Dizajn",
+          "category": "Design",
           "title": "173 gotove teme",
           "description": "Odaberite izgled svojih ekrana iz kataloga potpunih tema, svaka sa snimkom zaslona i demom uživo.",
           "links": [
@@ -613,7 +613,7 @@
           ]
         },
         {
-          "category": "Dizajn",
+          "category": "Design",
           "title": "Vlastita tema ili stil vaše web-stranice",
           "description": "Opišite izgled i AI izrađuje temu. Ili unesite adresu web-stranice i ponovno upotrijebite njezine boje, fontove i logotip.",
           "links": [
@@ -637,7 +637,7 @@
           ]
         },
         {
-          "category": "Izrada",
+          "category": "Build",
           "title": "Gradite s nama ili vlastitim alatom",
           "description": "Pritisnite Build i odaberite: Think4Ever agente ili Claude Code, Cursor, Codex i šest drugih alata koji izravno čitaju vaš dizajn.",
           "links": [
@@ -729,7 +729,7 @@
           ]
         },
         {
-          "category": "Povezivanje",
+          "category": "Connect",
           "title": "Vaš plan unutar Claude Codea, Cursora i Codexa",
           "description": "AI alati za kodiranje povezuju se putem MCP-a i rade iz istog koncepta, dizajna i zadataka. Vodiči za postavljanje za devet alata.",
           "links": [
@@ -739,7 +739,7 @@
           ]
         },
         {
-          "category": "Povezivanje",
+          "category": "Connect",
           "title": "Javni API",
           "description": "Dokumentiran API s pristupnim tokenima koje sami izrađujete, ograničavate i opozivate te konzola za isprobavanje poziva.",
           "links": [
@@ -755,7 +755,7 @@
           ]
         },
         {
-          "category": "Aplikacija",
+          "category": "App",
           "title": "Think4Ever aplikacija za Windows i Android",
           "description": "Projekti, platno koncepta, zahtjevi, UI pregledi, Sidekick i razvojni radni prostor u izvornoj aplikaciji.",
           "links": [
@@ -763,13 +763,13 @@
           ]
         },
         {
-          "category": "Radni prostor",
+          "category": "Workspace",
           "title": "Novi raspored, tamna tema",
           "description": "Izbornici na vrhu, Sidekick usidren slijeva na svakoj stranici i tamna tema s prekidačem svijetlo/tamno.",
           "links": []
         },
         {
-          "category": "Povezivanje",
+          "category": "Connect",
           "title": "Deset konektora",
           "description": "Jira, Confluence, Figma, GitHub, Slack, Notion, Linear, Sentry, Google Drive i OneDrive. Priložite stavke u chat ili neka ih AI pretražuje.",
           "links": [
@@ -822,7 +822,7 @@
       "summary": "Mjesec u kojem je proizvod postao jedan povezan alat: planirajte projekt, prijeđite na kod, pustite agente da ga grade korak po korak, pokrenite ga i podijelite javnu poveznicu.",
       "features": [
         {
-          "category": "Izrada",
+          "category": "Build",
           "title": "Developer Mode pridružuje se radnom prostoru",
           "description": "Jedna prijava, dva prikaza istog projekta. Prijeđite s dizajna na kod: AI chat za kodiranje, uređivač datoteka, terminal, baza podataka i preglednik za vašu aplikaciju koja radi.",
           "links": [
@@ -830,7 +830,7 @@
           ]
         },
         {
-          "category": "Izrada",
+          "category": "Build",
           "title": "Ciljevi s planom koji odobravate",
           "description": "Opišite što želite. Agenti sastavljaju plan korak po korak; vi ga pregledavate, odznačavate korake i pokrećete. Preskočite, pauzirajte ili otkažite bilo kada.",
           "links": [
@@ -838,13 +838,13 @@
           ]
         },
         {
-          "category": "Izrada",
+          "category": "Build",
           "title": "Izrada iz vašeg dizajna",
           "description": "„From Design” uspoređuje kod s vašim konceptom i UI dizajnima te planira posao za zatvaranje razlike.",
           "links": []
         },
         {
-          "category": "Izrada",
+          "category": "Build",
           "title": "Pokrenite aplikaciju i podijelite javnu poveznicu",
           "description": "Aplikacija radi unutar radnog prostora. Jedan prekidač daje joj javnu adresu koju svatko može otvoriti.",
           "links": [
@@ -859,7 +859,7 @@
           "links": []
         },
         {
-          "category": "Povezivanje",
+          "category": "Connect",
           "title": "VS Code ekstenzija",
           "description": "Uređujte datoteke projekta u VS Codeu, držite lokalnu mapu u dvosmjernoj sinkronizaciji, razgovarajte s agentima i šaljite im pogreške iz terminala.",
           "links": [
@@ -867,7 +867,7 @@
           ]
         },
         {
-          "category": "Radni prostor",
+          "category": "Workspace",
           "title": "Krenite od „Što želite izgraditi?”",
           "description": "Opišite ideju vlastitim riječima, priložite datoteke ili uvezite postojeći kod s GitHuba, iz ZIP-a ili svog repozitorija.",
           "links": [
@@ -876,7 +876,7 @@
           ]
         },
         {
-          "category": "Tim",
+          "category": "Team",
           "title": "Korisnici tvrtke s ulogama",
           "description": "Dodajte članove tima, dodijelite im uloge i odlučite po projektu tko ima pristup. Svaki član vidi samo ono što njegova uloga dopušta.",
           "links": [
@@ -924,7 +924,7 @@
       "summary": "Radni prostor je od „planiraj i izgradi” izrastao u mjesto gdje tim može i voditi projekt: problemi, baza znanja, obrasci povratnih informacija i veza s Jirom.",
       "features": [
         {
-          "category": "Tim",
+          "category": "Team",
           "title": "Praćenje problema",
           "description": "Prijavljujte i pratite bugove, značajke i zadatke unutar projekta: popis, ploča i sažeci, filtri, komentari i privici.",
           "links": [
@@ -932,7 +932,7 @@
           ]
         },
         {
-          "category": "Tim",
+          "category": "Team",
           "title": "Baza znanja",
           "description": "Wiki za svaki projekt s blok uređivačem, automatskim spremanjem, poviješću verzija, predlošcima, oznakama i izvozom u Markdown.",
           "links": [
@@ -940,7 +940,7 @@
           ]
         },
         {
-          "category": "Dijeljenje",
+          "category": "Share",
           "title": "Obrasci povratnih informacija putem javne poveznice",
           "description": "Izradite anketu, glasanje ili obrazac povratnih informacija i podijelite ga poveznicom. Ljudi odgovaraju bez računa; rezultati se mogu izvesti u CSV.",
           "links": [
@@ -962,7 +962,7 @@
           "links": []
         },
         {
-          "category": "Povezivanje",
+          "category": "Connect",
           "title": "Veza s Jirom",
           "description": "Povežite Jira projekt i unesite njegove probleme u praćenje problema platforme, uz usklađene statuse i prioritete.",
           "links": [
@@ -978,7 +978,7 @@
           ]
         },
         {
-          "category": "Tim",
+          "category": "Team",
           "title": "Komentari i spominjanja na jednom mjestu",
           "description": "Sve niti komentara, vaša @spominjanja i svaka aktivna poveznica za dijeljenje skupljeni su na jednoj stranici.",
           "links": [
@@ -1023,7 +1023,7 @@
           ]
         },
         {
-          "category": "Dizajn",
+          "category": "Design",
           "title": "Uređivanje bilo kojeg elementa u pregledu dizajna",
           "description": "Desnim klikom na element izravno mijenjajte veličinu teksta, boje i razmake ili odaberite „Ask AI to Change” samo za taj element.",
           "links": [
@@ -1031,7 +1031,7 @@
           ]
         },
         {
-          "category": "Dizajn",
+          "category": "Design",
           "title": "20 rasporeda stranica s pregledom uživo",
           "description": "Odaberite strukturu stranice prije izrade: bočna traka, nadzorna ploča, hero, rešetka, podijeljeni zaslon i više, s pregledom na računalu, tabletu i telefonu.",
           "links": [
@@ -1039,7 +1039,7 @@
           ]
         },
         {
-          "category": "Dizajn",
+          "category": "Design",
           "title": "Vaše vlastite slike u dizajnu",
           "description": "Učitajte logotip, slike ili medije s uputom poput „koristi ovo kao glavni logotip”, a AI ih postavlja.",
           "links": [
@@ -1047,7 +1047,7 @@
           ]
         },
         {
-          "category": "Izrada",
+          "category": "Build",
           "title": "Uređivač koda i učitavanje ZIP-a",
           "description": "Otvorite bilo koju izvornu datoteku u ugrađenom uređivaču i unesite postojeću bazu koda kao ZIP do 500 MB.",
           "links": [
@@ -1055,7 +1055,7 @@
           ]
         },
         {
-          "category": "Račun",
+          "category": "Account",
           "title": "Korisnički portal",
           "description": "Registrirajte se jednom i uđite u svoj radni prostor jednim klikom, već prijavljeni. Tamo su i vaš profil, postavke i podrška.",
           "links": [
@@ -1113,7 +1113,7 @@
           ]
         },
         {
-          "category": "Radni prostor",
+          "category": "Workspace",
           "title": "Novi projektni radni prostor",
           "description": "Jedan izbornik za sve u projektu: slojevi koncepta, UI dizajni, dijagrami, dokumenti, zadaci, baza podataka, izvorni kod i kontrola verzija.",
           "links": [
@@ -1139,7 +1139,7 @@
           ]
         },
         {
-          "category": "Dizajn",
+          "category": "Design",
           "title": "Dizajni i dijagrami grade se u pozadini",
           "description": "UI dizajni i dijagrami arhitekture grade se dok vi nastavljate raditi, a kad su gotovi pojave se na vlastitim stranicama.",
           "links": [
@@ -1147,7 +1147,7 @@
           ]
         },
         {
-          "category": "Tim",
+          "category": "Team",
           "title": "Korisnici, grupe i dopuštenja",
           "description": "Dodajte korisnike tima, stavite ih u gotove grupe i odlučite što svaka grupa smije. Sučelje skriva ono što korisnik ne smije koristiti.",
           "links": [
@@ -1163,7 +1163,7 @@
           ]
         },
         {
-          "category": "Izrada",
+          "category": "Build",
           "title": "Bolje planiranje izrade i kontrola zadataka",
           "description": "Veće izrade planiraju se u fazama, Cancel zaista zaustavlja zadatak, a popis zadataka ima filtre, otkazivanje svega i status uživo.",
           "links": [
@@ -1192,7 +1192,7 @@
       "summary": "Dvije odluke koje je AI nekad donosio sam postale su vaše: čime se proizvod gradi i kako izgleda.",
       "features": [
         {
-          "category": "Izrada",
+          "category": "Build",
           "title": "Tehnološki stack",
           "description": "Odaberite svoj backend, bazu podataka i front end s dugih popisa. Svaki agent i svaki dokument zatim slijedi vaš izbor.",
           "links": [
@@ -1200,7 +1200,7 @@
           ]
         },
         {
-          "category": "Dizajn",
+          "category": "Design",
           "title": "Galerija tema",
           "description": "Odaberite jednu od 34 gotove teme boja za svoj UI dizajn i prvo je pregledajte na primjernim elementima. (Danas katalog sadrži 173.)",
           "links": [
@@ -1216,7 +1216,7 @@
           ]
         },
         {
-          "category": "Izrada",
+          "category": "Build",
           "title": "Pouzdaniji Git commitovi",
           "description": "Commit sada radi na posve novoj mapi, bira pravu granu i prvo povlači najnovije promjene.",
           "links": [
@@ -1243,7 +1243,7 @@
       "marker": "Last here a year ago? Everything above this line is new for you.",
       "features": [
         {
-          "category": "Izrada",
+          "category": "Build",
           "title": "Kontrola verzija",
           "description": "Povežite projekt s GitHubom, GitLabom, običnim Gitom ili SVN-om. Commitajte, ažurirajte i čitajte cijeli zapisnik svake operacije.",
           "links": [
@@ -1251,7 +1251,7 @@
           ]
         },
         {
-          "category": "Izrada",
+          "category": "Build",
           "title": "Developer Agent commitira vlastiti rad",
           "description": "Nakon uspješnog zadatka kodiranja agent commitira promjene u vaš repozitorij, uz vlastito objašnjenje kao poruku.",
           "links": [
@@ -1259,7 +1259,7 @@
           ]
         },
         {
-          "category": "Dijeljenje",
+          "category": "Share",
           "title": "Dokumenti napisani iz vašeg koncepta",
           "description": "Sažetak koncepta, funkcionalna specifikacija, tehnička specifikacija i dokument dizajna baze podataka, svaki s naslovnicom i sadržajem.",
           "links": [
@@ -1268,7 +1268,7 @@
           ]
         },
         {
-          "category": "Dijeljenje",
+          "category": "Share",
           "title": "Izvoz kao SVG i PNG",
           "description": "Preuzmite koncept kao čisti vektorski crtež ili sliku, a bilo koji dijagram tijeka kao sliku.",
           "links": []
@@ -1332,7 +1332,7 @@
       "summary": "Mjesec u kojem je platforma naučila dizajnirati. Jedan gumb pretvara koncept u prave stranice kroz koje možete klikati i mijenjati ih opisom onoga što želite.",
       "features": [
         {
-          "category": "Dizajn",
+          "category": "Design",
           "title": "Izrada UI dizajna",
           "description": "Jedan gumb pretvara vaš koncept u cijeli skup pravih stranica sa zajedničkim stilom i radnom navigacijom među njima.",
           "links": [
@@ -1340,7 +1340,7 @@
           ]
         },
         {
-          "category": "Dizajn",
+          "category": "Design",
           "title": "Klikajte kroz dizajn kao kroz aplikaciju",
           "description": "Otvorite dizajnirane stranice u kartici preglednika, skočite na bilo koju stranicu iz izbornika Pages i slijedite poveznice među ekranima.",
           "links": [
@@ -1348,7 +1348,7 @@
           ]
         },
         {
-          "category": "Dizajn",
+          "category": "Design",
           "title": "Promijenite stranicu opisom",
           "description": "U chatu Modify Page kažete što treba promijeniti. AI vidi stranicu kao vi i mijenja samo ono što ste tražili.",
           "links": [
@@ -1356,7 +1356,7 @@
           ]
         },
         {
-          "category": "Dizajn",
+          "category": "Design",
           "title": "Poništavanje i povijest verzija za svaku stranicu",
           "description": "Svaka promjena stranice se čuva. Vratite se na bilo koju raniju verziju jednim klikom; ništa se ne gubi.",
           "links": [
@@ -1413,7 +1413,7 @@
           "links": []
         },
         {
-          "category": "Izrada",
+          "category": "Build",
           "title": "Izrada jednim klikom",
           "description": "Gumb Build predaje vaš koncept AI agentima i vodi vas na popis zadataka kad je posao gotov.",
           "links": [
@@ -1427,7 +1427,7 @@
           "links": []
         },
         {
-          "category": "Izrada",
+          "category": "Build",
           "title": "Projekt spreman od prve minute",
           "description": "Svaki novi projekt automatski dobiva vlastitu mapu i vlastitu bazu podataka. Ništa se ne postavlja ručno.",
           "links": []

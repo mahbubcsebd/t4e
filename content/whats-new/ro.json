@@ -71,7 +71,7 @@
       "summary": "Aplicațiile ajung online la propria adresă, inclusiv cele create în alte constructoare AI. Fiecare versiune a fișierelor este păstrată, blueprintul este scris sub ochii dumneavoastră, iar codul poate fi pregătit pentru standardele post-cuantice.",
       "features": [
         {
-          "category": "Rulare",
+          "category": "Run",
           "title": "Publish App",
           "description": "Puneți o aplicație web online la propria adresă, yourname.thinkapp.ai, direct din spațiul de lucru. O scoateți offline sau o publicați din nou cu o singură apăsare ori folosiți propriul domeniu.",
           "links": [
@@ -79,7 +79,7 @@
           ]
         },
         {
-          "category": "Rulare",
+          "category": "Run",
           "title": "Aduceți-vă aplicația din Lovable, Rocket sau Emergent",
           "description": "Importați o aplicație creată într-un alt constructor AI. Platforma o recunoaște, conectează propriul dumneavoastră Supabase sau MongoDB și o pune online întreagă, inclusiv partea de server.",
           "links": [
@@ -87,7 +87,7 @@
           ]
         },
         {
-          "category": "Construire",
+          "category": "Build",
           "title": "Fiecare versiune a fișierelor este păstrată",
           "description": "O versiune se salvează automat după munca agenților și după fiecare publicare. Deschideți Versions și reveniți la oricare dintre ele; ce aveți acum este păstrat mai întâi.",
           "links": [
@@ -95,7 +95,7 @@
           ]
         },
         {
-          "category": "Securitate",
+          "category": "Security",
           "title": "Migrarea securității post-cuantice",
           "description": "Găsiți fiecare utilizare a criptării din cod pe care o sparge un computer cuantic, vedeți ce o înlocuiește conform NIST sau CNSA 2.0 și lăsați agenții să modifice codul, cu motivul fiecărei modificări.",
           "links": [
@@ -103,7 +103,7 @@
           ]
         },
         {
-          "category": "Planificare",
+          "category": "Plan",
           "title": "Blueprint din cod, pe trei niveluri",
           "description": "Alegeți Quick, Detailed sau Deep înainte ca un cod existent să fie transformat în blueprint. În Deep, fiecare element este verificat față de cod și corectat.",
           "links": [
@@ -112,7 +112,7 @@
           ]
         },
         {
-          "category": "Planificare",
+          "category": "Plan",
           "title": "Urmăriți cum se scrie blueprintul",
           "description": "O vizualizare live arată pe nume fiecare ecran, flux și regulă pe măsură ce sunt scrise. Pentru o modificare prin chat, arată ce se adaugă, ce se schimbă și ce se elimină.",
           "links": [
@@ -120,7 +120,7 @@
           ]
         },
         {
-          "category": "Planificare",
+          "category": "Plan",
           "title": "Meniurile din blueprint",
           "description": "Meniurile aplicației dumneavoastră apar pe canvas, împreună cu ecranele pe care le deschid. Codul importat își aduce meniurile reale, iar construirea UI le urmează întocmai.",
           "links": [
@@ -128,7 +128,7 @@
           ]
         },
         {
-          "category": "Construire",
+          "category": "Build",
           "title": "Instrumente pentru branch-uri: DEV, UAT, PROD",
           "description": "Schimbați branch-ul unui proiect dintr-o singură acțiune și mutați modificările dintr-un branch în altul, cu previzualizare mai întâi. Branch-urile protejate cer confirmare înainte de orice.",
           "links": [
@@ -136,7 +136,7 @@
           ]
         },
         {
-          "category": "Planificare",
+          "category": "Plan",
           "title": "Planul proiectului",
           "description": "Blueprintul devine un plan pe tabloul de sarcini: o sarcină pentru fiecare fază, o sarcină pentru fiecare element și subsarcini detaliate pentru prima fază. Un document de plan este gata de tipărit.",
           "links": [
@@ -144,7 +144,7 @@
           ]
         },
         {
-          "category": "Planificare",
+          "category": "Plan",
           "title": "Cerințe verificate față de cod",
           "description": "Requirements Gap Analysis caută acum fiecare cerință și în cod, cu fișiere și linii drept dovadă. Vedeți ce s-a cerut, ce este planificat și ce este construit cu adevărat.",
           "links": [
@@ -188,7 +188,7 @@
       "summary": "Instrumente pentru verificarea și protejarea muncii: vedeți cât din plan se află cu adevărat în cod, comparați planul cu ce s-a cerut, înghețați un design agreat și partajați o previzualizare pe care se poate face clic.",
       "features": [
         {
-          "category": "Construire",
+          "category": "Build",
           "title": "Gap Analysis",
           "description": "Cât din plan se află cu adevărat în cod? Fiecare element de concept primește un procent, ce este construit, ce lipsește și codul drept dovadă.",
           "links": [
@@ -196,7 +196,7 @@
           ]
         },
         {
-          "category": "Construire",
+          "category": "Build",
           "title": "De la constatări la sarcini",
           "description": "Rulați analiza pentru o fază sau o sarcină, transformați ce lipsește în sarcini și comparați înainte și acum după o corecție.",
           "links": [
@@ -204,7 +204,7 @@
           ]
         },
         {
-          "category": "Planificare",
+          "category": "Plan",
           "title": "Requirements Gap Analysis",
           "description": "Adăugați documentele de cerințe și comparați-le cu blueprintul. Primiți două liste: ce s-a cerut și lipsește, și ce s-a adăugat fără să fi cerut cineva.",
           "links": [
@@ -220,7 +220,7 @@
           ]
         },
         {
-          "category": "Planificare",
+          "category": "Plan",
           "title": "Lock Design",
           "description": "Înghețați conceptul, ecranele UI și cerințele. Nimeni și nimic nu le schimbă până nu deblocați: nici un coleg, nici un AI.",
           "links": []
@@ -235,7 +235,7 @@
           ]
         },
         {
-          "category": "Partajare",
+          "category": "Share",
           "title": "Link de previzualizare interactivă",
           "description": "Partajați o previzualizare pe tot ecranul, cu clic, doar a ecranelor. Butoanele și navigarea funcționează; nu se afișează nimic altceva.",
           "links": [
@@ -243,7 +243,7 @@
           ]
         },
         {
-          "category": "Echipă",
+          "category": "Team",
           "title": "Company Agent Skills",
           "description": "Scrieți o singură dată instrucțiunile permanente ale companiei. Fiecare agent le urmează în fiecare proiect.",
           "links": [
@@ -251,7 +251,7 @@
           ]
         },
         {
-          "category": "Conectare",
+          "category": "Connect",
           "title": "Mai mult din instrumentul de programare",
           "description": "Editați conceptul element cu element, rulați întregul tablou de sarcini și porniți un Gap Analysis din Claude Code, Cursor sau Codex.",
           "links": [
@@ -259,7 +259,7 @@
           ]
         },
         {
-          "category": "Partajare",
+          "category": "Share",
           "title": "Exportul păstrează întregul design",
           "description": "Un fișier .thinkp include acum stiluri, meniuri, imagini și documente și poate fi importat ca proiect nou.",
           "links": [
@@ -267,7 +267,7 @@
           ]
         },
         {
-          "category": "Echipă",
+          "category": "Team",
           "title": "Nouă roluri de echipă valabile peste tot",
           "description": "De la Administrator la Viewer: un rol decide acum ce poate face cu adevărat o persoană, în spațiul de lucru, în Developer Mode, prin Sidekick și dintr-un instrument de programare. Fiecare echipă vede doar proiectele proprii.",
           "links": [
@@ -275,7 +275,7 @@
           ]
         },
         {
-          "category": "Construire",
+          "category": "Build",
           "title": "Alegeți branch-ul; Commit nu pierde niciodată munca",
           "description": "Alegeți branch-ul pe care lucrează un proiect sau creați unul nou. Update și Commit păstrează în siguranță munca necomisă, chiar și când repository-ul a avansat între timp.",
           "links": [
@@ -324,7 +324,7 @@
       "summary": "Instrumentul de programare AI poate construi și rula o aplicație în cloudul Think4Ever, aplicația acoperă aproape tot ce face web-ul, iar rapoartele arată ca documente de business pregătite.",
       "features": [
         {
-          "category": "Conectare",
+          "category": "Connect",
           "title": "Construiți și rulați din instrumentul de programare",
           "description": "Claude Code, Cursor sau Codex pot scrie fișiere, instala pachete, porni aplicația, citi jurnalele ei și o pot publica în cloudul Think4Ever.",
           "links": [
@@ -335,7 +335,7 @@
           ]
         },
         {
-          "category": "Conectare",
+          "category": "Connect",
           "title": "Public API 1.0",
           "description": "API-ul acoperă acum aproape întregul spațiu de lucru: import de cod, controlul versiunilor, documente, discuții, linkuri de partajare și altele.",
           "links": [
@@ -351,7 +351,7 @@
           ]
         },
         {
-          "category": "Aplicație",
+          "category": "App",
           "title": "Aplicația devine un client complet",
           "description": "Versiunea 1.0.1 acoperă aproape tot ce face spațiul de lucru web, în opt limbi, cu un program de instalare pentru Windows.",
           "links": [
@@ -359,7 +359,7 @@
           ]
         },
         {
-          "category": "Echipă",
+          "category": "Team",
           "title": "O primire potrivită pentru membrii noi ai echipei",
           "description": "Un membru nou primește un e-mail de bun venit și își alege singur parola la prima autentificare. Datele, rolurile și accesul la proiecte se stabilesc într-un singur pas.",
           "links": [
@@ -368,7 +368,7 @@
           ]
         },
         {
-          "category": "Cont",
+          "category": "Account",
           "title": "Începeți de la „Ce doriți să construiți?”",
           "description": "Alegeți-vă traseul pe prima pagină. Răspunsul dumneavoastră merge mai departe prin înscriere, iar spațiul de lucru se deschide la acel pas.",
           "links": [
@@ -376,7 +376,7 @@
           ]
         },
         {
-          "category": "Cont",
+          "category": "Account",
           "title": "Autentificare cu un cod primit pe e-mail",
           "description": "Nu este nevoie de parolă: un cod din șase cifre vă autentifică. Regulile pentru parole sunt și ele mai simple.",
           "links": []
@@ -419,7 +419,7 @@
       "marker": "Ați fost ultima dată aici acum trei luni? Tot ce este deasupra acestei linii este nou pentru dumneavoastră.",
       "features": [
         {
-          "category": "Spațiu de lucru",
+          "category": "Workspace",
           "title": "Opt limbi",
           "description": "Engleză, spaniolă, portugheză, franceză, germană, hindi, olandeză și arabă, cu aspect de la dreapta la stânga. O singură alegere vă urmărește peste tot.",
           "links": [
@@ -435,7 +435,7 @@
           ]
         },
         {
-          "category": "Construire",
+          "category": "Build",
           "title": "Securizare pentru producție",
           "description": "O revizuire de lansare a codului dumneavoastră: 39 de verificări în 9 domenii, un scor și o notă de la A la E, cu dovezi și o corecție recomandată pentru fiecare verificare.",
           "links": [
@@ -445,7 +445,7 @@
           ]
         },
         {
-          "category": "Construire",
+          "category": "Build",
           "title": "Corectați constatările dintr-un singur clic",
           "description": "Predați constatările agenților Think4Ever sau copiați o cerere de corecție gata făcută pentru Claude Code, Cursor sau Codex. Descărcați revizuirea ca PDF.",
           "links": [
@@ -453,7 +453,7 @@
           ]
         },
         {
-          "category": "Construire",
+          "category": "Build",
           "title": "Codul importat este înțeles mai bine",
           "description": "Tehnologia este detectată din codul dumneavoastră. Proiectele React, Next.js, Remix, Supabase și Firebase sunt descrise corect.",
           "links": [
@@ -506,7 +506,7 @@
       "summary": "Un asistent de pornire, un tablou „Ce urmează?”, linkuri de partajare pentru propriii clienți, fișiere PDF și Word reale și construiri care se opresc în loc să eșueze.",
       "features": [
         {
-          "category": "Spațiu de lucru",
+          "category": "Workspace",
           "title": "Asistent de pornire",
           "description": "Un proiect nou pune o singură întrebare: analizați cod existent sau proiectați pornind de la o idee. Apoi vă duce acolo.",
           "links": [
@@ -514,13 +514,13 @@
           ]
         },
         {
-          "category": "Spațiu de lucru",
+          "category": "Workspace",
           "title": "Tabloul „Ce urmează?”",
           "description": "Cinci pași de la concept la o aplicație funcțională, fiecare marcat ca finalizat, în curs sau gata. Faceți clic pe un pas pentru a-l începe.",
           "links": []
         },
         {
-          "category": "Partajare",
+          "category": "Share",
           "title": "View & Share",
           "description": "Partajați prin link o vizualizare curată, doar pentru citire, a proiectului, pentru persoane fără cont. Alegeți secțiunile și data de expirare.",
           "links": [
@@ -528,7 +528,7 @@
           ]
         },
         {
-          "category": "Partajare",
+          "category": "Share",
           "title": "Fișiere PDF și Word reale",
           "description": "Exportați documentele de cerințe și Arhitectura funcțională ca .pdf și .docx, iar textul cerințelor în cinci formate.",
           "links": [
@@ -536,7 +536,7 @@
           ]
         },
         {
-          "category": "Construire",
+          "category": "Build",
           "title": "Construiri care se opresc în loc să eșueze",
           "description": "Construirea unei aplicații dintr-un design este mult mai rapidă, iar un pas care eșuează oprește planul, ca să îl puteți relua.",
           "links": [
@@ -544,7 +544,7 @@
           ]
         },
         {
-          "category": "Construire",
+          "category": "Build",
           "title": "Scanarea calității codului",
           "description": "Scanați proiectul pentru bug-uri, vulnerabilități și code smells, cu severitate și timp de remediere. Trimiteți constatările agenților pentru corectare.",
           "links": [
@@ -552,7 +552,7 @@
           ]
         },
         {
-          "category": "Construire",
+          "category": "Build",
           "title": "Harta arhitecturii aplicației",
           "description": "O hartă interactivă a unui codebase existent: părțile lui, componentele din interior și relațiile dintre ele.",
           "links": [
@@ -629,7 +629,7 @@
           ]
         },
         {
-          "category": "Planificare",
+          "category": "Plan",
           "title": "Faze (Roadmap)",
           "description": "Împărțiți un concept în faze denumite, filtrați canvasul după fază și construiți câte o fază pe rând.",
           "links": [
@@ -637,7 +637,7 @@
           ]
         },
         {
-          "category": "Construire",
+          "category": "Build",
           "title": "Construiți cu noi sau cu propriul instrument",
           "description": "Apăsați Build și alegeți: agenții Think4Ever sau Claude Code, Cursor, Codex și alte șase instrumente care citesc direct designul dumneavoastră.",
           "links": [
@@ -729,7 +729,7 @@
           ]
         },
         {
-          "category": "Conectare",
+          "category": "Connect",
           "title": "Planul dumneavoastră în Claude Code, Cursor și Codex",
           "description": "Instrumentele de programare AI se conectează prin MCP și lucrează pornind de la același concept, aceleași designuri și aceleași sarcini. Ghiduri de configurare pentru nouă instrumente.",
           "links": [
@@ -739,7 +739,7 @@
           ]
         },
         {
-          "category": "Conectare",
+          "category": "Connect",
           "title": "Public API",
           "description": "Un API documentat, cu token-uri de acces pe care le creați, le limitați și le revocați singur, și o consolă pentru a încerca apeluri.",
           "links": [
@@ -747,7 +747,7 @@
           ]
         },
         {
-          "category": "Planificare",
+          "category": "Plan",
           "title": "Unsprezece straturi de concept",
           "description": "Patru straturi noi: API Endpoints, State & Lifecycle, Events & Jobs, Environment & Config. Planul acoperă acum întregul produs.",
           "links": [
@@ -755,7 +755,7 @@
           ]
         },
         {
-          "category": "Aplicație",
+          "category": "App",
           "title": "Aplicația Think4Ever pentru Windows și Android",
           "description": "Proiecte, canvasul conceptului, cerințe, previzualizări UI, Sidekick și un spațiu de lucru pentru dezvoltatori, într-o aplicație nativă.",
           "links": [
@@ -763,13 +763,13 @@
           ]
         },
         {
-          "category": "Spațiu de lucru",
+          "category": "Workspace",
           "title": "Aspect nou, temă întunecată",
           "description": "Meniuri sus, Sidekick fixat în stânga pe fiecare pagină și o temă întunecată cu comutator luminos/întunecat.",
           "links": []
         },
         {
-          "category": "Conectare",
+          "category": "Connect",
           "title": "Zece conectori",
           "description": "Jira, Confluence, Figma, GitHub, Slack, Notion, Linear, Sentry, Google Drive și OneDrive. Atașați elemente la chat sau lăsați AI-ul să le caute.",
           "links": [
@@ -822,7 +822,7 @@
       "summary": "Luna în care produsul a devenit un singur instrument conectat: planificați proiectul, treceți la cod, lăsați agenții să-l construiască pas cu pas, rulați-l și partajați un link public.",
       "features": [
         {
-          "category": "Construire",
+          "category": "Build",
           "title": "Developer Mode intră în spațiul de lucru",
           "description": "O singură autentificare, două vizualizări ale aceluiași proiect. Treceți de la design la cod: chat de programare AI, editor de fișiere, terminal, bază de date și un browser pentru aplicația care rulează.",
           "links": [
@@ -830,7 +830,7 @@
           ]
         },
         {
-          "category": "Construire",
+          "category": "Build",
           "title": "Obiective cu un plan pe care îl aprobați",
           "description": "Descrieți ce doriți. Agenții redactează un plan pas cu pas; îl revizuiți, debifați pașii și porniți. Puteți sări peste, pune pe pauză sau anula oricând.",
           "links": [
@@ -838,13 +838,13 @@
           ]
         },
         {
-          "category": "Construire",
+          "category": "Build",
           "title": "Construiți din designul dumneavoastră",
           "description": "„From Design” compară codul cu conceptul și designurile UI și planifică munca necesară pentru a închide decalajul.",
           "links": []
         },
         {
-          "category": "Construire",
+          "category": "Build",
           "title": "Rulați aplicația și partajați un link public",
           "description": "Aplicația rulează în spațiul de lucru. Un singur comutator îi dă o adresă publică pe care o poate deschide oricine.",
           "links": [
@@ -853,13 +853,13 @@
           ]
         },
         {
-          "category": "Planificare",
+          "category": "Plan",
           "title": "Biblioteca Solution Designs",
           "description": "299 de puncte de plecare gata făcute în 10 industrii. Căutați, previzualizați și aplicați unul dintr-un clic: ecrane, fluxuri, date, roluri și reguli incluse.",
           "links": []
         },
         {
-          "category": "Conectare",
+          "category": "Connect",
           "title": "Extensia VS Code",
           "description": "Editați fișierele proiectului în VS Code, păstrați un folder local sincronizat în ambele sensuri, discutați cu agenții și trimiteți-le înapoi erorile din terminal.",
           "links": [
@@ -867,7 +867,7 @@
           ]
         },
         {
-          "category": "Spațiu de lucru",
+          "category": "Workspace",
           "title": "Începeți cu „Ce doriți să construiți?”",
           "description": "Descrieți ideea cu cuvintele dumneavoastră, atașați fișiere sau importați cod existent din GitHub, dintr-un ZIP sau din repository-ul dumneavoastră.",
           "links": [
@@ -876,7 +876,7 @@
           ]
         },
         {
-          "category": "Echipă",
+          "category": "Team",
           "title": "Utilizatori ai companiei, cu roluri",
           "description": "Adăugați membri ai echipei, dați-le roluri și decideți pentru fiecare proiect cine are acces. Fiecare membru vede doar ce permite rolul lui.",
           "links": [
@@ -924,7 +924,7 @@
       "summary": "Spațiul de lucru a crescut de la „planificați și construiți” într-un loc în care o echipă poate și conduce proiectul: probleme, bază de cunoștințe, formulare de feedback și o conexiune Jira.",
       "features": [
         {
-          "category": "Echipă",
+          "category": "Team",
           "title": "Issue tracker",
           "description": "Raportați și urmăriți bug-uri, funcții și sarcini în proiect: vizualizări de listă, tablou și rezumat, filtre, comentarii și atașamente.",
           "links": [
@@ -932,7 +932,7 @@
           ]
         },
         {
-          "category": "Echipă",
+          "category": "Team",
           "title": "Baza de cunoștințe",
           "description": "Un wiki pentru fiecare proiect, cu editor pe blocuri, salvare automată, istoric de versiuni, șabloane, etichete și export Markdown.",
           "links": [
@@ -940,7 +940,7 @@
           ]
         },
         {
-          "category": "Partajare",
+          "category": "Share",
           "title": "Formulare de feedback prin link public",
           "description": "Creați un sondaj, un chestionar sau un formular de feedback și partajați-l prin link. Oamenii răspund fără cont; rezultatele pot fi exportate în CSV.",
           "links": [
@@ -948,7 +948,7 @@
           ]
         },
         {
-          "category": "Planificare",
+          "category": "Plan",
           "title": "Începeți un concept din documentele dumneavoastră",
           "description": "Atașați cerințe, specificații sau notițe. AI-ul scrie cerințele pe baza lor sau construiește întregul concept.",
           "links": [
@@ -962,7 +962,7 @@
           "links": []
         },
         {
-          "category": "Conectare",
+          "category": "Connect",
           "title": "Conexiune Jira",
           "description": "Conectați un proiect Jira și aduceți problemele lui în issue tracker-ul platformei, cu starea și prioritatea corelate.",
           "links": [
@@ -978,7 +978,7 @@
           ]
         },
         {
-          "category": "Echipă",
+          "category": "Team",
           "title": "Comentarii și mențiuni într-un singur loc",
           "description": "Toate firele de comentarii, mențiunile @ și fiecare link de partajare activ sunt adunate pe o singură pagină.",
           "links": [
@@ -1007,7 +1007,7 @@
       "summary": "Cerințe care țin planul la zi, un istoric prin care puteți reveni pas cu pas, instrumente de design pentru fiecare element și primul portal de cont.",
       "features": [
         {
-          "category": "Planificare",
+          "category": "Plan",
           "title": "Cerințe care actualizează planul",
           "description": "Editați cerințele, iar AI-ul propune modificările corespunzătoare ale conceptului, fiecare cu un motiv. Bifați-le pe cele dorite și aplicați.",
           "links": [
@@ -1015,7 +1015,7 @@
           ]
         },
         {
-          "category": "Planificare",
+          "category": "Plan",
           "title": "Istoricul modificărilor cu revenire dintr-un clic",
           "description": "Fiecare modificare a conceptului făcută de AI este listată cu ora și descrierea. Un clic readuce conceptul la starea de dinaintea acelei modificări.",
           "links": [
@@ -1047,7 +1047,7 @@
           ]
         },
         {
-          "category": "Construire",
+          "category": "Build",
           "title": "Editor de cod și încărcare ZIP",
           "description": "Deschideți orice fișier sursă într-un editor integrat și aduceți un codebase existent ca ZIP de până la 500 MB.",
           "links": [
@@ -1055,7 +1055,7 @@
           ]
         },
         {
-          "category": "Cont",
+          "category": "Account",
           "title": "Portalul contului",
           "description": "Vă înscrieți o singură dată și intrați în spațiul de lucru dintr-un clic, deja autentificat. Profilul, setările și suportul se găsesc tot acolo.",
           "links": [
@@ -1063,7 +1063,7 @@
           ]
         },
         {
-          "category": "Planificare",
+          "category": "Plan",
           "title": "Căutare în tot conceptul",
           "description": "O singură casetă de căutare găsește ecrane, fluxuri, obiecte de date, roluri, integrări și reguli și sare la rezultat.",
           "links": [
@@ -1105,7 +1105,7 @@
       "summary": "Conceptul a crescut de la simple ecrane la o imagine completă a produsului, iar totul s-a mutat într-un singur spațiu de lucru al proiectului.",
       "features": [
         {
-          "category": "Planificare",
+          "category": "Plan",
           "title": "Un concept cu șase straturi",
           "description": "Pe lângă ecrane: Business Flows, Data Objects, Roles & Permissions, Integrations și Business Rules. Sidekick construiește și editează toate cele șase.",
           "links": [
@@ -1113,7 +1113,7 @@
           ]
         },
         {
-          "category": "Spațiu de lucru",
+          "category": "Workspace",
           "title": "Noul Project Workspace",
           "description": "Un singur meniu pentru tot ce ține de un proiect: straturile conceptului, designuri UI, diagrame, documente, sarcini, baza de date, codul sursă și controlul versiunilor.",
           "links": [
@@ -1121,7 +1121,7 @@
           ]
         },
         {
-          "category": "Planificare",
+          "category": "Plan",
           "title": "Aduceți-vă codul existent",
           "description": "Indicați platformei un codebase, iar ea scrie conceptul pornind de la cod, cu o fereastră de progres live.",
           "links": [
@@ -1131,7 +1131,7 @@
           ]
         },
         {
-          "category": "Planificare",
+          "category": "Plan",
           "title": "Vedeți conceptul prin ochii unui singur rol",
           "description": "Alegeți un rol, iar ecranele la care are acces sunt evidențiate. Fiecare ecran listează cine are acces.",
           "links": [
@@ -1147,7 +1147,7 @@
           ]
         },
         {
-          "category": "Echipă",
+          "category": "Team",
           "title": "Utilizatori, grupuri și permisiuni",
           "description": "Adăugați utilizatori în echipă, puneți-i în grupuri gata făcute și decideți ce poate face fiecare grup. Interfața ascunde ce nu poate folosi un utilizator.",
           "links": [
@@ -1163,7 +1163,7 @@
           ]
         },
         {
-          "category": "Construire",
+          "category": "Build",
           "title": "Planificare mai bună a construirii și control al sarcinilor",
           "description": "Construirile mai mari sunt planificate pe etape, Cancel oprește cu adevărat o sarcină, iar lista de sarcini are filtre, anulare în masă și stare live.",
           "links": [
@@ -1192,7 +1192,7 @@
       "summary": "Două decizii pe care AI-ul le lua singur au devenit ale dumneavoastră: cu ce este construit produsul și cum arată.",
       "features": [
         {
-          "category": "Construire",
+          "category": "Build",
           "title": "Technology Stack",
           "description": "Alegeți backendul, baza de date și front-endul din liste lungi. Fiecare agent și fiecare document urmează apoi alegerea dumneavoastră.",
           "links": [
@@ -1216,7 +1216,7 @@
           ]
         },
         {
-          "category": "Construire",
+          "category": "Build",
           "title": "Commit-uri Git mai fiabile",
           "description": "Commit-ul funcționează acum pe un folder nou, alege branch-ul potrivit și preia mai întâi ultimele modificări.",
           "links": [
@@ -1243,7 +1243,7 @@
       "marker": "Ați fost ultima dată aici acum un an? Tot ce este deasupra acestei linii este nou pentru dumneavoastră.",
       "features": [
         {
-          "category": "Construire",
+          "category": "Build",
           "title": "Version Control",
           "description": "Conectați un proiect la GitHub, GitLab, Git simplu sau SVN. Faceți commit, update și citiți jurnalul complet al fiecărei operații.",
           "links": [
@@ -1251,7 +1251,7 @@
           ]
         },
         {
-          "category": "Construire",
+          "category": "Build",
           "title": "Developer Agent își face singur commit-urile",
           "description": "După o sarcină de programare reușită, agentul face commit modificărilor în repository-ul dumneavoastră, cu propria explicație drept mesaj.",
           "links": [
@@ -1259,7 +1259,7 @@
           ]
         },
         {
-          "category": "Partajare",
+          "category": "Share",
           "title": "Documente scrise pornind de la concept",
           "description": "Concept Summary, Functional Specification, Technical Specification și Database Design Document, fiecare cu pagină de gardă și cuprins.",
           "links": [
@@ -1268,7 +1268,7 @@
           ]
         },
         {
-          "category": "Partajare",
+          "category": "Share",
           "title": "Export ca SVG și PNG",
           "description": "Descărcați conceptul ca desen vectorial curat sau ca imagine și orice diagramă de flux ca imagine.",
           "links": []
@@ -1292,7 +1292,7 @@
       "summary": "Platforma vă ajută acum să aflați ce vă doriți de fapt înainte de a se desena ceva.",
       "features": [
         {
-          "category": "Planificare",
+          "category": "Plan",
           "title": "Analyze Requirements",
           "description": "Descrieți o idee aproximativă. AI-ul pune întrebări de clarificare, cu opțiunea „Let AI decide”, și transformă răspunsurile dumneavoastră în cerințe scrise și într-un concept.",
           "links": [
@@ -1301,7 +1301,7 @@
           ]
         },
         {
-          "category": "Planificare",
+          "category": "Plan",
           "title": "Cerințele rămân alături de concept",
           "description": "Fiecare concept poartă o descriere scrisă a ceea ce ar trebui să facă sistemul. O puteți citi, edita și salva oricând.",
           "links": [
@@ -1309,7 +1309,7 @@
           ]
         },
         {
-          "category": "Planificare",
+          "category": "Plan",
           "title": "Elementele Card și Chart",
           "description": "Ecranele dintr-un concept pot conține acum carduri și grafice, iar AI-ul le folosește când se potrivesc.",
           "links": []
@@ -1364,7 +1364,7 @@
           ]
         },
         {
-          "category": "Planificare",
+          "category": "Plan",
           "title": "Diagrame de arhitectură dintr-un singur concept",
           "description": "Un singur buton desenează un set complet de diagrame din concept: fluxul utilizatorului, fluxul datelor, schema bazei de date, secvență, implementare, securitate și altele.",
           "links": [
@@ -1413,7 +1413,7 @@
           "links": []
         },
         {
-          "category": "Construire",
+          "category": "Build",
           "title": "One-click Build",
           "description": "Un buton Build predă conceptul agenților AI și vă duce la lista de sarcini când munca este terminată.",
           "links": [
@@ -1427,7 +1427,7 @@
           "links": []
         },
         {
-          "category": "Construire",
+          "category": "Build",
           "title": "Un proiect gata din primul minut",
           "description": "Fiecare proiect nou primește automat propriul folder și propria bază de date. Nimic de configurat manual.",
           "links": []

@@ -6,6 +6,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { pathToFileURL } from "node:url";
 import { LOCALES, DEFAULT_LANG, isEnabledLang } from "../lib/i18n/config.js";
+import { WHATS_NEW_CATEGORIES } from "../lib/whatsNewCategories.js";
 import {
   compareMarkdown,
   compareTree,
@@ -105,10 +106,22 @@ async function checkSeoLengths(lang) {
   ];
 }
 
+// Filters match on the English category code, so a translated code empties the filter (M42).
+function checkWhatsNewCategories(lang) {
+  const rel = `content/whats-new/${lang}.json`;
+  if (!exists(rel)) return [];
+  return (readJson(rel).months || []).flatMap((month) =>
+    (month.features || [])
+      .filter((feature) => !WHATS_NEW_CATEGORIES.includes(feature.category))
+      .map((feature) => `${rel}: category "${feature.category}" is not a code from lib/whatsNewCategories.js (keep it English)`),
+  );
+}
+
 async function checkLanguage(lang) {
   return [
     ...checkJsonFile("dictionaries", lang),
     ...checkJsonFile("content/whats-new", lang),
+    ...checkWhatsNewCategories(lang),
     ...(await checkCopyModule("lib/i18n/customers", lang)),
     ...(await checkCopyModule("lib/i18n/showcase", lang)),
     ...(await checkShowcaseApps(lang)),

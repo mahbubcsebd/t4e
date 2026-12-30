@@ -13,18 +13,19 @@ const HASH_SCROLL_DELAY_MS = 0;
 const SITE_HEADER_HEIGHT_PX = 64;
 const RESULTS_GAP_PX = 16;
 
-function searchableText(feature) {
-  return `${feature.title} ${feature.description} ${feature.category}`.toLowerCase();
+// Category is an English code; the reader searches the translated label as well.
+function searchableText(feature, categoryLabel) {
+  return `${feature.title} ${feature.description} ${feature.category} ${categoryLabel(feature.category)}`.toLowerCase();
 }
 
-function filterMonths(months, category, query) {
+function filterMonths(months, category, query, categoryLabel) {
   const isFiltered = category !== ALL || query !== "";
   const visible = months
     .map((month) => ({
       ...month,
       features: month.features.filter(
         (feature) =>
-          (category === ALL || feature.category === category) && searchableText(feature).includes(query),
+          (category === ALL || feature.category === category) && searchableText(feature, categoryLabel).includes(query),
       ),
       also: category === ALL ? month.also.filter((item) => item.text.toLowerCase().includes(query)) : [],
     }))
@@ -81,7 +82,11 @@ export default function WhatsNewExplorer({ months, total }) {
     return counts;
   }, [months]);
 
-  const { visible, isFiltered } = useMemo(() => filterMonths(months, category, query), [months, category, query]);
+  const categoryLabel = useCallback((code) => t(`whatsNewPage.categories.${code}`, code), [t]);
+  const { visible, isFiltered } = useMemo(
+    () => filterMonths(months, category, query, categoryLabel),
+    [months, category, query, categoryLabel],
+  );
   const hasResults = visible.length > 0;
 
   const resultCount = useMemo(
