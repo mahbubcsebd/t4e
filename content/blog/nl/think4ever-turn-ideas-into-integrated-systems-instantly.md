@@ -124,7 +124,7 @@ image: "/images/blog/ideas-integrated-systems-thumbnail.jpg"
 <figcaption class="text-center text-sm text-gray-400 mt-3 italic">Fig. 5: Applicatie-interface</figcaption>
 </figure>
 
-<p><strong>3. Resultaat:</strong> Een productieklare frontend en backend voor de verzekeraar, opgeleverd met 10× hogere snelheid waarbij de architectuur de enige bron van waarheid vormt.</p>
+<p><strong>3. Resultaat:</strong> Een productieklare front-end en back-end voor een verzekeraar, sneller opgeleverd, met de architectuur als bron van waarheid.</p>
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">

@@ -137,7 +137,7 @@
       },
       "harden": {
         "title": "MI-vel épített alkalmazások megerősítése",
-        "text": "Kilenc ellenőrzés a biztonságon túl: megbízhatóság, teljesítmény, tesztelés és más."
+        "text": "39 ellenőrzés kilenc területen: biztonság, megbízhatóság, teljesítmény, tesztelés és más."
       }
     },
     "context": {
@@ -1535,7 +1535,7 @@
   },
   "layout": {
     "metaTitle": "Think4Ever: specifikációvezérelt AI-fejlesztés",
-    "metaDesc": "Írj le egy ötletet, vagy hozd a kódodat. A Think4Ever a tervezéssel induló, specifikációvezérelt MI-alkalmazásépítő: vibe coding, rendesen.",
+    "metaDesc": "Írj le egy ötletet, vagy hozd a kódodat. A Think4Ever a tervezéssel induló, specifikációvezérelt MI-platform: vibe coding, rendesen.",
     "breadcrumbHome": "Főoldal"
   },
   "notFoundPage": {

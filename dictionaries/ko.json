@@ -137,7 +137,7 @@
       },
       "harden": {
         "title": "AI로 만든 앱 강화",
-        "text": "보안을 넘어서는 9가지 검사: 안정성, 성능, 테스트 등."
+        "text": "9개 영역에 걸친 39가지 검사: 보안, 안정성, 성능, 테스트 등."
       }
     },
     "context": {
@@ -1535,7 +1535,7 @@
   },
   "layout": {
     "metaTitle": "Think4Ever: 명세 기반 AI 개발 및 살아 있는 코드베이스 지도",
-    "metaDesc": "아이디어를 설명하거나 코드를 가져오세요. Think4Ever는 설계를 먼저 하고 명세로 움직이는 AI 앱 빌더입니다. vibe coding을 제대로. 무료 플랜, 카드 불필요.",
+    "metaDesc": "아이디어를 설명하거나 코드를 가져오세요. Think4Ever는 설계를 먼저 하고 명세로 움직이는 AI 플랫폼입니다. vibe coding을 제대로. 무료 플랜, 카드 불필요.",
     "breadcrumbHome": "홈"
   },
   "notFoundPage": {

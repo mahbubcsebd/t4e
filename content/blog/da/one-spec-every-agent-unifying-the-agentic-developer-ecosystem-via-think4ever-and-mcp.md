@@ -144,7 +144,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 <div class="h-px bg-gray-100 my-8"></div>
 
 <section>
-<h2 class="text-2xl font-bold text-gray-900 mb-4">Sessionslogfiler: Virkelighedsnære multi-klient-kald</h2>
+<h2 class="text-2xl font-bold text-gray-900 mb-4">Sessionslogfiler: Eksempler på multi-klient-kald</h2>
 <p>For at forstå den praktiske betydning af denne arkitektur kan du se de følgende simulerede sessionslogfiler, der viser, hvordan forskellige udviklerværktøjer kommunikerer med den underliggende Think4Ever MCP-motor for at bygge den samme applikation uden at miste kontekst:</p>
 
 <div class="space-y-6 mt-6">
@@ -312,7 +312,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 
 <section>
 <h2 class="text-2xl font-bold text-gray-900 mb-4">Konklusion</h2>
-<p>De udviklingsteams, der trives i en verden rig på agenter, er ikke dem, der genererer kode hurtigst, men dem, der vedligeholder systemarkitekturen med den højeste disciplin. Ved at samle forskelligartede udviklingsværktøjer under én entydig, maskinlæsbar specifikation forvandler Think4Ever kaosset fra fragmenteret AI-kodegenerering til en forudsigelig, deterministisk samlebåndslinje. Når du forbinder dine udviklingsklienter over MCP, er det garanteret, at uanset hvor mange agenter dit team sætter i arbejde, arbejder de alle mod nøjagtig samme mål. Kontekstbarrieren er brudt permanent: <strong>Én specifikation, hver agent.</strong></p>
+<p>De udviklingsteams, der trives i en verden rig på agenter, er ikke dem, der genererer kode hurtigst, men dem, der vedligeholder systemarkitekturen med den højeste disciplin. Ved at samle forskelligartede udviklingsværktøjer under én entydig, maskinlæsbar specifikation forvandler Think4Ever kaosset fra fragmenteret AI-kodegenerering til en forudsigelig, deterministisk samlebåndslinje. Når du forbinder dine udviklingsklienter over MCP, holder du alle agenter, dit team sætter i arbejde, på den samme specifikation og det samme mål. Kontekstbarrieren er brudt permanent: <strong>Én specifikation, hver agent.</strong></p>
 </section>
 
 <div class="h-px bg-gray-100 my-8"></div>

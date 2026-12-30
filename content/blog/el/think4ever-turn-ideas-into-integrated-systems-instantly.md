@@ -126,7 +126,7 @@ image: "/images/blog/ideas-integrated-systems-thumbnail.jpg"
 <figcaption class="text-center text-sm text-gray-400 mt-3 italic">Εικ. 5: Διεπαφή εφαρμογής</figcaption>
 </figure>
 
-<p><strong>3. Αποτέλεσμα:</strong> Ένα front end και backend ασφαλιστικής εταιρείας έτοιμο για παραγωγή, παραδομένο με 10× ταχύτητα, όπου η αρχιτεκτονική είναι η πηγή αλήθειας.</p>
+<p><strong>3. Αποτέλεσμα:</strong> Frontend και backend έτοιμα για παραγωγή για μια ασφαλιστική εταιρεία, παραδομένα ταχύτερα, με την αρχιτεκτονική ως πηγή αλήθειας.</p>
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">

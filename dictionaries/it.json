@@ -137,7 +137,7 @@
       },
       "harden": {
         "title": "Rinforza le app create con l'IA",
-        "text": "Nove controlli oltre la sicurezza: affidabilità, prestazioni, test e altro."
+        "text": "39 controlli in nove aree: sicurezza, affidabilità, prestazioni, test e altro."
       }
     },
     "context": {
@@ -1535,7 +1535,7 @@
   },
   "layout": {
     "metaTitle": "Think4Ever: sviluppo con l'IA guidato dalle specifiche",
-    "metaDesc": "Descriva un'idea o porta il suo codice. Think4Ever è il builder di app IA che parte dal design e si guida con le specifiche: vibe coding, fatto bene.",
+    "metaDesc": "Descriva un'idea o porti il suo codice. Think4Ever è la piattaforma di IA che parte dal design e si guida con le specifiche: vibe coding, fatto bene.",
     "breadcrumbHome": "Home"
   },
   "notFoundPage": {

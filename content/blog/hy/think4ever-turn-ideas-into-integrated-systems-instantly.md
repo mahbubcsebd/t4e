@@ -126,7 +126,7 @@ image: "/images/blog/ideas-integrated-systems-thumbnail.jpg"
 <figcaption class="text-center text-sm text-gray-400 mt-3 italic">Նկ. 5. Հավելվածի ինտերֆեյս</figcaption>
 </figure>
 
-<p><strong>3. Արդյունք.</strong> Production-ի պատրաստ ապահովագրական ընկերության front end և backend, մատակարարված 10× արագությամբ, որտեղ ճարտարապետությունը ճշմարտության աղբյուրն է։</p>
+<p><strong>3. Արդյունք.</strong> Արտադրության պատրաստ frontend և backend ապահովագրական ընկերության համար՝ ավելի արագ մատուցված, որտեղ ճարտարապետությունն է ճշմարտության աղբյուրը։</p>
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">

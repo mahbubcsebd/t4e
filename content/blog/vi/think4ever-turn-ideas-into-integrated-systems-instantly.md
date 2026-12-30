@@ -124,7 +124,7 @@ image: "/images/blog/ideas-integrated-systems-thumbnail.jpg"
 <figcaption class="text-center text-sm text-gray-400 mt-3 italic">Hình 5: Giao diện ứng dụng</figcaption>
 </figure>
 
-<p><strong>3. Kết quả:</strong> Hệ thống front-end và back-end sẵn sàng cho production cho doanh nghiệp bảo hiểm được bàn giao với tốc độ gấp 10×, trong đó kiến trúc đóng vai trò nguồn chân lý duy nhất.</p>
+<p><strong>3. Kết quả:</strong> Front end và backend sẵn sàng cho production của một công ty bảo hiểm, được bàn giao nhanh hơn, với kiến trúc là nguồn sự thật.</p>
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">

@@ -126,7 +126,7 @@ image: "/images/blog/ideas-integrated-systems-thumbnail.jpg"
 <figcaption class="text-center text-sm text-gray-400 mt-3 italic">Рис. 5: интерфейс приложения</figcaption>
 </figure>
 
-<p><strong>3. Результат:</strong> готовые к продакшену фронтенд и бэкенд страховой компании, поставленные с десятикратной скоростью, где источником истины служит архитектура.</p>
+<p><strong>3. Результат:</strong> Готовые к продакшену фронтенд и бэкенд для страховой компании, созданные быстрее, где архитектура — источник истины.</p>
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">

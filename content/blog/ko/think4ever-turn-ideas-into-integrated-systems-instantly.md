@@ -124,7 +124,7 @@ image: "/images/blog/ideas-integrated-systems-thumbnail.jpg"
 <figcaption class="text-center text-sm text-gray-400 mt-3 italic">그림 5: 애플리케이션 인터페이스</figcaption>
 </figure>
 
-<p><strong>3. 결과:</strong> 아키텍처가 단일 진실 공급원 역할을 하는 가운데 프로덕션 준비 완료 상태의 보험사 프론트엔드와 백엔드를 10배의 속도로 납품했습니다.</p>
+<p><strong>3. 결과:</strong> 보험 회사를 위한 프로덕션 준비 완료 프론트엔드와 백엔드를, 아키텍처를 단일 진실 공급원으로 삼아 더 빠르게 제공.</p>
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">

@@ -137,7 +137,7 @@
       },
       "harden": {
         "title": "AI-gebouwde apps verharden",
-        "text": "Negen controles naast beveiliging: betrouwbaarheid, prestaties, testen en meer."
+        "text": "39 controles in negen gebieden: beveiliging, betrouwbaarheid, prestaties, testen en meer."
       }
     },
     "context": {
@@ -1535,7 +1535,7 @@
   },
   "layout": {
     "metaTitle": "Think4Ever: Spec-Driven AI Development en Blueprints",
-    "metaDesc": "Beschrijf een idee of breng je code mee. Think4Ever is de AI-appbouwer die eerst ontwerpt en op specificaties draait: vibe coding, maar dan goed.",
+    "metaDesc": "Beschrijf een idee of breng je code mee. Think4Ever is het AI-platform dat eerst ontwerpt en op specificaties draait: vibe coding, maar dan goed.",
     "breadcrumbHome": "Start"
   },
   "notFoundPage": {

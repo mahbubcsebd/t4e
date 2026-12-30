@@ -124,7 +124,7 @@ image: "/images/blog/ideas-integrated-systems-thumbnail.jpg"
 <figcaption class="text-center text-sm text-gray-400 mt-3 italic">図5：アプリケーションインターフェース</figcaption>
 </figure>
 
-<p><strong>3. 結果：</strong> アーキテクチャを信頼できる唯一の情報源とすることで、本番環境対応の保険会社向けフロントエンドおよびバックエンドを10倍のスピードで構築しました。</p>
+<p><strong>3. 結果：</strong> 保険会社向けの本番環境対応フロントエンドとバックエンドを、アーキテクチャを信頼できる唯一の情報源として、より速く提供。</p>
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">

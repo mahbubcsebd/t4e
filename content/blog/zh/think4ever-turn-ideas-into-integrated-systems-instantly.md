@@ -124,7 +124,7 @@ image: "/images/blog/ideas-integrated-systems-thumbnail.jpg"
 <figcaption class="text-center text-sm text-gray-400 mt-3 italic">图 5：应用界面</figcaption>
 </figure>
 
-<p><strong>3. 成果：</strong>交付了可投入生产的保险公司前端和后端，速度提升 10 倍，并以架构作为事实来源。</p>
+<p><strong>3. 成果：</strong>为一家保险公司交付的可投入生产的前端与后端，以架构为唯一事实来源，交付更快。</p>
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">

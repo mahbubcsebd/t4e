@@ -137,7 +137,7 @@
       },
       "harden": {
         "title": "Härda AI-byggda appar",
-        "text": "Nio kontroller utöver säkerhet: tillförlitlighet, prestanda, testning och mer."
+        "text": "39 kontroller inom nio områden: säkerhet, tillförlitlighet, prestanda, testning och mer."
       }
     },
     "context": {
@@ -1535,7 +1535,7 @@
   },
   "layout": {
     "metaTitle": "Think4Ever: Spec-driven AI-utveckling & kodbas-blueprints",
-    "metaDesc": "Beskriv en idé eller ta med din kod. Think4Ever är AI-appbyggaren där design kommer först och specifikationen styr: vibe coding, gjort rätt.",
+    "metaDesc": "Beskriv en idé eller ta med din kod. Think4Ever är AI-plattformen där design kommer först och specifikationen styr: vibe coding, gjort rätt.",
     "breadcrumbHome": "Hem"
   },
   "notFoundPage": {

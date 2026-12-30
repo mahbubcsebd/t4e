@@ -125,7 +125,7 @@ image: "/images/blog/ideas-integrated-systems-thumbnail.jpg"
 <figcaption class="text-center text-sm text-gray-400 mt-3 italic">Gambar 5: Antarmuka Aplikasi</figcaption>
 </figure>
 
-<p><strong>3. Hasil:</strong> Frontend dan backend perusahaan asuransi siap produksi diserahkan dengan kecepatan 10× lipat di mana arsitektur menjadi sumber kebenaran.</p>
+<p><strong>3. Hasil:</strong> Front end dan backend siap produksi untuk perusahaan asuransi, dikirim lebih cepat, dengan arsitektur sebagai sumber kebenaran.</p>
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">

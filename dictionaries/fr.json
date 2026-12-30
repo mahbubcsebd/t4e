@@ -137,7 +137,7 @@
       },
       "harden": {
         "title": "Durcir les applications créées par IA",
-        "text": "Neuf contrôles au-delà de la sécurité : fiabilité, performance, tests et plus encore."
+        "text": "39 contrôles dans neuf domaines : sécurité, fiabilité, performance, tests et plus encore."
       }
     },
     "context": {
@@ -1535,7 +1535,7 @@
   },
   "layout": {
     "metaTitle": "Think4Ever\u00A0: développement IA par spec et cartes vivantes",
-    "metaDesc": "Décrivez une idée ou apportez votre code. Think4Ever est le créateur d'applications IA qui conçoit d'abord, piloté par les spécifications. Plan gratuit.",
+    "metaDesc": "Décrivez une idée ou apportez votre code. Think4Ever est la plateforme d'IA qui conçoit d'abord, pilotée par les spécifications. Plan gratuit.",
     "breadcrumbHome": "Accueil"
   },
   "notFoundPage": {

@@ -137,7 +137,7 @@
       },
       "harden": {
         "title": "Kukuhkan aplikasi buatan AI",
-        "text": "Sembilan semakan melangkaui keselamatan: kebolehpercayaan, prestasi, ujian dan banyak lagi."
+        "text": "39 semakan dalam sembilan bidang: keselamatan, kebolehpercayaan, prestasi, ujian dan banyak lagi."
       }
     },
     "context": {
@@ -1535,7 +1535,7 @@
   },
   "layout": {
     "metaTitle": "Think4Ever: Pembangunan AI Dipacu Spesifikasi",
-    "metaDesc": "Terangkan idea atau bawa kod anda. Think4Ever ialah pembina aplikasi AI yang mengutamakan reka bentuk dan dipacu spesifikasi. Pelan percuma.",
+    "metaDesc": "Terangkan idea atau bawa kod anda. Think4Ever ialah platform AI yang mengutamakan reka bentuk dan dipacu spesifikasi. Pelan percuma.",
     "breadcrumbHome": "Utama"
   },
   "notFoundPage": {

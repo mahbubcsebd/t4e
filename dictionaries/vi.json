@@ -137,7 +137,7 @@
       },
       "harden": {
         "title": "Tăng cường ứng dụng do AI tạo",
-        "text": "Chín hạng mục kiểm tra ngoài bảo mật: độ tin cậy, hiệu năng, kiểm thử và hơn thế nữa."
+        "text": "39 hạng mục kiểm tra trong chín lĩnh vực: bảo mật, độ tin cậy, hiệu năng, kiểm thử và hơn thế nữa."
       }
     },
     "context": {
@@ -1535,7 +1535,7 @@
   },
   "layout": {
     "metaTitle": "Think4Ever: Phát triển AI theo đặc tả & Bản đồ Codebase",
-    "metaDesc": "Mô tả một ý tưởng hoặc mang code của bạn đến. Think4Ever là công cụ tạo ứng dụng AI thiết kế trước, dẫn dắt bởi đặc tả: vibe coding, làm cho đúng. Gói miễn phí.",
+    "metaDesc": "Mô tả một ý tưởng hoặc mang code của bạn đến. Think4Ever là nền tảng AI thiết kế trước, dẫn dắt bởi đặc tả: vibe coding, làm cho đúng. Gói miễn phí.",
     "breadcrumbHome": "Trang chủ"
   },
   "notFoundPage": {

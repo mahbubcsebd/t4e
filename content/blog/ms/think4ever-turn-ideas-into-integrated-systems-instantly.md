@@ -125,7 +125,7 @@ image: "/images/blog/ideas-integrated-systems-thumbnail.jpg"
 <figcaption class="text-center text-sm text-gray-400 mt-3 italic">Rajah 5: Antara Muka Aplikasi</figcaption>
 </figure>
 
-<p><strong>3. Hasil:</strong> Bahagian hadapan dan belakang syarikat insurans yang sedia untuk pengeluaran, disampaikan dengan kelajuan 10× di mana seni bina ialah sumber kebenaran.</p>
+<p><strong>3. Hasil:</strong> Front end dan backend sedia produksi untuk syarikat insurans, dihantar lebih pantas, dengan seni bina sebagai sumber kebenaran.</p>
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">

@@ -26,7 +26,7 @@ image: "/images/blog/think4ever-approach-vs-vibe-coding-thumbnail.jpg"
 <ul class="list-disc pl-5 space-y-2 mt-4">
 <li><strong>Koncept til skema:</strong> Omsætter forretningskrav til strenge domænemodeller.</li>
 <li><strong>Deterministisk blueprint-udarbejdelse:</strong> Genererer klare tekniske specifikationer, der styrer nedstrøms kodningsagenter.</li>
-<li><strong>Det strukturelle harness:</strong> Sikrer, at efterhånden som applikationen vokser, kan koden ikke "drive" væk fra kernearkitekturen eller kollapse i uoverskuelig spaghettikode.</li>
+<li><strong>Det strukturelle harness:</strong> Hjælper koden med at holde sig tro mod kernearkitekturen, efterhånden som applikationen vokser, i stedet for at "drive" væk eller kollapse i uoverskuelig spaghettikode.</li>
 </ul>
 
 <figure class="my-10">
@@ -146,11 +146,11 @@ image: "/images/blog/think4ever-approach-vs-vibe-coding-thumbnail.jpg"
 </div>
 <div class="flex flex-col gap-0.5">
 <span class="text-[9px] font-bold text-zinc-400 uppercase tracking-wider">Enkeltstående assistent-tilgang (Cursor, Lovable, Bolt)</span>
-<p class="text-[13px] text-gray-500 leading-relaxed font-normal">Reaktiv; afhængig af eksterne scannere eller menneskelige kodegennemgange efter generering.</p>
+<p class="text-[13px] text-gray-500 leading-relaxed font-normal">Tjek efter generering; afhængig af hvert værktøjs egen scanner eller af menneskelige kodegennemgange.</p>
 </div>
 <div class="flex flex-col gap-0.5">
 <span class="text-[9px] font-bold text-[#093cad] uppercase tracking-wider font-semibold">Den autonome Think4Ever-tilgang</span>
-<p class="text-[13px] font-medium leading-relaxed"><span class="text-gradient">Proaktiv; indbygget sikkerhedsanalyse er en obligatorisk gate i kompileringskredsløbet.</span></p>
+<p class="text-[13px] font-medium leading-relaxed"><span class="text-gradient">Proaktiv; sikkerhedsanalysen kører i build-løkken.</span></p>
 </div>
 </div>
 </div>
@@ -188,8 +188,8 @@ image: "/images/blog/think4ever-approach-vs-vibe-coding-thumbnail.jpg"
 </tr>
 <tr class="hover:bg-gray-50/50 transition-colors">
 <td class="p-3 md:p-5 font-bold text-gray-900 bg-gray-50/30">Sikkerhed & tillid</td>
-<td class="p-3 md:p-5 text-gray-500 whitespace-normal">Reaktiv; afhængig af eksterne scannere eller menneskelige kodegennemgange efter generering.</td>
-<td class="p-3 md:p-5 font-medium whitespace-normal"><span class="text-gradient">Proaktiv; indbygget sikkerhedsanalyse er en obligatorisk gate i kompileringskredsløbet.</span></td>
+<td class="p-3 md:p-5 text-gray-500 whitespace-normal">Tjek efter generering; afhængig af hvert værktøjs egen scanner eller af menneskelige kodegennemgange.</td>
+<td class="p-3 md:p-5 font-medium whitespace-normal"><span class="text-gradient">Proaktiv; sikkerhedsanalysen kører i build-løkken.</span></td>
 </tr>
 </tbody>
 </table>

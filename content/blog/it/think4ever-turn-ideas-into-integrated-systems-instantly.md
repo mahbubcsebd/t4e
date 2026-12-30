@@ -125,7 +125,7 @@ image: "/images/blog/ideas-integrated-systems-thumbnail.jpg"
 <figcaption class="text-center text-sm text-gray-400 mt-3 italic">Fig. 5: interfaccia dell'applicazione</figcaption>
 </figure>
 
-<p><strong>3. Risultato:</strong> front end e backend di una compagnia assicurativa pronti per la produzione, consegnati con una velocità 10 volte superiore, con l'architettura come fonte di verità.</p>
+<p><strong>3. Risultato:</strong> Front end e backend pronti per la produzione per una compagnia assicurativa, consegnati più rapidamente, con l'architettura come fonte di verità.</p>
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">

@@ -33,7 +33,7 @@ Status: `[ ]` open · `[~]` in progress · `[x]` done (commit) · `[w]` waiting 
 | [x] | M36 | ru customers hero `titlePre` missing trailing space (only ru) | lib/i18n/customers/ru.js | 4f602de |
 | [~] | M38 | es: usted slips fixed on 5 tutorials (haga clic, elija, consulte, seleccione, Inspeccione…). it: Emergent + Lovable guides mixed tu → Lei (20+19 spots), `clicca su su` typo. **ro 1 case not found: ask Iván for URL** | content/tutorials/{es,it} | f59631b |
 | [x] | L33 | ja Rocket FAQ `\$0` → `$0`; it marketplace tutorial table labels (Role on your server, Projects…, Type of access, access names) + it living-blueprint blog Outcome line translated | | abfbfc3 |
-| [w] | L34 | **Docs owner.** Needs real last-change date per docs page; docs repo not local (only old Sept copy at D:/MoadBus/docs). Ask for `{path: date}` list, then put dates in lib/docsRoutes.js | lib/docsRoutes.js, app/sitemap.js | |
+| [w] | L34 | **Docs dev** agreed (30 Dec) to publish `/docs/sitemap.xml` with real lastmod per page (live server dates are all the upload date). Then: app/robots.js lists both sitemaps, remove docs loop from app/sitemap.js, delete lib/docsRoutes.js, submit in Search Console. Plan B: dev sends {path: date} list | lib/docsRoutes.js, app/sitemap.js, app/robots.js | |
 | [w] | L6 | All 13 tutorials × 29 langs show `<time>` in build. **Ask Iván for the 4 URLs** | | |
 | [ ] | M28/H17 | Re-measure INP/LCP after upload (231 ms / 3.9 s real users; target 200 ms / 2.5 s). Sign-up path on phones = auth modal | PageSpeed / CrUX | |
 
@@ -41,11 +41,11 @@ Status: `[ ]` open · `[~]` in progress · `[x]` done (commit) · `[w]` waiting 
 
 | | ID | Who | What we do after | Status |
 |---|---|---|---|---|
-| [w] | M43 | Marketing | Replace "AI app builder" → "AI platform" in home meta description + `llms.txt`, 26 langs (≤160 chars) | |
-| [w] | M44 | Legal | If chat must wait: load LiveAgent (`app/layout.js:73`, `Script id="liveagent-chat"`) only after consent "Accept", like PostHog in lib/consent.js | |
+| [x] | M43 | — | "AI app builder" → "AI platform" in home meta description (layout.metaDesc, 26 langs, all ≤160) + `llms.txt`; glossary row "AI platform" added (app builder = competitors only). Also it porta→porti (Lei), ro "dvs.." fixed | uncommitted |
+| [x] | M44 | — | LiveAgent chat now loads only after "Accept" (lib/consent.js loadConsentedScripts; removed from app/layout.js); "Decline" after Accept clears La* cookies. Banner text still says analytics only: decide new copy | uncommitted |
 | [w] | M38 | Marketing | Confirm forms (es tú, it Lei, ro dvs.) if they want other | |
 | [w] | L31 | Marketing | One term per concept in es + pt, then replace | |
-| [w] | M32 | Product | Fix 7 contradicting claims | |
+| [x] | M32 | — | 7 claims fixed, 29 langs (user approved wording): home harden "39 checks in nine areas"; vibe-coding blog drift (helps stay true), point-assistant column no "Reactive" (each tool's own scanner), security "runs inside the build loop" (card+table); One Spec blog heading "Example", MCP "keeps every agent on the same spec" (es now tú there); turn-ideas "delivered faster" | uncommitted |
 | [w] | H25, M31 | Legal | es terms/privacy missing parts; 6 points in privacy/terms | |
 
 ## Not this repo (pass on, track only)

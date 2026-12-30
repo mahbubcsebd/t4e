@@ -126,7 +126,7 @@ image: "/images/blog/ideas-integrated-systems-thumbnail.jpg"
 <figcaption class="text-center text-sm text-gray-400 mt-3 italic">5. ábra: Alkalmazásfelület</figcaption>
 </figure>
 
-<p><strong>3. Eredmény:</strong> Éles üzemre kész biztosítótársasági frontend és backend, 10×-es sebességgel szállítva, ahol az architektúra az igazság forrása.</p>
+<p><strong>3. Eredmény:</strong> Éles üzemre kész frontend és backend egy biztosítótársaságnak, gyorsabban leszállítva, az architektúrával mint igazságforrással.</p>
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">

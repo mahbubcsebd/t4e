@@ -26,7 +26,7 @@ image: "/images/blog/think4ever-approach-vs-vibe-coding-thumbnail.jpg"
 <ul class="list-disc pl-5 space-y-2 mt-4">
 <li><strong>Koncept till schema:</strong> Översätter affärskrav till strikta domänmodeller.</li>
 <li><strong>Deterministisk blueprint-skapning:</strong> Genererar tydliga tekniska specifikationer som styr nedströms kodningsagenter.</li>
-<li><strong>Den strukturella harnessen:</strong> Säkerställer att koden i takt med att applikationen växer inte kan "driva" bort från kärnarkitekturen eller kollapsa till ohanterlig spagettikod.</li>
+<li><strong>Den strukturella harnessen:</strong> Hjälper koden att hålla sig trogen kärnarkitekturen i takt med att applikationen växer, i stället för att "driva" bort eller kollapsa till ohanterlig spagettikod.</li>
 </ul>
 
 <figure class="my-10">
@@ -146,11 +146,11 @@ image: "/images/blog/think4ever-approach-vs-vibe-coding-thumbnail.jpg"
 </div>
 <div class="flex flex-col gap-0.5">
 <span class="text-[9px] font-bold text-zinc-400 uppercase tracking-wider">Punktassistentmetoden (Cursor, Lovable, Bolt)</span>
-<p class="text-[13px] text-gray-500 leading-relaxed font-normal">Reaktiv; förlitar sig på externa skannrar eller mänskliga kodgranskningar efter generering.</p>
+<p class="text-[13px] text-gray-500 leading-relaxed font-normal">Kontroll efter generering; förlitar sig på varje verktygs egen skanner eller på mänskliga kodgranskningar.</p>
 </div>
 <div class="flex flex-col gap-0.5">
 <span class="text-[9px] font-bold text-[#093cad] uppercase tracking-wider font-semibold">Think4Evers autonoma metod</span>
-<p class="text-[13px] font-medium leading-relaxed"><span class="text-gradient">Proaktiv; inbyggd säkerhetsanalys är en obligatorisk grind i kompileringsloopen.</span></p>
+<p class="text-[13px] font-medium leading-relaxed"><span class="text-gradient">Proaktiv; säkerhetsanalysen körs i byggloopen.</span></p>
 </div>
 </div>
 </div>
@@ -188,8 +188,8 @@ image: "/images/blog/think4ever-approach-vs-vibe-coding-thumbnail.jpg"
 </tr>
 <tr class="hover:bg-gray-50/50 transition-colors">
 <td class="p-3 md:p-5 font-bold text-gray-900 bg-gray-50/30">Säkerhet & förtroende</td>
-<td class="p-3 md:p-5 text-gray-500 whitespace-normal">Reaktiv; förlitar sig på externa skannrar eller mänskliga kodgranskningar efter generering.</td>
-<td class="p-3 md:p-5 font-medium whitespace-normal"><span class="text-gradient">Proaktiv; inbyggd säkerhetsanalys är en obligatorisk grind i kompileringsloopen.</span></td>
+<td class="p-3 md:p-5 text-gray-500 whitespace-normal">Kontroll efter generering; förlitar sig på varje verktygs egen skanner eller på mänskliga kodgranskningar.</td>
+<td class="p-3 md:p-5 font-medium whitespace-normal"><span class="text-gradient">Proaktiv; säkerhetsanalysen körs i byggloopen.</span></td>
 </tr>
 </tbody>
 </table>

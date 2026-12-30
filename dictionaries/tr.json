@@ -137,7 +137,7 @@
       },
       "harden": {
         "title": "Yapay zekâyla yapılan uygulamaları sağlamlaştırın",
-        "text": "Güvenliğin ötesinde dokuz denetim: güvenilirlik, performans, test ve daha fazlası."
+        "text": "Dokuz alanda 39 denetim: güvenlik, güvenilirlik, performans, test ve daha fazlası."
       }
     },
     "context": {
@@ -1535,7 +1535,7 @@
   },
   "layout": {
     "metaTitle": "Think4Ever: Spesifikasyon Odaklı Yapay Zekâ Geliştirme",
-    "metaDesc": "Bir fikri anlatın ya da kodunuzu getirin. Think4Ever, önce tasarlayan, spesifikasyon odaklı yapay zekâ uygulama oluşturucudur. Ücretsiz plan.",
+    "metaDesc": "Bir fikri anlatın ya da kodunuzu getirin. Think4Ever, önce tasarlayan, spesifikasyon odaklı yapay zekâ platformudur. Ücretsiz plan.",
     "breadcrumbHome": "Ana Sayfa"
   },
   "notFoundPage": {

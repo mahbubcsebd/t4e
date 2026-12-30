@@ -124,7 +124,7 @@ image: "/images/blog/ideas-integrated-systems-thumbnail.jpg"
 <figcaption class="text-center text-sm text-gray-400 mt-3 italic">Şekil 5: Uygulama Arayüzü</figcaption>
 </figure>
 
-<p><strong>3. Sonuç:</strong> Mimarinin gerçeğin kaynağı olduğu, 10 kat hızla teslim edilen, üretime hazır bir sigorta şirketi ön yüzü ve arka ucu.</p>
+<p><strong>3. Sonuç:</strong> Bir sigorta şirketi için üretime hazır ön yüz ve arka uç; daha hızlı teslim edildi ve mimari tek doğruluk kaynağı oldu.</p>
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">

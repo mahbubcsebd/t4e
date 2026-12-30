@@ -26,7 +26,7 @@ image: "/images/blog/think4ever-approach-vs-vibe-coding-thumbnail.jpg"
 <ul class="list-disc pl-5 space-y-2 mt-4">
 <li><strong>从概念到数据结构：</strong>将业务需求转化为严格的领域模型。</li>
 <li><strong>确定性的蓝图：</strong>生成清晰的技术规格，指导下游的编码智能体。</li>
-<li><strong>结构性约束框架：</strong>确保随着应用的增长，代码不会从核心架构上“漂移”，也不会沦为难以维护的面条式代码。</li>
+<li><strong>结构性约束框架：</strong>帮助代码在应用增长的过程中始终贴合核心架构，而不是“漂移”或沦为难以维护的面条式代码。</li>
 </ul>
 
 <figure class="my-10">
@@ -146,11 +146,11 @@ image: "/images/blog/think4ever-approach-vs-vibe-coding-thumbnail.jpg"
 </div>
 <div class="flex flex-col gap-0.5">
 <span class="text-[9px] font-bold text-zinc-400 uppercase tracking-wider">单点助手方式（Cursor、Lovable、Bolt）</span>
-<p class="text-[13px] text-gray-500 leading-relaxed font-normal">被动；依赖生成之后的外部扫描工具或人工代码评审。</p>
+<p class="text-[13px] text-gray-500 leading-relaxed font-normal">生成后检查；依赖各工具自带的扫描器或人工代码评审。</p>
 </div>
 <div class="flex flex-col gap-0.5">
 <span class="text-[9px] font-bold text-[#093cad] uppercase tracking-wider font-semibold">Think4Ever 自主方式</span>
-<p class="text-[13px] font-medium leading-relaxed"><span class="text-gradient">主动；原生的安全分析是编译循环中的强制关卡。</span></p>
+<p class="text-[13px] font-medium leading-relaxed"><span class="text-gradient">主动；安全分析在构建循环中运行。</span></p>
 </div>
 </div>
 </div>
@@ -188,8 +188,8 @@ image: "/images/blog/think4ever-approach-vs-vibe-coding-thumbnail.jpg"
 </tr>
 <tr class="hover:bg-gray-50/50 transition-colors">
 <td class="p-3 md:p-5 font-bold text-gray-900 bg-gray-50/30">安全与信任</td>
-<td class="p-3 md:p-5 text-gray-500 whitespace-normal">被动；依赖生成之后的外部扫描工具或人工代码评审。</td>
-<td class="p-3 md:p-5 font-medium whitespace-normal"><span class="text-gradient">主动；原生的安全分析是编译循环中的强制关卡。</span></td>
+<td class="p-3 md:p-5 text-gray-500 whitespace-normal">生成后检查；依赖各工具自带的扫描器或人工代码评审。</td>
+<td class="p-3 md:p-5 font-medium whitespace-normal"><span class="text-gradient">主动；安全分析在构建循环中运行。</span></td>
 </tr>
 </tbody>
 </table>

@@ -126,7 +126,7 @@ image: "/images/blog/ideas-integrated-systems-thumbnail.jpg"
 <figcaption class="text-center text-sm text-gray-400 mt-3 italic">Fig. 5: Interfața aplicației</figcaption>
 </figure>
 
-<p><strong>3. Rezultat:</strong> un front end și un backend pentru o companie de asigurări, gata de producție, livrate cu o viteză de 10 ori mai mare, în care arhitectura este sursa de adevăr.</p>
+<p><strong>3. Rezultat:</strong> Front-end și back-end gata de producție pentru o companie de asigurări, livrate mai rapid, cu arhitectura ca sursă de adevăr.</p>
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">

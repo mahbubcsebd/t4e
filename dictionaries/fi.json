@@ -137,7 +137,7 @@
       },
       "harden": {
         "title": "Koventaminen tekoälyllä rakennetuille sovelluksille",
-        "text": "Yhdeksän tarkistusta tietoturvan lisäksi: luotettavuus, suorituskyky, testaus ja muuta."
+        "text": "39 tarkistusta yhdeksällä alueella: tietoturva, luotettavuus, suorituskyky, testaus ja muuta."
       }
     },
     "context": {
@@ -1393,7 +1393,7 @@
   },
   "layout": {
     "metaTitle": "Think4Ever: Suunnitelmalähtöinen tekoälykehitys",
-    "metaDesc": "Kuvaile idea tai tuo koodisi. Think4Ever on suunnittelu edellä etenevä, määrittelylähtöinen tekoälysovellusten rakennustyökalu. Ilmainen suunnitelma.",
+    "metaDesc": "Kuvaile idea tai tuo koodisi. Think4Ever on suunnittelu edellä etenevä, määrittelylähtöinen tekoälyalusta. Ilmainen suunnitelma.",
     "breadcrumbHome": "Etusivu"
   },
   "notFoundPage": {

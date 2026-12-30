@@ -26,7 +26,7 @@ image: "/images/blog/think4ever-approach-vs-vibe-coding-thumbnail.jpg"
 <ul class="list-disc pl-5 space-y-2 mt-4">
 <li><strong>من المفهوم إلى المخطط:</strong> ترجمة متطلبات الأعمال إلى نماذج نطاق صارمة.</li>
 <li><strong>بناء مخططات حتمي:</strong> توليد مواصفات تقنية واضحة توجّه وكلاء البرمجة اللاحقين.</li>
-<li><strong>إطار الضبط البنيوي:</strong> ضمان ألّا تنحرف الشيفرة مع نمو التطبيق عن المعمارية الأساسية أو تنهار إلى شيفرة متشابكة يصعب صيانتها.</li>
+<li><strong>إطار الضبط البنيوي:</strong> مساعدة الشيفرة على البقاء وفيّة للمعمارية الأساسية مع نمو التطبيق، بدلًا من أن تنحرف عنها أو تنهار إلى شيفرة متشابكة يصعب صيانتها.</li>
 </ul>
 
 <figure class="my-10">
@@ -146,11 +146,11 @@ image: "/images/blog/think4ever-approach-vs-vibe-coding-thumbnail.jpg"
 </div>
 <div class="flex flex-col gap-0.5">
 <span class="text-[9px] font-bold text-zinc-400 uppercase tracking-wider">نهج المساعد النقطي (Cursor، Lovable، Bolt)</span>
-<p class="text-[13px] text-gray-500 leading-relaxed font-normal">رد فعلي؛ يعتمد على ماسحات خارجية أو مراجعات شيفرة بشرية بعد التوليد.</p>
+<p class="text-[13px] text-gray-500 leading-relaxed font-normal">فحص بعد التوليد؛ يعتمد على الماسح الخاص بكل أداة أو على مراجعات بشرية للشيفرة.</p>
 </div>
 <div class="flex flex-col gap-0.5">
 <span class="text-[9px] font-bold text-[#093cad] uppercase tracking-wider font-semibold">نهج Think4Ever المستقل</span>
-<p class="text-[13px] font-medium leading-relaxed"><span class="text-gradient">استباقي؛ التحليل الأمني الأصلي بوابة إلزامية داخل حلقة التصريف.</span></p>
+<p class="text-[13px] font-medium leading-relaxed"><span class="text-gradient">استباقي؛ يعمل تحليل الأمان داخل حلقة البناء.</span></p>
 </div>
 </div>
 </div>
@@ -188,8 +188,8 @@ image: "/images/blog/think4ever-approach-vs-vibe-coding-thumbnail.jpg"
 </tr>
 <tr class="hover:bg-gray-50/50 transition-colors">
 <td class="p-3 md:p-5 font-bold text-gray-900 bg-gray-50/30">الأمان والثقة</td>
-<td class="p-3 md:p-5 text-gray-500 whitespace-normal">رد فعلي؛ يعتمد على ماسحات خارجية أو مراجعات شيفرة بشرية بعد التوليد.</td>
-<td class="p-3 md:p-5 font-medium whitespace-normal"><span class="text-gradient">استباقي؛ التحليل الأمني الأصلي بوابة إلزامية داخل حلقة التصريف.</span></td>
+<td class="p-3 md:p-5 text-gray-500 whitespace-normal">فحص بعد التوليد؛ يعتمد على الماسح الخاص بكل أداة أو على مراجعات بشرية للشيفرة.</td>
+<td class="p-3 md:p-5 font-medium whitespace-normal"><span class="text-gradient">استباقي؛ يعمل تحليل الأمان داخل حلقة البناء.</span></td>
 </tr>
 </tbody>
 </table>

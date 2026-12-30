@@ -32,6 +32,7 @@ Status: es terms come from the live site. All other languages are **proposed** a
 | co-developer | codesarrollador | co-développeur | Co-Entwickler | co-sviluppatore | co-developer | ortak geliştirici |
 | codebase | base de código | base de code | Codebasis | codebase | basis kode | kod tabanı |
 | AI app builder | creador de apps con IA | créateur d'applications IA | KI-App-Builder | builder di app IA | pembuat aplikasi AI | yapay zekâ uygulama oluşturucu |
+| AI platform (brand term for Think4Ever; AI app builder = competitors only) | plataforma de IA | plateforme d'IA | KI-Plattform | piattaforma di IA | platform AI | yapay zekâ platformu |
 | hardening | refuerzo (hardening) | durcissement | Härtung | hardening | penguatan (hardening) | sağlamlaştırma |
 | AI | IA | IA | KI | IA | AI | yapay zekâ |
 | customer stories | historias de clientes | témoignages clients | Kundengeschichten | storie dei clienti | kisah pelanggan | müşteri hikâyeleri |
@@ -47,6 +48,7 @@ Status: es terms come from the live site. All other languages are **proposed** a
 | co-developer | nhà phát triển cộng tác | medudvikler | medutvecklare | kehittäjäkumppani | съразработчик |
 | codebase | codebase | kodebase | kodbas | koodikanta | кодова база |
 | AI app builder | công cụ tạo ứng dụng AI | AI-appbygger | AI-appbyggare | tekoälysovellusten rakennustyökalu | AI конструктор на приложения |
+| AI platform | nền tảng AI | AI-platform | AI-plattform | tekoälyalusta | AI платформа |
 | hardening | tăng cường bảo mật (hardening) | hærdning | härdning | koventaminen | укрепване (hardening) |
 | AI | AI | AI | AI | tekoäly | ИИ |
 | customer stories | câu chuyện khách hàng | kundehistorier | kundberättelser | asiakastarinat | истории на клиенти |
@@ -62,6 +64,7 @@ Status: es terms come from the live site. All other languages are **proposed** a
 | co-developer | 共同開発者 | 공동 개발자 | مطوّر مشارك | codesenvolvedor |
 | codebase | コードベース | 코드베이스 | قاعدة الشيفرة | base de código |
 | AI app builder | AIアプリビルダー | AI 앱 빌더 | منشئ تطبيقات بالذكاء الاصطناعي | criador de apps com IA |
+| AI platform | AIプラットフォーム | AI 플랫폼 | منصة ذكاء اصطناعي | plataforma de IA |
 | hardening | ハードニング | 하드닝 | التحصين | reforço (hardening) |
 | AI | AI | AI | الذكاء الاصطناعي | IA |
 | customer stories | 導入事例 | 고객 사례 | قصص العملاء | histórias de clientes |
@@ -79,6 +82,7 @@ Status: es terms come from the live site. All other languages are **proposed** a
 | co-developer | соразработчик |
 | codebase | кодовая база |
 | AI app builder | AI-конструктор приложений |
+| AI platform | AI-платформа |
 | hardening | укрепление (hardening) |
 | AI | ИИ |
 | customer stories | истории клиентов |
@@ -99,6 +103,7 @@ In es, "Blueprint vivo" and "plano vivo" are both used. Use "plano vivo" everywh
 | co-developer | suradnik u razvoju |
 | codebase | baza koda |
 | AI app builder | AI graditelj aplikacija |
+| AI platform | AI platforma |
 | hardening | jačanje sigurnosti (hardening) |
 | AI | AI (u tekstu: umjetna inteligencija) |
 | customer stories | priče korisnika |
@@ -116,6 +121,7 @@ In es, "Blueprint vivo" and "plano vivo" are both used. Use "plano vivo" everywh
 | co-developer | 协同开发者 |
 | codebase | 代码库 |
 | AI app builder | AI 应用构建工具 |
+| AI platform | AI 平台 |
 | hardening | 安全加固 |
 | AI | AI |
 | customer stories | 客户案例 |
@@ -133,6 +139,7 @@ In es, "Blueprint vivo" and "plano vivo" are both used. Use "plano vivo" everywh
 | co-developer | mede-ontwikkelaar |
 | codebase | codebase |
 | AI app builder | AI-appbouwer |
+| AI platform | AI-platform |
 | hardening | hardening |
 | AI | AI |
 | customer stories | klantverhalen |
@@ -150,6 +157,7 @@ In es, "Blueprint vivo" and "plano vivo" are both used. Use "plano vivo" everywh
 | co-developer | συνεργάτης ανάπτυξης |
 | codebase | βάση κώδικα |
 | AI app builder | εργαλείο δημιουργίας εφαρμογών με AI |
+| AI platform | πλατφόρμα AI |
 | hardening | ενίσχυση ασφάλειας (hardening) |
 | AI | AI (στο κείμενο: τεχνητή νοημοσύνη) |
 | customer stories | ιστορίες πελατών |
@@ -167,6 +175,7 @@ In es, "Blueprint vivo" and "plano vivo" are both used. Use "plano vivo" everywh
 | co-developer | সহ-ডেভেলপার |
 | codebase | কোডবেস |
 | AI app builder | AI অ্যাপ বিল্ডার |
+| AI platform | AI প্ল্যাটফর্ম |
 | hardening | হার্ডেনিং (নিরাপত্তা শক্তিশালীকরণ) |
 | AI | AI |
 | customer stories | গ্রাহকদের গল্প |
@@ -184,6 +193,7 @@ In es, "Blueprint vivo" and "plano vivo" are both used. Use "plano vivo" everywh
 | co-developer | співрозробник |
 | codebase | кодова база |
 | AI app builder | AI-конструктор застосунків |
+| AI platform | AI-платформа |
 | hardening | зміцнення (hardening) |
 | AI | ШІ |
 | customer stories | історії клієнтів |
@@ -202,6 +212,7 @@ In es, "Blueprint vivo" and "plano vivo" are both used. Use "plano vivo" everywh
 | co-developer | codezvoltator |
 | codebase | bază de cod |
 | AI app builder | constructor de aplicații AI |
+| AI platform | platformă AI |
 | hardening | securizare (hardening) |
 | AI | AI |
 | customer stories | povești ale clienților |
@@ -220,6 +231,7 @@ In es, "Blueprint vivo" and "plano vivo" are both used. Use "plano vivo" everywh
 | co-developer | सह-डेवलपर |
 | codebase | कोडबेस |
 | AI app builder | AI ऐप बिल्डर |
+| AI platform | AI प्लेटफ़ॉर्म |
 | hardening | हार्डनिंग (सुरक्षा सुदृढ़ीकरण) |
 | AI | AI |
 | customer stories | ग्राहक कहानियाँ |
@@ -238,6 +250,7 @@ In es, "Blueprint vivo" and "plano vivo" are both used. Use "plano vivo" everywh
 | co-developer | társfejlesztő |
 | codebase | kódbázis |
 | AI app builder | MI-alkalmazásépítő |
+| AI platform | MI-platform |
 | hardening | megerősítés (Production Hardening kept in English) |
 | AI | MI (AI in product names) |
 | customer stories | ügyfélsztorik |
@@ -259,6 +272,7 @@ In es, "Blueprint vivo" and "plano vivo" are both used. Use "plano vivo" everywh
 | co-developer | pembangun bersama |
 | codebase | pangkalan kod |
 | AI app builder | pembina aplikasi AI |
+| AI platform | platform AI |
 | hardening | pengukuhan (Production Hardening kept in English) |
 | AI | AI |
 | customer stories | kisah pelanggan |
@@ -280,6 +294,7 @@ In es, "Blueprint vivo" and "plano vivo" are both used. Use "plano vivo" everywh
 | co-developer | kasamang developer |
 | codebase | codebase |
 | AI app builder | AI app builder |
+| AI platform | AI platform |
 | hardening | pagpapatibay (Production Hardening kept in English) |
 | AI | AI |
 | customer stories | mga kuwento ng customer |
@@ -301,6 +316,7 @@ In es, "Blueprint vivo" and "plano vivo" are both used. Use "plano vivo" everywh
 | co-developer | համածրագրավորող |
 | codebase | կոդի բազա |
 | AI app builder | AI հավելվածների կառուցիչ |
+| AI platform | AI հարթակ |
 | hardening | ամրապնդում (Production Hardening kept in English) |
 | AI | AI |
 | customer stories | հաճախորդների պատմություններ |

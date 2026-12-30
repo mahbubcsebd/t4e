@@ -137,7 +137,7 @@
       },
       "harden": {
         "title": "Reforce apps feitos com IA",
-        "text": "Nove verificações além da segurança: confiabilidade, desempenho, testes e mais."
+        "text": "39 verificações em nove áreas: segurança, confiabilidade, desempenho, testes e mais."
       }
     },
     "context": {
@@ -1535,7 +1535,7 @@
   },
   "layout": {
     "metaTitle": "Think4Ever: Dev Orientado a Specs e Mapas de Código",
-    "metaDesc": "Descreva uma ideia ou traga seu código. A Think4Ever é o criador de apps com IA com o design em primeiro lugar e guiado por especificações. Plano grátis.",
+    "metaDesc": "Descreva uma ideia ou traga seu código. A Think4Ever é a plataforma de IA com o design em primeiro lugar e guiada por especificações. Plano grátis.",
     "breadcrumbHome": "Início"
   },
   "notFoundPage": {

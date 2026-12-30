@@ -124,7 +124,7 @@ image: "/images/blog/ideas-integrated-systems-thumbnail.jpg"
 <figcaption class="text-center text-sm text-gray-400 mt-3 italic">Fig 5: Application Interface</figcaption>
 </figure>
 
-<p><strong>3. Result:</strong> A production-ready insurance company front end and backend delivered with 10× velocity where the architecture is the source of truth.</p>
+<p><strong>3. Result:</strong> A production-ready insurance company front end and backend, delivered faster, with the architecture as the source of truth.</p>
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">

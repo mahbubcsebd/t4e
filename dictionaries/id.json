@@ -137,7 +137,7 @@
       },
       "harden": {
         "title": "Perkuat aplikasi buatan AI",
-        "text": "Sembilan pemeriksaan di luar keamanan: keandalan, performa, pengujian, dan lainnya."
+        "text": "39 pemeriksaan di sembilan area: keamanan, keandalan, performa, pengujian, dan lainnya."
       }
     },
     "context": {
@@ -1535,7 +1535,7 @@
   },
   "layout": {
     "metaTitle": "Think4Ever: Pengembangan AI Spec-Driven & Peta Basis Kode",
-    "metaDesc": "Jelaskan ide atau bawa kode Anda. Think4Ever adalah pembuat aplikasi AI yang merancang lebih dulu dan berbasis spesifikasi. Paket gratis, tanpa kartu.",
+    "metaDesc": "Jelaskan ide atau bawa kode Anda. Think4Ever adalah platform AI yang merancang lebih dulu dan berbasis spesifikasi. Paket gratis, tanpa kartu.",
     "breadcrumbHome": "Beranda"
   },
   "notFoundPage": {

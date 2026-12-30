@@ -124,7 +124,7 @@ image: "/images/blog/ideas-integrated-systems-thumbnail.jpg"
 <figcaption class="text-center text-sm text-gray-400 mt-3 italic">Fig. 5 : Interface de l'application</figcaption>
 </figure>
 
-<p><strong>3. Résultat :</strong> un front-end et un back-end prêts pour la production livrés avec une vélocité multipliée par 10, où l'architecture fait office de source de vérité.</p>
+<p><strong>3. Résultat :</strong> Un front-end et un back-end prêts pour la production pour une compagnie d'assurance, livrés plus vite, avec l'architecture comme source de vérité.</p>
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">

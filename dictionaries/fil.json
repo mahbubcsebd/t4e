@@ -137,7 +137,7 @@
       },
       "harden": {
         "title": "Patibayin ang mga app na gawa ng AI",
-        "text": "Siyam na pagsusuri na lampas sa seguridad: reliability, performance, testing at iba pa."
+        "text": "39 na pagsusuri sa siyam na larangan: seguridad, reliability, performance, testing at iba pa."
       }
     },
     "context": {
@@ -1535,7 +1535,7 @@
   },
   "layout": {
     "metaTitle": "Think4Ever: Spec-Driven AI Development at Code Map",
-    "metaDesc": "Ilarawan ang ideya o dalhin ang code mo. Ang Think4Ever ay AI app builder na disenyo muna at spec-driven: vibe coding, nang tama. Libreng plan.",
+    "metaDesc": "Ilarawan ang ideya o dalhin ang code mo. Ang Think4Ever ay AI platform na disenyo muna at spec-driven: vibe coding, nang tama. Libreng plan.",
     "breadcrumbHome": "Home"
   },
   "notFoundPage": {

@@ -124,7 +124,7 @@ image: "/images/blog/ideas-integrated-systems-thumbnail.jpg"
 <figcaption class="text-center text-sm text-gray-400 mt-3 italic">Fig. 5: Applikationsgrænseflade</figcaption>
 </figure>
 
-<p><strong>3. Resultat:</strong> En produktionsklar frontend og backend til forsikringsselskabet leveret med 10× hastighed, hvor arkitekturen er sandhedskilden.</p>
+<p><strong>3. Resultat:</strong> Produktionsklar frontend og backend til et forsikringsselskab, leveret hurtigere, med arkitekturen som sandhedskilde.</p>
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">

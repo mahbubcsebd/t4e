@@ -125,7 +125,7 @@ image: "/images/blog/ideas-integrated-systems-thumbnail.jpg"
 <figcaption class="text-center text-sm text-gray-400 mt-3 italic">Fig 5: Interface ng Application</figcaption>
 </figure>
 
-<p><strong>3. Resulta:</strong> Isang production-ready na front end at backend ng kumpanya ng insurance na naihatid nang may 10× na bilis kung saan ang arkitektura ang pinagmumulan ng katotohanan.</p>
+<p><strong>3. Resulta:</strong> Production-ready na front end at backend para sa isang insurance company, naihatid nang mas mabilis, kung saan ang arkitektura ang source of truth.</p>
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">

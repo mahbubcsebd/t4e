@@ -124,7 +124,7 @@ image: "/images/blog/ideas-integrated-systems-thumbnail.jpg"
 <figcaption class="text-center text-sm text-gray-400 mt-3 italic">Фиг. 5: Интерфейс на приложението</figcaption>
 </figure>
 
-<p><strong>3. Резултат:</strong> Готов за продукция фронтенд и бекенд на застрахователната компания, доставен с 10× по-висока скорост, където архитектурата е източникът на истина.</p>
+<p><strong>3. Резултат:</strong> Готови за продукция фронтенд и бекенд за застрахователна компания, доставени по-бързо, с архитектурата като източник на истината.</p>
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">

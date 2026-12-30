@@ -27,7 +27,7 @@ image: "/images/blog/think4ever-approach-vs-vibe-coding-thumbnail.jpg"
 <ul class="list-disc pl-5 space-y-2 mt-4">
 <li><strong>De la concept la schemă:</strong> traducerea cerințelor de business în modele de domeniu stricte.</li>
 <li><strong>Blueprint determinist:</strong> generarea unor specificații tehnice clare, care ghidează agenții de programare din aval.</li>
-<li><strong>Harness-ul structural:</strong> asigurarea faptului că, pe măsură ce aplicația crește, codul nu poate „deriva” de la arhitectura de bază și nu se poate transforma într-un cod spaghetti imposibil de întreținut.</li>
+<li><strong>Harness-ul structural:</strong> ajută codul să rămână fidel arhitecturii de bază pe măsură ce aplicația crește, în loc să „derive” sau să se transforme într-un cod spaghetti imposibil de întreținut.</li>
 </ul>
 
 <figure class="my-10">
@@ -147,11 +147,11 @@ image: "/images/blog/think4ever-approach-vs-vibe-coding-thumbnail.jpg"
 </div>
 <div class="flex flex-col gap-0.5">
 <span class="text-[9px] font-bold text-zinc-400 uppercase tracking-wider">Abordarea cu asistent punctual (Cursor, Lovable, Bolt)</span>
-<p class="text-[13px] text-gray-500 leading-relaxed font-normal">Reactivă; se bazează pe scanere externe sau pe revizuiri umane ale codului după generare.</p>
+<p class="text-[13px] text-gray-500 leading-relaxed font-normal">Verificare după generare; se bazează pe scanerul propriu al fiecărui instrument sau pe revizuiri umane ale codului.</p>
 </div>
 <div class="flex flex-col gap-0.5">
 <span class="text-[9px] font-bold text-[#093cad] uppercase tracking-wider font-semibold">Abordarea autonomă Think4Ever</span>
-<p class="text-[13px] font-medium leading-relaxed"><span class="text-gradient">Proactivă; analiza de securitate nativă este o poartă obligatorie în bucla de compilare.</span></p>
+<p class="text-[13px] font-medium leading-relaxed"><span class="text-gradient">Proactivă; analiza de securitate rulează în bucla de build.</span></p>
 </div>
 </div>
 </div>
@@ -189,8 +189,8 @@ image: "/images/blog/think4ever-approach-vs-vibe-coding-thumbnail.jpg"
 </tr>
 <tr class="hover:bg-gray-50/50 transition-colors">
 <td class="p-3 md:p-5 font-bold text-gray-900 bg-gray-50/30">Securitate și încredere</td>
-<td class="p-3 md:p-5 text-gray-500 whitespace-normal">Reactivă; se bazează pe scanere externe sau pe revizuiri umane ale codului după generare.</td>
-<td class="p-3 md:p-5 font-medium whitespace-normal"><span class="text-gradient">Proactivă; analiza de securitate nativă este o poartă obligatorie în bucla de compilare.</span></td>
+<td class="p-3 md:p-5 text-gray-500 whitespace-normal">Verificare după generare; se bazează pe scanerul propriu al fiecărui instrument sau pe revizuiri umane ale codului.</td>
+<td class="p-3 md:p-5 font-medium whitespace-normal"><span class="text-gradient">Proactivă; analiza de securitate rulează în bucla de build.</span></td>
 </tr>
 </tbody>
 </table>

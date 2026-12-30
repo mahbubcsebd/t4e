@@ -137,7 +137,7 @@
       },
       "harden": {
         "title": "加固由 AI 构建的应用",
-        "text": "安全之外的九项检查：可靠性、性能、测试等。"
+        "text": "九大领域的 39 项检查：安全、可靠性、性能、测试等。"
       }
     },
     "context": {
@@ -1535,7 +1535,7 @@
   },
   "layout": {
     "metaTitle": "Think4Ever：规范驱动的 AI 开发与活的代码库图",
-    "metaDesc": "描述一个想法，或带上你的代码。Think4Ever 是设计优先、规范驱动的 AI 应用构建工具：把 vibe coding 做对。免费方案，无需信用卡。",
+    "metaDesc": "描述一个想法，或带上你的代码。Think4Ever 是设计优先、规范驱动的 AI 平台：把 vibe coding 做对。免费方案，无需信用卡。",
     "breadcrumbHome": "首页"
   },
   "notFoundPage": {

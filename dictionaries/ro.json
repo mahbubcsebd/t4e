@@ -137,7 +137,7 @@
       },
       "harden": {
         "title": "Securizează aplicațiile create cu AI",
-        "text": "Nouă verificări dincolo de securitate: fiabilitate, performanță, testare și altele."
+        "text": "39 de verificări în nouă domenii: securitate, fiabilitate, performanță, testare și altele."
       }
     },
     "context": {
@@ -1535,7 +1535,7 @@
   },
   "layout": {
     "metaTitle": "Think4Ever: dezvoltare AI bazată pe specificații",
-    "metaDesc": "Descrieți o idee sau aduceți codul dvs.. Think4Ever este constructorul de aplicații cu AI care pornește de la design și se ghidează după specificații.",
+    "metaDesc": "Descrieți o idee sau aduceți-vă codul. Think4Ever este platforma AI care pornește de la design și se ghidează după specificații.",
     "breadcrumbHome": "Acasă"
   },
   "notFoundPage": {

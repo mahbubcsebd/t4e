@@ -137,7 +137,7 @@
       },
       "harden": {
         "title": "Hærd AI-byggede apps",
-        "text": "Ni tjek ud over sikkerhed: pålidelighed, ydeevne, test og mere."
+        "text": "39 tjek inden for ni områder: sikkerhed, pålidelighed, ydeevne, test og mere."
       }
     },
     "context": {
@@ -1535,7 +1535,7 @@
   },
   "layout": {
     "metaTitle": "Think4Ever: Spec-drevet AI-udvikling og systemkort",
-    "metaDesc": "Beskriv en idé, eller medbring din kode. Think4Ever er AI-appbyggeren, hvor design kommer først og specifikationen styrer. Gratis plan, uden kort.",
+    "metaDesc": "Beskriv en idé, eller medbring din kode. Think4Ever er AI-platformen, hvor design kommer først og specifikationen styrer. Gratis plan, uden kort.",
     "breadcrumbHome": "Forside"
   },
   "notFoundPage": {

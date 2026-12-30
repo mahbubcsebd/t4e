@@ -124,7 +124,7 @@ image: "/images/blog/ideas-integrated-systems-thumbnail.jpg"
 <figcaption class="text-center text-sm text-gray-400 mt-3 italic">Kuva 5: Sovelluksen käyttöliittymä</figcaption>
 </figure>
 
-<p><strong>3. Tulos:</strong> Tuotantovalmis vakuutusyhtiön käyttöliittymä ja taustajärjestelmä toimitettuna 10× nopeudella niin, että arkkitehtuuri on totuuden lähde.</p>
+<p><strong>3. Tulos:</strong> Tuotantovalmis frontend ja backend vakuutusyhtiölle, toimitettuna nopeammin, ja arkkitehtuuri on totuuden lähde.</p>
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">

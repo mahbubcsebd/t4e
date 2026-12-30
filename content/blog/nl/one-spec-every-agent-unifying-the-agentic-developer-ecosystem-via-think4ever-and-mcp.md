@@ -144,7 +144,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 <div class="h-px bg-gray-100 my-8"></div>
 
 <section>
-<h2 class="text-2xl font-bold text-gray-900 mb-4">Sessielogboeken: praktijkvoorbeelden met meerdere clients</h2>
+<h2 class="text-2xl font-bold text-gray-900 mb-4">Sessielogboeken: voorbeelden met meerdere clients</h2>
 <p>Om de praktische kracht van deze architectuur te zien, tonen onderstaande gesimuleerde sessielogboeken hoe verschillende ontwikkeltools tegelijk met de Think4Ever MCP-engine communiceren:</p>
 
 <div class="space-y-6 mt-6">
@@ -312,7 +312,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 
 <section>
 <h2 class="text-2xl font-bold text-gray-900 mb-4">Conclusie</h2>
-<p>De engineeringteams die in een wereld vol agents succesvol blijven, zijn niet de teams die het snelst code genereren, maar de teams die systeemarchitectuur met de hoogste discipline bewaken. Door uiteenlopende ontwikkeltools te verenigen onder één machineleesbare specificatie, verandert Think4Ever de chaos van gefragmenteerde AI-codegeneratie in een voorspelbare, deterministische productielijn. Door uw ontwikkelclients via MCP te koppelen werken al uw agents aan exact hetzelfde doel. De contextbarrière is voorgoed doorbroken: <strong>Eén specificatie, elke agent.</strong></p>
+<p>De engineeringteams die in een wereld vol agents succesvol blijven, zijn niet de teams die het snelst code genereren, maar de teams die systeemarchitectuur met de hoogste discipline bewaken. Door uiteenlopende ontwikkeltools te verenigen onder één machineleesbare specificatie, verandert Think4Ever de chaos van gefragmenteerde AI-codegeneratie in een voorspelbare, deterministische productielijn. Door uw ontwikkelclients via MCP te koppelen, blijft elke agent van uw team bij dezelfde specificatie en hetzelfde doel. De contextbarrière is voorgoed doorbroken: <strong>Eén specificatie, elke agent.</strong></p>
 </section>
 
 <div class="h-px bg-gray-100 my-8"></div>

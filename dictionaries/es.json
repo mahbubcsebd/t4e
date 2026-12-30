@@ -137,7 +137,7 @@
       },
       "harden": {
         "title": "Refuerza apps creadas con IA",
-        "text": "Nueve comprobaciones más allá de la seguridad: fiabilidad, rendimiento, pruebas y más."
+        "text": "39 comprobaciones en nueve áreas: seguridad, fiabilidad, rendimiento, pruebas y más."
       }
     },
     "context": {
@@ -1535,7 +1535,7 @@
   },
   "layout": {
     "metaTitle": "Convierte tu idea o código en un plano vivo | Think4Ever",
-    "metaDesc": "Describe una idea o trae tu código. Think4Ever es el creador de apps con IA con el diseño primero y guiado por especificaciones: vibe coding, bien hecho.",
+    "metaDesc": "Describe una idea o trae tu código. Think4Ever es la plataforma de IA con el diseño primero y guiada por especificaciones: vibe coding, bien hecho.",
     "breadcrumbHome": "Inicio"
   },
   "notFoundPage": {

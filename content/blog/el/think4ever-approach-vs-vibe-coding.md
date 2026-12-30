@@ -27,7 +27,7 @@ image: "/images/blog/think4ever-approach-vs-vibe-coding-thumbnail.jpg"
 <ul class="list-disc pl-5 space-y-2 mt-4">
 <li><strong>Από την έννοια στο σχήμα:</strong> Μετατροπή επιχειρησιακών απαιτήσεων σε αυστηρά μοντέλα τομέα.</li>
 <li><strong>Ντετερμινιστικό σχέδιο:</strong> Παραγωγή σαφών τεχνικών προδιαγραφών που καθοδηγούν τους πράκτορες κώδικα στη συνέχεια.</li>
-<li><strong>Το δομικό harness:</strong> Διασφάλιση ότι καθώς η εφαρμογή μεγαλώνει, ο κώδικας δεν μπορεί να «αποκλίνει» από τη βασική αρχιτεκτονική ούτε να καταρρεύσει σε ασυντήρητο κώδικα spaghetti.</li>
+<li><strong>Το δομικό harness:</strong> Βοηθά τον κώδικα να μένει πιστός στη βασική αρχιτεκτονική καθώς η εφαρμογή μεγαλώνει, αντί να «αποκλίνει» ή να καταρρέει σε δυσσυντήρητο spaghetti κώδικα.</li>
 </ul>
 
 <figure class="my-10">
@@ -147,11 +147,11 @@ image: "/images/blog/think4ever-approach-vs-vibe-coding-thumbnail.jpg"
 </div>
 <div class="flex flex-col gap-0.5">
 <span class="text-[9px] font-bold text-zinc-400 uppercase tracking-wider">Η προσέγγιση σημειακού βοηθού (Cursor, Lovable, Bolt)</span>
-<p class="text-[13px] text-gray-500 leading-relaxed font-normal">Αντιδραστική· βασίζεται σε εξωτερικούς σαρωτές ή ανθρώπινες αξιολογήσεις κώδικα μετά την παραγωγή.</p>
+<p class="text-[13px] text-gray-500 leading-relaxed font-normal">Έλεγχος μετά την παραγωγή· βασίζεται στον δικό σαρωτή κάθε εργαλείου ή σε ανθρώπινες αξιολογήσεις κώδικα.</p>
 </div>
 <div class="flex flex-col gap-0.5">
 <span class="text-[9px] font-bold text-[#093cad] uppercase tracking-wider font-semibold">Η αυτόνομη προσέγγιση του Think4Ever</span>
-<p class="text-[13px] font-medium leading-relaxed"><span class="text-gradient">Προορατική· η εγγενής ανάλυση ασφάλειας είναι υποχρεωτική πύλη στον βρόχο μεταγλώττισης.</span></p>
+<p class="text-[13px] font-medium leading-relaxed"><span class="text-gradient">Προορατική· η ανάλυση ασφάλειας εκτελείται μέσα στον κύκλο build.</span></p>
 </div>
 </div>
 </div>
@@ -189,8 +189,8 @@ image: "/images/blog/think4ever-approach-vs-vibe-coding-thumbnail.jpg"
 </tr>
 <tr class="hover:bg-gray-50/50 transition-colors">
 <td class="p-3 md:p-5 font-bold text-gray-900 bg-gray-50/30">Ασφάλεια και εμπιστοσύνη</td>
-<td class="p-3 md:p-5 text-gray-500 whitespace-normal">Αντιδραστική· βασίζεται σε εξωτερικούς σαρωτές ή ανθρώπινες αξιολογήσεις κώδικα μετά την παραγωγή.</td>
-<td class="p-3 md:p-5 font-medium whitespace-normal"><span class="text-gradient">Προορατική· η εγγενής ανάλυση ασφάλειας είναι υποχρεωτική πύλη στον βρόχο μεταγλώττισης.</span></td>
+<td class="p-3 md:p-5 text-gray-500 whitespace-normal">Έλεγχος μετά την παραγωγή· βασίζεται στον δικό σαρωτή κάθε εργαλείου ή σε ανθρώπινες αξιολογήσεις κώδικα.</td>
+<td class="p-3 md:p-5 font-medium whitespace-normal"><span class="text-gradient">Προορατική· η ανάλυση ασφάλειας εκτελείται μέσα στον κύκλο build.</span></td>
 </tr>
 </tbody>
 </table>

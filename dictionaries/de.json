@@ -137,7 +137,7 @@
       },
       "harden": {
         "title": "KI-gebaute Apps härten",
-        "text": "Neun Prüfungen über Sicherheit hinaus: Zuverlässigkeit, Performance, Tests und mehr."
+        "text": "39 Prüfungen in neun Bereichen: Sicherheit, Zuverlässigkeit, Performance, Tests und mehr."
       }
     },
     "context": {
@@ -1535,7 +1535,7 @@
   },
   "layout": {
     "metaTitle": "Think4Ever: Spec-Driven KI-Entwicklung & Codebasis-Karten",
-    "metaDesc": "Beschreiben Sie eine Idee oder bringen Sie Ihren Code mit. Think4Ever ist der KI-App-Builder mit Design zuerst: Vibe Coding, richtig gemacht.",
+    "metaDesc": "Beschreiben Sie eine Idee oder bringen Sie Ihren Code mit. Think4Ever ist die KI-Plattform mit Design zuerst: Vibe Coding, richtig gemacht.",
     "breadcrumbHome": "Startseite"
   },
   "notFoundPage": {

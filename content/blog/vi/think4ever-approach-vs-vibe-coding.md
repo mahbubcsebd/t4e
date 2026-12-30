@@ -26,7 +26,7 @@ image: "/images/blog/think4ever-approach-vs-vibe-coding-thumbnail.jpg"
 <ul class="list-disc pl-5 space-y-2 mt-4">
 <li><strong>Từ khái niệm đến lược đồ:</strong> Chuyển đổi yêu cầu nghiệp vụ thành các mô hình miền chặt chẽ.</li>
 <li><strong>Lập bản thiết kế tất định:</strong> Tạo ra đặc tả kỹ thuật rõ ràng để dẫn dắt các agent lập trình phía sau.</li>
-<li><strong>Khung ràng buộc cấu trúc:</strong> Bảo đảm khi ứng dụng phát triển lớn lên, mã nguồn không thể “trôi” khỏi kiến trúc cốt lõi hay sụp đổ thành đống mã rối không thể bảo trì.</li>
+<li><strong>Khung ràng buộc cấu trúc:</strong> Giúp mã nguồn bám sát kiến trúc cốt lõi khi ứng dụng phát triển lớn lên, thay vì “trôi” khỏi kiến trúc hay sụp đổ thành đống mã rối không thể bảo trì.</li>
 </ul>
 
 <figure class="my-10">
@@ -146,11 +146,11 @@ image: "/images/blog/think4ever-approach-vs-vibe-coding-thumbnail.jpg"
 </div>
 <div class="flex flex-col gap-0.5">
 <span class="text-[9px] font-bold text-zinc-400 uppercase tracking-wider">Cách tiếp cận trợ lý đơn điểm (Cursor, Lovable, Bolt)</span>
-<p class="text-[13px] text-gray-500 leading-relaxed font-normal">Thụ động; phụ thuộc trình quét ngoài hoặc con người rà soát sau khi đã sinh mã.</p>
+<p class="text-[13px] text-gray-500 leading-relaxed font-normal">Kiểm tra sau khi sinh mã; dựa vào trình quét riêng của từng công cụ hoặc con người rà soát mã.</p>
 </div>
 <div class="flex flex-col gap-0.5">
 <span class="text-[9px] font-bold text-[#093cad] uppercase tracking-wider font-semibold">Cách tiếp cận tự chủ của Think4Ever</span>
-<p class="text-[13px] font-medium leading-relaxed"><span class="text-gradient">Chủ động; phân tích bảo mật tích hợp sẵn là chốt chặn bắt buộc trong vòng lặp biên dịch.</span></p>
+<p class="text-[13px] font-medium leading-relaxed"><span class="text-gradient">Chủ động; phân tích bảo mật chạy ngay trong vòng lặp build.</span></p>
 </div>
 </div>
 </div>
@@ -188,8 +188,8 @@ image: "/images/blog/think4ever-approach-vs-vibe-coding-thumbnail.jpg"
 </tr>
 <tr class="hover:bg-gray-50/50 transition-colors">
 <td class="p-3 md:p-5 font-bold text-gray-900 bg-gray-50/30">Bảo mật & Độ tin cậy</td>
-<td class="p-3 md:p-5 text-gray-500 whitespace-normal">Thụ động; phụ thuộc trình quét ngoài hoặc con người rà soát sau khi đã sinh mã.</td>
-<td class="p-3 md:p-5 font-medium whitespace-normal"><span class="text-gradient">Chủ động; phân tích bảo mật tích hợp sẵn là chốt chặn bắt buộc trong vòng lặp biên dịch.</span></td>
+<td class="p-3 md:p-5 text-gray-500 whitespace-normal">Kiểm tra sau khi sinh mã; dựa vào trình quét riêng của từng công cụ hoặc con người rà soát mã.</td>
+<td class="p-3 md:p-5 font-medium whitespace-normal"><span class="text-gradient">Chủ động; phân tích bảo mật chạy ngay trong vòng lặp build.</span></td>
 </tr>
 </tbody>
 </table>

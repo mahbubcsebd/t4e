@@ -124,7 +124,7 @@ image: "/images/blog/ideas-integrated-systems-thumbnail.jpg"
 <figcaption class="text-center text-sm text-gray-400 mt-3 italic">الشكل 5: واجهة التطبيق</figcaption>
 </figure>
 
-<p><strong>3. النتيجة:</strong> واجهة أمامية وخلفية جاهزة للإنتاج لشركة التأمين جرى تسليمها بسرعة 10× حيث تكون المعمارية هي مصدر الحقيقة.</p>
+<p><strong>3. النتيجة:</strong> واجهة أمامية وخلفية جاهزتان للإنتاج لشركة تأمين، سُلِّمتا بسرعة أكبر، والمعمارية هي مصدر الحقيقة.</p>
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">

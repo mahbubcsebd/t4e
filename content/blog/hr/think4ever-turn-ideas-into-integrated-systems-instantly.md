@@ -126,7 +126,7 @@ image: "/images/blog/ideas-integrated-systems-thumbnail.jpg"
 <figcaption class="text-center text-sm text-gray-400 mt-3 italic">Sl. 5: Sučelje aplikacije</figcaption>
 </figure>
 
-<p><strong>3. Rezultat:</strong> Frontend i backend osiguravajuće kuće spremni za produkciju, isporučeni 10× brže, uz arhitekturu kao izvor istine.</p>
+<p><strong>3. Rezultat:</strong> Front-end i back-end spremni za produkciju za osiguravajuće društvo, isporučeni brže, s arhitekturom kao izvorom istine.</p>
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">

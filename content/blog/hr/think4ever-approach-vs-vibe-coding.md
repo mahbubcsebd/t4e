@@ -27,7 +27,7 @@ image: "/images/blog/think4ever-approach-vs-vibe-coding-thumbnail.jpg"
 <ul class="list-disc pl-5 space-y-2 mt-4">
 <li><strong>Od koncepta do sheme:</strong> Prevođenje poslovnih zahtjeva u stroge domenske modele.</li>
 <li><strong>Deterministički nacrti:</strong> Generiranje jasnih tehničkih specifikacija koje vode agente za kodiranje nizvodno.</li>
-<li><strong>Strukturni harness:</strong> Osiguravanje da kod ne može „odstupiti” od temeljne arhitekture niti se urušiti u neodrživ špageti kod dok aplikacija raste.</li>
+<li><strong>Strukturni harness:</strong> Pomaže da kod ostane vjeran temeljnoj arhitekturi dok aplikacija raste, umjesto da „odstupi” od nje ili se uruši u neodrživ špageti kod.</li>
 </ul>
 
 <figure class="my-10">
@@ -147,11 +147,11 @@ image: "/images/blog/think4ever-approach-vs-vibe-coding-thumbnail.jpg"
 </div>
 <div class="flex flex-col gap-0.5">
 <span class="text-[9px] font-bold text-zinc-400 uppercase tracking-wider">Pristup točkastog asistenta (Cursor, Lovable, Bolt)</span>
-<p class="text-[13px] text-gray-500 leading-relaxed font-normal">Reaktivan; oslanja se na vanjske skenere ili ljudske preglede koda nakon generiranja.</p>
+<p class="text-[13px] text-gray-500 leading-relaxed font-normal">Provjera nakon generiranja; oslanja se na vlastiti skener svakog alata ili na ljudske preglede koda.</p>
 </div>
 <div class="flex flex-col gap-0.5">
 <span class="text-[9px] font-bold text-[#093cad] uppercase tracking-wider font-semibold">Autonomni pristup Think4Evera</span>
-<p class="text-[13px] font-medium leading-relaxed"><span class="text-gradient">Proaktivan; izvorna sigurnosna analiza obavezna je kapija u petlji kompilacije.</span></p>
+<p class="text-[13px] font-medium leading-relaxed"><span class="text-gradient">Proaktivan; sigurnosna analiza izvodi se unutar petlje izgradnje.</span></p>
 </div>
 </div>
 </div>
@@ -189,8 +189,8 @@ image: "/images/blog/think4ever-approach-vs-vibe-coding-thumbnail.jpg"
 </tr>
 <tr class="hover:bg-gray-50/50 transition-colors">
 <td class="p-3 md:p-5 font-bold text-gray-900 bg-gray-50/30">Sigurnost i povjerenje</td>
-<td class="p-3 md:p-5 text-gray-500 whitespace-normal">Reaktivan; oslanja se na vanjske skenere ili ljudske preglede koda nakon generiranja.</td>
-<td class="p-3 md:p-5 font-medium whitespace-normal"><span class="text-gradient">Proaktivan; izvorna sigurnosna analiza obavezna je kapija u petlji kompilacije.</span></td>
+<td class="p-3 md:p-5 text-gray-500 whitespace-normal">Provjera nakon generiranja; oslanja se na vlastiti skener svakog alata ili na ljudske preglede koda.</td>
+<td class="p-3 md:p-5 font-medium whitespace-normal"><span class="text-gradient">Proaktivan; sigurnosna analiza izvodi se unutar petlje izgradnje.</span></td>
 </tr>
 </tbody>
 </table>

@@ -27,7 +27,7 @@ image: "/images/blog/think4ever-approach-vs-vibe-coding-thumbnail.jpg"
 <ul class="list-disc pl-5 space-y-2 mt-4">
 <li><strong>Concept tungong Schema:</strong> Pagsasalin ng mga requirement ng negosyo tungo sa mahigpit na domain model.</li>
 <li><strong>Deterministic na Blueprinting:</strong> Paggawa ng malilinaw na teknikal na spec na gumagabay sa mga downstream na coding agent.</li>
-<li><strong>Ang Structural Harness:</strong> Tinitiyak na habang lumalaki ang application, hindi maaaring "lumihis" ang code mula sa pangunahing arkitektura o bumagsak tungo sa hindi mapapanatiling spaghetti.</li>
+<li><strong>Ang Structural Harness:</strong> Tumutulong na manatiling tapat ang code sa pangunahing arkitektura habang lumalaki ang application, sa halip na "lumihis" o bumagsak tungo sa hindi mapapanatiling spaghetti.</li>
 </ul>
 
 <figure class="my-10">
@@ -147,11 +147,11 @@ image: "/images/blog/think4ever-approach-vs-vibe-coding-thumbnail.jpg"
 </div>
 <div class="flex flex-col gap-0.5">
 <span class="text-[9px] font-bold text-zinc-400 uppercase tracking-wider">Ang Point-Assistant na Diskarte (Cursor, Lovable, Bolt)</span>
-<p class="text-[13px] text-gray-500 leading-relaxed font-normal">Reaktibo; umaasa sa mga panlabas na scanner o human code review pagkatapos ng paggawa.</p>
+<p class="text-[13px] text-gray-500 leading-relaxed font-normal">Sinusuri pagkatapos ng paggawa; umaasa sa sariling scanner ng bawat tool o sa human code review.</p>
 </div>
 <div class="flex flex-col gap-0.5">
 <span class="text-[9px] font-bold text-[#093cad] uppercase tracking-wider font-semibold">Ang Autonomous na Diskarte ng Think4Ever</span>
-<p class="text-[13px] font-medium leading-relaxed"><span class="text-gradient">Proaktibo; ang native na security analysis ay sapilitang gate sa compilation loop.</span></p>
+<p class="text-[13px] font-medium leading-relaxed"><span class="text-gradient">Proaktibo; tumatakbo ang security analysis sa loob ng build loop.</span></p>
 </div>
 </div>
 </div>
@@ -189,8 +189,8 @@ image: "/images/blog/think4ever-approach-vs-vibe-coding-thumbnail.jpg"
 </tr>
 <tr class="hover:bg-gray-50/50 transition-colors">
 <td class="p-3 md:p-5 font-bold text-gray-900 bg-gray-50/30">Seguridad at Tiwala</td>
-<td class="p-3 md:p-5 text-gray-500 whitespace-normal">Reaktibo; umaasa sa mga panlabas na scanner o human code review pagkatapos ng paggawa.</td>
-<td class="p-3 md:p-5 font-medium whitespace-normal"><span class="text-gradient">Proaktibo; ang native na security analysis ay sapilitang gate sa compilation loop.</span></td>
+<td class="p-3 md:p-5 text-gray-500 whitespace-normal">Sinusuri pagkatapos ng paggawa; umaasa sa sariling scanner ng bawat tool o sa human code review.</td>
+<td class="p-3 md:p-5 font-medium whitespace-normal"><span class="text-gradient">Proaktibo; tumatakbo ang security analysis sa loob ng build loop.</span></td>
 </tr>
 </tbody>
 </table>
