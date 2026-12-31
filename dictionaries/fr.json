@@ -2252,7 +2252,7 @@
     "openMenu": "Ouvrir le menu"
   },
   "cookieConsent": {
-    "text": "Nous utilisons des cookies d'analyse pour savoir quelles pages aident les visiteurs. Les autoriser ?",
+    "text": "Nous utilisons des cookies pour l'analyse et pour notre chat d'assistance. Les autoriser ?",
     "accept": "Accepter",
     "decline": "Refuser",
     "link": "Politique de confidentialité",

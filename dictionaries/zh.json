@@ -2252,7 +2252,7 @@
     "openMenu": "打开菜单"
   },
   "cookieConsent": {
-    "text": "我们使用分析 Cookie 来了解哪些页面对访问者有帮助。是否允许？",
+    "text": "我们使用 Cookie 进行分析，并用于在线客服聊天。是否允许？",
     "accept": "接受",
     "decline": "拒绝",
     "link": "隐私政策",
