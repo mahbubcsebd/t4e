@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import Link from "@/components/ui/AppLink";
 import { useLanguage } from "@/context/LanguageContext";
 import { useAuthModal } from "@/context/AuthModalContext";
@@ -54,7 +54,8 @@ function buildModes(t) {
 export default function PortalStartSection() {
   const { language, t } = useLanguage();
   const { openAuthModal } = useAuthModal();
-  const modes = buildModes(t);
+  // Once per language, not on every keystroke in the idea box.
+  const modes = useMemo(() => buildModes(t), [t]);
 
   const [selectedModeKey, setSelectedModeKey] = useState("design");
   const [projectPrompt, setProjectPrompt] = useState("");

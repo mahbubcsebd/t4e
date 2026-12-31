@@ -31,7 +31,7 @@ import {
 import Image from 'next/image';
 import Link from '@/components/ui/AppLink';
 import { usePathname } from 'next/navigation';
-import { useEffect, useRef, useState } from 'react';
+import { createContext, useCallback, useContext, useEffect, useMemo, useRef, useState } from 'react';
 import { focusHeroIdea } from '@/lib/heroFocus';
 
 const HARDENING_HREF = 'https://think4ever.com/docs/production_hardening/';
@@ -52,36 +52,30 @@ function HighlightedTitle({ title, word }) {
   );
 }
 
+// Only the flags follow the menu state (via context), so opening the menu does not
+// re-render the whole drawer: that keeps the menu tap fast on phones.
+const MenuOpenContext = createContext(false);
+
+function MenuFlag({ code }) {
+  const isOpen = useContext(MenuOpenContext);
+  if (!isOpen) return null;
+  return (
+    <Image
+      src={`https://flagcdn.com/w20/${code}.png`}
+      alt=""
+      width={18}
+      height={13}
+      unoptimized
+      className="w-[18px] h-[13px] rounded-sm shadow-[0_0_2px_rgba(0,0,0,0.2)] object-cover"
+    />
+  );
+}
+
 export default function Header() {
   const { t, language, setLanguage, availableLanguages, getLocalizedPathname } =
     useLanguage();
   const { openAuthModal } = useAuthModal();
   const pathname = usePathname();
-
-  const handleLanguageChange = (newLangCode) => {
-    setLanguage(newLangCode);
-  };
-
-  // Home: scroll to the hero idea box; elsewhere: open sign-up.
-  const handleStartFree = () => {
-    setMobileMenuOpen(false);
-    if (!focusHeroIdea()) openAuthModal('signup');
-  };
-
-  const localizeHref = (href) => {
-    if (!href || !href.startsWith('/')) return href;
-    let normalized = href;
-    if (
-      !normalized.includes('#') &&
-      !normalized.includes('?') &&
-      !normalized.includes('.') &&
-      !normalized.endsWith('/')
-    ) {
-      normalized += '/';
-    }
-    if (language === 'en') return normalized;
-    return `/${language}${normalized}`;
-  };
 
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const [resourcesOpen, setResourcesOpen] = useState(false);
@@ -94,6 +88,32 @@ export default function Header() {
   const [mobileTutorialsOpen, setMobileTutorialsOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
 
+  const handleLanguageChange = useCallback(
+    (newLangCode) => setLanguage(newLangCode),
+    [setLanguage],
+  );
+
+  // Home: scroll to the hero idea box; elsewhere: open sign-up.
+  const handleStartFree = useCallback(() => {
+    setMobileMenuOpen(false);
+    if (!focusHeroIdea()) openAuthModal('signup');
+  }, [openAuthModal]);
+
+  const localizeHref = useCallback((href) => {
+    if (!href || !href.startsWith('/')) return href;
+    let normalized = href;
+    if (
+      !normalized.includes('#') &&
+      !normalized.includes('?') &&
+      !normalized.includes('.') &&
+      !normalized.endsWith('/')
+    ) {
+      normalized += '/';
+    }
+    if (language === 'en') return normalized;
+    return `/${language}${normalized}`;
+  }, [language]);
+
   useEffect(() => {
     const handleScroll = () => {
       setScrolled(window.scrollY > 20);
@@ -102,7 +122,7 @@ export default function Header() {
     return () => window.removeEventListener('scroll', handleScroll);
   }, []);
 
-  const resourcesLinks = [
+  const resourcesLinks = useMemo(() => [
     {
       title: t('nav.library', 'Resource Library'),
       desc: t('nav.libraryDesc', 'Explore our collection of resources.'),
@@ -139,9 +159,9 @@ export default function Header() {
       href: localizeHref('/faq'),
       icon: <Settings className="w-4 h-4 text-foreground" />,
     },
-  ];
+  ], [t, localizeHref]);
 
-  const docsLinks = [
+  const docsLinks = useMemo(() => [
     {
       title: t('nav.docsMenu.onboardingTitle', 'Customer Onboarding'),
       desc: t(
@@ -250,9 +270,9 @@ export default function Header() {
       href: 'https://think4ever.com/docs/version_control/',
       icon: <GitBranch className="w-4 h-4 text-foreground" />,
     },
-  ];
+  ], [t]);
 
-  const tutorialsLinks = [
+  const tutorialsLinks = useMemo(() => [
     // {
     //   title: t('nav.tutorialsMenu.howToUseMarketplace.title', 'How to use the Marketplace'),
     //   desc: t('nav.tutorialsMenu.howToUseMarketplace.desc', 'Hire freelancers or find work'),
@@ -407,44 +427,10 @@ export default function Header() {
       href: '/tutorials/move-your-lovable-app-to-think4ever/',
       icon: <Code className="w-4 h-4 text-foreground" />,
     },
-  ];
+  ], [t]);
 
-  return (
-    <>
-    <NewsTicker />
-    <header
-      className={`sticky top-0 z-40 transition-all duration-500 ease-[cubic-bezier(0.16,1,0.3,1)] border-b ${
-        scrolled
-          ? 'bg-[#093cad]/95 backdrop-blur-xl border-white/10 shadow-lg'
-          : 'bg-[#093cad] border-transparent shadow-none'
-      }`}
-    >
-      <div
-        className={`max-w-[1600px] mx-auto px-3 sm:px-5 lg:px-4 xl:px-6 2xl:px-8 flex items-center justify-between gap-2 lg:gap-3 xl:gap-4 transition-all duration-500 ease-[cubic-bezier(0.16,1,0.3,1)] ${
-          scrolled ? 'h-16' : 'h-[70px] lg:h-[72px] xl:h-[76px]'
-        }`}
-      >
-        {/* Brand Logo */}
-        <Link
-          href={localizeHref('/')}
-          className="flex items-center gap-2 shrink-0"
-          aria-label={t('uiLabels.home')}
-        >
-          <Image
-            src="/images/t4e-logo.webp"
-            alt="Think4Ever"
-            width={260}
-            height={80}
-            loading="eager"
-            className={`w-auto object-contain transition-all duration-500 ease-[cubic-bezier(0.16,1,0.3,1)] ${
-              scrolled
-                ? 'h-9 lg:h-10 xl:h-12 2xl:h-14'
-                : 'h-10 lg:h-11 xl:h-13 2xl:h-16'
-            }`}
-          />
-        </Link>
-
-        {/* Center Desktop Menu Items */}
+  const desktopNav = useMemo(
+    () => (
         <nav className="header-nav hidden lg:flex items-center lg:gap-2.5 xl:gap-4 2xl:gap-6 text-[13px] xl:text-[14px] 2xl:text-[15px] font-semibold text-white/80">
           {/* Product Dropdown */}
           <div
@@ -731,8 +717,15 @@ export default function Header() {
             </div>
           </div>
         </nav>
+    ),
+    [
+      t, localizeHref, howItWorksOpen, resourcesOpen, docsOpen, tutorialsOpen,
+      resourcesLinks, docsLinks, tutorialsLinks,
+    ],
+  );
 
-        {/* Right Action Items */}
+  const rightActions = useMemo(
+    () => (
         <div className="hidden lg:flex items-center gap-2 xl:gap-3 shrink-0">
           {/* Language Selector Dropdown */}
           <LanguageCombobox
@@ -764,33 +757,15 @@ export default function Header() {
             {t('nav.startFree')}
           </Button>
         </div>
+    ),
+    [
+      t, language, availableLanguages, getLocalizedPathname, pathname,
+      handleLanguageChange, handleStartFree, openAuthModal,
+    ],
+  );
 
-        {/* Mobile: Start free always visible; language + Sign in live in the menu */}
-        <div className="flex items-center gap-1.5 sm:gap-3 lg:hidden">
-          <Button
-            onClick={handleStartFree}
-            className="bg-white text-[#093cad] hover:bg-gray-100 shadow-none font-bold px-4 h-11 text-sm cursor-pointer"
-          >
-            {t('nav.startFree')}
-          </Button>
-
-          <button
-            onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
-            className="grid h-11 w-11 place-items-center text-white hover:text-white/80 transition-colors"
-            aria-label={mobileMenuOpen ? t('uiLabels.closeMenu') : t('uiLabels.openMenu')}
-            aria-expanded={mobileMenuOpen}
-          >
-            {mobileMenuOpen ? (
-              <X className="w-6 h-6" />
-            ) : (
-              <Menu className="w-6 h-6" />
-            )}
-          </button>
-        </div>
-      </div>
-
-      {/* Mobile Drawer */}
-      <Collapse open={mobileMenuOpen} className="lg:hidden bg-card" openClassName="border-b border-border">
+  const drawerBody = useMemo(
+    () => (
 <div className="px-6 py-4 flex flex-col gap-0 max-h-[calc(100vh-80px)] overflow-y-auto">
             <div className="flex flex-col gap-0">
               <button
@@ -1034,16 +1009,7 @@ export default function Header() {
                       {/* Flags come from another site: fetch them only once the menu is open. */}
                       {lang.flag && (
                         <span className="h-[13px] w-[18px] shrink-0">
-                          {mobileMenuOpen && (
-                            <Image
-                              src={`https://flagcdn.com/w20/${lang.flag}.png`}
-                              alt=""
-                              width={18}
-                              height={13}
-                              unoptimized
-                              className="w-[18px] h-[13px] rounded-sm shadow-[0_0_2px_rgba(0,0,0,0.2)] object-cover"
-                            />
-                          )}
+                          <MenuFlag code={lang.flag} />
                         </span>
                       )}
                       <span translate="no" lang={lang.htmlLang}>{lang.name}</span>
@@ -1065,7 +1031,85 @@ export default function Header() {
               </Button>
             </div>
 </div>
+    ),
+    [
+      t, language, localizeHref, availableLanguages, getLocalizedPathname, pathname,
+      handleLanguageChange, openAuthModal, docsLinks, tutorialsLinks,
+      mobileHowItWorksOpen, mobileResourcesOpen, mobileDocsOpen, mobileTutorialsOpen,
+    ],
+  );
+
+  return (
+    <>
+    <NewsTicker />
+    <header
+      className={`sticky top-0 z-40 transition-all duration-500 ease-[cubic-bezier(0.16,1,0.3,1)] border-b ${
+        scrolled
+          ? 'bg-[#093cad]/95 backdrop-blur-xl border-white/10 shadow-lg'
+          : 'bg-[#093cad] border-transparent shadow-none'
+      }`}
+    >
+      <div
+        className={`max-w-[1600px] mx-auto px-3 sm:px-5 lg:px-4 xl:px-6 2xl:px-8 flex items-center justify-between gap-2 lg:gap-3 xl:gap-4 transition-all duration-500 ease-[cubic-bezier(0.16,1,0.3,1)] ${
+          scrolled ? 'h-16' : 'h-[70px] lg:h-[72px] xl:h-[76px]'
+        }`}
+      >
+        {/* Brand Logo */}
+        <Link
+          href={localizeHref('/')}
+          className="flex items-center gap-2 shrink-0"
+          aria-label={t('uiLabels.home')}
+        >
+          <Image
+            src="/images/t4e-logo.webp"
+            alt="Think4Ever"
+            width={260}
+            height={80}
+            loading="eager"
+            className={`w-auto object-contain transition-all duration-500 ease-[cubic-bezier(0.16,1,0.3,1)] ${
+              scrolled
+                ? 'h-9 lg:h-10 xl:h-12 2xl:h-14'
+                : 'h-10 lg:h-11 xl:h-13 2xl:h-16'
+            }`}
+          />
+        </Link>
+
+        {/* Center Desktop Menu Items */}
+        {desktopNav}
+
+        {/* Right Action Items */}
+        {rightActions}
+
+        {/* Mobile: Start free always visible; language + Sign in live in the menu */}
+        <div className="flex items-center gap-1.5 sm:gap-3 lg:hidden">
+          <Button
+            onClick={handleStartFree}
+            className="bg-white text-[#093cad] hover:bg-gray-100 shadow-none font-bold px-4 h-11 text-sm cursor-pointer"
+          >
+            {t('nav.startFree')}
+          </Button>
+
+          <button
+            onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
+            className="grid h-11 w-11 place-items-center text-white hover:text-white/80 transition-colors"
+            aria-label={mobileMenuOpen ? t('uiLabels.closeMenu') : t('uiLabels.openMenu')}
+            aria-expanded={mobileMenuOpen}
+          >
+            {mobileMenuOpen ? (
+              <X className="w-6 h-6" />
+            ) : (
+              <Menu className="w-6 h-6" />
+            )}
+          </button>
+        </div>
+      </div>
+
+      {/* Mobile Drawer */}
+      <MenuOpenContext.Provider value={mobileMenuOpen}>
+      <Collapse open={mobileMenuOpen} className="lg:hidden bg-card" openClassName="border-b border-border">
+      {drawerBody}
 </Collapse>
+      </MenuOpenContext.Provider>
     </header>
     </>
   );

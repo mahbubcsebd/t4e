@@ -10,7 +10,6 @@ const AuthModal = dynamic(loadAuthModal, { ssr: false });
 const FIRST_INPUT_EVENTS = ["pointermove", "touchstart", "keydown"];
 
 const AuthModalContext = createContext({
-  isOpen: false,
   openAuthModal: () => {},
   closeAuthModal: () => {},
 });
@@ -64,10 +63,11 @@ export function AuthModalProvider({ children }) {
     setIsOpen(false);
   }, []);
 
-  // Stable value: Header and hero re-render only when the modal opens or closes.
+  // Never changes: Header and hero must not re-render when the modal opens or closes
+  // (nobody reads isOpen from the hook; the modal gets it as a prop).
   const contextValue = useMemo(
-    () => ({ isOpen, openAuthModal, closeAuthModal }),
-    [isOpen, openAuthModal, closeAuthModal],
+    () => ({ openAuthModal, closeAuthModal }),
+    [openAuthModal, closeAuthModal],
   );
 
   return (
