@@ -181,6 +181,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 </div>
 </div>
 </div>
+<p class="simulated-note text-sm italic text-gray-500 mt-4">이 로그는 설명을 위해 요약하고 시뮬레이션한 것입니다. 실제 Claude Code 세션을 바탕으로 하며, 해당 세션은 <a href="/blog/the-living-blueprint-as-a-system-of-record-for-ai-built-software/" class="text-[#1b30a7] hover:underline font-bold">컨텍스트는 의도가 아닙니다: AI 구축 소프트웨어의 기록 시스템</a>에서 설명합니다.</p>
 </section>
 
 <div class="h-px bg-gray-100 my-8"></div>

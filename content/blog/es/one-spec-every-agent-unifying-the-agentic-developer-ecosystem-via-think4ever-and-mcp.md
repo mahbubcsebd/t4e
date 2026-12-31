@@ -181,6 +181,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 </div>
 </div>
 </div>
+<p class="simulated-note text-sm italic text-gray-500 mt-4">Estos registros están resumidos y simulados con fines ilustrativos. Se basan en una sesión real de Claude Code, descrita en <a href="/blog/the-living-blueprint-as-a-system-of-record-for-ai-built-software/" class="text-[#1b30a7] hover:underline font-bold">El contexto no es intención: El plano vivo como sistema de registro para software creado con IA</a>.</p>
 </section>
 
 <div class="h-px bg-gray-100 my-8"></div>

@@ -149,7 +149,7 @@ hideThumbnail: true
 <figcaption class="text-center text-sm text-gray-400 mt-3 italic">Think MCP menyajikan blueprint ke klien MCP mana pun.</figcaption>
 </figure>
 
-<p><strong>Yang berubah dalam praktik.</strong> Dalam satu sesi Claude Code yang terdokumentasi, pengembang meminta agen membangun UI secara lokal. Agen tidak merancang apa pun dari nol: ia menarik 21 layar jadi sebagai data terstruktur, lengkap dengan markup halaman, stylesheet global, dan kontrak desain tertulis, lalu segera memiliki aplikasi yang dapat dinavigasi di localhost. Saat diminta membuat metode server berikutnya, agen menarik ERD 23 entitas beserta aturan bisnis bernama lalu menulis kode berdasarkannya, tanpa penjelasan ulang.</p>
+<p><strong>Yang berubah dalam praktik.</strong> Dalam satu sesi Claude Code yang terdokumentasi, pengembang meminta agen membangun UI secara lokal. Agen tidak merancang apa pun dari nol: ia menarik 21 layar jadi sebagai data terstruktur, lengkap dengan markup halaman, stylesheet global, dan kontrak desain tertulis, lalu segera memiliki aplikasi yang dapat dinavigasi di localhost. Saat diminta membuat metode server berikutnya, agen menarik ERD 23 entitas beserta aturan bisnis bernama lalu menulis kode berdasarkannya, tanpa penjelasan ulang. Versi ringkas dan simulasi dari sesi ini ada di <a href="/blog/one-spec-every-agent-unifying-the-agentic-developer-ecosystem-via-think4ever-and-mcp/" class="text-[#1b30a7] hover:underline font-bold">Satu Spec, Setiap Agen: Menyatukan Ekosistem Pengembang Agentik lewat Think4Ever dan MCP</a>.</p>
 
 <h3 class="text-xl font-bold text-gray-900 mt-8 mb-4">Kekuatan masing-masing alat</h3>
 

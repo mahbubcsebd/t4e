@@ -150,7 +150,7 @@ hideThumbnail: true
 <figcaption class="text-center text-sm text-gray-400 mt-3 italic">Think MCP planı herhangi bir MCP istemcisine sunar.</figcaption>
 </figure>
 
-<p><strong>Pratikte ne değişir.</strong> Belgelenmiş bir Claude Code oturumunda geliştirici, ajandan arayüzü yerel olarak oluşturmasını istedi. Ajan hiçbir şey tasarlamadı: sayfa işaretlemesi, genel bir stil sayfası ve yazılı bir tasarım sözleşmesiyle birlikte 21 tamamlanmış ekranı yapılandırılmış veri olarak çekti ve localhost'ta gezilebilir bir uygulama elde etti. Ardından sunucu yöntemleri istendiğinde, 23 varlıklı bir ERD'yi ve adlandırılmış iş kurallarını çekti ve yeniden anlatmaya gerek kalmadan bunlara göre kod yazdı.</p>
+<p><strong>Pratikte ne değişir.</strong> Belgelenmiş bir Claude Code oturumunda geliştirici, ajandan arayüzü yerel olarak oluşturmasını istedi. Ajan hiçbir şey tasarlamadı: sayfa işaretlemesi, genel bir stil sayfası ve yazılı bir tasarım sözleşmesiyle birlikte 21 tamamlanmış ekranı yapılandırılmış veri olarak çekti ve localhost'ta gezilebilir bir uygulama elde etti. Ardından sunucu yöntemleri istendiğinde, 23 varlıklı bir ERD'yi ve adlandırılmış iş kurallarını çekti ve yeniden anlatmaya gerek kalmadan bunlara göre kod yazdı. Bu oturumun kısaltılmış, simüle edilmiş bir sürümü şu yazıda yer alır: <a href="/blog/one-spec-every-agent-unifying-the-agentic-developer-ecosystem-via-think4ever-and-mcp/" class="text-[#1b30a7] hover:underline font-bold">Tek Spesifikasyon, Her Ajan: Ajan Tabanlı Geliştirici Ekosistemini Think4Ever ve MCP ile Birleştirmek</a>.</p>
 
 <h3 class="text-xl font-bold text-gray-900 mt-8 mb-4">Her aracın en güçlü olduğu yer</h3>
 

@@ -182,6 +182,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 </div>
 </div>
 </div>
+<p class="simulated-note text-sm italic text-gray-500 mt-4">Bu günlükler açıklama amacıyla kısaltılmış ve simüle edilmiştir. Gerçek bir Claude Code oturumuna dayanır ve bu oturum şu yazıda anlatılmıştır: <a href="/blog/the-living-blueprint-as-a-system-of-record-for-ai-built-software/" class="text-[#1b30a7] hover:underline font-bold">Bağlam Niyet Değildir: Yapay Zekâ ile Geliştirilen Yazılım için Bir Kayıt Sistemi Olarak Canlı Plan</a>.</p>
 </section>
 
 <div class="h-px bg-gray-100 my-8"></div>

@@ -150,7 +150,7 @@ hideThumbnail: true
 <figcaption class="text-center text-sm text-gray-400 mt-3 italic">A Think MCP bármely MCP-kliensnek kiszolgálja a tervet.</figcaption>
 </figure>
 
-<p><strong>Mi változik a gyakorlatban.</strong> Egy dokumentált Claude Code-munkamenetben a fejlesztő megkérte az ügynököt, hogy építse meg helyben a felületet. Az ügynök semmit nem tervezett: 21 kész képernyőt húzott le strukturált adatként, az oldalak jelölésével, egy globális stíluslappal és egy írott tervezési szerződéssel, és már egy bejárható alkalmazása volt a localhoston. Amikor ezután a szerveroldali metódusokat kérték tőle, lehúzott egy 23 entitásos ERD-t és az elnevezett üzleti szabályokat, és ezekhez kódolt, újramagyarázás nélkül.</p>
+<p><strong>Mi változik a gyakorlatban.</strong> Egy dokumentált Claude Code-munkamenetben a fejlesztő megkérte az ügynököt, hogy építse meg helyben a felületet. Az ügynök semmit nem tervezett: 21 kész képernyőt húzott le strukturált adatként, az oldalak jelölésével, egy globális stíluslappal és egy írott tervezési szerződéssel, és már egy bejárható alkalmazása volt a localhoston. Amikor ezután a szerveroldali metódusokat kérték tőle, lehúzott egy 23 entitásos ERD-t és az elnevezett üzleti szabályokat, és ezekhez kódolt, újramagyarázás nélkül. Ennek a munkamenetnek egy rövidített, szimulált változata itt olvasható: <a href="/blog/one-spec-every-agent-unifying-the-agentic-developer-ecosystem-via-think4ever-and-mcp/" class="text-[#1b30a7] hover:underline font-bold">Egy specifikáció, minden ügynök: az ügynökalapú fejlesztői ökoszisztéma egyesítése a Think4Ever és az MCP segítségével</a>.</p>
 
 <h3 class="text-xl font-bold text-gray-900 mt-8 mb-4">Hol erősebb az egyes eszköz</h3>
 

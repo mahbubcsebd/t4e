@@ -181,6 +181,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 </div>
 </div>
 </div>
+<p class="simulated-note text-sm italic text-gray-500 mt-4">Ces journaux sont condensés et simulés à titre d'illustration. Ils s'appuient sur une vraie session Claude Code, décrite dans <a href="/blog/the-living-blueprint-as-a-system-of-record-for-ai-built-software/" class="text-[#1b30a7] hover:underline font-bold">Le contexte n'est pas l'intention : le plan vivant comme référentiel des logiciels bâtis par IA</a>.</p>
 </section>
 
 <div class="h-px bg-gray-100 my-8"></div>

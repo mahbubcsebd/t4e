@@ -149,7 +149,7 @@ hideThumbnail: true
 <figcaption class="text-center text-sm text-gray-400 mt-3 italic">Think MCPはあらゆるMCPクライアントへブループリントを提供します。</figcaption>
 </figure>
 
-<p><strong>実務で変わること。</strong> 実際に記録されたあるClaude Codeセッションでは、開発者がエージェントにローカルでUIを構築するよう依頼しました。エージェントは自分でデザインを考えることは一切せず、ページマークアップ、グローバルスタイルシート、明文化された設計契約を含む21個の完成済み画面を構造化データとして取得し、localhost上に操作可能なアプリを立ち上げました。続いてサーバーメソッドを依頼すると、23エンティティのERDと名前付きビジネスルールを取得し、再説明なしでそれに沿ってコーディングしました。</p>
+<p><strong>実務で変わること。</strong> 実際に記録されたあるClaude Codeセッションでは、開発者がエージェントにローカルでUIを構築するよう依頼しました。エージェントは自分でデザインを考えることは一切せず、ページマークアップ、グローバルスタイルシート、明文化された設計契約を含む21個の完成済み画面を構造化データとして取得し、localhost上に操作可能なアプリを立ち上げました。続いてサーバーメソッドを依頼すると、23エンティティのERDと名前付きビジネスルールを取得し、再説明なしでそれに沿ってコーディングしました。このセッションの要約・シミュレーション版は<a href="/blog/one-spec-every-agent-unifying-the-agentic-developer-ecosystem-via-think4ever-and-mcp/" class="text-[#1b30a7] hover:underline font-bold">一つの仕様を全エージェントへ：Think4EverとMCPで開発環境を統合</a>に掲載しています。</p>
 
 <h3 class="text-xl font-bold text-gray-900 mt-8 mb-4">各ツールの強み</h3>
 

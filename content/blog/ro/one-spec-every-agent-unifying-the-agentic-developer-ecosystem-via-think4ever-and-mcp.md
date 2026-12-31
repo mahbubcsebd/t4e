@@ -78,7 +78,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 <p>Agenții de programare sunt complet limitați de fereastra lor de context. Think4Ever stochează blueprintul produsului ca o structură permanentă, citibilă de mașini, care cuprinde concepte, contracte de design, fluxuri de utilizator, reguli de business denumite, ERD-uri, contracte API, designuri UI și matrice de roluri/acces. Deoarece fiecare instrument din mediu se conectează la exact aceeași specificație prin MCP, dependența de un singur instrument dispare.</p>
 <div class="bg-blue-50/50 border-l-4 border-primary p-4 rounded-r-xl my-4">
 <span class="block text-[10px] font-bold text-primary uppercase tracking-wider mb-1">Model standard de prompt pentru interoperarea clienților</span>
-<p class="text-sm italic text-gray-700">„Citește conceptul Think4Ever activ înainte de orice altceva și tratează-l ca sursă de adevăr pentru această sesiune.”</p>
+<p class="text-sm italic text-gray-700">„Citiți conceptul Think4Ever activ înainte de orice altceva și tratați-l ca sursă de adevăr pentru această sesiune.”</p>
 </div>
 </div>
 
@@ -87,7 +87,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 <p>Dezvoltatorii nu mai pierd primele 20 de minute ale fiecărei sesiuni de programare redescriind modelele de date, endpoint-urile sau regulile de design asistenților lor de chat. Clientul preia acești parametri programatic, la pornire.</p>
 <div class="bg-blue-50/50 border-l-4 border-primary p-4 rounded-r-xl my-4">
 <span class="block text-[10px] font-bold text-primary uppercase tracking-wider mb-1">Model standard de prompt pentru interoperarea clienților</span>
-<p class="text-sm italic text-gray-700">„Încarcă contextul proiectului meu din Think4Ever (conceptul, obiectele de date, contractele API și regulile de design) în loc să-mi ceri să-l descriu.”</p>
+<p class="text-sm italic text-gray-700">„Încărcați contextul proiectului meu din Think4Ever (conceptul, obiectele de date, contractele API și regulile de design) în loc să-mi cereți să-l descriu.”</p>
 </div>
 </div>
 
@@ -96,7 +96,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 <p>Ciclul de viață al sarcinilor este complet democratizat între instrumente. Sub-agenții pot lista, prelua, actualiza și închide sarcinile proiectului nativ, din orice interfață conectată, menținând starea echipei perfect sincronizată, indiferent dacă dezvoltatorul lucrează într-un terminal sau într-un spațiu vizual de IDE.</p>
 <div class="bg-blue-50/50 border-l-4 border-primary p-4 rounded-r-xl my-4">
 <span class="block text-[10px] font-bold text-primary uppercase tracking-wider mb-1">Model standard de prompt pentru interoperarea clienților</span>
-<p class="text-sm italic text-gray-700">„Listează sarcinile mele deschise din Think4Ever și începe-o pe cea cu prioritatea cea mai mare.”</p>
+<p class="text-sm italic text-gray-700">„Listați sarcinile mele deschise din Think4Ever și începeți-o pe cea cu prioritatea cea mai mare.”</p>
 </div>
 </div>
 
@@ -105,7 +105,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 <p>Când suitele de teste locale eșuează sau apar bug-uri la rulare în timpul sesiunii, agentul care execută contactează direct gateway-ul MCP pentru a raporta o problemă cu tot contextul arhitectural, împiedicând dispariția jurnalelor de depanare odată cu încheierea conversației.</p>
 <div class="bg-blue-50/50 border-l-4 border-primary p-4 rounded-r-xl my-4">
 <span class="block text-[10px] font-bold text-primary uppercase tracking-wider mb-1">Model standard de prompt pentru interoperarea clienților</span>
-<p class="text-sm italic text-gray-700">„Creează o problemă Think4Ever pentru acest test eșuat, cu stack trace-ul și analiza ta a cauzei principale.”</p>
+<p class="text-sm italic text-gray-700">„Creați o problemă Think4Ever pentru acest test eșuat, cu stack trace-ul și analiza dvs. a cauzei principale.”</p>
 </div>
 </div>
 
@@ -114,7 +114,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 <p>Când un inginer execută o refactorizare structurală, agentul nu actualizează doar fișierele locale, ci și blueprinturile din Think4Ever, asigurând că documentația urmărește nativ și dinamic modificările de cod.</p>
 <div class="bg-blue-50/50 border-l-4 border-primary p-4 rounded-r-xl my-4">
 <span class="block text-[10px] font-bold text-primary uppercase tracking-wider mb-1">Model standard de prompt pentru interoperarea clienților</span>
-<p class="text-sm italic text-gray-700">„Am împărțit modulul de facturare în două; actualizează conceptul și cerințele Think4Ever în consecință.”</p>
+<p class="text-sm italic text-gray-700">„Am împărțit modulul de facturare în două; actualizați conceptul și cerințele Think4Ever în consecință.”</p>
 </div>
 </div>
 
@@ -123,7 +123,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 <p>Cunoștințele despre produs rămân localizate în Think4Ever, în loc să fie fragmentate în istoricele de chat disparate ale furnizorilor. Echipele de inginerie își pot schimba stack-ul de agenți în mijlocul proiectului fără a pierde elanul contextului.</p>
 <div class="bg-blue-50/50 border-l-4 border-primary p-4 rounded-r-xl my-4">
 <span class="block text-[10px] font-bold text-primary uppercase tracking-wider mb-1">Model standard de prompt pentru interoperarea clienților</span>
-<p class="text-sm italic text-gray-700">„Ești nou în acest proiect: citește tot ce se află în Think4Ever și continuă de unde s-a oprit agentul anterior.”</p>
+<p class="text-sm italic text-gray-700">„Sunteți nou în acest proiect: citiți tot ce se află în Think4Ever și continuați de unde s-a oprit agentul anterior.”</p>
 </div>
 </div>
 </div>
@@ -181,6 +181,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 </div>
 </div>
 </div>
+<p class="simulated-note text-sm italic text-gray-500 mt-4">Aceste jurnale sunt condensate și simulate cu scop ilustrativ. Se bazează pe o sesiune reală Claude Code, descrisă în <a href="/blog/the-living-blueprint-as-a-system-of-record-for-ai-built-software/" class="text-[#1b30a7] hover:underline font-bold">Contextul nu este intenție: blueprintul viu ca sistem de evidență pentru software construit cu AI</a>.</p>
 </section>
 
 <div class="h-px bg-gray-100 my-8"></div>

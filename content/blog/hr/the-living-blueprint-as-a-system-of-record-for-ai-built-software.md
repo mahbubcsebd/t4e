@@ -150,7 +150,7 @@ hideThumbnail: true
 <figcaption class="text-center text-sm text-gray-400 mt-3 italic">Think MCP poslužuje nacrt svakom MCP klijentu.</figcaption>
 </figure>
 
-<p><strong>Što se mijenja u praksi.</strong> U jednoj dokumentiranoj sesiji Claude Codea programer je zatražio od agenta da lokalno izgradi UI. Agent nije ništa dizajnirao: dohvatio je 21 gotov zaslon kao strukturirane podatke, s oznakama stranica, globalnim stilskim predloškom i pisanim dizajnerskim ugovorom, i dobio aplikaciju kojom se može kretati na localhostu. Kad je zatim zatražio metode poslužitelja, dohvatio je ERD s 23 entiteta i imenovana poslovna pravila te kodirao prema njima, bez ponovnog objašnjavanja.</p>
+<p><strong>Što se mijenja u praksi.</strong> U jednoj dokumentiranoj sesiji Claude Codea programer je zatražio od agenta da lokalno izgradi UI. Agent nije ništa dizajnirao: dohvatio je 21 gotov zaslon kao strukturirane podatke, s oznakama stranica, globalnim stilskim predloškom i pisanim dizajnerskim ugovorom, i dobio aplikaciju kojom se može kretati na localhostu. Kad je zatim zatražio metode poslužitelja, dohvatio je ERD s 23 entiteta i imenovana poslovna pravila te kodirao prema njima, bez ponovnog objašnjavanja. Skraćena, simulirana verzija ove sesije nalazi se u članku <a href="/blog/one-spec-every-agent-unifying-the-agentic-developer-ecosystem-via-think4ever-and-mcp/" class="text-[#1b30a7] hover:underline font-bold">Jedna specifikacija, svaki agent: ujedinjavanje agentnog razvojnog ekosustava uz Think4Ever i MCP</a>.</p>
 
 <h3 class="text-xl font-bold text-gray-900 mt-8 mb-4">Gdje je koji alat najjači</h3>
 

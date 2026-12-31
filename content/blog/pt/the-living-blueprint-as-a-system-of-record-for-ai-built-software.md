@@ -149,7 +149,7 @@ hideThumbnail: true
 <figcaption class="text-center text-sm text-gray-400 mt-3 italic">O Think MCP entrega o blueprint para qualquer cliente MCP.</figcaption>
 </figure>
 
-<p><strong>O que muda na prática.</strong> Em uma sessão documentada do Claude Code, o desenvolvedor pediu ao agente que construísse a UI localmente. O agente não projetou nada do zero: puxou 21 telas finalizadas como dados estruturados, com marcação de página, folha de estilos global e um contrato escrito de design, entregando uma aplicação navegável em localhost. Em seguida, ao receber o pedido pelos métodos de servidor, puxou um ERD de 23 entidades e as regras de negócio nomeadas e programou sobre eles, sem precisar reexplicar nada.</p>
+<p><strong>O que muda na prática.</strong> Em uma sessão documentada do Claude Code, o desenvolvedor pediu ao agente que construísse a UI localmente. O agente não projetou nada do zero: puxou 21 telas finalizadas como dados estruturados, com marcação de página, folha de estilos global e um contrato escrito de design, entregando uma aplicação navegável em localhost. Em seguida, ao receber o pedido pelos métodos de servidor, puxou um ERD de 23 entidades e as regras de negócio nomeadas e programou sobre eles, sem precisar reexplicar nada. Uma versão condensada e simulada desta sessão aparece em <a href="/blog/one-spec-every-agent-unifying-the-agentic-developer-ecosystem-via-think4ever-and-mcp/" class="text-[#1b30a7] hover:underline font-bold">Uma Especificação, Qualquer Agente: Unificando o Ecossistema Agêntico com Think4Ever e MCP</a>.</p>
 
 <h3 class="text-xl font-bold text-gray-900 mt-8 mb-4">Onde cada ferramenta é mais forte</h3>
 

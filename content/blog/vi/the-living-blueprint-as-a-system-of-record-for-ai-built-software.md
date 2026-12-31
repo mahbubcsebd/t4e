@@ -149,7 +149,7 @@ hideThumbnail: true
 <figcaption class="text-center text-sm text-gray-400 mt-3 italic">Think MCP phục vụ bản thiết kế cho mọi máy khách MCP.</figcaption>
 </figure>
 
-<p><strong>Điều thay đổi trong thực tế.</strong> Trong một phiên Claude Code được ghi nhận, lập trình viên yêu cầu agent dựng phần UI ở máy cục bộ. Agent không phải tự thiết kế gì cả: nó kéo 21 màn hình hoàn chỉnh dưới dạng dữ liệu có cấu trúc kèm mã đánh dấu trang, bảng kiểu toàn cục và hợp đồng thiết kế bằng văn bản, và có ngay một ứng dụng điều hướng được trên localhost. Khi được yêu cầu làm tiếp các phương thức máy chủ, nó kéo tiếp sơ đồ ERD 23 thực thể cùng các quy tắc nghiệp vụ đã đặt tên để lập trình bám sát theo đó mà không cần giải thích lại bất kỳ điều gì.</p>
+<p><strong>Điều thay đổi trong thực tế.</strong> Trong một phiên Claude Code được ghi nhận, lập trình viên yêu cầu agent dựng phần UI ở máy cục bộ. Agent không phải tự thiết kế gì cả: nó kéo 21 màn hình hoàn chỉnh dưới dạng dữ liệu có cấu trúc kèm mã đánh dấu trang, bảng kiểu toàn cục và hợp đồng thiết kế bằng văn bản, và có ngay một ứng dụng điều hướng được trên localhost. Khi được yêu cầu làm tiếp các phương thức máy chủ, nó kéo tiếp sơ đồ ERD 23 thực thể cùng các quy tắc nghiệp vụ đã đặt tên để lập trình bám sát theo đó mà không cần giải thích lại bất kỳ điều gì. Phiên bản rút gọn và mô phỏng của phiên này xuất hiện trong <a href="/blog/one-spec-every-agent-unifying-the-agentic-developer-ecosystem-via-think4ever-and-mcp/" class="text-[#1b30a7] hover:underline font-bold">Một đặc tả, mọi agent: Thống nhất hệ sinh thái qua MCP</a>.</p>
 
 <h3 class="text-xl font-bold text-gray-900 mt-8 mb-4">Thế mạnh riêng của từng công cụ</h3>
 

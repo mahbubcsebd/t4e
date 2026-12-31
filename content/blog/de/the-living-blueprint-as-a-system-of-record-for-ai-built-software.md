@@ -149,7 +149,7 @@ hideThumbnail: true
 <figcaption class="text-center text-sm text-gray-400 mt-3 italic">Think MCP stellt den Bauplan jedem MCP-Client bereit.</figcaption>
 </figure>
 
-<p><strong>Was sich in der Praxis ändert.</strong> In einer dokumentierten Claude-Code-Sitzung bat der Entwickler den Agenten, die UI lokal aufzubauen. Der Agent entwarf nichts frei Hand: Er zog 21 fertige Ansichten als strukturierte Daten samt Seiten-Markup, globalem Stylesheet und schriftlichem Designvertrag – und hatte sofort eine navigierbare App auf localhost. Als Nächstes nach den Server-Methoden gefragt, zog er ein 23-Entitäten-ERD und die benannten Geschäftsregeln und programmierte strikt dagegen – ohne jedes Neuerklären.</p>
+<p><strong>Was sich in der Praxis ändert.</strong> In einer dokumentierten Claude-Code-Sitzung bat der Entwickler den Agenten, die UI lokal aufzubauen. Der Agent entwarf nichts frei Hand: Er zog 21 fertige Ansichten als strukturierte Daten samt Seiten-Markup, globalem Stylesheet und schriftlichem Designvertrag – und hatte sofort eine navigierbare App auf localhost. Als Nächstes nach den Server-Methoden gefragt, zog er ein 23-Entitäten-ERD und die benannten Geschäftsregeln und programmierte strikt dagegen – ohne jedes Neuerklären. Eine gekürzte, simulierte Fassung dieser Sitzung finden Sie in <a href="/blog/one-spec-every-agent-unifying-the-agentic-developer-ecosystem-via-think4ever-and-mcp/" class="text-[#1b30a7] hover:underline font-bold">Eine Spezifikation, jeder Agent: Das agentische Entwickler-Ökosystem mit Think4Ever und MCP vereinen</a>.</p>
 
 <h3 class="text-xl font-bold text-gray-900 mt-8 mb-4">Wo welches Tool am stärksten ist</h3>
 

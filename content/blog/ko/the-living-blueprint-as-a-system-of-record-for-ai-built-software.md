@@ -149,7 +149,7 @@ hideThumbnail: true
 <figcaption class="text-center text-sm text-gray-400 mt-3 italic">Think MCP가 모든 MCP 클라이언트에 블루프린트를 제공합니다.</figcaption>
 </figure>
 
-<p><strong>실무에서 달라지는 점.</strong> 기록된 한 Claude Code 세션에서 개발자는 에이전트에게 로컬에서 UI를 구축해 달라고 요청했습니다. 에이전트는 아무것도 새로 설계하지 않고 페이지 마크업, 전역 스타일시트 및 명문화된 설계 계약이 포함된 21개의 완성된 화면을 구조화된 데이터로 가져와 localhost에 탐색 가능한 앱을 바로 띄웠습니다. 이어서 서버 메서드를 요청하자 23개 엔티티 ERD와 명명된 비즈니스 규칙을 가져와 별도의 재설명 없이 그 기준에 맞춰 코딩했습니다.</p>
+<p><strong>실무에서 달라지는 점.</strong> 기록된 한 Claude Code 세션에서 개발자는 에이전트에게 로컬에서 UI를 구축해 달라고 요청했습니다. 에이전트는 아무것도 새로 설계하지 않고 페이지 마크업, 전역 스타일시트 및 명문화된 설계 계약이 포함된 21개의 완성된 화면을 구조화된 데이터로 가져와 localhost에 탐색 가능한 앱을 바로 띄웠습니다. 이어서 서버 메서드를 요청하자 23개 엔티티 ERD와 명명된 비즈니스 규칙을 가져와 별도의 재설명 없이 그 기준에 맞춰 코딩했습니다. 이 세션을 요약하고 시뮬레이션한 버전은 <a href="/blog/one-spec-every-agent-unifying-the-agentic-developer-ecosystem-via-think4ever-and-mcp/" class="text-[#1b30a7] hover:underline font-bold">하나의 명세, 모든 에이전트: Think4Ever와 MCP로 에이전트 개발 생태계 통합</a>에 실려 있습니다.</p>
 
 <h3 class="text-xl font-bold text-gray-900 mt-8 mb-4">각 도구가 가장 뛰어난 영역</h3>
 

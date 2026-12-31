@@ -150,7 +150,7 @@ hideThumbnail: true
 <figcaption class="text-center text-sm text-gray-400 mt-3 italic">Think MCP servește blueprintul oricărui client MCP.</figcaption>
 </figure>
 
-<p><strong>Ce se schimbă în practică.</strong> Într-o sesiune Claude Code documentată, dezvoltatorul a cerut agentului să construiască UI-ul local. Agentul nu a proiectat nimic: a preluat 21 de ecrane finalizate ca date structurate, cu markup de pagină, o foaie de stil globală și un contract de design scris, și a avut o aplicație navigabilă pe localhost. Întrebat apoi de metodele de server, a preluat un ERD cu 23 de entități și regulile de business denumite și a scris cod pe baza lor, fără nicio reexplicare.</p>
+<p><strong>Ce se schimbă în practică.</strong> Într-o sesiune Claude Code documentată, dezvoltatorul a cerut agentului să construiască UI-ul local. Agentul nu a proiectat nimic: a preluat 21 de ecrane finalizate ca date structurate, cu markup de pagină, o foaie de stil globală și un contract de design scris, și a avut o aplicație navigabilă pe localhost. Întrebat apoi de metodele de server, a preluat un ERD cu 23 de entități și regulile de business denumite și a scris cod pe baza lor, fără nicio reexplicare. O versiune condensată și simulată a acestei sesiuni apare în <a href="/blog/one-spec-every-agent-unifying-the-agentic-developer-ecosystem-via-think4ever-and-mcp/" class="text-[#1b30a7] hover:underline font-bold">O specificație, fiecare agent: unificarea ecosistemului agentic al dezvoltatorilor prin Think4Ever și MCP</a>.</p>
 
 <h3 class="text-xl font-bold text-gray-900 mt-8 mb-4">Unde este fiecare instrument cel mai puternic</h3>
 

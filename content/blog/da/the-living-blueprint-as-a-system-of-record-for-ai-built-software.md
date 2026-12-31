@@ -149,7 +149,7 @@ hideThumbnail: true
 <figcaption class="text-center text-sm text-gray-400 mt-3 italic">Think MCP leverer blueprintet til enhver MCP-klient.</figcaption>
 </figure>
 
-<p><strong>Hvad der ændrer sig i praksis.</strong> I én dokumenteret Claude Code-session bad udvikleren agenten om at bygge brugergrænsefladen lokalt. Agenten designede intet selv: den hentede 21 færdige skærme som strukturerede data med sidemarkup, ét globalt stylesheet og en skriftlig designkontrakt og havde en navigerbar app kørende på localhost. Da den dernæst blev bedt om servermetoderne, hentede den et ERD med 23 entiteter og de navngivne forretningsregler og kodede direkte op imod dem uden nogen genforklaring.</p>
+<p><strong>Hvad der ændrer sig i praksis.</strong> I én dokumenteret Claude Code-session bad udvikleren agenten om at bygge brugergrænsefladen lokalt. Agenten designede intet selv: den hentede 21 færdige skærme som strukturerede data med sidemarkup, ét globalt stylesheet og en skriftlig designkontrakt og havde en navigerbar app kørende på localhost. Da den dernæst blev bedt om servermetoderne, hentede den et ERD med 23 entiteter og de navngivne forretningsregler og kodede direkte op imod dem uden nogen genforklaring. En forkortet, simuleret version af denne session findes i <a href="/blog/one-spec-every-agent-unifying-the-agentic-developer-ecosystem-via-think4ever-and-mcp/" class="text-[#1b30a7] hover:underline font-bold">Én specifikation, hver agent: Saml det agentiske udviklerøkosystem via Think4Ever og MCP</a>.</p>
 
 <h3 class="text-xl font-bold text-gray-900 mt-8 mb-4">Hvor hvert værktøj står stærkest</h3>
 

@@ -181,6 +181,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 </div>
 </div>
 </div>
+<p class="simulated-note text-sm italic text-gray-500 mt-4">这些日志经过精简并模拟，仅作说明之用。它们基于一次真实的 Claude Code 会话，详见<a href="/blog/the-living-blueprint-as-a-system-of-record-for-ai-built-software/" class="text-[#1b30a7] hover:underline font-bold">上下文不等于意图：活蓝图作为 AI 构建软件的系统记录</a>。</p>
 </section>
 
 <div class="h-px bg-gray-100 my-8"></div>

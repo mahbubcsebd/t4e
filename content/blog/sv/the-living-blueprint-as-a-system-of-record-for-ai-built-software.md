@@ -149,7 +149,7 @@ hideThumbnail: true
 <figcaption class="text-center text-sm text-gray-400 mt-3 italic">Think MCP serverar blueprinten till valfri MCP-klient.</figcaption>
 </figure>
 
-<p><strong>Vad som förändras i praktiken.</strong> I en dokumenterad session med Claude Code bad utvecklaren agenten att bygga gränssnittet lokalt. Agenten designade ingenting själv: den hämtade 21 färdiga skärmar som strukturerade data, med sidkod, global stilmall och ett skrivet designkontrakt, och hade en navigerbar app körande på localhost. När den därefter ombads bygga servermetoderna hämtade den en ERD med 23 entiteter samt de namngivna affärsreglerna och kodade mot dem utan några omförklaringar.</p>
+<p><strong>Vad som förändras i praktiken.</strong> I en dokumenterad session med Claude Code bad utvecklaren agenten att bygga gränssnittet lokalt. Agenten designade ingenting själv: den hämtade 21 färdiga skärmar som strukturerade data, med sidkod, global stilmall och ett skrivet designkontrakt, och hade en navigerbar app körande på localhost. När den därefter ombads bygga servermetoderna hämtade den en ERD med 23 entiteter samt de namngivna affärsreglerna och kodade mot dem utan några omförklaringar. En förkortad, simulerad version av den här sessionen finns i <a href="/blog/one-spec-every-agent-unifying-the-agentic-developer-ecosystem-via-think4ever-and-mcp/" class="text-[#1b30a7] hover:underline font-bold">En specifikation, varje agent: Think4Ever och MCP</a>.</p>
 
 <h3 class="text-xl font-bold text-gray-900 mt-8 mb-4">Var respektive verktyg är starkast</h3>
 

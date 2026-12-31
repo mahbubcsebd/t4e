@@ -149,7 +149,7 @@ hideThumbnail: true
 <figcaption class="text-center text-sm text-gray-400 mt-3 italic">Think MCP sert le plan à tout client MCP.</figcaption>
 </figure>
 
-<p><strong>Ce qui change en pratique.</strong> Lors d'une session Claude Code documentée, le développeur a demandé à l'agent de construire l'UI en local. L'agent n'a rien conçu lui-même : il a récupéré 21 écrans finalisés sous forme structurée, avec balisage des pages, feuille de style globale et contrat de design écrit, et obtenu une application navigable sur localhost. Interrogé ensuite pour les méthodes serveur, il a récupéré un ERD à 23 entités et les règles métier nommées et a codé en s'y conformant, sans aucune réexplication.</p>
+<p><strong>Ce qui change en pratique.</strong> Lors d'une session Claude Code documentée, le développeur a demandé à l'agent de construire l'UI en local. L'agent n'a rien conçu lui-même : il a récupéré 21 écrans finalisés sous forme structurée, avec balisage des pages, feuille de style globale et contrat de design écrit, et obtenu une application navigable sur localhost. Interrogé ensuite pour les méthodes serveur, il a récupéré un ERD à 23 entités et les règles métier nommées et a codé en s'y conformant, sans aucune réexplication. Une version condensée et simulée de cette session figure dans <a href="/blog/one-spec-every-agent-unifying-the-agentic-developer-ecosystem-via-think4ever-and-mcp/" class="text-[#1b30a7] hover:underline font-bold">Une spécification, chaque agent : unifier l'écosystème développeur agentique via Think4Ever et MCP</a>.</p>
 
 <h3 class="text-xl font-bold text-gray-900 mt-8 mb-4">Là où chaque outil excelle</h3>
 

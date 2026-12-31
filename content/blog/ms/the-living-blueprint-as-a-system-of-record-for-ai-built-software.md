@@ -150,7 +150,7 @@ hideThumbnail: true
 <figcaption class="text-center text-sm text-gray-400 mt-3 italic">Think MCP menyediakan blueprint kepada mana-mana klien MCP.</figcaption>
 </figure>
 
-<p><strong>Apa yang berubah dalam amalan.</strong> Dalam satu sesi Claude Code yang didokumenkan, pembangun meminta ejen membina UI secara setempat. Ejen tidak mereka bentuk apa-apa: ia mengambil 21 skrin siap sebagai data berstruktur, dengan markup halaman, helaian gaya global dan kontrak reka bentuk bertulis, dan memperoleh aplikasi yang boleh dilayari pada localhost. Apabila diminta seterusnya untuk kaedah pelayan, ia mengambil ERD 23 entiti dan peraturan perniagaan bernama dan mengekod berdasarkannya, tanpa menerangkan semula.</p>
+<p><strong>Apa yang berubah dalam amalan.</strong> Dalam satu sesi Claude Code yang didokumenkan, pembangun meminta ejen membina UI secara setempat. Ejen tidak mereka bentuk apa-apa: ia mengambil 21 skrin siap sebagai data berstruktur, dengan markup halaman, helaian gaya global dan kontrak reka bentuk bertulis, dan memperoleh aplikasi yang boleh dilayari pada localhost. Apabila diminta seterusnya untuk kaedah pelayan, ia mengambil ERD 23 entiti dan peraturan perniagaan bernama dan mengekod berdasarkannya, tanpa menerangkan semula. Versi ringkas dan simulasi sesi ini terdapat dalam <a href="/blog/one-spec-every-agent-unifying-the-agentic-developer-ecosystem-via-think4ever-and-mcp/" class="text-[#1b30a7] hover:underline font-bold">One Spec, Every Agent: Menyatukan Ekosistem Pembangun Agentik melalui Think4Ever dan MCP</a>.</p>
 
 <h3 class="text-xl font-bold text-gray-900 mt-8 mb-4">Di mana setiap alat paling kuat</h3>
 

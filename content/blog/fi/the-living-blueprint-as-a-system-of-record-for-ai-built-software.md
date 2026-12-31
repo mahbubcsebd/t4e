@@ -149,7 +149,7 @@ hideThumbnail: true
 <figcaption class="text-center text-sm text-gray-400 mt-3 italic">Think MCP tarjoilee blueprintin mille tahansa MCP-asiakkaalle.</figcaption>
 </figure>
 
-<p><strong>Mikä muuttuu käytännössä.</strong> Yhdessä dokumentoidussa Claude Code -istunnossa kehittäjä pyysi agenttia rakentamaan käyttöliittymän paikallisesti. Agentti ei suunnitellut mitään: se haki 21 valmista näkymää jäsenneltynä datana sivumerkintöineen, globaaleine tyylitiedostoineen ja kirjoitettuine suunnittelusopimuksineen, ja sillä oli navigoitava sovellus localhostissa. Kun seuraavaksi pyydettiin palvelinmetodeja, se haki 23 entiteetin ER-kaavion ja nimetyt liiketoimintasäännöt ja koodasi niitä vasten ilman uudelleenselittämistä.</p>
+<p><strong>Mikä muuttuu käytännössä.</strong> Yhdessä dokumentoidussa Claude Code -istunnossa kehittäjä pyysi agenttia rakentamaan käyttöliittymän paikallisesti. Agentti ei suunnitellut mitään: se haki 21 valmista näkymää jäsenneltynä datana sivumerkintöineen, globaaleine tyylitiedostoineen ja kirjoitettuine suunnittelusopimuksineen, ja sillä oli navigoitava sovellus localhostissa. Kun seuraavaksi pyydettiin palvelinmetodeja, se haki 23 entiteetin ER-kaavion ja nimetyt liiketoimintasäännöt ja koodasi niitä vasten ilman uudelleenselittämistä. Tiivistetty, simuloitu versio tästä istunnosta on artikkelissa <a href="/blog/one-spec-every-agent-unifying-the-agentic-developer-ecosystem-via-think4ever-and-mcp/" class="text-[#1b30a7] hover:underline font-bold">Yksi määritys, kaikki agentit: Think4Ever ja MCP</a>.</p>
 
 <h3 class="text-xl font-bold text-gray-900 mt-8 mb-4">Missä kumpikin työkalu on vahvimmillaan</h3>
 

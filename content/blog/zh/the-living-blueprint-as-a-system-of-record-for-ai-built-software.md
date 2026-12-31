@@ -149,7 +149,7 @@ hideThumbnail: true
 <figcaption class="text-center text-sm text-gray-400 mt-3 italic">Think MCP 向任何 MCP 客户端提供蓝图。</figcaption>
 </figure>
 
-<p><strong>实践中有何变化。</strong>在一次有记录的 Claude Code 会话中，开发者让智能体在本地构建 UI。智能体没有设计任何东西：它以结构化数据的形式拉取了 21 个成品界面，包括页面标记、全局样式表和一份书面的设计契约，并在 localhost 上得到一个可导航的应用。接着被要求编写服务端方法时，它拉取了一份包含 23 个实体的 ERD 和具名业务规则，并据此编码，无需重新解释。</p>
+<p><strong>实践中有何变化。</strong>在一次有记录的 Claude Code 会话中，开发者让智能体在本地构建 UI。智能体没有设计任何东西：它以结构化数据的形式拉取了 21 个成品界面，包括页面标记、全局样式表和一份书面的设计契约，并在 localhost 上得到一个可导航的应用。接着被要求编写服务端方法时，它拉取了一份包含 23 个实体的 ERD 和具名业务规则，并据此编码，无需重新解释。该会话的精简模拟版见<a href="/blog/one-spec-every-agent-unifying-the-agentic-developer-ecosystem-via-think4ever-and-mcp/" class="text-[#1b30a7] hover:underline font-bold">一份规范，所有智能体：通过 Think4Ever 和 MCP 统一智能体开发者生态</a>。</p>
 
 <h3 class="text-xl font-bold text-gray-900 mt-8 mb-4">各个工具的强项所在</h3>
 

@@ -181,6 +181,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 </div>
 </div>
 </div>
+<p class="simulated-note text-sm italic text-gray-500 mt-4">Các nhật ký này được rút gọn và mô phỏng để minh họa. Chúng dựa trên một phiên Claude Code thực tế, được mô tả trong <a href="/blog/the-living-blueprint-as-a-system-of-record-for-ai-built-software/" class="text-[#1b30a7] hover:underline font-bold">Ngữ cảnh chưa phải ý định: Bản Thiết Kế Sống cho AI</a>.</p>
 </section>
 
 <div class="h-px bg-gray-100 my-8"></div>

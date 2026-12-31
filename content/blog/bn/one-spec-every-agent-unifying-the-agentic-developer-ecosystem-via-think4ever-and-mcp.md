@@ -182,6 +182,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 </div>
 </div>
 </div>
+<p class="simulated-note text-sm italic text-gray-500 mt-4">এই লগগুলো সংক্ষিপ্ত ও বোঝানোর জন্য সিমুলেটেড। এগুলো একটি বাস্তব Claude Code সেশনের ওপর ভিত্তি করে তৈরি, যা এখানে বর্ণিত: <a href="/blog/the-living-blueprint-as-a-system-of-record-for-ai-built-software/" class="text-[#1b30a7] hover:underline font-bold">কনটেক্সট মানেই উদ্দেশ্য নয়: AI-নির্মিত সফটওয়্যারের সিস্টেম অফ রেকর্ড হিসেবে জীবন্ত ব্লুপ্রিন্ট</a>।</p>
 </section>
 
 <div class="h-px bg-gray-100 my-8"></div>

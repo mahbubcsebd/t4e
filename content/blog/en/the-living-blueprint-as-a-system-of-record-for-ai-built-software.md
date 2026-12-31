@@ -150,7 +150,7 @@ hideThumbnail: true
 <figcaption class="text-center text-sm text-gray-400 mt-3 italic">Think MCP serves the blueprint to any MCP client.</figcaption>
 </figure>
 
-<p><strong>What changes in practice.</strong> In one documented Claude Code session, the developer asked the agent to build the UI locally. The agent did not design anything: it pulled 21 finished screens as structured data, with page markup, a global stylesheet and a written design contract, and had a navigable app on localhost. Asked next for the server methods, it pulled a 23-entity ERD and the named business rules and coded against them, with no re-explaining.</p>
+<p><strong>What changes in practice.</strong> In one documented Claude Code session, the developer asked the agent to build the UI locally. The agent did not design anything: it pulled 21 finished screens as structured data, with page markup, a global stylesheet and a written design contract, and had a navigable app on localhost. Asked next for the server methods, it pulled a 23-entity ERD and the named business rules and coded against them, with no re-explaining. A condensed, simulated version of this session appears in <a href="/blog/one-spec-every-agent-unifying-the-agentic-developer-ecosystem-via-think4ever-and-mcp/" class="text-[#1b30a7] hover:underline font-bold">One Spec, Every Agent: Unifying the Agentic Developer Ecosystem via Think4Ever and MCP</a>.</p>
 
 <h3 class="text-xl font-bold text-gray-900 mt-8 mb-4">Where each tool is strongest</h3>
 

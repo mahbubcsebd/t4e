@@ -181,6 +181,7 @@ image: "/images/blog/one-spec-every-agent-thumbnail.jpg"
 </div>
 </div>
 </div>
+<p class="simulated-note text-sm italic text-gray-500 mt-4">Nämä lokit on tiivistetty ja simuloitu havainnollistamista varten. Ne perustuvat todelliseen Claude Code -istuntoon, joka on kuvattu artikkelissa <a href="/blog/the-living-blueprint-as-a-system-of-record-for-ai-built-software/" class="text-[#1b30a7] hover:underline font-bold">Konteksti ei ole tavoitetila: elävä blueprint</a>.</p>
 </section>
 
 <div class="h-px bg-gray-100 my-8"></div>

@@ -149,7 +149,7 @@ hideThumbnail: true
 <figcaption class="text-center text-sm text-gray-400 mt-3 italic">Think MCP levert de blueprint aan elke MCP-client.</figcaption>
 </figure>
 
-<p><strong>Wat er in de praktijk verandert.</strong> In een gedocumenteerde Claude Code-sessie vroeg de ontwikkelaar de agent lokaal de UI te bouwen. De agent hoefde niets zelf te bedenken: hij haalde 21 voltooide schermen als gestructureerde data op, compleet met paginamarkup, globale stylesheet en geschreven ontwerpcontract, en had binnen korte tijd een navigeerbare app op localhost. Toen vervolgens om de servermethoden werd gevraagd, haalde de agent een ERD met 23 entiteiten en alle benoemde bedrijfsregels op zonder enige extra uitleg.</p>
+<p><strong>Wat er in de praktijk verandert.</strong> In een gedocumenteerde Claude Code-sessie vroeg de ontwikkelaar de agent lokaal de UI te bouwen. De agent hoefde niets zelf te bedenken: hij haalde 21 voltooide schermen als gestructureerde data op, compleet met paginamarkup, globale stylesheet en geschreven ontwerpcontract, en had binnen korte tijd een navigeerbare app op localhost. Toen vervolgens om de servermethoden werd gevraagd, haalde de agent een ERD met 23 entiteiten en alle benoemde bedrijfsregels op zonder enige extra uitleg. Een ingekorte, gesimuleerde versie van deze sessie staat in <a href="/blog/one-spec-every-agent-unifying-the-agentic-developer-ecosystem-via-think4ever-and-mcp/" class="text-[#1b30a7] hover:underline font-bold">Eén specificatie, elke agent: het agentic ecosysteem verbinden via Think4Ever en MCP</a>.</p>
 
 <h3 class="text-xl font-bold text-gray-900 mt-8 mb-4">Waar elke tool het sterkst in is</h3>
 
