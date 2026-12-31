@@ -3,8 +3,8 @@ import { spaceBefore } from "@/lib/i18n/spaceBefore";
 
 const ROW_KEYS = ["start", "spec", "architecture", "transparency", "agents", "changes"];
 
-// Positioning (Sunil, 21 Dec 2026): the design-first, spec-driven AI app
-// builder. No competitor names here. Phones stack each row with labels.
+// Positioning (Sunil, 21 Dec 2026): the design-first, spec-driven AI
+// platform. No competitor names here. Phones stack each row with labels.
 export default function WhySection({ lang = "en" }) {
   const t = getServerT(lang);
   const typicalLabel = t("homeWhy.typical");
