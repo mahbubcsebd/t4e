@@ -25,7 +25,6 @@
     "sidekick": "文档：Sidekick",
     "settings": "文档：项目设置",
     "concept": "文档：概念",
-    "eco": "文档：集成",
     "integrations": "全部集成",
     "dev": "文档：Developer Mode",
     "run": "文档：运行应用",
@@ -43,7 +42,6 @@
     "intro": "文档：Designer",
     "roles": "文档：角色与权限",
     "diagrams": "文档：技术图表",
-    "testing": "文档：测试",
     "vc": "文档：版本控制",
     "summary": "文档：概念摘要",
     "funcArch": "文档：功能架构",
@@ -773,7 +771,6 @@
           "title": "十个连接器",
           "description": "Jira、Confluence、Figma、GitHub、Slack、Notion、Linear、Sentry、Google Drive 和 OneDrive。可将条目附加到聊天，或让 AI 搜索它们。",
           "links": [
-            "eco",
             "integrations"
           ]
         }
@@ -1211,9 +1208,7 @@
           "category": "AI",
           "title": "测试用例智能体",
           "description": "根据您的代码编写测试用例：带编号的步骤、每一步的预期结果、优先级和标签，并按领域分组。",
-          "links": [
-            "testing"
-          ]
+          "links": []
         },
         {
           "category": "Build",

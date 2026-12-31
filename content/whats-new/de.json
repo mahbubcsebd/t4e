@@ -25,7 +25,6 @@
     "sidekick": "Doku: Sidekick",
     "settings": "Doku: Projekteinstellungen",
     "concept": "Doku: Konzept",
-    "eco": "Doku: Integrationen",
     "integrations": "Alle Integrationen",
     "dev": "Doku: Developer Mode",
     "run": "Doku: App ausführen",
@@ -43,7 +42,6 @@
     "intro": "Doku: Designer",
     "roles": "Doku: Rollen & Berechtigungen",
     "diagrams": "Doku: Technische Diagramme",
-    "testing": "Doku: Testing",
     "vc": "Doku: Versionskontrolle",
     "summary": "Doku: Konzeptzusammenfassung",
     "funcArch": "Doku: Funktionale Architektur",
@@ -773,7 +771,6 @@
           "title": "Zehn Konnektoren",
           "description": "Jira, Confluence, Figma, GitHub, Slack, Notion, Linear, Sentry, Google Drive und OneDrive. Elemente im Chat anhängen oder von der KI durchsuchen lassen.",
           "links": [
-            "eco",
             "integrations"
           ]
         }
@@ -1211,9 +1208,7 @@
           "category": "AI",
           "title": "Test-Case-Agent",
           "description": "Testfälle direkt aus Ihrem Code abgeleitet: nummerierte Schritte, erwartetes Ergebnis pro Schritt, Prioritäten und Tags, gegliedert nach Bereichen.",
-          "links": [
-            "testing"
-          ]
+          "links": []
         },
         {
           "category": "Build",

@@ -25,7 +25,6 @@
     "sidekick": "Dokumentaatio: Sidekick",
     "settings": "Dokumentaatio: Projektin asetukset",
     "concept": "Dokumentaatio: Konsepti",
-    "eco": "Dokumentaatio: Integraatiot",
     "integrations": "Kaikki integraatiot",
     "dev": "Dokumentaatio: Kehittäjätila",
     "run": "Dokumentaatio: Suorita sovellus",
@@ -43,7 +42,6 @@
     "intro": "Dokumentaatio: Designer",
     "roles": "Dokumentaatio: Roolit ja käyttöoikeudet",
     "diagrams": "Dokumentaatio: Tekniset kaaviot",
-    "testing": "Dokumentaatio: Testaus",
     "vc": "Dokumentaatio: Versionhallinta",
     "summary": "Dokumentaatio: Konseptitiivistelmä",
     "funcArch": "Dokumentaatio: Toiminnallinen arkkitehtuuri",
@@ -773,7 +771,6 @@
           "title": "Kymmenen yhdistintä",
           "description": "Jira, Confluence, Figma, GitHub, Slack, Notion, Linear, Sentry, Google Drive ja OneDrive. Liitä kohteita chattiin tai anna tekoälyn hakea niitä.",
           "links": [
-            "eco",
             "integrations"
           ]
         }
@@ -1211,9 +1208,7 @@
           "category": "AI",
           "title": "Test Case Agent",
           "description": "Koodista kirjoitetut testitapaukset: numeroidut vaiheet, kunkin vaiheen odotettu tulos, prioriteetit ja tunnisteet ryhmiteltyinä alueittain.",
-          "links": [
-            "testing"
-          ]
+          "links": []
         },
         {
           "category": "Build",

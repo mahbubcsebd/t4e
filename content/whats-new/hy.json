@@ -25,7 +25,6 @@
     "sidekick": "Docs: Sidekick",
     "settings": "Docs: Նախագծի կարգավորումներ",
     "concept": "Docs: Concept",
-    "eco": "Docs: Ինտեգրացիաներ",
     "integrations": "Բոլոր ինտեգրացիաները",
     "dev": "Docs: Developer Mode",
     "run": "Docs: Հավելվածի գործարկում",
@@ -43,7 +42,6 @@
     "intro": "Docs: Designer",
     "roles": "Docs: Դերեր և թույլտվություններ",
     "diagrams": "Docs: Տեխնիկական դիագրամներ",
-    "testing": "Docs: Թեստավորում",
     "vc": "Docs: Տարբերակների կառավարում",
     "summary": "Docs: Concept Summary",
     "funcArch": "Docs: Ֆունկցիոնալ ճարտարապետություն",
@@ -773,7 +771,6 @@
           "title": "Տասը կոնեկտոր",
           "description": "Jira, Confluence, Figma, GitHub, Slack, Notion, Linear, Sentry, Google Drive և OneDrive։ Կցեք տարրեր չատին կամ թողեք, որ AI-ն որոնի դրանք։",
           "links": [
-            "eco",
             "integrations"
           ]
         }
@@ -1211,9 +1208,7 @@
           "category": "AI",
           "title": "Test Case Agent",
           "description": "Թեստային դեպքեր, գրված Ձեր կոդից. համարակալված քայլեր, յուրաքանչյուր քայլի ակնկալվող արդյունքը, առաջնահերթություններ և պիտակներ՝ խմբավորված ըստ ոլորտի։",
-          "links": [
-            "testing"
-          ]
+          "links": []
         },
         {
           "category": "Build",

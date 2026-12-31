@@ -25,7 +25,6 @@
     "sidekick": "Docs: Sidekick",
     "settings": "Docs: Paramètres du projet",
     "concept": "Docs: Concept",
-    "eco": "Docs: Intégrations",
     "integrations": "Toutes les intégrations",
     "dev": "Docs: Mode développeur",
     "run": "Docs: Exécuter l'application",
@@ -43,7 +42,6 @@
     "intro": "Docs: Designer",
     "roles": "Docs: Rôles et permissions",
     "diagrams": "Docs: Diagrammes techniques",
-    "testing": "Docs: Tests",
     "vc": "Docs: Gestion de versions",
     "summary": "Docs: Résumé du concept",
     "funcArch": "Docs: Architecture fonctionnelle",
@@ -773,7 +771,6 @@
           "title": "Dix connecteurs",
           "description": "Jira, Confluence, Figma, GitHub, Slack, Notion, Linear, Sentry, Google Drive et OneDrive. Joignez des éléments au chat ou laissez l'IA les rechercher.",
           "links": [
-            "eco",
             "integrations"
           ]
         }
@@ -1211,9 +1208,7 @@
           "category": "AI",
           "title": "Agent de cas de test",
           "description": "Des cas de test rédigés depuis votre code\u00A0: étapes numérotées, résultat attendu pour chaque étape, priorités et étiquettes, regroupés par domaine.",
-          "links": [
-            "testing"
-          ]
+          "links": []
         },
         {
           "category": "Build",

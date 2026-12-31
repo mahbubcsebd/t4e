@@ -25,7 +25,6 @@
     "sidekick": "ডক্স: Sidekick",
     "settings": "ডক্স: প্রজেক্ট সেটিংস",
     "concept": "ডক্স: কনসেপ্ট",
-    "eco": "ডক্স: ইন্টিগ্রেশন",
     "integrations": "সব ইন্টিগ্রেশন",
     "dev": "ডক্স: ডেভেলপার মোড",
     "run": "ডক্স: অ্যাপ চালানো",
@@ -43,7 +42,6 @@
     "intro": "ডক্স: ডিজাইনার",
     "roles": "ডক্স: রোল ও পারমিশন",
     "diagrams": "ডক্স: টেকনিক্যাল ডায়াগ্রাম",
-    "testing": "ডক্স: টেস্টিং",
     "vc": "ডক্স: ভার্সন কন্ট্রোল",
     "summary": "ডক্স: কনসেপ্ট সামারি",
     "funcArch": "ডক্স: ফাংশনাল আর্কিটেকচার",
@@ -416,7 +414,7 @@
       "count": 11,
       "title": "আপনার ভাষা। প্রোডাকশনের জন্য প্রস্তুত।",
       "summary": "পুরো পণ্য আটটি ভাষায়, বিদ্যমান কোডের জন্য গো-লাইভ রিভিউ, এবং আপনার প্রজেক্ট চেনে এমন একটি মার্কেটপ্লেস।",
-      "marker": "Last here three months ago? Everything above this line is new for you.",
+      "marker": "তিন মাস আগে শেষবার এসেছিলেন? এই লাইনের ওপরের সবকিছু আপনার জন্য নতুন।",
       "features": [
         {
           "category": "Workspace",
@@ -710,7 +708,7 @@
       "count": 18,
       "title": "Sidekick হাল ধরে",
       "summary": "ওয়ার্কস্পেসের গড়ন বদলেছে, সহকারী বর্ণনা না করে কাজ করা শুরু করেছে, এবং প্ল্যাটফর্ম অন্য টুলের জন্য খুলে গেছে।",
-      "marker": "Last here six months ago? Everything above this line is new for you.",
+      "marker": "ছয় মাস আগে শেষবার এসেছিলেন? এই লাইনের ওপরের সবকিছু আপনার জন্য নতুন।",
       "features": [
         {
           "category": "AI",
@@ -773,7 +771,6 @@
           "title": "দশটি কানেক্টর",
           "description": "Jira, Confluence, Figma, GitHub, Slack, Notion, Linear, Sentry, Google Drive ও OneDrive। আইটেম চ্যাটে যুক্ত করুন বা AI-কে খুঁজতে দিন।",
           "links": [
-            "eco",
             "integrations"
           ]
         }
@@ -1211,9 +1208,7 @@
           "category": "AI",
           "title": "Test Case Agent",
           "description": "আপনার কোড থেকে লেখা টেস্ট কেস: নম্বরযুক্ত ধাপ, প্রতিটি ধাপের প্রত্যাশিত ফলাফল, প্রায়োরিটি ও ট্যাগ, এলাকা অনুযায়ী সাজানো।",
-          "links": [
-            "testing"
-          ]
+          "links": []
         },
         {
           "category": "Build",
@@ -1240,7 +1235,7 @@
       "count": 6,
       "title": "আপনার রিপোজিটরি, আপনার ডকুমেন্ট",
       "summary": "টিমগুলো শুরুতেই যা চায় তা দুটি: নিজেদের কোড রিপোজিটরির সঙ্গে সংযোগ, আর কনসেপ্ট থেকে লেখা সম্পূর্ণ ডকুমেন্ট।",
-      "marker": "Last here a year ago? Everything above this line is new for you.",
+      "marker": "এক বছর আগে শেষবার এসেছিলেন? এই লাইনের ওপরের সবকিছু আপনার জন্য নতুন।",
       "features": [
         {
           "category": "Build",

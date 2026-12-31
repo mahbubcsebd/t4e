@@ -25,7 +25,6 @@
     "sidekick": "Dokumentacija: Sidekick",
     "settings": "Dokumentacija: postavke projekta",
     "concept": "Dokumentacija: Koncept",
-    "eco": "Dokumentacija: Integracije",
     "integrations": "Sve integracije",
     "dev": "Dokumentacija: Developer Mode",
     "run": "Dokumentacija: pokretanje aplikacije",
@@ -43,7 +42,6 @@
     "intro": "Dokumentacija: Designer",
     "roles": "Dokumentacija: uloge i dopuštenja",
     "diagrams": "Dokumentacija: tehnički dijagrami",
-    "testing": "Dokumentacija: testiranje",
     "vc": "Dokumentacija: kontrola verzija",
     "summary": "Dokumentacija: sažetak koncepta",
     "funcArch": "Dokumentacija: funkcionalna arhitektura",
@@ -416,7 +414,7 @@
       "count": 11,
       "title": "Vaš jezik. Spremno za produkciju.",
       "summary": "Cijeli proizvod na osam jezika, pregled spremnosti za objavu za postojeći kod i marketplace koji poznaje vaš projekt.",
-      "marker": "Last here three months ago? Everything above this line is new for you.",
+      "marker": "Niste bili ovdje tri mjeseca? Sve iznad ove linije novo je za vas.",
       "features": [
         {
           "category": "Workspace",
@@ -710,7 +708,7 @@
       "count": 18,
       "title": "Sidekick preuzima volan",
       "summary": "Radni prostor je promijenio oblik, asistent je počeo obavljati posao umjesto da ga opisuje, a platforma se otvorila drugim alatima.",
-      "marker": "Last here six months ago? Everything above this line is new for you.",
+      "marker": "Niste bili ovdje šest mjeseci? Sve iznad ove linije novo je za vas.",
       "features": [
         {
           "category": "AI",
@@ -773,7 +771,6 @@
           "title": "Deset konektora",
           "description": "Jira, Confluence, Figma, GitHub, Slack, Notion, Linear, Sentry, Google Drive i OneDrive. Priložite stavke u chat ili neka ih AI pretražuje.",
           "links": [
-            "eco",
             "integrations"
           ]
         }
@@ -1211,9 +1208,7 @@
           "category": "AI",
           "title": "Test Case Agent",
           "description": "Testni slučajevi napisani iz vašeg koda: numerirani koraci, očekivani rezultat svakog koraka, prioriteti i oznake, grupirani po području.",
-          "links": [
-            "testing"
-          ]
+          "links": []
         },
         {
           "category": "Build",
@@ -1240,7 +1235,7 @@
       "count": 6,
       "title": "Vaš repozitorij, vaši dokumenti",
       "summary": "Dvije stvari koje timovi traže rano: veza s vlastitim repozitorijem koda i gotovi dokumenti napisani iz koncepta.",
-      "marker": "Last here a year ago? Everything above this line is new for you.",
+      "marker": "Niste bili ovdje godinu dana? Sve iznad ove linije novo je za vas.",
       "features": [
         {
           "category": "Build",

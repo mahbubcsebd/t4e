@@ -25,7 +25,6 @@
     "sidekick": "Dokümanlar: Sidekick",
     "settings": "Dokümanlar: Proje Ayarları",
     "concept": "Dokümanlar: Kavram",
-    "eco": "Dokümanlar: Entegrasyonlar",
     "integrations": "Tüm entegrasyonlar",
     "dev": "Dokümanlar: Developer Mode",
     "run": "Dokümanlar: Uygulamayı çalıştırma",
@@ -43,7 +42,6 @@
     "intro": "Dokümanlar: Designer",
     "roles": "Dokümanlar: Roller ve İzinler",
     "diagrams": "Dokümanlar: Teknik Diyagramlar",
-    "testing": "Dokümanlar: Test",
     "vc": "Dokümanlar: Sürüm Kontrolü",
     "summary": "Dokümanlar: Kavram Özeti",
     "funcArch": "Dokümanlar: İşlevsel Mimari",
@@ -773,7 +771,6 @@
           "title": "On bağlayıcı",
           "description": "Jira, Confluence, Figma, GitHub, Slack, Notion, Linear, Sentry, Google Drive ve OneDrive. Öğeleri sohbete ekleyin veya yapay zekânın onlarda arama yapmasına izin verin.",
           "links": [
-            "eco",
             "integrations"
           ]
         }
@@ -1211,9 +1208,7 @@
           "category": "AI",
           "title": "Test Case Agent",
           "description": "Kodunuzdan yazılan test senaryoları: numaralı adımlar, her adımın beklenen sonucu, öncelikler ve etiketler; alana göre gruplanmış.",
-          "links": [
-            "testing"
-          ]
+          "links": []
         },
         {
           "category": "Build",

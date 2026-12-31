@@ -25,7 +25,6 @@
     "sidekick": "문서: Sidekick",
     "settings": "문서: 프로젝트 설정",
     "concept": "문서: 콘셉트",
-    "eco": "문서: 연동",
     "integrations": "모든 연동 도구",
     "dev": "문서: 개발자 모드",
     "run": "문서: 앱 실행",
@@ -43,7 +42,6 @@
     "intro": "문서: 디자이너",
     "roles": "문서: 역할 및 권한",
     "diagrams": "문서: 기술 다이어그램",
-    "testing": "문서: 테스트",
     "vc": "문서: 버전 관리",
     "summary": "문서: 콘셉트 요약",
     "funcArch": "문서: 기능 아키텍처",
@@ -773,7 +771,6 @@
           "title": "10가지 커넥터",
           "description": "Jira, Confluence, Figma, GitHub, Slack, Notion, Linear, Sentry, Google Drive 및 OneDrive를 지원합니다. 채팅에 항목을 첨부하거나 AI가 검색하도록 하세요.",
           "links": [
-            "eco",
             "integrations"
           ]
         }
@@ -1211,9 +1208,7 @@
           "category": "AI",
           "title": "Test Case Agent",
           "description": "코드를 바탕으로 테스트 케이스를 작성합니다. 번호가 매겨진 단계, 각 단계의 기대 결과, 우선순위 및 태그가 영역별로 정리되어 제공됩니다.",
-          "links": [
-            "testing"
-          ]
+          "links": []
         },
         {
           "category": "Build",

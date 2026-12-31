@@ -25,7 +25,6 @@
     "sidekick": "Dokumentation: Sidekick",
     "settings": "Dokumentation: Projektindstillinger",
     "concept": "Dokumentation: Koncept",
-    "eco": "Dokumentation: Integrationer",
     "integrations": "Alle integrationer",
     "dev": "Dokumentation: Developer Mode",
     "run": "Dokumentation: Kør appen",
@@ -43,7 +42,6 @@
     "intro": "Dokumentation: Designer",
     "roles": "Dokumentation: Roller & Rettigheder",
     "diagrams": "Dokumentation: Tekniske diagrammer",
-    "testing": "Dokumentation: Test",
     "vc": "Dokumentation: Versionsstyring",
     "summary": "Dokumentation: Konceptresumé",
     "funcArch": "Dokumentation: Funktionel arkitektur",
@@ -773,7 +771,6 @@
           "title": "Ti integrationer",
           "description": "Jira, Confluence, Figma, GitHub, Slack, Notion, Linear, Sentry, Google Drive og OneDrive. Vedhæft elementer i chatten, eller lad AI'en søge i dem.",
           "links": [
-            "eco",
             "integrations"
           ]
         }
@@ -1211,9 +1208,7 @@
           "category": "AI",
           "title": "Testcase-agent",
           "description": "Testcases skrevet ud fra din kode: nummererede trin, forventet resultat for hvert trin, prioriteter og tags, grupperet efter område.",
-          "links": [
-            "testing"
-          ]
+          "links": []
         },
         {
           "category": "Build",

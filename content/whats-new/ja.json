@@ -25,7 +25,6 @@
     "sidekick": "ドキュメント: Sidekick",
     "settings": "ドキュメント: プロジェクト設定",
     "concept": "ドキュメント: コンセプト",
-    "eco": "ドキュメント: 連携機能",
     "integrations": "すべての連携機能",
     "dev": "ドキュメント: Developer Mode",
     "run": "ドキュメント: アプリの実行",
@@ -43,7 +42,6 @@
     "intro": "ドキュメント: Designer",
     "roles": "ドキュメント: 役割と権限",
     "diagrams": "ドキュメント: 技術図解",
-    "testing": "ドキュメント: テスト",
     "vc": "ドキュメント: バージョン管理",
     "summary": "ドキュメント: コンセプト要約",
     "funcArch": "ドキュメント: 機能アーキテクチャ",
@@ -773,7 +771,6 @@
           "title": "10種類の外部コネクター",
           "description": "Jira、Confluence、Figma、GitHub、Slack、Notion、Linear、Sentry、Google Drive、OneDriveに対応。項目をチャットに添付したりAIに検索させたりできます。",
           "links": [
-            "eco",
             "integrations"
           ]
         }
@@ -1211,9 +1208,7 @@
           "category": "AI",
           "title": "テストケースエージェント",
           "description": "コードからテストケースを自動生成：番号付き手順、各手順の期待結果、優先度、タグを領域別に整理して提示します。",
-          "links": [
-            "testing"
-          ]
+          "links": []
         },
         {
           "category": "Build",

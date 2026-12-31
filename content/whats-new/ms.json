@@ -25,7 +25,6 @@
     "sidekick": "Dokumen: Sidekick",
     "settings": "Dokumen: Tetapan Projek",
     "concept": "Dokumen: Konsep",
-    "eco": "Dokumen: Integrasi",
     "integrations": "Semua integrasi",
     "dev": "Dokumen: Developer Mode",
     "run": "Dokumen: Jalankan aplikasi",
@@ -43,7 +42,6 @@
     "intro": "Dokumen: Designer",
     "roles": "Dokumen: Peranan & Kebenaran",
     "diagrams": "Dokumen: Gambar Rajah Teknikal",
-    "testing": "Dokumen: Pengujian",
     "vc": "Dokumen: Kawalan Versi",
     "summary": "Dokumen: Ringkasan Konsep",
     "funcArch": "Dokumen: Seni Bina Fungsian",
@@ -773,7 +771,6 @@
           "title": "Sepuluh penyambung",
           "description": "Jira, Confluence, Figma, GitHub, Slack, Notion, Linear, Sentry, Google Drive dan OneDrive. Lampirkan item pada sembang atau biarkan AI mencarinya.",
           "links": [
-            "eco",
             "integrations"
           ]
         }
@@ -1211,9 +1208,7 @@
           "category": "AI",
           "title": "Test Case Agent",
           "description": "Kes ujian ditulis daripada kod Anda: langkah bernombor, hasil jangkaan bagi setiap langkah, keutamaan dan teg, dikumpulkan mengikut bidang.",
-          "links": [
-            "testing"
-          ]
+          "links": []
         },
         {
           "category": "Build",

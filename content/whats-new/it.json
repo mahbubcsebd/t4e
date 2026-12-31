@@ -25,7 +25,6 @@
     "sidekick": "Docs: Sidekick",
     "settings": "Docs: Impostazioni del progetto",
     "concept": "Docs: Concetto",
-    "eco": "Docs: Integrazioni",
     "integrations": "Tutte le integrazioni",
     "dev": "Docs: Modalità sviluppatore",
     "run": "Docs: Eseguire l'app",
@@ -43,7 +42,6 @@
     "intro": "Docs: Designer",
     "roles": "Docs: Ruoli e permessi",
     "diagrams": "Docs: Diagrammi tecnici",
-    "testing": "Docs: Test",
     "vc": "Docs: Controllo di versione",
     "summary": "Docs: Riepilogo del concetto",
     "funcArch": "Docs: Architettura funzionale",
@@ -416,7 +414,7 @@
       "count": 11,
       "title": "Nella sua lingua. Pronto per la produzione.",
       "summary": "L'intero prodotto in otto lingue, una revisione pre-lancio per il codice esistente e un marketplace che conosce il suo progetto.",
-      "marker": "Last here three months ago? Everything above this line is new for you.",
+      "marker": "Non vieni qui da tre mesi? Tutto ciò che sta sopra questa linea è nuovo per te.",
       "features": [
         {
           "category": "Workspace",
@@ -710,7 +708,7 @@
       "count": 18,
       "title": "Sidekick prende il volante",
       "summary": "Il workspace ha cambiato forma, l'assistente ha iniziato a fare il lavoro invece di descriverlo e la piattaforma si è aperta ad altri strumenti.",
-      "marker": "Last here six months ago? Everything above this line is new for you.",
+      "marker": "Non vieni qui da sei mesi? Tutto ciò che sta sopra questa linea è nuovo per te.",
       "features": [
         {
           "category": "AI",
@@ -773,7 +771,6 @@
           "title": "Dieci connettori",
           "description": "Jira, Confluence, Figma, GitHub, Slack, Notion, Linear, Sentry, Google Drive e OneDrive. Alleghi elementi alla chat o lasci che l'IA li cerchi.",
           "links": [
-            "eco",
             "integrations"
           ]
         }
@@ -1211,9 +1208,7 @@
           "category": "AI",
           "title": "Test Case Agent",
           "description": "Casi di test scritti a partire dal suo codice: passaggi numerati, risultato atteso di ciascun passaggio, priorità e tag, raggruppati per area.",
-          "links": [
-            "testing"
-          ]
+          "links": []
         },
         {
           "category": "Build",
@@ -1240,7 +1235,7 @@
       "count": 6,
       "title": "Il suo repository, i suoi documenti",
       "summary": "Due cose che i team chiedono subito: una connessione al proprio repository di codice e documenti completi scritti a partire dal concetto.",
-      "marker": "Last here a year ago? Everything above this line is new for you.",
+      "marker": "Non vieni qui da un anno? Tutto ciò che sta sopra questa linea è nuovo per te.",
       "features": [
         {
           "category": "Build",

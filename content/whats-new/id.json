@@ -25,7 +25,6 @@
     "sidekick": "Dokumentasi: Sidekick",
     "settings": "Dokumentasi: Pengaturan Proyek",
     "concept": "Dokumentasi: Konsep",
-    "eco": "Dokumentasi: Integrasi",
     "integrations": "Semua integrasi",
     "dev": "Dokumentasi: Mode Pengembang",
     "run": "Dokumentasi: Jalankan aplikasi",
@@ -43,7 +42,6 @@
     "intro": "Dokumentasi: Designer",
     "roles": "Dokumentasi: Peran & Izin",
     "diagrams": "Dokumentasi: Diagram Teknis",
-    "testing": "Dokumentasi: Pengujian",
     "vc": "Dokumentasi: Kontrol Versi",
     "summary": "Dokumentasi: Ringkasan Konsep",
     "funcArch": "Dokumentasi: Arsitektur Fungsional",
@@ -773,7 +771,6 @@
           "title": "Sepuluh konektor",
           "description": "Jira, Confluence, Figma, GitHub, Slack, Notion, Linear, Sentry, Google Drive, dan OneDrive. Lampirkan item ke chat atau biarkan AI mencarinya.",
           "links": [
-            "eco",
             "integrations"
           ]
         }
@@ -1211,9 +1208,7 @@
           "category": "AI",
           "title": "Agen Kasus Uji",
           "description": "Kasus uji ditulis dari kode Anda: langkah bernomor, hasil yang diharapkan tiap langkah, prioritas, dan tag, dikelompokkan berdasarkan area.",
-          "links": [
-            "testing"
-          ]
+          "links": []
         },
         {
           "category": "Build",

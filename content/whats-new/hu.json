@@ -25,7 +25,6 @@
     "sidekick": "Dokumentáció: Sidekick",
     "settings": "Dokumentáció: Projektbeállítások",
     "concept": "Dokumentáció: Koncepció",
-    "eco": "Dokumentáció: Integrációk",
     "integrations": "Minden integráció",
     "dev": "Dokumentáció: Developer mód",
     "run": "Dokumentáció: Az alkalmazás futtatása",
@@ -43,7 +42,6 @@
     "intro": "Dokumentáció: Designer",
     "roles": "Dokumentáció: Szerepek és jogosultságok",
     "diagrams": "Dokumentáció: Műszaki diagramok",
-    "testing": "Dokumentáció: Tesztelés",
     "vc": "Dokumentáció: Verziókezelés",
     "summary": "Dokumentáció: Koncepció-összefoglaló",
     "funcArch": "Dokumentáció: Funkcionális architektúra",
@@ -773,7 +771,6 @@
           "title": "Tíz csatlakozó",
           "description": "Jira, Confluence, Figma, GitHub, Slack, Notion, Linear, Sentry, Google Drive és OneDrive. Csatoljon elemeket a csevegéshez, vagy hagyja, hogy az AI keressen bennük.",
           "links": [
-            "eco",
             "integrations"
           ]
         }
@@ -1211,9 +1208,7 @@
           "category": "AI",
           "title": "Tesztesetek ügynöke",
           "description": "A kódjából írt tesztesetek: számozott lépések, az egyes lépések várt eredménye, prioritások és címkék, területek szerint csoportosítva.",
-          "links": [
-            "testing"
-          ]
+          "links": []
         },
         {
           "category": "Build",

@@ -25,7 +25,6 @@
     "sidekick": "Docs: Sidekick",
     "settings": "Docs: Project Settings",
     "concept": "Docs: Concept",
-    "eco": "Docs: Integrations",
     "integrations": "All integrations",
     "dev": "Docs: Developer Mode",
     "run": "Docs: Run the app",
@@ -43,7 +42,6 @@
     "intro": "Docs: Designer",
     "roles": "Docs: Roles & Permissions",
     "diagrams": "Docs: Technical Diagrams",
-    "testing": "Docs: Testing",
     "vc": "Docs: Version Control",
     "summary": "Docs: Concept Summary",
     "funcArch": "Docs: Functional Architecture",
@@ -773,7 +771,6 @@
           "title": "Ten connectors",
           "description": "Jira, Confluence, Figma, GitHub, Slack, Notion, Linear, Sentry, Google Drive and OneDrive. Attach items to the chat or let the AI search them.",
           "links": [
-            "eco",
             "integrations"
           ]
         }
@@ -1211,9 +1208,7 @@
           "category": "AI",
           "title": "Test Case Agent",
           "description": "Test cases written from your code: numbered steps, the expected result of each step, priorities and tags, grouped by area.",
-          "links": [
-            "testing"
-          ]
+          "links": []
         },
         {
           "category": "Build",

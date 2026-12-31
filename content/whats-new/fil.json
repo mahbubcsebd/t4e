@@ -25,7 +25,6 @@
     "sidekick": "Docs: Sidekick",
     "settings": "Docs: Mga Setting ng Proyekto",
     "concept": "Docs: Concept",
-    "eco": "Docs: Mga Integration",
     "integrations": "Lahat ng integration",
     "dev": "Docs: Developer Mode",
     "run": "Docs: Patakbuhin ang app",
@@ -43,7 +42,6 @@
     "intro": "Docs: Designer",
     "roles": "Docs: Mga Role at Permission",
     "diagrams": "Docs: Mga Teknikal na Diagram",
-    "testing": "Docs: Testing",
     "vc": "Docs: Version Control",
     "summary": "Docs: Buod ng Concept",
     "funcArch": "Docs: Functional Architecture",
@@ -773,7 +771,6 @@
           "title": "Sampung connector",
           "description": "Jira, Confluence, Figma, GitHub, Slack, Notion, Linear, Sentry, Google Drive at OneDrive. Ikabit ang mga item sa chat o hayaang hanapin ng AI.",
           "links": [
-            "eco",
             "integrations"
           ]
         }
@@ -1211,9 +1208,7 @@
           "category": "AI",
           "title": "Test Case Agent",
           "description": "Mga test case na isinulat mula sa code mo: may numerong hakbang, inaasahang resulta ng bawat hakbang, mga priority at tag, naka-grupo ayon sa lugar.",
-          "links": [
-            "testing"
-          ]
+          "links": []
         },
         {
           "category": "Build",

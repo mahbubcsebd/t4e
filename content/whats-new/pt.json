@@ -25,7 +25,6 @@
     "sidekick": "Docs: Sidekick",
     "settings": "Docs: Configurações do Projeto",
     "concept": "Docs: Conceito",
-    "eco": "Docs: Integrações",
     "integrations": "Todas as integrações",
     "dev": "Docs: Modo Desenvolvedor",
     "run": "Docs: Executar o app",
@@ -43,7 +42,6 @@
     "intro": "Docs: Designer",
     "roles": "Docs: Papéis e Permissões",
     "diagrams": "Docs: Diagramas Técnicos",
-    "testing": "Docs: Testes",
     "vc": "Docs: Controle de Versão",
     "summary": "Docs: Resumo do Conceito",
     "funcArch": "Docs: Arquitetura Funcional",
@@ -773,7 +771,6 @@
           "title": "Dez conectores",
           "description": "Jira, Confluence, Figma, GitHub, Slack, Notion, Linear, Sentry, Google Drive e OneDrive. Anexe itens ao chat ou deixe a IA pesquisá-los.",
           "links": [
-            "eco",
             "integrations"
           ]
         }
@@ -1211,9 +1208,7 @@
           "category": "AI",
           "title": "Agente de Casos de Teste",
           "description": "Casos de teste gerados do código: passos numerados, resultado esperado de cada passo, prioridades e tags, agrupados por área.",
-          "links": [
-            "testing"
-          ]
+          "links": []
         },
         {
           "category": "Build",

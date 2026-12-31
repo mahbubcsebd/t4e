@@ -25,7 +25,6 @@
     "sidekick": "Tài liệu: Sidekick",
     "settings": "Tài liệu: Cài đặt dự án",
     "concept": "Tài liệu: Khái niệm",
-    "eco": "Tài liệu: Tích hợp",
     "integrations": "Tất cả tích hợp",
     "dev": "Tài liệu: Developer Mode",
     "run": "Tài liệu: Chạy ứng dụng",
@@ -43,7 +42,6 @@
     "intro": "Tài liệu: Designer",
     "roles": "Tài liệu: Vai trò & Phân quyền",
     "diagrams": "Tài liệu: Sơ đồ kỹ thuật",
-    "testing": "Tài liệu: Kiểm thử",
     "vc": "Tài liệu: Quản lý phiên bản",
     "summary": "Tài liệu: Tóm tắt khái niệm",
     "funcArch": "Tài liệu: Kiến trúc chức năng",
@@ -773,7 +771,6 @@
           "title": "Mười trình kết nối",
           "description": "Jira, Confluence, Figma, GitHub, Slack, Notion, Linear, Sentry, Google Drive và OneDrive. Đính kèm mục trực tiếp vào khung chat hoặc để AI tự tìm kiếm.",
           "links": [
-            "eco",
             "integrations"
           ]
         }
@@ -1211,9 +1208,7 @@
           "category": "AI",
           "title": "Agent ca kiểm thử (Test Case Agent)",
           "description": "Các ca kiểm thử được tạo từ chính mã nguồn: các bước đánh số, kết quả kỳ vọng của từng bước, mức độ ưu tiên và thẻ phân loại theo từng khu vực.",
-          "links": [
-            "testing"
-          ]
+          "links": []
         },
         {
           "category": "Build",

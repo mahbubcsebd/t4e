@@ -25,7 +25,6 @@
     "sidekick": "Docs: Sidekick",
     "settings": "Docs: Projectinstellingen",
     "concept": "Docs: Concept",
-    "eco": "Docs: Integraties",
     "integrations": "Alle integraties",
     "dev": "Docs: Ontwikkelaarsmodus",
     "run": "Docs: De app uitvoeren",
@@ -43,7 +42,6 @@
     "intro": "Docs: Designer",
     "roles": "Docs: Rollen & machtigingen",
     "diagrams": "Docs: Technische diagrammen",
-    "testing": "Docs: Testen",
     "vc": "Docs: Versiebeheer",
     "summary": "Docs: Conceptsamenvatting",
     "funcArch": "Docs: Functionele architectuur",
@@ -773,7 +771,6 @@
           "title": "Tien koppelingen",
           "description": "Jira, Confluence, Figma, GitHub, Slack, Notion, Linear, Sentry, Google Drive en OneDrive. Voeg items toe aan de chat of laat de AI erin zoeken.",
           "links": [
-            "eco",
             "integrations"
           ]
         }
@@ -1211,9 +1208,7 @@
           "category": "AI",
           "title": "Test Case Agent",
           "description": "Testgevallen gegenereerd vanuit uw code: genummerde stappen, het verwachte resultaat per stap, prioriteiten en tags, gegroepeerd per onderdeel.",
-          "links": [
-            "testing"
-          ]
+          "links": []
         },
         {
           "category": "Build",

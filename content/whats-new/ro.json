@@ -25,7 +25,6 @@
     "sidekick": "Documentație: Sidekick",
     "settings": "Documentație: Setările proiectului",
     "concept": "Documentație: Concept",
-    "eco": "Documentație: Integrări",
     "integrations": "Toate integrările",
     "dev": "Documentație: Developer Mode",
     "run": "Documentație: Rularea aplicației",
@@ -43,7 +42,6 @@
     "intro": "Documentație: Designer",
     "roles": "Documentație: Roluri și permisiuni",
     "diagrams": "Documentație: Diagrame tehnice",
-    "testing": "Documentație: Testare",
     "vc": "Documentație: Controlul versiunilor",
     "summary": "Documentație: Rezumatul conceptului",
     "funcArch": "Documentație: Arhitectură funcțională",
@@ -773,7 +771,6 @@
           "title": "Zece conectori",
           "description": "Jira, Confluence, Figma, GitHub, Slack, Notion, Linear, Sentry, Google Drive și OneDrive. Atașați elemente la chat sau lăsați AI-ul să le caute.",
           "links": [
-            "eco",
             "integrations"
           ]
         }
@@ -1211,9 +1208,7 @@
           "category": "AI",
           "title": "Test Case Agent",
           "description": "Cazuri de test scrise pe baza codului dumneavoastră: pași numerotați, rezultatul așteptat al fiecărui pas, priorități și etichete, grupate pe domenii.",
-          "links": [
-            "testing"
-          ]
+          "links": []
         },
         {
           "category": "Build",

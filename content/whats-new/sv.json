@@ -25,7 +25,6 @@
     "sidekick": "Dokumentation: Sidekick",
     "settings": "Dokumentation: Projektinställningar",
     "concept": "Dokumentation: Koncept",
-    "eco": "Dokumentation: Integrationer",
     "integrations": "Alla integrationer",
     "dev": "Dokumentation: Utvecklarläge",
     "run": "Dokumentation: Kör appen",
@@ -43,7 +42,6 @@
     "intro": "Dokumentation: Designer",
     "roles": "Dokumentation: Roller och behörigheter",
     "diagrams": "Dokumentation: Tekniska diagram",
-    "testing": "Dokumentation: Testning",
     "vc": "Dokumentation: Versionshantering",
     "summary": "Dokumentation: Konceptsammanfattning",
     "funcArch": "Dokumentation: Funktionell arkitektur",
@@ -773,7 +771,6 @@
           "title": "Tio kopplingar",
           "description": "Jira, Confluence, Figma, GitHub, Slack, Notion, Linear, Sentry, Google Drive och OneDrive. Bifoga objekt i chatten eller låt AI söka i dem.",
           "links": [
-            "eco",
             "integrations"
           ]
         }
@@ -1211,9 +1208,7 @@
           "category": "AI",
           "title": "Testfallagent",
           "description": "Testfall skrivna utifrån din kod: numrerade steg, förväntat resultat för varje steg, prioriteringar och taggar grupperade per område.",
-          "links": [
-            "testing"
-          ]
+          "links": []
         },
         {
           "category": "Build",
