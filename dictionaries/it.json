@@ -86,15 +86,15 @@
     "lede": "Guidato dalle specifiche fin dal primo prompt, con ogni passaggio visibile. Niente è una scatola nera.",
     "steps": {
       "design": {
-        "title": "Progetta",
-        "text": "Descriva un'idea o porta il suo codice. Think4Ever redige specifiche e architettura come un unico blueprint vivo: un'immagine sempre aggiornata di come funziona la sua app."
+        "title": "Progettare",
+        "text": "Descriva un'idea o porti il suo codice. Think4Ever redige specifiche e architettura come un unico blueprint vivo: un'immagine sempre aggiornata di come funziona la sua app."
       },
       "review": {
-        "title": "Rivedi",
+        "title": "Rivedere",
         "text": "Approvi il progetto prima che esista qualsiasi codice. Think4Ever controlla ogni richiesta rispetto alle regole che ha approvato e segnala i conflitti."
       },
       "build": {
-        "title": "Costruisci",
+        "title": "Costruire",
         "text": "Il codice nasce dalle specifiche approvate, in Think4Ever o con il suo agente di codifica. Ogni modifica mostra prima cosa tocca."
       }
     },
@@ -132,11 +132,11 @@
         "text": "Genera il blueprint mancante dal codice stesso."
       },
       "migrate": {
-        "title": "Passa a un nuovo stack",
-        "text": "Ricostruisci il progetto con il reverse engineering, poi rifallo con tecnologia moderna."
+        "title": "Passare a un nuovo stack",
+        "text": "Ricostruisca il progetto con il reverse engineering, poi lo rifaccia con tecnologia moderna."
       },
       "harden": {
-        "title": "Rinforza le app create con l'IA",
+        "title": "Rinforzare le app create con l'IA",
         "text": "39 controlli in nove aree: sicurezza, affidabilità, prestazioni, test e altro."
       }
     },
@@ -219,9 +219,9 @@
     "titleA": "Cosa vuole",
     "titleB": "progettare e costruire",
     "titleC": "?",
-    "lede": "Descriva un'idea o porta il suo codice. Think4Ever mappa come dovrebbe funzionare, così il suo team e i suoi agenti IA costruiscono la cosa giusta.",
+    "lede": "Descriva un'idea o porti il suo codice. Think4Ever mappa come dovrebbe funzionare, così il suo team e i suoi agenti IA costruiscono la cosa giusta.",
     "ideaLabel": "Descriva la sua idea o incolla un link GitHub",
-    "chipsLabel": "Scegli da dove iniziare",
+    "chipsLabel": "Scelga da dove iniziare",
     "required": "Raccontaci prima qualcosa: basta una frase.",
     "freePlan": "Piano gratuito con 500 crediti (porti la sua chiave IA)",
     "noCard": "Nessuna carta di credito",
@@ -1977,7 +1977,7 @@
     ]
   },
   "reviewedHandoff": {
-    "customersLink": "Scopri come YogiFi e Insignian Homes hanno costruito a partire da un design approvato"
+    "customersLink": "Scopra come YogiFi e Insignian Homes hanno costruito a partire da un design approvato"
   },
   "marketplace": {
     "hero": {

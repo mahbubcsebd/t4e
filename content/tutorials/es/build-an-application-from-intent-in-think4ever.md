@@ -341,7 +341,7 @@ seoDescription: "Empieza por un resultado de negocio y deja que Think4Ever lo co
 </span>
 </summary>
 <div class="p-4 text-gray-600 border-t border-gray-100">
-<p>Sí. Cuando planifiques la compilación, marca solo las fases de la hoja de ruta que desees ahora y agregue el resto más tarde.</p>
+<p>Sí. Cuando planifiques la compilación, marca solo las fases de la hoja de ruta que desees ahora y agregues el resto más tarde.</p>
 </div>
 </details>
 

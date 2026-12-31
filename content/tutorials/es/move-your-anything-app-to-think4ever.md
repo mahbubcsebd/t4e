@@ -292,7 +292,7 @@ hideThumbnail: true
 </tr>
 <tr>
 <td class="py-3 px-4 text-gray-800 border-r border-gray-200">Poner en línea un cambio del código</td>
-<td class="py-3 px-4 text-gray-800">Pulsa <strong>Update the app</strong>, o pida al agente: "actualiza la aplicación en vivo"</td>
+<td class="py-3 px-4 text-gray-800">Pulsa <strong>Update the app</strong>, o pídele al agente: "actualiza la aplicación en vivo"</td>
 </tr>
 <tr>
 <td class="py-3 px-4 text-gray-800 border-r border-gray-200">Detener la aplicación</td>

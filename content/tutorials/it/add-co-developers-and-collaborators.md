@@ -200,7 +200,7 @@ hideThumbnail: true
 
 <p class="mt-4"><strong>Esempio:</strong> per coinvolgere un tester nel suo Airport Operations System, lo aggiunga con il ruolo QA Engineer e spunti solo Airport Operations System. Potrà testare quel progetto e non vedrà nessuno degli altri suoi progetti.</p>
 
-<p class="mt-6"><strong>Ingaggia tramite il Marketplace?</strong> Sceglie i progetti allo stesso modo quando propone un contratto. In <strong>Projects the freelancer needs</strong>, spunti i progetti su cui il freelance deve lavorare, poi scelga il suo ruolo e il tipo di accesso. Quando accetta, il freelance viene aggiunto a Company Users esattamente con quell'accesso.</p>
+<p class="mt-6"><strong>Ingaggia tramite il Marketplace?</strong> Scelga i progetti allo stesso modo quando propone un contratto. In <strong>Projects the freelancer needs</strong>, spunti i progetti su cui il freelance deve lavorare, poi scelga il suo ruolo e il tipo di accesso. Quando accetta, il freelance viene aggiunto a Company Users esattamente con quell'accesso.</p>
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">
 <img src="/images/tutorials/add-co-developers-and-collaborators/add-co-developers-9.jpg" alt="Finestra del contratto del Marketplace" class="w-full h-auto" />

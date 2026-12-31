@@ -119,7 +119,7 @@ description: "Aprende cómo Think4Ever analiza tu repositorio existente y crea u
 </div>
 </figure>
 
-<p class="mt-4">A medida que cambian los requisitos comerciales o de cumplimiento de la aplicación, agregue nuevas reglas aquí, de modo que el blueprint siga registrando por qué el código se comporta como lo hace.</p>
+<p class="mt-4">A medida que cambian los requisitos comerciales o de cumplimiento de la aplicación, agrega nuevas reglas aquí, de modo que el blueprint siga registrando por qué el código se comporta como lo hace.</p>
 
 <h3 class="text-xl font-bold text-gray-900 mb-3 mt-8">Objetos de datos</h3>
 <p>La vista <strong>Data Objects (Objetos de datos)</strong> muestra los campos, tipos y claves de cada entidad, y cómo se relacionan las entidades, como una mascota que pertenece a una categoría o muchos pedidos por mascota.</p>

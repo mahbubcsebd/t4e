@@ -64,7 +64,7 @@ hideThumbnail: true
 </div>
 </figure>
 
-<p class="mt-4">A continuación, indique de dónde viene el código: un repositorio de GitHub, un archivo ZIP o tu propio control de versiones. Para GitHub, pegue la dirección y la rama y pulse el botón.</p>
+<p class="mt-4">A continuación, indique de dónde viene el código: un repositorio de GitHub, un archivo ZIP o tu propio control de versiones. Para GitHub, pega la dirección y la rama y pulsa el botón.</p>
 
 <figure class="my-10">
 <div class="w-full overflow-hidden rounded-xl border border-gray-100 shadow-sm">

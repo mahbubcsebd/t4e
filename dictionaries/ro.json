@@ -87,7 +87,7 @@
     "steps": {
       "design": {
         "title": "Proiectați",
-        "text": "Descrieți o idee sau aduceți codul dvs.. Think4Ever redactează specificația și arhitectura ca un singur blueprint viu: o imagine mereu la zi a modului în care funcționează aplicația dvs.."
+        "text": "Descrieți o idee sau aduceți codul dvs. Think4Ever redactează specificația și arhitectura ca un singur blueprint viu: o imagine mereu la zi a modului în care funcționează aplicația dvs.."
       },
       "review": {
         "title": "Verificați",
@@ -132,11 +132,11 @@
         "text": "Generează blueprintul lipsă chiar din cod."
       },
       "migrate": {
-        "title": "Treci la un stack nou",
-        "text": "Reconstituie designul prin inginerie inversă, apoi reconstruiește-l pe tehnologie modernă."
+        "title": "Treceți la un stack nou",
+        "text": "Reconstituiți designul prin inginerie inversă, apoi reconstruiți-l pe tehnologie modernă."
       },
       "harden": {
-        "title": "Securizează aplicațiile create cu AI",
+        "title": "Securizați aplicațiile create cu AI",
         "text": "39 de verificări în nouă domenii: securitate, fiabilitate, performanță, testare și altele."
       }
     },
@@ -147,7 +147,7 @@
       "text": "Conectați Claude Code, Grok Build (fost Cursor) sau Codex la proiectul dvs. prin serverul MCP Think4Ever. Fiecare agent citește aceeași specificație aprobată în loc să ghicească, iar codul lui ajunge înapoi în spațiul dvs. de lucru Think4Ever.",
       "step1A": "Creați un token în",
       "step1Menu": "MCP & Tools",
-      "step1B": ", apoi adaugă serverul",
+      "step1B": ", apoi adăugați serverul",
       "step1C": "la agentul dvs.",
       "step2": "Agentul dvs. citește proiectul, conceptul, sarcinile și fișierele",
       "step3": "Codul revine, iar o nouă scanare ține designul aliniat cu codul"
@@ -219,7 +219,7 @@
     "titleA": "Ce doriți să",
     "titleB": "proiectați și să construiți",
     "titleC": "?",
-    "lede": "Descrieți o idee sau aduceți codul dvs.. Think4Ever cartografiază cum ar trebui să funcționeze, ca echipa dvs. și agenții dvs. AI să construiască lucrul potrivit.",
+    "lede": "Descrieți o idee sau aduceți codul dvs. Think4Ever cartografiază cum ar trebui să funcționeze, ca echipa dvs. și agenții dvs. AI să construiască lucrul potrivit.",
     "ideaLabel": "Descrieți-vă ideea sau lipiți un link GitHub",
     "chipsLabel": "Alegeți de unde începi",
     "required": "Spune-ne întâi puțin despre ea: o propoziție e suficientă.",
@@ -252,7 +252,7 @@
       "prototype": {
         "chip": "Prototip rapid",
         "chipShort": "Prototip rapid",
-        "button": "Construiește un prototip",
+        "button": "Construiți un prototip",
         "placeholder": "O pagină de rezervări pentru un studio de yoga, cu cursuri, calendar și plăți"
       }
     }
