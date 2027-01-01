@@ -1562,13 +1562,13 @@
   },
   "appsPage": {
     "metaTitle": "Think4Ever Apps for Windows, Android and iOS",
-    "metaDesc": "Download Think4Ever for Windows, Android and iOS. Run Think4Ever locally, with the same capabilities as the Think4Ever web platform.",
+    "metaDesc": "Download Think4Ever for Windows, Android and iOS. Native apps connect you to your Think4Ever workspace, with the same capabilities as the web platform.",
     "hero": {
       "altWindows": "Think4Ever for Windows concept map",
       "altAndroid": "Think4Ever for Android business flows",
       "eyebrow": "Think4Ever apps",
       "title": "Think4Ever, installed on your device",
-      "lead": "Native apps for Windows, Android and iOS bring the full Think4Ever platform to your own device. Run Think4Ever locally, with the same capabilities as the web platform.",
+      "lead": "Native apps for Windows, Android and iOS connect you to your Think4Ever workspace, with the same capabilities as the web platform.",
       "note": "Free to download. Sign in to get started.",
       "getOnStore": "Get it from",
       "getOnPlay": "Get it on",
@@ -1585,7 +1585,7 @@
       "subtitle": "Everything you do on think4ever.com, from mapping a codebase to approving a blueprint, now runs in a native app.",
       "items": [
         {
-          "title": "Run Think4Ever locally",
+          "title": "Use Think4Ever as a native app",
           "desc": "Use Think4Ever on your own device, as a native app rather than a browser tab."
         },
         {
@@ -1799,7 +1799,7 @@
         },
         {
           "question": "How much do the apps cost?",
-          "answer": "The apps are free to download, with in-app purchases for paid plans. Your Think4Ever plan sets your projects, users and credits.",
+          "answer": "The apps are free to download. Think Free includes one project and 500 credits. To do more, buy credit packs, with no monthly subscription.",
           "pricingLink": "See pricing."
         },
         {

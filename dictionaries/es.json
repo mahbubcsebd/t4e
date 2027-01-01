@@ -1763,13 +1763,13 @@
   },
   "appsPage": {
     "metaTitle": "Aplicaciones Think4Ever para Windows, Android e iOS",
-    "metaDesc": "Descarga Think4Ever para Windows, Android e iOS. Ejecuta Think4Ever localmente, con las mismas capacidades que la plataforma web de Think4Ever.",
+    "metaDesc": "Descarga Think4Ever para Windows, Android e iOS. Apps nativas que te conectan con tu espacio de trabajo de Think4Ever, con las mismas funciones que la web.",
     "hero": {
       "altWindows": "Think4Ever para Windows: mapa de conceptos",
       "altAndroid": "Think4Ever para Android: flujos de negocio",
       "eyebrow": "Aplicaciones Think4Ever",
       "title": "Think4Ever, instalado en tu dispositivo",
-      "lead": "Las aplicaciones nativas para Windows, Android e iOS llevan la plataforma completa de Think4Ever a tu propio dispositivo. Ejecuta Think4Ever localmente, con las mismas capacidades que la plataforma web.",
+      "lead": "Las apps nativas para Windows, Android e iOS te conectan con tu espacio de trabajo de Think4Ever, con las mismas funciones que la plataforma web.",
       "note": "Descarga gratuita. Inicia sesión para comenzar.",
       "getOnStore": "Consíguelo en",
       "getOnPlay": "Disponible en",
@@ -1786,7 +1786,7 @@
       "subtitle": "Todo lo que haces en think4ever.com, desde mapear una base de código hasta aprobar un plano de arquitectura, ahora se ejecuta en una aplicación nativa.",
       "items": [
         {
-          "title": "Ejecuta Think4Ever localmente",
+          "title": "Usa Think4Ever como app nativa",
           "desc": "Usa Think4Ever en tu propio dispositivo como una aplicación nativa en lugar de una pestaña de navegador."
         },
         {
@@ -2000,7 +2000,7 @@
         },
         {
           "question": "¿Cuánto cuestan las aplicaciones?",
-          "answer": "Las aplicaciones se pueden descargar gratis, con compras dentro de la aplicación para planes de pago. Tu plan Think4Ever determina tus proyectos, usuarios y créditos.",
+          "answer": "Las apps se descargan gratis. Think Free incluye un proyecto y 500 créditos. Para hacer más, compra paquetes de créditos, sin suscripción mensual.",
           "pricingLink": "Ver precios."
         },
         {

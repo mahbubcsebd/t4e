@@ -1562,13 +1562,13 @@
   },
   "appsPage": {
     "metaTitle": "Think4Ever-appar för Windows, Android och iOS",
-    "metaDesc": "Ladda ner Think4Ever för Windows, Android och iOS. Kör Think4Ever lokalt med samma funktioner och kraft som Think4Evers webbplattform.",
+    "metaDesc": "Ladda ned Think4Ever för Windows, Android och iOS. Native appar ansluter dig till din Think4Ever-arbetsyta, med samma funktioner som webbplattformen.",
     "hero": {
       "altWindows": "Think4Ever för Windows: konceptkarta",
       "altAndroid": "Think4Ever för Android: affärsflöden",
       "eyebrow": "Think4Ever-appar",
       "title": "Think4Ever, installerat på din enhet",
-      "lead": "Inbyggda appar för Windows, Android och iOS tar hela Think4Ever-plattformen till din egen enhet. Kör Think4Ever lokalt med samma funktioner som webbplattformen.",
+      "lead": "Native appar för Windows, Android och iOS ansluter dig till din Think4Ever-arbetsyta, med samma funktioner som webbplattformen.",
       "note": "Gratis att ladda ner. Logga in för att komma igång.",
       "getOnStore": "Hämta från",
       "getOnPlay": "Hämta på",
@@ -1585,7 +1585,7 @@
       "subtitle": "Allt du gör på think4ever.com, från att kartlägga en kodbas till att godkänna en blueprint, körs nu i en inbyggd app.",
       "items": [
         {
-          "title": "Kör Think4Ever lokalt",
+          "title": "Använd Think4Ever som native app",
           "desc": "Använd Think4Ever på din egen enhet som en inbyggd app i stället för en webbläsarflik."
         },
         {
@@ -1799,7 +1799,7 @@
         },
         {
           "question": "Vad kostar apparna?",
-          "answer": "Apparna är gratis att ladda ner, med köp i appen för betalda planer. Din Think4Ever-plan styr dina projekt, användare och credits.",
+          "answer": "Apparna är gratis att ladda ned. Think Free innehåller ett projekt och 500 credits. Vill du göra mer köper du creditpaket, utan månadsabonnemang.",
           "pricingLink": "Se priser."
         },
         {

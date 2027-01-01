@@ -33,7 +33,7 @@ export default function AppsHero() {
             <p className="text-base sm:text-lg md:text-xl text-muted-foreground leading-relaxed mb-6 max-w-2xl mx-auto lg:mx-0">
               {t(
                 "appsPage.hero.lead",
-                "Native apps for Windows, Android and iOS bring the full Think4Ever platform to your own device. Run Think4Ever locally, with the same capabilities as the web platform."
+                "Native apps for Windows, Android and iOS connect you to your Think4Ever workspace, with the same capabilities as the web platform."
               )}
             </p>
 

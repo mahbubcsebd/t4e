@@ -1562,13 +1562,13 @@
   },
   "appsPage": {
     "metaTitle": "Think4Ever-apps til Windows, Android og iOS",
-    "metaDesc": "Download Think4Ever til Windows, Android og iOS. Kør Think4Ever lokalt med de samme funktioner som Think4Evers webplatform.",
+    "metaDesc": "Download Think4Ever til Windows, Android og iOS. Native apps forbinder dig med dit Think4Ever-workspace med de samme funktioner som webplatformen.",
     "hero": {
       "altWindows": "Think4Ever til Windows: konceptkort",
       "altAndroid": "Think4Ever til Android: forretningsflows",
       "eyebrow": "Think4Ever-apps",
       "title": "Think4Ever, installeret på din enhed",
-      "lead": "Native apps til Windows, Android og iOS bringer hele Think4Ever-platformen direkte til din egen enhed. Kør Think4Ever lokalt med de samme muligheder som webplatformen.",
+      "lead": "Native apps til Windows, Android og iOS forbinder dig med dit Think4Ever-workspace med de samme funktioner som webplatformen.",
       "note": "Gratis at downloade. Log ind for at komme i gang.",
       "getOnStore": "Hent den fra",
       "getOnPlay": "Hent den på",
@@ -1585,7 +1585,7 @@
       "subtitle": "Alt det, du gør på think4ever.com — fra at kortlægge en kodebase til at godkende et blueprint — kører nu i en native app.",
       "items": [
         {
-          "title": "Kør Think4Ever lokalt",
+          "title": "Brug Think4Ever som native app",
           "desc": "Brug Think4Ever på din egen enhed som en native app i stedet for en browserfane."
         },
         {
@@ -1799,7 +1799,7 @@
         },
         {
           "question": "Hvad koster appsene?",
-          "answer": "Appsene er gratis at downloade med køb i appen for betalte planer. Din Think4Ever-plan fastsætter dine projekter, brugere og credits.",
+          "answer": "Apps er gratis at downloade. Think Free indeholder ét projekt og 500 credits. Vil du gøre mere, køber du creditpakker uden månedligt abonnement.",
           "pricingLink": "Se priser."
         },
         {

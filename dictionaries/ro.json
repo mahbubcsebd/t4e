@@ -1562,13 +1562,13 @@
   },
   "appsPage": {
     "metaTitle": "Aplicații Think4Ever pentru Windows, Android și iOS",
-    "metaDesc": "Descărcați Think4Ever pentru Windows, Android și iOS. Rulați Think4Ever local, cu aceleași capabilități ca platforma web Think4Ever.",
+    "metaDesc": "Descărcați Think4Ever pentru Windows, Android și iOS. Aplicațiile native vă conectează la spațiul de lucru Think4Ever, cu aceleași funcții ca platforma web.",
     "hero": {
       "altWindows": "Harta conceptului Think4Ever pentru Windows",
       "altAndroid": "Fluxurile de business Think4Ever pentru Android",
       "eyebrow": "Aplicațiile Think4Ever",
       "title": "Think4Ever, instalat pe dispozitivul dumneavoastră",
-      "lead": "Aplicațiile native pentru Windows, Android și iOS aduc întreaga platformă Think4Ever pe propriul dispozitiv. Rulați Think4Ever local, cu aceleași capabilități ca platforma web.",
+      "lead": "Aplicațiile native pentru Windows, Android și iOS vă conectează la spațiul de lucru Think4Ever, cu aceleași funcții ca platforma web.",
       "note": "Descărcare gratuită. Autentificați-vă pentru a începe.",
       "getOnStore": "Descărcați din",
       "getOnPlay": "Disponibil pe",
@@ -1585,7 +1585,7 @@
       "subtitle": "Tot ce faceți pe think4ever.com, de la cartografierea unui codebase până la aprobarea unui blueprint, rulează acum într-o aplicație nativă.",
       "items": [
         {
-          "title": "Rulați Think4Ever local",
+          "title": "Folosiți Think4Ever ca aplicație nativă",
           "desc": "Folosiți Think4Ever pe propriul dispozitiv, ca aplicație nativă, nu ca filă de browser."
         },
         {
@@ -1799,7 +1799,7 @@
         },
         {
           "question": "Cât costă aplicațiile?",
-          "answer": "Aplicațiile se descarcă gratuit, cu achiziții în aplicație pentru planurile plătite. Planul dumneavoastră Think4Ever stabilește proiectele, utilizatorii și creditele.",
+          "answer": "Aplicațiile se descarcă gratuit. Think Free include un proiect și 500 de credite. Pentru mai mult, cumpărați pachete de credite, fără abonament lunar.",
           "pricingLink": "Vedeți prețurile."
         },
         {

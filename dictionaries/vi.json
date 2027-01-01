@@ -1562,13 +1562,13 @@
   },
   "appsPage": {
     "metaTitle": "Ứng dụng Think4Ever cho Windows, Android và iOS",
-    "metaDesc": "Tải xuống Think4Ever cho Windows, Android và iOS. Chạy Think4Ever cục bộ trên thiết bị của quý vị với đầy đủ tính năng như trên nền tảng web.",
+    "metaDesc": "Tải Think4Ever cho Windows, Android và iOS. Ứng dụng gốc kết nối quý vị với không gian làm việc Think4Ever, với khả năng như nền tảng web.",
     "hero": {
       "altWindows": "Think4Ever cho Windows: bản đồ khái niệm",
       "altAndroid": "Think4Ever cho Android: luồng nghiệp vụ",
       "eyebrow": "Ứng dụng Think4Ever",
       "title": "Think4Ever, cài đặt ngay trên thiết bị của quý vị",
-      "lead": "Các ứng dụng gốc cho Windows, Android và iOS mang toàn bộ nền tảng Think4Ever lên thiết bị của quý vị. Chạy Think4Ever cục bộ với đầy đủ khả năng như nền tảng web.",
+      "lead": "Ứng dụng gốc cho Windows, Android và iOS kết nối quý vị với không gian làm việc Think4Ever, với các khả năng giống như nền tảng web.",
       "note": "Tải xuống miễn phí. Đăng nhập để bắt đầu.",
       "getOnStore": "Tải từ",
       "getOnPlay": "Tải trên",
@@ -1585,7 +1585,7 @@
       "subtitle": "Mọi thao tác quý vị làm trên think4ever.com, từ lập bản đồ codebase đến phê duyệt bản thiết kế, nay đều chạy trong một ứng dụng gốc.",
       "items": [
         {
-          "title": "Chạy Think4Ever cục bộ",
+          "title": "Dùng Think4Ever dưới dạng ứng dụng gốc",
           "desc": "Sử dụng Think4Ever trực tiếp trên thiết bị của quý vị như một ứng dụng gốc thay vì một thẻ trình duyệt."
         },
         {
@@ -1799,7 +1799,7 @@
         },
         {
           "question": "Chi phí sử dụng ứng dụng là bao nhiêu?",
-          "answer": "Các ứng dụng được tải xuống miễn phí, hỗ trợ mua gói trả phí ngay trong ứng dụng. Gói Think4Ever của quý vị quy định số lượng dự án, người dùng và credit.",
+          "answer": "Các ứng dụng được tải miễn phí. Think Free gồm một dự án và 500 credit. Để làm nhiều hơn, quý vị mua gói credit, không cần đăng ký hằng tháng.",
           "pricingLink": "Xem bảng giá."
         },
         {

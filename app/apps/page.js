@@ -35,7 +35,7 @@ export default async function AppsPage({ params }) {
 export const fallbackMetadata = {
   title: "Think4Ever Apps for Windows, Android and iOS",
   description:
-    "Download Think4Ever for Windows, Android and iOS. Run Think4Ever locally, with the same capabilities as the Think4Ever web platform.",
+    "Download Think4Ever for Windows, Android and iOS. Native apps connect you to your Think4Ever workspace, with the same capabilities as the web platform.",
 };
 
 export async function generateMetadata() {

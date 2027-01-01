@@ -1562,13 +1562,13 @@
   },
   "appsPage": {
     "metaTitle": "Windows・Android・iOS向けThink4Everアプリ",
-    "metaDesc": "Windows、Android、iOS向けのネイティブThink4Everアプリを無料でダウンロード。お使いの端末上でローカル動作し、ブループリントの確認からビルド追跡、変更承認までWebプラットフォームと同等の全機能をご利用いただけます。",
+    "metaDesc": "Windows、Android、iOS向けThink4Everをダウンロード。ネイティブアプリがThink4Everワークスペースに接続し、Webプラットフォームと同じ機能を使えます。",
     "hero": {
       "altWindows": "Windows版Think4Ever：コンセプトマップ",
       "altAndroid": "Android版Think4Ever：ビジネスフロー",
       "eyebrow": "Think4Everアプリ",
       "title": "Think4Everをあなたの端末に",
-      "lead": "Windows、Android、iOS向けのネイティブアプリで、Think4Everプラットフォームの全機能をお使いの端末で利用できます。Webプラットフォームと同等の機能をローカルアプリとして実行できます。",
+      "lead": "Windows、Android、iOS向けのネイティブアプリは、お客様のThink4Everワークスペースに接続し、Webプラットフォームと同じ機能を提供します。",
       "note": "ダウンロード無料。サインインしてすぐ始められます。",
       "getOnStore": "入手先：",
       "getOnPlay": "入手先：",
@@ -1585,7 +1585,7 @@
       "subtitle": "コードベースの構造化からブループリントの承認まで、think4ever.comで行えるすべての操作がネイティブアプリで動作します。",
       "items": [
         {
-          "title": "ローカルでThink4Everを実行",
+          "title": "Think4Everをネイティブアプリで利用",
           "desc": "ブラウザのタブではなく、お使いの端末上のネイティブアプリとしてThink4Everを利用できます。"
         },
         {
@@ -1799,7 +1799,7 @@
         },
         {
           "question": "アプリの料金はいくらですか？",
-          "answer": "アプリのダウンロードは無料で、有料プラン向けのアプリ内課金に対応しています。プロジェクト数、ユーザー数、クレジット数はご契約のThink4Everプランに準じます。",
+          "answer": "アプリは無料でダウンロードできます。Think Freeには1プロジェクトと500クレジットが含まれます。さらに利用する場合は、月額サブスクリプションなしでクレジットパックを購入できます。",
           "pricingLink": "料金プランを見る。"
         },
         {

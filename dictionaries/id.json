@@ -1562,13 +1562,13 @@
   },
   "appsPage": {
     "metaTitle": "Aplikasi Think4Ever untuk Windows, Android, dan iOS",
-    "metaDesc": "Unduh Think4Ever untuk Windows, Android, dan iOS. Jalankan Think4Ever secara lokal dengan kemampuan yang sama seperti platform web.",
+    "metaDesc": "Unduh Think4Ever untuk Windows, Android, dan iOS. Aplikasi native menghubungkan Anda ke workspace Think4Ever, dengan kemampuan yang sama seperti web.",
     "hero": {
       "altWindows": "Think4Ever untuk Windows: peta konsep",
       "altAndroid": "Think4Ever untuk Android: alur bisnis",
       "eyebrow": "Aplikasi Think4Ever",
       "title": "Think4Ever, terpasang di perangkat Anda",
-      "lead": "Aplikasi native untuk Windows, Android, dan iOS menghadirkan seluruh platform Think4Ever ke perangkat Anda sendiri. Jalankan Think4Ever secara lokal, dengan kemampuan yang sama seperti platform web.",
+      "lead": "Aplikasi native untuk Windows, Android, dan iOS menghubungkan Anda ke workspace Think4Ever, dengan kemampuan yang sama seperti platform web.",
       "note": "Gratis diunduh. Masuk untuk memulai.",
       "getOnStore": "Dapatkan di",
       "getOnPlay": "Dapatkan di",
@@ -1585,7 +1585,7 @@
       "subtitle": "Semua yang Anda lakukan di think4ever.com, mulai dari memetakan basis kode hingga menyetujui blueprint, kini berjalan dalam aplikasi native.",
       "items": [
         {
-          "title": "Jalankan Think4Ever secara lokal",
+          "title": "Gunakan Think4Ever sebagai aplikasi native",
           "desc": "Gunakan Think4Ever di perangkat Anda sendiri, sebagai aplikasi native alih-alih tab browser."
         },
         {
@@ -1799,7 +1799,7 @@
         },
         {
           "question": "Berapa biaya aplikasinya?",
-          "answer": "Aplikasinya gratis diunduh, dengan pembelian dalam aplikasi untuk paket berbayar. Paket Think4Ever Anda menentukan jumlah proyek, pengguna, dan kredit.",
+          "answer": "Aplikasi ini gratis diunduh. Think Free mencakup satu proyek dan 500 kredit. Untuk lebih banyak, beli paket kredit, tanpa langganan bulanan.",
           "pricingLink": "Lihat harga."
         },
         {

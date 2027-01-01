@@ -1562,13 +1562,13 @@
   },
   "appsPage": {
     "metaTitle": "适用于 Windows、Android 和 iOS 的 Think4Ever 应用",
-    "metaDesc": "下载适用于 Windows、Android 和 iOS 的 Think4Ever。在本地运行 Think4Ever，功能与 Think4Ever 网页平台相同。",
+    "metaDesc": "下载适用于 Windows、Android 和 iOS 的 Think4Ever。原生应用将您连接到 Think4Ever 工作区，功能与网页平台相同。",
     "hero": {
       "altWindows": "Windows 版 Think4Ever：概念地图",
       "altAndroid": "Android 版 Think4Ever：业务流程",
       "eyebrow": "Think4Ever 应用",
       "title": "Think4Ever，安装在您的设备上",
-      "lead": "适用于 Windows、Android 和 iOS 的原生应用，将完整的 Think4Ever 平台带到您自己的设备上。在本地运行 Think4Ever，功能与网页平台相同。",
+      "lead": "适用于 Windows、Android 和 iOS 的原生应用将您连接到 Think4Ever 工作区，功能与网页平台相同。",
       "note": "免费下载。登录即可开始使用。",
       "getOnStore": "从以下渠道获取",
       "getOnPlay": "前往获取",
@@ -1585,7 +1585,7 @@
       "subtitle": "您在 think4ever.com 上所做的一切，从梳理代码库到批准蓝图，现在都能在原生应用中完成。",
       "items": [
         {
-          "title": "在本地运行 Think4Ever",
+          "title": "以原生应用使用 Think4Ever",
           "desc": "在您自己的设备上使用 Think4Ever，以原生应用的方式，而不是浏览器标签页。"
         },
         {
@@ -1799,7 +1799,7 @@
         },
         {
           "question": "应用的费用是多少？",
-          "answer": "应用可免费下载，付费方案可在应用内购买。您的项目、用户和积分由您的 Think4Ever 方案决定。",
+          "answer": "应用可免费下载。Think Free 包含一个项目和 500 积分。如需更多，可购买积分包，无需按月订阅。",
           "pricingLink": "查看定价。"
         },
         {

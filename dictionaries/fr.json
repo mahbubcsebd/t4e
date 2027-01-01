@@ -1562,13 +1562,13 @@
   },
   "appsPage": {
     "metaTitle": "Applications Think4Ever pour Windows, Android et iOS",
-    "metaDesc": "Téléchargez Think4Ever pour Windows, Android et iOS. Exécutez Think4Ever en local avec les mêmes capacités que la plateforme web Think4Ever.",
+    "metaDesc": "Téléchargez Think4Ever pour Windows, Android et iOS. Des apps natives qui vous relient à votre espace de travail Think4Ever, comme sur le web.",
     "hero": {
       "altWindows": "Think4Ever pour Windows : carte des concepts",
       "altAndroid": "Think4Ever pour Android : flux métier",
       "eyebrow": "Applications Think4Ever",
       "title": "Think4Ever, installé sur votre appareil",
-      "lead": "Les applications natives pour Windows, Android et iOS apportent toute la plateforme Think4Ever sur votre appareil. Exécutez Think4Ever en local avec les mêmes capacités que la plateforme web.",
+      "lead": "Les apps natives pour Windows, Android et iOS vous relient à votre espace de travail Think4Ever, avec les mêmes fonctionnalités que la plateforme web.",
       "note": "Téléchargement gratuit. Connectez-vous pour commencer.",
       "getOnStore": "Télécharger sur le",
       "getOnPlay": "Disponible sur",
@@ -1585,7 +1585,7 @@
       "subtitle": "Tout ce que vous faites sur think4ever.com, de la cartographie d'une base de code à la validation d'un plan, fonctionne désormais dans une application native.",
       "items": [
         {
-          "title": "Exécutez Think4Ever en local",
+          "title": "Utilisez Think4Ever en app native",
           "desc": "Utilisez Think4Ever sur votre propre appareil, dans une application native plutôt que dans un onglet de navigateur."
         },
         {
@@ -1799,7 +1799,7 @@
         },
         {
           "question": "Combien coûtent les applications\u00A0?",
-          "answer": "Les applications sont gratuites au téléchargement, avec achats intégrés pour les offres payantes. Votre offre Think4Ever détermine vos projets, utilisateurs et crédits.",
+          "answer": "Les apps sont gratuites au téléchargement. Think Free comprend un projet et 500 crédits. Pour aller plus loin, achetez des packs de crédits, sans abonnement mensuel.",
           "pricingLink": "Voir les tarifs."
         },
         {

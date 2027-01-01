@@ -1562,13 +1562,13 @@
   },
   "appsPage": {
     "metaTitle": "Apps da Think4Ever para Windows, Android e iOS",
-    "metaDesc": "Baixe a Think4Ever para Windows, Android e iOS. Execute a plataforma localmente com os mesmos recursos da plataforma web da Think4Ever.",
+    "metaDesc": "Baixe o Think4Ever para Windows, Android e iOS. Apps nativos que conectam você ao seu espaço de trabalho Think4Ever, com os mesmos recursos da web.",
     "hero": {
       "altWindows": "Think4Ever para Windows: mapa de conceitos",
       "altAndroid": "Think4Ever para Android: fluxos de negócio",
       "eyebrow": "Aplicativos Think4Ever",
       "title": "Think4Ever, instalada no seu dispositivo",
-      "lead": "Aplicativos nativos para Windows, Android e iOS trazem toda a plataforma Think4Ever para o seu dispositivo. Use a Think4Ever localmente com os mesmos recursos da versão web.",
+      "lead": "Os apps nativos para Windows, Android e iOS conectam você ao seu espaço de trabalho Think4Ever, com os mesmos recursos da plataforma web.",
       "note": "Download gratuito. Entre para começar.",
       "getOnStore": "Baixar na",
       "getOnPlay": "Disponível no",
@@ -1585,7 +1585,7 @@
       "subtitle": "Tudo o que você faz em think4ever.com, do mapeamento da base de código à aprovação de um blueprint, agora roda em um app nativo.",
       "items": [
         {
-          "title": "Execute a Think4Ever localmente",
+          "title": "Use o Think4Ever como app nativo",
           "desc": "Use a Think4Ever no seu próprio dispositivo, como um aplicativo nativo em vez de uma aba do navegador."
         },
         {
@@ -1799,7 +1799,7 @@
         },
         {
           "question": "Quanto custam os aplicativos?",
-          "answer": "Os aplicativos são gratuitos para download, com compras no app para planos pagos. Seu plano Think4Ever define projetos, usuários e créditos.",
+          "answer": "Os apps são gratuitos para baixar. O Think Free inclui um projeto e 500 créditos. Para fazer mais, compre pacotes de créditos, sem assinatura mensal.",
           "pricingLink": "Ver preços."
         },
         {

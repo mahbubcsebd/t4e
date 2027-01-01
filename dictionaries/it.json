@@ -1562,13 +1562,13 @@
   },
   "appsPage": {
     "metaTitle": "App Think4Ever per Windows, Android e iOS",
-    "metaDesc": "Scarichi Think4Ever per Windows, Android e iOS. Esegua Think4Ever in locale, con le stesse funzionalità della piattaforma web di Think4Ever.",
+    "metaDesc": "Scarichi Think4Ever per Windows, Android e iOS. App native che la collegano al suo workspace Think4Ever, con le stesse funzioni della piattaforma web.",
     "hero": {
       "altWindows": "Think4Ever per Windows: mappa dei concetti",
       "altAndroid": "Think4Ever per Android: flussi di business",
       "eyebrow": "App Think4Ever",
       "title": "Think4Ever, installato sul suo dispositivo",
-      "lead": "Le app native per Windows, Android e iOS portano l'intera piattaforma Think4Ever sul suo dispositivo. Esegua Think4Ever in locale, con le stesse funzionalità della piattaforma web.",
+      "lead": "Le app native per Windows, Android e iOS la collegano al suo workspace Think4Ever, con le stesse funzioni della piattaforma web.",
       "note": "Download gratuito. Acceda per iniziare.",
       "getOnStore": "Disponibile su",
       "getOnPlay": "Disponibile su",
@@ -1585,7 +1585,7 @@
       "subtitle": "Tutto ciò che fa su think4ever.com, dalla mappatura di un codebase all'approvazione di un blueprint, ora funziona in un'app nativa.",
       "items": [
         {
-          "title": "Eseguire Think4Ever in locale",
+          "title": "Usi Think4Ever come app nativa",
           "desc": "Usi Think4Ever sul suo dispositivo, come app nativa invece che come scheda del browser."
         },
         {
@@ -1799,7 +1799,7 @@
         },
         {
           "question": "Quanto costano le app?",
-          "answer": "Le app si scaricano gratuitamente, con acquisti in-app per i piani a pagamento. Il suo piano Think4Ever determina progetti, utenti e crediti.",
+          "answer": "Le app sono gratuite da scaricare. Think Free include un progetto e 500 crediti. Per fare di più, acquisti pacchetti di crediti, senza abbonamento mensile.",
           "pricingLink": "Vedere i prezzi."
         },
         {

@@ -1562,13 +1562,13 @@
   },
   "appsPage": {
     "metaTitle": "Think4Ever alkalmazások Windowsra, Androidra és iOS-re",
-    "metaDesc": "Töltse le a Think4Evert Windowsra, Androidra és iOS-re. Futtassa a Think4Evert helyben, a Think4Ever webes platformjával azonos képességekkel.",
+    "metaDesc": "Töltse le a Think4Evert Windowsra, Androidra és iOS-re. A natív alkalmazások a Think4Ever munkaterületéhez kapcsolják, a webes platform képességeivel.",
     "hero": {
       "altWindows": "A Think4Ever Windows-változatának koncepciótérképe",
       "altAndroid": "A Think4Ever Android-változatának üzleti folyamatai",
       "eyebrow": "Think4Ever alkalmazások",
       "title": "A Think4Ever, telepítve az eszközére",
-      "lead": "A Windowsra, Androidra és iOS-re készült natív alkalmazások a teljes Think4Ever platformot az Ön saját eszközére hozzák. Futtassa a Think4Evert helyben, a webes platformmal azonos képességekkel.",
+      "lead": "A Windowsra, Androidra és iOS-re készült natív alkalmazások az Ön Think4Ever munkaterületéhez kapcsolják, a webes platformmal azonos képességekkel.",
       "note": "Ingyenesen letölthető. Az induláshoz jelentkezzen be.",
       "getOnStore": "Letöltés innen:",
       "getOnPlay": "Letöltés innen:",
@@ -1585,7 +1585,7 @@
       "subtitle": "Minden, amit a think4ever.com oldalon tesz – a kódbázis feltérképezésétől a blueprint jóváhagyásáig –, mostantól natív alkalmazásban fut.",
       "items": [
         {
-          "title": "A Think4Ever futtatása helyben",
+          "title": "Használja a Think4Evert natív alkalmazásként",
           "desc": "Használja a Think4Evert a saját eszközén, natív alkalmazásként böngészőlap helyett."
         },
         {
@@ -1799,7 +1799,7 @@
         },
         {
           "question": "Mennyibe kerülnek az alkalmazások?",
-          "answer": "Az alkalmazások ingyenesen letölthetők, a fizetős csomagokhoz alkalmazáson belüli vásárlással. A projektjeit, felhasználóit és krediteit a Think4Ever-csomagja határozza meg.",
+          "answer": "Az alkalmazások ingyen letölthetők. A Think Free egy projektet és 500 kreditet tartalmaz. Többhöz kreditcsomagokat vásárolhat, havi előfizetés nélkül.",
           "pricingLink": "Lásd az árakat."
         },
         {

@@ -1332,13 +1332,13 @@
   },
   "appsPage": {
     "metaTitle": "Think4Ever aplikacije za Windows, Android i iOS",
-    "metaDesc": "Preuzmite Think4Ever za Windows, Android i iOS. Pokrenite Think4Ever lokalno, s istim mogućnostima kao web-platforma Think4Ever.",
+    "metaDesc": "Preuzmite Think4Ever za Windows, Android i iOS. Nativne aplikacije povezuju vas s vašim Think4Ever radnim prostorom, s istim mogućnostima kao web.",
     "hero": {
       "altWindows": "Think4Ever za Windows: karta koncepata",
       "altAndroid": "Think4Ever za Android: poslovni tokovi",
       "eyebrow": "Think4Ever aplikacije",
       "title": "Think4Ever, instaliran na vašem uređaju",
-      "lead": "Izvorne aplikacije za Windows, Android i iOS donose cijelu Think4Ever platformu na vaš uređaj. Pokrenite Think4Ever lokalno, s istim mogućnostima kao web-platforma.",
+      "lead": "Nativne aplikacije za Windows, Android i iOS povezuju vas s vašim Think4Ever radnim prostorom, s istim mogućnostima kao web-platforma.",
       "note": "Besplatno za preuzimanje. Prijavite se za početak.",
       "getOnStore": "Preuzmite iz",
       "getOnPlay": "Preuzmite na",
@@ -1355,7 +1355,7 @@
       "subtitle": "Sve što radite na think4ever.com, od mapiranja baze koda do odobravanja nacrta, sada radi u izvornoj aplikaciji.",
       "items": [
         {
-          "title": "Pokrenite Think4Ever lokalno",
+          "title": "Koristite Think4Ever kao nativnu aplikaciju",
           "desc": "Koristite Think4Ever na vlastitom uređaju, kao izvornu aplikaciju umjesto kartice preglednika."
         },
         {
@@ -1569,7 +1569,7 @@
         },
         {
           "question": "Koliko koštaju aplikacije?",
-          "answer": "Aplikacije se besplatno preuzimaju, a plaćeni planovi kupuju se unutar aplikacije. Vaš Think4Ever plan određuje vaše projekte, korisnike i kredite.",
+          "answer": "Aplikacije se preuzimaju besplatno. Think Free uključuje jedan projekt i 500 kredita. Za više kupite pakete kredita, bez mjesečne pretplate.",
           "pricingLink": "Pogledajte cijene."
         },
         {

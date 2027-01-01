@@ -1562,13 +1562,13 @@
   },
   "appsPage": {
     "metaTitle": "Mga App ng Think4Ever para sa Windows, Android at iOS",
-    "metaDesc": "I-download ang Think4Ever para sa Windows, Android at iOS. Patakbuhin ang Think4Ever nang lokal, na may parehong kakayahan ng web platform ng Think4Ever.",
+    "metaDesc": "I-download ang Think4Ever para sa Windows, Android at iOS. Ikinokonekta ka ng mga native app sa iyong Think4Ever workspace, kapareho ng web platform.",
     "hero": {
       "altWindows": "Concept map ng Think4Ever para sa Windows",
       "altAndroid": "Mga business flow ng Think4Ever para sa Android",
       "eyebrow": "Mga app ng Think4Ever",
       "title": "Think4Ever, naka-install sa device mo",
-      "lead": "Dinadala ng mga native app para sa Windows, Android at iOS ang buong Think4Ever platform sa sarili mong device. Patakbuhin ang Think4Ever nang lokal, na may parehong kakayahan ng web platform.",
+      "lead": "Ikinokonekta ka ng mga native app para sa Windows, Android at iOS sa iyong Think4Ever workspace, na may parehong kakayahan ng web platform.",
       "note": "Libreng i-download. Mag-sign in para magsimula.",
       "getOnStore": "Kunin sa",
       "getOnPlay": "Kunin sa",
@@ -1585,7 +1585,7 @@
       "subtitle": "Lahat ng ginagawa mo sa think4ever.com, mula sa pag-map ng codebase hanggang sa pag-apruba ng blueprint, tumatakbo na ngayon sa native app.",
       "items": [
         {
-          "title": "Patakbuhin ang Think4Ever nang lokal",
+          "title": "Gamitin ang Think4Ever bilang native app",
           "desc": "Gamitin ang Think4Ever sa sarili mong device, bilang native app sa halip na tab ng browser."
         },
         {
@@ -1799,7 +1799,7 @@
         },
         {
           "question": "Magkano ang mga app?",
-          "answer": "Libreng i-download ang mga app, na may in-app purchase para sa mga bayad na plan. Ang Think4Ever plan mo ang nagtatakda ng mga proyekto, user at credit mo.",
+          "answer": "Libreng i-download ang mga app. May kasamang isang proyekto at 500 credit ang Think Free. Para sa higit pa, bumili ng mga credit pack, walang buwanang subscription.",
           "pricingLink": "Tingnan ang presyo."
         },
         {

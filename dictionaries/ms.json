@@ -1562,13 +1562,13 @@
   },
   "appsPage": {
     "metaTitle": "Aplikasi Think4Ever untuk Windows, Android dan iOS",
-    "metaDesc": "Muat turun Think4Ever untuk Windows, Android dan iOS. Jalankan Think4Ever secara setempat, dengan keupayaan yang sama seperti platform web Think4Ever.",
+    "metaDesc": "Muat turun Think4Ever untuk Windows, Android dan iOS. Aplikasi asli menghubungkan Anda ke ruang kerja Think4Ever, dengan keupayaan sama seperti web.",
     "hero": {
       "altWindows": "Peta konsep Think4Ever untuk Windows",
       "altAndroid": "Aliran perniagaan Think4Ever untuk Android",
       "eyebrow": "Aplikasi Think4Ever",
       "title": "Think4Ever, dipasang pada peranti Anda",
-      "lead": "Aplikasi natif untuk Windows, Android dan iOS membawa platform Think4Ever yang lengkap ke peranti Anda sendiri. Jalankan Think4Ever secara setempat, dengan keupayaan yang sama seperti platform web.",
+      "lead": "Aplikasi asli untuk Windows, Android dan iOS menghubungkan Anda ke ruang kerja Think4Ever, dengan keupayaan yang sama seperti platform web.",
       "note": "Percuma untuk dimuat turun. Log masuk untuk bermula.",
       "getOnStore": "Dapatkan daripada",
       "getOnPlay": "Dapatkan di",
@@ -1585,7 +1585,7 @@
       "subtitle": "Semua yang Anda lakukan di think4ever.com, daripada memetakan pangkalan kod hingga meluluskan blueprint, kini berjalan dalam aplikasi natif.",
       "items": [
         {
-          "title": "Jalankan Think4Ever secara setempat",
+          "title": "Gunakan Think4Ever sebagai aplikasi asli",
           "desc": "Gunakan Think4Ever pada peranti Anda sendiri, sebagai aplikasi natif dan bukannya tab pelayar."
         },
         {
@@ -1799,7 +1799,7 @@
         },
         {
           "question": "Berapakah kos aplikasi?",
-          "answer": "Aplikasi ini percuma untuk dimuat turun, dengan pembelian dalam aplikasi untuk pelan berbayar. Pelan Think4Ever Anda menentukan projek, pengguna dan kredit Anda.",
+          "answer": "Aplikasi ini percuma untuk dimuat turun. Think Free termasuk satu projek dan 500 kredit. Untuk lebih banyak, beli pakej kredit, tanpa langganan bulanan.",
           "pricingLink": "Lihat harga."
         },
         {

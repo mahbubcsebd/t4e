@@ -1420,13 +1420,13 @@
   },
   "appsPage": {
     "metaTitle": "Think4Ever-sovellukset Windowsille, Androidille & iOS:lle",
-    "metaDesc": "Lataa Think4Ever Windowsille, Androidille ja iOS:lle. Käytä Think4Everiä paikallisesti samoilla ominaisuuksilla kuin Think4Ever-verkkoalustalla.",
+    "metaDesc": "Lataa Think4Ever Windowsiin, Androidiin ja iOS:ään. Natiivisovellukset yhdistävät Think4Ever-työtilaasi samoin ominaisuuksin kuin verkkoalusta.",
     "hero": {
       "altWindows": "Think4Ever Windowsille: käsitekartta",
       "altAndroid": "Think4Ever Androidille: liiketoimintavirrat",
       "eyebrow": "Think4Ever-sovellukset",
       "title": "Think4Ever asennettuna omalle laitteelle",
-      "lead": "Natiivisovellukset Windowsille, Androidille ja iOS:lle tuovat koko Think4Ever-alustan omalle laitteelle. Käytä Think4Everiä paikallisesti samoilla ominaisuuksilla kuin verkkoalustalla.",
+      "lead": "Natiivisovellukset Windowsille, Androidille ja iOS:lle yhdistävät Think4Ever-työtilaasi samoin ominaisuuksin kuin verkkoalusta.",
       "note": "Ilmainen lataus. Aloita kirjautumalla sisään.",
       "getOnStore": "Hanki kaupasta",
       "getOnPlay": "Hanki kaupasta",
@@ -1443,7 +1443,7 @@
       "subtitle": "Kaikki mitä teet osoitteessa think4ever.com — koodikannan kartoituksesta blueprintin hyväksymiseen — toimii nyt natiivisovelluksessa.",
       "items": [
         {
-          "title": "Käytä Think4Everiä paikallisesti",
+          "title": "Käytä Think4Everiä natiivisovelluksena",
           "desc": "Käytä Think4Everiä omalla laitteellasi natiivisovelluksena selaimen välilehden sijaan."
         },
         {
@@ -1559,7 +1559,7 @@
         },
         {
           "question": "Paljonko sovellukset maksavat?",
-          "answer": "Sovellukset ovat maksuttomia ladata, ja maksulliset paketit ovat saatavilla sovelluksen sisäisinä ostoina. Think4Ever-pakettinne määrittää projektit, käyttäjät ja krediitit.",
+          "answer": "Sovellukset ovat ilmaisia ladata. Think Free sisältää yhden projektin ja 500 krediittiä. Lisätarpeisiin on saatavilla krediittipaketteja ilman kuukausitilausta.",
           "pricingLink": "Katso hinnoittelu."
         },
         {

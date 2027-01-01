@@ -1562,13 +1562,13 @@
   },
   "appsPage": {
     "metaTitle": "Windows, Android ve iOS için Think4Ever Uygulamaları",
-    "metaDesc": "Think4Ever'ı Windows, Android ve iOS için indirin. Think4Ever'ı yerel olarak, Think4Ever web platformuyla aynı yeteneklerle çalıştırın.",
+    "metaDesc": "Windows, Android ve iOS için Think4Ever'ı indirin. Yerel uygulamalar sizi Think4Ever çalışma alanınıza bağlar; web platformuyla aynı yetenekler sunar.",
     "hero": {
       "altWindows": "Windows için Think4Ever: kavram haritası",
       "altAndroid": "Android için Think4Ever: iş akışları",
       "eyebrow": "Think4Ever uygulamaları",
       "title": "Think4Ever, cihazınıza kurulu",
-      "lead": "Windows, Android ve iOS için yerel uygulamalar, Think4Ever platformunun tamamını kendi cihazınıza getirir. Think4Ever'ı yerel olarak, web platformuyla aynı yeteneklerle çalıştırın.",
+      "lead": "Windows, Android ve iOS için yerel uygulamalar sizi Think4Ever çalışma alanınıza bağlar ve web platformuyla aynı yetenekleri sunar.",
       "note": "İndirmek ücretsizdir. Başlamak için giriş yapın.",
       "getOnStore": "Şuradan edinin:",
       "getOnPlay": "Şuradan edinin:",
@@ -1585,7 +1585,7 @@
       "subtitle": "think4ever.com'da yaptığınız her şey, bir kod tabanını haritalamaktan bir planı onaylamaya kadar, artık yerel bir uygulamada çalışır.",
       "items": [
         {
-          "title": "Think4Ever'ı yerel olarak çalıştırın",
+          "title": "Think4Ever'ı yerel uygulama olarak kullanın",
           "desc": "Think4Ever'ı bir tarayıcı sekmesi yerine yerel bir uygulama olarak kendi cihazınızda kullanın."
         },
         {
@@ -1799,7 +1799,7 @@
         },
         {
           "question": "Uygulamaların maliyeti nedir?",
-          "answer": "Uygulamalar ücretsiz indirilir; ücretli planlar için uygulama içi satın alma vardır. Think4Ever planınız projelerinizi, kullanıcılarınızı ve kredilerinizi belirler.",
+          "answer": "Uygulamalar ücretsiz indirilir. Think Free bir proje ve 500 kredi içerir. Daha fazlası için aylık abonelik olmadan kredi paketleri satın alın.",
           "pricingLink": "Fiyatlandırmaya bakın."
         },
         {

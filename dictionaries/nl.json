@@ -1562,13 +1562,13 @@
   },
   "appsPage": {
     "metaTitle": "Think4Ever-apps voor Windows, Android en iOS",
-    "metaDesc": "Download Think4Ever voor Windows, Android en iOS. Draai Think4Ever lokaal met precies dezelfde mogelijkheden als het webplatform van Think4Ever.",
+    "metaDesc": "Download Think4Ever voor Windows, Android en iOS. Native apps verbinden u met uw Think4Ever-werkruimte, met dezelfde mogelijkheden als het webplatform.",
     "hero": {
       "altWindows": "Conceptkaart van Think4Ever voor Windows",
       "altAndroid": "Bedrijfsprocessen in Think4Ever voor Android",
       "eyebrow": "Think4Ever-apps",
       "title": "Think4Ever, geïnstalleerd op uw apparaat",
-      "lead": "Native apps voor Windows, Android en iOS brengen het volledige Think4Ever-platform naar uw eigen apparaat. Gebruik Think4Ever lokaal met dezelfde mogelijkheden als op het web.",
+      "lead": "Native apps voor Windows, Android en iOS verbinden u met uw Think4Ever-werkruimte, met dezelfde mogelijkheden als het webplatform.",
       "note": "Gratis te downloaden. Log in om te beginnen.",
       "getOnStore": "Verkrijgbaar in de",
       "getOnPlay": "Ontdek het op",
@@ -1585,7 +1585,7 @@
       "subtitle": "Alles wat u op think4ever.com doet — van een codebase in kaart brengen tot een blueprint goedkeuren — draait nu in een native app.",
       "items": [
         {
-          "title": "Draai Think4Ever lokaal",
+          "title": "Gebruik Think4Ever als native app",
           "desc": "Gebruik Think4Ever op uw eigen apparaat als native app in plaats van als browsertabblad."
         },
         {
@@ -1799,7 +1799,7 @@
         },
         {
           "question": "Wat kosten de apps?",
-          "answer": "De apps zijn gratis te downloaden, met in-app aankopen voor betaalde pakketten. Uw Think4Ever-abonnement bepaalt uw projecten, gebruikers en credits.",
+          "answer": "De apps zijn gratis te downloaden. Think Free bevat één project en 500 credits. Wilt u meer doen, koop dan creditpakketten, zonder maandabonnement.",
           "pricingLink": "Bekijk prijzen."
         },
         {

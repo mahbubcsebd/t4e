@@ -1562,13 +1562,13 @@
   },
   "appsPage": {
     "metaTitle": "Think4Ever Apps für Windows, Android und iOS",
-    "metaDesc": "Laden Sie Think4Ever für Windows, Android und iOS herunter. Nutzen Sie Think4Ever lokal mit denselben Funktionen wie auf der Web-Plattform.",
+    "metaDesc": "Laden Sie Think4Ever für Windows, Android und iOS. Native Apps verbinden Sie mit Ihrem Think4Ever-Workspace, mit denselben Funktionen wie im Web.",
     "hero": {
       "altWindows": "Think4Ever für Windows: Konzeptkarte",
       "altAndroid": "Think4Ever für Android: Geschäftsabläufe",
       "eyebrow": "Think4Ever Apps",
       "title": "Think4Ever, installiert auf Ihrem Gerät",
-      "lead": "Native Apps für Windows, Android und iOS bringen die gesamte Think4Ever-Plattform auf Ihr eigenes Gerät. Nutzen Sie Think4Ever lokal mit demselben Funktionsumfang wie im Web.",
+      "lead": "Native Apps für Windows, Android und iOS verbinden Sie mit Ihrem Think4Ever-Workspace, mit denselben Funktionen wie die Webplattform.",
       "note": "Kostenloser Download. Zum Starten anmelden.",
       "getOnStore": "Herunterladen im",
       "getOnPlay": "Jetzt bei",
@@ -1585,7 +1585,7 @@
       "subtitle": "Alles, was Sie auf think4ever.com tun — vom Abbilden einer Codebasis bis zur Bauplan-Freigabe — läuft nun in einer nativen App.",
       "items": [
         {
-          "title": "Think4Ever lokal ausführen",
+          "title": "Think4Ever als native App nutzen",
           "desc": "Nutzen Sie Think4Ever direkt auf Ihrem eigenen Gerät als native Anwendung statt als Browser-Tab."
         },
         {
@@ -1799,7 +1799,7 @@
         },
         {
           "question": "Was kosten die Apps?",
-          "answer": "Der Download der Apps ist kostenlos, mit In-App-Käufen für kostenpflichtige Pläne. Ihr Think4Ever-Plan bestimmt Projekte, Benutzer und Credits.",
+          "answer": "Die Apps sind kostenlos. Think Free umfasst ein Projekt und 500 Credits. Für mehr kaufen Sie Credit-Pakete, ohne monatliches Abonnement.",
           "pricingLink": "Preise ansehen."
         },
         {
