@@ -68,9 +68,34 @@ export default function PrivacyContent() {
 
             <div className="mt-6 pt-6 sm:mt-8 sm:pt-8 border-t border-border">
               <h2 className="text-2xl font-bold text-foreground mb-3">
+                {t("privacyPolicyPage.codeTitle")}
+              </h2>
+              <h3 className="text-lg font-bold text-foreground mb-2 mt-6">
+                {t("privacyPolicyPage.codeSub1")}
+              </h3>
+              <p>{t("privacyPolicyPage.codeText1")}</p>
+
+              <h3 className="text-lg font-bold text-foreground mb-2 mt-6">
+                {t("privacyPolicyPage.codeSub2")}
+              </h3>
+              <p>{t("privacyPolicyPage.codeText2")}</p>
+            </div>
+
+            <div className="mt-6 pt-6 sm:mt-8 sm:pt-8 border-t border-border">
+              <h2 className="text-2xl font-bold text-foreground mb-3">
                 {t("privacyPolicyPage.sec3Title")}
               </h2>
               <p>{t("privacyPolicyPage.sec3Text")}</p>
+
+              <h3 className="text-lg font-bold text-foreground mb-2 mt-6">
+                {t("privacyPolicyPage.adsSub")}
+              </h3>
+              <p>{t("privacyPolicyPage.adsText")}</p>
+
+              <h3 className="text-lg font-bold text-foreground mb-2 mt-6">
+                {t("privacyPolicyPage.chatSub")}
+              </h3>
+              <p>{t("privacyPolicyPage.chatText")}</p>
             </div>
 
             <div className="mt-6 pt-6 sm:mt-8 sm:pt-8 border-t border-border">
@@ -78,6 +103,11 @@ export default function PrivacyContent() {
                 {t("privacyPolicyPage.sec4Title")}
               </h2>
               <p>{t("privacyPolicyPage.sec4Text")}</p>
+
+              <h3 className="text-lg font-bold text-foreground mb-2 mt-6">
+                {t("privacyPolicyPage.retentionSub")}
+              </h3>
+              <p>{t("privacyPolicyPage.retentionText")}</p>
             </div>
 
             <div className="mt-6 pt-6 sm:mt-8 sm:pt-8 border-t border-border">

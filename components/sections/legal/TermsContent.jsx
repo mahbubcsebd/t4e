@@ -50,7 +50,6 @@ export default function TermsContent() {
               <h2 className="text-2xl font-bold text-foreground mb-3">
                 {t("termsPage.sec2Title")}
               </h2>
-              {/* TODO: [FLAG FOR LEGAL REVIEW] Outdated autonomous-development description in termsPage.sec2Text */}
               <p>{t("termsPage.sec2Text")}</p>
             </div>
 
@@ -67,6 +66,20 @@ export default function TermsContent() {
                 {t("termsPage.sec4Title")}
               </h2>
               <p>{t("termsPage.sec4Text")}</p>
+            </div>
+
+            <div className="mt-6 pt-6 sm:mt-8 sm:pt-8 border-t border-border">
+              <h2 className="text-2xl font-bold text-foreground mb-3">
+                {t("termsPage.creditsTitle")}
+              </h2>
+              <p>{t("termsPage.creditsText")}</p>
+            </div>
+
+            <div className="mt-6 pt-6 sm:mt-8 sm:pt-8 border-t border-border">
+              <h2 className="text-2xl font-bold text-foreground mb-3">
+                {t("termsPage.marketplaceTitle")}
+              </h2>
+              <p>{t("termsPage.marketplaceText")}</p>
             </div>
 
             <div className="mt-6 pt-6 sm:mt-8 sm:pt-8 border-t border-border">
